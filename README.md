@@ -15,15 +15,16 @@
 | **Washing machine** | Leaders accused of corruption who joined the BJP or an ally, and what happened to their cases next |
 | **Money heist** | Electoral bonds: companies that were raided and then donated, using the data the Supreme Court made SBI publish |
 | **Mehenga Mart** | Bins, lights, roads and jets bought far above a fair price |
+| **Modi-fied** | India in numbers: every chart in one place, CAG reports year by year |
 | **GODI media** | What prime-time TV said, set against what the record shows, plus "the circus" |
 | **Agencies on a leash** | ED, CBI and tax raids, who they target, and how few cases end in conviction |
 | **What the auditor found** | CAG reports, year by year, and what was shelved |
-| **Modi-fied data** | Deaths not counted, surveys junked, a census not held, Parliament told "no data" |
+| **What they hid** | Deaths not counted, surveys junked, a census not held, Parliament told "no data" |
 | **Rigging the referee** | The Election Commission, governors and Speakers |
 | **Muzzled** | Reporters jailed, newsrooms raided, accounts blocked |
 | **Built to fall** | Projects inaugurated for the cameras that collapsed soon after |
 
-The site also has a six-minute story mode, a metro-map index of every page, a people and connections map, a year-by-year timeline and every chart in one place.
+The site also has a six-minute story mode, a metro-map index of every page, a people and connections map, and a year-by-year timeline.
 
 ## How claims are checked
 

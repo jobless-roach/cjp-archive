@@ -22,7 +22,7 @@ const NAV: NavItem[] = [
   { to: href.money(), label: 'Money heist', line: 'Raided, then donated: the bond files', match: ['money'] },
   { to: href.overpaid(), label: 'Mehenga Mart', line: 'Paid too much: public money at many times the fair price', match: ['overpaid'] },
   { to: href.tv(), label: 'GODI media', line: 'What TV said, and the circus', match: ['tv'] },
-  { to: href.numbers(), label: 'Numbers', line: 'Every chart, CAG year by year', match: ['numbers'] },
+  { to: href.numbers(), label: 'Modi-fied', line: 'India in numbers: every chart, CAG year by year', match: ['numbers'] },
   { to: href.connections(), label: 'Connections', line: 'Who links to whom, on one map', match: ['connections', 'person'] },
   { to: href.timeline(), label: 'Timeline', line: 'Every case by the year it started', match: ['timeline'] },
 ];
@@ -262,7 +262,7 @@ export function Footer() {
           <a href={href.overpaid()}>Mehenga Mart</a>
           <a href={href.tv()}>GODI media</a>
           <span className="foot-k">Explore</span>
-          <a href={href.numbers()}>All the numbers</a>
+          <a href={href.numbers()}>Modi-fied: all the numbers</a>
           <a href={href.connections()}>Connections</a>
           <a href={href.timeline()}>Year by year</a>
           <span className="foot-k">Open source</span>

@@ -191,10 +191,10 @@ export function NumbersPage() {
     <main>
       <header className="chap-head numbers-head">
         <div className="wrap">
-          <span className="kicker">The numbers</span>
-          <h1 className="display">In numbers</h1>
+          <span className="kicker">India in numbers</span>
+          <h1 className="display">Modi-fied</h1>
           <p className="dek" style={{ maxWidth: '62ch' }}>
-            {CHARTS.length} charts. Each says in one sentence what it shows and names the record its numbers come from: answers given in Parliament, audit reports, court filings and election data. Tap “Show the numbers” for the plain table.
+            What twelve years did to the numbers, in {CHARTS.length} charts. Each says in one sentence what it shows and names the record its numbers come from: answers given in Parliament, audit reports, court filings and election data. Tap “Show the numbers” for the plain table.
           </p>
         </div>
       </header>

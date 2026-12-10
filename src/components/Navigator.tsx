@@ -340,7 +340,7 @@ const SHORTCUTS: [string, string][] = [
   ['/', 'Open this index'],
   ['g h', 'Front page'],
   ['g s', 'The story'],
-  ['g n', 'Numbers'],
+  ['g n', 'Modi-fied (numbers)'],
   ['g c', 'Connections'],
   ['g g', 'GODI media'],
   ['g p', 'The circus'],
