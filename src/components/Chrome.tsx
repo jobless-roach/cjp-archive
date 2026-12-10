@@ -7,6 +7,7 @@ import { href, type Route } from '../lib/router';
 import { LINE_BY_ID, type LineId } from '../lib/sitemap';
 import { currentStation, IndexOverlay, ScrollProgress, useShortcuts, useTrail } from './Navigator';
 import { Logo } from './Logo';
+import { ISSUES_URL, REPO_URL, TAGLINE } from '../lib/site';
 
 interface NavItem {
   to: string;
@@ -242,7 +243,10 @@ export function Footer() {
             {nf(s.cases)} cases. {nf(s.sources)} sources, {nf(s.primarySources)} of them court orders, audits, Parliament answers or official data. Every claim links to the record it comes from. Where something is only an allegation, the badge says so.
           </p>
           <p>
-            Found an error? The record is what matters. Check the source we cite; if we got it wrong, tell us and we will fix it in public. <a href={href.method()}>How we label evidence</a>.
+            Found an error? The record is what matters. Check the source we cite; if we got it wrong, <a href={ISSUES_URL} target="_blank" rel="noopener noreferrer">open an issue on GitHub</a> and we will fix it in public. <a href={href.method()}>How we label evidence</a>.
+          </p>
+          <p>
+            <strong>{TAGLINE}</strong> All the code and data behind this site are public. Copy it, check it, host a mirror: <a href={REPO_URL} target="_blank" rel="noopener noreferrer">github.com/jobless-roach/cjp-archive</a>.
           </p>
           <p className="mono foot-built">Data built {new Date(atlas.generatedAt).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}</p>
         </div>
@@ -261,6 +265,9 @@ export function Footer() {
           <a href={href.numbers()}>All the numbers</a>
           <a href={href.connections()}>Connections</a>
           <a href={href.timeline()}>Year by year</a>
+          <span className="foot-k">Open source</span>
+          <a href={REPO_URL} target="_blank" rel="noopener noreferrer">Code and data on GitHub</a>
+          <a href={ISSUES_URL} target="_blank" rel="noopener noreferrer">Report an error</a>
         </nav>
       </div>
     </footer>

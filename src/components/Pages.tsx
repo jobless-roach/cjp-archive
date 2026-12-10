@@ -5,6 +5,7 @@ import { CHAPTER_BY_ID, EVIDENCE_META, HOW_IT_WORKS, OUTCOME_META, SOURCE_TYPE_L
 import type { CaseFile, ChapterId, Evidence, Outcome, SourceType } from '../types/atlas';
 import { fmtDate, hostOf } from '../lib/format';
 import { href } from '../lib/router';
+import { ISSUES_URL, REPO_URL } from '../lib/site';
 import { CaseCard, EvidenceBadge, OutcomeStamp, SectionHead } from './ui';
 import { TvCard, WashCard } from './Features';
 import { CaseTimeline, keyGap, datedEvents, TimelineKey } from './Timeline';
@@ -524,6 +525,12 @@ export function MethodPage() {
             <li>A source marked “not opened by us” is one we found cited but could not load. Treat it with care.</li>
             <li>Sequences are shown as sequences. A raid followed by a donation is a pair of dated facts; we do not claim a bribe unless a court or agency has said so.</li>
           </ol>
+
+          <h2 className="h2" style={{ marginTop: 48 }}>Found a mistake?</h2>
+          <p style={{ fontSize: 18 }}>
+            <a href={ISSUES_URL} target="_blank" rel="noopener noreferrer">Open an issue on GitHub</a> with the case and the source that shows we got it wrong. Corrections are made in public, so the change history shows what was fixed and when. The full code and data are at{' '}
+            <a href={REPO_URL} target="_blank" rel="noopener noreferrer">github.com/jobless-roach/cjp-archive</a>; anyone can check the numbers or host a copy.
+          </p>
 
           <h2 className="h2" style={{ marginTop: 48 }}>What the {s.sources} sources are</h2>
           <table className="method-table" style={{ marginTop: 16 }}>

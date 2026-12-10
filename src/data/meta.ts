@@ -68,7 +68,7 @@ export const CHAPTERS: ChapterMeta[] = [
   { id: 'rigging-referee', title: 'Rigging the referee', kicker: 'Elections and governors', line: 'The Election Commission, governors and Speakers, bent toward one party.' },
   { id: 'godi-media', title: 'GODI media', kicker: 'TV lies', line: 'Channels that aired fakes, ran the government\'s script, and never paid for it.' },
   { id: 'muzzled', title: 'Muzzled', kicker: 'Press freedom', line: 'Reporters jailed, newsrooms raided, accounts blocked, owners replaced.' },
-  { id: 'cover-up', title: 'What they hid', kicker: 'Cover-ups', line: 'Deaths not counted, surveys junked, questions answered with "no data".' },
+  { id: 'cover-up', title: 'What they hid', kicker: 'Modi-fied data', line: 'Deaths not counted, surveys junked, growth numbers questioned, Parliament told "no data".' },
   { id: 'fled', title: 'Flew away', kicker: 'Bank frauds', line: 'Big borrowers left the country. Lakhs of crores in loans were written off.' },
   { id: 'state-scams', title: 'In BJP-run states', kicker: 'States', line: 'Scams, paper leaks and fake offices where the BJP ran the government.' },
   { id: 'spy-deals', title: 'Spyware and secret deals', kicker: 'Rafale and Pegasus', line: 'Fighter jets, spyware on phones, and a government that refused to answer.' },
