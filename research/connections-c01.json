@@ -1,0 +1,1850 @@
+{
+  "agent": "c01",
+  "links": [
+    {
+      "from": "aurobindo-director-arrested-bonds-approver",
+      "to": "delhi-excise-case-23-discharged-2026",
+      "why": "Reddy: arrested, approver, then discharged with 22 others.",
+      "sourceUrl": "https://www.livelaw.in/news-updates/arvind-kejriwal-discharged-liquor-policy-manish-sisodia-cbi-524848"
+    },
+    {
+      "from": "aurobindo-director-arrested-bonds-approver",
+      "to": "magunta-approver-father-tdp-ticket",
+      "why": "Two excise approvers; ED attached over Rs 115 crore of both.",
+      "sourceUrl": "https://theprint.in/india/delhi-excise-policy-ed-attaches-rs-115-cr-worth-assets-of-its-2-approvers/2114535"
+    },
+    {
+      "from": "aurobindo-director-arrested-bonds-approver",
+      "to": "hetero-pharma-raid-then-bonds-and-drug-firms",
+      "why": "Another pharma firm that bought bonds after agency action.",
+      "sourceUrl": "https://scroll.in/article/1065267/after-raids-by-central-agencies-these-21-companies-purchased-electoral-bonds"
+    },
+    {
+      "from": "magunta-approver-father-tdp-ticket",
+      "to": "tdp-rajya-sabha-mps-andhra-mallyas-join-bjp",
+      "why": "TDP again: probe-hit MPs merged 2019, excise accused ticketed 2024."
+    },
+    {
+      "from": "delhi-excise-case-23-discharged-2026",
+      "to": "kejriwal-bail-20-june-cbi-arrest-26-june",
+      "why": "Kejriwal got ED bail, then CBI arrested him six days later.",
+      "sourceUrl": "https://www.livelaw.in/top-stories/supreme-court-delhi-liquor-policy-case-arvind-kejriwal-cbi-arrest-bail-granted-justice-bhuyan-269489"
+    },
+    {
+      "from": "delhi-excise-case-23-discharged-2026",
+      "to": "sisodia-17-months-jail-trial-promise",
+      "why": "Promised a 6-8 month trial; 17 months jailed; discharged.",
+      "sourceUrl": "https://api.sci.gov.in/supremecourt/2023/26668/26668_2023_3_1501_47839_Judgement_30-Oct-2023.pdf"
+    },
+    {
+      "from": "delhi-excise-case-23-discharged-2026",
+      "to": "kavitha-sc-bail-cannot-pick-and-choose",
+      "why": "Supreme Court said agencies cannot pick and choose; Kavitha later discharged.",
+      "sourceUrl": "https://www.livelaw.in/top-stories/supreme-court-grants-bail-to-k-kavitha-in-liquor-policy-case-questions-fairness-of-cbied-investigation-267758"
+    },
+    {
+      "from": "modi-70000-crore-ncp-speech-ajit-pawar-deputy-cm",
+      "to": "ajit-pawar-benami-properties-released-after-oath",
+      "why": "Deputy CM again in 2024; tribunal freed Rs 1,000 crore properties.",
+      "sourceUrl": "https://www.tribuneindia.com/news/days-after-oath-ajit-pawar-gets-relief-in-1000-cr-assets-case"
+    },
+    {
+      "from": "modi-70000-crore-ncp-speech-ajit-pawar-deputy-cm",
+      "to": "mscb-bank-case-eow-closure-ajit-pawar",
+      "why": "Modi named the bank scam; EOW closed it, court accepted 2026.",
+      "sourceUrl": "https://www.barandbench.com/news/mumbai-court-accepts-closure-report-clearing-sunetra-pawar-ajit-pawar-in-25k-crore-mscb-case"
+    },
+    {
+      "from": "modi-70000-crore-ncp-speech-ajit-pawar-deputy-cm",
+      "to": "ncp-sena-splits-ed-probes-ec-symbols",
+      "why": "Same split: nine took oath, EC gave Pawar the party.",
+      "sourceUrl": "https://www.freepressjournal.in/mumbai/ed-investigating-prominent-ncp-leaders-who-switched-sides-with-ajit-pawar"
+    },
+    {
+      "from": "ajit-pawar-irrigation-scam-fadnavis-acb",
+      "to": "modi-70000-crore-ncp-speech-ajit-pawar-deputy-cm",
+      "why": "ACB absolved Pawar in 2019; Modi still cited irrigation scams in 2023.",
+      "sourceUrl": "https://theprint.in/india/irrigation-scam-cases-closed-not-linked-to-ajit-pawar-says-maharashtra-acb-official/326111"
+    },
+    {
+      "from": "praful-patel-air-india-cbi-closure-ed-attachment-quashed",
+      "to": "modi-70000-crore-ncp-speech-ajit-pawar-deputy-cm",
+      "why": "Patel went with Pawar; CBI later closed his Air India case.",
+      "sourceUrl": "https://theprint.in/india/cbi-closes-air-india-corruption-case-against-praful-patel-ajit-pawar-led-ncp-mp/2018968/"
+    },
+    {
+      "from": "hasan-mushrif-ed-sugar-factory-case-closed-2026",
+      "to": "modi-70000-crore-ncp-speech-ajit-pawar-deputy-cm",
+      "why": "Mushrif joined with Pawar; ED closed his case in 2026.",
+      "sourceUrl": "https://theprint.in/india/minister-mushrifs-ride-from-mva-to-mahayuti-ends-in-relief-as-eds-kolhapur-sugar-factory-case-closed/3091225/"
+    },
+    {
+      "from": "kirit-somaiya-accused-then-joined-ruling-side",
+      "to": "hasan-mushrif-ed-sugar-factory-case-closed-2026",
+      "why": "Somaiya accused Mushrif in 2021; ED closed the case in 2026."
+    },
+    {
+      "from": "kirit-somaiya-accused-then-joined-ruling-side",
+      "to": "pratap-sarnaik-letter-to-uddhav-ed-topsgrup",
+      "why": "Somaiya named Sarnaik; Sarnaik became minister in December 2024.",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pratap_Sarnaik"
+    },
+    {
+      "from": "kirit-somaiya-accused-then-joined-ruling-side",
+      "to": "ravindra-waikar-shinde-switch-eow-closure",
+      "why": "Somaiya said Waikar would go to jail; EOW later filed closure.",
+      "sourceUrl": "https://scroll.in/latest/1070275/scroll_in"
+    },
+    {
+      "from": "kirit-somaiya-accused-then-joined-ruling-side",
+      "to": "gawali-jadhavs-ed-it-probes-then-shinde-camp",
+      "why": "Somaiya alleged Jadhav property deals; Jadhavs then joined Shinde.",
+      "sourceUrl": "https://theprint.in/politics/from-adarsh-society-to-cooperatives-scams-why-maharashtra-is-bjps-biggest-laundromat/1968994/"
+    },
+    {
+      "from": "ashok-chavan-adarsh-modi-barb-to-bjp-rajya-sabha",
+      "to": "naveen-jindal-coal-accused-bjp-ticket",
+      "why": "Both accused, both joined BJP in early 2024 and got seats."
+    },
+    {
+      "from": "himanta-louis-berger-bjp-booklet-to-cm",
+      "to": "digambar-kamat-louis-berger-bjp-accused-to-minister",
+      "why": "Same US bribery case; BJP named both men in July 2015.",
+      "sourceUrl": "https://www.millenniumpost.in/us-firm-paid-bribes-for-goa-guwahati-water-projects-98533"
+    },
+    {
+      "from": "himanta-louis-berger-bjp-booklet-to-cm",
+      "to": "himanta-saradha-raid-to-cm",
+      "why": "Same man: Saradha raid in 2014, Louis Berger booklet in 2015."
+    },
+    {
+      "from": "himanta-saradha-raid-to-cm",
+      "to": "mukul-roy-narada-bjp-y-plus-return",
+      "why": "Both Saradha-linked CBI targets later moved to the BJP."
+    },
+    {
+      "from": "suvendu-narada-clip-deleted-to-cm",
+      "to": "narada-sovan-arrested-bjp-mps-spared",
+      "why": "Same chargesheet day: no sanction for Adhikari, four others arrested.",
+      "sourceUrl": "https://scroll.in/latest/995265/scroll_in"
+    },
+    {
+      "from": "suvendu-narada-clip-deleted-to-cm",
+      "to": "himanta-saradha-raid-to-cm",
+      "why": "Both probed by CBI, both BJP chief ministers sworn in May 2026."
+    },
+    {
+      "from": "gvk-booked-cbi-ed-then-adani-mumbai-airport-2020",
+      "to": "adani-six-airports-2019-finance-ministry-objections",
+      "why": "Same Mumbai takeover: GVK booked in July 2020, Adani in August.",
+      "sourceUrl": "https://www.businesstoday.in/sectors/aviation/adani-group-acquire-gvk-adl-debt-gets-controlling-stake-mumbai-airport/story/414662.html"
+    },
+    {
+      "from": "adani-six-airports-2019-finance-ministry-objections",
+      "to": "modi-adani-planes-2014-and-wealth",
+      "why": "Adani planes carried Modi in 2014; Adani won all six airports."
+    },
+    {
+      "from": "lic-sbi-adani-exposure-and-washington-post-2025",
+      "to": "adani-us-indictment-solar-bribes-rs-2029-crore",
+      "why": "Post says foreign banks hesitated after the US charges; LIC filled in.",
+      "sourceUrl": "https://m.thewire.in/article/political-economy/as-major-foreign-banks-hesitated-modi-govt-oversaw-plan-to-steer-billions-from-lic-to-adani-report"
+    },
+    {
+      "from": "adani-us-indictment-solar-bribes-rs-2029-crore",
+      "to": "india-law-ministry-sec-summons-adani",
+      "why": "Law Ministry returned the US summons twice in 14 months.",
+      "sourceUrl": "https://m.thewire.in/article/diplomacy/after-indian-resistance-sec-asks-federal-court-unlock-service-adanis"
+    },
+    {
+      "from": "adani-us-indictment-solar-bribes-rs-2029-crore",
+      "to": "adani-us-case-dropped-doj-sec-2026",
+      "why": "US case ended: criminal charges dropped, indictment dismissed.",
+      "sourceUrl": "https://www.cnbc.com/2026/08/11/us-judge-ends-graft-case-against-indian-billionaire-gautam-adani.html"
+    },
+    {
+      "from": "adani-us-indictment-solar-bribes-rs-2029-crore",
+      "to": "kenya-ruto-cancels-adani-jkia-ketraco-deals",
+      "why": "Kenya cancelled Adani deals a day after the US charges.",
+      "sourceUrl": "https://www.aljazeera.com/economy/2024/11/21/kenya-cancels-more-than-2-5bn-in-deals-with-adani-after-us-indictment"
+    },
+    {
+      "from": "hindenburg-supreme-court-no-sit-jan-2024",
+      "to": "buch-hindenburg-offshore-fund-lokpal-2025",
+      "why": "Court left SEBI to probe; Hindenburg then alleged SEBI chief's Adani-linked stake."
+    },
+    {
+      "from": "buch-hindenburg-offshore-fund-lokpal-2025",
+      "to": "sebi-clears-adani-adicorp-milestone-sept-2025",
+      "why": "Lokpal dismissed Buch complaints; SEBI closed Adicorp four months later."
+    },
+    {
+      "from": "rahul-gandhi-surat-conviction-disqualification-2023",
+      "to": "mahua-moitra-cash-for-query-expulsion",
+      "why": "Both MPs questioned Adani; both lost their seats in 2023.",
+      "sourceUrl": "https://www.tribuneindia.com/news/nation/remarks-on-pm-modi-adani-expunged-privilege-notice-against-rahul-gandhi-477883"
+    },
+    {
+      "from": "anil-ambani-reliance-defence-rafale-offset",
+      "to": "anil-ambani-french-tax-waiver",
+      "why": "Same 2015 window: tax settled, firm formed, deal announced.",
+      "sourceUrl": "https://www.newslaundry.com/2019/04/13/france-waived-143-7-million-in-taxes-owed-by-anil-ambanis-firm-after-rafale-deal-announcement-le-monde"
+    },
+    {
+      "from": "anil-ambani-reliance-defence-rafale-offset",
+      "to": "rafale-pmo-parallel-talks-anti-corruption-clauses-waived",
+      "why": "Deal announced 10 April 2015 while PMO ran parallel talks."
+    },
+    {
+      "from": "rafale-pmo-parallel-talks-anti-corruption-clauses-waived",
+      "to": "rafale-supreme-court-cag-report-sealed-cover-error",
+      "why": "Court cited a CAG report Parliament had not seen."
+    },
+    {
+      "from": "rafale-supreme-court-cag-report-sealed-cover-error",
+      "to": "cbi-verma-asthana-rafale-complaint-delhi-police",
+      "why": "Verma removed weeks after the Court dismissed Rafale petitions."
+    },
+    {
+      "from": "cbi-verma-asthana-rafale-complaint-delhi-police",
+      "to": "rafale-mediapart-sushen-gupta-french-probe",
+      "why": "Complaint to CBI October 2018; Mediapart says CBI held papers since then.",
+      "sourceUrl": "https://scroll.in/latest/1010034/scroll_in"
+    },
+    {
+      "from": "sandesara-sterling-biotech-supreme-court-settlement",
+      "to": "cbi-verma-asthana-rafale-complaint-delhi-police",
+      "why": "Asthana's name in the Sterling diary; later CBI exonerated him.",
+      "sourceUrl": "https://theprint.in/governance/ed-files-5th-chargesheet-in-sandesara-fraud-but-no-mention-of-cbi-no-2-asthana-so-far/139217"
+    },
+    {
+      "from": "hetero-pharma-raid-then-bonds-and-drug-firms",
+      "to": "raid-then-bond-36-firms-4392-crore",
+      "why": "Hetero is in the Scroll and Newslaundry raid-then-bond lists.",
+      "sourceUrl": "https://scroll.in/article/1065267/after-raids-by-central-agencies-these-21-companies-purchased-electoral-bonds"
+    },
+    {
+      "from": "meil-megha-bonds-it-search-tunnel-contracts",
+      "to": "trusts-replace-bonds-bjp-rs-3157-crore-2024-25",
+      "why": "MEIL put Rs 175 crore into trusts after bonds ended.",
+      "sourceUrl": "https://adrindia.org/content/Analysis_of_Contribution_reports_of_Electoral_trusts_FY_2024-25"
+    },
+    {
+      "from": "future-gaming-ed-probe-bonds-who-got-what",
+      "to": "trusts-replace-bonds-bjp-rs-3157-crore-2024-25",
+      "why": "Future Gaming gave Prudent Trust Rs 100 crore in 2021.",
+      "sourceUrl": "https://www.thenewsminute.com/news/tnm-nl-investigation-30-firms-facing-ed-it-probe-donated-rs-335-cr-to-bjp"
+    },
+    {
+      "from": "sc-strikes-down-electoral-bonds-unanimously",
+      "to": "sc-refuses-bond-quid-pro-quo-sit-and-aftermath",
+      "why": "Scheme struck down 5-0; SIT into quid pro quo refused.",
+      "sourceUrl": "https://www.livelaw.in/top-stories/supreme-court-dismisses-pleas-for-sit-investigation-into-electoral-bonds-quid-pro-quo-says-ordinary-remedies-not-invoked-265451"
+    },
+    {
+      "from": "cbi-raids-rjd-leaders-nitish-floor-test-2022",
+      "to": "lalu-land-for-jobs-cbi-case-2022-2026",
+      "why": "Same Lalu probe: FIR May 2022, charges framed February 2026."
+    },
+    {
+      "from": "cbi-raids-rjd-leaders-nitish-floor-test-2022",
+      "to": "cbi-reopens-closed-lalu-railway-case-after-rjd-jdu-alliance",
+      "why": "Raids in August, reopened case in December, after Nitish left BJP."
+    },
+    {
+      "from": "lalu-irctc-hotels-case-2017-2026",
+      "to": "rjd-mps-delimitation-vote-lalu-cases",
+      "why": "High Court upheld IRCTC charges five days before the vote.",
+      "sourceUrl": "https://www.scconline.com/blog/post/2026/12/07/weekly-legal-developments-india-30-nov-6-dec-2026/"
+    },
+    {
+      "from": "rjd-mps-delimitation-vote-lalu-cases",
+      "to": "delimitation-bill-defeated-april-passed-december",
+      "why": "Same vote: nine non-NDA MPs recorded Aye.",
+      "sourceUrl": "https://www.onmanorama.com/news/india/2026/12/02/tmc-kirti-azad-rjd-misa-bharati-among-opposition-mps-who-backed-delimitation-bill.html"
+    },
+    {
+      "from": "op-sindoor-karachi-port-destroyed-tv-fiction",
+      "to": "op-sindoor-gaza-footage-islamabad-claims",
+      "why": "Same week, same channels: Gaza footage and fake Karachi strikes.",
+      "sourceUrl": "https://www.altnews.in/op-sindoor-as-indian-media-made-false-outrageous-claims-pib-looked-the-other-way/"
+    },
+    {
+      "from": "op-sindoor-karachi-port-destroyed-tv-fiction",
+      "to": "wire-4pm-youtube-blocking-2025-2026",
+      "why": "Same days: channels aired fiction, The Wire was blocked."
+    },
+    {
+      "from": "wire-4pm-youtube-blocking-2025-2026",
+      "to": "x-twitter-blocking-orders-farm-protest-to-8000-accounts-2025",
+      "why": "X ordered to block 8,000 accounts the day before."
+    },
+    {
+      "from": "tablighi-corona-jihad-tv-bombay-hc-nbsa",
+      "to": "bhaskar-newslaundry-newsclick-tax-raids-2021",
+      "why": "TV scapegoated Tablighi in 2020; Bhaskar raided in 2021."
+    },
+    {
+      "from": "gujarat-death-certificates-vs-covid-count-divya-bhaskar",
+      "to": "bhaskar-newslaundry-newsclick-tax-raids-2021",
+      "why": "Divya Bhaskar death count in May; Dainik Bhaskar raided in July."
+    },
+    {
+      "from": "gujarat-death-certificates-vs-covid-count-divya-bhaskar",
+      "to": "covid-toll-official-vs-who-vs-civil-registry",
+      "why": "Registry data later put Gujarat deaths far above official toll.",
+      "sourceUrl": "https://www.onmanorama.com/news/india/2025/05/11/crs-report-rekindles-deabte-covid-19-death-undercounting-india.html"
+    },
+    {
+      "from": "no-deaths-due-to-lack-of-oxygen-rajya-sabha-reply",
+      "to": "covid-toll-official-vs-who-vs-civil-registry",
+      "why": "Parliament heard no oxygen deaths; registry shows 21 lakh extra deaths."
+    },
+    {
+      "from": "bbc-documentary-blocked-then-tax-survey-2023",
+      "to": "gujarat-samachar-owner-ed-arrest-2025",
+      "why": "BBC tax survey 2023; Gujarat Samachar tax search then ED arrest 2025."
+    },
+    {
+      "from": "government-advertising-money-and-the-2019-ad-freeze",
+      "to": "govt-ad-spend-rs-6491-crore-since-2014",
+      "why": "Same ad money: Rs 5,987 crore, three papers say ads frozen."
+    },
+    {
+      "from": "govt-ad-spend-rs-6491-crore-since-2014",
+      "to": "beti-bachao-beti-padhao-79-percent-funds-media",
+      "why": "Beti Bachao spent 79 percent on media advocacy."
+    },
+    {
+      "from": "nirav-modi-pnb-fraud-pmo-complaint-davos-photo",
+      "to": "mehul-choksi-antigua-clearance-red-notice-belgium",
+      "why": "One 2016 PMO complaint; both left India in January 2018.",
+      "sourceUrl": "https://www.thequint.com/news/india/nirav-modi-case-agency-sleuths-were-apprised-of-the-scam-in-2016-pnb"
+    },
+    {
+      "from": "unnao-sengar-expelled-after-crash-sentence-suspension",
+      "to": "kathua-bjp-ministers-hindu-ekta-manch-rally",
+      "why": "Both 13 April 2018: Sengar arrested, Kathua ministers resigned."
+    },
+    {
+      "from": "bilkis-bano-convicts-remission-gujarat-usurped-power",
+      "to": "kathua-bjp-ministers-hindu-ekta-manch-rally",
+      "why": "BJP figures defended accused in both: rally 2018, panel remark 2022."
+    },
+    {
+      "from": "mahakal-lok-saptarishi-idols-fall-frp",
+      "to": "ayodhya-ram-temple-roof-leak-ram-path-cave-in",
+      "why": "Modi-opened projects: Ujjain idols fell, Ayodhya roof leaked."
+    },
+    {
+      "from": "arun-goel-appointed-in-one-day-then-resigned",
+      "to": "cec-appointment-act-2023-chief-justice-removed-from-panel",
+      "why": "Goel's one-day appointment, then law removing the Chief Justice."
+    },
+    {
+      "from": "banswara-speech-ec-notice-to-nadda-2024",
+      "to": "surat-indore-2024-candidates-vanish-before-polling",
+      "why": "Same day, 21 April 2024: Banswara speech, Surat nominee rejected."
+    },
+    {
+      "from": "mahadevapura-voter-roll-allegation-and-ec-reply-2025",
+      "to": "bihar-sir-2025-65-lakh-names-supreme-court",
+      "why": "Same Chief Election Commissioner, Gyanesh Kumar, in both rows."
+    },
+    {
+      "from": "pegasus-indian-targets-govt-never-said-if-bought",
+      "to": "pegasus-supreme-court-committee-no-cooperation",
+      "why": "Court committee found malware on 5 of 29 phones.",
+      "sourceUrl": "https://scroll.in/latest/1031257/pegasus-not-found-on-29-mobile-phones-examined-during-inquiry-says-sc-appointed-panel"
+    },
+    {
+      "from": "apple-threat-notifications-2023-opposition-journalists",
+      "to": "pegasus-indian-targets-govt-never-said-if-bought",
+      "why": "Apple alerts 2023, Pegasus list 2021; ministry dismissed both."
+    },
+    {
+      "from": "bhima-koregaon-arsenal-planted-evidence-laptops",
+      "to": "stan-swamy-death-in-custody-sipper",
+      "why": "Arsenal reported planted files on Swamy's computer; he died in 2021."
+    },
+    {
+      "from": "plfs-2017-18-jobs-report-withheld-until-after-2019-election",
+      "to": "nso-consumer-expenditure-survey-2017-18-scrapped",
+      "why": "Jobs report withheld, spending survey scrapped, same 2019 pattern."
+    },
+    {
+      "from": "ed-politicians-95-percent-opposition",
+      "to": "ed-searches-46-to-2600-a-year",
+      "why": "Same ED data: 115 of 121 opposition; searches 46 to 2,600."
+    },
+    {
+      "from": "dwarka-expressway-rs-250-crore-per-km-cag",
+      "to": "bharatmala-phase1-cost-overruns-escrow-cag",
+      "why": "Same CAG Report 19 of 2023, tabled 10 August 2023.",
+      "sourceUrl": "https://cag.gov.in/en/audit-report/details/119177"
+    },
+    {
+      "from": "bharatmala-phase1-cost-overruns-escrow-cag",
+      "to": "cag-reports-fewer-tabled-auditors-transferred",
+      "why": "Bharatmala auditor transferred September 2023; CAG denies any link.",
+      "sourceUrl": "https://scroll.in/latest/1057421/scroll_in"
+    },
+    {
+      "from": "ayushman-bharat-pmjay-cag-dummy-numbers-dead-patients",
+      "to": "cag-reports-fewer-tabled-auditors-transferred",
+      "why": "Ayushman auditor transferred September 2023; CAG denies any link.",
+      "sourceUrl": "https://scroll.in/latest/1057421/scroll_in"
+    },
+    {
+      "from": "silkyara-tunnel-collapse-navayuga-41-trapped",
+      "to": "navayuga-2018-it-raid-55-crore-bonds-silkyara",
+      "why": "Same builder: tunnel collapsed 2023; Rs 55 crore of bonds after raid.",
+      "sourceUrl": "https://scroll.in/article/1065221/telangana-andhra-firm-bought-bonds-worth-rs-55-crore-six-months-after-tax-raids"
+    },
+    {
+      "from": "assam-ppe-himanta-wife-firm",
+      "to": "himanta-louis-berger-bjp-booklet-to-cm",
+      "why": "Same Sarma: PPE orders to his wife firm; Berger case closure sought."
+    },
+    {
+      "from": "hasdeo-arand-adani-coal-forged-consent",
+      "to": "great-nicobar-project-tribal-consent-forest-rights",
+      "why": "Tribal consent forged or withdrawn; clearances kept coming in both."
+    },
+    {
+      "from": "aravalli-100-metre-definition-supreme-court",
+      "to": "ex-post-facto-environmental-clearance-vanashakti",
+      "why": "Supreme Court reversed itself on environment rules in both cases."
+    },
+    {
+      "from": "adani-deals-follow-modi-visits-pattern",
+      "to": "sbi-adani-carmichael-1-billion-mou-modi-g20-visit",
+      "why": "Modi in Brisbane, SBI loan MoU for Adani the same week.",
+      "sourceUrl": "https://www.yahoo.com/news/india-may-1-billion-loan-025233850.html"
+    },
+    {
+      "from": "pulwama-malik-aircraft-stay-quiet",
+      "to": "malik-rs300-crore-claim-kiru-chargesheet",
+      "why": "Malik spoke on Pulwama and a bribe offer; CBI then charged him."
+    },
+    {
+      "from": "rbi-june-2023-compromise-settlement-wilful-defaulters",
+      "to": "sandesara-sterling-biotech-supreme-court-settlement",
+      "why": "RBI settlement circular June 2023; Sandesara cases closed on payment.",
+      "sourceUrl": "https://www.livelaw.in/amp/top-stories/sandesarasterling-group-loan-fraud-supreme-court-quashes-criminal-cases-after-accused-agree-to-pay-rs-5100-crore-to-banks-311087"
+    },
+    {
+      "from": "brij-bhushan-wrestlers-fir-after-supreme-court",
+      "to": "prajwal-revanna-nda-candidate-diplomatic-passport",
+      "why": "BJP fielded Brij Bhushan's son; NDA fielded Revanna despite complaints."
+    }
+  ],
+  "threads": [
+    {
+      "id": "aurobindo-arrest-bonds-approver-discharge",
+      "title": "Arrested 10 November. Bonds 15 November. Approver by June. Excise case discharged.",
+      "summary": "The ED arrested Aurobindo director Sarath Chandra Reddy on 10 November 2022. On 15 November his firm bought Rs 5 crore of bonds, which the BJP encashed. In June 2023 a Delhi court let him turn approver. In February 2026 a court discharged all accused in the Delhi excise case and found no overarching conspiracy. No court has linked the bonds to the case.",
+      "steps": [
+        {
+          "date": "2022-11-10",
+          "kind": "arrest",
+          "text": "ED arrests Aurobindo Pharma director Sarath Chandra Reddy in the Delhi excise case.",
+          "caseId": "aurobindo-director-arrested-bonds-approver",
+          "sourceUrl": "https://theprint.in/economy/curious-case-of-aurobindo-pharmas-electoral-bond-purchases-promoters-arrest-in-delhi-liquor-scam/2001944",
+          "entityId": "p-sarath-chandra-reddy"
+        },
+        {
+          "date": "2022-11-15",
+          "kind": "donation",
+          "text": "Aurobindo buys five Rs 1 crore electoral bonds. The BJP encashes them on 21 November.",
+          "caseId": "aurobindo-director-arrested-bonds-approver",
+          "sourceUrl": "https://theprint.in/economy/curious-case-of-aurobindo-pharmas-electoral-bond-purchases-promoters-arrest-in-delhi-liquor-scam/2001944",
+          "entityId": "c-aurobindo-pharma"
+        },
+        {
+          "date": "2023-06-01",
+          "kind": "relief",
+          "text": "A Delhi court lets Reddy turn approver.",
+          "caseId": "aurobindo-director-arrested-bonds-approver",
+          "sourceUrl": "https://scroll.in/article/1065604/the-curious-link-between-a-hyderabad-firms-electoral-bonds-to-bjp-and-the-delhi-liquor-policy-case"
+        },
+        {
+          "date": "2023-11-06",
+          "kind": "contract",
+          "text": "Pharma Department approves Aurobindo under a Penicillin G incentive scheme.",
+          "caseId": "aurobindo-director-arrested-bonds-approver",
+          "sourceUrl": "https://www.reporters-collective.in/trc/within-48-hours-of-subsidy-from-govt-aurobindo-pharma-gifted-electoral-bonds-to-bjp"
+        },
+        {
+          "date": "2023-11-08",
+          "kind": "donation",
+          "text": "Two days later Aurobindo buys 25 bonds of Rs 1 crore for the BJP.",
+          "caseId": "aurobindo-director-arrested-bonds-approver",
+          "sourceUrl": "https://www.reporters-collective.in/trc/within-48-hours-of-subsidy-from-govt-aurobindo-pharma-gifted-electoral-bonds-to-bjp"
+        },
+        {
+          "date": "2024-06-03",
+          "kind": "event",
+          "text": "ED discloses it has attached over Rs 115 crore of assets of the two approvers, Reddy and Raghav Magunta.",
+          "caseId": "aurobindo-director-arrested-bonds-approver",
+          "sourceUrl": "https://theprint.in/india/delhi-excise-policy-ed-attaches-rs-115-cr-worth-assets-of-its-2-approvers/2114535"
+        },
+        {
+          "date": "2026-02-27",
+          "kind": "verdict",
+          "text": "Rouse Avenue court discharges all accused and finds no overarching conspiracy.",
+          "caseId": "delhi-excise-case-23-discharged-2026",
+          "sourceUrl": "https://www.livelaw.in/news-updates/arvind-kejriwal-discharged-liquor-policy-manish-sisodia-cbi-524848"
+        }
+      ]
+    },
+    {
+      "id": "excise-jail-approver-ticket-discharge",
+      "title": "Sisodia jailed 17 months. Approver's father got a TDP ticket. All discharged.",
+      "summary": "Prosecutors told the Supreme Court in October 2023 that the excise trial would end in six to eight months. Sisodia spent about 17 months in custody before the Supreme Court granted him bail in August 2024. Approver Raghav Magunta's father got a TDP ticket in March 2024 and won Ongole in June 2024. In February 2026 a court discharged all accused.",
+      "steps": [
+        {
+          "date": "2023-02-26",
+          "kind": "arrest",
+          "text": "CBI arrests Manish Sisodia in the excise policy case.",
+          "caseId": "sisodia-17-months-jail-trial-promise",
+          "sourceUrl": "https://www.scobserver.in/journal/manish-sisodia-deprived-of-his-right-to-speedy-trial-the-supreme-court-holds-grants-bail/amp/",
+          "entityId": "p-manish-sisodia"
+        },
+        {
+          "date": "2023-10-03",
+          "kind": "relief",
+          "text": "Raghav Magunta is granted pardon and becomes an approver in the ED case.",
+          "caseId": "magunta-approver-father-tdp-ticket",
+          "sourceUrl": "https://scroll.in/latest/1065986/scroll_in"
+        },
+        {
+          "date": "2023-10-30",
+          "kind": "statement",
+          "text": "Prosecution tells the Supreme Court the trial will end in six to eight months.",
+          "caseId": "delhi-excise-case-23-discharged-2026",
+          "sourceUrl": "https://api.sci.gov.in/supremecourt/2023/26668/26668_2023_3_1501_47839_Judgement_30-Oct-2023.pdf"
+        },
+        {
+          "date": "2024-02-28",
+          "kind": "switch",
+          "text": "Raghav Magunta and his father Magunta Sreenivasulu Reddy move from YSRCP to the TDP.",
+          "caseId": "magunta-approver-father-tdp-ticket",
+          "sourceUrl": "https://scroll.in/latest/1065986/scroll_in"
+        },
+        {
+          "date": "2024-03-29",
+          "kind": "switch",
+          "text": "The TDP, allied with the BJP, gives the father its Ongole ticket.",
+          "caseId": "magunta-approver-father-tdp-ticket",
+          "sourceUrl": "https://scroll.in/latest/1065986/scroll_in",
+          "entityId": "party-tdp"
+        },
+        {
+          "date": "2024-06-04",
+          "kind": "event",
+          "text": "Sreenivasulu Reddy wins Ongole for the TDP.",
+          "caseId": "magunta-approver-father-tdp-ticket",
+          "sourceUrl": "https://thenewsminute.com/amp/story/andhra-pradesh/andhra-ls-results-magunta-sreenivasulu-named-in-delhi-excise-policy-case-wins-from-ongole"
+        },
+        {
+          "date": "2024-08-09",
+          "kind": "relief",
+          "text": "Supreme Court grants Sisodia bail after about 17 months in custody, citing speedy trial.",
+          "caseId": "sisodia-17-months-jail-trial-promise",
+          "sourceUrl": "https://www.scobserver.in/journal/manish-sisodia-deprived-of-his-right-to-speedy-trial-the-supreme-court-holds-grants-bail/amp/"
+        },
+        {
+          "date": "2026-02-27",
+          "kind": "verdict",
+          "text": "Court discharges all 23 accused. On Sisodia it finds no evidence and no recovery.",
+          "caseId": "delhi-excise-case-23-discharged-2026",
+          "sourceUrl": "https://www.livelaw.in/news-updates/arvind-kejriwal-discharged-liquor-policy-manish-sisodia-cbi-524848"
+        }
+      ]
+    },
+    {
+      "id": "pawar-bhopal-speech-to-relief",
+      "title": "Modi's NCP graft speech 27 June. Pawar sworn in 2 July.",
+      "summary": "On 27 June 2023 Modi accused the NCP of about Rs 70,000 crore of scams, at a BJP workers’ meeting in Bhopal. On 2 July Ajit Pawar and eight NCP colleagues were sworn in as ministers. In February 2024 the Election Commission gave Pawar's faction the NCP name and symbol. In November 2019 the ACB closed nine irrigation inquiries, which it said were not linked to Pawar. In March 2024 the CBI closed the Air India case against Praful Patel. In December 2024 a tribunal dismissed benami charges, and properties worth over Rs 1,000 crore were released.",
+      "steps": [
+        {
+          "date": "2014",
+          "kind": "statement",
+          "text": "Fadnavis says Ajit Pawar would do 'chakki peesing' in jail over the irrigation scam. The year 2014 is from the page title.",
+          "caseId": "ajit-pawar-irrigation-scam-fadnavis-acb",
+          "sourceUrl": "https://www.freepressjournal.in/amp/india/watch-fadnavis-2014-chakki-peesing-peesing-remark-on-ajit-pawar-goes-viral-again",
+          "entityId": "p-devendra-fadnavis"
+        },
+        {
+          "date": "2019-11-25",
+          "kind": "relief",
+          "text": "Two days after Pawar is sworn in beside Fadnavis, the ACB closes nine irrigation inquiries, none linked to him.",
+          "caseId": "ajit-pawar-irrigation-scam-fadnavis-acb",
+          "sourceUrl": "https://theprint.in/india/irrigation-scam-cases-closed-not-linked-to-ajit-pawar-says-maharashtra-acb-official/326111"
+        },
+        {
+          "date": "2023-06-27",
+          "kind": "statement",
+          "text": "Modi in Bhopal accuses the NCP of about Rs 70,000 crore of scams.",
+          "caseId": "modi-70000-crore-ncp-speech-ajit-pawar-deputy-cm",
+          "sourceUrl": "https://www.punekarnews.in/?p=145867",
+          "entityId": "p-narendra-modi"
+        },
+        {
+          "date": "2023-07-02",
+          "kind": "switch",
+          "text": "Ajit Pawar is sworn in as Deputy CM with eight NCP colleagues.",
+          "caseId": "modi-70000-crore-ncp-speech-ajit-pawar-deputy-cm",
+          "sourceUrl": "https://en.wikipedia.org/wiki/2023_Nationalist_Congress_Party_split",
+          "entityId": "p-ajit-pawar"
+        },
+        {
+          "date": "2024-02",
+          "kind": "verdict",
+          "text": "Election Commission gives Pawar's faction the NCP name and symbol.",
+          "caseId": "ncp-sena-splits-ed-probes-ec-symbols",
+          "sourceUrl": "https://thewire.in/politics/eci-ajit-pawar-ncp-name-symbol",
+          "entityId": "i-eci"
+        },
+        {
+          "date": "2024-03-19",
+          "kind": "relief",
+          "text": "CBI files a closure report in Praful Patel's Air India leasing case.",
+          "caseId": "praful-patel-air-india-cbi-closure-ed-attachment-quashed",
+          "sourceUrl": "https://theprint.in/india/cbi-closes-air-india-corruption-case-against-praful-patel-ajit-pawar-led-ncp-mp/2018968/",
+          "entityId": "p-praful-patel"
+        },
+        {
+          "date": "2024-12-06",
+          "kind": "relief",
+          "text": "Tribunal dismisses benami charges. Tax department releases Pawar properties worth over Rs 1,000 crore.",
+          "caseId": "ajit-pawar-benami-properties-released-after-oath",
+          "sourceUrl": "https://scroll.in/latest/1076542"
+        },
+        {
+          "date": "2026-02-27",
+          "kind": "verdict",
+          "text": "Special court accepts closure of the Rs 25,000 crore bank case.",
+          "caseId": "mscb-bank-case-eow-closure-ajit-pawar",
+          "sourceUrl": "https://www.barandbench.com/news/mumbai-court-accepts-closure-report-clearing-sunetra-pawar-ajit-pawar-in-25k-crore-mscb-case"
+        }
+      ]
+    },
+    {
+      "id": "somaiya-named-them-then-they-switched",
+      "title": "Somaiya accused them in 2021-22. Several later switched sides.",
+      "summary": "In 2021 and 2022 BJP's Kirit Somaiya made allegations against Hasan Mushrif and the Jadhavs. On 2 July 2023 Mushrif joined the BJP-backed government. In March 2024 Ravindra Waikar joined Shinde's Shiv Sena, and in July 2024 the EOW filed a closure report in a cheating case against him. On 5 November 2026 a PMLA court accepted the ED's closure report in Mushrif's case, citing the quashing of the linked predicate offences.",
+      "steps": [
+        {
+          "date": "2021-09-20",
+          "kind": "statement",
+          "text": "Police stop Somaiya from filing a complaint against Hasan Mushrif.",
+          "caseId": "kirit-somaiya-accused-then-joined-ruling-side",
+          "sourceUrl": "https://theprint.in/politics/bjp-beats-uddhav-govt-with-law-order-stick-again-for-stopping-kirit-somaiyas-kolhapur-visit/736761/"
+        },
+        {
+          "date": "2022-03-20",
+          "kind": "statement",
+          "text": "Somaiya alleges the Jadhavs bought 36 buildings worth Rs 1,000 crore.",
+          "caseId": "kirit-somaiya-accused-then-joined-ruling-side",
+          "sourceUrl": "https://www.freepressjournal.in/amp/mumbai/mumbai-i-t-department-raids-shiv-sena-leader-yashwant-jadhav-find-unlisted-properties-worth-rs-130-crore"
+        },
+        {
+          "date": "2023-07-02",
+          "kind": "switch",
+          "text": "Pawar, Mushrif and Bhujbal join the BJP-backed government.",
+          "caseId": "kirit-somaiya-accused-then-joined-ruling-side",
+          "sourceUrl": "https://www.freepressjournal.in/mumbai/ed-investigating-prominent-ncp-leaders-who-switched-sides-with-ajit-pawar"
+        },
+        {
+          "date": "2024-03-10",
+          "kind": "switch",
+          "text": "Waikar joins Shinde's Shiv Sena.",
+          "caseId": "ravindra-waikar-shinde-switch-eow-closure",
+          "sourceUrl": "https://theprint.in/politics/uddhav-aide-ravindra-waikar-was-in-bmc-crosshairs-till-last-month-then-he-joined-shindes-sena/1997484"
+        },
+        {
+          "date": "2024-07-04",
+          "kind": "relief",
+          "text": "EOW files a closure report in the cheating case against Waikar.",
+          "caseId": "ravindra-waikar-shinde-switch-eow-closure",
+          "sourceUrl": "https://scroll.in/latest/1070275/scroll_in"
+        },
+        {
+          "date": "2026-11-05",
+          "kind": "verdict",
+          "text": "PMLA court accepts ED's closure report in the Mushrif case, citing the quashing of the linked predicate offences.",
+          "caseId": "hasan-mushrif-ed-sugar-factory-case-closed-2026",
+          "sourceUrl": "https://theprint.in/india/pmla-case-against-minister-hasan-mushrif-sons-closed-court-accepts-eds-closure-report/3091608/"
+        }
+      ]
+    },
+    {
+      "id": "bjp-accused-then-took-them",
+      "title": "Louis Berger case: 2015 allegations, 2015-22 joinings, 2026 closure report.",
+      "summary": "In July 2015 Louis Berger agreed to a $17.1 million US criminal fine over bribes for Goa and Guwahati projects. BJP leaders then named Digambar Kamat and Himanta Biswa Sarma. Sarma joined the BJP in August 2015. Four TDP Rajya Sabha MPs merged their group with the BJP in June 2019. Kamat and seven Congress MLAs joined in September 2022. A Goa court discharged Kamat in a separate mining case. In May 2026 the CBI final report recommended dropping proceedings against all parties.",
+      "steps": [
+        {
+          "date": "2015-07-20",
+          "kind": "report",
+          "text": "Millennium Post reports that Louis Berger agreed to a $17.1 million criminal fine over bribes for Goa and Guwahati projects.",
+          "caseId": "himanta-louis-berger-bjp-booklet-to-cm",
+          "sourceUrl": "https://www.millenniumpost.in/us-firm-paid-bribes-for-goa-guwahati-water-projects-98533",
+          "entityId": "c-louis-berger"
+        },
+        {
+          "date": "2015-07-20",
+          "kind": "statement",
+          "text": "BJP's MJ Akbar says the finger points directly at Digambar Kamat.",
+          "caseId": "digambar-kamat-louis-berger-bjp-accused-to-minister",
+          "sourceUrl": "https://www.millenniumpost.in/bribery-case-bjp-demands-cbi-probe-kamat-denies-wrongdoing-98770",
+          "entityId": "p-digambar-kamat"
+        },
+        {
+          "date": "2015-07-22",
+          "kind": "statement",
+          "text": "A BJP booklet calls Himanta Biswa Sarma the prime suspect in the Guwahati water scam.",
+          "caseId": "himanta-louis-berger-bjp-booklet-to-cm",
+          "sourceUrl": "https://assamtribune.com/himanta-key-suspect-in-water-supply-scam-bjp",
+          "entityId": "p-himanta-biswa-sarma"
+        },
+        {
+          "date": "2015-08",
+          "kind": "switch",
+          "text": "Sarma joins the BJP.",
+          "caseId": "himanta-louis-berger-bjp-booklet-to-cm",
+          "sourceUrl": "https://www.business-standard.com/article/pti-stories/himanta-biswa-sarma-joins-bjp-115082801436_1.html"
+        },
+        {
+          "date": "2018",
+          "kind": "statement",
+          "text": "A BJP leader calls two TDP MPs \"Andhra Mallyas\". A June 2019 article says this was \"last year\".",
+          "caseId": "tdp-rajya-sabha-mps-andhra-mallyas-join-bjp",
+          "sourceUrl": "https://theprint.in/politics/2-tdp-mps-who-switched-to-bjp-are-facing-probe-by-cbi-ed-it-one-was-raided-20-days-ago/252789/"
+        },
+        {
+          "date": "2019-06-20",
+          "kind": "switch",
+          "text": "Four TDP Rajya Sabha MPs, including both, merge their group with the BJP.",
+          "caseId": "tdp-rajya-sabha-mps-andhra-mallyas-join-bjp",
+          "sourceUrl": "https://www.tribuneindia.com/news/archive/nation/big-blow-to-naidu-as-4-tdp-rajya-sabha-mps-join-bjp-790590"
+        },
+        {
+          "date": "2022-09",
+          "kind": "switch",
+          "text": "Kamat and seven Congress MLAs join the BJP.",
+          "caseId": "digambar-kamat-louis-berger-bjp-accused-to-minister",
+          "sourceUrl": "https://scroll.in/latest/1079206/goa-court-discharges-former-cm-digambar-kamat-16-others-in-illegal-mining-case"
+        },
+        {
+          "date": "2026-05-12",
+          "kind": "relief",
+          "text": "CBI final report of 12 May 2026 recommends dropping proceedings against all parties.",
+          "caseId": "himanta-louis-berger-bjp-booklet-to-cm",
+          "sourceUrl": "https://nenow.in/north-east-news/assam/louis-berger-scam-objection-filed-in-guwahati-court-against-cbi-closure-report.html"
+        }
+      ]
+    },
+    {
+      "id": "narada-sting-suvendu-sanction",
+      "title": "Narada: Adhikari joined BJP Dec 2020. Clip found removed 21 Dec.",
+      "summary": "A clip allegedly showing Suvendu Adhikari taking Rs 5 lakh later appeared on the BJP's YouTube channel. Adhikari joined the BJP in December 2020, and the clip was found removed on 21 December 2020. On 17 May 2021 the CBI chargesheet said it lacked sanction to investigate Adhikari, Mukul Roy and two TMC MPs. Adhikari was sworn in as West Bengal's first BJP chief minister on 9 May 2026. Adhikari disputes the allegations.",
+      "steps": [
+        {
+          "date": "2016",
+          "kind": "report",
+          "text": "Narada News uploads the sting video in 2016; the CBI describes a 2014 Narada tape. A clip of Adhikari allegedly taking Rs 5 lakh later appears on BJP YouTube.",
+          "caseId": "suvendu-narada-clip-deleted-to-cm",
+          "sourceUrl": "https://thelogicalindian.com/trending/mukul-roy-suvendu-adhikari-bjp-removes-narada-sting-operation-video-showing-members-m-taking-bribes-25594",
+          "entityId": "p-suvendu-adhikari"
+        },
+        {
+          "date": "2019-04-06",
+          "kind": "probe",
+          "text": "CBI asks the Lok Sabha Speaker for sanction to prosecute Adhikari and three TMC MPs.",
+          "caseId": "suvendu-narada-clip-deleted-to-cm",
+          "sourceUrl": "https://www.tribuneindia.com/news/nation/narada-case-cbi-found-nothing-against-bjps-mukul-roy-tmcs-aparupa-poddar-254757"
+        },
+        {
+          "date": "2020-12",
+          "kind": "switch",
+          "text": "Adhikari joins the BJP in Amit Shah's presence.",
+          "caseId": "suvendu-narada-clip-deleted-to-cm",
+          "sourceUrl": "https://thelogicalindian.com/trending/mukul-roy-suvendu-adhikari-bjp-removes-narada-sting-operation-video-showing-members-m-taking-bribes-25594"
+        },
+        {
+          "date": "2020-12-21",
+          "kind": "cover-up",
+          "text": "The Narada clip is found removed from the BJP's YouTube channel.",
+          "caseId": "suvendu-narada-clip-deleted-to-cm",
+          "sourceUrl": "https://thelogicalindian.com/trending/mukul-roy-suvendu-adhikari-bjp-removes-narada-sting-operation-video-showing-members-m-taking-bribes-25594"
+        },
+        {
+          "date": "2021-05-17",
+          "kind": "arrest",
+          "text": "CBI arrests Firhad Hakim, Subrata Mukherjee, Madan Mitra and Sovan Chatterjee. Bail comes that evening.",
+          "caseId": "narada-sovan-arrested-bjp-mps-spared",
+          "sourceUrl": "https://scroll.in/latest/995077/scroll_in",
+          "entityId": "p-sovan-chatterjee"
+        },
+        {
+          "date": "2021-05-17",
+          "kind": "chargesheet",
+          "text": "CBI chargesheet, dated 17 May 2021, says it lacks sanction to investigate Adhikari, Mukul Roy and two TMC MPs.",
+          "caseId": "suvendu-narada-clip-deleted-to-cm",
+          "sourceUrl": "https://scroll.in/latest/995265/scroll_in"
+        },
+        {
+          "date": "2026-05-09",
+          "kind": "event",
+          "text": "Adhikari is sworn in as West Bengal's first BJP chief minister.",
+          "caseId": "suvendu-narada-clip-deleted-to-cm",
+          "sourceUrl": "https://www.outlookindia.com/national/suvendu-adhikari-sworn-in-as-west-bengals-first-bjp-chief-minister"
+        },
+        {
+          "date": "2026-11-14",
+          "kind": "statement",
+          "text": "Abhishek Banerjee alleges agencies never summoned Chief Minister Adhikari in the Narada case.",
+          "caseId": "suvendu-narada-clip-deleted-to-cm",
+          "sourceUrl": "https://theprint.in/india/suvendu-never-called-for-questioning-in-narada-i-am-being-harassed-in-false-cases-abhishek/3098898/"
+        }
+      ]
+    },
+    {
+      "id": "adani-airports-gvk-six",
+      "title": "Two-airport cap proposed Dec 2018. Adani won six airports in 2019.",
+      "summary": "In December 2018 the finance ministry's DEA proposed capping each bidder at two airports. In 2019 Adani won all six airports. In July 2020 the CBI booked GVK officials, and in August Adani agreed to buy GVK Airport Developers' debt and take control of Mumbai airport. In February 2021 Adani bought 23.5 percent of Mumbai airport. In March 2021 aviation minister Hardeep Puri told the Lok Sabha there were no objections.",
+      "steps": [
+        {
+          "date": "2018-12-10",
+          "kind": "report",
+          "text": "Finance ministry's DEA proposes a two-airport cap per bidder. NITI Aayog flags capacity risk.",
+          "caseId": "adani-six-airports-2019-finance-ministry-objections",
+          "sourceUrl": "https://scroll.in/latest/984105/adani-group-won-six-airport-bids-despite-finance-ministry-niti-aayogs-objections-indian-express",
+          "entityId": "c-adani-group"
+        },
+        {
+          "date": "2019",
+          "kind": "contract",
+          "text": "Adani wins all six airports on 50-year leases.",
+          "caseId": "adani-six-airports-2019-finance-ministry-objections",
+          "sourceUrl": "https://scroll.in/latest/984105/adani-group-won-six-airport-bids-despite-finance-ministry-niti-aayogs-objections-indian-express"
+        },
+        {
+          "date": "2020-07-02",
+          "kind": "probe",
+          "text": "CBI books GVK officials in a corruption case. GVK denies wrongdoing.",
+          "caseId": "gvk-booked-cbi-ed-then-adani-mumbai-airport-2020",
+          "sourceUrl": "https://www.businesstoday.in/amp/latest/corporate/story/cbi-books-gvk-reddy-for-fraud-criminal-conspiracy-company-calls-charges-motivated-262868-2020-07-02"
+        },
+        {
+          "date": "2020-07-07",
+          "kind": "probe",
+          "text": "ED registers a money-laundering case on the CBI FIR.",
+          "caseId": "gvk-booked-cbi-ed-then-adani-mumbai-airport-2020",
+          "sourceUrl": "https://www.tribuneindia.com/news/nation/ed-files-money-laundering-case-against-gvk-group-mial-in-mumbai-airport-scam-case-109811"
+        },
+        {
+          "date": "2020-08-31",
+          "kind": "contract",
+          "text": "Adani agrees to buy GVK Airport Developers' debt and take control of Mumbai airport.",
+          "caseId": "gvk-booked-cbi-ed-then-adani-mumbai-airport-2020",
+          "sourceUrl": "https://www.businesstoday.in/sectors/aviation/adani-group-acquire-gvk-adl-debt-gets-controlling-stake-mumbai-airport/story/414662.html"
+        },
+        {
+          "date": "2021-02-07",
+          "kind": "contract",
+          "text": "Adani buys 23.5 percent of Mumbai airport.",
+          "caseId": "gvk-booked-cbi-ed-then-adani-mumbai-airport-2020",
+          "sourceUrl": "https://www.businesstoday.in/current/corporate/adani-group-completes-acquisition-of-235-stake-in-mumbai-airport-to-hike-ownership-to-74/story/430554.html"
+        },
+        {
+          "date": "2021-03-19",
+          "kind": "denial",
+          "text": "Hardeep Puri tells the Lok Sabha there were no objections.",
+          "caseId": "adani-six-airports-2019-finance-ministry-objections",
+          "sourceUrl": "https://www.businesstoday.in/sectors/aviation/no-objections-from-niti-aayog-finmin-on-adani-airport-acquisitions-hardeep-puri/story/434381.html"
+        },
+        {
+          "date": "2026-08-24",
+          "kind": "statement",
+          "text": "Aviation ministry proposes capping airport bundles per bidder, citing an oligopolistic sector.",
+          "caseId": "adani-six-airports-2019-finance-ministry-objections",
+          "sourceUrl": "https://www.businesstoday.in/amp/india/story/oligopolistic-nature-govt-wants-to-cap-number-of-airports-an-operator-can-run-550833-2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "adani-probes-in-order",
+      "title": "Several Adani probes ended in 2025-26. SEBI's Adani-linked probe is open.",
+      "summary": "In January 2024 the Supreme Court refused an SIT or CBI probe and left SEBI to finish its work. In August 2024 Hindenburg alleged that SEBI's chair held stakes in Adani-linked offshore funds; Buch denies it. In May 2025 the Lokpal disposed of complaints against Buch. In September 2025 SEBI disposed of the Adicorp proceedings. In May 2026 the US Department of Justice said it would drop the criminal charges. SEBI's probe of Adani-linked funds is still open.",
+      "steps": [
+        {
+          "date": "2024-01-03",
+          "kind": "verdict",
+          "text": "After Hindenburg's report, the Supreme Court refuses an SIT or CBI probe and orders SEBI to finish its work.",
+          "caseId": "hindenburg-supreme-court-no-sit-jan-2024",
+          "sourceUrl": "https://api.sci.gov.in/supremecourt/2023/5354/5354_2023_1_1501_49132_Judgement_03-Jan-2024.pdf",
+          "entityId": "i-sebi"
+        },
+        {
+          "date": "2024-08-10",
+          "kind": "report",
+          "text": "Hindenburg alleges SEBI's chair held stakes in Adani-linked offshore funds. Buch denies it.",
+          "caseId": "buch-hindenburg-offshore-fund-lokpal-2025",
+          "sourceUrl": "https://hindenburgresearch.com/sebi-chairperson/",
+          "entityId": "p-madhabi-puri-buch"
+        },
+        {
+          "date": "2024-11-20",
+          "kind": "chargesheet",
+          "text": "US prosecutors unseal the indictment against Gautam Adani and others. The SEC files a civil complaint.",
+          "caseId": "adani-us-indictment-solar-bribes-rs-2029-crore",
+          "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2024-181",
+          "entityId": "p-gautam-adani"
+        },
+        {
+          "date": "2025-05-28",
+          "kind": "relief",
+          "text": "Lokpal disposes of all complaints against Buch.",
+          "caseId": "buch-hindenburg-offshore-fund-lokpal-2025",
+          "sourceUrl": "https://www.livelaw.in/top-stories/lokpal-dismisses-complaints-against-sebi-chariperson-madhabi-puri-buch-hindenburg-research-adani-group-293764",
+          "entityId": "i-lokpal"
+        },
+        {
+          "date": "2025-09-18",
+          "kind": "relief",
+          "text": "SEBI disposes of the Adicorp proceedings against Adani firms and the Adani brothers.",
+          "caseId": "sebi-clears-adani-adicorp-milestone-sept-2025",
+          "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/order_matter_adicorp.pdf"
+        },
+        {
+          "date": "2026-05-18",
+          "kind": "relief",
+          "text": "DOJ tells the court it will drop the criminal charges against Adani.",
+          "caseId": "adani-us-case-dropped-doj-sec-2026",
+          "sourceUrl": "https://www.aljazeera.com/economy/2026/5/18/us-drops-fraud-charges-after-billionaire-adani-pledges-10bn-investment"
+        },
+        {
+          "date": "2026-08-24",
+          "kind": "probe",
+          "text": "A report says SEBI rejected settlement bids by Adani-linked funds. Its probe, open since 2020, continues.",
+          "caseId": "sebi-short-sellers-and-adani-funds-2026",
+          "sourceUrl": "https://www.businesstoday.in/amp/markets/stocks/story/adani-linked-funds-sebi-rejects-settlement-bids-says-report-550823-2026-08-24"
+        }
+      ]
+    },
+    {
+      "id": "adani-lic-exposure",
+      "title": "LIC's Adani holdings: Rs 48,285 crore. Washington Post reported coordination.",
+      "summary": "In December 2025 the government told Parliament that LIC held Rs 48,284.62 crore of Adani holdings. In October 2025 the Washington Post reported that the finance ministry and NITI Aayog coordinated a $3.9 billion LIC investment plan. LIC said it received no government instruction on any Adani entity. This review found no official probe of that report.",
+      "steps": [
+        {
+          "date": "2024-11-20",
+          "kind": "chargesheet",
+          "text": "US prosecutors unseal the indictment against Gautam Adani. The SEC files a civil complaint.",
+          "caseId": "adani-us-indictment-solar-bribes-rs-2029-crore",
+          "sourceUrl": "https://www.sec.gov/newsroom/press-releases/2024-181"
+        },
+        {
+          "date": "2025-05-30",
+          "kind": "contract",
+          "text": "LIC finances Adani Ports' Rs 5,000 crore debentures.",
+          "caseId": "lic-sbi-adani-exposure-and-washington-post-2025",
+          "sourceUrl": "https://scroll.in/latest/1088014/far-from-truth-lic-on-washington-post-report-on-3-9-billion-investments-in-adani-group",
+          "entityId": "i-lic"
+        },
+        {
+          "date": "2025-10-25",
+          "kind": "report",
+          "text": "The Washington Post reports a $3.9 billion LIC investment plan that, it says, the finance ministry and NITI Aayog coordinated.",
+          "caseId": "lic-sbi-adani-exposure-and-washington-post-2025",
+          "sourceUrl": "https://scroll.in/latest/1088014/far-from-truth-lic-on-washington-post-report-on-3-9-billion-investments-in-adani-group"
+        },
+        {
+          "date": "2025-10-28",
+          "kind": "denial",
+          "text": "LIC says it received no government instruction on any Adani entity.",
+          "caseId": "lic-sbi-adani-exposure-and-washington-post-2025",
+          "sourceUrl": "https://www.businesstoday.in/latest/corporate/story/lic-trashes-washington-post-report-again-no-such-documents-no-instructions-from-govt-499919-2025-10-28"
+        },
+        {
+          "date": "2025-12-04",
+          "kind": "report",
+          "text": "Sitharaman's reply puts LIC's Adani holdings at Rs 48,284.62 crore.",
+          "caseId": "lic-sbi-adani-exposure-and-washington-post-2025",
+          "sourceUrl": "https://m.thewire.in/article/economy/lic-has-invested-rs-48284-62-crore-in-adani-group-companies-government/amp"
+        }
+      ]
+    },
+    {
+      "id": "rafale-reliance-defence-company",
+      "title": "Reliance Defence incorporated 28 Mar 2015; Rafale announced 10 Apr.",
+      "summary": "Anil Ambani's Reliance Defence was incorporated on 28 March 2015. On 10 April 2015 Modi announced in Paris that India would buy 36 Rafale jets from Dassault. In 2018 Hollande said India proposed Reliance, and Dassault said it freely chose the firm. In April 2019 Newslaundry, citing Le Monde, reported that France waived EUR 143.7 million in tax owed by an Ambani firm. Dassault denies any government role.",
+      "steps": [
+        {
+          "date": "2015-03-28",
+          "kind": "event",
+          "text": "Reliance Defence Ltd is incorporated.",
+          "caseId": "anil-ambani-reliance-defence-rafale-offset",
+          "sourceUrl": "https://www.thequint.com/news/india/rafale-deal-anil-ambani-article-on-pm-modi"
+        },
+        {
+          "date": "2015-04-10",
+          "kind": "event",
+          "text": "Modi announces in Paris that India will buy 36 Rafale jets from Dassault.",
+          "caseId": "anil-ambani-reliance-defence-rafale-offset",
+          "sourceUrl": "https://www.thequint.com/news/india/rafale-deal-anil-ambani-article-on-pm-modi",
+          "entityId": "c-dassault"
+        },
+        {
+          "date": "2018-09-21",
+          "kind": "statement",
+          "text": "Hollande says India proposed Reliance and France had no choice.",
+          "caseId": "anil-ambani-reliance-defence-rafale-offset",
+          "sourceUrl": "https://scroll.in/latest/895327/scroll_in",
+          "entityId": "p-francois-hollande"
+        },
+        {
+          "date": "2018-10-11",
+          "kind": "denial",
+          "text": "Dassault says it freely chose Reliance and denies a \"trade off\".",
+          "caseId": "anil-ambani-reliance-defence-rafale-offset",
+          "sourceUrl": "https://scroll.in/latest/897824/scroll_in"
+        },
+        {
+          "date": "2019-04-13",
+          "kind": "probe",
+          "text": "Le Monde reports France waived EUR 143.7 million in tax owed by Reliance Atlantic Flag France.",
+          "caseId": "anil-ambani-french-tax-waiver",
+          "sourceUrl": "https://www.newslaundry.com/2019/04/13/france-waived-143-7-million-in-taxes-owed-by-anil-ambanis-firm-after-rafale-deal-announcement-le-monde",
+          "entityId": "p-anil-ambani"
+        },
+        {
+          "date": "2025-09-10",
+          "kind": "probe",
+          "text": "ED opens a money-laundering case over the Rs 2,929 crore SBI fraud linked to Reliance Communications.",
+          "caseId": "anil-ambani-group-bank-fraud-ed-cbi",
+          "sourceUrl": "https://www.businesstoday.in/amp/india/story/after-cbi-raids-ed-slaps-fresh-money-laundering-case-on-anil-ambani-rcom-493304-2025-09-10"
+        },
+        {
+          "date": "2026-04",
+          "kind": "probe",
+          "text": "A CBI FIR names Ambani over a Rs 3,750 crore LIC loss, reported in April 2026.",
+          "caseId": "anil-ambani-group-bank-fraud-ed-cbi",
+          "sourceUrl": "https://www.businesstoday.in/latest/corporate/story/ed-arrests-amitabh-jhunjhunwala-amit-bapna-close-aides-of-anil-ambani-in-rhfl-rcfl-loan-fraud-case-525865-2026-04-15"
+        }
+      ]
+    },
+    {
+      "id": "rafale-checks-bypassed",
+      "title": "Rafale: Defence Ministry objection reported Feb 2019; CAG report tabled.",
+      "summary": "In February 2019 The Hindu reported an earlier Defence Ministry note that said PMO parallel talks weakened India's position. Also in February 2019 the Centre was reported to have dropped anti-corruption clauses from the Rafale deal. On 23 October 2018 the Centre sent CBI director Alok Verma on leave. On 10 January 2019 a panel led by Modi removed him by 2 to 1; Kharge dissented. The CAG report was tabled on 13 February 2019. Mediapart reports that India de facto refused a French judicial request made in November 2022.",
+      "steps": [
+        {
+          "date": "2018-10-23",
+          "kind": "cover-up",
+          "text": "The Centre sends CBI director Alok Verma on leave.",
+          "caseId": "cbi-verma-asthana-rafale-complaint-delhi-police",
+          "sourceUrl": "https://scroll.in/latest/899436/alok-verma-removed-as-cbi-director-congress-calls-decision-last-nail-into-agencys-independence"
+        },
+        {
+          "date": "2018-12-14",
+          "kind": "verdict",
+          "text": "Court dismisses Rafale petitions. Para 25 says the PAC examined a CAG report. PAC chair Kharge says none reached it.",
+          "caseId": "rafale-supreme-court-cag-report-sealed-cover-error",
+          "sourceUrl": "https://indiankanoon.org/doc/95183857/"
+        },
+        {
+          "date": "2019-01-10",
+          "kind": "law",
+          "text": "A Modi-led panel removes Verma by 2 to 1. Kharge dissents.",
+          "caseId": "cbi-verma-asthana-rafale-complaint-delhi-police",
+          "sourceUrl": "https://www.thequint.com/news/india/kharge-dissent-note-on-cbi-director-alok-verma-ouster"
+        },
+        {
+          "date": "2019-02-08",
+          "kind": "report",
+          "text": "A Defence Ministry note says PMO parallel talks weakened India's position, reported by The Hindu.",
+          "caseId": "rafale-pmo-parallel-talks-anti-corruption-clauses-waived",
+          "sourceUrl": "https://scroll.in/latest/912462/scroll_in"
+        },
+        {
+          "date": "2019-02-11",
+          "kind": "contract",
+          "text": "The Centre drops anti-corruption clauses in the Rafale deal, The Hindu reports.",
+          "caseId": "rafale-pmo-parallel-talks-anti-corruption-clauses-waived",
+          "sourceUrl": "https://scroll.in/latest/912799/scroll_in"
+        },
+        {
+          "date": "2019-02-13",
+          "kind": "report",
+          "text": "CAG's Rafale report is tabled in Parliament with prices redacted.",
+          "caseId": "rafale-supreme-court-cag-report-sealed-cover-error",
+          "sourceUrl": "https://scroll.in/latest/913094/scroll_in",
+          "entityId": "i-cag"
+        },
+        {
+          "date": "2023-12-14",
+          "kind": "report",
+          "text": "Mediapart reports that India de facto refused a French judicial request made in November 2022.",
+          "caseId": "rafale-mediapart-sushen-gupta-french-probe",
+          "sourceUrl": "https://m.thewire.in/article/government/modi-govt-stonewalls-rafale-deal-corruption-probe-by-french-judges-report",
+          "entityId": "m-mediapart"
+        }
+      ]
+    },
+    {
+      "id": "bonds-raid-then-bonds",
+      "title": "Raid dates and bond purchases; Newslaundry counts 36 probed firms.",
+      "summary": "Navayuga, Hetero and Aurobindo were raided or had a director arrested between 2018 and 2022, and each bought electoral bonds on the dates below. Newslaundry counted 36 probed firms that bought Rs 4,392 crore of bonds. No court has found a link between any raid and any bond. On 2 August 2024 the Supreme Court dismissed pleas for an SIT into bond quid pro quo.",
+      "steps": [
+        {
+          "date": "2018-10-26",
+          "kind": "raid",
+          "text": "Income Tax raids Navayuga. Its bonds run from April 2019 to 10 October 2022: Rs 55 crore in all, encashed by the BJP. The last bond, on 10 October 2022, was Rs 10 crore.",
+          "caseId": "navayuga-2018-it-raid-55-crore-bonds-silkyara",
+          "sourceUrl": "https://m.thewire.in/article/business/navayuga-engineering-responsible-for-building-the-collapsed-silkyara-tunnel-bought-rs-55-cr-of-bonds"
+        },
+        {
+          "date": "2019-10-09",
+          "kind": "raid",
+          "text": "DLF buys bonds worth Rs 170 crore from 9 October 2019, all encashed by the BJP.",
+          "caseId": "dlf-cbi-raid-then-rs-170-crore-bonds-to-bjp",
+          "sourceUrl": "https://theprint.in/india/at-least-10-buyers-of-electoral-bonds-faced-action-from-agencies-some-bought-1st-bond-soon-after/2002812"
+        },
+        {
+          "date": "2021-10-09",
+          "kind": "raid",
+          "text": "Income Tax searches Hetero, seizing Rs 142 crore cash. In April 2022 Hetero Drugs and Hetero Labs buy Rs 40 crore of bonds, all redeemed by BRS, not the BJP.",
+          "caseId": "hetero-pharma-raid-then-bonds-and-drug-firms",
+          "sourceUrl": "https://www.thenewsminute.com/long-form/scores-of-companies-raided-by-central-agencies-bought-electoral-bonds"
+        },
+        {
+          "date": "2022-11-10",
+          "kind": "arrest",
+          "text": "ED arrests Aurobindo's Sarath Reddy. Five days later the company buys Rs 5 crore of bonds, cashed by the BJP.",
+          "caseId": "aurobindo-director-arrested-bonds-approver",
+          "sourceUrl": "https://theprint.in/economy/curious-case-of-aurobindo-pharmas-electoral-bond-purchases-promoters-arrest-in-delhi-liquor-scam/2001944"
+        },
+        {
+          "date": "2024-01-11",
+          "kind": "raid",
+          "text": "Shirdi Sai Electricals buys Rs 40 crore of bonds on 11 January 2024, redeemed by the TDP.",
+          "caseId": "shirdi-sai-rungta-raided-december-2023-bonds-january-2024",
+          "sourceUrl": "https://scroll.in/article/1065267/after-raids-by-central-agencies-these-21-companies-purchased-electoral-bonds"
+        },
+        {
+          "date": "2024-04-20",
+          "kind": "report",
+          "text": "Newslaundry counts 36 probed firms, Rs 4,392 crore of bonds, and Rs 1,666 crore to the BJP.",
+          "caseId": "raid-then-bond-36-firms-4392-crore",
+          "sourceUrl": "https://www.newslaundry.com/2024/04/20/agency-action-bjps-share-heres-why-modis-claims-on-electoral-bonds-dont-add-up"
+        },
+        {
+          "date": "2024-08-02",
+          "kind": "verdict",
+          "text": "Supreme Court dismisses pleas for an SIT into bond quid pro quo.",
+          "caseId": "sc-refuses-bond-quid-pro-quo-sit-and-aftermath",
+          "sourceUrl": "https://www.livelaw.in/top-stories/supreme-court-dismisses-pleas-for-sit-investigation-into-electoral-bonds-quid-pro-quo-says-ordinary-remedies-not-invoked-265451"
+        }
+      ]
+    },
+    {
+      "id": "bonds-approval-then-bonds",
+      "title": "Approval dates and bond dates: Vedanta 18 days apart, Aurobindo 2 days.",
+      "summary": "The thread lists government contract or approval dates beside bond purchases for MEIL, Vedanta and Aurobindo. These are dates only. In MEIL's case the bond purchase came before the contract. Vedanta's bonds were Rs 110 crore, bought 18 days after its approval. No court has found that a bond bought a favour. On 2 August 2024 the Supreme Court dismissed pleas for an SIT.",
+      "steps": [
+        {
+          "date": "2019-11",
+          "kind": "contract",
+          "text": "MEIL gets the Rs 4,358 crore Polavaram contract. It had bought Rs 5 crore of bonds in October.",
+          "caseId": "meil-megha-bonds-it-search-tunnel-contracts",
+          "sourceUrl": "https://www.siasat.com/hyderabad-based-meils-electoral-bond-purchases-close-to-bagging-contracts-2996952/",
+          "entityId": "c-megha-engineering"
+        },
+        {
+          "date": "2022-10-27",
+          "kind": "contract",
+          "text": "Petroleum ministry extends Cairn's Rajasthan licence to May 2030.",
+          "caseId": "vedanta-cairn-licence-extension-bonds",
+          "sourceUrl": "https://www.thequint.com/news/politics/electoral-bonds-days-after-approval-to-expand-project-in-rajasthan-vedanta-gave-rs-110-crore-to-bjp",
+          "entityId": "c-vedanta"
+        },
+        {
+          "date": "2022-11-14",
+          "kind": "donation",
+          "text": "Vedanta buys Rs 110 crore of bonds: Rs 100 crore to the BJP, Rs 10 crore to Congress.",
+          "caseId": "vedanta-cairn-licence-extension-bonds",
+          "sourceUrl": "https://www.thequint.com/news/politics/electoral-bonds-days-after-approval-to-expand-project-in-rajasthan-vedanta-gave-rs-110-crore-to-bjp"
+        },
+        {
+          "date": "2023-04-11",
+          "kind": "donation",
+          "text": "MEIL buys Rs 140 crore of bonds on 11 April 2023. Its total bond purchases were Rs 966 crore.",
+          "caseId": "meil-megha-bonds-it-search-tunnel-contracts",
+          "sourceUrl": "https://www.dnaindia.com/business/report-this-company-got-rs-14400-crore-mumbai-project-month-after-buying-electoral-bonds-worth-rs-140-crore-3082247/amp"
+        },
+        {
+          "date": "2023-05",
+          "kind": "contract",
+          "text": "MEIL secures MMRDA's Rs 14,400 crore Thane-Borivali twin tunnel.",
+          "caseId": "meil-megha-bonds-it-search-tunnel-contracts",
+          "sourceUrl": "https://www.dnaindia.com/business/report-this-company-got-rs-14400-crore-mumbai-project-month-after-buying-electoral-bonds-worth-rs-140-crore-3082247/amp"
+        },
+        {
+          "date": "2023-11-06",
+          "kind": "contract",
+          "text": "Pharma Department approves Aurobindo under a Penicillin G incentive scheme.",
+          "caseId": "aurobindo-director-arrested-bonds-approver",
+          "sourceUrl": "https://www.reporters-collective.in/trc/within-48-hours-of-subsidy-from-govt-aurobindo-pharma-gifted-electoral-bonds-to-bjp"
+        },
+        {
+          "date": "2023-11-08",
+          "kind": "donation",
+          "text": "Aurobindo buys Rs 25 crore of bonds for the BJP.",
+          "caseId": "aurobindo-director-arrested-bonds-approver",
+          "sourceUrl": "https://www.reporters-collective.in/trc/within-48-hours-of-subsidy-from-govt-aurobindo-pharma-gifted-electoral-bonds-to-bjp"
+        },
+        {
+          "date": "2024-08-02",
+          "kind": "verdict",
+          "text": "Supreme Court dismisses pleas for an SIT into bond quid pro quo.",
+          "caseId": "sc-refuses-bond-quid-pro-quo-sit-and-aftermath",
+          "sourceUrl": "https://www.livelaw.in/top-stories/supreme-court-dismisses-pleas-for-sit-investigation-into-electoral-bonds-quid-pro-quo-says-ordinary-remedies-not-invoked-265451"
+        }
+      ]
+    },
+    {
+      "id": "bonds-design-to-trusts",
+      "title": "RBI objected in 2017. Bonds struck down in February 2024.",
+      "summary": "The RBI wrote in January 2017 objecting to bearer bonds. The Lok Sabha passed the Finance Bill on 30 March 2017 after rejecting all five Rajya Sabha amendments. The Constitution Bench struck the scheme down on 15 February 2024. ADR reports that electoral trusts gave the BJP Rs 3,157.65 crore in 2024-25.",
+      "steps": [
+        {
+          "date": "2017-01-02",
+          "kind": "report",
+          "text": "RBI writes to the Finance Ministry objecting to bearer electoral bonds.",
+          "caseId": "rbi-warned-electoral-bonds-finance-ministry-overruled-2017",
+          "sourceUrl": "https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf",
+          "entityId": "i-rbi"
+        },
+        {
+          "date": "2017-01-30",
+          "kind": "denial",
+          "text": "Ministry replies the RBI \"has not understood\" the scheme. Jaitley approves it.",
+          "caseId": "rbi-warned-electoral-bonds-finance-ministry-overruled-2017",
+          "sourceUrl": "https://www.reporters-collective.in/stories/electoral-bonds-seeking-secretive-funds-modi-govt-overruled-rbi"
+        },
+        {
+          "date": "2017-03-30",
+          "kind": "law",
+          "text": "Lok Sabha rejects all five Rajya Sabha amendments to the Finance Bill by voice vote.",
+          "caseId": "election-commission-objection-finance-act-2017-money-bill",
+          "sourceUrl": "https://www.businesstoday.in/amp/latest/economy-politics/story/parliament-finance-bill-2017-rajya-sabha-amendments-lok-sabha-69385-2017-03-30"
+        },
+        {
+          "date": "2017-05-26",
+          "kind": "report",
+          "text": "The judgment records the Election Commission calling the changes a \"retrograde step\".",
+          "caseId": "election-commission-objection-finance-act-2017-money-bill",
+          "sourceUrl": "https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf"
+        },
+        {
+          "date": "2018-05-01",
+          "kind": "law",
+          "text": "A special 10-day bond sale opens before Karnataka's election, after an official noted it may not fit the rules.",
+          "caseId": "special-bond-windows-ordered-before-state-polls",
+          "sourceUrl": "https://www.reporters-collective.in/stories/modi-pmo-ordered-illegal-bond-sale-before-vital-state-polls"
+        },
+        {
+          "date": "2019-11-23",
+          "kind": "denial",
+          "text": "Ministry admits in an RTI reply that no donor asked for secrecy.",
+          "caseId": "bonds-secrecy-claim-no-donor-asked",
+          "sourceUrl": "https://www.reporters-collective.in/stories/electoral-bonds-govt-admits-it-lied-that-donors-asked-for-secrecy"
+        },
+        {
+          "date": "2024-02-15",
+          "kind": "verdict",
+          "text": "Constitution Bench strikes down the scheme.",
+          "caseId": "sc-strikes-down-electoral-bonds-unanimously",
+          "sourceUrl": "https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf",
+          "entityId": "s-electoral-bonds"
+        },
+        {
+          "date": "2026-02-13",
+          "kind": "report",
+          "text": "ADR: electoral trusts gave the BJP Rs 3,157.65 crore in 2024-25, 82.52 percent of what they paid out.",
+          "caseId": "trusts-replace-bonds-bjp-rs-3157-crore-2024-25",
+          "sourceUrl": "https://adrindia.org/content/Analysis_of_Contribution_reports_of_Electoral_trusts_FY_2024-25"
+        }
+      ]
+    },
+    {
+      "id": "media-may-2025",
+      "title": "TV aired old footage as news. The Wire blocked 9-10 May 2025.",
+      "summary": "On 29 April 2025 the 4PM News YouTube channel was blocked in India. On 7 May Aaj Tak and ABP aired 2023 Gaza footage as Operation Sindoor. Alt News reports that India Today, Aaj Tak, Zee and TV9 posted claims that the Karachi port was hit, late on 9 May. X said on 8 May that India ordered it to block over 8,000 accounts. The Wire's website was blocked on 9 May and unblocked on 10 May after it removed a story. On 28 June a Poonch magistrate ordered an FIR against Zee News and News18 India staff.",
+      "steps": [
+        {
+          "date": "2025-04-29",
+          "kind": "law",
+          "text": "The 4PM News YouTube channel is blocked in India.",
+          "caseId": "wire-4pm-youtube-blocking-2025-2026",
+          "sourceUrl": "https://scroll.in/latest/1081823/4-pm-news-youtube-channel-blocked-on-centres-orders"
+        },
+        {
+          "date": "2025-05-07",
+          "kind": "statement",
+          "text": "Aaj Tak and ABP air 2023 Gaza footage as Operation Sindoor.",
+          "caseId": "op-sindoor-gaza-footage-islamabad-claims",
+          "sourceUrl": "https://www.altnews.in/aaj-tak-abp-zee-news-others-air-2023-footage-of-israeli-airstrikes-in-gaza-as-visuals-of-indias-operation-sindoor/",
+          "entityId": "m-aaj-tak"
+        },
+        {
+          "date": "2025-05-08",
+          "kind": "law",
+          "text": "X says India ordered it to block over 8,000 accounts.",
+          "caseId": "x-twitter-blocking-orders-farm-protest-to-8000-accounts-2025",
+          "sourceUrl": "https://www.newslaundry.com/2025/05/09/why-no-action-against-fake-media-industry-behind-the-blocks-of-media-accounts-in-india"
+        },
+        {
+          "date": "2025-05-09",
+          "kind": "statement",
+          "text": "India Today, Aaj Tak, Zee and TV9 post claims that the Karachi port was hit, late on 9 May, Alt News reports.",
+          "caseId": "op-sindoor-karachi-port-destroyed-tv-fiction",
+          "sourceUrl": "https://www.altnews.in/the-fictional-strikes-on-the-karachi-port-and-what-it-says-about-indian-media/"
+        },
+        {
+          "date": "2025-05-09",
+          "kind": "law",
+          "text": "The Wire's website is blocked across India.",
+          "caseId": "wire-4pm-youtube-blocking-2025-2026",
+          "sourceUrl": "https://reutersinstitute.politics.ox.ac.uk/news/how-indian-news-website-was-blocked-government-amid-conflict-pakistan"
+        },
+        {
+          "date": "2025-05-10",
+          "kind": "relief",
+          "text": "The Wire is unblocked after it removes the story.",
+          "caseId": "wire-4pm-youtube-blocking-2025-2026",
+          "sourceUrl": "https://scroll.in/latest/1082214/centre-unblocks-the-wire-website-after-directing-takedown-of-report"
+        },
+        {
+          "date": "2025-05-31",
+          "kind": "report",
+          "text": "Alt News says the government's PIB looked the other way.",
+          "caseId": "op-sindoor-karachi-port-destroyed-tv-fiction",
+          "sourceUrl": "https://www.altnews.in/op-sindoor-as-indian-media-made-false-outrageous-claims-pib-looked-the-other-way/"
+        },
+        {
+          "date": "2025-06-28",
+          "kind": "verdict",
+          "text": "A Poonch magistrate orders an FIR against Zee News and News18 India staff over calling a teacher a terrorist.",
+          "caseId": "poonch-court-fir-zee-news18-teacher-called-terrorist",
+          "sourceUrl": "https://scroll.in/latest/1084016/j-k-court-orders-fir-against-zee-news-news18-for-falsely-calling-teacher-pakistani-terrorist"
+        }
+      ]
+    },
+    {
+      "id": "covid-tv-and-bhaskar",
+      "title": "Aaj Tak Tablighi show (2020). Tax raids on Bhaskar (July 2021).",
+      "summary": "In 2020 Aaj Tak aired a show linking the Covid spike to a Tablighi gathering. The NBSA later directed it to remove the broadcasts (June 2021). In May 2021 Divya Bhaskar reported a surge in death certificates in Gujarat. In July 2021 the Rajya Sabha was told no state reported deaths specifically due to lack of oxygen. On 22 July 2021 income tax officers raided Dainik Bhaskar and Bharat Samachar, and on 24 July the department alleged Rs 700 crore of evasion by the Bhaskar group.",
+      "steps": [
+        {
+          "date": "2020",
+          "kind": "statement",
+          "text": "Aaj Tak airs a 2020 show linking the Covid spike to the Tablighi gathering.",
+          "caseId": "tablighi-corona-jihad-tv-bombay-hc-nbsa",
+          "sourceUrl": "https://www.newslaundry.com/2021/06/25/nbsa-directs-aaj-tak-to-remove-certain-tablighi-jamaat-broadcasts-from-website-youtube"
+        },
+        {
+          "date": "2021-05-14",
+          "kind": "report",
+          "text": "Divya Bhaskar reports a surge in Gujarat death certificates, against the official Covid toll.",
+          "caseId": "gujarat-death-certificates-vs-covid-count-divya-bhaskar",
+          "sourceUrl": "https://scroll.in/latest/994906/scroll_in"
+        },
+        {
+          "date": "2021-07-20",
+          "kind": "denial",
+          "text": "Rajya Sabha is told no state reported deaths specifically due to lack of oxygen.",
+          "caseId": "no-deaths-due-to-lack-of-oxygen-rajya-sabha-reply",
+          "sourceUrl": "https://livelaw.in/top-stories/no-deaths-due-to-lack-of-oxygen-reported-by-states-uts-during-2nd-covid-wave-centre-claims-in-rajya-sabha-177840"
+        },
+        {
+          "date": "2021-07-22",
+          "kind": "raid",
+          "text": "Income Tax raids Dainik Bhaskar and Bharat Samachar.",
+          "caseId": "bhaskar-newslaundry-newsclick-tax-raids-2021",
+          "sourceUrl": "https://theprint.in/india/income-tax-dept-raids-dainik-bhaskar-media-group-modified-emergency-says-opposition/700585/"
+        },
+        {
+          "date": "2021-07-24",
+          "kind": "probe",
+          "text": "Tax department alleges Rs 700 crore evasion by Dainik Bhaskar.",
+          "caseId": "bhaskar-newslaundry-newsclick-tax-raids-2021",
+          "sourceUrl": "https://scroll.in/latest/1001023/dainik-bhaskar-group-evaded-tax-worth-rs-700-crore-alleges-it-department-days-after-raids"
+        },
+        {
+          "date": "2025-05-11",
+          "kind": "report",
+          "text": "Onmanorama reports a CRS report on Gujarat's 2021 Covid deaths, revived in May 2025.",
+          "caseId": "gujarat-death-certificates-vs-covid-count-divya-bhaskar",
+          "sourceUrl": "https://www.onmanorama.com/news/india/2025/05/11/crs-report-rekindles-deabte-covid-19-death-undercounting-india.html"
+        }
+      ]
+    },
+    {
+      "id": "media-raids-pattern",
+      "title": "Agency actions against five media groups, 2021-2025.",
+      "summary": "From 2021 to 2025 tax or ED officers searched, surveyed or arrested people at Dainik Bhaskar, Newslaundry, the BBC and Gujarat Samachar. NewsClick's founder Prabir Purkayastha was arrested under UAPA in October 2023, and the Supreme Court voided the arrest and remand in May 2024.",
+      "steps": [
+        {
+          "date": "2021-07-22",
+          "kind": "raid",
+          "text": "Tax raids hit Dainik Bhaskar and Bharat Samachar.",
+          "caseId": "bhaskar-newslaundry-newsclick-tax-raids-2021",
+          "sourceUrl": "https://theprint.in/india/income-tax-dept-raids-dainik-bhaskar-media-group-modified-emergency-says-opposition/700585/"
+        },
+        {
+          "date": "2021-09-10",
+          "kind": "raid",
+          "text": "Income Tax conducts a 13-hour survey at Newslaundry.",
+          "caseId": "bhaskar-newslaundry-newsclick-tax-raids-2021",
+          "sourceUrl": "https://www.newslaundry.com/2021/09/21/it-dept-tells-high-court-that-material-seized-during-newslaundry-survey-is-in-safe-custody"
+        },
+        {
+          "date": "2023-01",
+          "kind": "law",
+          "text": "The government orders the BBC's Modi documentary blocked under IT Rules.",
+          "caseId": "bbc-documentary-blocked-then-tax-survey-2023",
+          "sourceUrl": "https://www.livelaw.in/top-stories/supreme-court-issues-notice-to-centre-on-pleas-challenging-blocking-of-bbcs-documentary-on-modi-220611"
+        },
+        {
+          "date": "2023-02-14",
+          "kind": "raid",
+          "text": "Income Tax survey begins at the BBC's Delhi and Mumbai offices.",
+          "caseId": "bbc-documentary-blocked-then-tax-survey-2023",
+          "sourceUrl": "https://www.cbsnews.com/news/india-bbc-raid-tax-department-search-survey-narendra-modi-documentary/"
+        },
+        {
+          "date": "2023-10-03",
+          "kind": "arrest",
+          "text": "NewsClick founder Prabir Purkayastha is arrested under UAPA.",
+          "caseId": "newsclick-purkayastha-uapa-arrest-struck-down",
+          "sourceUrl": "https://www.livelaw.in/top-stories/supreme-court-newsclick-prabir-purkayastha-uapa-arrest-remand-judgment-257956"
+        },
+        {
+          "date": "2024-05-15",
+          "kind": "verdict",
+          "text": "Supreme Court voids Purkayastha's arrest and remand and orders his release.",
+          "caseId": "newsclick-purkayastha-uapa-arrest-struck-down",
+          "sourceUrl": "https://www.livelaw.in/top-stories/supreme-court-newsclick-prabir-purkayastha-uapa-arrest-remand-judgment-257956"
+        },
+        {
+          "date": "2025-05-14",
+          "kind": "raid",
+          "text": "Income Tax searches 24 or more premises linked to Gujarat Samachar.",
+          "caseId": "gujarat-samachar-owner-ed-arrest-2025",
+          "sourceUrl": "https://www.newslaundry.com/2025/05/16/after-i-t-searches-ed-arrests-owner-of-gujarats-leading-newspaper"
+        },
+        {
+          "date": "2025-05-15",
+          "kind": "arrest",
+          "text": "ED arrests the paper's owner, Bahubali Shah.",
+          "caseId": "gujarat-samachar-owner-ed-arrest-2025",
+          "sourceUrl": "https://theprint.in/india/in-case-against-gujarat-samachar-publisher-editor-ed-cites-illegal-acquisition-of-ntpc-tcs-shares/2643736"
+        }
+      ]
+    },
+    {
+      "id": "media-owners-adani-reliance",
+      "title": "Adani took NDTV's promoter firm in 2022. RSF ranked India 157th (2026).",
+      "summary": "On 23 August 2022 Adani's AMG Media announced control of NDTV's promoter company and an open offer. Ravish Kumar resigned from NDTV India on 30 November 2022. In November 2024 Reliance and Disney's merger completed as JioStar, which runs over 100 TV channels. RSF ranked India 157th of 180 in its 2026 index, with a score of 31.96.",
+      "steps": [
+        {
+          "date": "2022-08-23",
+          "kind": "contract",
+          "text": "Adani's AMG Media announces control of NDTV's promoter company and an open offer.",
+          "caseId": "adani-ndtv-takeover-ravish-kumar-exit-reliance-jiostar",
+          "sourceUrl": "https://www.adani.com/newsroom/media-releases/amg-media-networks-limited-to-indirectly-acquire-2918-stake-in-ndtv-and-launch-open-offer",
+          "entityId": "m-ndtv"
+        },
+        {
+          "date": "2022-11-25",
+          "kind": "statement",
+          "text": "Gautam Adani calls his push into media a responsibility.",
+          "caseId": "adani-ndtv-takeover-ravish-kumar-exit-reliance-jiostar",
+          "sourceUrl": "https://www.newslaundry.com/2022/11/25/gautam-adani-says-his-push-into-media-is-a-responsibility-not-a-business"
+        },
+        {
+          "date": "2022-11-30",
+          "kind": "event",
+          "text": "Ravish Kumar resigns from NDTV India after 27 years.",
+          "caseId": "adani-ndtv-takeover-ravish-kumar-exit-reliance-jiostar",
+          "sourceUrl": "https://aljazeera.com/news/2022/12/1/concerns-over-free-press-in-india-after-ndtvs-ravish-kumar-quits"
+        },
+        {
+          "date": "2024-08-28",
+          "kind": "relief",
+          "text": "Competition Commission approves the Reliance-Disney media merger with modifications.",
+          "caseId": "adani-ndtv-takeover-ravish-kumar-exit-reliance-jiostar",
+          "sourceUrl": "https://www.tribuneindia.com/news/business/disney-reliance-overcome-cricket-concerns-to-win-approval-from-cci-for-8-5-bn-merger"
+        },
+        {
+          "date": "2024-11-14",
+          "kind": "contract",
+          "text": "The JioStar merger completes at Rs 70,352 crore. Reliance controls over 100 TV channels.",
+          "caseId": "adani-ndtv-takeover-ravish-kumar-exit-reliance-jiostar",
+          "sourceUrl": "https://www.afaqs.com/news/media/reliance-disney-complete-rs-70352-crore-merger-7580832"
+        },
+        {
+          "date": "2026",
+          "kind": "report",
+          "text": "RSF ranks India 157th of 180, with a score of 31.96.",
+          "caseId": "rsf-press-freedom-rank-india-2014-2026",
+          "sourceUrl": "https://rsf.org/en/country/india"
+        }
+      ]
+    },
+    {
+      "id": "fled-warned-then-left",
+      "title": "Mallya: 2015 CBI instructions. Nirav Modi left India by February 2018.",
+      "summary": "In 2015 the CBI instructed police on Vijay Mallya's departure, then asked only to be informed of his movements. In 2016 agencies were told of the scam, The Quint reports. The MEA said in February 2018 that Nirav Modi and his brother Nishal had left India. In January 2018 Nirav Modi appeared in a group photo with the PM at Davos.",
+      "steps": [
+        {
+          "date": "2015",
+          "kind": "probe",
+          "text": "CBI instructs police on Vijay Mallya's arrival and departure, a 2018 report says of 2015 instructions.",
+          "caseId": "mallya-lookout-circular-diluted-then-london",
+          "sourceUrl": "https://scroll.in/latest/894790/cbi-told-police-in-2015-to-discreetly-inform-them-about-mallyas-arrival-departure-indian-express"
+        },
+        {
+          "date": "2015",
+          "kind": "event",
+          "text": "A later CBI instruction asks that the CBI be informed of Mallya's movements.",
+          "caseId": "mallya-lookout-circular-diluted-then-london",
+          "sourceUrl": "https://scroll.in/latest/894790/cbi-told-police-in-2015-to-discreetly-inform-them-about-mallyas-arrival-departure-indian-express"
+        },
+        {
+          "date": "2016",
+          "kind": "probe",
+          "text": "The Quint reports that agencies were told of the scam in 2016.",
+          "caseId": "nirav-modi-pnb-fraud-pmo-complaint-davos-photo",
+          "sourceUrl": "https://www.thequint.com/news/india/nirav-modi-case-agency-sleuths-were-apprised-of-the-scam-in-2016-pnb"
+        },
+        {
+          "date": "2018-01",
+          "kind": "event",
+          "text": "Nirav Modi appears in a group photo with the PM at Davos.",
+          "caseId": "nirav-modi-pnb-fraud-pmo-complaint-davos-photo",
+          "sourceUrl": "https://www.thequint.com/news/hot-news/it-was-impromptu-says-mea-of-davos-photo-featuring-nirav-modi"
+        },
+        {
+          "date": "2018-02",
+          "kind": "event",
+          "text": "Nirav Modi and his brother Nishal leave India, the MEA says in February 2018.",
+          "caseId": "nirav-modi-pnb-fraud-pmo-complaint-davos-photo",
+          "sourceUrl": "https://www.thequint.com/news/hot-news/it-was-impromptu-says-mea-of-davos-photo-featuring-nirav-modi"
+        }
+      ]
+    },
+    {
+      "id": "modi-opened-then-damaged",
+      "title": "Ram Path flooded and Ram temple roof leaked in June 2024.",
+      "summary": "On 25 June 2024 Ayodhya's chief priest said the Ram temple sanctum roof leaks. On 29 June 2024 rain waterlogged Ram Path and UP suspended six officials. By early September 2024 the Sindhudurg Shivaji statue had collapsed, and its sculptor was arrested.",
+      "steps": [
+        {
+          "date": "2024-06-25",
+          "kind": "statement",
+          "text": "Ayodhya's chief priest says the sanctum roof leaks.",
+          "caseId": "ayodhya-ram-temple-roof-leak-ram-path-cave-in",
+          "sourceUrl": "https://scroll.in/latest/1069727/roof-of-ayodhyas-ram-temple-leaking-after-heavy-rainfall-says-chief-priest"
+        },
+        {
+          "date": "2024-06-29",
+          "kind": "event",
+          "text": "Rain waterlogs Ram Path. UP suspends six officials.",
+          "caseId": "ayodhya-ram-temple-roof-leak-ram-path-cave-in",
+          "sourceUrl": "https://www.theweek.in/news/india/2024/06/29/ayodhya-ram-path-waterlogging-up-govt-suspends-6-officials-undertakes-repair-works.html"
+        },
+        {
+          "date": "2024-09-05",
+          "kind": "event",
+          "text": "The Sindhudurg Shivaji statue collapses and its sculptor is arrested.",
+          "caseId": "sindhudurg-shivaji-statue-collapse-modi-unveiled",
+          "sourceUrl": "https://scroll.in/latest/1072886/scroll_in"
+        }
+      ]
+    },
+    {
+      "id": "referee-ec-chain",
+      "title": "Goel appointed Nov 2022. Poll-footage rule changed Dec 2024.",
+      "summary": "Arun Goel was appointed an Election Commissioner in November 2022. A Supreme Court order of 2 March 2023 set up an interim panel of the PM, the Leader of the Opposition and the CJI. The 2023 Act replaced the CJI with a Cabinet minister on the panel from 2 January 2024. Goel resigned on 9 March 2024. On 25 April 2024 the Commission sent its notice on Modi's Banswara speech to BJP president Nadda. On 9 December 2024 the High Court ordered poll documents given to a petitioner. On 21 December 2024 the Centre amended rule 93(2)(a) to limit public inspection of poll records.",
+      "steps": [
+        {
+          "date": "2022-11-18",
+          "kind": "contract",
+          "text": "The Supreme Court judgment records Arun Goel's appointment in November 2022.",
+          "caseId": "arun-goel-appointed-in-one-day-then-resigned",
+          "sourceUrl": "https://api.sci.gov.in/supremecourt/2015/1458/1458_2015_3_1501_42634_Judgement_02-Mar-2023.pdf",
+          "entityId": "p-arun-goel"
+        },
+        {
+          "date": "2023-03-02",
+          "kind": "verdict",
+          "text": "Supreme Court orders a panel of PM, Opposition leader and CJI until a law exists.",
+          "caseId": "cec-appointment-act-2023-chief-justice-removed-from-panel",
+          "sourceUrl": "https://api.sci.gov.in/supremecourt/2024/146/146_2024_2_1501_51762_Judgement_22-Mar-2024.pdf"
+        },
+        {
+          "date": "2024-01-02",
+          "kind": "law",
+          "text": "The 2023 Act takes effect. A Cabinet minister replaces the CJI on the panel.",
+          "caseId": "cec-appointment-act-2023-chief-justice-removed-from-panel",
+          "sourceUrl": "https://api.sci.gov.in/supremecourt/2024/146/146_2024_2_1501_51762_Judgement_22-Mar-2024.pdf"
+        },
+        {
+          "date": "2024-03-09",
+          "kind": "event",
+          "text": "Goel resigns as Election Commissioner.",
+          "caseId": "arun-goel-appointed-in-one-day-then-resigned",
+          "sourceUrl": "https://www.tribuneindia.com/news/india/election-commissioner-arun-goel-resigns-ahead-of-lok-sabha-election-598901"
+        },
+        {
+          "date": "2024-04-25",
+          "kind": "probe",
+          "text": "The Commission sends its notice on Modi's Banswara speech to BJP president Nadda.",
+          "caseId": "banswara-speech-ec-notice-to-nadda-2024",
+          "sourceUrl": "https://www.onmanorama.com/news/india/2024/04/25/election-commission-sends-notice-to-congress-bjp-over-hate-speech.html"
+        },
+        {
+          "date": "2024-12-09",
+          "kind": "verdict",
+          "text": "High Court orders poll documents given to petitioner Mehmood Pracha.",
+          "caseId": "poll-footage-rule-93-change-and-45-day-destruction",
+          "sourceUrl": "https://scroll.in/latest/1077066/centre-changes-election-conduct-rules-days-after-hc-tells-ec-to-provide-poll-documents-to-petitioner"
+        },
+        {
+          "date": "2024-12-21",
+          "kind": "law",
+          "text": "The Centre amends rule 93(2)(a) to limit public inspection of poll records, reported 21 December.",
+          "caseId": "poll-footage-rule-93-change-and-45-day-destruction",
+          "sourceUrl": "https://scroll.in/latest/1077066/centre-changes-election-conduct-rules-days-after-hc-tells-ec-to-provide-poll-documents-to-petitioner"
+        }
+      ]
+    },
+    {
+      "id": "cag-tabled-then-transferred",
+      "title": "CAG audits tabled Aug 2023; three officers moved Oct 2023.",
+      "summary": "In August 2023 CAG tabled Report 19 of 2023 on Bharatmala, which covers the Dwarka Expressway, and Report 11 of 2023 on Ayushman Bharat. The Wire reported on 11 October 2023 that CAG had ordered transfers of three officers. On 13 October CAG denied any link between the transfers and the audits. Scroll reports that only 18 Union CAG reports were tabled in 2023.",
+      "steps": [
+        {
+          "date": "2023-08",
+          "kind": "report",
+          "text": "CAG Report 11 of 2023 on Ayushman Bharat is tabled.",
+          "caseId": "ayushman-bharat-pmjay-cag-dummy-numbers-dead-patients",
+          "sourceUrl": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-11-of-2023_PA-on-PMJAY_English-PDF-A-064d22bab2b83b5.38721048.pdf"
+        },
+        {
+          "date": "2023-08-10",
+          "kind": "report",
+          "text": "CAG Report 19 of 2023 on Bharatmala is tabled. It covers the Dwarka Expressway.",
+          "caseId": "dwarka-expressway-rs-250-crore-per-km-cag",
+          "sourceUrl": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-19,-2023,-Union-Government-068b1756bd99986.27522696.pdf"
+        },
+        {
+          "date": "2023-10-11",
+          "kind": "event",
+          "text": "CAG orders transfers of three officers, The Wire reports.",
+          "caseId": "cag-reports-fewer-tabled-auditors-transferred",
+          "sourceUrl": "https://scroll.in/latest/1057421/scroll_in"
+        },
+        {
+          "date": "2023-10-11",
+          "kind": "statement",
+          "text": "Congress MP Jairam Ramesh demands the transfers be cancelled and alleges intimidation.",
+          "caseId": "cag-reports-fewer-tabled-auditors-transferred",
+          "sourceUrl": "https://scroll.in/latest/1057421/scroll_in"
+        },
+        {
+          "date": "2023-10-13",
+          "kind": "denial",
+          "text": "CAG denies any link between the transfers and the audit reports.",
+          "caseId": "cag-reports-fewer-tabled-auditors-transferred",
+          "sourceUrl": "https://www.tribuneindia.com/news/india/cag-denies-auditors-shifted-over-critical-reports-on-govt-schemes-553074/amp"
+        },
+        {
+          "date": "2023-12",
+          "kind": "report",
+          "text": "Scroll reports only 18 Union CAG reports were tabled in 2023.",
+          "caseId": "cag-reports-fewer-tabled-auditors-transferred",
+          "sourceUrl": "https://scroll.in/latest/1060938/scroll_in"
+        }
+      ]
+    },
+    {
+      "id": "protected-rally-expulsion-remission",
+      "title": "Kathua rally 2018; Sengar expulsion announced Aug 2019; Bilkis convicts freed 2022.",
+      "summary": "In March 2018 two BJP ministers attended a rally for the Kathua accused. Both resigned on 13 April 2018, the day the CBI arrested MLA Kuldeep Sengar. The BJP's UP chief announced Sengar's expulsion on 1 August 2019. Gujarat released the 11 Bilkis Bano convicts on 15 August 2022. On 8 January 2024 the Supreme Court quashed the 2022 remission orders, holding that Gujarat was not the appropriate government to decide them.",
+      "steps": [
+        {
+          "date": "2017",
+          "kind": "event",
+          "text": "A teenage girl alleges rape by BJP MLA Kuldeep Sengar in Unnao.",
+          "caseId": "unnao-sengar-expelled-after-crash-sentence-suspension",
+          "sourceUrl": "https://www.bbc.com/news/world-asia-india-43735542",
+          "entityId": "p-kuldeep-singh-sengar"
+        },
+        {
+          "date": "2018-03",
+          "kind": "event",
+          "text": "Two BJP ministers attend a Hindu Ekta Manch rally for the Kathua accused.",
+          "caseId": "kathua-bjp-ministers-hindu-ekta-manch-rally",
+          "sourceUrl": "https://theprint.in/politics/two-bjp-ministers-of-jk-who-backed-kathua-rape-accused-resign/49681"
+        },
+        {
+          "date": "2018-04-13",
+          "kind": "arrest",
+          "text": "CBI arrests Sengar.",
+          "caseId": "unnao-sengar-expelled-after-crash-sentence-suspension",
+          "sourceUrl": "https://www.business-standard.com/article/pti-stories/unnao-rape-case-bjp-expels-its-mla-kuldeep-sengar-119080100920_1.html"
+        },
+        {
+          "date": "2018-04-13",
+          "kind": "event",
+          "text": "Both ministers submit their resignations.",
+          "caseId": "kathua-bjp-ministers-hindu-ekta-manch-rally",
+          "sourceUrl": "https://theprint.in/politics/two-bjp-ministers-of-jk-who-backed-kathua-rape-accused-resign/49681"
+        },
+        {
+          "date": "2019-07",
+          "kind": "event",
+          "text": "A truck hits the survivor's car. Two aunts are killed.",
+          "caseId": "unnao-sengar-expelled-after-crash-sentence-suspension",
+          "sourceUrl": "https://www.business-standard.com/article/pti-stories/unnao-rape-case-bjp-expels-its-mla-kuldeep-sengar-119080100920_1.html"
+        },
+        {
+          "date": "2019-08-01",
+          "kind": "statement",
+          "text": "The BJP's UP chief announces Sengar's expulsion.",
+          "caseId": "unnao-sengar-expelled-after-crash-sentence-suspension",
+          "sourceUrl": "https://www.business-standard.com/article/pti-stories/unnao-rape-case-bjp-expels-its-mla-kuldeep-sengar-119080100920_1.html"
+        },
+        {
+          "date": "2022-08-15",
+          "kind": "relief",
+          "text": "Eleven Bilkis Bano convicts walk out of Godhra jail, greeted with garlands.",
+          "caseId": "bilkis-bano-convicts-remission-gujarat-usurped-power",
+          "sourceUrl": "https://www.indiatoday.in/india/story/bilkis-bano-rape-case-convicts-greeted-garlands-vhp-office-1988996-2022-08-17"
+        },
+        {
+          "date": "2024-01-08",
+          "kind": "verdict",
+          "text": "Supreme Court quashes the 2022 remission orders. Gujarat was not the appropriate government.",
+          "caseId": "bilkis-bano-convicts-remission-gujarat-usurped-power",
+          "sourceUrl": "https://api.sci.gov.in/supremecourt/2022/38741/38741_2022_12_1501_49383_Judgement_08-Jan-2024.pdf"
+        }
+      ]
+    },
+    {
+      "id": "lalu-raids-to-delimitation-vote",
+      "title": "Lalu case steps 2022-26. Records show three RJD MPs voted Aye.",
+      "summary": "The CBI filed the land-for-jobs FIR against Lalu Prasad and family in May 2022 and searched RJD leaders on 24 August 2022, hours before Nitish Kumar's floor test. The Supreme Court refused to quash the FIR and chargesheet in April 2026. The Delhi High Court upheld corruption charges in the IRCTC hotels case in November 2026. On 1 December 2026 Lok Sabha records showed three RJD MPs voting Aye on the Constitution Amendment Bill; Misa Bharti disputed her record. Prashant Kishor alleged a deal with Amit Shah and gave no documents. Tejashwi Yadav says all four RJD MPs opposed the Bill.",
+      "steps": [
+        {
+          "date": "2022-05-18",
+          "kind": "probe",
+          "text": "CBI files the land-for-jobs FIR against Lalu, Rabri Devi, Misa Bharti and Hema Yadav.",
+          "caseId": "cbi-raids-rjd-leaders-nitish-floor-test-2022",
+          "sourceUrl": "https://www.tribuneindia.com/news/nation/land-for-jobs-scam-in-railways-cbi-files-fresh-case-against-lalu-prasad-396510/amp",
+          "entityId": "p-lalu-prasad-yadav"
+        },
+        {
+          "date": "2022-08-24",
+          "kind": "raid",
+          "text": "CBI searches RJD leaders hours before Nitish Kumar's floor test.",
+          "caseId": "cbi-raids-rjd-leaders-nitish-floor-test-2022",
+          "sourceUrl": "https://scroll.in/latest/1031166/scroll_in"
+        },
+        {
+          "date": "2022-12-26",
+          "kind": "probe",
+          "text": "CBI reopens a case closed in 2021 on property and rail-land-lease allegations, naming Lalu, Tejashwi and other family members.",
+          "caseId": "cbi-reopens-closed-lalu-railway-case-after-rjd-jdu-alliance",
+          "sourceUrl": "https://www.thequint.com/news/politics/cbi-reopens-old-corruption-case-lalu-prasad-yadav-tejashwi-dlf"
+        },
+        {
+          "date": "2026-04-13",
+          "kind": "verdict",
+          "text": "Supreme Court refuses to quash the FIR and chargesheet. The Section 17A question is left for trial.",
+          "caseId": "cbi-raids-rjd-leaders-nitish-floor-test-2022",
+          "sourceUrl": "https://telanganatoday.com/supreme-court-refuses-to-quash-cbi-case-against-lalu-prasad-yadav-in-land-for-jobs-row"
+        },
+        {
+          "date": "2026-11-26",
+          "kind": "verdict",
+          "text": "Delhi High Court upholds corruption charges against Lalu's family in the IRCTC hotels case.",
+          "caseId": "lalu-irctc-hotels-case-2017-2026",
+          "sourceUrl": "https://www.thehansindia.com/news/cities/new-delhi/irctc-hotel-scam-delhi-hc-upholds-framing-of-corruption-charges-against-lalu-prasad-family-1145959"
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "law",
+          "text": "Lok Sabha passes the Constitution Amendment Bill 363 to 166. Misa Bharti, Surendra Prasad Yadav and Abhay Kumar Sinha are recorded voting Aye.",
+          "caseId": "rjd-mps-delimitation-vote-lalu-cases",
+          "sourceUrl": "https://www.onmanorama.com/news/india/2026/12/02/tmc-kirti-azad-rjd-misa-bharati-among-opposition-mps-who-backed-delimitation-bill.html"
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "statement",
+          "text": "Prashant Kishor alleges Tejashwi Yadav made a deal with Amit Shah and the BJP. Outlook reports the allegations are not independently substantiated.",
+          "caseId": "rjd-mps-delimitation-vote-lalu-cases",
+          "sourceUrl": "https://www.outlookindia.com/national/prashant-kishor-tejashwi-yadav-amit-shah-bjp-deal-rjd-cross-voting-delimitation-womens-reservation-bill-2026"
+        }
+      ]
+    },
+    {
+      "id": "anti-leak-laws-exams-kept-leaking",
+      "title": "Anti-leak Bill passed Lok Sabha Feb 2024. Exams kept leaking.",
+      "summary": "In December 2021 Gujarat's head clerk exam leaked, the ninth leak in seven years, per The Wire. The Lok Sabha passed a central anti-leak Bill on 6 February 2024, and The Quint reports it does not cover state recruitment exams. On 24 February 2024 UP cancelled a constable exam taken by 48 lakh candidates. On 23 June 2024 the NEET case was transferred to the CBI. On 21 September 2025 three pages of a graduate-level Uttarakhand exam leaked from Haridwar.",
+      "steps": [
+        {
+          "date": "2021-12-12",
+          "kind": "event",
+          "text": "Gujarat's head clerk exam for 186 vacancies leaks, the ninth leak in seven years.",
+          "caseId": "gujarat-recruitment-paper-leaks-since-2014",
+          "sourceUrl": "https://m.thewire.in/article/government/gujarat-police-finally-orders-probe-after-ninth-exam-paper-leak-in-seven-years"
+        },
+        {
+          "date": "2024-02-06",
+          "kind": "law",
+          "text": "Lok Sabha passes a central anti-leak Bill. State exams are excluded.",
+          "caseId": "paper-leaks-41-in-15-states-pattern",
+          "sourceUrl": "https://www.thequint.com/news/education/lok-sabha-passes-bill-unfair-means-public-exams-paper-leaks-govt-jobs-news"
+        },
+        {
+          "date": "2024-02-24",
+          "kind": "event",
+          "text": "UP cancels the constable exam taken by 48 lakh candidates and promises a re-test.",
+          "caseId": "up-police-constable-exam-2024-cancelled-48-lakh",
+          "sourceUrl": "https://scroll.in/latest/1064246/scroll_in"
+        },
+        {
+          "date": "2024-06-23",
+          "kind": "probe",
+          "text": "The NEET case is transferred to the CBI.",
+          "caseId": "neet-ug-2024-leak-pradhan-denial",
+          "sourceUrl": "https://scroll.in/latest/1094493/2024-neet-ug-paper-leak-cbi-says-no-evidence-to-show-main-suspect-sanjeev-mukhiyas-role"
+        },
+        {
+          "date": "2025-09-21",
+          "kind": "event",
+          "text": "Uttarakhand's graduate-level exam is held. Three pages leak from Haridwar.",
+          "caseId": "uttarakhand-uksssc-leaks-2021-2025",
+          "sourceUrl": "https://www.tribuneindia.com/news/uttarakhand/cbi-launches-probe-into-uttarakhand-subordinate-services-selection-commission-paper-leak-case"
+        }
+      ]
+    }
+  ]
+}

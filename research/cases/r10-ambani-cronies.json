@@ -1,0 +1,2115 @@
+{
+  "agent": "r10-ambani-cronies",
+  "generatedAt": "2026-12-07",
+  "cases": [
+    {
+      "id": "anil-ambani-reliance-defence-rafale-offset",
+      "chapter": "cronies",
+      "headline": "Anil Ambani's Reliance Defence was 13 days old when Rafale was announced",
+      "dek": "Reliance Defence was incorporated on 28 March 2015. Modi announced the 36-jet Rafale buy on 10 April. Reliance later became an offset partner of Dassault. Francois Hollande said India proposed it. Delhi denies government input, and Dassault says it freely chose its partner.",
+      "dateStart": "2015-03",
+      "dateEnd": "2018-10",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "cleared",
+      "outcomeText": "Supreme Court dismissed the petitions in 2018. Dassault says it chose its partner.",
+      "whatHappened": [
+        {
+          "text": "Reliance Defence Ltd, a new Anil Ambani group company, was incorporated on 28 March 2015, per records cited by The Quint. National Herald put the gap at 12 days.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 10 April 2015 Narendra Modi announced in Paris that India would buy 36 Rafale jets from Dassault. Ambani joined a CEO forum in Paris on the sidelines of that visit, days after forming the company.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Reliance Defence joined the Rafale offset programme in late 2016 through Dassault Reliance Aerospace Ltd, announced 4 October 2016 and created 10 February 2017. Dassault says Indian rules bind it to offsets worth 50% of the purchase value.",
+          "sources": [
+            "s4",
+            "s6"
+          ]
+        },
+        {
+          "text": "On 21 September 2018 former French president Francois Hollande told Mediapart that India proposed Reliance. He said: 'We did not have a choice, we took the interlocutor who was given to us.'",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "The Wire published a Mediapart document: staff representatives' summary of an 11 May 2017 Dassault presentation, calling the Reliance alliance 'compensation' for Rafale purchases. The Wire reported the text.",
+          "sources": [
+            "s7"
+          ]
+        },
+        {
+          "text": "India's Defence Ministry said neither government had any say in the commercial decision. On 10 October 2018 Dassault said it 'freely chose' Reliance and denied a Mediapart report that the tie-up was a 'trade off'.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 14 December 2018 the Supreme Court dismissed the Rafale petitions. It noted both sides denied the press reports and found no substantial material of commercial favouritism by the Indian government, since the offset partner is not the government's choice.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "India's Defence Ministry said neither the Indian nor the French government had any say in the commercial decision. Dassault says it freely chose Reliance Defence and also signed partnerships with BTSL, DEFSYS, Kinetic, Mahindra, Maini and SAMTEL. The Supreme Court, in its December 2018 judgment, found no substantial material to show commercial favouritism by the Indian government in the choice of offset partner.",
+        "sources": [
+          "s3",
+          "s4",
+          "s5"
+        ]
+      },
+      "verdict": "A new Ambani company was formed 13 days before the Rafale announcement and later became an offset partner. Hollande said India proposed it. Delhi denies that, and Dassault says it freely chose the partner. The Supreme Court found no material showing government favouritism.",
+      "timeline": [
+        {
+          "date": "2015-03-28",
+          "kind": "event",
+          "text": "Reliance Defence Ltd incorporated.",
+          "source": "s1"
+        },
+        {
+          "date": "2015-04-10",
+          "kind": "event",
+          "text": "Modi announces purchase of 36 Rafale jets in Paris.",
+          "source": "s1"
+        },
+        {
+          "date": "2016",
+          "kind": "contract",
+          "text": "Reliance Defence joins Rafale offset programme via Dassault Reliance Aerospace.",
+          "source": "s4"
+        },
+        {
+          "date": "2017-02-10",
+          "kind": "event",
+          "text": "Dassault Reliance Aerospace Ltd created.",
+          "source": "s4"
+        },
+        {
+          "date": "2018-09-21",
+          "kind": "statement",
+          "text": "Hollande says India proposed Reliance and France had no choice.",
+          "source": "s3"
+        },
+        {
+          "date": "2018-10-10",
+          "kind": "denial",
+          "text": "Dassault says it freely chose Reliance, denies 'trade off'.",
+          "source": "s4"
+        },
+        {
+          "date": "2018-12-14",
+          "kind": "verdict",
+          "text": "Supreme Court finds no material of government favouritism in offset choice.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-anil-ambani",
+        "c-reliance-adag",
+        "c-dassault",
+        "p-narendra-modi",
+        "p-francois-hollande"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "When Anil Ambani Lauded PM Modi For 'Defence Resurgence' in 2015",
+          "outlet": "The Quint",
+          "date": "2018-09-25",
+          "url": "https://www.thequint.com/news/india/rafale-deal-anil-ambani-article-on-pm-modi",
+          "type": "news",
+          "supports": "Gives 28 March 2015 as Reliance Defence's incorporation date, 10 April 2015 as Modi's Rafale announcement, and Ambani at a Paris CEO forum days later.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Anil Ambani floated Reliance Defence 12 days before Modi announced Rafale deal",
+          "outlet": "National Herald",
+          "date": "2018-07-24",
+          "url": "https://www.nationalheraldindia.com/india/exclusive-anil-ambani-floated-reliance-defence-10-days-before-modi-announced-rafale-deal",
+          "type": "news",
+          "supports": "Reports from corporate ministry records that Reliance Defence was floated about 12 days before Modi's April 2015 Paris visit; headline later corrected from 10 days.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "French ex-President Hollande says India proposed Anil Ambani's Reliance for Rafale deal",
+          "outlet": "Scroll.in",
+          "date": "2018-09-21",
+          "url": "https://scroll.in/latest/895327/scroll_in",
+          "type": "news",
+          "supports": "Reports Hollande's Mediapart quote and the Defence Ministry reply that neither government had a say in the commercial decision.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Rafale deal: Dassault Aviation says it freely chose to partner with Anil Ambani's Reliance Defence",
+          "outlet": "Scroll.in",
+          "date": "2018-10-11",
+          "url": "https://scroll.in/latest/897824/scroll_in",
+          "type": "news",
+          "supports": "Dassault's statement that it freely chose Reliance, denied a 'trade off', created DRAL on 10 February 2017 and owes offsets worth 50%.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Manohar Lal Sharma and Ors v Narendra Damodardas Modi and Ors (Rafale judgment)",
+          "outlet": "Supreme Court of India (via Indian Kanoon)",
+          "date": "2018-12-14",
+          "url": "https://indiankanoon.org/doc/95183857/",
+          "type": "court",
+          "supports": "Court noted both sides denied the Hollande statement and found no substantial material of commercial favouritism by the Indian Government, as the offset partner is chosen by Dassault.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Dassault Reliance Aerospace: joint venture announcement (4 October 2016), reproduced on Indian Defence Review",
+          "outlet": "Indian Defence Review (company press release)",
+          "date": "2016-10-04",
+          "url": "https://indiandefencereview.com/dassault-aviation-and-reliance-announce-strategic-partnership-in-aerospace-sector/",
+          "type": "news",
+          "supports": "Dassault and Reliance announced the joint venture on 4 October 2016 as a key player in executing offset obligations. Company release reproduced by a defence site, not the Dassault site.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Full Text: French Report on Dassault Saying Reliance JV is 'Imperative and Obligatory'",
+          "outlet": "The Wire",
+          "date": "2018-10-12",
+          "url": "https://m.thewire.in/security/full-text-french-report-on-dassault-saying-reliance-jv-is-imperative-and-obligatory",
+          "type": "news",
+          "supports": "Reports the Mediapart document: staff representatives' summary of an 11 May 2017 presentation by Dassault's COO describing the Reliance alliance as 'compensation'.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anil_Ambani,_2012_(cropped).jpg?width=640",
+          "caption": "Anil Ambani, chairman of the Reliance Anil Dhirubhai Ambani Group.",
+          "credit": "Wikimedia Commons / Sourav Mishra / CC BY-SA 3.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Anil_Ambani,_2012_(cropped).jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "anil-ambani-french-tax-waiver",
+          "why": "Same 2015 Rafale negotiation window, French tax dues waived"
+        },
+        {
+          "to": "anil-ambani-group-bank-fraud-ed-cbi",
+          "why": "What happened to the group's loans later"
+        },
+        {
+          "to": "p-narendra-modi",
+          "why": "Announced the 36-jet deal in Paris on 10 April 2015"
+        }
+      ],
+      "tags": [
+        "rafale",
+        "anil-ambani",
+        "offset",
+        "reliance-defence",
+        "hollande"
+      ]
+    },
+    {
+      "id": "anil-ambani-french-tax-waiver",
+      "chapter": "cronies",
+      "headline": "Le Monde: France waived EUR 143.7 million of Anil Ambani firm's tax",
+      "dek": "Le Monde reported in April 2019 that French authorities settled a tax dispute against Reliance Atlantic Flag France for EUR 7.3 to 7.6 million, depending on the report. Le Monde put the waived amount at EUR 143.7 million, during the February to October 2015 Rafale talks.",
+      "dateStart": "2015-02",
+      "dateEnd": "2019-04",
+      "where": "National",
+      "money": {
+        "crore": 1100,
+        "label": "EUR 143.7 million (about Rs 1,100 crore at 2019 rates) of French tax waived, per Le Monde"
+      },
+      "evidence": "investigation",
+      "outcome": "buried",
+      "outcomeText": "Settled, no probe reported. Ministry, Reliance and France's ambassador deny any link.",
+      "whatHappened": [
+        {
+          "text": "In early 2015 a French tax auditor found unpaid taxes at Reliance Atlantic Flag France, owned by Anil Ambani. The sum was first EUR 60 million, then EUR 91 million. Reports differ on the tax years.",
+          "sources": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "text": "Between February and October 2015, while France was negotiating the Rafale contract with India, the dispute was settled. French authorities accepted EUR 7.3 million, about Rs 57 crore, per Scroll. Public Senat and The Logical Indian report EUR 7.6 million.",
+          "sources": [
+            "s1",
+            "s2",
+            "s5",
+            "s4"
+          ]
+        },
+        {
+          "text": "Le Monde reported in April 2019 that EUR 143.7 million of tax had been waived. Its South Asia correspondent pointed out that the settlement overlapped with the Rafale talks.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Public Senat, reporting Le Monde, also cited an alleged Airbus email about a 23 March 2015 meeting and an alleged Bercy meeting with Macron. These are unproven claims.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "Reliance said the tax period was nearly ten years old, the firm had an operating loss of about Rs 20 crore, and a demand of over Rs 1,100 crore was settled for about Rs 56 crore under French law.",
+          "sources": [
+            "s1"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Reliance said the settlement followed French legal process open to all companies and that it gained no favour. India's Defence Ministry called a link to the Rafale deal 'totally inaccurate, tendentious' and said the two were separate issues. France's ambassador Alexandre Ziegler said the tax deal concerned only Reliance.",
+        "sources": [
+          "s1",
+          "s3"
+        ]
+      },
+      "verdict": "Le Monde reported that French tax dues of EUR 143.7 million on an Anil Ambani firm were waived in the same months France was negotiating the Rafale sale to India. Reliance, India's Defence Ministry and France's ambassador deny any link. The sources show the overlap in dates, not a link.",
+      "timeline": [
+        {
+          "date": "2015-02",
+          "kind": "probe",
+          "text": "French settlement period for the tax dispute begins.",
+          "source": "s1"
+        },
+        {
+          "date": "2015-10",
+          "kind": "relief",
+          "text": "Settlement ends. Reports give EUR 7.3 or 7.6 million accepted.",
+          "source": "s1"
+        },
+        {
+          "date": "2019-04-13",
+          "kind": "report",
+          "text": "Le Monde reports the EUR 143.7 million waiver.",
+          "source": "s1"
+        },
+        {
+          "date": "2019-04",
+          "kind": "denial",
+          "text": "Reliance, India's Defence Ministry and France's ambassador deny any link.",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "p-anil-ambani",
+        "c-reliance-adag",
+        "c-dassault"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "France waived EUR 143.7 million in taxes owed by Anil Ambani's firm after Rafale Deal announcement: Le Monde",
+          "outlet": "Newslaundry",
+          "date": "2019-04-13",
+          "url": "https://www.newslaundry.com/2019/04/13/france-waived-143-7-million-in-taxes-owed-by-anil-ambanis-firm-after-rafale-deal-announcement-le-monde",
+          "type": "news",
+          "supports": "Summarises Le Monde: tax demand of EUR 60m then 91m, EUR 7.3m accepted, waiver of EUR 143.7m during Feb to Oct 2015, and Reliance's reply.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "France waived EUR 144 million tax dues of Anil Ambani firm while Rafale talks were under way: Le Monde",
+          "outlet": "Scroll.in",
+          "date": "2019-04-13",
+          "url": "https://scroll.in/latest/919950/scroll_in",
+          "type": "news",
+          "supports": "Second report of the same Le Monde story, headline links the waiver to the period of the Rafale talks.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "India denies tax waiver, jets deal linked",
+          "outlet": "Asia Times",
+          "date": "2019-04-15",
+          "url": "https://asiatimes.com/2019/04/india-denies-tax-waiver-jets-deal-linked/",
+          "type": "news",
+          "supports": "Indian Defence Ministry called a link 'totally inaccurate, tendentious'; France's ambassador said the tax deal concerned only Reliance; Reliance denied any favour (15 April 2019).",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "France Waived Rs 1100 Cr Tax Dues Of Anil Ambani, India's Defence Ministry Denies Any Connection With Rafale",
+          "outlet": "The Logical Indian",
+          "date": "2019-04-15",
+          "url": "https://thelogicalindian.com/anil-ambanis-firm/",
+          "type": "news",
+          "supports": "Reports Reliance offered EUR 7.6 million, refused by the authorities; a later EUR 91 million assessment for 2010-2012; first assessment given as 2007-2010.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s5",
+          "title": "Vente de Rafale à l'Inde: Paris a effacé la dette fiscale d'un proche de Modi",
+          "outlet": "Public Sénat (French, reporting Le Monde)",
+          "date": "2019-04-13",
+          "url": "https://www.publicsenat.fr/actualites/politique/vente-de-rafale-a-l-inde-paris-a-efface-la-dette-fiscale-d-un-proche-de-modi",
+          "type": "news",
+          "supports": "French-language report of Le Monde: settlement of EUR 7.6 million; Reliance's 'accessible à toutes les entreprises' wording; alleged Airbus email and Bercy meeting, both unproven.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anil_Ambani,_2012_(cropped).jpg?width=640",
+          "caption": "Anil Ambani, chairman of the Reliance Anil Dhirubhai Ambani Group.",
+          "credit": "Wikimedia Commons / Sourav Mishra / CC BY-SA 3.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Anil_Ambani,_2012_(cropped).jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "anil-ambani-reliance-defence-rafale-offset",
+          "why": "The Rafale offset partner story"
+        },
+        {
+          "to": "p-anil-ambani",
+          "why": "Owner of the French telecom unit"
+        }
+      ],
+      "tags": [
+        "rafale",
+        "anil-ambani",
+        "france",
+        "tax",
+        "le-monde"
+      ]
+    },
+    {
+      "id": "anil-ambani-group-bank-fraud-ed-cbi",
+      "chapter": "cronies",
+      "headline": "SBI tagged Anil Ambani's loans as fraud. ED arrested four aides.",
+      "dek": "A forensic audit flagged the SBI loans to Reliance Communications in 2020. SBI classed them as fraud in June 2025 and the CBI booked Ambani in August 2025. The ED arrested group aides through 2026 and the CBI has filed chargesheets, which do not name Ambani as reported. He denies wrongdoing.",
+      "dateStart": "2020-10",
+      "dateEnd": "2026-10",
+      "where": "National",
+      "money": {
+        "crore": 2929,
+        "label": "Rs 2,929 crore alleged SBI fraud in the CBI FIR of 21 August 2025"
+      },
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Courts refused to stay fraud tags. Chargesheets filed, aides arrested. Ambani denies wrongdoing.",
+      "whatHappened": [
+        {
+          "text": "A forensic auditor's report of 15 October 2020 first flagged alleged fraud in SBI's loans to Reliance Communications (RCom). In June 2025 SBI classified the RCom and Anil Ambani accounts as fraud, citing diverted funds, breached covenants and related-party deals.",
+          "sources": [
+            "s3",
+            "s1"
+          ]
+        },
+        {
+          "text": "On 21 August 2025 the CBI booked RCom and Ambani for allegedly defrauding SBI of more than Rs 2,929 crore and searched his home. IBTimes reported two days of CBI questioning; Patrika reported an 8-hour session.",
+          "sources": [
+            "s3",
+            "s6",
+            "s9"
+          ]
+        },
+        {
+          "text": "On 3 October 2025 the Bombay High Court dismissed Ambani's petition. It held that SBI had followed the RBI's July 2024 fraud-classification directions, and found 'no merit' in his complaints about process.",
+          "sources": [
+            "s1",
+            "s11"
+          ]
+        },
+        {
+          "text": "On 1 April 2026 a CBI FIR named Ambani over a Rs 3,750 crore LIC loss. In April the ED arrested aides Amitabh Jhunjhunwala and Amit Bapna. The ED says Rs 11,000 crore-plus became bad loans, diverted via shells.",
+          "sources": [
+            "s4",
+            "s6"
+          ]
+        },
+        {
+          "text": "On 16 April 2026 the Supreme Court refused to stay fraud tags by Bank of Baroda, Indian Overseas Bank and IDBI. His lawyer said Ambani wished to settle.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 12 June 2026 the ED arrested Satish Seth and Gautam Doshi, per Business Today. A PTI report of 9 August says Seth was arrested in July, so the date is disputed.",
+          "sources": [
+            "s5",
+            "s10"
+          ]
+        },
+        {
+          "text": "Inventiva reported a CBI chargesheet of 29 May 2026 in the RCom case, with 16 accused. A 3 October 2026 chargesheet in the Rs 3,750 crore LIC loss case did not name Ambani, Inventiva reported.",
+          "sources": [
+            "s7"
+          ]
+        },
+        {
+          "text": "On 13 July 2026 the Supreme Court, hearing a PIL, declined to say if the ED or CBI were probing Ambani. The Solicitor General said three of seven probes had chargesheets. Sibal objected to pressing for an arrest.",
+          "sources": [
+            "s8"
+          ]
+        },
+        {
+          "text": "On 8 August 2026 the ED filed a supplementary chargesheet in the RCom case naming the company, Seth, Doshi and Jhunjhunwala. The reported list does not name Ambani.",
+          "sources": [
+            "s10"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Ambani's team strongly denied all allegations. It says he was selectively singled out, that the SBI complaint covers matters more than ten years old, and that he was a non-executive director with no role in daily management. He says he left these boards in 2017. The group says Seth and Doshi no longer work for it. In July 2026 his lawyer told the Supreme Court the proceedings should not be used to press for one individual's arrest.",
+        "sources": [
+          "s3",
+          "s4",
+          "s5",
+          "s8"
+        ]
+      },
+      "verdict": "SBI called the group's loans fraud in 2025, and the CBI and ED have since booked Ambani and charged or arrested his aides and executives. Courts refused to stay the fraud tags. Ambani has not been named in the chargesheets reported so far. He denies wrongdoing, and no court has found him guilty of anything.",
+      "timeline": [
+        {
+          "date": "2020-10-15",
+          "kind": "report",
+          "text": "Forensic auditor's report flags the alleged SBI fraud.",
+          "source": "s3"
+        },
+        {
+          "date": "2025-06",
+          "kind": "probe",
+          "text": "SBI classifies RCom and Ambani loan accounts as fraud.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-08-21",
+          "kind": "probe",
+          "text": "CBI books RCom and Ambani for Rs 2,929 crore SBI fraud.",
+          "source": "s3"
+        },
+        {
+          "date": "2025-10-03",
+          "kind": "verdict",
+          "text": "Bombay High Court dismisses Ambani's plea against SBI fraud tag.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-04-01",
+          "kind": "probe",
+          "text": "CBI FIR names Ambani over Rs 3,750 crore LIC loss.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-04-15",
+          "kind": "arrest",
+          "text": "ED arrests Ambani aides Jhunjhunwala and Bapna.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-04-16",
+          "kind": "verdict",
+          "text": "Supreme Court refuses to stay fraud tags by three banks.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-05-29",
+          "kind": "chargesheet",
+          "text": "CBI files first RCom chargesheet naming 16 accused, per Inventiva.",
+          "source": "s7"
+        },
+        {
+          "date": "2026-06-12",
+          "kind": "arrest",
+          "text": "ED arrests Seth and Doshi; one report says Seth was arrested in July.",
+          "source": "s5"
+        },
+        {
+          "date": "2026-07-13",
+          "kind": "event",
+          "text": "Supreme Court declines to say if Ambani is being probed.",
+          "source": "s8"
+        },
+        {
+          "date": "2026-10-03",
+          "kind": "chargesheet",
+          "text": "CBI chargesheet on Rs 3,750 crore LIC loss; Ambani not named.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "p-anil-ambani",
+        "c-reliance-adag",
+        "i-ed",
+        "i-cbi",
+        "i-sbi",
+        "i-lic",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Bombay High Court dismisses Anil Ambani plea against SBI move to classify his loan account as fraud",
+          "outlet": "Bar & Bench",
+          "date": "2025-10-03",
+          "url": "https://www.barandbench.com/news/litigation/bombay-high-court-dismisses-anil-ambani-plea-against-sbi-move-to-classify-his-loan-account-as-fraud",
+          "type": "news",
+          "supports": "Bombay HC bench dismissed Ambani's plea; SBI tagged RCom and Ambani accounts as fraud in June 2025 on diversion of funds and related-party deals.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Supreme Court Dismisses Anil Ambani's Plea To Stay Fraud Classification Of Loan Accounts",
+          "outlet": "LiveLaw",
+          "date": "2026-04-16",
+          "url": "https://www.livelaw.in/amp/top-stories/supreme-court-dismisses-anil-ambanis-plea-to-stay-fraud-classification-of-loan-accounts-530484",
+          "type": "news",
+          "supports": "Supreme Court refused to stay fraud tags by Bank of Baroda, IOB and IDBI; recorded Ambani's wish to settle; CBI and ED probes continue.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "After CBI raids, ED slaps fresh money laundering case on Anil Ambani, RCom",
+          "outlet": "Business Today",
+          "date": "2025-09-10",
+          "url": "https://www.businesstoday.in/amp/india/story/after-cbi-raids-ed-slaps-fresh-money-laundering-case-on-anil-ambani-rcom-493304-2025-09-10",
+          "type": "news",
+          "supports": "CBI FIR of 21 August 2025 over Rs 2,929 crore SBI fraud; 2020 forensic audit; ED case; Ambani team's denial.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "ED arrests Amitabh Jhunjhunwala, Amit Bapna, close aides of Anil Ambani, in RHFL RCFL loan fraud case",
+          "outlet": "Business Today",
+          "date": "2026-04-15",
+          "url": "https://www.businesstoday.in/latest/corporate/story/ed-arrests-amitabh-jhunjhunwala-amit-bapna-close-aides-of-anil-ambani-in-rhfl-rcfl-loan-fraud-case-525865-2026-04-15",
+          "type": "news",
+          "supports": "ED arrests of two aides, Rs 11,000 crore NPA allegation, attachments, CBI FIR of 1 April 2026 on LIC loss; Ambani not reported arrested.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "ED arrests two Anil Ambani group veterans. Here's what investigators are alleging",
+          "outlet": "Business Today",
+          "date": "2026-06-15",
+          "url": "https://www.businesstoday.in/amp/latest/corporate/story/ed-arrests-two-anil-ambani-group-veterans-heres-what-investigators-are-alleging-536936-2026-06-15",
+          "type": "news",
+          "supports": "ED arrested Satish Seth and Gautam Doshi on 12 June 2026; group says neither is associated with it now.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "ED arrests Anil Ambani's top aides Amitabh Jhunjhunwala, Amit Bapna in RHFL case",
+          "outlet": "IBTimes India",
+          "date": "2026-04-16",
+          "url": "https://www.ibtimes.co.in/ed-arrests-anil-ambanis-top-aides-amitabh-jhunjhunwala-amit-bapna-rhfl-case-901160",
+          "type": "news",
+          "supports": "Ambani questioned two consecutive days by the CBI over the Rs 2,929.05 crore SBI case; LIC complaint of Rs 3,750 crore loss.",
+          "checked": true,
+          "archiveUrl": "https://web.archive.org/web/20260416103027/https://www.ibtimes.co.in/ed-arrests-anil-ambanis-top-aides-amitabh-jhunjhunwala-amit-bapna-rhfl-case-901160"
+        },
+        {
+          "id": "s7",
+          "title": "CBI Files Chargesheet In Anil Ambani Led RCom Case",
+          "outlet": "Inventiva",
+          "date": "2026-10-05",
+          "url": "https://www.inventiva.co.in/trends/cbi-files-chargesheet-in-anil-ambani-led-rcom-case/",
+          "type": "news",
+          "supports": "CBI chargesheet of 3 October 2026 in Mumbai special court on Rs 3,750 crore LIC loss names RCom, Jhunjhunwala, Joshi and a former LIC officer; Ambani not named. Mentions a first chargesheet of 29 May 2026 with 16 accused.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s8",
+          "title": "SC refuses to make specific remarks on whether ED/CBI are probing Anil Ambani in bank fraud case",
+          "outlet": "Webindia123 (news agency copy)",
+          "date": "2026-07-13",
+          "url": "https://news.webindia123.com/news/Articles/India/20260713/4474254.html",
+          "type": "news",
+          "supports": "13 July 2026: Supreme Court monitoring a PIL, Solicitor General says chargesheets filed in three of seven probes; Court declines to say if Ambani is being probed; Sibal objects to pressing for one arrest.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Anil Ambani in trouble, CBI questioned him for 8 hours",
+          "outlet": "Patrika (Hindi)",
+          "date": "2026-03-19",
+          "url": "https://www.patrika.com/national-news/anil-ambani-in-trouble-cbi-questioned-him-for-8-hours-learn-the-full-story-20438009",
+          "type": "news",
+          "supports": "Reports an 8-hour CBI questioning of Ambani on the Rs 2,929 crore SBI case. Conflicts with the two-day account in IBTimes.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        },
+        {
+          "id": "s10",
+          "title": "ED files chargesheets in 2 PMLA cases against Anil Ambani Group companies, ex-executives",
+          "outlet": "Pioneer (PTI)",
+          "date": "2026-08-09",
+          "url": "https://dailypioneer.com/news/ed-files-chargesheets-in-2-pmla-cases-against-anil-ambani-group-companies",
+          "type": "news",
+          "supports": "ED supplementary chargesheet of 8 August 2026 in the RCom case; named accused do not include Ambani. Says Seth left the group in 2025 and Doshi in 2020; reports Seth's arrest as July.",
+          "checked": true
+        },
+        {
+          "id": "s11",
+          "title": "Anil D. Ambani vs State Bank of India (Bombay High Court, WP 3037 of 2025, judgment of 3 October 2025)",
+          "outlet": "Indian Kanoon (Bombay High Court)",
+          "date": "2025-10-03",
+          "url": "https://indiankanoon.org/doc/52511014/",
+          "type": "court",
+          "supports": "Petition dismissed; SBI followed RBI Master Directions of 15 July 2024; 'there is no merit in the aforesaid petition' (para 47).",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Supreme Court Dismisses Anil Ambani's Plea To Stay Fraud Classification Of Loan Accounts",
+          "outlet": "LiveLaw",
+          "date": "2026-04-16",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-dismisses-anil-ambanis-plea-to-stay-fraud-classification-of-loan-accounts-530484",
+          "type": "court",
+          "supports": "\"by the Bank of Baroda, Indian Overseas Bank Ltd and the IDBI Bank Ltd\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anil_Ambani,_2012_(cropped).jpg?width=640",
+          "caption": "Anil Ambani, chairman of the Reliance Anil Dhirubhai Ambani Group.",
+          "credit": "Wikimedia Commons / Sourav Mishra / CC BY-SA 3.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Anil_Ambani,_2012_(cropped).jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "anil-ambani-reliance-defence-rafale-offset",
+          "why": "Rafale offset partner from late 2016"
+        },
+        {
+          "to": "p-anil-ambani",
+          "why": "Subject of the CBI and ED cases"
+        }
+      ],
+      "tags": [
+        "anil-ambani",
+        "rcom",
+        "sbi",
+        "ed",
+        "cbi",
+        "bank-fraud"
+      ]
+    },
+    {
+      "id": "jio-ad-modi-photo-2016",
+      "chapter": "cronies",
+      "headline": "Jio used Modi's photo in ads. Government said it knew. Apology followed.",
+      "dek": "Reliance Jio used Narendra Modi's photo in its September 2016 launch ads. A minister told Parliament the government was aware and the PMO had given no permission. The outcome was an apology in March 2017.",
+      "dateStart": "2016-09",
+      "dateEnd": "2017-03",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Notices sent, apologies given. Act allows fines up to Rs 500; none reported.",
+      "whatHappened": [
+        {
+          "text": "In September 2016 Reliance Jio ran 'Jio: Digital Life' ads with a photo of Narendra Modi, tying its 4G service to the government's Digital India project.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 2 December 2016 Rajyavardhan Rathore told the Rajya Sabha, in a written reply The Wire also reported, that the government knew of Jio's use of the Prime Minister's photographs. The PMO gave no permission.",
+          "sources": [
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "text": "In February 2017 the consumer affairs ministry sent notices to Jio and Paytm under the Emblems and Names (Prevention of Improper Use) Act, 1950, which bars commercial use of the Prime Minister's name and picture.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 10 March 2017 the government said both companies had apologised. The Act's penalty is a fine of up to Rs 500, The News Minute reported. No fine was reported.",
+          "sources": [
+            "s1",
+            "s2",
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The government said the PMO gave no permission and that the Directorate of Advertising and Visual Publicity does not release private ads. Jio and Paytm apologised, calling the use 'inadvertent'. Business Today reported that sources said Jio may have taken verbal approval from the PMO, with no written permission.",
+        "sources": [
+          "s1",
+          "s3"
+        ]
+      },
+      "verdict": "Jio put the Prime Minister's photo in its launch ads. The government told Parliament it knew. The only outcome in the record is an apology. The Act allows a fine of up to Rs 500, and none was reported.",
+      "timeline": [
+        {
+          "date": "2016-09",
+          "kind": "event",
+          "text": "Jio launch ads carry Modi's photo.",
+          "source": "s1"
+        },
+        {
+          "date": "2016-12-02",
+          "kind": "statement",
+          "text": "Minister tells Rajya Sabha government knew; PMO gave no permission.",
+          "source": "s3"
+        },
+        {
+          "date": "2017-02",
+          "kind": "probe",
+          "text": "Consumer affairs ministry sends notices to Jio and Paytm.",
+          "source": "s1"
+        },
+        {
+          "date": "2017-03-10",
+          "kind": "relief",
+          "text": "Jio and Paytm apologise; no penalty reported.",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "p-mukesh-ambani",
+        "c-reliance-jio",
+        "p-narendra-modi",
+        "i-parliament"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Reliance Jio, Paytm apologise over using PM Modi's photo in advertisements without permission",
+          "outlet": "Business Today",
+          "date": "2017-03-10",
+          "url": "https://businesstoday.in/latest/economy-politics/story/reliance-jio-paytm-apologise-over-using-pm-modis-photo-in-advertisements-without-permission-70506-2017-03-10",
+          "type": "news",
+          "supports": "Jio ran the September 2016 ad with Modi's photo; notices came in February 2017; both firms apologised; the Act gives a nominal penalty.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Reliance Jio, Paytm apologise for using Narendra Modi's picture in ads without permission",
+          "outlet": "Scroll.in",
+          "date": "2017-03-10",
+          "url": "https://scroll.in/latest/831462/scroll_in",
+          "type": "news",
+          "supports": "Both firms apologised after consumer affairs ministry notices under the 1950 Emblems and Names Act; companies might also face penalties.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "PMO did not give permission to use Narendra Modi's picture in Reliance Jio ads",
+          "outlet": "Scroll.in",
+          "date": "2016-12-02",
+          "url": "http://scroll.in/latest/823095/pmo-did-not-give-permission-to-use-narendra-modis-picture-in-reliance-jio-ads",
+          "type": "news",
+          "supports": "Rathore's written Rajya Sabha reply: government was aware of Jio's use of the photos; PMO gave no permission.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Jio's fine for not taking PMO permission for Modi's photo in ads? Upto Rs 500",
+          "outlet": "The News Minute",
+          "date": "2016-12-03",
+          "url": "https://www.thenewsminute.com/article/jios-fine-not-taking-pmo-permission-modis-photo-ads-upto-rs-500-53770",
+          "type": "news",
+          "supports": "Section 3 of the Emblems and Names Act: penalty is a fine which may extend to five hundred rupees. No fine reported.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s5",
+          "title": "No Permission Taken for Reliance Jio-Modi Advertisement, says Govt",
+          "outlet": "The Wire",
+          "date": "2016-12-02",
+          "url": "https://thewire.in/84049/no-permission-taken-reliance-jio-modi-advertisement-says-govt",
+          "type": "news",
+          "supports": "Independent report of the 2 December 2016 Rajya Sabha reply: government aware, no permission taken; minister said the Act could be invoked.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mukesh_Ambani.jpg?width=640",
+          "caption": "Mukesh Ambani, chairman of Reliance Industries, which owns Jio.",
+          "credit": "Wikimedia Commons / World Economic Forum / CC BY-SA 2.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mukesh_Ambani.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "jio-institute-eminence-tag-before-campus",
+          "why": "Another Reliance favour reported in the Modi years"
+        },
+        {
+          "to": "p-mukesh-ambani",
+          "why": "Owner of Jio"
+        }
+      ],
+      "tags": [
+        "jio",
+        "mukesh-ambani",
+        "modi",
+        "advertising",
+        "emblems-act"
+      ]
+    },
+    {
+      "id": "jio-institute-eminence-tag-before-campus",
+      "chapter": "cronies",
+      "headline": "Jio Institute was picked for eminence status in 2018, before it existed",
+      "dek": "In July 2018 a government panel picked Reliance's Jio Institute for the Institution of Eminence tag. The institute had no campus and almost no web presence. In March 2026 the government told Parliament it is not an Institution of Eminence.",
+      "dateStart": "2018-07",
+      "dateEnd": "2026-03",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Selected 2018 on conditions. Never formalised; Parliament told it is not an IoE.",
+      "whatHappened": [
+        {
+          "text": "In July 2018 an Empowered Expert Committee headed by former Chief Election Commissioner N Gopalaswami picked institutions for the Institution of Eminence tag. Of 11 greenfield applications, the ministry said only Jio met all conditions.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The Quint found almost nothing online for the institute. It had no website or Twitter handle, and its only Facebook page had 284 likes and linked to a dead URL.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Gopalaswami said Jio 'is not an institute of eminence yet'. It would get up to three years to meet conditions.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 10 July 2018 Higher Education Secretary R Subrahmanyam said Jio would get only a letter of intent. Its Karjat land was acquired, but the institution was not yet set up.",
+          "sources": [
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "text": "In a written Rajya Sabha reply reported on 25 March 2026, the education ministry said Jio Institute is not an Institution of Eminence. It has launched, but the status was never formalised.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "In December 2018 Business Today reported the proposed 800-acre Karjat site might move to Navi Mumbai, because it is close to the Matheran eco-sensitive zone.",
+          "sources": [
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The HRD Ministry said the tag was conditional and that an expert panel had made the decision. It said Jio was the only greenfield applicant to meet all conditions, and that the tag can be withdrawn if the institute fails within three years. Private institutions get no government funding under the scheme.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "A government panel picked Jio Institute for the eminence tag when it had no campus and almost no web page. The ministry said the 2018 status was conditional, with only a letter of intent. Parliament was told in March 2026 that it is not an Institution of Eminence.",
+      "timeline": [
+        {
+          "date": "2018-07-09",
+          "kind": "contract",
+          "text": "Panel selects Jio Institute under greenfield category.",
+          "source": "s1"
+        },
+        {
+          "date": "2018-07-10",
+          "kind": "statement",
+          "text": "Ministry says Jio gets only a letter of intent.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-03-25",
+          "kind": "report",
+          "text": "Rajya Sabha reply: Jio Institute is not an Institution of Eminence.",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "p-mukesh-ambani",
+        "c-reliance-industries",
+        "p-n-gopalaswami",
+        "i-education-ministry",
+        "i-parliament"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Jio Institute of Eminence: questions on selection",
+          "outlet": "The Quint",
+          "date": "2018-07-09",
+          "url": "https://www.thequint.com/news/education/jio-institute-of-eminence-questions",
+          "type": "news",
+          "supports": "Selection process: 11 greenfield applications, only Jio met conditions; Gopalaswami headed panel; Jio had almost no web presence; private institutes get no funding.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "'Institution of Eminence' status for Jio Institute is conditional, says HRD ministry",
+          "outlet": "Scroll.in",
+          "date": "2018-07-10",
+          "url": "https://scroll.in/latest/885997/scroll_in",
+          "type": "news",
+          "supports": "Ministry says tag is conditional, Jio gets a letter of intent, land at Karjat acquired but the institution is not set up.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Jio Institute not an Institute of Eminence, education ministry clarifies in Rajya Sabha",
+          "outlet": "Careers360",
+          "date": "2026-03-25",
+          "url": "https://news.careers360.com/jio-institute-not-institute-of-eminence-ioe-education-ministry-clarifies-satya-bharti-rajya-sabha",
+          "type": "news",
+          "supports": "March 2026 written Rajya Sabha reply: Jio Institute is not an IoE; it was picked in 2018 but the status was never formalised.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Institute of Eminence: Ambanis may build Jio University campus in Navi Mumbai",
+          "outlet": "Business Today",
+          "date": "2018-12-31",
+          "url": "https://www.businesstoday.in/amp/latest/economy-politics/story/institute-of-eminence-ambanis-may-build-jio-university-campus-navi-mumbai-124335-2018-12-31",
+          "type": "news",
+          "supports": "Proposed 800-acre Karjat site may have to be relocated near Matheran Eco-Sensitive Zone; committee had not been told of any change, per Gopalaswami.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "How A Non-Existent Jio Institute Got 'Institute Of Eminence' Tag: A Factfile",
+          "outlet": "BOOM Live",
+          "date": "2018-07-10",
+          "url": "https://www.boomlive.in/how-a-non-existent-jio-institute-got-institute-of-eminence-tag-a-factfile",
+          "type": "news",
+          "supports": "Lists six IoEs announced by Javadekar, including Jio; government said Jio gets only a 'Letter of Intent' and the tag only after set-up in three years.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mukesh_Ambani.jpg?width=640",
+          "caption": "Mukesh Ambani, chairman of Reliance Industries, which owns Jio.",
+          "credit": "Wikimedia Commons / World Economic Forum / CC BY-SA 2.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mukesh_Ambani.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "jio-ad-modi-photo-2016",
+          "why": "Same group, same years, same government"
+        },
+        {
+          "to": "p-mukesh-ambani",
+          "why": "Reliance chairman behind Jio"
+        }
+      ],
+      "tags": [
+        "jio-institute",
+        "institution-of-eminence",
+        "mukesh-ambani",
+        "education",
+        "ugc"
+      ]
+    },
+    {
+      "id": "kg-d6-gas-migration-reliance-ongc-mediation",
+      "chapter": "cronies",
+      "headline": "Government claims USD 2.81 billion from Reliance over ONGC gas. Now mediation",
+      "dek": "The Petroleum Ministry says Reliance produced gas that migrated from ONGC's block. A tribunal sided with Reliance in 2018. The Delhi High Court reversed that in February 2025. In October 2026 the Supreme Court sent the dispute to mediation.",
+      "dateStart": "2013-07",
+      "dateEnd": "2026-10",
+      "where": "National",
+      "money": {
+        "crore": 25983,
+        "label": "USD 2.81 billion government claim (about Rs 25,983 crore, per IANS), Rajya Sabha answer of 16 March 2026"
+      },
+      "evidence": "court",
+      "outcome": "pending",
+      "outcomeText": "Delhi High Court set aside Reliance's win. Supreme Court sent it to mediation, October 2026.",
+      "whatHappened": [
+        {
+          "text": "On 22 July 2013 ONGC wrote to the government that gas pools in its blocks and Reliance's KG-D6 block were continuous, so gas had migrated. Reliance had started commercial production on 1 April 2009.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "An independent study by DeGolyer and MacNaughton (19 November 2015) found the reservoirs connected. On 3 November 2016 the government's demand notice sought USD 1.552 billion plus USD 174.9 million from Reliance, following the Shah Committee report.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Reliance went to arbitration in November 2016. On 24 July 2018 the tribunal ruled 2:1 for Reliance. A single Delhi High Court judge upheld the award on 9 May 2023.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 14 February 2025 a Delhi High Court division bench set the award aside for patent illegality. It held Reliance's breach was material and that government silence cannot be presumed to be permission.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Reliance appealed to the Supreme Court. On 30 October 2026 the Supreme Court referred the dispute to mediation under former judge Ranjana Prakash Desai, with no deadline. Reliance's counsel said it is willing to mediate.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 16 March 2026 a Rajya Sabha written answer put the government's claim at USD 2.81 billion, which it said was sub judice before the Supreme Court. IANS reported the answer.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "KG-D6 was awarded to Reliance and Niko in 2000. BP later bought a 30 per cent stake, PTI reported.",
+          "sources": [
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Reliance argued that it was entitled to produce all hydrocarbons from wells in its own contract area, including any that migrated, and that the government had reviewed and approved its operations. The majority of the arbitral tribunal held any breach was not material.",
+        "sources": [
+          "s1",
+          "s3"
+        ]
+      },
+      "verdict": "A High Court found Reliance's breach was material and threw out the award. Ten years after the demand, the Supreme Court has sent the dispute, over a claim now put at USD 2.81 billion, into mediation with no deadline. The Supreme Court has not ruled on liability, and the appeal remains open.",
+      "timeline": [
+        {
+          "date": "2013-07-22",
+          "kind": "report",
+          "text": "ONGC tells government gas has migrated into Reliance's block.",
+          "source": "s1"
+        },
+        {
+          "date": "2016-08-29",
+          "kind": "report",
+          "text": "Shah Committee report. Demand notice follows on 3 November 2016.",
+          "source": "s1"
+        },
+        {
+          "date": "2018-07-24",
+          "kind": "verdict",
+          "text": "Arbitral tribunal rules 2:1 for Reliance.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-05-09",
+          "kind": "verdict",
+          "text": "Delhi High Court single judge upholds award.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-02-14",
+          "kind": "verdict",
+          "text": "Division bench sets award aside for patent illegality.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-10-30",
+          "kind": "verdict",
+          "text": "Supreme Court refers dispute to mediation under Justice Ranjana Desai.",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "p-mukesh-ambani",
+        "c-reliance-industries",
+        "i-ongc",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Union of India v. Reliance Industries Limited, FAO(OS)(COMM) 201/2023",
+          "outlet": "Delhi High Court",
+          "date": "2025-02-14",
+          "url": "https://delhihighcourt.nic.in/app/showFileJudgment/59114022025FAC2012023_201510.pdf",
+          "type": "court",
+          "supports": "Division bench judgment: ONGC's 2013 letter, Shah Committee, USD demand notice, 2018 award 2:1, 2023 single judge order, and setting aside of the award.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Delhi High Court: patent illegality, court can set aside arbitral award in appeal under Section 37",
+          "outlet": "LiveLaw",
+          "date": "2025-02-20",
+          "url": "https://www.livelaw.in/amp/arbitration-cases/delhi-high-court-light-patent-illegality-court-can-set-aside-arbitral-award-appeal-us-37-ac-284467",
+          "type": "news",
+          "supports": "Reports the 14 February 2025 judgment: award set aside; breach material; public trust doctrine; government silence is not permission.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Supreme Court refers Reliance-government dispute over KG basin gas extraction to mediation by Justice RP Desai",
+          "outlet": "LiveLaw",
+          "date": "2026-10-30",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-refers-reliance-government-dispute-over-kg-basin-gas-extraction-to-mediation-by-justice-rp-desai-556596",
+          "type": "news",
+          "supports": "Supreme Court order referring the dispute to mediation under former judge Ranjana Desai; both sides had sought adjournments to explore settlement.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Supreme Court refers Reliance's Rs 12,800 crore KG basin gas dispute with Centre to mediation",
+          "outlet": "Free Press Journal",
+          "date": "2026-10-30",
+          "url": "https://www.freepressjournal.in/business/supreme-court-refers-reliances-12800-crore-kg-basin-gas-dispute-with-centre-to-mediation",
+          "type": "news",
+          "supports": "Mediation has no deadline; Kapil Sibal said Reliance is willing. Reports Rs 12,800 crore as the dispute's size.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Govt has claimed $2.81 bn from Reliance, BP for allegedly siphoning ONGC gas: minister",
+          "outlet": "IANS",
+          "date": "2026-03-16",
+          "url": "https://www.ianslive.in/govt-has-claimed-281-bn-from-reliance-bp-for-allegedly-siphoning-ongc-gas-minister--20260316151804",
+          "type": "news",
+          "supports": "Report of the 16 March 2026 Rajya Sabha answer by MoS Petroleum Suresh Gopi: claim of USD 2.81 billion, sub judice before the Supreme Court. sansad.in text not reached.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Setback for Mukesh Ambani, Reliance, its partner BP lose decade-old gas migration dispute",
+          "outlet": "Zee Business (PTI)",
+          "date": "2025-02-16",
+          "url": "https://www.zeebiz.com/companies/news-reliance-bp-lose-decade-old-gas-migration-dispute-347401",
+          "type": "news",
+          "supports": "PTI explainer: KG-D6 awarded to Reliance and Niko in 2000; BP bought a 30 per cent stake more than a decade later.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://delhihighcourt.nic.in/app/showFileJudgment/59114022025FAC2012023_201510.pdf",
+          "caption": "Delhi High Court judgment of 14 February 2025 setting aside the arbitral award in Reliance's favour.",
+          "credit": "Delhi High Court"
+        },
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mukesh_Ambani.jpg?width=640",
+          "caption": "Mukesh Ambani, chairman of Reliance Industries, which owns Jio.",
+          "credit": "Wikimedia Commons / World Economic Forum / CC BY-SA 2.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mukesh_Ambani.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "jio-ad-modi-photo-2016",
+          "why": "Other Reliance dealings with the Modi government"
+        },
+        {
+          "to": "p-mukesh-ambani",
+          "why": "Reliance chairman"
+        }
+      ],
+      "tags": [
+        "kg-d6",
+        "ongc",
+        "reliance",
+        "gas-migration",
+        "arbitration",
+        "mediation"
+      ]
+    },
+    {
+      "id": "patanjali-land-discounts-bjp-states",
+      "chapter": "cronies",
+      "headline": "Reuters estimated Patanjali got Rs 297 crore in BJP-state land discounts",
+      "dek": "A May 2017 Reuters review estimated more than USD 46 million in land discounts for Ramdev's company in BJP-ruled states since Modi took office. In Nagpur, 230 acres went to Patanjali, the sole bidder, at about a quarter of the going rate.",
+      "dateStart": "2016-09",
+      "dateEnd": "2017-05",
+      "where": "Madhya Pradesh, Maharashtra",
+      "money": {
+        "crore": 297,
+        "label": "USD 46 million (about Rs 297 crore) in land discounts, Reuters estimate, May 2017"
+      },
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Allotments went ahead. Bombay HC sought an affidavit; no merits finding.",
+      "whatHappened": [
+        {
+          "text": "In September 2016 the Madhya Pradesh government allotted Patanjali 40 acres at Pithampur near Indore for Rs 10 crore, or Rs 25 lakh an acre. A Congress spokesperson said the BJP government looked 'particularly favourable' to the company.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "In Maharashtra, the airport development corporation gave Patanjali 230 acres at MIHAN, Nagpur, for Rs 58.63 crore on a 66-year lease. Its going rate was Rs 1 crore an acre. Patanjali was the sole bidder.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Principal secretary Bijay Kumar questioned the allotment method, and was transferred three weeks later. Reports citing TOI say he had questioned the 75% discount.",
+          "sources": [
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "text": "On 5 May 2017 the Bombay High Court, on a petition by Congress leader Sanjay Nirupam, asked Maharashtra for an affidavit with all papers on the allotment. It made no finding on the merits.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 24 May 2017 Reuters reported that Patanjali had received an estimated USD 46 million, about Rs 297 crore, in discounts on land in BJP-ruled states since Modi took office. It used state records, interviews and real estate estimates.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Two RTI information officers who released the MADC documents were transferred 12 days after a 3 March 2017 hearing, The Logical Indian reported.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "By June 2021 the MIHAN food park had not started production. The MADC board extended the first-phase deadline to 31 December, Nagpur Today reported.",
+          "sources": [
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Chief Minister Devendra Fadnavis, who heads the Maharashtra airport corporation, said the process was transparent with open bids and that the officer's transfer was routine. MADC said the price followed a sub-committee recommendation and Patanjali was the sole bidder. Madhya Pradesh said food processing units get concessional land under state policy, and Patanjali promised Rs 500 crore of investment and about 5,000 jobs.",
+        "sources": [
+          "s2",
+          "s3"
+        ]
+      },
+      "verdict": "Reuters estimated about Rs 297 crore in land discounts for Ramdev's company in BJP-ruled states. In Nagpur, an official who questioned the allotment method was transferred three weeks later. The state called the process transparent.",
+      "timeline": [
+        {
+          "date": "2016-09-09",
+          "kind": "contract",
+          "text": "Madhya Pradesh allots 40 acres at Pithampur at Rs 25 lakh an acre.",
+          "source": "s3"
+        },
+        {
+          "date": "2017-03-08",
+          "kind": "report",
+          "text": "Outlook reports Nagpur MIHAN land at Rs 58.63 crore for 230 acres.",
+          "source": "s2"
+        },
+        {
+          "date": "2017-05-05",
+          "kind": "probe",
+          "text": "Bombay HC asks Maharashtra for an affidavit on the Patanjali allotment.",
+          "source": "s4"
+        },
+        {
+          "date": "2017-05-24",
+          "kind": "report",
+          "text": "Reuters estimates USD 46 million of land discounts in BJP states.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "p-baba-ramdev",
+        "p-acharya-balkrishna",
+        "c-patanjali-ayurved",
+        "p-devendra-fadnavis",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Ramdev's Patanjali benefited from USD 46 million in discounted land acquisitions in BJP states: Reuters",
+          "outlet": "Scroll.in",
+          "date": "2017-05-24",
+          "url": "https://scroll.in/latest/838584/scroll_in",
+          "type": "news",
+          "supports": "Summarises Reuters: over USD 46 million (about Rs 297 crore) of land discounts in BJP states since Modi took office, from documents and interviews.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Maharashtra gifts Ramdev land for food park at 75% discount, transfers official who questioned it",
+          "outlet": "Outlook",
+          "date": "2017-03-08",
+          "url": "https://www.outlookindia.com/national/maharashtra-gifts-ramdev-land-for-food-park-at-75-discount-transfers-official-wh-news-298174",
+          "type": "news",
+          "supports": "230 acres at MIHAN for Rs 58.63 crore against going rate of Rs 1 crore an acre; sole bidder; officer transferred; Fadnavis's reply.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "MP govt allots 40 acres at Rs 10 cr to Patanjali Ayurved in Indore",
+          "outlet": "The Quint",
+          "date": "2016-09-09",
+          "url": "https://www.thequint.com/news/india/mp-govt-allots-40-acre-land-at-rs10-cr-to-patanjali-ayurved-indore-food-processing-unit-employment",
+          "type": "news",
+          "supports": "40 acres at Pithampur for Rs 10 crore, Rs 25 lakh an acre; state's concessional-land rationale; Congress criticism; Patanjali's investment promises.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Was Patanjali allotted land at a throwaway price? Bombay HC asks Maha govt",
+          "outlet": "Business Standard (PTI)",
+          "date": "2017-05-05",
+          "url": "https://www.business-standard.com/amp/article/companies/was-patanjali-allotted-land-at-a-throwaway-price-bombay-hc-asks-maha-govt-117050501045_1.html",
+          "type": "news",
+          "supports": "5 May 2017 hearing on Congress leader Sanjay Nirupam's petition: court asked the state for an affidavit with all papers on the allotment. Report of the hearing, not the order; no finding on the merits.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Land Given At 75% Discount To Patanjali, RTI Officers Who Made The Information Public Transferred",
+          "outlet": "The Logical Indian",
+          "date": "2017-10-20",
+          "url": "https://thelogicalindian.com/ramdev-baba-patanjali-land/",
+          "type": "news",
+          "supports": "Citing TOI: Bijay Kumar shunted after questioning the 75% discount basis; two RTI officers who released MADC documents transferred 12 days after a 3 March 2017 hearing.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s6",
+          "title": "Patanjali's project in Nagpur yet to see light even four years after deal",
+          "outlet": "Nagpur Today",
+          "date": "2021-06-21",
+          "url": "https://www.nagpurtoday.in/patanjalis-project-in-nagpur-yet-to-see-light-even-four-years-after-deal/",
+          "type": "news",
+          "supports": "MIHAN project not producing four years after the deal; first-phase deadline extended to 31 December; MADC MD said Rs 500 crore invested.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s20",
+          "title": "Ramdev aide got Uttarakhand project after only firms controlled by him bid",
+          "outlet": "Scroll / Indian Express",
+          "date": "2025-09-12",
+          "url": "https://scroll.in/latest/1086508/ramdev-aide-balkrishna-got-uttarakhand-project-after-only-firms-controlled-by-him-bid-reports-indian-express",
+          "type": "news",
+          "supports": "\"The government agreed to provide to the successful bidder 142 acres of land\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baba_Ramdev.jpg?width=640",
+          "caption": "Baba Ramdev, co-founder of Patanjali Ayurved.",
+          "credit": "Wikimedia Commons / Mukesh.kfc / CC0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Baba_Ramdev.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "patanjali-coronil-minister-event-feb-2021",
+          "why": "Same company, ministers on stage in 2021"
+        },
+        {
+          "to": "patanjali-supreme-court-contempt-misleading-ads",
+          "why": "Supreme Court contempt case over its ads"
+        },
+        {
+          "to": "p-devendra-fadnavis",
+          "why": "Maharashtra CM who defended the Nagpur allotment"
+        }
+      ],
+      "tags": [
+        "patanjali",
+        "ramdev",
+        "land",
+        "mihan",
+        "madhya-pradesh",
+        "reuters"
+      ]
+    },
+    {
+      "id": "patanjali-coronil-minister-event-feb-2021",
+      "chapter": "cronies",
+      "headline": "Two Union ministers sat beside Ramdev's Coronil claim. WHO denied it",
+      "dek": "On 19 February 2021 Ramdev released a research paper calling Coronil evidence-based COVID medicine, with Harsh Vardhan and Nitin Gadkari on stage. Patanjali claimed a WHO certificate. The WHO said it had certified no traditional medicine for COVID.",
+      "dateStart": "2021-01",
+      "dateEnd": "2021-02",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "No action on the ministers reported. Supreme Court later pulled up Patanjali over ads.",
+      "whatHappened": [
+        {
+          "text": "Coronil was first launched in June 2020 as a COVID cure. Uttarakhand's Ayush department said it was licensed only as an immunity booster, and Maharashtra banned it.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 14 January 2021 a deputy adviser in the Union Ayush ministry wrote to Uttarakhand's licensing authority seeking an upgrade 'without claiming cure'. Uttarakhand then licensed Coronil as a 'supporting measure' with the same formula.",
+          "sources": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "text": "On 19 February 2021 Ramdev presented Coronil in Delhi with Union Health Minister Harsh Vardhan and Transport Minister Nitin Gadkari on stage. Banners read 'Corona ki dawai, Patanjali ne banai'.",
+          "sources": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "text": "Patanjali claimed WHO certification. The WHO's South Asia office said it had not reviewed or certified the effectiveness of any traditional medicine for COVID-19. The certificate Patanjali cited was issued by India's drug controller, not the WHO.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 22 February 2021 the Indian Medical Association called the WHO claim a 'blatant lie' and questioned Harsh Vardhan's role. In May 2021 Haryana's BJP government planned to spend about Rs 2.5 crore on free Coronil kits.",
+          "sources": [
+            "s3",
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Patanjali said the 'WHO GMP compliant CoPP certificate' for Coronil was issued by India's drug controller (DCGI) and not by the WHO. The Ayush ministry recognised Coronil only as a 'supporting measure' in COVID-19, not as a cure.",
+        "sources": [
+          "s2"
+        ]
+      },
+      "mediaSpin": {
+        "who": "India TV, News Nation, News18 Hindi, Asianet News",
+        "claim": "Coronil had been certified or recognised by the WHO.",
+        "reality": "The WHO said it had not reviewed or certified any traditional medicine for COVID-19. The certificate came from India's drug controller.",
+        "sources": [
+          "s2"
+        ]
+      },
+      "verdict": "Two Union ministers shared a stage with a COVID pill pitch. Channels reported a WHO certification; the WHO said it had certified no traditional medicine. The Ayush ministry had sought the licence upgrade five weeks earlier.",
+      "timeline": [
+        {
+          "date": "2021-01-14",
+          "kind": "contract",
+          "text": "Union Ayush ministry official asks Uttarakhand to upgrade Coronil licence.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-02",
+          "kind": "contract",
+          "text": "Uttarakhand licenses Coronil as a 'supporting measure' (exact day unverified).",
+          "source": "s5"
+        },
+        {
+          "date": "2021-02-19",
+          "kind": "event",
+          "text": "Ramdev presents Coronil with Harsh Vardhan and Gadkari on stage.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-02-21",
+          "kind": "report",
+          "text": "Fact-check: WHO has not certified Coronil; TV outlets got it wrong.",
+          "source": "s2"
+        },
+        {
+          "date": "2021-02-22",
+          "kind": "statement",
+          "text": "IMA calls WHO claim a 'blatant lie', questions Harsh Vardhan.",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "p-baba-ramdev",
+        "c-patanjali-ayurved",
+        "p-harsh-vardhan",
+        "p-nitin-gadkari",
+        "i-ima"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Ramdev deceptively sold Coronil as a Covid cure. Guess who enabled him?",
+          "outlet": "Newslaundry",
+          "date": "2022-08-25",
+          "url": "https://www.newslaundry.com/2024/04/13/2022/08/25/ramdev-deceptively-sold-coronil-as-a-covid-cure-guess-who-enabled-him",
+          "type": "investigation",
+          "supports": "Ayush ministry letter of 14 January 2021, Uttarakhand licence of 5 February 2021, the February event with two Union ministers, WHO reaction, IMA petition.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Indian news outlets falsely claim Coronil got WHO recognition",
+          "outlet": "The Quint WebQoof",
+          "date": "2021-02-21",
+          "url": "https://thequint.com/news/webqoof/indian-news-outlets-falsely-claim-coronil-got-who-recognition",
+          "type": "factcheck",
+          "supports": "Names India TV, News Nation, News18 Hindi and Asianet as carrying the false WHO claim; WHO statement; certificate was from DCGI.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Shocked at Patanjali's blatant lie of WHO certification, says IMA",
+          "outlet": "Business Standard",
+          "date": "2021-02-22",
+          "url": "https://business-standard.com/article/companies/shocked-at-patanjali-s-blatant-lie-of-who-certification-says-ima-121022201380_1.html",
+          "type": "news",
+          "supports": "IMA statement calling the WHO certification claim a blatant lie and demanding an explanation from Harsh Vardhan.",
+          "checked": false
+        },
+        {
+          "id": "s4",
+          "title": "Ramdev releases paper on Patanjali's first proof-based Covid drug Coronil",
+          "outlet": "Business Standard",
+          "date": "2021-02-19",
+          "url": "https://business-standard.com/article/current-affairs/ramdev-releases-paper-on-patanjali-s-1st-proof-based-covid-drug-coronil-coronavirus-treatment-121021900404_1.html",
+          "type": "news",
+          "supports": "Report of the 19 February 2021 event where Ramdev released a research paper on Coronil.",
+          "checked": false
+        },
+        {
+          "id": "s5",
+          "title": "Coronil approved as supporting measure in Covid management: MoS Health",
+          "outlet": "Business Standard (report of Lok Sabha written reply, 23 July 2021)",
+          "date": "2021-07-23",
+          "url": "https://www.business-standard.com/article/current-affairs/coronil-approved-as-supporting-measure-in-covid-management-mos-health-121072301400_1.html",
+          "type": "news",
+          "supports": "Uttarakhand licence 'as supporting measure ... without claiming cure' after AYUSH advice. Report of the Lok Sabha reply; the sansad.in text was not reached, so typed as news. Gives no licence date.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "State to spend Rs 2.5 cr on Coronil kits",
+          "outlet": "The Tribune",
+          "date": "2021-05-26",
+          "url": "https://www.tribuneindia.com/news/haryana/state-to-spend-rs2-5-cr-on-coronil-kits-258500",
+          "type": "news",
+          "supports": "May 2021: Haryana to spend about Rs 2.5 crore on Coronil kits to be distributed free among Covid patients.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baba_Ramdev.jpg?width=640",
+          "caption": "Baba Ramdev, co-founder of Patanjali Ayurved.",
+          "credit": "Wikimedia Commons / Mukesh.kfc / CC0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Baba_Ramdev.jpg"
+        },
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Harsh_Vardhan_in_2017.jpg?width=640",
+          "caption": "Harsh Vardhan, then Union Health Minister, who was on stage at the Coronil event.",
+          "credit": "Wikimedia Commons / Ministry of Science and Technology (PIB) / GODL-India",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Harsh_Vardhan_in_2017.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "patanjali-supreme-court-contempt-misleading-ads",
+          "why": "Court later punished the company's misleading ads"
+        },
+        {
+          "to": "patanjali-land-discounts-bjp-states",
+          "why": "Same company, land discounts in BJP states"
+        },
+        {
+          "to": "p-harsh-vardhan",
+          "why": "Health Minister on stage"
+        }
+      ],
+      "tags": [
+        "patanjali",
+        "coronil",
+        "ramdev",
+        "covid",
+        "who",
+        "harsh-vardhan",
+        "gadkari"
+      ]
+    },
+    {
+      "id": "patanjali-supreme-court-contempt-misleading-ads",
+      "chapter": "cronies",
+      "headline": "Supreme Court found Patanjali breached its undertaking. Contempt closed on apology.",
+      "dek": "Patanjali promised the Supreme Court on 21 November 2023 to stop misleading medical claims, then ran an ad on 4 December. Judges asked why the Union government did nothing. The contempt case ended on 13 August 2024 with the court accepting an unqualified apology.",
+      "dateStart": "2023-11",
+      "dateEnd": "2024-08",
+      "where": "National",
+      "evidence": "court",
+      "outcome": "partial-action",
+      "outcomeText": "Contempt closed 13 August 2024 on apologies and undertakings. Court warned of grave consequences.",
+      "whatHappened": [
+        {
+          "text": "On 21 November 2023 Patanjali undertook in the Supreme Court not to make casual statements claiming medicinal efficacy or against any system of medicine. An advertisement on 4 December breached that undertaking.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "On 2 April 2024 the bench of Justices Hima Kohli and Ahsanuddin Amanullah called Balkrishna's apology 'perfunctory'. Justice Kohli said: 'You violated the solemn undertaking with impunity.' She also questioned the Union government for not acting.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The court also asked why the Ayush ministry had not told the public that ayurvedic products are at best a supplement to other medicines. Justice Kohli objected strongly to the disparagement of other systems of medicine.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 10 April 2024 the court, per Scroll, refused a second apology and called the conduct 'wilful, deliberate disobedience of the undertaking'.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 13 August 2024 the court held the initial conduct violated the undertakings, accepted the apology and newspaper advertisements, and closed the case, warning of grave consequences for any breach.",
+          "sources": [
+            "s4",
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "text": "On 6 August 2024 a separate order told IMA chief RV Asokan to publish an apology for his remarks on the case.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Balkrishna said in a six-page affidavit that he regretted the ads and that they were issued 'inadvertently'. Patanjali later published apologies in newspapers. The court said Ramdev and Balkrishna had made sincere efforts to make amends, though it also said the apology came belatedly.",
+        "sources": [
+          "s1",
+          "s2",
+          "s6"
+        ]
+      },
+      "verdict": "Patanjali ran the ads after promising the Supreme Court it would not. Judges asked why the Union government did nothing. The Court closed the case in August 2024 on newspaper apologies, with a warning.",
+      "timeline": [
+        {
+          "date": "2023-11-21",
+          "kind": "event",
+          "text": "Patanjali gives undertaking to the Supreme Court.",
+          "source": "s2"
+        },
+        {
+          "date": "2023-12-04",
+          "kind": "event",
+          "text": "Patanjali ad breaches the undertaking.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-04-02",
+          "kind": "verdict",
+          "text": "Court calls apology 'perfunctory', questions Union government.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-04-10",
+          "kind": "verdict",
+          "text": "Court rejects second apology: 'wilful, deliberate disobedience'.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-08-13",
+          "kind": "relief",
+          "text": "Contempt proceedings closed on apology and undertakings.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-baba-ramdev",
+        "p-acharya-balkrishna",
+        "c-patanjali-ayurved",
+        "i-supreme-court",
+        "i-ima"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "'Humbug': SC slams Patanjali over perfunctory apology for misleading ads",
+          "outlet": "ThePrint",
+          "date": "2024-04-02",
+          "url": "https://theprint.in/judiciary/humbug-sc-slams-patanjali-over-perfunctory-apology-for-misleading-ads/2024299",
+          "type": "news",
+          "supports": "2 April 2024 hearing: 'perfunctory' apology, Balkrishna affidavit, Justice Kohli questions the Centre and the Ayush ministry.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Supreme Court closes contempt case against Ramdev, Patanjali Ayurved about misleading ads",
+          "outlet": "Scroll.in",
+          "date": "2024-08-13",
+          "url": "https://scroll.in/latest/1071975/scroll_in",
+          "type": "news",
+          "supports": "13 August 2024 order: contempt closed, warning of grave consequences, apology ads, IMA president told to apologise.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "SC rejects Patanjali's second apology, says company showed 'wilful, deliberate disobedience'",
+          "outlet": "Scroll.in",
+          "date": "2024-04-10",
+          "url": "https://scroll.in/latest/1066471/scroll_in",
+          "type": "news",
+          "supports": "10 April 2024: second apology refused; breach of 21 November undertaking by the 4 December ad.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "In re Patanjali Ayurved Limited, Suo Motu Contempt Petition (Civil) No. 4 of 2024 (judgment, 13 August 2024)",
+          "outlet": "Supreme Court of India",
+          "date": "2024-08-13",
+          "url": "https://api.sci.gov.in/supremecourt/2024/35078/35078_2024_9_1501_54748_Judgement_13-Aug-2024.pdf",
+          "type": "court",
+          "supports": "Conduct before the apology violated the undertakings; Court accepted the apology, closed the matter and warned of grave consequences for future breach (paras 60 to 62).",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Patanjali case: SC directs IMA chief to publish apology in newspapers for remarks on proceedings",
+          "outlet": "Scroll.in (reprinting Bar and Bench / PTI)",
+          "date": "2024-08-06",
+          "url": "https://scroll.in/latest/1071711/patanjali-case-sc-directs-ima-chief-to-publish-apology-in-newspapers-for-remarks-on-proceedings",
+          "type": "news",
+          "supports": "Order of 6 August 2024 directing IMA chief RV Asokan to publish his own apology for remarks on the case.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "'Not off the hook': Supreme Court to Patanjali founders Baba Ramdev, Acharya Balkrishna",
+          "outlet": "The Tribune",
+          "date": "2024-04-17",
+          "url": "https://www.tribuneindia.com/news/india/not-off-the-hook-supreme-court-to-patanjali-founders-611433",
+          "type": "news",
+          "supports": "16 April 2024: Ramdev and Balkrishna apologised in person; court said 'We are not saying we will forgive you'. Shows the court's reservations.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Baba_Ramdev.jpg?width=640",
+          "caption": "Baba Ramdev, co-founder of Patanjali Ayurved.",
+          "credit": "Wikimedia Commons / Mukesh.kfc / CC0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Baba_Ramdev.jpg"
+        },
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2024/35078/35078_2024_9_1501_54748_Judgement_13-Aug-2024.pdf",
+          "caption": "Supreme Court order of 13 August 2024 closing the contempt proceedings against Patanjali, Ramdev and Balkrishna.",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "patanjali-coronil-minister-event-feb-2021",
+          "why": "Earlier claims, with Union ministers on stage"
+        },
+        {
+          "to": "patanjali-land-discounts-bjp-states",
+          "why": "Same company, land discounts in BJP states"
+        }
+      ],
+      "tags": [
+        "patanjali",
+        "supreme-court",
+        "contempt",
+        "misleading-ads",
+        "ima",
+        "ayush"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "p-anil-ambani",
+      "name": "Anil Ambani",
+      "type": "person",
+      "role": "Chairman of the Reliance Anil Dhirubhai Ambani Group; Rafale offset partner via Reliance Defence.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Anil_Ambani,_2012_(cropped).jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Sourav Mishra / CC BY-SA 3.0"
+    },
+    {
+      "id": "p-mukesh-ambani",
+      "name": "Mukesh Ambani",
+      "type": "person",
+      "role": "Chairman of Reliance Industries, owner of Jio; India's richest businessman.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mukesh_Ambani.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / World Economic Forum / CC BY-SA 2.0"
+    },
+    {
+      "id": "p-narendra-modi",
+      "name": "Narendra Modi",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Prime Minister of India since May 2014."
+    },
+    {
+      "id": "p-devendra-fadnavis",
+      "name": "Devendra Fadnavis",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP leader; Maharashtra Chief Minister 2014 to 2019 and again from December 2024."
+    },
+    {
+      "id": "p-francois-hollande",
+      "name": "Francois Hollande",
+      "type": "person",
+      "role": "President of France 2012 to 2017, in office when the Rafale deal was struck."
+    },
+    {
+      "id": "p-baba-ramdev",
+      "name": "Baba Ramdev",
+      "type": "person",
+      "role": "Yoga guru and co-founder of Patanjali Ayurved.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Baba_Ramdev.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Mukesh.kfc / CC0"
+    },
+    {
+      "id": "p-acharya-balkrishna",
+      "name": "Acharya Balkrishna",
+      "type": "person",
+      "role": "Managing Director and co-founder of Patanjali Ayurved."
+    },
+    {
+      "id": "p-harsh-vardhan",
+      "name": "Harsh Vardhan",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Union Health Minister from 2014 to 2019 and again 2019 to 2021.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Harsh_Vardhan_in_2017.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Ministry of Science and Technology (PIB) / GODL-India"
+    },
+    {
+      "id": "p-nitin-gadkari",
+      "name": "Nitin Gadkari",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Union Minister for Road Transport and Highways."
+    },
+    {
+      "id": "p-n-gopalaswami",
+      "name": "N Gopalaswami",
+      "type": "person",
+      "role": "Former Chief Election Commissioner who headed the 2018 Institutions of Eminence selection panel."
+    },
+    {
+      "id": "party-bjp",
+      "name": "Bharatiya Janata Party",
+      "type": "party",
+      "role": "Ruling party at the Centre since May 2014."
+    },
+    {
+      "id": "c-reliance-adag",
+      "name": "Reliance Anil Dhirubhai Ambani Group",
+      "type": "company",
+      "role": "Anil Ambani's group: Reliance Communications, Reliance Infrastructure, Reliance Capital, Reliance Defence."
+    },
+    {
+      "id": "c-reliance-industries",
+      "name": "Reliance Industries Ltd",
+      "type": "company",
+      "role": "Mukesh Ambani's flagship conglomerate: oil, gas, retail and Jio."
+    },
+    {
+      "id": "c-reliance-jio",
+      "name": "Reliance Jio",
+      "type": "company",
+      "role": "Mukesh Ambani's telecom company, launched in September 2016."
+    },
+    {
+      "id": "c-dassault",
+      "name": "Dassault Aviation",
+      "type": "company",
+      "role": "French maker of the Rafale jet."
+    },
+    {
+      "id": "c-patanjali-ayurved",
+      "name": "Patanjali Ayurved",
+      "type": "company",
+      "role": "Consumer goods and ayurvedic medicine company founded by Ramdev and Balkrishna."
+    },
+    {
+      "id": "i-ed",
+      "name": "Enforcement Directorate",
+      "type": "agency",
+      "role": "Central agency that investigates money laundering and foreign exchange offences."
+    },
+    {
+      "id": "i-cbi",
+      "name": "Central Bureau of Investigation",
+      "type": "agency",
+      "role": "India's main federal police agency for corruption cases."
+    },
+    {
+      "id": "i-sbi",
+      "name": "State Bank of India",
+      "type": "institution",
+      "role": "India's largest public sector bank."
+    },
+    {
+      "id": "i-lic",
+      "name": "Life Insurance Corporation of India",
+      "type": "institution",
+      "role": "State-owned insurer and one of India's largest investors."
+    },
+    {
+      "id": "i-supreme-court",
+      "name": "Supreme Court of India",
+      "type": "institution",
+      "role": "India's highest court."
+    },
+    {
+      "id": "i-ongc",
+      "name": "Oil and Natural Gas Corporation",
+      "type": "institution",
+      "role": "State-owned oil and gas producer whose KG basin block adjoins Reliance's."
+    },
+    {
+      "id": "i-ima",
+      "name": "Indian Medical Association",
+      "type": "institution",
+      "role": "National body of doctors; petitioner in the Supreme Court case on Patanjali ads."
+    },
+    {
+      "id": "i-education-ministry",
+      "name": "Ministry of Education (then HRD)",
+      "type": "institution",
+      "role": "Union ministry that notifies Institutions of Eminence."
+    },
+    {
+      "id": "i-parliament",
+      "name": "Parliament of India",
+      "type": "institution",
+      "role": "Lok Sabha and Rajya Sabha."
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "Cumulative ED attachment against the Anil Ambani group (reports range from Rs 10,117 crore to Rs 20,367 crore).",
+      "whatWasFound": "Opened Business Today (March 2026) which gives Rs 16,310 crore, but outlets give differing running totals and no ED release confirmed the range, so the claim cannot be checked as stated; no case text uses it.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Rs 25,000 crore figure for the KG basin gas dispute.",
+      "whatWasFound": "The Delhi High Court judgment records a demand of USD 1,552,071,067 plus USD 174,905,120, and no opened source gives Rs 25,000 crore; the site case uses the USD 2.81 billion figure instead.",
+      "sources": [
+        "https://delhihighcourt.nic.in/app/showFileJudgment/59114022025FAC2012023_201510.pdf"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Dassault Reliance Aerospace delivered on its Rafale offset obligations (status 2024 to 2026).",
+      "whatWasFound": "The search gave only 2018 offset statements and unconfirmed reports of a fine and PAC findings, and the opened 2017 Dassault release has no offset status, so no 2024 to 2026 delivery status can be stated.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Caravan report that nine Reliance defence entities were incorporated within three weeks of the Rafale announcement, and Newsclick's 24 April 2015 date for Reliance Aerostructure.",
+      "whatWasFound": "The opened Caravan article gives only the Reliance Defence 13-day gap, not a nine-entity count, and Newsclick blocked access, so neither claim could be confirmed.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Jio had verbal approval from the PMO to use Modi's photo in ads.",
+      "whatWasFound": "The opened Business Today piece says only that sources said Jio may have taken verbal approval, and the Rajya Sabha reply says no permission was granted, so the verbal approval is not established either way.",
+      "sources": [
+        "https://businesstoday.in/latest/economy-politics/story/reliance-jio-paytm-apologise-over-using-pm-modis-photo-in-advertisements-without-permission-70506-2017-03-10"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Jio Institute 'was given' Institution of Eminence status in 2018.",
+      "whatWasFound": "Jio Institute was picked for the eminence tag in 2018 but only received a conditional letter of intent, and the status was never formalised.",
+      "sources": [
+        "https://news.careers360.com/jio-institute-not-institute-of-eminence-ioe-education-ministry-clarifies-satya-bharti-rajya-sabha"
+      ],
+      "status": "false"
+    },
+    {
+      "claim": "Patanjali or Ramdev made payments to, or donations in favour of, the BJP in return for land.",
+      "whatWasFound": "No report found of payments or donations to the BJP in return for land; only opposition claims of favour.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Anil Ambani himself has been arrested by the ED or CBI.",
+      "whatWasFound": "Opened ED reports arrest group aides and executives, not Anil Ambani himself; no report found that he was arrested.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Hollande later walked back or clarified his September 2018 Mediapart remark.",
+      "whatWasFound": "The opened Wire report and related results show only Indian and Dassault denials, with no walk-back or clarification by Hollande.",
+      "sources": [],
+      "status": "dropped"
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "anil-ambani-reliance-defence-rafale-offset",
+      "lead": "Rafale deal itself: Mediapart's Dassault document calling the Reliance tie-up an obligation, French judicial probe, Supreme Court judgment (r12 spy-defence)."
+    },
+    {
+      "from": "anil-ambani-group-bank-fraud-ed-cbi",
+      "lead": "RCom bad loans and bank write-offs (r11 fled-banks); ED and CBI action counts against opposition vs business groups (r04 agency-delhi)."
+    },
+    {
+      "from": "jio-institute-eminence-tag-before-campus",
+      "lead": "Reliance-linked donors in electoral bond data (r06 bonds-pairs); Reliance ownership of Network18 and JioStar media (r20 muzzled)."
+    },
+    {
+      "from": "patanjali-coronil-minister-event-feb-2021",
+      "lead": "TV channels that reported a WHO certificate for Coronil: India TV, News Nation, News18 Hindi, Asianet (r19 godi-lies)."
+    },
+    {
+      "from": "kg-d6-gas-migration-reliance-ongc-mediation",
+      "lead": "Government settlement outcome, if any, after mediation under Justice Ranjana Desai; watch for the final figure."
+    }
+  ]
+}

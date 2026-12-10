@@ -1,0 +1,2861 @@
+{
+  "agent": "r08-adani-india",
+  "generatedAt": "2026-12-07",
+  "cases": [
+    {
+      "id": "hindenburg-supreme-court-no-sit-jan-2024",
+      "chapter": "cronies",
+      "headline": "Supreme Court refused an Adani SIT and left SEBI to investigate",
+      "dek": "After Hindenburg Research's January 2023 report, the Supreme Court set up an expert committee. In January 2024 it refused a CBI or SIT probe, noting SEBI had finished 22 of 24 investigations, and told SEBI to finish the other two.",
+      "dateStart": "2023-01",
+      "dateEnd": "2024-01-03",
+      "where": "National",
+      "evidence": "court",
+      "outcome": "cleared",
+      "outcomeText": "No SIT or CBI probe. SEBI closed two ‘Hindenburg Allegations’ orders in September 2025.",
+      "whatHappened": [
+        {
+          "text": "On 24 January 2023 US short-seller Hindenburg Research published its Adani report. SEBI's 2025 order quotes it, including the charge that Adicorp was used to route money to Adani Power.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "The Supreme Court appointed an expert committee on 2 March 2023. Its report, dated 6 May and released 19 May, said it could not conclude SEBI had failed on price manipulation. SEBI had been probing Adani firms since 2020.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The committee said ownership above 13 overseas entities holding Adani shares was unclear. SEBI had traced 42 contributors. It could not find regulatory failure, given SEBI's 2018 and 2019 changes to foreign fund ownership rules.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 3 January 2024 CJI D.Y. Chandrachud and Justices J.B. Pardiwala and Manoj Misra found no ground to move the probe to the CBI or an SIT. SEBI had completed 22 of 24 investigations.",
+          "sources": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "The Court told SEBI to finish the other two, preferably within three months. It called the OCCRP report unverified and said such reports are only inputs.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "It also told SEBI and Union agencies to examine whether Hindenburg's short positions broke any law.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "SEBI’s 18 September 2025 final order on Adicorp disposed of the matter with no penalty. The order does not say which of the 24 investigations it closes.",
+          "sources": [
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "SEBI told the Court its rule changes had tightened the framework and that the two open probes were waiting on foreign regulators. The Court held that the bar for moving a probe from the regulator was not met. Adani told SEBI in January 2023 that Adicorp was not a related party and the transactions followed the law.",
+        "sources": [
+          "s1",
+          "s4"
+        ]
+      },
+      "verdict": "The petitioners wanted an outside probe of SEBI's handling of Adani. The Court found no ground for one, called their OCCRP evidence unverified, and told SEBI and Union agencies to also examine whether Hindenburg's short-selling broke any law.",
+      "timeline": [
+        {
+          "date": "2023-01-24",
+          "kind": "report",
+          "text": "Hindenburg Research publishes its report on the Adani Group.",
+          "source": "s4"
+        },
+        {
+          "date": "2023-03-02",
+          "kind": "probe",
+          "text": "Supreme Court sets up an expert committee on the Adani matter.",
+          "source": "s2"
+        },
+        {
+          "date": "2023-05-19",
+          "kind": "report",
+          "text": "Expert committee report released. It finds no conclusive regulatory failure on price manipulation.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-01-03",
+          "kind": "verdict",
+          "text": "Supreme Court refuses SIT or CBI probe and orders SEBI to finish its work.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-09-18",
+          "kind": "relief",
+          "text": "SEBI disposes of Adicorp case with no penalty or direction.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-gautam-adani",
+        "c-adani-group",
+        "c-hindenburg-research",
+        "i-sebi",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Vishal Tiwari v. Union of India, judgment of 3 January 2024 (2024 INSC 3)",
+          "outlet": "Supreme Court of India",
+          "date": "2024-01-03",
+          "url": "https://api.sci.gov.in/supremecourt/2023/5354/5354_2023_1_1501_49132_Judgement_03-Jan-2024.pdf",
+          "type": "court",
+          "supports": "No ground for an SIT or CBI probe; SEBI had finished 22 of 24 probes; OCCRP report rejected; probe of short positions ordered.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Adani-Hindenburg case: not possible to conclude there was a regulatory failure on price manipulation, Sapre panel tells SC",
+          "outlet": "Business Today",
+          "date": "2023-05-19",
+          "url": "https://www.businesstoday.in/latest/corporate/story/adani-hindenburg-case-not-possible-to-conclude-that-there-was-a-regulatory-failure-on-price-manipulation-allegation-sapre-panel-to-sc-381991-2023-05-19",
+          "type": "news",
+          "supports": "Report date, panel members, 13 overseas entities with unclear ownership, 42 contributors, finding on regulatory failure.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Adani-Hindenburg case: SC says no grounds for probe by SIT or CBI, SEBI to continue investigation",
+          "outlet": "ThePrint",
+          "date": "2024-01-03",
+          "url": "https://theprint.in/judiciary/adani-hindenburg-case-sc-says-no-grounds-for-probe-by-sit-or-cbi-sebi-to-continue-investigation/1908889",
+          "type": "news",
+          "supports": "Bench composition and the Court's holdings on SIT, SEBI probes and the OCCRP report.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "SEBI final order on Adicorp Enterprises (WTM/KV/CFID/CFID-TPD/31671/2025-26)",
+          "outlet": "SEBI",
+          "date": "2025-09-18",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/order_matter_adicorp.pdf",
+          "type": "govt",
+          "supports": "Quotes the 24 January 2023 Hindenburg report and records Adani's reply that Adicorp was not a related party.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "After Adani verdict, media revives Soros spectre, tries to attribute it to SC",
+          "outlet": "Newslaundry",
+          "date": "2024-01-04",
+          "url": "https://www.newslaundry.com/amp/story/2024%2F01%2F04%2Fafter-adani-verdict-media-tries-to-revive-soros-spectre-attributes-it-to-sc",
+          "type": "news",
+          "supports": "Says the judgment does not mention George Soros, though some TV coverage linked the OCCRP report to him.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2023/5354/5354_2023_1_1501_49132_Judgement_03-Jan-2024.pdf",
+          "caption": "Full text of the 3 January 2024 Supreme Court judgment. Paragraphs 39 to 43 and 67 cover the OCCRP report and the directions.",
+          "credit": "Supreme Court of India"
+        },
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Supreme_Court_of_India_-_200705.jpg?width=640",
+          "caption": "The Supreme Court of India, New Delhi.",
+          "credit": "Wikimedia Commons / Legaleagle86 / CC BY-SA 3.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_-_200705.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "sebi-clears-adani-adicorp-milestone-sept-2025",
+          "why": "SEBI's 2025 orders on two Hindenburg charges"
+        },
+        {
+          "to": "sebi-short-sellers-and-adani-funds-2026",
+          "why": "The short-seller probe the Court ordered"
+        },
+        {
+          "to": "p-gautam-adani",
+          "why": "Chairman of the group"
+        }
+      ],
+      "tags": [
+        "adani",
+        "hindenburg",
+        "sebi",
+        "supreme-court",
+        "expert-committee"
+      ],
+      "mediaSpin": {
+        "who": "Some television coverage, per Newslaundry",
+        "claim": "Revived the George Soros angle and tied it to the Supreme Court verdict on the OCCRP report.",
+        "reality": "The 46-page judgment does not mention George Soros, per Newslaundry and our check of the judgment text.",
+        "sources": [
+          "s5"
+        ]
+      }
+    },
+    {
+      "id": "sebi-clears-adani-adicorp-milestone-sept-2025",
+      "chapter": "cronies",
+      "headline": "SEBI closed Adani's Rs 1,282 crore Adicorp case: the rule came later",
+      "dek": "SEBI's show-cause notice found Adani Ports money passing through Adicorp to Adani Power, often within a day. On 18 September 2025 a SEBI member closed the case: the rules then in force did not count dealings with an unrelated firm as related-party deals.",
+      "dateStart": "2023-01",
+      "dateEnd": "2025-09-18",
+      "where": "National",
+      "money": {
+        "crore": 1282,
+        "label": "Rs 1,282 crore moved Adani Ports to Adicorp to Adani Power, per SEBI's notice"
+      },
+      "evidence": "official-data",
+      "outcome": "cleared",
+      "outcomeText": "Disposed 18 September 2025 with no penalty or direction. Reported the same day.",
+      "whatHappened": [
+        {
+          "text": "Hindenburg alleged in January 2023 that four Adani firms lent Adicorp Rs 620 crore in 2020 and that it lent Rs 610 crore on to Adani Power. SEBI investigated 2012-13 to 2020-21.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "SEBI's show-cause notice found Adani Ports moved Rs 1,282 crore to Adicorp in 2012-13 and 2018-19. Adicorp passed it to Adani Power the same or next day. The notice called Adicorp a conduit.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 18 September 2025 SEBI whole-time member Kamlesh Varshney held the allegations not established. Before 2021 the rules covered only dealings with related parties, and the 2021 change cannot apply backwards.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "He noted there was no allegation of siphoning and that all money came back with interest before the probe began.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "A second order the same day covered Milestone Tradelinks and Rehvar. Adani Ports lent Milestone Rs 10,434 crore in total in 2019-20, at most Rs 2,900 crore outstanding at once. SEBI found all repaid and held them not related-party deals.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Outlook Business quoted lawyers who disagreed on whether the orders exposed a gap. Amit Tungare of Asahi Legal said SEBI followed the letter of the law, but the old framework had gaps.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Bar and Bench reported the final order on 18 September 2025, and Outlook Business followed on 19 September. Adani Power filed it with the NSE that day.",
+          "sources": [
+            "s5",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Adani Ports, Adani Power and the Adani brothers told SEBI that Adicorp was not a related party, that the loans were genuine and repaid with interest, and that SEBI cannot apply the 2021 definition to past deals. SEBI accepted this in both orders.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "SEBI's own notice described Rs 1,282 crore moving from Adani Ports to Adani Power through Adicorp, usually within a day. SEBI's final order found the allegations not established, because the related-party definition was widened only from 2022, and noted that all money was repaid with interest.",
+      "timeline": [
+        {
+          "date": "2023-01-24",
+          "kind": "report",
+          "text": "Hindenburg alleges Adicorp was used to route funds to Adani Power.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-09-18",
+          "kind": "relief",
+          "text": "SEBI disposes of the Adicorp proceedings against Adani firms and the Adani brothers.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-09-18",
+          "kind": "relief",
+          "text": "Second SEBI order closes the Milestone and Rehvar matter.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-09-19",
+          "kind": "event",
+          "text": "Adani Power files SEBI final orders with NSE.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-gautam-adani",
+        "c-adani-group",
+        "c-hindenburg-research",
+        "i-sebi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "SEBI final order on Adicorp Enterprises (WTM/KV/CFID/CFID-TPD/31671/2025-26)",
+          "outlet": "SEBI",
+          "date": "2025-09-18",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/order_matter_adicorp.pdf",
+          "type": "govt",
+          "supports": "SEBI's notice found Rs 1,282 crore routed Adani Ports to Adicorp to Adani Power; final order found no violation, citing the 2021 amendment.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "SEBI final order on Milestone Tradelinks and Rehvar Infrastructure (WTM/KV/CFID/CFID-SEC1/31672/2025-26)",
+          "outlet": "SEBI",
+          "date": "2025-09-18",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/order_matter_milestone_rehvar.pdf",
+          "type": "govt",
+          "supports": "Loan amounts, rotation, repayment and the finding that the deals were not related-party transactions.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Did Adani benefit from a regulatory blind spot in the Hindenburg case? Experts explain SEBI orders",
+          "outlet": "Outlook Business",
+          "date": "2025-09",
+          "url": "https://www.outlookbusiness.com/explainers/did-adani-benefit-from-a-regulatory-blind-spot-in-hindenburg-case-experts-explain-sebi-orders",
+          "type": "news",
+          "supports": "Named lawyers disagree on whether the pre-2021 definition was a blind spot.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Adani Power Limited filing to NSE: SEBI final orders (Adicorp; Milestone/Rehvar), 19 Sept 2025",
+          "outlet": "Adani Power (NSE filing)",
+          "date": "2025-09-19",
+          "url": "https://nsearchives.nseindia.com/corporate/ADANIPOWER_19092025155358_APLFinalOrdersfromSEBI19092025.pdf",
+          "type": "news",
+          "supports": "Company stock-exchange filing carrying SEBI’s 18 Sept 2025 final orders. Confirms they were public on 19 September.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "SEBI clears Adani Group of wrongdoings alleged by Hindenburg in loan transactions case",
+          "outlet": "Bar and Bench",
+          "date": "2025-09-18",
+          "url": "https://www.barandbench.com/news/lawschools/sebi-clears-adani-group-of-wrongdoings-alleged-by-hindenburg-in-loan-transactions-case",
+          "type": "news",
+          "supports": "Same-day legal-news report of the Adicorp final order.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/order_matter_adicorp.pdf",
+          "caption": "SEBI's 63-page final order on the Adicorp transactions, 18 September 2025.",
+          "credit": "SEBI"
+        },
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SEBI_Bhavan.jpg?width=640",
+          "caption": "SEBI Bhavan, the regulator's headquarters in Mumbai.",
+          "credit": "Wikimedia Commons / Jimmy vikas / CC BY-SA 3.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:SEBI_Bhavan.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "hindenburg-supreme-court-no-sit-jan-2024",
+          "why": "The court fight that led SEBI to finish its probes"
+        },
+        {
+          "to": "occrp-ahli-chang-adani-shares-2023",
+          "why": "Separate probe on who owned Adani's public shares"
+        }
+      ],
+      "tags": [
+        "adani",
+        "sebi",
+        "hindenburg",
+        "related-party",
+        "adicorp"
+      ]
+    },
+    {
+      "id": "occrp-ahli-chang-adani-shares-2023",
+      "chapter": "cronies",
+      "headline": "Two men with Adani ties traded Adani stock via Mauritius funds",
+      "dek": "OCCRP reported in August 2023 that two men with long Adani ties, Chang Chung-Ling and Nasser Ali Shaban Ahli, used Mauritius funds to trade Adani shares for years. In February 2026 OCCRP and the Financial Times reported bank documents suggesting their holdings were far larger. SEBI’s final order of 28 September 2026 found the main allegations not established against Noticees 1 to 12. The Adani Group denies any link.",
+      "dateStart": "2013",
+      "dateEnd": "2026-08",
+      "where": "National",
+      "money": {
+        "crore": 2800,
+        "label": "About Rs 2,800 crore: $430 million in Adani holdings in March 2017 (our conversion at about Rs 65 per dollar)"
+      },
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "SEBI found the main charges not established. Ahli and Chang fined Rs 20 lakh each.",
+      "whatHappened": [
+        {
+          "text": "OCCRP published on 31 August 2023, sharing documents with The Guardian and the Financial Times. Two Mauritius funds, Emerging India Focus Fund and EM Resurgent Fund, traded shares in four Adani firms from 2013 to 2018.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "In June 2016 the funds held 8 to nearly 14 percent of those firms' free-floating shares, worth $430 million in March 2017. They were linked to Taiwanese businessman Chang Chung-Ling and UAE national Nasser Ali Shaban Ahli.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "OCCRP found no evidence the money came from the Adani family. If the two acted for the promoters, promoter holdings would exceed the 75 percent cap.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "It also reported that Vinod Adani signed a 2011 advisory agreement with a firm that took over $1.4 million in fees from the funds' managers.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The Supreme Court's January 2024 judgment refused to rely on the OCCRP report, calling the petitioners' case an inference from an unverified third-party report.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "In February 2026 OCCRP and the Financial Times reported Intesa Sanpaolo documents. Chang held about $1 billion and Ahli about $2 billion in hedge fund units the bank thought likely invested in Adani companies.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 28 September 2026 SEBI’s final order found promoter control and the MPS and PFUTP allegations not established against Noticees 1 to 12, including Vinod Adani. It fined Ahli and Chang Rs 20 lakh each for incomplete information.",
+          "sources": [
+            "s5",
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Adani Group called the 2023 allegations baseless and unsubstantiated and said its listed firms follow the public shareholding rules. In 2026 it said listed companies are not responsible for public shareholders' source of funds beyond mandated disclosures. It denies links to the funds.",
+        "sources": [
+          "s1",
+          "s3",
+          "s4",
+          "s5"
+        ]
+      },
+      "verdict": "OCCRP documented two men with Adani ties trading Adani shares through Mauritius funds, holding 8 to nearly 14 percent of four firms’ free float. SEBI’s final order of 28 September 2026 found promoter control not established, so the 75 percent cap question is not open in the regulator’s findings.",
+      "timeline": [
+        {
+          "date": "2020",
+          "kind": "probe",
+          "text": "SEBI starts probing foreign funds holding Adani shares.",
+          "source": "s4"
+        },
+        {
+          "date": "2023-08-31",
+          "kind": "report",
+          "text": "OCCRP names Chang Chung-Ling and Nasser Ali Shaban Ahli.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-01-03",
+          "kind": "verdict",
+          "text": "Supreme Court declines to rely on the OCCRP report.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-02-19",
+          "kind": "report",
+          "text": "OCCRP and FT report Intesa Sanpaolo documents on larger holdings.",
+          "source": "s3"
+        },
+        {
+          "date": "2026-08-24",
+          "kind": "probe",
+          "text": "Business Today reports SEBI rejected some funds' settlement bids.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-08-26",
+          "kind": "relief",
+          "text": "Gautam Adani and four companies pay Rs 1,48,20,000 settlement.",
+          "source": "s6"
+        },
+        {
+          "date": "2026-09-28",
+          "kind": "verdict",
+          "text": "SEBI final order: control not established. Ahli, Chang fined Rs 20 lakh each.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-gautam-adani",
+        "p-vinod-adani",
+        "c-adani-group",
+        "m-occrp",
+        "i-sebi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Documents Provide Fresh Insight Into Allegations of Stock Manipulation That Rocked India's Powerful Adani Group",
+          "outlet": "OCCRP",
+          "date": "2023-08-31",
+          "url": "https://www.occrp.org/en/investigation/documents-provide-fresh-insight-into-allegations-of-stock-manipulation-that-rocked-indias-powerful-adani-group",
+          "type": "investigation",
+          "supports": "Names the two investors, the funds, 2013 to 2018 trading, free-float share, the 75 percent question and Vinod Adani's advisory link.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Vishal Tiwari v. Union of India, judgment of 3 January 2024 (2024 INSC 3)",
+          "outlet": "Supreme Court of India",
+          "date": "2024-01-03",
+          "url": "https://api.sci.gov.in/supremecourt/2023/5354/5354_2023_1_1501_49132_Judgement_03-Jan-2024.pdf",
+          "type": "court",
+          "supports": "Paragraphs 39 and 40 reject reliance on the OCCRP report as unverified third-party reporting.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Why the Adani Group is facing scrutiny over new allegations of secret investments",
+          "outlet": "Newslaundry",
+          "date": "2026-02-19",
+          "url": "https://www.newslaundry.com/2026/02/19/why-the-adani-group-is-facing-scrutiny-over-new-allegations-of-secret-investments",
+          "type": "news",
+          "supports": "Summarises the February 2026 OCCRP and FT report on Intesa Sanpaolo documents and Adani's response.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Adani-linked funds: SEBI rejects settlement bids, says report",
+          "outlet": "Business Today",
+          "date": "2026-08-24",
+          "url": "https://www.businesstoday.in/amp/markets/stocks/story/adani-linked-funds-sebi-rejects-settlement-bids-says-report-550823-2026-08-24",
+          "type": "news",
+          "supports": "SEBI probe began in 2020; settlement bids by some of 13 funds rejected, per the Economic Times as cited. Adani denies links.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "SEBI Final Order, Adani Group companies (MPS and PFUTP), WTM/KV/IVD-3/ID2/32734/2026-27, dated 28 Sep 2026",
+          "outlet": "SEBI",
+          "date": "2026-09-28",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2026/ORDER_1790584774.pdf",
+          "type": "govt",
+          "supports": "Paras 177-178: no control of Vinod Adani over the funds; MPS and PFUTP not established. Para 181: Ahli and Chang fined Rs 20 lakh each.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "SEBI Settlement Order, Adani Group companies (SO/KV/EFD2/2026-27/8227-44), dated 28 Sep 2026",
+          "outlet": "SEBI",
+          "date": "2026-09-28",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2026/1790605373798.pdf",
+          "type": "govt",
+          "supports": "Settlement by Gautam Adani, Pranav Vinod Adani and others; amounts remitted on 26 August 2026.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "SEBI Drops Case Against Vinod Adani, Finds No Control Proof",
+          "outlet": "Deccan Chronicle (PTI copy)",
+          "date": "2026-09-29",
+          "url": "https://www.deccanchronicle.com/business/sebi-drops-adani-linked-shareholding-case-against-vinod-adani-finds-no-proof-he-controlled-offshore-funds-1991576",
+          "type": "news",
+          "supports": "Quotes the SEBI order: the investigation could not prove Vinod Adani controlled the two FPIs’ investment decisions.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.occrp.org/en/investigation/documents-provide-fresh-insight-into-allegations-of-stock-manipulation-that-rocked-indias-powerful-adani-group",
+          "caption": "OCCRP's August 2023 investigation with fund documents and ownership charts.",
+          "credit": "OCCRP"
+        }
+      ],
+      "links": [
+        {
+          "to": "sebi-short-sellers-and-adani-funds-2026",
+          "why": "SEBI's parallel probes in 2026"
+        },
+        {
+          "to": "hindenburg-supreme-court-no-sit-jan-2024",
+          "why": "Court that discounted the OCCRP report"
+        }
+      ],
+      "tags": [
+        "adani",
+        "occrp",
+        "mauritius",
+        "public-shareholding",
+        "offshore-funds"
+      ]
+    },
+    {
+      "id": "dri-adani-coal-overinvoicing-letters-rogatory",
+      "chapter": "cronies",
+      "headline": "DRI's Adani coal probe has been stuck in court since 2019",
+      "dek": "India's customs intelligence wing, DRI, has tried since 2016 to get overseas records on Indonesian coal imported by Adani firms. The Bombay High Court quashed its letters rogatory in 2019. The Supreme Court stayed that order, and the appeal was still pending in the latest reports found.",
+      "dateStart": "2016",
+      "where": "National",
+      "evidence": "court",
+      "outcome": "pending",
+      "outcomeText": "Pending as of the latest report found (Nov 2023). No later Supreme Court record found.",
+      "whatHappened": [
+        {
+          "text": "DRI suspects coal from Indonesian suppliers was first billed at inflated prices to Adani Global Pte in Singapore and then to Adani's Indian arms. Since 2016 it has tried to get transaction documents from Singapore authorities.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 17 October 2019 the Bombay High Court quashed DRI’s letters rogatory on procedure, not coal prices. It said it had not gone into the merits.",
+          "sources": [
+            "s7"
+          ]
+        },
+        {
+          "text": "In January 2020 a Supreme Court bench headed by CJI Bobde stayed the High Court order. DRI's appeal has been pending since.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "LiveLaw reported on 11 October 2023 that the Court, with Justices Oka and Mithal, would decide whether the CrPC, including FIR rules, applies to the Customs Act.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "In November 2023 DRI asked the Supreme Court to let it collect evidence from Singapore, saying Adani had thwarted it for years.",
+          "sources": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "text": "On 19 December 2023 the Delhi High Court disposed of two 2017 PILs and asked the CBI and DRI to examine over-invoicing claims against Adani and Essar power firms.",
+          "sources": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "text": "In May 2024 OCCRP and Newslaundry published documents, including DRI-obtained papers, on a 2014 shipment priced as low grade and sold at triple. OCCRP says the evidence is strong but not definitive.",
+          "sources": [
+            "s8",
+            "s9"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Adani denies wrongdoing. It says Indian authorities assessed the coal shipments before releasing them from ports. Separately, the Supreme Court recorded that a DRI overvaluation case on power equipment imports was held not proved by DRI's own adjudicator, the CESTAT tribunal (November 2022) and the Court itself (March 2023). That is a different case from the coal one.",
+        "sources": [
+          "s1",
+          "s6"
+        ]
+      },
+      "verdict": "A government agency has spent years trying to get evidence abroad on suspected over-invoicing. Procedure fights, not a ruling on the coal prices, have kept the question open.",
+      "timeline": [
+        {
+          "date": "2016",
+          "kind": "probe",
+          "text": "DRI begins probe into Indonesian coal import pricing.",
+          "source": "s1"
+        },
+        {
+          "date": "2019-10-17",
+          "kind": "verdict",
+          "text": "Bombay High Court quashes DRI's letters rogatory on procedure.",
+          "source": "s7"
+        },
+        {
+          "date": "2020-01",
+          "kind": "relief",
+          "text": "Supreme Court stays the Bombay High Court order.",
+          "source": "s3"
+        },
+        {
+          "date": "2023-10-11",
+          "kind": "event",
+          "text": "LiveLaw reports Supreme Court to decide whether CrPC applies to Customs Act.",
+          "source": "s4"
+        },
+        {
+          "date": "2023-11-17",
+          "kind": "probe",
+          "text": "DRI asks Supreme Court to allow evidence collection in Singapore.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-12-19",
+          "kind": "verdict",
+          "text": "Delhi High Court disposes of PILs, asks CBI and DRI to examine claims.",
+          "source": "s5"
+        },
+        {
+          "date": "2024-05-22",
+          "kind": "report",
+          "text": "OCCRP and Newslaundry publish DRI-linked coal documents.",
+          "source": "s8"
+        }
+      ],
+      "people": [
+        "c-adani-group",
+        "i-dri",
+        "i-cbi",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Indian tax agency seeks to restart probe into Adani coal imports (Reuters, as carried by The Tribune)",
+          "outlet": "The Tribune / Reuters",
+          "date": "2023-11-17",
+          "url": "https://www.tribuneindia.com/news/business/dri-seeks-to-restart-stalled-adani-coal-imports-probe-563482/amp",
+          "type": "news",
+          "supports": "DRI's suspicion of inflated billing via Adani Global Pte, its Singapore efforts since 2016, its November 2023 Supreme Court plea and Adani's response.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Adani coal imports case: Bombay HC quashes DRI's requests seeking judicial help from foreign nations",
+          "outlet": "Scroll.in",
+          "date": "2019-10-18",
+          "url": "https://scroll.in/latest/940957/scroll_in",
+          "type": "news",
+          "supports": "Bench, date and reasoning: quashed on CrPC procedure without examining the merits of the letters.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "SC stays Bombay HC order quashing LRs issued in Adani coal import case",
+          "outlet": "Business Standard / PTI",
+          "date": "2020-01-08",
+          "url": "https://business-standard.com/article/pti-stories/sc-stays-bombay-hc-order-quashing-lrs-issued-in-adani-coal-import-case-120010801318_1.html",
+          "type": "news",
+          "supports": "Supreme Court stayed the Bombay High Court order in January 2020 (headline seen in search results).",
+          "checked": false
+        },
+        {
+          "id": "s4",
+          "title": "Does CrPC apply to Customs Act? Supreme Court to decide in DRI's appeal against Adani Enterprises",
+          "outlet": "LiveLaw",
+          "date": "2023-10-11",
+          "url": "https://www.livelaw.in/top-stories/does-crpc-apply-to-customs-act-supreme-court-to-decide-in-dris-appeal-against-adani-enterprises-239820",
+          "type": "news",
+          "supports": "10 October 2023 order by Justices Oka and Mithal tagging DRI's SLP with a Customs Act and CrPC question. No decision reported.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Delhi High Court orders CBI, DRI to probe allegations of over-invoicing by Adani, Essar groups",
+          "outlet": "Scroll.in",
+          "date": "2023-12-19",
+          "url": "https://scroll.in/latest/1060834/delhi-high-court-orders-cbi-dri-to-probe-allegations-of-over-invoicing-by-adani-essar-groups",
+          "type": "news",
+          "supports": "Delhi High Court disposed of two 2017 PILs and asked CBI and DRI to look into the allegations expeditiously.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Vishal Tiwari v. Union of India, judgment of 3 January 2024 (2024 INSC 3)",
+          "outlet": "Supreme Court of India",
+          "date": "2024-01-03",
+          "url": "https://api.sci.gov.in/supremecourt/2023/5354/5354_2023_1_1501_49132_Judgement_03-Jan-2024.pdf",
+          "type": "court",
+          "supports": "Paragraphs 41 to 43: a separate DRI power-equipment case held not proved by DRI's adjudicator, CESTAT and the Court.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Adani Enterprises Limited and Anr vs Union of India and Ors, Criminal Writ Petition 3818 of 2018",
+          "outlet": "Bombay High Court (via Indian Kanoon)",
+          "date": "2019-10-17",
+          "url": "https://indiankanoon.org/doc/21843260/",
+          "type": "court",
+          "supports": "Judgment of Justices Ranjit More and Bharati Dangre: DRI action on the Mumbai magistrate's letter rogatory on Indonesian coal imports quashed and set aside; writ petition allowed.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "New Evidence Bolsters Allegations Adani Group Overcharged for Coal",
+          "outlet": "OCCRP",
+          "date": "2024-05-22",
+          "url": "https://www.occrp.org/en/investigations/new-evidence-bolsters-allegations-adani-group-overcharged-for-coal",
+          "type": "news",
+          "supports": "Same investigation: strong new evidence, though not definitive; says the probe stalled in 2019 after Adani’s High Court case.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "foreign-filing"
+        },
+        {
+          "id": "s9",
+          "title": "New evidence bolsters allegations Adani Group overcharged for coal",
+          "outlet": "Newslaundry",
+          "date": "2024-05-22",
+          "url": "https://www.newslaundry.com/2024/05/22/new-evidence-bolsters-allegations-adani-group-overcharged-for-coal",
+          "type": "news",
+          "supports": "OCCRP partnership story: DRI-obtained documents and TANGEDCO papers on a 2014 shipment sold at triple.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://indiankanoon.org/doc/21843260/",
+          "caption": "Bombay High Court judgment of 17 October 2019 quashing the letter rogatory action against Adani Enterprises and Adani Power.",
+          "credit": "Bombay High Court via Indian Kanoon",
+          "sourcePage": "https://indiankanoon.org/doc/21843260/"
+        }
+      ],
+      "links": [
+        {
+          "to": "adani-coal-tangedco-low-grade-sold-as-high-grade",
+          "why": "Same Adani Global coal chain, Tamil Nadu angle"
+        },
+        {
+          "to": "i-dri",
+          "why": "Agency that has pursued the case since 2016"
+        }
+      ],
+      "tags": [
+        "adani",
+        "coal",
+        "dri",
+        "over-invoicing",
+        "letters-rogatory"
+      ]
+    },
+    {
+      "id": "adani-coal-tangedco-low-grade-sold-as-high-grade",
+      "chapter": "cronies",
+      "headline": "Leaked data listed coal at $28 a tonne. Tamil Nadu paid $91.91.",
+      "dek": "OCCRP and the Financial Times reported in May 2024 that about 25 coal shipments in 2014 to Tamil Nadu's power utility TANGEDCO were low-grade on Indonesian records but billed as high-grade coal. Adani calls it false. Tamil Nadu ordered a preliminary vigilance enquiry.",
+      "dateStart": "2014-01",
+      "dateEnd": "2024-07",
+      "where": "Tamil Nadu",
+      "money": {
+        "crore": 814,
+        "label": "Rs 813.68 crore: CAG's 2018 finding of excess payment by TANGEDCO on coal imports in 2013 to 2016, all suppliers"
+      },
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "DVAC preliminary enquiry ordered July 2024. No outcome reported as of Dec 2026.",
+      "whatHappened": [
+        {
+          "text": "The MV Kalliopi L docked at Ennore, Chennai, on 9 January 2014 with 69,925 tonnes. OCCRP says it was billed to TANGEDCO at $91.91 a tonne as 6,000 kcal/kg coal.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Leaked Jhonlin data listed the price at $28 a tonne. A certificate of origin did not mention calorific value. An invoice to Adani Global showed coal below 3,500 kcal/kg at $33.75.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "At least 24 more shipments from January to October 2014 followed the pattern, and the FT found payments of $87 to $91 a tonne for 22 of them.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "A CAG audit of TANGEDCO imports (2013 to 2016) found Rs 813.68 crore paid in excess and lower-grade coal accepted. Three bidders, Adani, KISPL/KISSPL and MSTC, shared 96 percent of import value. The CAG made no fraud finding.",
+          "sources": [
+            "s7",
+            "s2"
+          ]
+        },
+        {
+          "text": "Arappor Iyakkam, an NGO, alleged Adani Global coal cost about $20 a tonne above market in 2012-2016. Its loss figure rose from Rs 3,025 crore in 2018 to Rs 6,066 crore.",
+          "sources": [
+            "s3",
+            "s4",
+            "s6"
+          ]
+        },
+        {
+          "text": "On 2 July 2024 the Tamil Nadu government let the DVAC start a preliminary enquiry, due within two months.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 11 February 2025 Union Coal Minister G. Kishan Reddy told Parliament no scam had come to his ministry, after MP Priyanka Chaturvedi asked about the probe's status.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "An Adani spokesperson called the findings false and baseless. Adani says its supply was under 2 percent of TANGEDCO’s coal burn in the period, that coal was tested at the receiving plant, and that payment would have been cut for any shortfall. TANGEDCO said its procurement policy changed after 2018 and that it no longer follows fixed pricing norms. Adani Global said the supply was a fixed-price contract won in an open, competitive global bidding process.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "OCCRP's documents show two different grades and prices on two sets of papers, and Adani says the supply was sound. A CAG audit had already flagged excess payments and lower-grade coal at TANGEDCO. Tamil Nadu ordered only a preliminary enquiry, and no finding has been reported.",
+      "timeline": [
+        {
+          "date": "2014-01-09",
+          "kind": "event",
+          "text": "MV Kalliopi L docks at Ennore with 69,925 tonnes of coal.",
+          "source": "s1"
+        },
+        {
+          "date": "2018",
+          "kind": "report",
+          "text": "CAG audit finds TANGEDCO accepted lower-grade coal.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-05-22",
+          "kind": "report",
+          "text": "OCCRP and the Financial Times publish the shipment documents.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-07-02",
+          "kind": "probe",
+          "text": "Tamil Nadu lets DVAC begin a preliminary enquiry.",
+          "source": "s4"
+        },
+        {
+          "date": "2025-02-11",
+          "kind": "denial",
+          "text": "Union Coal Minister says no scam has come to his ministry.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "c-adani-group",
+        "m-occrp",
+        "i-tangedco",
+        "i-tn-dvac",
+        "i-cag"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "New Evidence Bolsters Allegations Adani Group Overcharged for Coal",
+          "outlet": "OCCRP",
+          "date": "2024-05-22",
+          "url": "https://www.occrp.org/en/investigation/new-evidence-bolsters-allegations-adani-group-overcharged-for-coal",
+          "type": "investigation",
+          "supports": "Shipment prices and grades, Jhonlin data, 24 further shipments, FT's $87 to $91 finding, Adani's response.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "OCCRP claim of Adani overcharging for coal brings back focus on TANGEDCO 2018 CAG report",
+          "outlet": "ThePrint",
+          "date": "2024-05",
+          "url": "https://theprint.in/india/occrp-claim-of-adani-overcharging-for-coal-brings-back-focus-on-tangedco-2018-cag-report/2098994",
+          "type": "news",
+          "supports": "CAG found Rs 813.68 crore excess payment, 96 percent bidder share, and TANGEDCO's and Adani Global's responses.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "TN govt gives nod to DVAC to probe complaint on Rs 6,066-crore Adani-Tangedco coal import scam",
+          "outlet": "DT Next",
+          "date": "2024-07-03",
+          "url": "https://www.dtnext.in/news/tamilnadu/tn-govt-gives-nod-to-dvac-to-probe-complaint-on-rs-6066-crore-adani-tangedco-coal-import-scam-793033",
+          "type": "news",
+          "supports": "Arappor Iyakkam complaint of about $20 a tonne above market price, Rs 6,066 crore, and DVAC's preliminary enquiry.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "TN govt orders vigilance probe into alleged coal scam by Adani Group",
+          "outlet": "The News Minute",
+          "date": "2024-07-02",
+          "url": "https://thenewsminute.com/amp/story/tamil-nadu/tn-govt-orders-vigilance-probe-into-alleged-coal-scam-by-adani-group",
+          "type": "news",
+          "supports": "Government ordered DVAC preliminary enquiry on 2 July 2024 with a two-month deadline; allegations unproven.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Shiv Sena UBT's Priyanka Chaturvedi says Ministry of Coal has no info on Adani-TANGEDCO coal scam",
+          "outlet": "Outlook India",
+          "date": "2025-02-11",
+          "url": "https://www.outlookindia.com/national/shiv-sena-ubts-priyanka-chaturvedi-says-ministry-of-coal-has-no-info-on-adani-tangedco-coal-scam",
+          "type": "news",
+          "supports": "Coal Ministry reply in Parliament on 11 February 2025 that it had no information.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Tangedco’s coal import resulted in Rs 3,000 crore loss: Activists",
+          "outlet": "DT Next",
+          "date": "2018-01-26",
+          "url": "https://www.dtnext.in/city/2018/01/25/tangedcos-coal-import-resulted-in-rs-3000-crore-loss-activists",
+          "type": "news",
+          "supports": "Arappor’s January 2018 estimate of about Rs 3,025 crore lost on 2012-2016 imports.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s7",
+          "title": "CAG Report No. 5 of 2017, Public Sector Undertakings, Government of Tamil Nadu (TANGEDCO coal imports, paras 3.10-3.11)",
+          "outlet": "CAG",
+          "date": "2017",
+          "url": "https://cag.gov.in/uploads/download_audit_report/2017/Report_No_5_of_2017_-_Public_Sector_Undertakings_Government_of_Tamil_Nadu.pdf",
+          "type": "cag",
+          "supports": "Rs 813.68 crore excess payment for lower-grade coal; three bidders shared 96% of import value; no fraud finding.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.occrp.org/en/investigation/new-evidence-bolsters-allegations-adani-group-overcharged-for-coal",
+          "caption": "OCCRP's May 2024 investigation with the shipment documents and price comparison.",
+          "credit": "OCCRP"
+        },
+        {
+          "type": "document",
+          "url": "https://cag.gov.in/uploads/download_audit_report/2017/Report_No_5_of_2017_-_Public_Sector_Undertakings_Government_of_Tamil_Nadu.pdf",
+          "caption": "CAG audit of TANGEDCO coal imports: Rs 813.68 crore paid in excess, lower-grade coal accepted.",
+          "credit": "Comptroller and Auditor General of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "dri-adani-coal-overinvoicing-letters-rogatory",
+          "why": "DRI's older probe of the same supply chain"
+        },
+        {
+          "to": "m-occrp",
+          "why": "Co-published with the Financial Times"
+        }
+      ],
+      "tags": [
+        "adani",
+        "coal",
+        "tangedco",
+        "tamil-nadu",
+        "occrp",
+        "cag"
+      ]
+    },
+    {
+      "id": "adani-six-airports-2019-finance-ministry-objections",
+      "chapter": "cronies",
+      "headline": "Finance ministry note suggested two-airport cap. Adani won all six.",
+      "dek": "A December 2018 finance ministry department note suggested no bidder win more than two of six airports. The appraisal committee did not discuss it. Adani won all six in 2019. In August 2026 the aviation ministry proposed a cap for the next round.",
+      "dateStart": "2018-12",
+      "dateEnd": "2026-08",
+      "where": "Gujarat, Uttar Pradesh, Karnataka, Rajasthan, Assam, Kerala",
+      "evidence": "investigation",
+      "outcome": "rewarded",
+      "outcomeText": "Adani runs the six airports on 50-year leases. A bidder cap is now proposed.",
+      "whatHappened": [
+        {
+          "text": "The finance ministry’s Department of Economic Affairs suggested in a 10 December 2018 note that no bidder take more than two of six airports. NITI Aayog warned a bidder lacking technical capacity can jeopardise a project.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The appraisal committee (PPPAC) met on 11 December 2018 and did not discuss the DEA note. It said prior airport experience should be neither a bidding condition nor a post-bid requirement.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Adani won the right to run all six airports for 50 years in 2019, beating established players such as GMR. Ahmedabad, Lucknow and Mangaluru were handed over in November 2020.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "In August 2020 an airports authority employees’ union, using RTI and organisational records, alleged the privatisation departed from PPPAC rules. That is the union’s allegation, not a finding.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "On 31 August 2020 Adani also agreed to take control of Mumbai airport from GVK. By 7 February 2021 its stake was heading to 74 percent.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "Hardeep Puri told Lok Sabha, as reported on 19 March 2021, that an empowered group chaired by NITI Aayog’s CEO, including finance secretaries, set the bidding terms. He rejected reports of objections.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "In August 2026 the aviation ministry proposed capping how many bundles one bidder can win in the next round of 11 airports, citing the sector's oligopolistic nature. A senior finance ministry official raised concentration concerns at the 4 August PPPAC.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Hardeep Puri told Lok Sabha in March 2021 that the finance ministry and NITI Aayog were part of the decision-making process through the empowered group, and that there were no objections. The PPPAC's stated position was that prior airport experience should not be required.",
+        "sources": [
+          "s1",
+          "s4"
+        ]
+      },
+      "verdict": "In 2018 the cap was left out. In 2026 the aviation ministry is proposing one for the next round. Adani now runs eight airports with about a quarter of India's passenger traffic.",
+      "timeline": [
+        {
+          "date": "2018-12-10",
+          "kind": "report",
+          "text": "DEA proposes a two-airport cap per bidder. NITI Aayog flags capacity risk.",
+          "source": "s1"
+        },
+        {
+          "date": "2018-12-11",
+          "kind": "event",
+          "text": "PPPAC meets. The DEA note is not discussed.",
+          "source": "s1"
+        },
+        {
+          "date": "2019",
+          "kind": "contract",
+          "text": "Adani wins all six airports on 50-year leases.",
+          "source": "s1"
+        },
+        {
+          "date": "2020-08-31",
+          "kind": "contract",
+          "text": "Adani agrees to take control of Mumbai airport from GVK.",
+          "source": "s2"
+        },
+        {
+          "date": "2021-01-15",
+          "kind": "report",
+          "text": "Indian Express publishes the DEA and NITI Aayog notes.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-03-19",
+          "kind": "denial",
+          "text": "Business Today reports Puri’s Lok Sabha reply: no objections.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-08-24",
+          "kind": "statement",
+          "text": "Aviation ministry proposes capping airport bundles per bidder.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "c-adani-group",
+        "p-gautam-adani",
+        "p-hardeep-puri",
+        "i-finance-ministry",
+        "i-niti-aayog",
+        "i-moca"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Adani Group won six airport bids despite Finance Ministry, NITI Aayog's objections: Indian Express",
+          "outlet": "Scroll.in",
+          "date": "2021-01-15",
+          "url": "https://scroll.in/latest/984105/adani-group-won-six-airport-bids-despite-finance-ministry-niti-aayogs-objections-indian-express",
+          "type": "news",
+          "supports": "Summarises the Indian Express file-note report: DEA cap note, NITI Aayog warning, PPPAC response on experience, bid result and handover dates.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Adani Group to acquire GVK ADL debt, gets controlling stake in Mumbai airport",
+          "outlet": "Business Today",
+          "date": "2020-08-31",
+          "url": "https://www.businesstoday.in/sectors/aviation/adani-group-acquire-gvk-adl-debt-gets-controlling-stake-mumbai-airport/story/414662.html",
+          "type": "news",
+          "supports": "31 August 2020 agreement for Adani Airport Holdings to acquire GVK Airport Developers' debt and gain control of Mumbai airport.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Adani Group completes acquisition of 23.5% stake in Mumbai Airport; to hike ownership to 74%",
+          "outlet": "Business Today",
+          "date": "2021-02-07",
+          "url": "https://www.businesstoday.in/current/corporate/adani-group-completes-acquisition-of-235-stake-in-mumbai-airport-to-hike-ownership-to-74/story/430554.html",
+          "type": "news",
+          "supports": "Purchase of 23.5 percent from ACSA and Bidvest for Rs 1,685.2 crore, taking Adani towards 74 percent.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "No objections from NITI Aayog, FinMin on Adani airport acquisitions: Hardeep Puri",
+          "outlet": "Business Today",
+          "date": "2021-03-19",
+          "url": "https://www.businesstoday.in/sectors/aviation/no-objections-from-niti-aayog-finmin-on-adani-airport-acquisitions-hardeep-puri/story/434381.html",
+          "type": "news",
+          "supports": "Puri told Lok Sabha the empowered group, chaired by NITI Aayog's CEO with finance secretaries, set the terms; rejected reports of objections.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Oligopolistic nature: Govt wants to cap number of airports an operator can run",
+          "outlet": "Business Today",
+          "date": "2026-08-24",
+          "url": "https://www.businesstoday.in/amp/india/story/oligopolistic-nature-govt-wants-to-cap-number-of-airports-an-operator-can-run-550833-2026-08-24",
+          "type": "news",
+          "supports": "August 2026 proposal to cap bundles per bidder; finance ministry official's concern; Adani's eight airports and traffic share.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Airports Authority employees’ union analysis on privatisation of six airports (RTI-based)",
+          "outlet": "The News Minute",
+          "date": "2020-08-29",
+          "url": "https://www.thenewsminute.com/kerala/airports-authority-employees-union-alleges-privatisation-done-benefit-adani-131891",
+          "type": "news",
+          "supports": "A 98-page union analysis, from RTI and organisational web records, alleging departures from PPPAC rules. A union allegation.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "rti"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=pWEkVkWoNW4",
+          "thumb": "https://i.ytimg.com/vi/pWEkVkWoNW4/hqdefault.jpg",
+          "caption": "Indian Express video on Adani's airport expansion and the monopoly question.",
+          "credit": "The Indian Express",
+          "sourcePage": "https://www.youtube.com/watch?v=pWEkVkWoNW4"
+        },
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sardar_Vallabhbhai_Patel_International_Airport,_Ahmedabad,_India.jpg?width=640",
+          "caption": "Ahmedabad airport, one of the six leased to Adani Enterprises.",
+          "credit": "Wikimedia Commons / Apurba Biswas / CC0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sardar_Vallabhbhai_Patel_International_Airport,_Ahmedabad,_India.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "gvk-booked-cbi-ed-then-adani-mumbai-airport-2020",
+          "why": "Mumbai airport came to Adani the next year"
+        },
+        {
+          "to": "p-gautam-adani",
+          "why": "Head of the winning group"
+        }
+      ],
+      "tags": [
+        "adani",
+        "airports",
+        "ppp",
+        "aai",
+        "niti-aayog",
+        "privatisation"
+      ]
+    },
+    {
+      "id": "gvk-booked-cbi-ed-then-adani-mumbai-airport-2020",
+      "chapter": "cronies",
+      "headline": "GVK booked in July 2020. Adani agreed to take over its airport.",
+      "dek": "The CBI booked GVK's chairman and son over Rs 705 crore at Mumbai airport on 2 July 2020. The ED followed on 7 July. On 31 August 2020 Adani agreed to take control of the airport. Sources show the dates. None shows a link.",
+      "dateStart": "2020-07",
+      "dateEnd": "2021-02",
+      "where": "Maharashtra",
+      "money": {
+        "crore": 705,
+        "label": "Rs 705 crore alleged siphoned from Mumbai airport, per CBI FIR as reported"
+      },
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "No charge-sheet, trial or closure found since 2020. Adani holds 74 percent of the airport.",
+      "whatHappened": [
+        {
+          "text": "On 2 July 2020 the CBI booked GVK chairman G. Venkata Krishna Reddy and son G. V. Sanjay Reddy. It alleged Rs 310 crore went via bogus contracts and Rs 395 crore of airport reserves funded GVK firms.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Millennium Post reported Rs 805 crore, and said GVK was already in a legal fight with Adani Properties over a 13.5 percent MIAL stake. It presented this as background.",
+          "sources": [
+            "s7"
+          ]
+        },
+        {
+          "text": "Six CBI officials visited GVK’s Hyderabad office on 1 July, acting on an anonymous letter. GVK sources called the allegations motivated.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 7 July 2020 the ED registered a money-laundering case on the CBI FIR, naming the Reddys, MIAL and GVK Airport Holdings.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 31 August 2020 Adani Airport Holdings agreed to buy the debt of GVK Airport Developers, which held 50.5 percent of MIAL, and take control. It would also buy 23.5 percent from ACSA and Bidvest.",
+          "sources": [
+            "s4",
+            "s8"
+          ]
+        },
+        {
+          "text": "On 7 February 2021 Adani completed the 23.5 percent purchase for Rs 1,685.2 crore, moving towards 74 percent. The Airports Authority of India holds 26 percent.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "In February 2023 Rahul Gandhi told Lok Sabha that Mumbai airport was taken from GVK using the CBI and ED. Law Minister Kiren Rijiju asked him not to make wild allegations without proof.",
+          "sources": [
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "GVK denies wrongdoing and calls the allegations motivated. No report we read names Adani in the FIR. Rijiju said Gandhi’s charge had no proof.",
+        "sources": [
+          "s2",
+          "s6",
+          "s7"
+        ]
+      },
+      "verdict": "The dates are documented: agency cases in July 2020, a takeover deal in August. A link between them is not documented. No report reviewed shows a case against Adani in this matter.",
+      "timeline": [
+        {
+          "date": "2020-07-02",
+          "kind": "probe",
+          "text": "CBI registers case against GVK chairman and son over Rs 705 crore.",
+          "source": "s2"
+        },
+        {
+          "date": "2020-07-07",
+          "kind": "probe",
+          "text": "ED registers a money-laundering case on the CBI FIR.",
+          "source": "s3"
+        },
+        {
+          "date": "2020-08-31",
+          "kind": "contract",
+          "text": "Adani agrees to buy GVK ADL debt and take control of MIAL.",
+          "source": "s4"
+        },
+        {
+          "date": "2021-02-07",
+          "kind": "contract",
+          "text": "Adani buys 23.5 percent of MIAL for Rs 1,685.2 crore.",
+          "source": "s5"
+        },
+        {
+          "date": "2023-02-07",
+          "kind": "statement",
+          "text": "Rahul Gandhi alleges agencies were used. Rijiju asks for proof.",
+          "source": "s6"
+        }
+      ],
+      "people": [
+        "c-adani-group",
+        "p-gautam-adani",
+        "i-cbi",
+        "i-ed",
+        "p-rahul-gandhi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "CBI files case against GVK Group for allegedly siphoning off Rs 705 crore from Mumbai airport",
+          "outlet": "Scroll.in",
+          "date": "2020-07-02",
+          "url": "https://scroll.in/latest/966251/scroll_in",
+          "type": "news",
+          "supports": "CBI case against Reddy and son, Rs 705 crore, with the Rs 310 crore and Rs 395 crore allegations.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "CBI books GVK Reddy for fraud, criminal conspiracy; company calls charges motivated",
+          "outlet": "Business Today",
+          "date": "2020-07-02",
+          "url": "https://www.businesstoday.in/amp/latest/corporate/story/cbi-books-gvk-reddy-for-fraud-criminal-conspiracy-company-calls-charges-motivated-262868-2020-07-02",
+          "type": "news",
+          "supports": "FIR registered 2 July 2020 on an anonymous letter; GVK sources call it motivated.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "ED files money laundering case against GVK Group, MIAL in Mumbai airport scam case",
+          "outlet": "The Tribune",
+          "date": "2020-07-07",
+          "url": "https://www.tribuneindia.com/news/nation/ed-files-money-laundering-case-against-gvk-group-mial-in-mumbai-airport-scam-case-109811",
+          "type": "news",
+          "supports": "ED's PMLA case of 7 July 2020 based on the CBI FIR, with the parties named.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Adani Group to acquire GVK ADL debt, gets controlling stake in Mumbai airport",
+          "outlet": "Business Today",
+          "date": "2020-08-31",
+          "url": "https://www.businesstoday.in/sectors/aviation/adani-group-acquire-gvk-adl-debt-gets-controlling-stake-mumbai-airport/story/414662.html",
+          "type": "news",
+          "supports": "Adani's 31 August 2020 deal to acquire GVK ADL's debt and control of Mumbai airport.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Adani Group completes acquisition of 23.5% stake in Mumbai Airport; to hike ownership to 74%",
+          "outlet": "Business Today",
+          "date": "2021-02-07",
+          "url": "https://www.businesstoday.in/current/corporate/adani-group-completes-acquisition-of-235-stake-in-mumbai-airport-to-hike-ownership-to-74/story/430554.html",
+          "type": "news",
+          "supports": "Rs 1,685.2 crore purchase of 23.5 percent; GVK 50.5 percent, AAI 26 percent.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "What is Adani's relationship with PM? Rahul Gandhi questions Centre in Lok Sabha",
+          "outlet": "Scroll.in",
+          "date": "2023-02-07",
+          "url": "https://scroll.in/latest/1043422/rahul-gandhi-questions-massive-surge-in-adanis-fortunes-under-modi-government",
+          "type": "news",
+          "supports": "Gandhi's claim that agencies were used against GVK, and Rijiju's reply. Presented as claims, not verified.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Locked in a corporate battle with Adani, GVK Group booked by CBI over alleged Rs 805 cr MIAL corruption case",
+          "outlet": "Millennium Post",
+          "date": "2020-07-02",
+          "url": "https://www.millenniumpost.in/big-stories/locked-in-a-corporate-battle-with-adani-gvk-group-booked-by-cbi-over-alleged-rs-805-cr-mial-corruption-case-411604",
+          "type": "news",
+          "supports": "Reports the CBI case as Rs 805 crore, and a pending GVK-Adani fight over a 13.5 percent MIAL stake.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s8",
+          "title": "Adani Airports (AAHL) stock-exchange filing: acquisition of GVK ADL debt and control of MIAL, 31 Aug 2020",
+          "outlet": "BSE (Adani Airport Holdings filing)",
+          "date": "2020-08-31",
+          "url": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/6bf89266-541b-4f4a-b88f-19ec6219be3c.pdf",
+          "type": "news",
+          "supports": "Company filing: agreement to acquire GVK ADL debt; GVK ADL holds 50.5% of MIAL; plan to buy 23.5% and control.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "adani-six-airports-2019-finance-ministry-objections",
+          "why": "Adani's other airport wins, 2019"
+        },
+        {
+          "to": "i-ed",
+          "why": "Filed the money-laundering case"
+        }
+      ],
+      "tags": [
+        "adani",
+        "gvk",
+        "mumbai-airport",
+        "cbi",
+        "ed"
+      ]
+    },
+    {
+      "id": "buch-hindenburg-offshore-fund-lokpal-2025",
+      "chapter": "cronies",
+      "headline": "Hindenburg alleged SEBI chief held Adani-linked fund stake. Lokpal dismissed complaints.",
+      "dek": "On 10 August 2024 Hindenburg alleged SEBI chair Madhabi Puri Buch and her husband held stakes in offshore funds tied to Vinod Adani. She denied it. On 28 May 2025 the Lokpal dismissed the corruption complaints.",
+      "dateStart": "2024-08-10",
+      "dateEnd": "2025-05-28",
+      "where": "National",
+      "evidence": "allegation",
+      "outcome": "cleared",
+      "outcomeText": "Lokpal found no prima facie case in May 2025. No court has tested the charge.",
+      "whatHappened": [
+        {
+          "text": "On 10 August 2024 Hindenburg alleged, citing whistleblower documents, that Buch and husband Dhaval held an account in IPE Plus Fund 1, a Mauritius fund fed from a Bermuda fund that a Vinod Adani company funded.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Buch and her husband denied the allegations as baseless. Buch called the charge an attempt at character assassination. SEBI had been investigating the Adani group under Supreme Court supervision since 2023.",
+          "sources": [
+            "s3",
+            "s4",
+            "s8"
+          ]
+        },
+        {
+          "text": "Three 2024 complaints reached the Lokpal, one from TMC MP Mahua Moitra. They alleged Buch and her husband invested Rs 5 crore in 2015-2018. Dhaval Buch also allegedly got Rs 4.78 crore in Mahindra consultancy fees.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "In March 2025 a special Anti-Corruption Bureau court ordered an FIR against Buch and five others over a 1994 Cals Refineries listing, on an RTI activist’s complaint. On 4 March the Bombay High Court stayed it, calling the order mechanical.",
+          "sources": [
+            "s7",
+            "s9"
+          ]
+        },
+        {
+          "text": "On 28 May 2025 a six-member bench under Justice A.M. Khanwilkar dismissed all three complaints. It found no prima facie case and no cognizable offence, and no material suggesting quid pro quo or conflict of interest.",
+          "sources": [
+            "s5",
+            "s6",
+            "s10"
+          ]
+        },
+        {
+          "text": "The Lokpal called Hindenburg a known short seller out to expose or corner Adani Group. It said the complaints indirectly sought to reopen Supreme Court findings. The report alone could not justify action against Buch.",
+          "sources": [
+            "s5",
+            "s6",
+            "s8"
+          ]
+        },
+        {
+          "text": "On 13 August 2025 Scroll reported that Agora Advisory, Buch’s firm, was active from 2019 to 2024 with Rs 3.6 crore revenue. Buch had said both her firms went dormant when she joined SEBI in 2017.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "Lokpal also rejected a complaint that Buch received Rs 16.18 crore in ICICI Bank ESOP encashments, accepting her explanation.",
+          "sources": [
+            "s20"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Buch and her husband deny the charge as baseless and say the investment was passive and redeemed in 2018. The Adani Group called the allegations malicious and mischievous. The Lokpal found no material suggesting quid pro quo or conflict of interest.",
+        "sources": [
+          "s3",
+          "s5",
+          "s8"
+        ]
+      },
+      "verdict": "The Lokpal dismissed the complaints in May 2025, finding no corruption offence disclosed and no prima facie case. No court has tested Hindenburg’s charge.",
+      "timeline": [
+        {
+          "date": "2024-08-10",
+          "kind": "report",
+          "text": "Hindenburg alleges SEBI chair held stakes in Adani-linked offshore funds.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-02-28",
+          "kind": "event",
+          "text": "Buch's term as SEBI chair ends.",
+          "source": "s6"
+        },
+        {
+          "date": "2025-03-01",
+          "kind": "probe",
+          "text": "Mumbai court orders FIR on Buch in a separate 1994 listing case.",
+          "source": "s7"
+        },
+        {
+          "date": "2025-03-04",
+          "kind": "relief",
+          "text": "Bombay High Court stays that FIR order.",
+          "source": "s7"
+        },
+        {
+          "date": "2025-05-28",
+          "kind": "relief",
+          "text": "Lokpal dismisses three complaints, finding no prima facie case.",
+          "source": "s5"
+        },
+        {
+          "date": "2025-08-13",
+          "kind": "report",
+          "text": "Scroll reports Agora Advisory active 2019-2024, Rs 3.6 crore revenue.",
+          "source": "s6"
+        }
+      ],
+      "people": [
+        "p-madhabi-puri-buch",
+        "p-vinod-adani",
+        "p-gautam-adani",
+        "p-mahua-moitra",
+        "c-hindenburg-research",
+        "i-sebi",
+        "i-lokpal"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Whistleblower Documents Reveal SEBI's Chairperson Had Stake In Obscure Offshore Entities Used In Adani Money Siphoning Scandal",
+          "outlet": "Hindenburg Research",
+          "date": "2024-08-10",
+          "url": "https://hindenburgresearch.com/sebi-chairperson/",
+          "type": "news",
+          "supports": "Hindenburg’s own report making the allegation, read in full. A short seller’s claim, not a finding.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Hindenburg alleges SEBI chief spouse held stake in offshore funds linked to Adani Group",
+          "outlet": "The Wire",
+          "date": "2024-08-10",
+          "url": "https://thewire.in/political-economy/hindenburg-alleges-sebi-chief-spouse-held-stake-in-offshore-funds-linked-to-adani-group",
+          "type": "news",
+          "supports": "Headline confirms the allegation was reported on the day. Body text not read.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "SEBI chief Madhabi Buch, husband deny Hindenburg charge as baseless",
+          "outlet": "The Hindu",
+          "date": "2024-08-10",
+          "url": "https://www.thehindu.com/news/national/sebi-chief-madhabi-buch-husband-deny-hindenburg-allegations-as-baseless/article68510890.ece",
+          "type": "news",
+          "supports": "Buch and her husband denied the allegations as baseless; the Adani Group called them malicious and mischievous (PTI, 11 August 2024).",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Vishal Tiwari v. Union of India, judgment of 3 January 2024 (2024 INSC 3)",
+          "outlet": "Supreme Court of India",
+          "date": "2024-01-03",
+          "url": "https://api.sci.gov.in/supremecourt/2023/5354/5354_2023_1_1501_49132_Judgement_03-Jan-2024.pdf",
+          "type": "court",
+          "supports": "Shows SEBI was investigating the Adani group under the Court's March 2023 order, the period Hindenburg says Buch's fund holding covers.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Lokpal dismisses complaints against ex-SEBI chief Madhabi Puri Buch, says she can pursue action against complainants",
+          "outlet": "LiveLaw",
+          "date": "2025-05-28",
+          "url": "https://www.livelaw.in/top-stories/lokpal-dismisses-complaints-against-sebi-chariperson-madhabi-puri-buch-hindenburg-research-adani-group-293764",
+          "type": "news",
+          "supports": "Bench, Lalita Kumari test, offshore fund and income findings, comments on Hindenburg and complainants.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Lokpal disposes of corruption complaints against former SEBI chief Madhabi Buch",
+          "outlet": "Scroll.in",
+          "date": "2025-05-28",
+          "url": "https://scroll.in/latest/1082921/scroll_in",
+          "type": "news",
+          "supports": "Order of 28 May 2025, six-member bench, Moitra complaint, Agora Advisory activity reported by Scroll, Buch's tenure ended 28 February.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "What's the fraud case against SEBI ex-chief? How big break caught by RTI activist turned sour",
+          "outlet": "ThePrint",
+          "date": "2025-03",
+          "url": "https://theprint.in/judiciary/whats-the-fraud-case-against-sebi-ex-chief-how-big-break-caught-by-rti-activist-turned-sour/2538432",
+          "type": "news",
+          "supports": "1 March 2025 special court FIR order on the 1994 Cals Refineries listing and the 4 March Bombay High Court stay. A separate matter.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Lokpal disposes allegations of impropriety against former SEBI chief Madhabi Puri Buch, calling charges ‘Assumptions’",
+          "outlet": "Outlook India",
+          "date": "2025-05-28",
+          "url": "https://www.outlookindia.com/national/lokpal-disposes-allegations-of-impropriety-against-former-sebi-chief-madhabi-puri-buch-calling-charges-assumptions",
+          "type": "news",
+          "supports": "Buch’s denial of character assassination; her tenure dates (2 March 2022 to 28 February 2025); Lokpal says the Hindenburg report alone cannot justify action.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s9",
+          "title": "Bombay HC stays FIR order against ex-SEBI chief Madhabi Buch, others in market fraud case",
+          "outlet": "Scroll.in",
+          "date": "2025-03-04",
+          "url": "https://scroll.in/latest/1079876/scroll_in",
+          "type": "news",
+          "supports": "Confirms the FIR order against Buch and five others, and the Bombay High Court stay on 4 March 2025.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "Lokpal gives clean chit to former SEBI chairperson Madhabi Puri Buch on all corruption allegations",
+          "outlet": "SCC Online",
+          "date": "2025-05-29",
+          "url": "https://www.scconline.com/blog/post/2025/05/29/lokpal-gives-clean-chit-former-sebi-chairperson-madhabi-puri-buch-all-corruption-allegations/",
+          "type": "news",
+          "supports": "Summary of the 28 May 2025 Lokpal order. Not the order itself, which we could not retrieve.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Lokpal Dismisses Complaints Against Ex-SEBI Chief Madhabi Puri Buch, Says She Can Pursue Action Against Complainants",
+          "outlet": "LiveLaw",
+          "date": "2025-05-29",
+          "url": "https://www.livelaw.in/amp/top-stories/lokpal-dismisses-complaints-against-sebi-chariperson-madhabi-puri-buch-hindenburg-research-adani-group-293764",
+          "type": "news",
+          "supports": "\"The Lokpal accepted this explanation and noted that the settlement orders were passed by institutional processes and independent committees.\"",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "sebi-short-sellers-and-adani-funds-2026",
+          "why": "SEBI's later actions on Hindenburg-linked trades"
+        },
+        {
+          "to": "p-madhabi-puri-buch",
+          "why": "SEBI chair at the centre"
+        }
+      ],
+      "tags": [
+        "adani",
+        "sebi",
+        "madhabi-puri-buch",
+        "hindenburg",
+        "lokpal",
+        "conflict-of-interest"
+      ]
+    },
+    {
+      "id": "sebi-short-sellers-and-adani-funds-2026",
+      "chapter": "cronies",
+      "headline": "Six years on, SEBI still probes Adani-linked funds and Hindenburg-linked trades",
+      "dek": "The Supreme Court told SEBI in January 2024 to examine Hindenburg's short positions. SEBI began hearings in September 2026. SEBI's separate probe, open since 2020, into who really owned Adani's public shares was unsettled in August 2026.",
+      "dateStart": "2020",
+      "dateEnd": "2026-09",
+      "where": "National",
+      "money": {
+        "crore": 186,
+        "label": "About Rs 186 crore: $22.25 million that SEBI says six entities made, at Rs 83.5 per dollar (our conversion)"
+      },
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "SEBI cleared Vinod Adani in Sept 2026. Kingdon hearings began in September.",
+      "whatHappened": [
+        {
+          "text": "SEBI had been probing foreign funds holding Adani shares since 2020, asking whether they were genuine public shareholders or acting for the founders. This is the 75 percent promoter cap question.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 3 January 2024 the Supreme Court directed SEBI and Union investigative agencies to examine whether Hindenburg's and others' short positions broke any law, and to act if so.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 1 July 2024 Hindenburg said it had a 46-page SEBI show-cause notice and called it concocted. Reuters reported SEBI alleged six entities made $22.25 million from Adani shorts, Kingdon trading via a Kotak-linked fund. Hindenburg called this nonsense.",
+          "sources": [
+            "s4",
+            "s2"
+          ]
+        },
+        {
+          "text": "Hindenburg said it made $4.1 million gross from its investor relationship, not from trading. The Wire relayed an Indian Express figure of Rs 183.24 crore profit for Hindenburg’s investor partner, without verifying it.",
+          "sources": [
+            "s4",
+            "s8"
+          ]
+        },
+        {
+          "text": "Hindenburg's founder announced it was shutting down in January 2025. In June 2026 a Mauritius court appointed a receiver for the Kotak-linked fund Kingdon used. In July SEBI asked the receiver not to distribute assets before a recovery order.",
+          "sources": [
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "text": "On 4 September 2026 Reuters reported SEBI had begun hearings to recover the gains. In mid-August 2026 SEBI reportedly rejected settlement bids from Adani-linked foreign funds in the 2020 probe. Business Today could not verify that report.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 28 September 2026 SEBI dropped its minimum public shareholding and fraud allegations against Vinod Adani and 11 other noticees. It said the investigation could not prove he controlled the two funds’ investments.",
+          "sources": [
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "SEBI says it has jurisdiction over the trades because they happened in Indian markets, and that Kingdon traded ahead of the Hindenburg report. Hindenburg rejects this and says it made $4.1 million gross from the investor relationship. Kotak Mahindra International said Hindenburg was never an investor in the fund.",
+        "sources": [
+          "s2",
+          "s4",
+          "s8"
+        ]
+      },
+      "verdict": "The 2020 funds probe produced a 28 September 2026 SEBI order clearing Vinod Adani. No order is reported in the Kingdon matter, and the Supreme Court made no finding that any trade was illegal.",
+      "timeline": [
+        {
+          "date": "2020",
+          "kind": "probe",
+          "text": "SEBI starts probing foreign funds holding Adani shares.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-01-03",
+          "kind": "verdict",
+          "text": "Supreme Court directs a probe of Hindenburg's short positions.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-06",
+          "kind": "probe",
+          "text": "SEBI show-cause notice to Hindenburg, dated late June 2024.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-08-24",
+          "kind": "probe",
+          "text": "Report says SEBI rejected settlement bids by Adani-linked funds.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-09-04",
+          "kind": "probe",
+          "text": "SEBI begins hearings to recover Hindenburg-linked short trade gains.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-09-04",
+          "kind": "event",
+          "text": "SEBI begins hearings to recover alleged gains from Hindenburg-linked short-selling trades",
+          "source": "s2"
+        },
+        {
+          "date": "2026-09-28",
+          "kind": "relief",
+          "text": "SEBI clears Vinod Adani in the 2020 funds probe.",
+          "source": "s6"
+        }
+      ],
+      "people": [
+        "c-hindenburg-research",
+        "c-kingdon-capital",
+        "c-adani-group",
+        "i-sebi",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Adani-linked funds: SEBI rejects settlement bids, says report",
+          "outlet": "Business Today",
+          "date": "2026-08-24",
+          "url": "https://www.businesstoday.in/amp/markets/stocks/story/adani-linked-funds-sebi-rejects-settlement-bids-says-report-550823-2026-08-24",
+          "type": "news",
+          "supports": "2020 SEBI probe, 13 funds seeking settlement, rejection reported via the Economic Times, Adani denial. Not independently verified by Business Today.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "SEBI begins hearings to recover gains linked to Adani-Hindenburg trades: report",
+          "outlet": "Business Today",
+          "date": "2026-09-04",
+          "url": "https://www.businesstoday.in/latest/corporate/story/sebi-begins-hearings-to-recover-gains-linked-to-adani-hindenburg-trades-report-553376-2026-09-04",
+          "type": "news",
+          "supports": "Reuters-sourced: $22.25 million, Kingdon, Kotak-linked Mauritius fund, receiver, SEBI jurisdiction claim, Hindenburg's rejection, hearings in September 2026.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Vishal Tiwari v. Union of India, judgment of 3 January 2024 (2024 INSC 3)",
+          "outlet": "Supreme Court of India",
+          "date": "2024-01-03",
+          "url": "https://api.sci.gov.in/supremecourt/2023/5354/5354_2023_1_1501_49132_Judgement_03-Jan-2024.pdf",
+          "type": "court",
+          "supports": "Paragraph 67(i) directs SEBI and Union agencies to probe whether Hindenburg's short positions involved any infraction of law.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Attempt to silence, intimidate: Hindenburg on SEBI's show cause notice in Adani case",
+          "outlet": "Scroll.in",
+          "date": "2024-07",
+          "url": "https://scroll.in/latest/1070060/attempt-to-silence-intimidate-hindenburg-on-sebis-show-cause-notice-in-adani-case",
+          "type": "news",
+          "supports": "Hindenburg's 2 July 2024 response: 46-page show-cause notice received, 'concocted', $4.1 million gross revenue; Kotak says Hindenburg was never a client.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Hindenburg Research founder says he's closing short-seller research shop",
+          "outlet": "CNBC",
+          "date": "2025-01-15",
+          "url": "https://www.cnbc.com/2025/01/15/hindenburg-research-founder-says-hes-closing-short-seller-research-shop.html",
+          "type": "news",
+          "supports": "Hindenburg founder announced the closure on 15 January 2025. Page opened; body partly readable.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "SEBI Drops Case Against Vinod Adani, Finds No Control Proof",
+          "outlet": "Deccan Chronicle (PTI copy)",
+          "date": "2026-09-29",
+          "url": "https://www.deccanchronicle.com/business/sebi-drops-adani-linked-shareholding-case-against-vinod-adani-finds-no-proof-he-controlled-offshore-funds-1991576",
+          "type": "news",
+          "supports": "Quotes the 28 Sept 2026 SEBI order: no proof Vinod Adani controlled the two FPIs’ investment decisions.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Hindengburg Says It Has Received a ‘Nonsense’ Show Cause Notice From SEBI",
+          "outlet": "The Wire",
+          "date": "2024-07-02",
+          "url": "https://m.thewire.in/article/business/hindenburg-adani-sebi-kotak-mahindra",
+          "type": "news",
+          "supports": "Hindenburg’s claim that K in K India Opportunities Fund is Kotak; relays a Rs 183.24 crore profit figure from Indian Express.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2023/5354/5354_2023_1_1501_49132_Judgement_03-Jan-2024.pdf",
+          "caption": "Paragraph 67 of the Supreme Court judgment sets out the direction to probe the short positions.",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "occrp-ahli-chang-adani-shares-2023",
+          "why": "Reporting on who sat behind the funds"
+        },
+        {
+          "to": "hindenburg-supreme-court-no-sit-jan-2024",
+          "why": "Judgment that ordered the short-seller probe"
+        }
+      ],
+      "tags": [
+        "adani",
+        "sebi",
+        "hindenburg",
+        "kingdon",
+        "public-shareholding"
+      ]
+    },
+    {
+      "id": "lic-sbi-adani-exposure-and-washington-post-2025",
+      "chapter": "cronies",
+      "headline": "LIC holds Rs 48,285 crore of Adani. Washington Post alleges steering.",
+      "dek": "A December 2025 Parliament reply put LIC’s Adani holdings at Rs 48,284.62 crore. The Washington Post reported in October 2025 that government bodies and LIC coordinated a plan to route about $3.9 billion of LIC money to Adani. LIC denies it. The finance ministry says it gives no direction on LIC investments.",
+      "dateStart": "2023-02",
+      "dateEnd": "2025-12-04",
+      "where": "National",
+      "money": {
+        "crore": 48285,
+        "label": "Rs 48,284.62 crore: LIC's Adani holdings at 30 September 2025, per the finance minister's written reply"
+      },
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "LIC and the government deny steering. No probe found as of December 2026.",
+      "whatHappened": [
+        {
+          "text": "After Hindenburg’s January 2023 report, SBI chairman Dinesh Khara said SBI’s Adani exposure was about Rs 27,000 crore, 0.88 percent of its loan book. Finance Minister Nirmala Sitharaman said LIC and SBI exposures were within permitted limits.",
+          "sources": [
+            "s6",
+            "s7",
+            "s9"
+          ]
+        },
+        {
+          "text": "The Post reported, citing documents, a May 2025 plan to route nearly $3.9 billion (about Rs 33,000 crore) from LIC into Adani firms. LIC financed Adani Ports’ Rs 5,000 crore debentures on 30 May.",
+          "sources": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "text": "The Post said documents showed the finance ministry's financial services department, NITI Aayog and LIC coordinated, after foreign banks hesitated to lend following Hindenburg and the US bribery charges. LIC bought the whole roughly $585 million ports issue.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "LIC said the claims were false and baseless, that decisions follow board-approved policy, and that it never prepared the documents. On 28 October it added it had received no government instruction on any Adani entity.",
+          "sources": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "text": "The Adani Group denied any government role.",
+          "sources": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "text": "Sitharaman’s written Lok Sabha reply, reported 4 December 2025, put LIC’s Adani holdings at Rs 38,658.85 crore equity and Rs 9,625.77 crore debt on 30 September 2025. The ministry gives LIC no advisory or direction on investments.",
+          "sources": [
+            "s5",
+            "s8",
+            "s10"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "LIC says it invests independently under board-approved policy and that the Post’s documents were not issued by LIC. The Adani Group says LIC invests across many groups. The finance ministry told Parliament it issues no advisory or direction to LIC on investments.",
+        "sources": [
+          "s2",
+          "s4",
+          "s5"
+        ]
+      },
+      "verdict": "Parliament's own figures put LIC's Adani holdings at Rs 48,285 crore and include the Rs 5,000 crore bond bought in May 2025. Whether the finance ministry steered it rests on documents the Post says it saw and LIC and the government deny.",
+      "timeline": [
+        {
+          "date": "2023-02-03",
+          "kind": "statement",
+          "text": "SBI chairman puts Adani exposure at about Rs 27,000 crore.",
+          "source": "s6"
+        },
+        {
+          "date": "2025-05-30",
+          "kind": "contract",
+          "text": "LIC finances Adani Ports' Rs 5,000 crore debentures.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-10-24",
+          "kind": "report",
+          "text": "Washington Post reports the $3.9 billion LIC plan.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-10-28",
+          "kind": "denial",
+          "text": "LIC says it got no government instructions on Adani.",
+          "source": "s4"
+        },
+        {
+          "date": "2025-12",
+          "kind": "report",
+          "text": "Sitharaman's written reply puts LIC's Adani holdings at Rs 48,284.62 crore.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "c-adani-group",
+        "p-gautam-adani",
+        "i-lic",
+        "i-sbi",
+        "i-finance-ministry",
+        "i-niti-aayog",
+        "p-nirmala-sitharaman"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "India's $3.9 billion plan to help Modi's mogul ally after U.S. charges",
+          "outlet": "The Washington Post",
+          "date": "2025-10-24",
+          "url": "https://www.washingtonpost.com/world/2025/10/24/india-adani-group-modi-lic/",
+          "type": "international",
+          "supports": "The original report by Pranshu Verma and Ravi Nair. Page could not be opened; its contents are taken from Scroll and The Wire summaries.",
+          "checked": false
+        },
+        {
+          "id": "s2",
+          "title": "Far from truth: LIC on Washington Post report on $3.9 billion investments in Adani Group",
+          "outlet": "Scroll.in",
+          "date": "2025-10-25",
+          "url": "https://scroll.in/latest/1088014/far-from-truth-lic-on-washington-post-report-on-3-9-billion-investments-in-adani-group",
+          "type": "news",
+          "supports": "Summary of the report, the Rs 5,000 crore debenture on 30 May, and LIC's and Adani's denials.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "As major foreign banks hesitated, Modi govt oversaw plan to steer billions from LIC to Adani: report",
+          "outlet": "The Wire",
+          "date": "2025-10-25",
+          "url": "https://m.thewire.in/article/political-economy/as-major-foreign-banks-hesitated-modi-govt-oversaw-plan-to-steer-billions-from-lic-to-adani-report",
+          "type": "news",
+          "supports": "Post's account of DFS, NITI Aayog and LIC coordination, the $585 million ports bond and the responses.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "LIC trashes Washington Post report again: no such documents, no instructions from govt",
+          "outlet": "Business Today",
+          "date": "2025-10-28",
+          "url": "https://www.businesstoday.in/latest/corporate/story/lic-trashes-washington-post-report-again-no-such-documents-no-instructions-from-govt-499919-2025-10-28",
+          "type": "news",
+          "supports": "LIC's second denial of 28 October 2025.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "LIC has invested Rs 48,284.62 crore in Adani Group companies: government",
+          "outlet": "The Wire",
+          "date": "2025-12-04",
+          "url": "https://m.thewire.in/article/economy/lic-has-invested-rs-48284-62-crore-in-adani-group-companies-government/amp",
+          "type": "news",
+          "supports": "Written Parliament reply by the finance minister with the equity and debt split and the statement that government does not direct LIC.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "SBI's overall exposure to Adani Group at Rs 27,000 crore, says chairman",
+          "outlet": "The Tribune",
+          "date": "2023-02-03",
+          "url": "https://m.tribuneindia.com/news/business/sbis-overall-exposure-to-adani-group-at-rs-27-000-crore-says-chairman-476257",
+          "type": "news",
+          "supports": "SBI chairman's figure of about Rs 27,000 crore (headline seen in search results).",
+          "checked": false
+        },
+        {
+          "id": "s7",
+          "title": "LIC, SBI exposure to Adani group within permitted limits: FM Sitharaman",
+          "outlet": "Deccan Herald",
+          "date": "2023-02",
+          "url": "https://www.deccanherald.com/business/lic-sbi-exposure-to-adani-group-within-permitted-limits-fm-sitharaman-1187589.html",
+          "type": "news",
+          "supports": "Finance minister's statement on exposure limits (headline seen in search results).",
+          "checked": false
+        },
+        {
+          "id": "s8",
+          "title": "LIC has invested over Rs 48,284 crore in Adani Group, says Centre",
+          "outlet": "Scroll.in",
+          "date": "2025-12-04",
+          "url": "https://amp.scroll.in/latest/1089026/lic-has-invested-over-rs-48284-crore-in-adani-group-says-centre",
+          "type": "news",
+          "supports": "Finance Minister's written Lok Sabha reply to Mohammad Jawed and Mahua Moitra: Rs 48,284.62 crore, equity and debt split, Rs 5,000 crore May 2025 debentures.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "SBI’s total exposure to Adani Group at Rs 27,000 crore; none against shares: Chairman Dinesh Khara",
+          "outlet": "Zee Business",
+          "date": "2023-02-03",
+          "url": "https://www.zeebiz.com/companies/news-sbis-total-exposure-to-adani-group-at-rs-27000-crore-none-against-shares-chairman-dinesh-khara-220589",
+          "type": "news",
+          "supports": "SBI chairman: exposure about Rs 27,000 crore, 0.88 percent of the total loan book.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "LIC Invested Over ₹48,284 Crore into the Adani Group, Finance Ministry Reveals",
+          "outlet": "Newsgram (Corruption Files)",
+          "date": "2025-12-04",
+          "url": "https://www.newsgram.com/corruption-files/2025/12/04/lic-invested-48284-crore-adani-finance-ministry-reveals",
+          "type": "news",
+          "supports": "Repeats the Lok Sabha split: Rs 38,658.85 crore equity and Rs 9,625.77 crore debt at 30 September 2025.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "hindenburg-supreme-court-no-sit-jan-2024",
+          "why": "The 2023 shock that preceded the LIC plan"
+        },
+        {
+          "to": "i-lic",
+          "why": "State insurer with the exposure"
+        }
+      ],
+      "tags": [
+        "adani",
+        "lic",
+        "sbi",
+        "washington-post",
+        "public-money",
+        "parliament"
+      ]
+    },
+    {
+      "id": "dharavi-seclink-bid-scrapped-adani-retender",
+      "chapter": "cronies",
+      "headline": "Dharavi: Seclink's Rs 7,200 crore bid cancelled; Adani won the retender",
+      "dek": "Seclink won the 2019 Dharavi tender at Rs 7,200 crore. Maharashtra cancelled it in 2020. After the Shinde government allowed a retender in September 2022, Adani won at Rs 5,069 crore. The Supreme Court dismissed Seclink's challenge on 4 December 2026.",
+      "dateStart": "2018-11",
+      "dateEnd": "2026-12-04",
+      "where": "Maharashtra",
+      "money": {
+        "crore": 5069,
+        "label": "Rs 5,069 crore: Adani's winning bid in the November 2022 retender"
+      },
+      "evidence": "investigation",
+      "outcome": "rewarded",
+      "outcomeText": "Supreme Court dismissed Seclink's challenge on 4 December 2026. Adani holds 80 percent.",
+      "whatHappened": [
+        {
+          "text": "The first tender was issued in November 2018 and bids opened in March 2019. UAE-based Seclink won at Rs 7,200 crore. Adani bid Rs 4,539 crore in that round.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "The state’s Committee of Secretaries decided in August 2020 to cancel the tender, with Cabinet approval, per CourtBook. In October 2020 the Maha Vikas Aghadi government announced the cancellation, citing the challenge of acquiring railway land.",
+          "sources": [
+            "s4",
+            "s1"
+          ]
+        },
+        {
+          "text": "In September 2022 the Shinde-led government allowed fresh tenders. Business Today reports the additional railway land had not been part of the original tender.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 29 November 2022 Adani was named top bidder at Rs 5,069 crore against DLF's Rs 2,025 crore. A third bidder, Naman Developers, did not qualify. On 13 July 2023 the housing department awarded Adani the project as lead partner.",
+          "sources": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "On 20 December 2024 the Bombay High Court (Chief Justice Upadhyaya and Justice Borkar) dismissed Seclink's plea. The state said the new tender was transparent and required Rs 2,800 crore minimum payment to the Railway Land Development Authority.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 4 December 2026 Justices M.M. Sundresh and P.B. Varale dismissed Seclink's Supreme Court appeal, clearing Adani Properties to proceed. Adani holds 80 percent of the project company and the state 20 percent.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Maharashtra told the court the 2022 tender was transparent and not designed to favour any bidder. It cited the added railway land, Covid, the Russia-Ukraine war, currency swings and higher interest rates between 2019 and 2022.",
+        "sources": [
+          "s2",
+          "s3"
+        ]
+      },
+      "verdict": "Seclink’s Rs 7,200 crore bid was cancelled in 2020, and Adani won the 2022 retender at Rs 5,069 crore. Both courts rejected Seclink’s challenge, finding no concluded contract and no arbitrariness.",
+      "timeline": [
+        {
+          "date": "2019-03",
+          "kind": "contract",
+          "text": "Seclink emerges top bidder at Rs 7,200 crore.",
+          "source": "s3"
+        },
+        {
+          "date": "2020-08",
+          "kind": "event",
+          "text": "Committee of Secretaries decides to cancel the tender, per CourtBook.",
+          "source": "s4"
+        },
+        {
+          "date": "2020-10",
+          "kind": "event",
+          "text": "Maharashtra announces cancellation of the first tender.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-09",
+          "kind": "law",
+          "text": "Shinde government allows fresh tenders.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-11-29",
+          "kind": "contract",
+          "text": "Adani named top bidder at Rs 5,069 crore.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-07-13",
+          "kind": "contract",
+          "text": "State housing department awards Dharavi project to Adani.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-12-20",
+          "kind": "verdict",
+          "text": "Bombay High Court dismisses Seclink's challenge.",
+          "source": "s3"
+        },
+        {
+          "date": "2025-11-13",
+          "kind": "event",
+          "text": "Supreme Court hearing on Seclink’s plea adjourned to December 2025.",
+          "source": "s5"
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "verdict",
+          "text": "Supreme Court dismisses Seclink's appeal.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "event",
+          "text": "Supreme Court dismisses Seclink challenge, upholding tender cancellation and the Adani award",
+          "source": "s20"
+        }
+      ],
+      "people": [
+        "c-adani-group",
+        "p-gautam-adani",
+        "p-eknath-shinde",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Adani Group wins Dharavi redevelopment project with Rs 5,069 crore bid",
+          "outlet": "Scroll.in",
+          "date": "2022-11-29",
+          "url": "https://scroll.in/latest/1038625/scroll_in",
+          "type": "news",
+          "supports": "Adani Rs 5,069 crore versus DLF Rs 2,025 crore, three bidders, 2020 cancellation and September 2022 retender.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Supreme Court clears decks for Adani's Dharavi redevelopment project, dismisses UAE firm's plea",
+          "outlet": "Business Today",
+          "date": "2026-12-04",
+          "url": "https://businesstoday.in/latest/corporate/story/supreme-court-clears-decks-for-adanis-dharavi-redevelopment-project-dismisses-uae-firms-plea-571282-2026-12-04",
+          "type": "news",
+          "supports": "Supreme Court dismissal on 4 December 2026, bench, bids of Rs 7,200, 4,539 and 5,069 crore and the state's defence.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Bombay HC dismisses UAE firm's plea, upholds Adani Group bid for Dharavi redevelopment",
+          "outlet": "Scroll.in",
+          "date": "2024-12-20",
+          "url": "https://scroll.in/latest/1077042/bombay-hc-dismisses-uae-firms-plea-upholds-adani-group-bid-for-dharavi-redevelopment",
+          "type": "news",
+          "supports": "High Court bench, Seclink's argument, the state's defence, tender chronology, award on 13 July 2023 and 80:20 project company.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Supreme Court rejects Seclink challenge: no concluded contract, Letter of Award not issued (judgment summary)",
+          "outlet": "CourtBook",
+          "date": "2026-12-05",
+          "url": "https://courtbook.in/posts/supreme-court-rejects-seclink-technologies-challenge-to-dharavi-redevelopment-tender-awarded-to-adani-group",
+          "type": "news",
+          "supports": "Judgment summary: Committee of Secretaries decided to cancel in August 2020 with Cabinet approval; no Letter of Award issued to Seclink.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s5",
+          "title": "धारावी प्रोजेक्ट पर फिर टली सुनवाई, अडानी से जुड़ा है मामला",
+          "outlet": "Navbharat Live",
+          "date": "2025-11-13",
+          "url": "https://navbharatlive.com/maharashtra/mumbai/dharavi-redevelopment-adani-sec-link-technologies-supreme-court-hearing-postponed-1421356.html",
+          "type": "news",
+          "supports": "Hindi report: the Supreme Court hearing on Seclink’s plea was adjourned to early December 2025.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        },
+        {
+          "id": "s20",
+          "title": "SC dismisses UAE firm's plea against Adani's Dharavi redevelopment project",
+          "outlet": "Business Standard",
+          "date": "2026-12-04",
+          "url": "https://www.business-standard.com/india-news/sc-dismisses-uae-firm-s-plea-against-adani-s-dharavi-redevelopment-project-126120401129_1.html",
+          "type": "news",
+          "supports": "\"The Supreme Court has upheld the cancellation of the original Dharavi redevelopment tender, clearing the way\"",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "p-eknath-shinde",
+          "why": "His government allowed the retender"
+        },
+        {
+          "to": "p-gautam-adani",
+          "why": "Head of the winning group"
+        }
+      ],
+      "tags": [
+        "adani",
+        "dharavi",
+        "mumbai",
+        "tender",
+        "maharashtra",
+        "seclink"
+      ]
+    },
+    {
+      "id": "modi-adani-planes-2014-and-wealth",
+      "chapter": "cronies",
+      "headline": "Modi flew Adani’s planes in 2014. The BJP never disclosed the amount.",
+      "dek": "Gautam Adani confirmed Modi flew his planes in the 2014 campaign and said Modi’s party paid. The BJP did not say how much. Forbes India ranked Adani 11th at $7.1 billion in September 2014. Forbes lists him at about $78 billion on 9 December 2026.",
+      "dateStart": "2014",
+      "dateEnd": "2026-12-07",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "BJP said it paid. It did not disclose the amount or operator.",
+      "whatHappened": [
+        {
+          "text": "In 2014, BOOM reported, citing The Telegraph, that candidate Narendra Modi used a fleet of three Adani-owned aircraft in his campaign. A Times of India report from April 2014 described a fleet of three aircraft getting Modi home each night.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Adani told NDTV that Modi uses his planes but gets no special favours: the group is a chartered company and the user pays.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The BJP said it paid for Modi's air travel but would not say how much or which operator it used.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "ADR's Trilochan Sastry said party expense statements are very vague, making it very difficult to know what is spent on jets and helicopters.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The 2014 campaign helicopter belonged to DLF, not Adani. Adani says it never owned or leased a helicopter, though a 2011 AW139 order it says was cancelled is reported.",
+          "sources": [
+            "s1",
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "text": "Forbes India’s 2014 Rich List, published 25 September 2014, put Adani at No. 11 with $7.1 billion, the biggest dollar gainer. On 9 December 2026 Forbes’ real-time profile showed about $78 billion, No. 25.",
+          "sources": [
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Adani says it is a charter operator and the party pays for the flights. The BJP says it pays for Modi's travel and that corporate planes are used by many parties after proper payment, as Ravi Shankar Prasad put it.",
+        "sources": [
+          "s2"
+        ]
+      },
+      "verdict": "Adani says Modi’s party paid for the flights, and the BJP has not published the amount. Forbes shows Adani’s wealth at $7.1 billion in 2014 and about $78 billion on 9 December 2026. The sources show neither fact proves a link to the other.",
+      "timeline": [
+        {
+          "date": "2014-04",
+          "kind": "event",
+          "text": "Reports describe a three-aircraft fleet carrying Modi on the campaign.",
+          "source": "s1"
+        },
+        {
+          "date": "2014-09-25",
+          "kind": "report",
+          "text": "Forbes India Rich List ranks Adani 11th at $7.1 billion.",
+          "source": "s4"
+        },
+        {
+          "date": "2022-02",
+          "kind": "report",
+          "text": "Bloomberg Billionaires Index names Adani Asia’s richest person.",
+          "source": "s6"
+        },
+        {
+          "date": "2026-12-09",
+          "kind": "report",
+          "text": "Forbes real-time profile shows Adani at about $78 billion, No. 25.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-narendra-modi",
+        "p-gautam-adani",
+        "c-adani-group",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Did Haryana government fly Dera chief in an Adani helicopter? A fact check",
+          "outlet": "BOOM",
+          "date": "2017-09",
+          "url": "https://www.boomlive.in/did-haryana-government-fly-dera-chief-in-an-adani-helicopter-a-factcheck",
+          "type": "factcheck",
+          "supports": "Reports Modi used three Adani-owned aircraft in 2014 per The Telegraph; the helicopter belonged to DLF; Adani's denial of owning helicopters.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Truth vs hype: Rahul Gandhi and Narendra Modi flights of fancy",
+          "outlet": "ADR",
+          "date": "2014",
+          "url": "https://www.adrindia.org/media/adr-in-news/truth-vs-hype-rahul-gandhi-and-narendra-modi-flights-fancy",
+          "type": "news",
+          "supports": "Adani's quote that Modi's party pays, BJP's refusal to give amounts, ADR's comment on vague expense statements.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Was the same helicopter used to ferry PM Modi and Gurmeet Ram Rahim Singh? (Alt News report republished by Newslaundry)",
+          "outlet": "Newslaundry",
+          "date": "2017-08-31",
+          "url": "https://www.newslaundry.com/amp/story/2017%2F08%2F31%2Fmodi-adani-helicopter-gurmeet-ram-rahim-singh",
+          "type": "factcheck",
+          "supports": "Alt News finding that the helicopter was DLF's and Karnavati Aviation runs three executive jets.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Forbes India Rich List: Mukesh Ambani tops again, Gautam Adani moves up",
+          "outlet": "SiliconIndia",
+          "date": "2014-09-25",
+          "url": "https://www.siliconindia.com/news/business/Forbes-India-Rich-List-Mukesh-Ambani-Tops-Again-Gautam-Adani-Moves-Up-nid-173119-cid-3.html",
+          "type": "news",
+          "supports": "Adani No. 11 on the 2014 Forbes India Rich List with $7.1 billion.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Gautam Adani, Forbes profile",
+          "outlet": "Forbes",
+          "date": "2026-12-09",
+          "url": "https://www.forbes.com/profile/gautam-adani-1/",
+          "type": "news",
+          "supports": "Forbes real-time profile fetched 9 Dec 2026: $78 billion and rank 25, as of 12/9/26.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Gautam Adani becomes Asia's richest person, overtaking Mukesh Ambani",
+          "outlet": "Fortune",
+          "date": "2022-02-08",
+          "url": "https://fortune.com/2022/02/08/gautam-adani-asia-richest-person-india-mukesh-ambani-billionaire/",
+          "type": "news",
+          "supports": "Fortune (8 Feb 2022): Adani named Asia’s richest per the Bloomberg Billionaires Index.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "DGCA List of Air Operator Permits (dated 20 July 2017, cited by BOOM)",
+          "outlet": "DGCA",
+          "date": "2017-07-20",
+          "url": "https://www.boomlive.in/did-haryana-government-fly-dera-chief-in-an-adani-helicopter-a-factcheck",
+          "type": "govt",
+          "supports": "Per BOOM and Alt News: Karnavati Aviation holds three executive jets; DLF holds the AW139. DGCA list itself not retrieved.",
+          "checked": false
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Gautam_Adani_01.jpg?width=640",
+          "caption": "Gautam Adani at a 2012 meeting with US diplomats in Ahmedabad.",
+          "credit": "Wikimedia Commons / U.S. Embassy New Delhi / Public domain",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Gautam_Adani_01.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-narendra-modi",
+          "why": "Campaign candidate who flew the planes"
+        },
+        {
+          "to": "p-gautam-adani",
+          "why": "Owner of the aircraft operator"
+        }
+      ],
+      "tags": [
+        "adani",
+        "modi",
+        "2014-campaign",
+        "wealth",
+        "forbes"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "p-gautam-adani",
+      "name": "Gautam Adani",
+      "type": "person",
+      "role": "Founder and chairman of the Adani Group, one of India's largest conglomerates.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Gautam_Adani_01.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / U.S. Embassy New Delhi / Public domain"
+    },
+    {
+      "id": "p-vinod-adani",
+      "name": "Vinod Adani",
+      "type": "person",
+      "role": "Gautam Adani's elder brother, based abroad. The group lists him in its promoter group."
+    },
+    {
+      "id": "p-madhabi-puri-buch",
+      "name": "Madhabi Puri Buch",
+      "type": "person",
+      "role": "SEBI chairperson from 1 March 2022 to 28 February 2025."
+    },
+    {
+      "id": "p-mahua-moitra",
+      "name": "Mahua Moitra",
+      "type": "person",
+      "role": "Trinamool Congress MP who filed a Lokpal complaint against Madhabi Puri Buch.",
+      "party": "party-tmc"
+    },
+    {
+      "id": "p-hardeep-puri",
+      "name": "Hardeep Singh Puri",
+      "type": "person",
+      "role": "Union civil aviation minister in 2021. Told Lok Sabha there were no objections to the six-airport awards.",
+      "party": "party-bjp"
+    },
+    {
+      "id": "c-adani-group",
+      "name": "Adani Group",
+      "type": "company",
+      "role": "Indian conglomerate in ports, power, coal, airports and more, headed by Gautam Adani."
+    },
+    {
+      "id": "c-hindenburg-research",
+      "name": "Hindenburg Research",
+      "type": "company",
+      "role": "US short-seller that published reports on the Adani Group in January 2023 and on the SEBI chair in August 2024. Closed in January 2025."
+    },
+    {
+      "id": "c-kingdon-capital",
+      "name": "Kingdon Capital Management",
+      "type": "company",
+      "role": "US fund manager SEBI says traded Adani shorts ahead of the Hindenburg report. Hindenburg rejects SEBI's account."
+    },
+    {
+      "id": "m-occrp",
+      "name": "OCCRP",
+      "type": "media",
+      "role": "Organized Crime and Corruption Reporting Project, an international investigative reporting network."
+    },
+    {
+      "id": "i-sebi",
+      "name": "SEBI",
+      "type": "institution",
+      "role": "Securities and Exchange Board of India, the market regulator."
+    },
+    {
+      "id": "i-supreme-court",
+      "name": "Supreme Court of India",
+      "type": "institution",
+      "role": "India's apex court."
+    },
+    {
+      "id": "i-lokpal",
+      "name": "Lokpal",
+      "type": "institution",
+      "role": "National anti-corruption ombudsman for public servants."
+    },
+    {
+      "id": "i-dri",
+      "name": "Directorate of Revenue Intelligence",
+      "type": "agency",
+      "role": "Customs intelligence wing under the finance ministry. Probes smuggling and import over-invoicing."
+    },
+    {
+      "id": "i-cbi",
+      "name": "CBI",
+      "type": "agency",
+      "role": "Central Bureau of Investigation."
+    },
+    {
+      "id": "i-niti-aayog",
+      "name": "NITI Aayog",
+      "type": "institution",
+      "role": "Union government's policy think tank."
+    },
+    {
+      "id": "i-finance-ministry",
+      "name": "Finance Ministry",
+      "type": "institution",
+      "role": "Union ministry of finance. Its Department of Economic Affairs sits on the PPPAC."
+    },
+    {
+      "id": "i-tangedco",
+      "name": "TANGEDCO",
+      "type": "institution",
+      "role": "Tamil Nadu Generation and Distribution Corporation, the state power utility."
+    },
+    {
+      "id": "i-tn-dvac",
+      "name": "Tamil Nadu DVAC",
+      "type": "agency",
+      "role": "Directorate of Vigilance and Anti-Corruption, Tamil Nadu's anti-corruption agency."
+    },
+    {
+      "id": "i-moca",
+      "name": "Ministry of Civil Aviation",
+      "type": "institution",
+      "role": "Union ministry that ran the airport privatisation bids."
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "Buch case: 2026 status of the Lokpal matter and the Cals Refineries FIR order",
+      "whatWasFound": "The opened Scroll report covers the March 2025 FIR order only; no 2026 development on the Lokpal matter or the Cals FIR was found.",
+      "sources": [
+        "s5",
+        "s6"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "LIC case: Congress demand for a PAC probe (Oct 2025) and the Post’s $3.4 billion bond breakdown",
+      "whatWasFound": "Search snippets only (Tribune, Statesman, Post); pages not opened. Not stated in the text. The Post article was paywalled and not read.",
+      "sources": []
+    },
+    {
+      "claim": "Forbes net worth: $80.4 billion on 7 Dec 2026 and $79.1 billion on 8 Dec 2026",
+      "whatWasFound": "The opened Forbes profile shows $112.7B as of 9/30/26; no 7 or 8 December 2026 figure was found to confirm either number.",
+      "sources": [
+        "s5"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Adani denial of links to the 2020 offshore funds (Business Today, Aug 2026)",
+      "whatWasFound": "The opened Business Today report of 24 August 2026 contains no Adani denial of links to the funds, and no Adani response was found.",
+      "sources": [
+        "s1"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Six airports: MoCA statement calling the objection report factually incorrect",
+      "whatWasFound": "Search snippet only; not opened, not used.",
+      "sources": []
+    },
+    {
+      "claim": "Hindenburg SC case: whether SEBI’s Sept 2025 Adicorp and Milestone orders are the two pending probes",
+      "whatWasFound": "The opened 2023 SEBI report says the two interim probes covered 13 overseas entities but does not name them; no source links the 2025 orders to them.",
+      "sources": [
+        "s4"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "TANGEDCO coal: 2025-2026 DVAC preliminary enquiry outcome",
+      "whatWasFound": "The opened July 2024 report covers only the DVAC preliminary inquiry approval; no outcome, FIR or closure was found.",
+      "sources": [
+        "s4"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Modi planes: ECI expenditure return on BJP air travel 2014",
+      "whatWasFound": "The opened ADR page covers Modi flights in Gujarat and an RTI, not the 2014 ECI expenditure return on BJP air travel.",
+      "sources": [
+        "s2"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Modi planes: DGCA air operator permits list",
+      "whatWasFound": "The Lok Sabha document opened timed out, and no DGCA permit list naming Adani-linked operators for 2014 was found.",
+      "sources": [
+        "s7"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "In January 2020 a Supreme Court bench headed by CJI Bobde stayed the Bombay High Court order quashing the DRI letters rogatory (Adani coal import case).",
+      "whatWasFound": "The only source, a Business Standard / PTI copy dated 8 January 2020, now returns a server error and has no Wayback copy; its headline was seen in search results but the page was never opened. OCCRP (May 2024) and Reuters (Nov 2023) confirm the 2019 High Court block and the pending DRI appeal, not the stay. Needs a working source.",
+      "sources": [
+        "https://business-standard.com/article/pti-stories/sc-stays-bombay-hc-order-quashing-lrs-issued-in-adani-coal-import-case-120010801318_1.html"
+      ],
+      "caseId": "dri-adani-coal-overinvoicing-letters-rogatory"
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "hindenburg-supreme-court-no-sit-jan-2024",
+      "lead": "US DOJ and SEC action on Adani (SECI bribery allegation, November 2024) and the claimed 2026 dismissal: r09 to verify before anything is published."
+    },
+    {
+      "from": "lic-sbi-adani-exposure-and-washington-post-2025",
+      "lead": "The Washington Post story is tied to the 2024 US charges, which r09 covers. Mahua Moitra asked the Parliament question that produced the Rs 48,284.62 crore figure."
+    },
+    {
+      "from": "buch-hindenburg-offshore-fund-lokpal-2025",
+      "lead": "The Lokpal's record: it dismissed these complaints within months. r18 covers the Lokpal's wider record."
+    },
+    {
+      "from": "buch-hindenburg-offshore-fund-lokpal-2025",
+      "lead": "Mahua Moitra, a complainant here, is also the subject of the cash-for-query matter on Adani questions, which r05 covers."
+    },
+    {
+      "from": "adani-coal-tangedco-low-grade-sold-as-high-grade",
+      "lead": "Hasdeo Arand coal blocks and Adani mining contracts: r25. Check Chhattisgarh forest clearances alongside coal import pricing."
+    },
+    {
+      "from": "modi-adani-planes-2014-and-wealth",
+      "lead": "Modi and Adani personal relationship, Gujarat era land and port allotments: r26 (top-two) to label evidence strictly."
+    },
+    {
+      "from": "adani-six-airports-2019-finance-ministry-objections",
+      "lead": "NDTV takeover by Adani in 2022 and the Ravish Kumar exit: r20."
+    },
+    {
+      "from": "dharavi-seclink-bid-scrapped-adani-retender",
+      "lead": "The 2022 Maharashtra government change that put the Shinde-led government (BJP in coalition) in office before it allowed the retender: r01 and r18. Adani also won the Motilal Nagar redevelopment, reported by Outlook Business."
+    },
+    {
+      "from": "gvk-booked-cbi-ed-then-adani-mumbai-airport-2020",
+      "lead": "Adani's overseas airport and port deals following Modi visits: r09. ED and CBI as tools against business rivals: r04 and r05."
+    }
+  ]
+}

@@ -1,0 +1,2685 @@
+{
+  "agent": "r16-state-scams",
+  "generatedAt": "2026-12-07",
+  "cases": [
+    {
+      "id": "karnataka-40-percent-commission-nagamohan-das",
+      "chapter": "state-scams",
+      "headline": "Contractors alleged 40% cuts. Inquiry found some truth, no system.",
+      "dek": "Karnataka's contractors told the BJP government of 2019 to 2023 that officials demanded a 40% commission on public works. A contractor died naming a minister. A retired judge's commission later found no proof of a systematic 40% rate, but found merit in kickback claims against two former BJP MLAs.",
+      "dateStart": "2021",
+      "dateEnd": "2026-11",
+      "where": "Karnataka",
+      "money": {
+        "crore": 4,
+        "label": "Rs 4 crore road contract at the centre of Santosh Patil's death"
+      },
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Police cleared the minister in 2022. Commission's 2025 report named ex-BJP MLAs. No prosecution reported.",
+      "whatHappened": [
+        {
+          "text": "The Karnataka contractors' association complained of a 40 per cent commission on public works. Congress ran ads before the 2023 election attacking the Bommai government over a 40% commission.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Contractor Santosh Patil was found dead in April 2022. His message named Rural Development Minister K S Eshwarappa and said his bills were not cleared because he did not pay a 40% cut.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 20 July 2022 Udupi police filed a 'B' report, a closure report, saying there was no evidence that Eshwarappa had any role. Eshwarappa said police had cleared him.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "In August 2023 the new Congress government appointed retired judge H N Nagamohan Das to examine public works from July 2019 to March 2023, the years of BJP rule.",
+          "sources": [
+            "s7",
+            "s5"
+          ]
+        },
+        {
+          "text": "The 20,000-page report reached the CM in March 2025, alongside a separate 1,800-page canal investigation. The commission found no systematic 40% structure and said the charge was not 100 per cent true, but found some truth in commission demands.",
+          "sources": [
+            "s1",
+            "s7",
+            "s8"
+          ]
+        },
+        {
+          "text": "It found merit in kickback claims against two former BJP MLAs, G H Thippareddy (Chitradurga) and Roopali Naik (Karwar). A contractor's documents and audio supported his claim of coercive demands. It recommended detailed investigation and legal action in Naik's case.",
+          "sources": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "text": "On 4 November 2026 the High Court quashed the BJP's criminal defamation case against Siddaramaiah, D K Shivakumar and the state Congress over their '40% commission' advertisements.",
+          "sources": [
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "BJP leaders and Eshwarappa denied the charge. Eshwarappa said police cleared him. Leader of Opposition R Ashoka called the report political and the commission Congress-motivated. The commission found the 40% claim not 100 per cent true, and found no systematic 40% structure.",
+        "sources": [
+          "s2",
+          "s1",
+          "s6",
+          "s7"
+        ]
+      },
+      "verdict": "No inquiry has proved a flat 40% rate, and this page does not claim it. The Nagamohan Das commission did find merit in kickback claims against two former BJP MLAs, based on contractors' testimony, documents and audio. No court has found either former MLA guilty. Police closed the case of the minister Patil named within about three months.",
+      "timeline": [
+        {
+          "date": "2022-04",
+          "kind": "event",
+          "text": "Contractor Santosh Patil found dead; his message named minister Eshwarappa.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-07-20",
+          "kind": "relief",
+          "text": "Udupi police file 'B' report clearing Eshwarappa.",
+          "source": "s2"
+        },
+        {
+          "date": "2023-08",
+          "kind": "probe",
+          "text": "Congress government orders Justice Nagamohan Das commission on public works.",
+          "source": "s7"
+        },
+        {
+          "date": "2025-03",
+          "kind": "report",
+          "text": "Commission submits 20,000-page report: no systematic 40% rate, 'some truth' in demands.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-11-04",
+          "kind": "verdict",
+          "text": "High Court quashes BJP's defamation case over '40% commission' ads.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-ks-eshwarappa",
+        "p-santosh-patil",
+        "p-justice-nagamohan-das",
+        "p-basavaraj-bommai",
+        "party-bjp",
+        "party-inc"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "40 per cent commission: no clear evidence, says report, but names ex-BJP MLAs",
+          "outlet": "South First",
+          "date": "2025-03",
+          "url": "https://thesouthfirst.com/karnataka/40-percent-commission-no-clear-evidence-says-report-but-names-ex-bjp-mlas/",
+          "type": "news",
+          "supports": "Commission found no systematic 40% rate, said the claim was not 100% true, found merit in claims against ex-MLAs Thippareddy and Roopali Naik, and said corruption is not limited to one party.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Cops give BJP leader Eshwarappa clean chit in contractor Santhosh Patil death",
+          "outlet": "The News Minute",
+          "date": "2022-07-20",
+          "url": "https://www.thenewsminute.com/karnataka/cops-give-bjp-leader-eshwarappa-clean-chit-contractor-santhosh-patil-death-166044",
+          "type": "news",
+          "supports": "Patil's allegation, Eshwarappa's resignation, the 20 July 2022 B report and Eshwarappa's denial.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Karnataka HC quashes BJP's defamation case over Congress's '40% commission' ads",
+          "outlet": "The News Minute",
+          "date": "2026-11-05",
+          "url": "https://www.thenewsminute.com/karnataka/karnataka-hc-quashes-bjps-defamation-case-over-congresss-40-commission-ads",
+          "type": "news",
+          "supports": "High Court quashed BJP's May 2023 defamation complaint on 4 November 2026; describes the ads' charges.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Karnataka govt orders judicial probe into 40 per cent commission scam",
+          "outlet": "ThePrint (PTI)",
+          "date": "2023-08-18",
+          "url": "https://theprint.in/india/karnataka-govt-orders-judicial-probe-into-40-per-cent-commission-scam/1720256",
+          "type": "news",
+          "supports": "Government appointed Justice Nagamohan Das to examine public works after contractors' association wrote to the PM and CM.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Nagamohan Das panel report on 40% commission allegation political: LoP Ashoka",
+          "outlet": "Deccan Herald",
+          "date": "2025-03-13",
+          "url": "https://www.deccanherald.com/india/karnataka/nagamohan-das-panel-report-on-40-commission-allegation-political-lop-ashoka-3445851",
+          "type": "news",
+          "supports": "Opposition leader R Ashoka called the report political (headline seen in search results).",
+          "checked": false
+        },
+        {
+          "id": "s7",
+          "title": "40% commission panel gives 20,000-page report to Karnataka govt",
+          "outlet": "Deccan Herald",
+          "date": "2025-03-12",
+          "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2F40-commission-panel-gives-20000-page-report-to-karnataka-govt-3444355",
+          "type": "news",
+          "supports": "Report of about 20,000 pages handed to CM Siddaramaiah in March 2025; contractors' association gave 1,593 pages that did not corroborate the 40% claim. Seen in search results only.",
+          "checked": false
+        },
+        {
+          "id": "s8",
+          "title": "40% Commission allegations by contractors: Justice H.N. Nagamohan Das Committee submits report",
+          "outlet": "Star of Mysore",
+          "date": "2025-03-16",
+          "url": "https://starofmysore.com/40-commission-allegations-by-contractors-justice-h-n-nagamohan-das-committee-submits-report/amp",
+          "type": "news",
+          "supports": "Commission report had two parts: a 20,000-page report on contractors' allegations and a 1,800-page Raichur canal investigation.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "p-ks-eshwarappa",
+          "why": "Minister named in Patil's message"
+        },
+        {
+          "to": "karnataka-ksdl-madal-lokayukta-cash",
+          "why": "Same state, same years, separate cash seizure"
+        },
+        {
+          "to": "karnataka-covid-ppe-dcunha-commission",
+          "why": "Other commission on the same government"
+        }
+      ],
+      "tags": [
+        "karnataka",
+        "commission",
+        "contractors",
+        "santosh-patil",
+        "40-percent"
+      ]
+    },
+    {
+      "id": "karnataka-ksdl-madal-lokayukta-cash",
+      "chapter": "state-scams",
+      "headline": "Rs 6 crore found with BJP MLA's son. HC quashed MLA's case.",
+      "dek": "In March 2023 Karnataka's Lokayukta caught Prashanth Madal taking Rs 40 lakh over a state soap company tender. His father, BJP MLA Madal Virupakshappa, ran that company. The High Court threw out the case against the father.",
+      "dateStart": "2023-03-02",
+      "dateEnd": "2023-12-20",
+      "where": "Karnataka",
+      "money": {
+        "crore": 6.1,
+        "label": "Rs 6.1 crore cash found at Prashanth Madal's home, after a Rs 40 lakh bribe"
+      },
+      "evidence": "court",
+      "outcome": "partial-action",
+      "outcomeText": "Son faces trial. Father's FIR quashed in December 2023; Supreme Court notice on Lokayukta's appeal.",
+      "whatHappened": [
+        {
+          "text": "On 2 March 2023 Lokayukta police caught Prashanth Madal, a Bengaluru water board chief accounts officer, allegedly taking Rs 40 lakh. His father, Channagiri BJP MLA K Madal Virupakshappa, chaired Karnataka Soaps and Detergents Ltd (KSDL).",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The complainant had bid for a KSDL tender. He alleged the MLA sent him to the son to settle a 'commission'. The FIR named the father first. The order records Rs 60 lakh per tenderer, later Rs 81 lakh.",
+          "sources": [
+            "s5",
+            "s2"
+          ]
+        },
+        {
+          "text": "A search of Prashanth's home found over Rs 6 crore in cash (Rs 6.10 crore per the order). Press reports gave Rs 8 crore. The MLA was refused anticipatory bail and arrested on 27 March 2023.",
+          "sources": [
+            "s1",
+            "s2",
+            "s3",
+            "s6"
+          ]
+        },
+        {
+          "text": "On 20 December 2023 Justice M Nagaprasanna quashed the case against the father. He found no prima facie proof of a demand or acceptance by him and said he took no part in the tender. The son must face trial.",
+          "sources": [
+            "s5",
+            "s1"
+          ]
+        },
+        {
+          "text": "The Lokayukta appealed. The Supreme Court issued notice to Virupakshappa on the plea against the quashing. No outcome was found in reporting up to 2026.",
+          "sources": [
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The High Court found no prima facie evidence of a demand or acceptance by the father, and said he took no part in the tender. It refused to hold him liable for his son's acts, saying moral obligation cannot be a basis for allowing proceedings.",
+        "sources": [
+          "s5",
+          "s1"
+        ]
+      },
+      "verdict": "A BJP MLA's son was caught on a trap with Rs 40 lakh and over Rs 6 crore at home, in a tender run by a company his father chaired. The father's case ended on the court's finding that no material linked him personally. The son's trial is still to be decided.",
+      "timeline": [
+        {
+          "date": "2023-03-02",
+          "kind": "arrest",
+          "text": "Lokayukta traps Prashanth Madal taking Rs 40 lakh; Rs 6 crore found at home.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-03-27",
+          "kind": "arrest",
+          "text": "MLA arrested after High Court refuses anticipatory bail.",
+          "source": "s3"
+        },
+        {
+          "date": "2023-12-20",
+          "kind": "verdict",
+          "text": "High Court quashes FIR against Madal Virupakshappa; son's trial continues.",
+          "source": "s5"
+        },
+        {
+          "date": "2024-03-12",
+          "kind": "probe",
+          "text": "Supreme Court issues notice on Lokayukta's plea against quashing.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-madal-virupakshappa",
+        "p-prashanth-madal",
+        "i-lokayukta-karnataka",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Karnataka HC quashes corruption case against former BJP MLA Madal Virupakshappa",
+          "outlet": "The News Minute",
+          "date": "2023-12-21",
+          "url": "https://www.thenewsminute.com/karnataka/karnataka-hc-quashes-corruption-case-against-former-bjp-mla-madal-virupakshappa",
+          "type": "news",
+          "supports": "20 December 2023 order: no prima facie proof against the father; son to face trial; Rs 40 lakh trap and Rs 6.1 crore at home.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "A sensational trap and a curious exoneration: The Madal Virupakshappa case",
+          "outlet": "The News Minute (opinion)",
+          "date": "2024-01-01",
+          "url": "https://www.thenewsminute.com/karnataka/a-sensational-trap-and-a-curious-exoneration-the-madal-virupakshappa-case",
+          "type": "news",
+          "supports": "Factual account of the trap, KSDL tender, FIR naming the MLA, Rs 81 lakh allegation. Opinion parts not relied on.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "BJP MLA Virupakshappa arrested after court dismisses his anticipatory bail plea",
+          "outlet": "The News Minute",
+          "date": "2023-03-27",
+          "url": "https://thenewsminute.com/amp/story/karnataka/bjp-mla-virupakshappa-arrested-after-court-dismisses-his-anticipatory-bail-plea-175131",
+          "type": "news",
+          "supports": "MLA arrested by Lokayukta police on 27 March after the High Court rejected his anticipatory bail (headline seen in search results).",
+          "checked": false
+        },
+        {
+          "id": "s4",
+          "title": "SC notice to BJP leader on Lokayukta's plea against quashing of graft FIR",
+          "outlet": "Deccan Herald",
+          "date": "2024",
+          "url": "https://www.deccanherald.com/india/karnataka/sc-notice-to-bjp-leader-on-lokayuktas-plea-against-quashing-of-graft-fir-2933517",
+          "type": "news",
+          "supports": "Supreme Court issued notice on the Lokayukta's appeal against the quashing (headline seen in search results).",
+          "checked": false
+        },
+        {
+          "id": "s5",
+          "title": "Sri K. Madal Virupakshappa v. State of Karnataka, W.P. 5633 of 2023 (Karnataka High Court, 20 December 2023)",
+          "outlet": "Karnataka High Court",
+          "date": "2023-12-20",
+          "url": "https://indiankanoon.org/doc/29510740/",
+          "type": "court",
+          "supports": "Justice Nagaprasanna quashed the FIR as against the MLA: no allegation he demanded or accepted a bribe, no role in the tender, being the father is not enough; the son must face trial.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Karnataka Lokayukta moves SC against quick bail to BJP MLA in corruption case",
+          "outlet": "Deccan Herald (PTI)",
+          "date": "2023-03-14",
+          "url": "https://www.deccanherald.com/india/karnataka/karnataka-lokayukta-moves-sc-against-quick-bail-to-bjp-mla-in-corruption-case-1200130.html",
+          "type": "news",
+          "supports": "Press reported cash recovery at Rs 8 crore in March 2023; Lokayukta moved the Supreme Court against interim bail.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "karnataka-40-percent-commission-nagamohan-das",
+          "why": "Same period, same state, commission allegations"
+        }
+      ],
+      "tags": [
+        "karnataka",
+        "lokayukta",
+        "ksdl",
+        "bribery",
+        "madal-virupakshappa"
+      ]
+    },
+    {
+      "id": "karnataka-covid-ppe-dcunha-commission",
+      "chapter": "state-scams",
+      "headline": "Karnataka paid about Rs 2,100 a PPE kit. Locals charged far less.",
+      "dek": "A judicial commission found the Yediyurappa government bought three lakh PPE kits from two firms at about double what Indian suppliers charged, without inviting quotes. It recommended prosecuting the then Chief Minister and Health Minister.",
+      "dateStart": "2020-04",
+      "dateEnd": "2025-12",
+      "where": "Karnataka",
+      "money": {
+        "crore": 14.21,
+        "label": "Rs 14.21 crore extra transport cost on PPE kits"
+      },
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Commission recommended prosecution. Final report filed December 2025. No charge against Yediyurappa or Sriramulu found.",
+      "whatHappened": [
+        {
+          "text": "In April 2020 Karnataka ordered three lakh PPE kits from DHB Global and Big Pharmaceuticals, at about Rs 2,118 each. Domestic suppliers had charged Rs 400 to Rs 1,444 about two weeks earlier. No quotes were invited.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The D'Cunha Commission found the state paid Rs 14.21 crore extra to bring the kits from China. Both firms were registered in 2019.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "It recommended prosecuting B S Yediyurappa, the then Chief Minister, and B Sriramulu, the then Health Minister. It also sought action against health department officers.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The first interim report went to the Chief Minister on 30 August 2024. It flagged about Rs 1,000 crore syphoned off and said many files were missing.",
+          "sources": [
+            "s2",
+            "s1"
+          ]
+        },
+        {
+          "text": "A second interim report in April 2025 covered Rs 275 crore of spending across several districts. It recommended 176 criminal cases and recovery of Rs 128 crore from vendors and officials. The Cabinet accepted it.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Justice Michael D'Cunha handed in his final report around 31 December 2025. It was not made public, and the commission urged that its findings be released.",
+          "sources": [
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Congress government that came to power in 2023 appointed the commission in August 2023. Its findings are recommendations. No court has ruled on them.",
+        "sources": [
+          "s2",
+          "s3"
+        ]
+      },
+      "verdict": "A retired High Court judge found the state paid almost double for kits in the first weeks of Covid. The commission recommended prosecuting the former Chief Minister. That is a recommendation from a commission appointed by his political rivals, and no court has tested it.",
+      "timeline": [
+        {
+          "date": "2020-04-02",
+          "kind": "contract",
+          "text": "First 1 lakh kits ordered from DHB Global at Rs 2,117.53 each.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-08",
+          "kind": "probe",
+          "text": "Congress government appoints Justice Michael D'Cunha to probe Covid purchases.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-08-30",
+          "kind": "report",
+          "text": "First interim report: about Rs 1,000 crore syphoned off, files missing.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-11-09",
+          "kind": "report",
+          "text": "TNM reports commission seeks prosecution of Yediyurappa and Sriramulu.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-04-24",
+          "kind": "report",
+          "text": "Cabinet accepts second interim report: 176 criminal cases, Rs 128 crore recovery.",
+          "source": "s3"
+        },
+        {
+          "date": "2025-12-31",
+          "kind": "report",
+          "text": "Final report submitted; not made public.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-bs-yediyurappa",
+        "p-b-sriramulu",
+        "p-justice-michael-dcunha",
+        "p-k-sudhakar",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Commission accuses Yediyurappa, Sreeramulu of bloating Covid supply deals, seeks prosecution",
+          "outlet": "The News Minute",
+          "date": "2024-11-09",
+          "url": "https://www.thenewsminute.com/karnataka/commission-accuses-yediyurappa-sreeramulu-of-bloating-covid-supply-deals-seeks-prosecution",
+          "type": "news",
+          "supports": "Prices, no quotes, Rs 14.21 crore transport, 'mere ruse' finding and prosecution recommendation. Report only partly seen by TNM.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Karnataka panel alleges massive scam in Covid management by previous BJP govt",
+          "outlet": "The News Minute",
+          "date": "2024-09-06",
+          "url": "https://www.thenewsminute.com/karnataka/karnataka-panel-alleges-massive-scam-in-covid-management-by-previous-bjp-govt",
+          "type": "news",
+          "supports": "30 August 2024 interim report, Rs 7,223 crore examined, missing files, Sudhakar's 'politically motivated' reply.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Karnataka Covid scam: D'Cunha panel wants 176 criminal cases, Rs 128 crore recovered",
+          "outlet": "The News Minute",
+          "date": "2025-04-25",
+          "url": "https://www.thenewsminute.com/karnataka/karnataka-covid-scam-dcunha-panel-wants-176-criminal-cases-rs-128-crore-recovered",
+          "type": "news",
+          "supports": "Second interim report: Rs 275 crore, 176 criminal cases, Rs 128 crore recovery; Cabinet accepted it.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Karnataka Covid scam: Justice D'Cunha Commission submits final report",
+          "outlet": "Lokmat Times (IANS)",
+          "date": "2025-12-31",
+          "url": "https://www.lokmattimes.com/health/ktaka-covid-scam-justice-dcunha-commission-submits-final-report-1/amp",
+          "type": "news",
+          "supports": "Final report handed to the government around 31 December 2025; commission urged public release of its findings.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/B._S._Yeddyurappa.jpg?width=640",
+          "caption": "B S Yediyurappa, Karnataka Chief Minister when the PPE kits were ordered in April 2020.",
+          "credit": "Wikimedia Commons / Light40 / CC0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:B._S._Yeddyurappa.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-bs-yediyurappa",
+          "why": "Chief Minister when the kits were ordered"
+        },
+        {
+          "to": "karnataka-40-percent-commission-nagamohan-das",
+          "why": "Other commission on the same government"
+        }
+      ],
+      "tags": [
+        "karnataka",
+        "covid",
+        "ppe",
+        "commission",
+        "yediyurappa"
+      ]
+    },
+    {
+      "id": "assam-ppe-himanta-wife-firm",
+      "chapter": "state-scams",
+      "headline": "PPE orders went to Himanta Sarma's wife's firm, report said",
+      "dek": "As Assam's Health Minister in 2020, Himanta Biswa Sarma's department gave urgent PPE orders to firms including his wife's, an RTI-based report said in June 2022. He denied it and filed a criminal defamation complaint against the man who repeated it.",
+      "dateStart": "2020-03",
+      "dateEnd": "2022-12",
+      "where": "Assam",
+      "evidence": "investigation",
+      "outcome": "punished-messenger",
+      "outcomeText": "Sarma filed criminal defamation against Sisodia; no probe of the orders found.",
+      "whatHappened": [
+        {
+          "text": "On 1 June 2022 The Wire and The Crosscurrent reported, from National Health Mission RTI replies, that emergency PPE orders in 2020 went to firms linked to Himanta Biswa Sarma's wife and an associate, likely without proper process.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 4 June 2022 AAP's Manish Sisodia alleged Assam paid Rs 990 a kit to Sarma's wife's firm JCB Industries and Meditime Healthcare, against Rs 600 elsewhere. He posted an order for 5,000 kits at Rs 990.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The Wire's annexure to the RTI replies lists pre-lockdown kit prices from Rs 600 to Rs 1,960. NHM bought kits at Rs 600 from NE Surgical on 18 March 2020, the same day JCB's Rs 990 order was issued.",
+          "sources": [
+            "s8"
+          ]
+        },
+        {
+          "text": "Sarma was Health Minister in 2020. Assam's opposition parties, including Congress, demanded a CBI, ED or other central agency probe.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Sarma filed criminal defamation against Sisodia; his wife filed a Rs 100 crore civil suit. The Gauhati High Court refused to quash the criminal case in November 2022. The Supreme Court let Sisodia withdraw his plea on 12 December 2022.",
+          "sources": [
+            "s4",
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "text": "Sarma filed criminal defamation against Sisodia; his wife filed a Rs 100 crore civil suit. The Gauhati High Court refused to quash the criminal case in November 2022. The Supreme Court let Sisodia withdraw his plea in December.",
+          "sources": [
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Sarma called the allegations false. He said his wife gifted about 1,500 PPE kits free during the first wave and 'didn't take a single penny', and threatened a criminal defamation case against Sisodia. Government spokesman Pijush Hazarika said orders went to 35 firms, only nine supplied, and called the claims malicious.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "The allegation rests on RTI replies reported by The Wire and a purchase order Sisodia posted. The Wire's annexure shows pre-lockdown kit prices from Rs 600 to Rs 1,960. The state denied the claims, Sarma filed a criminal defamation complaint, and his wife a civil suit. No agency check of the prices or payments has been reported.",
+      "timeline": [
+        {
+          "date": "2020-03-18",
+          "kind": "contract",
+          "text": "Urgent PPE supply order issued to firm linked to Sarma's wife, per reports.",
+          "source": "s3"
+        },
+        {
+          "date": "2022-06-01",
+          "kind": "report",
+          "text": "The Wire and The Crosscurrent publish RTI-based report on the orders.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-06-04",
+          "kind": "denial",
+          "text": "Assam government rejects allegations; Sarma says wife donated kits.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-06-04",
+          "kind": "statement",
+          "text": "Sisodia alleges Rs 990 per kit against Rs 600 elsewhere.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-11",
+          "kind": "verdict",
+          "text": "Gauhati High Court refuses to quash Sarma's defamation case against Sisodia.",
+          "source": "s4"
+        },
+        {
+          "date": "2022-12-12",
+          "kind": "verdict",
+          "text": "Supreme Court lets Sisodia withdraw plea against the defamation case.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-himanta-biswa-sarma",
+        "p-riniki-bhuyan-sarma",
+        "p-manish-sisodia",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Manish Sisodia accuses Assam chief minister of corruption in supply of PPE kits",
+          "outlet": "Scroll.in",
+          "date": "2022-06-05",
+          "url": "https://scroll.in/latest/1025514/manish-sisodia-accuses-assam-chief-minister-of-corruption-in-supply-of-ppe-kits",
+          "type": "news",
+          "supports": "Sisodia's 4 June 2022 allegation, the Rs 990 purchase order, Sarma's reply and the government spokesman's denial.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Assam govt denies involvement of CM's family in supply of PPE kits",
+          "outlet": "Morung Express (PTI)",
+          "date": "2022-06-04",
+          "url": "https://morungexpress.com/assam-govt-denies-involvement-of-cms-family-in-supply-of-ppe-kits",
+          "type": "news",
+          "supports": "Government denial; 1 June Wire-Crosscurrent report; 35 firms, nine supplied; Riniki Sarma's account of about 1,500 donated kits.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Exclusive: Businessman close to Himanta Biswa Sarma's family received lucrative PPE order",
+          "outlet": "The Wire",
+          "date": "2022-06-01",
+          "url": "https://thewire.in/government/exclusive-himanta-biswa-sarmas-family-associate-lucrative-ppe-order-rti",
+          "type": "investigation",
+          "supports": "Headline of the RTI-based report. The article body could not be opened, so dates and rates here come from other outlets.",
+          "checked": false
+        },
+        {
+          "id": "s4",
+          "title": "Gauhati HC refuses to quash defamation case by Assam CM Himanta Biswa Sarma against Manish Sisodia",
+          "outlet": "Bar & Bench",
+          "date": "2022-11-08",
+          "url": "https://www.barandbench.com/news/litigation/gauhati-high-court-refuses-quash-defamation-case-assam-cm-himanta-biswa-sarma-against-delhi-deputy-cm-manish-sisodia",
+          "type": "news",
+          "supports": "Gauhati High Court refused to quash Sarma's criminal defamation case against Sisodia, early November 2022.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "SC dismisses Manish Sisodia's plea seeking quashing of defamation case by Himanta Biswa Sarma",
+          "outlet": "Scroll.in",
+          "date": "2022-12-12",
+          "url": "https://scroll.in/latest/1039581/scroll_in",
+          "type": "news",
+          "supports": "Supreme Court let Sisodia withdraw plea on 12 December 2022; Sarma's wife also filed a civil defamation suit.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Manish Sisodia v. State of Assam and Anr., Gauhati High Court (criminal petition on C.R. Case No. 81/2022)",
+          "outlet": "Gauhati High Court (via LiveLaw)",
+          "date": "2022-11-08",
+          "url": "https://www.livelaw.in/pdf_upload/manish-sisodia-v-the-state-of-assam-and-anr-gauhati-high-court-443066.pdf",
+          "type": "court",
+          "supports": "High Court dismissed Sisodia's petition seeking to quash the criminal defamation complaint filed by Sarma.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Exclusive: Businessman Close to Himanta Biswa Sarma's Family Received Lucrative PPE Order",
+          "outlet": "The Wire",
+          "date": "2022-06-02",
+          "url": "https://m.thewire.in/article/government/exclusive-himanta-biswa-sarmas-family-associate-lucrative-ppe-order-rti",
+          "type": "investigation",
+          "supports": "RTI annexure: pre-lockdown kit rates Rs 600 to Rs 1,960; NE Surgical at Rs 600 on 18 March 2020, same day as JCB's Rs 990 order.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Himanta_Biswa_Sarma_in_2025.jpg?width=640",
+          "caption": "Himanta Biswa Sarma, Assam Chief Minister and Health Minister in 2020, when the PPE orders were placed.",
+          "credit": "Wikimedia Commons / President's Secretariat / GODL-India",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Himanta_Biswa_Sarma_in_2025.jpg"
+        },
+        {
+          "type": "document",
+          "url": "https://www.livelaw.in/pdf_upload/manish-sisodia-v-the-state-of-assam-and-anr-gauhati-high-court-443066.pdf",
+          "caption": "Gauhati High Court order dismissing Sisodia's petition to quash Sarma's criminal defamation complaint.",
+          "credit": "Gauhati High Court (via LiveLaw)"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-himanta-biswa-sarma",
+          "why": "Health Minister then, Chief Minister since 2021"
+        }
+      ],
+      "tags": [
+        "assam",
+        "ppe",
+        "covid",
+        "himanta-biswa-sarma",
+        "rti"
+      ]
+    },
+    {
+      "id": "mp-take-home-ration-audit-fake-trucks",
+      "chapter": "state-scams",
+      "headline": "Audit: ration 'trucks' were motorcycles. MP called it clerical errors.",
+      "dek": "Madhya Pradesh's Accountant General found the child nutrition ration scheme paid for tonnes of food moved by vehicles registered as motorcycles, cars and autos. The BJP government called it clerical error.",
+      "dateStart": "2018",
+      "dateEnd": "2024-12",
+      "where": "Madhya Pradesh",
+      "money": {
+        "crore": 110.83,
+        "label": "Rs 110.83 crore of ration reported as falsely distributed"
+      },
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "Audit recommended an independent probe. Government blamed clerical errors; no probe reported in our searches.",
+      "whatHappened": [
+        {
+          "text": "The Take Home Ration scheme feeds 49.58 lakh registered women and children through Anganwadis. The Accountant General audited 2018 to 2021, covering about 24% of beneficiaries. Rs 2,393 crore of ration was distributed in those years, per Amar Ujala.",
+          "sources": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "text": "Trucks said to carry 1,125.64 tonnes of ration worth Rs 6.94 crore were registered as motorcycles and cars. Districts' records showed about 97,000 tonnes received from plants, but only about 86,000 tonnes were sent.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Women and Child Development put out-of-school girls at 36.08 lakh without a survey. Education officials counted about 9,000. The audit linked this to falsified distribution of Rs 110.83 crore. At 49 centres, 63,748 girls were listed against 3 registered.",
+          "sources": [
+            "s1",
+            "s6"
+          ]
+        },
+        {
+          "text": "Additional Chief Secretary Ashok Shah called the distribution irregularities clerical errors and the audit interim. The audit said the findings showed large-scale fraud and recommended an independent agency probe.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "A later CAG report, reported in December 2024, again found trucks registered as motorcycles, cars, autos, tractors and tankers. It rejected several government replies and said plants, suppliers and project officials may have colluded.",
+          "sources": [
+            "s2",
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Additional Chief Secretary Ashok Shah called the distribution irregularities clerical errors and said the audit was an interim report. In its reply to the later CAG audit the government blamed clerical mistakes and owners converting trucks into tankers. The CAG rejected several of these explanations.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "The state's own auditor found food billed to vehicles registered as motorcycles and cars, and 36 lakh girls listed without a survey. The government's answer was clerical error. The CAG later rejected parts of that answer.",
+      "timeline": [
+        {
+          "date": "2022-09-04",
+          "kind": "report",
+          "text": "NDTV reports interim Accountant General audit of the ration scheme.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-09-05",
+          "kind": "denial",
+          "text": "Officials call distribution irregularities clerical errors.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-12-19",
+          "kind": "report",
+          "text": "CAG findings on fake truck supplies reported; government's replies partly rejected.",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "p-shivraj-singh-chouhan",
+        "party-bjp",
+        "i-cag"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Madhya Pradesh: Large-scale irregularities found in nutrition scheme, claims audit report",
+          "outlet": "Scroll.in",
+          "date": "2022-09-05",
+          "url": "https://scroll.in/latest/1032051/scroll_in",
+          "type": "news",
+          "supports": "Interim audit by Accountant General: fake vehicles, missing tonnage, inflated beneficiary numbers, Ashok Shah's response.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Fake supply of 479.46 MT THR through non-existent trucks, says CAG report",
+          "outlet": "Free Press Journal",
+          "date": "2024-12-19",
+          "url": "https://www.freepressjournal.in/bhopal/fake-supply-of-47946-mt-thr-through-non-existent-trucks-says-cag-report",
+          "type": "news",
+          "supports": "CAG found challans for THR with truck numbers registered as motorcycles, cars, autos; rejected parts of government replies.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Madhya Pradesh Auditor Finds Corruption of Over Rs 100 Cr in State's Ration Dept",
+          "outlet": "The Quint",
+          "date": "2022-09-05",
+          "url": "https://www.thequint.com/news/politics/madhya-pradesh-corruption-take-home-ration-distribution-report-auditor-chief-minister-shivraj-singh-chouhan-bjp",
+          "type": "news",
+          "supports": "Confidential 36-page Accountant General report alleging over Rs 100 crore corruption; THR irregularities 'most stark'.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "CAG Report No. 8 of 2024, Madhya Pradesh (Take Home Ration compliance audit)",
+          "outlet": "Comptroller and Auditor General of India",
+          "date": "2024-11-25",
+          "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2021/Report-No.-08-Hindi-Final---25.11.2024-signed-06765191db82532.68973849.pdf",
+          "type": "cag",
+          "supports": "CAG compliance audit on fake THR supply through trucks registered as motorcycles, cars and autos; 40 challans, 479.46 MT.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "MP News: Big scam in supplementary nutrition diet in the state",
+          "outlet": "Amar Ujala",
+          "date": "2022-09-05",
+          "url": "https://www.amarujala.com/madhya-pradesh/mp-news-big-scam-in-supplementary-nutrition-diet-in-the-state-ration-distributed-in-papers-by-telling-the-nu",
+          "type": "news",
+          "supports": "Hindi report of the Accountant General audit: Rs 2,393 crore of THR distributed in 2018-21.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        },
+        {
+          "id": "s6",
+          "title": "Mp Audit General Detects Big Scam In Meal For Kids Scheme",
+          "outlet": "Navbharat Live",
+          "date": "2022-09-05",
+          "url": "https://navbharatlive.com/india/mp-audit-general-detects-big-scam-in-meal-for-kids-scheme-613059.html",
+          "type": "news",
+          "supports": "Hindi report: the 36-page confidential AG report found trucks registered as bikes, cars and autos; ties Rs 110.83 crore to 36 lakh girls.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2021/Report-No.-08-Hindi-Final---25.11.2024-signed-06765191db82532.68973849.pdf",
+          "caption": "CAG Report No. 8 of 2024 on Madhya Pradesh, including fake THR supply through non-existent trucks.",
+          "credit": "Comptroller and Auditor General of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "mp-etender-tampering-eow-fir",
+          "why": "Same state, another case closed without conviction"
+        }
+      ],
+      "tags": [
+        "madhya-pradesh",
+        "ration",
+        "anganwadi",
+        "cag",
+        "audit"
+      ]
+    },
+    {
+      "id": "goa-88-mining-leases-renewed-in-haste",
+      "chapter": "state-scams",
+      "headline": "Goa renewed 88 mining leases in haste. Supreme Court cancelled them.",
+      "dek": "Between November 2014 and January 2015 Goa's BJP government renewed 88 iron ore leases instead of granting fresh ones, many just before a central law made mining leases go to auction. In February 2018 the Supreme Court cancelled all of them.",
+      "dateStart": "2014-11",
+      "dateEnd": "2018-03",
+      "where": "Goa",
+      "evidence": "court",
+      "outcome": "struck-down",
+      "outcomeText": "Supreme Court quashed all 88 renewals, 7 February 2018. Stop order from 16 March.",
+      "whatHappened": [
+        {
+          "text": "In 2014 the Supreme Court held Goa's iron ore leases had expired in 2007. The state renewed them again anyway: 88 between 5 November 2014 and 12 January 2015, 56 after the cabinet approved the mining ordinance on 5 January.",
+          "sources": [
+            "s4",
+            "s1"
+          ]
+        },
+        {
+          "text": "A central amendment to the mining law, moving leases to competitive bidding, took effect by ordinance on 12 January 2015. Newslaundry reports 31 Goa renewals were signed that same day. The court said the state 'pressed the accelerator'.",
+          "sources": [
+            "s4",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 7 February 2018 Justices Madan Lokur and Deepak Gupta held the second renewals erroneous and quashed them. They called the urgency the state showed \"make-believe and motivated rather than genuine\", and said it pressed the accelerator from December 2014.",
+          "sources": [
+            "s4",
+            "s1"
+          ]
+        },
+        {
+          "text": "The court also held the Environment Ministry acted without any application of mind in lifting the abeyance on environmental clearances. Mining could go on until 15 March 2018, then had to stop until fresh leases and clearances were granted.",
+          "sources": [
+            "s4",
+            "s1"
+          ]
+        },
+        {
+          "text": "After the deadline the state let miners move stored ore. On 4 May 2018 the Bombay High Court at Goa held the state misread the Supreme Court order. On 12 May the Supreme Court allowed only jetty ore exports.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "In January 2026 Goa scheduled a fourth iron ore e-auction of ten leases for 16 April 2026, after a year-long pause in mining.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Goa government said in May 2018 it would seek review of the judgment. Its advocate general had advised that ore already moved out of lease areas could still be transported. The Bombay High Court held the state misread the Supreme Court order, and the Supreme Court refused miners' transport plea.",
+        "sources": [
+          "s2"
+        ]
+      },
+      "verdict": "The Supreme Court had told Goa to start afresh. The BJP government renewed 88 leases to the old holders instead, racing a law change, and the court found the urgency was made up.",
+      "timeline": [
+        {
+          "date": "2014-04",
+          "kind": "verdict",
+          "text": "Supreme Court holds Goa mining leases expired in 2007.",
+          "source": "s2"
+        },
+        {
+          "date": "2014-11",
+          "kind": "contract",
+          "text": "First 13 leases renewed instead of fresh grants.",
+          "source": "s1"
+        },
+        {
+          "date": "2015-01-12",
+          "kind": "law",
+          "text": "Central ordinance brings competitive bidding; 31 more Goa renewals signed same day.",
+          "source": "s2"
+        },
+        {
+          "date": "2018-02-07",
+          "kind": "verdict",
+          "text": "Supreme Court cancels all 88 renewals.",
+          "source": "s4"
+        },
+        {
+          "date": "2018-03-16",
+          "kind": "event",
+          "text": "Mining must stop across Goa until fresh leases.",
+          "source": "s4"
+        },
+        {
+          "date": "2018-05-04",
+          "kind": "verdict",
+          "text": "Bombay High Court at Goa finds state misread Supreme Court order.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-01-29",
+          "kind": "event",
+          "text": "Goa schedules fourth iron ore e-auction for 16 April 2026.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "i-goa-foundation",
+        "party-bjp",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "SC cancels mining in iron ore leases in Goa, sets aside HC order which allowed renewal of mining licenses",
+          "outlet": "Down To Earth",
+          "date": "2018-02-07",
+          "url": "https://www.downtoearth.org.in/amp/story/mining/sc-cancels-mining-in-iron-ore-leases-in-goa-sets-aside-hc-order-which-allowed-renewal-of-mining-licenses-59648",
+          "type": "news",
+          "supports": "Judgment of 7 February 2018: 88 renewals, dates of renewal batches, reasoning, 15 March 2018 stop date, state's wish to avoid auction.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Supreme Court, Goa ore mining, BJP, Parrikar, Digambar Kamat, High Court",
+          "outlet": "Newslaundry",
+          "date": "2018-05-21",
+          "url": "https://www.newslaundry.com/amp/story/2018%2F05%2F21%2Fsupreme-court-goa-ore-mining-bjp-parrikar-digambar-kamat-hc",
+          "type": "news",
+          "supports": "Renewals timed to 12 January 2015 ordinance, court's 'make-believe and motivated' remark, May 2018 follow-up orders, BJP's 2012 win on mining pledge.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "SC cancels Goa mining leases",
+          "outlet": "Bar & Bench",
+          "date": "2018-02-07",
+          "url": "https://www.barandbench.com/news/sc-mining-licence-goa-foundation",
+          "type": "news",
+          "supports": "Supreme Court cancelled leases renewed in favour of 88 leaseholders as contrary to its 2014 directions.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "The Goa Foundation v. M/s Sesa Sterlite Ltd., SLP (C) 32138 of 2015 (Supreme Court judgment, 7 February 2018)",
+          "outlet": "Supreme Court of India",
+          "date": "2018-02-07",
+          "url": "https://indiankanoon.org/doc/34846888/",
+          "type": "court",
+          "supports": "Lokur and Gupta JJ: 88 leases renewed 5 Nov 2014 to 12 Jan 2015, 56 after the 5 Jan cabinet nod; second renewals erroneous and quashed; urgency \"make-believe and motivated\" (para 117); MoEF acted without application of mind (para 136); mining stops 16 March 2018 (para 149).",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Goa Announces Fourth Phase of Iron Ore E-Auction After Year-Long Pause",
+          "outlet": "Goemkarponn",
+          "date": "2026-01-29",
+          "url": "https://goemkarponn.com/goa-announces-fourth-phase-of-iron-ore-e-auction-after-year-long-pause/",
+          "type": "news",
+          "supports": "Fourth iron ore e-auction: six blocks, ten leases, on 16 April 2026, after about a year without mining auctions.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://indiankanoon.org/doc/34846888/",
+          "caption": "Supreme Court judgment of 7 February 2018 quashing the 88 second renewals of Goa mining leases.",
+          "credit": "Supreme Court of India (via Indian Kanoon)"
+        }
+      ],
+      "links": [
+        {
+          "to": "i-goa-foundation",
+          "why": "NGO whose petitions led to both rulings"
+        }
+      ],
+      "tags": [
+        "goa",
+        "mining",
+        "supreme-court",
+        "leases",
+        "bjp"
+      ]
+    },
+    {
+      "id": "mp-etender-tampering-eow-fir",
+      "chapter": "state-scams",
+      "headline": "MP e-tender case: Rs 3,000 crore, six accused acquitted, probe disputed.",
+      "dek": "In April 2019 Madhya Pradesh's EOW registered an FIR on tampering in nine government tenders, in a scam put at about Rs 3,000 crore. Six accused were acquitted in November 2022. A special judge refused the EOW's closure plea in December 2024 and ordered fresh investigation.",
+      "dateStart": "2018",
+      "dateEnd": "2025-07",
+      "where": "Madhya Pradesh",
+      "money": {
+        "crore": 3000,
+        "label": "Rs 3,000 crore e-tender scam total, as reported"
+      },
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Six acquitted Nov 2022. Closure refused Dec 2024. No re-probe reported by July 2025.",
+      "whatHappened": [
+        {
+          "text": "The scam surfaced at the end of Shivraj Singh Chouhan's BJP government in 2018. In April 2019, under the Congress government of Kamal Nath, the Economic Offences Wing (EOW) registered an FIR on tampering in nine tenders across five departments.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The tenders came from PWD, public health engineering, water resources, Jal Nigam and the road development corporation. The FIR relied on preliminary evidence and a report by CERT-In, India's computer emergency response team.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The FIR named no politician by name. It was against unknown bureaucrats, politicians and state officials, directors of Osmo IT Solutions and Antares Pvt Ltd, and TCS officers. Charges included forgery and the Prevention of Corruption Act.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 23 November 2022 special judge Sandeep Kumar Shrivastava acquitted six accused, finding the EOW had not proved its charges. In December 2024 Special Judge Ram Pratap Mishra refused the EOW's closure plea and ordered fresh investigation.",
+          "sources": [
+            "s4",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 21 March 2025 the CM told the assembly the probe had restarted on a court order. He refused to release documents, saying an inquiry was on. In July 2025 FPJ reported no re-probe had begun.",
+          "sources": [
+            "s2",
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The special court acquitted six named accused after finding the EOW had not proved its charges. Chief Minister Mohan Yadav said in March 2025 that releasing documents would be unlawful while the inquiry is under way.",
+        "sources": [
+          "s4",
+          "s2"
+        ]
+      },
+      "verdict": "The EOW's FIR said nine tenders were tampered with. No one has been convicted. The CM says a court order restarted the probe, but a July 2025 report said it had not begun.",
+      "timeline": [
+        {
+          "date": "2018",
+          "kind": "event",
+          "text": "Tender tampering takes place at end of Chouhan government, per reports.",
+          "source": "s1"
+        },
+        {
+          "date": "2019-04-10",
+          "kind": "probe",
+          "text": "EOW registers FIR on tampering in nine e-tenders.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-11-23",
+          "kind": "relief",
+          "text": "Six accused acquitted, per Free Press Journal.",
+          "source": "s4"
+        },
+        {
+          "date": "2024-12",
+          "kind": "verdict",
+          "text": "Special judge refuses EOW's closure plea, orders re-investigation.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-03-21",
+          "kind": "statement",
+          "text": "CM Mohan Yadav tells assembly probe has restarted.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-07-06",
+          "kind": "event",
+          "text": "Free Press Journal reports EOW has not begun the re-probe.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-shivraj-singh-chouhan",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Madhya Pradesh EOW books unknown politicians and bureaucrats in Rs 3K crore e-tender scam",
+          "outlet": "National Herald",
+          "date": "2019-04-11",
+          "url": "https://www.nationalheraldindia.com/india/madhya-pradesh-eow-books-unknown-politicians-and-bureaucrats-in-indian-rupee3k-crore-e-tender-scam",
+          "type": "news",
+          "supports": "FIR on nine tampered tenders across five departments, about Rs 3,000 crore, based on CERT-In report; who the FIR named.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Probe into e-tender scam has restarted in Bhopal",
+          "outlet": "Free Press Journal",
+          "date": "2025-03-21",
+          "url": "https://www.freepressjournal.in/bhopal/probe-into-e-tender-scam-has-restarted-in-bhopal",
+          "type": "news",
+          "supports": "EOW case registered 10 April 2019; acquittals; special judge refused closure Dec 2024; CM Yadav's statement 21 March 2025.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "All the six accused in e-tender scam acquitted (Bhopal)",
+          "outlet": "Free Press Journal",
+          "date": "2022-11-24",
+          "url": "https://freepressjournal.in/bhopal/bhopal-all-accused-of-e-tender-scam-acquitted",
+          "type": "news",
+          "supports": "Special judge Sandeep Kumar Shrivastava acquitted six accused on 23 November 2022 because the prosecution failed to prove the charges.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Biggest financial scam of MP: even after six months of court order, e-tender probe yet to begin",
+          "outlet": "Free Press Journal",
+          "date": "2025-07-06",
+          "url": "https://www.freepressjournal.in/bhopal/biggest-financial-scam-of-mp-even-after-six-months-of-court-order-e-tender-probe-yet-to-begin",
+          "type": "news",
+          "supports": "Six months after the December 2024 closure refusal, the EOW had not begun the re-probe.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "mp-take-home-ration-audit-fake-trucks",
+          "why": "Same state, same BJP years, no convictions"
+        }
+      ],
+      "tags": [
+        "madhya-pradesh",
+        "e-tender",
+        "eow",
+        "cert-in",
+        "tender-rigging"
+      ]
+    },
+    {
+      "id": "up-gorakhpur-brd-oxygen-deaths-kafeel-khan",
+      "chapter": "state-scams",
+      "headline": "Supplier cut oxygen over unpaid bills. Jailed doctor later cleared.",
+      "dek": "More than 60 children died at Gorakhpur's BRD hospital in August 2017 after the oxygen supplier cut supply over unpaid dues. Yogi Adityanath's government denied a shortage and jailed Dr Kafeel Khan. Its own inquiry later cleared him.",
+      "dateStart": "2017-08",
+      "dateEnd": "2019-09",
+      "where": "Uttar Pradesh",
+      "money": {
+        "crore": 0.69,
+        "label": "Rs 68.66 lakh the supplier said was owed when it cut supply"
+      },
+      "evidence": "investigation",
+      "outcome": "punished-messenger",
+      "outcomeText": "Bailed 2018. NSA detention quashed 2020. Inquiry cleared him; no state acceptance found.",
+      "whatHappened": [
+        {
+          "text": "Supplier Pushpa Sales wrote to the state's medical education minister on 9 August 2017. It said it had sent nine reminders and a legal notice since 17 April and was owed Rs 68,65,702. It cut supply on 10 August.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The college's former principal, Rajeev Mishra, said he had written to the health department on 3 July, 19 July and 1 August with the vendor's reminders. Funds were sanctioned on 5 August and payment made on 11 August, he said.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "More than 60 children died at the hospital. The state denied oxygen was the cause. Dr Kafeel Khan, a junior doctor who arranged cylinders, was charged with negligence and corruption and jailed for about seven months before bail.",
+          "sources": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 25 April 2018 the Allahabad High Court gave Khan bail. Justice Yashwant Varma said the record held no material to establish medical negligence by him individually.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "In February 2020 Khan was detained under the National Security Act over a December 2019 speech. On 1 September 2020 the Allahabad High Court quashed the detention as illegal and ordered his release.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "A state inquiry report of April 2019, led by Principal Secretary Himanshu Kumar, cleared Khan of all four charges. It cited a government RTI reply admitting a 54-hour liquid oxygen shortage on 11 and 12 August 2017.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "In September 2019 Adityanath again said there had been no oxygen shortage. The state had not publicly accepted the report, and Khan said he remained suspended.",
+          "sources": [
+            "s3"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Adityanath government said the children did not die from lack of oxygen. In September 2019 Adityanath said there was no shortage and that Khan had done nothing to help that day.",
+        "sources": [
+          "s3"
+        ]
+      },
+      "verdict": "The supplier warned for months about unpaid bills. The government denied any shortage and jailed a doctor who arranged cylinders. A government RTI reply admitted a 54-hour shortage. The state's inquiry cleared the doctor, and he was held under the NSA in 2020 until a court quashed it.",
+      "timeline": [
+        {
+          "date": "2017-08-10",
+          "kind": "event",
+          "text": "Oxygen supplier cuts supply over unpaid dues.",
+          "source": "s1"
+        },
+        {
+          "date": "2017-08-11",
+          "kind": "event",
+          "text": "54-hour liquid oxygen shortage begins at BRD hospital.",
+          "source": "s3"
+        },
+        {
+          "date": "2018-04-25",
+          "kind": "relief",
+          "text": "Allahabad High Court grants Kafeel Khan bail; no material of negligence.",
+          "source": "s2"
+        },
+        {
+          "date": "2019-04-18",
+          "kind": "report",
+          "text": "State inquiry submits report clearing Khan of all charges.",
+          "source": "s3"
+        },
+        {
+          "date": "2019-09-27",
+          "kind": "denial",
+          "text": "Report reaches public; state still denies shortage.",
+          "source": "s3"
+        },
+        {
+          "date": "2020-02",
+          "kind": "arrest",
+          "text": "Kafeel Khan detained under the National Security Act.",
+          "source": "s5"
+        },
+        {
+          "date": "2020-09-01",
+          "kind": "relief",
+          "text": "Allahabad High Court quashes Khan's NSA detention, orders release.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-yogi-adityanath",
+        "p-kafeel-khan",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Gorakhpur deaths: Company supplying oxygen says it sent nine reminders to hospital for payment",
+          "outlet": "Scroll.in",
+          "date": "2017-08-14",
+          "url": "https://scroll.in/latest/847209/scroll_in",
+          "type": "news",
+          "supports": "Supplier's 9 August letter: nine reminders, Rs 68,65,702 dues, supply cut on 10 August; principal's account of his letters.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Gorakhpur hospital deaths: Allahabad HC says no evidence to establish offences against Dr Kafeel Khan",
+          "outlet": "LiveLaw",
+          "date": "2018-04-27",
+          "url": "https://www.livelaw.in/gorakhpur-hospital-deaths-allahabad-hc-says-no-evidence-to-establish-the-offences-against-by-dr-kafeel-khan-in-the-bail-order-read-order",
+          "type": "news",
+          "supports": "Bail order of Justice Yashwant Varma: no material of individual negligence; charges; about seven months in custody.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Gorakhpur child deaths: Probe absolves Dr Kafeel Khan of all charges",
+          "outlet": "Scroll.in",
+          "date": "2019-09-27",
+          "url": "https://scroll.in/latest/938688/gorakhpur-child-deaths-probe-absolves-dr-kafeel-khan-of-all-charges-praises-him-for-saving-lives",
+          "type": "news",
+          "supports": "April 2019 inquiry cleared Khan; RTI reply confirming 54-hour shortage; Adityanath's September 2019 denial; state silence on report.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "2 yrs on, UP probe clears Gorakhpur doctor Kafeel Khan of medical negligence, other charges",
+          "outlet": "ThePrint",
+          "date": "2019-09-27",
+          "url": "https://theprint.in/india/2-yrs-on-up-probe-clears-gorakhpur-doctor-kafeel-khan-of-medical-negligence-other-charges/297586",
+          "type": "news",
+          "supports": "Inquiry by Principal Secretary Himanshu Kumar; credited Khan with arranging about 500 cylinders on 11 and 12 August 2017.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Allahabad HC quashes Kafeel Khan detention under NSA, orders immediate release",
+          "outlet": "Onmanorama (PTI)",
+          "date": "2020-09-01",
+          "url": "https://www.onmanorama.com/news/india/2020/09/01/allahabad-hc-quashes-kafeel-khan-detention-under-nsa.html",
+          "type": "news",
+          "supports": "Allahabad High Court quashed Khan's National Security Act detention as illegal and ordered his immediate release, 1 September 2020.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Uttar_Pradesh_Chief_Minister,_Shri_Yogi_Adityanath_in_New_Delhi_on_February_10,_2018_(cropped).jpg?width=640",
+          "caption": "Yogi Adityanath, Uttar Pradesh Chief Minister, who said there was no oxygen shortage at BRD hospital.",
+          "credit": "Wikimedia Commons / President's Secretariat / GODL-India",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Uttar_Pradesh_Chief_Minister,_Shri_Yogi_Adityanath_in_New_Delhi_on_February_10,_2018_(cropped).jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-kafeel-khan",
+          "why": "Doctor charged, then cleared"
+        }
+      ],
+      "tags": [
+        "uttar-pradesh",
+        "gorakhpur",
+        "brd-hospital",
+        "oxygen",
+        "kafeel-khan",
+        "yogi-adityanath"
+      ]
+    },
+    {
+      "id": "up-69000-teacher-recruitment-reservation",
+      "chapter": "state-scams",
+      "headline": "69,000 UP teacher jobs: High Court quashed lists over reservation, SC stayed.",
+      "dek": "Reserved-category candidates said Uttar Pradesh's 69,000 assistant teacher recruitment shortchanged OBC and Dalit applicants. In August 2024 the Allahabad High Court ordered fresh merit lists. The Supreme Court stayed that order.",
+      "dateStart": "2019-01",
+      "dateEnd": "2026-05",
+      "where": "Uttar Pradesh",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Supreme Court stayed redrawing in September 2024. July 2026 state affidavit: 2020 appointees keep jobs.",
+      "whatHappened": [
+        {
+          "text": "UP held the assistant teacher eligibility test in January 2019 for 69,000 posts. Cut-offs were 65 marks for general and 60 for reserved candidates. Results in June 2020 came without category-wise marks. Appointments followed in October and November 2020.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Petitioners said meritorious reserved candidates were moved into the quota to make room for ineligible ones. A January 2022 list added 6,800 reserved posts, after a state press note admitted the 1994 reservation Act was not properly implemented.",
+          "sources": [
+            "s2",
+            "s1"
+          ]
+        },
+        {
+          "text": "On 13 August 2024 the Allahabad High Court quashed the June 2020 and January 2022 merit lists and ordered new ones. It held reservation applies at the merit-list stage, and reports quote it saying an OBC seat cannot become general.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 9 September 2024 a Supreme Court bench led by Chief Justice D Y Chandrachud stayed the redrawing of the lists and issued notice to the state. Hearings were repeatedly postponed through 2025, Amar Ujala reported.",
+          "sources": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "text": "In July 2026 the state told the Supreme Court in an affidavit that the 67,867 teachers appointed in 2020 would not lose their jobs. Eligible new candidates would be placed in vacant posts.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "In May 2026 candidates were still protesting in Lucknow. They claim nearly 19,000 posts were filled in a way that denied OBC and Dalit applicants reservation. The Supreme Court hearing was listed for 19 May 2026.",
+          "sources": [
+            "s3"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The state argued the higher cut-offs were a policy decision. Chief Minister Yogi Adityanath welcomed the High Court order and said reserved-category candidates must get the benefit of reservation.",
+        "sources": [
+          "s2"
+        ]
+      },
+      "verdict": "The state's own press note conceded the 1994 reservation law was not implemented properly. Nearly eight years after the exam, the reserved-category candidates left out still wait on the Supreme Court. In July 2026 the state proposed keeping the 67,867 teachers appointed in 2020.",
+      "timeline": [
+        {
+          "date": "2019-01",
+          "kind": "event",
+          "text": "Assistant teacher eligibility test held for 69,000 posts.",
+          "source": "s2"
+        },
+        {
+          "date": "2020-06-01",
+          "kind": "event",
+          "text": "First merit list published without category-wise marks.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-01-05",
+          "kind": "event",
+          "text": "Second list issued, adding 6,800 reserved-category posts.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-08-13",
+          "kind": "verdict",
+          "text": "Allahabad High Court quashes both lists, orders fresh lists.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-09-09",
+          "kind": "verdict",
+          "text": "Supreme Court stays High Court direction on redrawing lists.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-05-19",
+          "kind": "event",
+          "text": "Supreme Court hearing listed; candidates protest in Lucknow.",
+          "source": "s3"
+        },
+        {
+          "date": "2026-07-27",
+          "kind": "statement",
+          "text": "State affidavit: 2020 appointees keep jobs; eligible candidates placed in vacancies.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-yogi-adityanath",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Supreme Court stays Allahabad HC direction to UP govt to prepare fresh list for 69K assistant teachers vacancies",
+          "outlet": "LiveLaw",
+          "date": "2024-09-09",
+          "url": "https://www.livelaw.in/amp/top-stories/supreme-court-stays-allahabad-hc-direction-to-up-govt-to-prepare-fresh-list-of-candidates-to-fill-69k-assistant-teachers-vacancies-269053",
+          "type": "news",
+          "supports": "HC held reservation applies at merit-list stage; SC stayed on 9 September 2024; state's stance and press note admission; 6,800 extra posts.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Uttar Pradesh: Why Allahabad HC cancelled appointments of 69,000 teachers, ordered fresh list",
+          "outlet": "Careers360",
+          "date": "2024-08-19",
+          "url": "https://news.careers360.com/uttar-pradesh-up-69000-teacher-vacancy-bharti-news-recruitment-allahabad-hc-sc-st-obc-reservation-govt-cm-yogi-adityanath/amp",
+          "type": "news",
+          "supports": "Timeline from January 2019 test to 13 August 2024 order; petitioners' allegations; Adityanath's reaction.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "UP teacher recruitment protest explained: why aspirants are demanding action before SC hearing",
+          "outlet": "Careers360",
+          "date": "2026-05-19",
+          "url": "https://news.careers360.com/up-teacher-recruitment-protest-explained-why-aspirants-are-demanding-action-before-sc-hearing/amp",
+          "type": "news",
+          "supports": "May 2026 protests; case still in Supreme Court; candidates' claim of nearly 19,000 posts affected (allegation).",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "69000 शिक्षक भर्ती: सुप्रीम कोर्ट में राज्य सरकार का बड़ा दावा",
+          "outlet": "Aaj Tak",
+          "date": "2026-07-27",
+          "url": "https://www.aajtak.in/uttar-pradesh/story/69000-teacher-recruitment-case-yogi-government-affidavit-supreme-court-teachers-job-safe-lcln-rpti-2610095-2026-07-27",
+          "type": "news",
+          "supports": "July 2026 UP affidavit: 67,867 teachers appointed in 2020 keep their jobs; eligible new candidates to be placed in vacancies.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        },
+        {
+          "id": "s5",
+          "title": "UP: 69,000 teacher recruitment candidates receive a new hearing date",
+          "outlet": "Amar Ujala",
+          "date": "2025-11-15",
+          "url": "https://www.amarujala.com/lucknow/up-69-000-teacher-recruitment-candidates-receive-a-new-hearing-date-the-case-has-been-postponed-several-time-2025-11-15",
+          "type": "news",
+          "supports": "Hindi report: Supreme Court hearing in the 69,000 teacher case postponed several times in 2025.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "p-yogi-adityanath",
+          "why": "Chief Minister throughout the recruitment"
+        }
+      ],
+      "tags": [
+        "uttar-pradesh",
+        "teachers",
+        "reservation",
+        "recruitment",
+        "allahabad-high-court"
+      ]
+    },
+    {
+      "id": "gujarat-fake-offices-fake-court-fake-toll",
+      "chapter": "state-scams",
+      "headline": "Fake offices drew Rs 18.6 crore in grants. Ex-IAS officer arrested.",
+      "dek": "Conmen in Gujarat ran fake irrigation offices that drew government grants for more than two years. Police arrested a former IAS officer, accused of clearing the bogus files. Gujarat also busted a fake toll plaza and a fake court.",
+      "dateStart": "2021-07",
+      "dateEnd": "2024-10",
+      "where": "Gujarat",
+      "money": {
+        "crore": 18.6,
+        "label": "Rs 18.6 crore of government grants diverted to six fake offices (Dahod)"
+      },
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Main accused Rajput died in custody in May 2024. Court verdicts not found.",
+      "whatHappened": [
+        {
+          "text": "From July 2021 to October 2023 Sandeep Rajput posed as an executive engineer in Chhota Udepur's Bodeli. Through a fake irrigation office he drew at least Rs 4.16 crore for bogus projects. He was arrested in October 2023.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Police traced a similar racket in Dahod: six fake offices got Rs 18.6 crore. They arrested B D Nimana, a former IAS officer and project administrator from 2019 to 2022. Police allege he cleared the bogus proposals.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "In December 2023 police in Morbi district booked five people for running bogus toll plazas on the national highway near Wankaner, which extorted money from motorists.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "In October 2024 police arrested Morris Samuel Christian for running a fake arbitration court. He passed land-dispute orders from at least 2019 and had a 2015 cheating complaint. The city civil court registrar complained.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Sandeep Rajput, the main accused in the fake offices case, fell ill in Chhota Udepur sub-jail and died on 15 May 2024.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Police busted each racket and made arrests. The reports seen name no minister or party leader in any of the three cases.",
+        "sources": [
+          "s2",
+          "s3",
+          "s4"
+        ]
+      },
+      "verdict": "The reports describe private frauds, and no BJP leader is named. Grants went to offices that did not exist, and a former IAS officer is accused of clearing the bogus files.",
+      "timeline": [
+        {
+          "date": "2021-07",
+          "kind": "event",
+          "text": "Fake irrigation offices begin drawing government grants, per FIR.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-10-26",
+          "kind": "arrest",
+          "text": "Fake office racket busted in Chhota Udepur; Rajput arrested.",
+          "source": "s2"
+        },
+        {
+          "date": "2023-11-27",
+          "kind": "arrest",
+          "text": "Former IAS officer B D Nimana arrested in Dahod grants case.",
+          "source": "s2"
+        },
+        {
+          "date": "2023-12",
+          "kind": "probe",
+          "text": "Five booked for fake toll plaza in Morbi.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-05-15",
+          "kind": "event",
+          "text": "Main accused Rajput dies during treatment from sub-jail.",
+          "source": "s5"
+        },
+        {
+          "date": "2024-10",
+          "kind": "arrest",
+          "text": "Fake court operator arrested in Gandhinagar.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-bd-nimana",
+        "p-sandeep-rajput",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Two held for securing Rs 4.16 cr in govt grants by setting up fake office for irrigation projects in Gujarat",
+          "outlet": "Devdiscourse (PTI)",
+          "date": "2023-10-28",
+          "url": "https://www.devdiscourse.com/article/law-order/2685107-two-held-for-securing-rs-416-cr-in-govt-grants-by-setting-up-fake-office-for-irrigation-projects-in-gujarat",
+          "type": "news",
+          "supports": "Rajput and accomplice arrested; Rs 4.16 crore drawn from July 2021 through fake office (seen in search results).",
+          "checked": false
+        },
+        {
+          "id": "s2",
+          "title": "Gujarat: Former IAS officer arrested in scam to divert Rs 18.6 crore government grants",
+          "outlet": "Scroll.in",
+          "date": "2023-11-29",
+          "url": "https://scroll.in/latest/1059804/gujarat-former-ias-officer-arrested-in-scam-to-divert-rs-18-6-crore-government-grants",
+          "type": "news",
+          "supports": "Nimana arrested; Rs 18.6 crore to six fake offices; 82 of 100 bogus proposals cleared; link to Chhota Udepur racket.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Probe on into fake toll plazas set up in Gujarat's Morbi, 5 booked",
+          "outlet": "Siasat (PTI)",
+          "date": "2023-12-08",
+          "url": "https://www.siasat.com/5-booked-for-setting-up-fake-toll-plazas-in-gujarats-morbi-2930791",
+          "type": "news",
+          "supports": "Five booked for bogus toll plaza near Morbi under extortion and criminal breach of trust sections; ran for a long time; no amount stated.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Fake court busted in Gujarat: conman who passed orders as judge arrested",
+          "outlet": "ThePrint",
+          "date": "2024-10-22",
+          "url": "https://theprint.in/india/fake-court-busted-in-gujarat-conman-who-passed-orders-as-judge-arrested/2322582",
+          "type": "news",
+          "supports": "Morris Samuel Christian's fake tribunal in Gandhinagar, orders since 2019, city civil court registrar's complaint, 2015 earlier case.",
+          "checked": false
+        },
+        {
+          "id": "s5",
+          "title": "Accused in Rs 22 crore fake govt office dies during treatment in Chhotaudepur",
+          "outlet": "Gujarat Samachar",
+          "date": "2024-05-16",
+          "url": "https://english.gujaratsamachar.com/news/gujarat/accused-in-rupees-22-crore-fake-govt-office-dies-during-treatment-in-chhotaudepur",
+          "type": "news",
+          "supports": "Rajput died on 15 May 2024 after falling ill in Chhotaudepur sub-jail.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "gujarat-botad-hooch-deaths-2022",
+          "why": "Another Gujarat enforcement failure"
+        }
+      ],
+      "tags": [
+        "gujarat",
+        "fake-office",
+        "fake-court",
+        "toll-plaza",
+        "grants"
+      ]
+    },
+    {
+      "id": "gujarat-botad-hooch-deaths-2022",
+      "chapter": "state-scams",
+      "headline": "Botad hooch killed 42 in dry Gujarat. Six police suspended.",
+      "dek": "In July 2022 methanol-laced liquor killed 42 people in Botad and Ahmedabad villages, in a state with total prohibition. Six policemen were suspended and two district police chiefs transferred.",
+      "dateStart": "2022-07",
+      "where": "Gujarat",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Six police suspended; 15 arrested by 27 July 2022. No chargesheet or verdict found.",
+      "whatHappened": [
+        {
+          "text": "Over several days in late July 2022 people in villages around Botad and Ahmedabad died after drinking spiked country liquor. The toll reached 42.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Police said Jayesh Kavadia, who worked at a chemical packaging company, supplied 600 litres of chemical to a relative on 22 July. Fifteen people had been arrested by 27 July.",
+          "sources": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "text": "The Home Department transferred the superintendents of police of Botad and Ahmedabad districts and suspended six policemen, including two deputy superintendents, for dereliction of duty.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Minister of State for Home Harsh Sanghavi promised a chargesheet within 10 days and a fast-track trial. Police filed three FIRs for murder, causing hurt by poison and criminal conspiracy.",
+          "sources": [
+            "s3"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The government blamed small bootleggers who sold methanol mixed with water. Minister of State Harsh Sanghavi promised a fast-track trial, and the state suspended six police officers.",
+        "sources": [
+          "s1",
+          "s3"
+        ]
+      },
+      "verdict": "Gujarat enforces total prohibition. Methanol liquor killed 42 people within days. The state suspended six police, transferred two superintendents, filed murder FIRs and promised a fast-track trial.",
+      "timeline": [
+        {
+          "date": "2022-07-25",
+          "kind": "event",
+          "text": "Deaths reported in Botad and Ahmedabad villages after spiked liquor.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-07-27",
+          "kind": "probe",
+          "text": "Toll at 42 and 15 held, police say.",
+          "source": "s3"
+        },
+        {
+          "date": "2022-07-28",
+          "kind": "probe",
+          "text": "Two superintendents of police transferred; six police suspended.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "p-harsh-sanghavi",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "42 deaths, 15 arrests, 6 suspensions: How liquor crackdown led to hooch tragedy in dry Gujarat",
+          "outlet": "ThePrint",
+          "date": "2022-07-30",
+          "url": "https://theprint.in/india/42-deaths-15-arrests-6-suspensions-how-liquor-crackdown-led-to-hooch-tragedy-in-dry-gujarat/1060428",
+          "type": "news",
+          "supports": "Death toll, arrests, suspensions, methanol theft, Chokdi shutdown, probe committee, Sanghavi's announcement.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Toxic liquor kills dozens in India's 'dry state' of Gujarat",
+          "outlet": "Al Jazeera",
+          "date": "2022-07-26",
+          "url": "https://www.aljazeera.com/news/2022/7/26/toxic-liquor-kills-dozens-in-indias-dry-state-of-gujarat",
+          "type": "international",
+          "supports": "Early toll of 38, 51 hospitalised, methanol in lab tests, police chief and home secretary statements.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Gujarat hooch tragedy: toll climbs to 42, 15 held",
+          "outlet": "The Tribune (PTI)",
+          "date": "2022-07-27",
+          "url": "https://www.tribuneindia.com/news/nation/gujarat-hooch-tragedy-toll-climbs-to-42-15-held-416330/amp",
+          "type": "news",
+          "supports": "Toll at 42 and at least 15 arrested; three FIRs for murder, hurt by poison and conspiracy; minister's chargesheet and fast-track promise.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "28 die after consuming chemical mixed with water; case detected, most accused nabbed in 24 hours; DGP shares details",
+          "outlet": "DeshGujarat",
+          "date": "2022-07-26",
+          "url": "https://deshgujarat.com/2022/07/26/28-die-after-consuming-chemical-mixed-with-water-case-detected-most-accused-nabbed-in-24-hours-dgp-shares-details/",
+          "type": "news",
+          "supports": "DGP briefing: Jayesh supplied 600 litres of chemical to a relative on 22 July; supply chain of smaller lots.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "gujarat-rajkot-trp-game-zone-fire",
+          "why": "Another Gujarat case where permits and checks failed"
+        }
+      ],
+      "tags": [
+        "gujarat",
+        "hooch",
+        "methanol",
+        "prohibition",
+        "botad"
+      ]
+    },
+    {
+      "id": "gujarat-rajkot-trp-game-zone-fire",
+      "chapter": "state-scams",
+      "headline": "27 died in Rajkot game zone with no fire NOC. Officials charged.",
+      "dek": "On 25 May 2024 a fire at Rajkot's TRP Game Zone killed 27 people, including four children. The zone had no fire NOC. The state suspended officials and the Gujarat High Court said it had no faith in the state machinery.",
+      "dateStart": "2024-05-25",
+      "dateEnd": "2025-09",
+      "where": "Gujarat",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Charges framed July 2025 against 15, including civic officials. Trial pending.",
+      "whatHappened": [
+        {
+          "text": "On 25 May 2024 a fire at TRP Game Zone in Rajkot killed 27 people, including four children. The Gujarat High Court took up the case on its own and called it a 'man-made disaster'.",
+          "sources": [
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "text": "The state suspended six officials: four civic officers and two police inspectors, for 'gross negligence in allowing this game zone to operate without necessary approvals'. The civic body's lawyer told the court the zone 'had not asked for requisite permissions'.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Police said the zone had roads department permission and a fire NOC application in process. On 27 May the High Court said it had no faith in the state machinery and that every Rajkot commissioner since 2021 must file affidavits.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The police chargesheet in July 2024 ran to about one lakh pages against 15 accused. In July 2025 a Rajkot court framed charges including culpable homicide, and for municipal officials, forgery and destroying evidence.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 16 July 2025 the Supreme Court granted bail to Rajkot's chief fire officer, who had spent over a year in custody. The bench said there was a 'remote possibility of the trial being completed in near future'.",
+          "sources": [
+            "s5",
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The state government suspended six officials and said they were responsible for letting the zone run without approvals. Rajkot's police commissioner said the zone had roads and buildings department permission and a fire NOC application in process. The civic body told the High Court the zone had not asked for requisite permissions. Accused municipal officials sought discharge; the court rejected seven discharge pleas on 7 July 2025.",
+        "sources": [
+          "s1",
+          "s2",
+          "s6"
+        ]
+      },
+      "verdict": "A game zone with no fire NOC ran in Rajkot from 2021. The High Court said every municipal commissioner since then should be held accountable. Twenty-seven people died. Charges were framed in July 2025 against 15 accused. No trial verdict has been reported.",
+      "timeline": [
+        {
+          "date": "2024-05-25",
+          "kind": "event",
+          "text": "Fire at TRP Game Zone, Rajkot; 27 killed.",
+          "source": "s5"
+        },
+        {
+          "date": "2024-05-27",
+          "kind": "statement",
+          "text": "High Court says it has no faith in state machinery.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-05-27",
+          "kind": "probe",
+          "text": "State suspends six officials for negligence.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-07",
+          "kind": "chargesheet",
+          "text": "Police file one lakh page chargesheet against 15.",
+          "source": "s3"
+        },
+        {
+          "date": "2025-07-16",
+          "kind": "relief",
+          "text": "Supreme Court grants bail to chief fire officer.",
+          "source": "s7"
+        },
+        {
+          "date": "2025-07-17",
+          "kind": "verdict",
+          "text": "Rajkot court frames charges against 15 accused.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "i-rajkot-municipal-corporation",
+        "p-bhupendra-patel",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Rajkot fire: Six officials, including two policemen, suspended for negligence",
+          "outlet": "Scroll.in",
+          "date": "2024-05-27",
+          "url": "https://scroll.in/latest/1068421/rajkot-gaming-zone-fire-six-officials-including-two-policemen-suspended-for-negligence",
+          "type": "news",
+          "supports": "Six officials suspended for allowing the zone to run without approvals; police commissioner on permissions and fire NOC application.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Rajkot gaming zone fire: Gujarat High Court raps civic body, says it doesn't have faith in state machinery",
+          "outlet": "The Tribune",
+          "date": "2024-05-27",
+          "url": "https://www.tribuneindia.com/news/india/rajkot-gaming-zone-fire-gujarat-high-court-raps-civic-body-says-it-doesnt-have-faith-in-state-machinery-625329/amp",
+          "type": "news",
+          "supports": "High Court's 27 May 2024 remarks, order for commissioners' affidavits, civic body's claim the zone had not applied for permissions.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Rajkot game zone fire: Police file over 1L page charge sheet against 15 accused",
+          "outlet": "Siasat (PTI)",
+          "date": "2024-07-24",
+          "url": "https://www.siasat.com/rajkot-game-zone-fire-police-file-over-1l-page-charge-sheet-against-15-accused-3067504/",
+          "type": "news",
+          "supports": "Chargesheet of about one lakh pages against 15 accused (seen in search results).",
+          "checked": false
+        },
+        {
+          "id": "s4",
+          "title": "Court frames charges against 15 accused in 2024 TRP game zone fire in Rajkot",
+          "outlet": "The Week (PTI)",
+          "date": "2025-07-17",
+          "url": "https://www.theweek.in/wire-updates/national/2025/07/17/bom30-gj-court-game-zone-fire-charges.html",
+          "type": "news",
+          "supports": "17 July 2025 charges: culpable homicide; forgery, conspiracy and destroying evidence against municipal staff; 27 dead.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Gujarat TRP Game Zone fire: Supreme Court grants bail to ex-Rajkot district chief fire officer",
+          "outlet": "LiveLaw",
+          "date": "2025-07-16",
+          "url": "https://www.livelaw.in/top-stories/gujarat-trp-game-zone-fire-supreme-court-grants-bail-to-rajkot-district-chief-fire-officer-297753",
+          "type": "news",
+          "supports": "15 July 2025 bail order; 27 dead including four children; trial not near; 365 witnesses.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Rajkot game zone fire: Court rejects discharge pleas of 7 accused",
+          "outlet": "Siasat (PTI)",
+          "date": "2025-07-07",
+          "url": "https://www.siasat.com/rajkot-game-zone-fire-court-rejects-discharge-pleas-of-7-accused-3243125/amp/",
+          "type": "news",
+          "supports": "Court rejected discharge pleas of seven accused on 7 July 2025 (seen in search results).",
+          "checked": false
+        },
+        {
+          "id": "s7",
+          "title": "Ileshkumar Valabhai Kher vs State of Gujarat (Supreme Court bail order)",
+          "outlet": "Supreme Court of India (via Indian Kanoon)",
+          "date": "2025-07-16",
+          "url": "https://indiankanoon.org/doc/154971321/",
+          "type": "court",
+          "supports": "Bail to chief fire officer after over a year in jail; trial completion in near future called a remote possibility.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "gujarat-harni-lake-boat-deaths",
+          "why": "Another Gujarat disaster after safety norms were ignored"
+        }
+      ],
+      "tags": [
+        "gujarat",
+        "rajkot",
+        "fire",
+        "trp-game-zone",
+        "noc"
+      ]
+    },
+    {
+      "id": "gujarat-harni-lake-boat-deaths",
+      "chapter": "state-scams",
+      "headline": "Vadodara boat deaths: 12 children, 2 teachers. Safety norms flouted.",
+      "dek": "On 18 January 2024 a boat capsized on Vadodara's Harni lake, drowning 12 schoolchildren and two teachers. Police said the boat was prima facie overloaded. The city corporation had given the lake's operation to a private firm, Kotia Projects. The Gujarat High Court later ordered the firm to pay compensation.",
+      "dateStart": "2024-01-18",
+      "dateEnd": "2025-11",
+      "where": "Gujarat",
+      "money": {
+        "crore": 3.5,
+        "label": "Rs 3.5 crore compensation the High Court ordered the contractor to deposit"
+      },
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Firm ordered to pay Rs 3.5 crore. Criminal case pending; insurer plea dismissed 2026.",
+      "whatHappened": [
+        {
+          "text": "The boat carried students and teachers on a school picnic. Twelve children and two teachers drowned. The High Court said the children were not given life jackets and called the safety lapses disturbing.",
+          "sources": [
+            "s2",
+            "s6"
+          ]
+        },
+        {
+          "text": "The Vadodara Municipal Corporation had given Kotia Projects the Harni Lake Zone contract under a public-private partnership. Kotia had sub-let the boating. The boat operator had no experience and his helper could not swim.",
+          "sources": [
+            "s1",
+            "s8"
+          ]
+        },
+        {
+          "text": "Police booked 19 people for culpable homicide and attempted culpable homicide. The FIR attributed the capsize to overloading. Reports said the civic body had placed 99 life jackets at the jetty, unused by the operator's staff.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "The Gujarat High Court took up the case itself on 19 January 2024. It called the lapses disturbing and said safety norms had been completely flouted.",
+          "sources": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "text": "In May 2024 the High Court granted bail to four women partners of Kotia Projects, among 15 accused arrested. Each paid a Rs 10,000 personal bond and surrendered passports.",
+          "sources": [
+            "s9"
+          ]
+        },
+        {
+          "text": "On 17 February 2025 the High Court ordered Kotia Projects to deposit over Rs 3.5 crore as compensation in four instalments, placing fault on the firm, not the insurer. The state and PM relief fund had paid ex-gratia earlier.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Vadodara municipal corporation said it had placed 99 life jackets and lifebuoys at the jetty, and that the operator's staff did not use them. The state paid Rs 4 lakh to each victim's family and the PM's relief fund Rs 2 lakh. Four Kotia partners sought to be added to the case in their individual capacity. The High Court refused, calling it an effort to stall the proceedings.",
+        "sources": [
+          "s6",
+          "s3"
+        ]
+      },
+      "verdict": "A city corporation handed the lake to a private firm, which sub-let the boating to an inexperienced operator. Police said the boat was prima facie overloaded. The High Court ordered the firm to pay over Rs 3.5 crore.",
+      "timeline": [
+        {
+          "date": "2024-01-18",
+          "kind": "event",
+          "text": "Boat capsizes on Harni lake; 12 children, 2 teachers die.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-01-19",
+          "kind": "probe",
+          "text": "High Court takes suo motu cognisance of the boat tragedy.",
+          "source": "s5"
+        },
+        {
+          "date": "2024-07",
+          "kind": "probe",
+          "text": "High Court adds Kotia Projects and the school to its PIL.",
+          "source": "s4"
+        },
+        {
+          "date": "2025-02-17",
+          "kind": "verdict",
+          "text": "High Court orders Kotia to deposit over Rs 3.5 crore.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-02-13",
+          "kind": "verdict",
+          "text": "High Court dismisses Kotia plea seeking insurer contribution.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "c-kotia-projects",
+        "i-vadodara-municipal-corporation",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Gujarat boat tragedy: HC seeks action-taken report from state by Jan 29",
+          "outlet": "ThePrint (PTI)",
+          "date": "2024-01-21",
+          "url": "https://theprint.in/india/gujarat-boat-tragedy-hc-seeks-action-taken-report-from-state-by-jan-29/1933064/",
+          "type": "news",
+          "supports": "12 students and 2 teachers drowned; HC order of 19 January; no life jackets; Kotia Projects PPP contract, sub-letting, FIR against 19, contract terminated.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Vadodara boat capsize: Gujarat High Court directs contractor to deposit 25% of total compensation by March 31",
+          "outlet": "LiveLaw",
+          "date": "2025-02-18",
+          "url": "https://www.livelaw.in/amp/high-court/gujarat-high-court/gujarat-high-court-compensation-25-march-31-vadodara-boat-capsize-284210",
+          "type": "news",
+          "supports": "17 February 2025 order: over Rs 3.5 crore compensation by the firm in four instalments.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Vadodara boat capsize: Gujarat High Court impleads contractor, school in PIL seeking exemplary damages",
+          "outlet": "LiveLaw",
+          "date": "2024-07-16",
+          "url": "https://www.livelaw.in/high-court/gujarat-high-court/vadodara-boat-capsize-high-court-includes-kotia-projects-contractor-and-school-in-suo-moto-pil-orders-exemplary-damages-263508",
+          "type": "news",
+          "supports": "Kotia Projects engaged by VMC for boating at Harni Lake; HC added contractor and school as respondents.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Gujarat High Court hearing on Vadodara boat capsize incident",
+          "outlet": "LiveLaw",
+          "date": "2024-10-19",
+          "url": "https://www.livelaw.in/amp/high-court/gujarat-high-court/gujarat-high-court-hearing-vadodara-boat-capsize-incident-272911",
+          "type": "news",
+          "supports": "18 October 2024 hearing: HC refused Kotia partners' impleadment pleas; state paid Rs 4 lakh and PM fund Rs 2 lakh to each family.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Gujarat HC takes suo motu cognizance of Vadodara boat capsize incident",
+          "outlet": "SCC Online",
+          "date": "2024-01-23",
+          "url": "https://www.scconline.com/blog/post/2024/01/23/gujarat-hc-takes-suo-motu-cognizance-of-vadodara-boat-capsize-incident-legal-news/",
+          "type": "news",
+          "supports": "Gujarat High Court took suo motu cognisance of the Harni lake capsize on 19 January 2024.",
+          "checked": false
+        },
+        {
+          "id": "s6",
+          "title": "Gujarat boat tragedy: HC seeks action taken report from state by Jan 29 (PTI, Udayavani copy)",
+          "outlet": "Udayavani (PTI)",
+          "date": "2024-01-22",
+          "url": "https://english.udayavani.com/article/gujarat-boat-tragedy-hc-seeks-action-taken-report-from-state-by-jan-29/1592413",
+          "type": "news",
+          "supports": "High Court's 19 January 2024 order: children without life jackets, safety norms completely flouted; civic body's life-jacket claim.",
+          "checked": false
+        },
+        {
+          "id": "s7",
+          "title": "HC rejects contractor Kotia Projects' request to direct insurance firm for compensation in Harni Lake boat accident",
+          "outlet": "Gujarat Samachar (English)",
+          "date": "2026-02-13",
+          "url": "https://english.gujaratsamachar.com/news/gujarat/hc-rejects-contractor-request-to-direct-insurance-firm-for-compensation-in-harni-accident-30203045738.html",
+          "type": "news",
+          "supports": "Gujarat High Court dismissed Kotia Projects' plea seeking insurer contribution to compensation, February 2026.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        },
+        {
+          "id": "s8",
+          "title": "Gujarat boat tragedy: boating contract was sub-let to another firm; operator lacked experience",
+          "outlet": "The Tribune",
+          "date": "2024-01-22",
+          "url": "https://www.tribuneindia.com/news/gujarat-boat-tragedy-boating-contract-was-sub-let-to-another-firm-operator-lacked-experience-583076/",
+          "type": "news",
+          "supports": "Harni lake boating contract sub-let by Kotia Projects to another firm whose operator lacked experience.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Vadodara boat capsize case: HC grants bail to four women partners of firm that managed Harni lake",
+          "outlet": "Deccan Herald (PTI)",
+          "date": "2024-05-09",
+          "url": "https://www.deccanherald.com/amp/story/india/gujarat/vadodara-boat-capsize-case-hc-grants-bail-to-four-women-partners-of-firm-that-managed-harni-lake-3014798",
+          "type": "news",
+          "supports": "Four women partners of Kotia Projects, among 15 accused, granted bail on Rs 10,000 personal bond each.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "gujarat-rajkot-trp-game-zone-fire",
+          "why": "Same year, same pattern of ignored safety rules"
+        }
+      ],
+      "tags": [
+        "gujarat",
+        "vadodara",
+        "harni-lake",
+        "boat",
+        "kotia-projects"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "p-ks-eshwarappa",
+      "name": "K S Eshwarappa",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP leader, Karnataka Rural Development Minister until he resigned in April 2022 after contractor Santosh Patil's death."
+    },
+    {
+      "id": "p-santosh-patil",
+      "name": "Santosh Patil",
+      "type": "person",
+      "role": "Belagavi contractor found dead in an Udupi lodge in April 2022 after naming Eshwarappa in a message."
+    },
+    {
+      "id": "p-justice-nagamohan-das",
+      "name": "Justice H N Nagamohan Das",
+      "type": "person",
+      "role": "Retired High Court judge who headed Karnataka's 2023 inquiry into public works and the '40% commission' charge."
+    },
+    {
+      "id": "p-basavaraj-bommai",
+      "name": "Basavaraj Bommai",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP Chief Minister of Karnataka from July 2021 to May 2023."
+    },
+    {
+      "id": "p-madal-virupakshappa",
+      "name": "K Madal Virupakshappa",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Former BJP MLA from Channagiri and former chairman of Karnataka Soaps and Detergents Ltd."
+    },
+    {
+      "id": "p-prashanth-madal",
+      "name": "Prashanth Madal",
+      "type": "person",
+      "role": "Bengaluru water board chief accounts officer, son of Madal Virupakshappa, caught by the Lokayukta taking Rs 40 lakh in March 2023."
+    },
+    {
+      "id": "i-lokayukta-karnataka",
+      "name": "Karnataka Lokayukta",
+      "type": "agency",
+      "role": "Karnataka's anti-corruption ombudsman and police wing that laid the March 2023 trap."
+    },
+    {
+      "id": "p-bs-yediyurappa",
+      "name": "B S Yediyurappa",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP Chief Minister of Karnataka from July 2019 to July 2021, during the first Covid wave.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/B._S._Yeddyurappa.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Light40 / CC0"
+    },
+    {
+      "id": "p-b-sriramulu",
+      "name": "B Sriramulu",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP leader, Karnataka Health Minister until October 2020."
+    },
+    {
+      "id": "p-justice-michael-dcunha",
+      "name": "Justice John Michael D'Cunha",
+      "type": "person",
+      "role": "Retired Karnataka High Court judge who headed the commission on Covid-era purchases from August 2023."
+    },
+    {
+      "id": "p-k-sudhakar",
+      "name": "Dr K Sudhakar",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Karnataka Health Minister during Covid, now BJP MP from Chikkaballapur."
+    },
+    {
+      "id": "p-riniki-bhuyan-sarma",
+      "name": "Riniki Bhuyan Sarma",
+      "type": "person",
+      "role": "Wife of Assam Chief Minister Himanta Biswa Sarma; owner of JCB Industries."
+    },
+    {
+      "id": "p-manish-sisodia",
+      "name": "Manish Sisodia",
+      "type": "person",
+      "party": "party-aap",
+      "role": "AAP leader and former Delhi Deputy Chief Minister who made the June 2022 PPE allegation."
+    },
+    {
+      "id": "p-shivraj-singh-chouhan",
+      "name": "Shivraj Singh Chouhan",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP Chief Minister of Madhya Pradesh 2005 to 2018 and again March 2020 to December 2023."
+    },
+    {
+      "id": "i-goa-foundation",
+      "name": "Goa Foundation",
+      "type": "institution",
+      "role": "Goa environmental NGO whose Supreme Court petitions led to the 2014 and 2018 mining rulings."
+    },
+    {
+      "id": "p-yogi-adityanath",
+      "name": "Yogi Adityanath",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP Chief Minister of Uttar Pradesh since March 2017.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Uttar_Pradesh_Chief_Minister,_Shri_Yogi_Adityanath_in_New_Delhi_on_February_10,_2018_(cropped).jpg?width=640",
+      "photoCredit": "Wikimedia Commons / President's Secretariat / GODL-India"
+    },
+    {
+      "id": "p-kafeel-khan",
+      "name": "Dr Kafeel Khan",
+      "type": "person",
+      "role": "Paediatrician at BRD Medical College, Gorakhpur; charged after the August 2017 oxygen deaths and later cleared by a state inquiry."
+    },
+    {
+      "id": "p-bd-nimana",
+      "name": "B D Nimana",
+      "type": "person",
+      "role": "Former Gujarat IAS officer arrested in November 2023 over grants diverted to fake offices in Dahod."
+    },
+    {
+      "id": "p-sandeep-rajput",
+      "name": "Sandeep Rajput",
+      "type": "person",
+      "role": "Main accused in the Chhota Udepur fake irrigation office racket; died in sub-jail in May 2024."
+    },
+    {
+      "id": "p-harsh-sanghavi",
+      "name": "Harsh Sanghavi",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Gujarat Minister of State for Home in July 2022."
+    },
+    {
+      "id": "p-bhupendra-patel",
+      "name": "Bhupendra Patel",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP Chief Minister of Gujarat since September 2021."
+    },
+    {
+      "id": "i-rajkot-municipal-corporation",
+      "name": "Rajkot Municipal Corporation",
+      "type": "institution",
+      "role": "Civic body of Rajkot; its officials are accused over the TRP game zone fire."
+    },
+    {
+      "id": "i-vadodara-municipal-corporation",
+      "name": "Vadodara Municipal Corporation",
+      "type": "institution",
+      "role": "Civic body that gave Kotia Projects the Harni Lake Zone contract."
+    },
+    {
+      "id": "c-kotia-projects",
+      "name": "Kotia Projects",
+      "type": "company",
+      "role": "Firm that held the Harni Lake Zone contract; ordered by the High Court to pay over Rs 3.5 crore."
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "Assam PPE story was reported in 2020",
+      "whatWasFound": "The orders date from March 2020, but the RTI-based Wire and Crosscurrent report is dated 1 June 2022 and Sisodia's allegation 4 June 2022. I could not open The Wire article itself, so the Rs 990 versus Rs 600 comparison rests on Sisodia's statement as reported by Scroll. No official probe of the orders was found.",
+      "sources": [
+        "https://scroll.in/latest/1025514/manish-sisodia-accuses-assam-chief-minister-of-corruption-in-supply-of-ppe-kits",
+        "https://morungexpress.com/assam-govt-denies-involvement-of-cms-family-in-supply-of-ppe-kits"
+      ]
+    },
+    {
+      "claim": "Gujarat fake government office drew Rs 18+ crore at Chhota Udepur",
+      "whatWasFound": "Chhota Udepur's fake offices drew about Rs 4.16 crore (FIR period July 2021 to October 2023). The Rs 18.6 crore figure is the Dahod racket tied to ex-IAS officer B D Nimana. Gujarat Samachar headlines a Rs 22 crore total. The case page keeps the two numbers apart.",
+      "sources": [
+        "https://scroll.in/latest/1059804/gujarat-former-ias-officer-arrested-in-scam-to-divert-rs-18-6-crore-government-grants",
+        "https://english.gujaratsamachar.com/news/gujarat/accused-in-rupees-22-crore-fake-govt-office-dies-during-treatment-in-chhotaudepur"
+      ]
+    },
+    {
+      "claim": "Fake toll plaza near Morbi collected Rs 75 crore",
+      "whatWasFound": "One outlet quoted unnamed sources for more than Rs 75 crore. The December 2023 FIR coverage gives no amount, and a search summary says the Morbi collector called the 18-month claim untrue. Left out of the case text.",
+      "sources": [
+        "https://www.siasat.com/5-booked-for-setting-up-fake-toll-plazas-in-gujarats-morbi-2930791"
+      ]
+    },
+    {
+      "claim": "Karnataka Bitcoin scam involving BJP-era officials and leaders",
+      "whatWasFound": "Not researched to a usable standard. A search was blocked by the search budget and I did not find sourced reporting to open, so there is no case on it.",
+      "sources": []
+    },
+    {
+      "claim": "Goa cash-for-jobs scam implicates BJP ministers",
+      "whatWasFound": "Pooja Naik, the prime accused, alleged a minister, an IAS officer and a PWD engineer were involved, and reports name PWD Minister Sudin Dhavalikar. Chief Minister Pramod Sawant called it a big lie and said she spent about Rs 17 crore on herself. Reports say her chargesheet did not name any minister. About 34 cases were registered by mid-2025. Only an allegation, so no case.",
+      "sources": [
+        "https://www.thegoan.net/goa-news/pooja-naik-spent-rs-17-cr-on-herself-not-ministers-cm/142079.html",
+        "https://theprint.in/india/goa-cash-for-job-scam-34-cases-registered-since-2023-says-cm/2714312"
+      ]
+    },
+    {
+      "claim": "Maharashtra contract scams",
+      "whatWasFound": "Not researched in this file; the budget went to the named states.",
+      "sources": []
+    },
+    {
+      "claim": "Madal Virupakshappa: Supreme Court SLP (Crl.) No. 3242 of 2024 pending",
+      "whatWasFound": "Deccan Herald headline confirms the Supreme Court issued notice on the Lokayukta's plea against the quashing. The SLP number in the old draft and any 2025 or 2026 outcome were not found. Rs 2.02 crore from his office is reported only in an Indian Express page I could not open.",
+      "sources": [
+        "https://www.deccanherald.com/india/karnataka/sc-notice-to-bjp-leader-on-lokayuktas-plea-against-quashing-of-graft-fir-2933517"
+      ]
+    },
+    {
+      "claim": "Karnataka cabinet set up an SIT on the Nagamohan Das report and Sudhir Krishna committee studied it",
+      "whatWasFound": "Search results show Deccan Herald, Deccan Chronicle and The Statesman headlines on a cabinet SIT and a committee headed by retired IAS officer Sudhir Krishna. I could not open those pages or find any later prosecution of Thippareddy, Roopali Naik or anyone else.",
+      "sources": [
+        "https://www.deccanherald.com/india/karnataka/karnataka-cabinet-decides-to-set-up-sit-to-probe-40-commission-allegation-against-bjp-government-3489848"
+      ]
+    },
+    {
+      "claim": "KSCA president Kempanna wrote to the PM in July 2021",
+      "whatWasFound": "ThePrint confirms the contractors' association wrote to the PM and then CM but gives no date and does not name Kempanna. The 2021 date is from the old draft only.",
+      "sources": [
+        "https://theprint.in/india/karnataka-govt-orders-judicial-probe-into-40-per-cent-commission-scam/1720256"
+      ]
+    },
+    {
+      "claim": "D'Cunha final report names Yediyurappa and Sriramulu for prosecution",
+      "whatWasFound": "The prosecution recommendation is from the first interim report as seen by TNM in November 2024. The final report (December 2025) was not made public and I found no FIR or chargesheet against either man. The probe was reportedly handed to the CID.",
+      "sources": [
+        "https://www.thenewsminute.com/karnataka/commission-accuses-yediyurappa-sreeramulu-of-bloating-covid-supply-deals-seeks-prosecution"
+      ]
+    },
+    {
+      "claim": "Gujarat HC ordered action against two former Vadodara municipal commissioners over Harni lake",
+      "whatWasFound": "Seen only as a Deccan Herald headline in search results (page returned 403). Not used in the case text.",
+      "sources": [
+        "https://deccanherald.com/india/gujarat/vadodara-boat-tragedy-hc-orders-action-against-two-former-municipal-commissioners-3098992"
+      ]
+    },
+    {
+      "claim": "Botad hooch case: Amod / Ankit Sugar names, Special Investigation Team, trial outcome",
+      "whatWasFound": "The names in the brief did not appear in any source. Reports say the minister promised a chargesheet in 10 days and a fast-track trial. No chargesheet or verdict reporting was found after 2022.",
+      "sources": [
+        "https://theprint.in/india/death-toll-in-gujarat-hooch-tragedy-climbs-to-42-total-15-held-so-far-minister-says-trial-in-fast-track-court/1057974/"
+      ]
+    },
+    {
+      "claim": "Gorakhpur: PM Modi called the deaths a natural calamity; Health Minister said August deaths are common",
+      "whatWasFound": "Only seen in a Wikipedia paraphrase, not in a primary or news source I opened. Left out. The supplier's dues are given as Rs 20 lakh pending by one account and Rs 68.66 lakh by its own letter; the case uses the letter.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/2017_Gorakhpur_hospital_deaths"
+      ]
+    },
+    {
+      "claim": "Kafeel Khan's later fate (NSA detention 2020, dismissal from service) and whether any official above the principal faced action",
+      "whatWasFound": "Not checked. The inquiry and bail sources cover only 2017 to 2019. Wikipedia says no senior government official was investigated; not confirmed by a news source.",
+      "sources": []
+    },
+    {
+      "claim": "Goa: renewals were signed while Manohar Parrikar was Chief Minister",
+      "whatWasFound": "Renewals ran November 2014 to January 2015 under a BJP government. Which Chief Minister signed them was not confirmed from an opened source, so the case says only 'Goa's BJP government'.",
+      "sources": [
+        "https://www.newslaundry.com/amp/story/2018%2F05%2F21%2Fsupreme-court-goa-ore-mining-bjp-parrikar-digambar-kamat-hc"
+      ]
+    },
+    {
+      "claim": "MP e-tender accused were acquitted in 2022",
+      "whatWasFound": "Daily Pioneer headline says six accused were acquitted in 2022 (page content not retrieved). Free Press Journal says sources report a special court acquitted all accused. Exact number acquitted and date are not confirmed.",
+      "sources": [
+        "https://www.dailypioneer.com/2022/state-editions/6-accused-in-e-tender-scam-acquitted.html",
+        "https://www.freepressjournal.in/bhopal/probe-into-e-tender-scam-has-restarted-in-bhopal"
+      ]
+    },
+    {
+      "claim": "Nagamohan Das commission: \"5 to 25%\" commission demands found credible; panel \"urged investigation\" of both MLAs.",
+      "whatWasFound": "The 5 to 25% figures are contractors' testimony in the report, not findings. Only the Roopali Naik case carried an explicit recommendation of detailed investigation and legal action in South First. The earlier text overstated both and was corrected."
+    },
+    {
+      "claim": "Follow-up to the Nagamohan Das report: a government study committee under retired IAS officer Sudhir Krishna and an SIT.",
+      "whatWasFound": "Seen only as a search-result line and a Deccan Chronicle headline. Not opened, so not in the case. No prosecution of the two MLAs was found."
+    },
+    {
+      "claim": "CAG / Accountant General audit of Madhya Pradesh Take Home Ration (fake trucks, Rs 110.83 crore).",
+      "whatWasFound": "The interim Accountant General audit (reported by Scroll and The Quint, Sept 2022) and the later CAG findings (Free Press Journal, Dec 2024) are known only through news reports. A search of cag.gov.in did not surface the report. Badge downgraded from \"audit\" to \"investigation\"."
+    },
+    {
+      "claim": "Goa case: court said the renewals \"mainly filled private pockets\"; Bombay High Court (4 May 2018) and Supreme Court (12 May 2018) follow-up orders.",
+      "whatWasFound": "The \"private pockets\" wording is not in the parts of the judgment that were read and was removed. The May 2018 orders rest on Newslaundry only."
+    },
+    {
+      "claim": "Primary court records for BRD/Kafeel Khan bail order (25 April 2018), UP 69,000 teacher orders, Rajkot TRP game zone and Harni lake High Court orders.",
+      "whatWasFound": "Indian Kanoon searches returned nothing usable. The four cases stay on LiveLaw, Scroll and similar reports, and their badges were downgraded from \"court\" to \"investigation\". Status of Kafeel Khan's suspension or dismissal after 2019 was not checked."
+    },
+    {
+      "claim": "MP e-tender case outcome after March 2025.",
+      "whatWasFound": "No 2025 or 2026 report found after the Free Press Journal piece of 21 March 2025."
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "gujarat-rajkot-trp-game-zone-fire",
+      "lead": "Gujarat civic and permit failures also behind the Morbi bridge collapse and Vadodara Gambhira bridge (r14 collapse)."
+    },
+    {
+      "from": "gujarat-harni-lake-boat-deaths",
+      "lead": "Same pattern as Morbi bridge: a municipal body hands a public asset to a private operator, no safety check (r14 collapse)."
+    },
+    {
+      "from": "karnataka-covid-ppe-dcunha-commission",
+      "lead": "Covid procurement elsewhere, PM CARES ventilators and oxygen deaths claims (r21 hidden-data)."
+    },
+    {
+      "from": "assam-ppe-himanta-wife-firm",
+      "lead": "Himanta Biswa Sarma's earlier Saradha and Louis Berger cases and his move to BJP (r02 washing-rest)."
+    },
+    {
+      "from": "up-69000-teacher-recruitment-reservation",
+      "lead": "UP police constable and other recruitment exam leaks (r15 exam-leaks)."
+    },
+    {
+      "from": "mp-take-home-ration-audit-fake-trucks",
+      "lead": "Vyapam and MP nursing college scam (r15 exam-leaks); CAG audit pattern (r13 cag-loot)."
+    },
+    {
+      "from": "karnataka-ksdl-madal-lokayukta-cash",
+      "lead": "Karnataka PSI recruitment scam (r15 exam-leaks)."
+    },
+    {
+      "from": "goa-88-mining-leases-renewed-in-haste",
+      "lead": "Vedanta's Goa leases and Digambar Kamat's mining cases and move to BJP (r02, r06 and r25 policy-env)."
+    },
+    {
+      "from": "up-gorakhpur-brd-oxygen-deaths-kafeel-khan",
+      "lead": "Second-wave oxygen deaths and the 'no deaths due to oxygen shortage' claim in Parliament (r21 hidden-data)."
+    }
+  ]
+}

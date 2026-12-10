@@ -1,0 +1,3821 @@
+{
+  "agent": "r06-bonds-pairs",
+  "generatedAt": "2026-12-07",
+  "cases": [
+    {
+      "id": "meil-megha-bonds-it-search-tunnel-contracts",
+      "chapter": "bonds-money",
+      "headline": "Megha Engineering: Rs 584 crore to BJP, Rs 14,400 crore tunnel contract",
+      "dek": "Hyderabad's Megha Engineering (MEIL) bought Rs 966 crore of electoral bonds from April 2019 to October 2023. The ECI lists show the BJP redeemed Rs 584 crore. MEIL bought Rs 140 crore on 11 April 2023, Rs 115 crore of it redeemed by the BJP, and later held MMRDA's Rs 14,400 crore Thane-Borivali tunnel.",
+      "dateStart": "2019-04",
+      "dateEnd": "2025-12",
+      "where": "National, Maharashtra, Telangana, Jammu and Kashmir",
+      "money": {
+        "crore": 584,
+        "label": "Rs 584 crore in bonds encashed by BJP (Rs 966 crore total)"
+      },
+      "evidence": "official-data",
+      "outcome": "ignored",
+      "outcomeText": "No probe into the bonds. Bombay HC dismissed a bond PIL, March 2025.",
+      "whatHappened": [
+        {
+          "text": "MEIL bought 966 bonds of Rs 1 crore each, first on 12 April 2019 and last on 12 October 2023, the SBI purchase list shows. It was the second-largest buyer after Future Gaming.",
+          "sources": [
+            "s1",
+            "s13"
+          ]
+        },
+        {
+          "text": "Income Tax officials visited MEIL's office in October 2019. MEIL said it was a routine inspection and denied a raid or search. On 3 October 2019 it bought Rs 5 crore of bonds, which the BJP redeemed on 11 October.",
+          "sources": [
+            "s2",
+            "s1",
+            "s13",
+            "s12"
+          ]
+        },
+        {
+          "text": "Matching bond numbers across the ECI lists gives the BJP Rs 584 crore, about 60 percent. BRS got Rs 195 crore, DMK Rs 85 crore, YSRCP Rs 37 crore, TDP Rs 28 crore, Congress Rs 18 crore.",
+          "sources": [
+            "s13",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "MEIL bought Rs 140 crore of bonds on 11 April 2023. The BJP redeemed Rs 115 crore on 12 April. The Indian Express, relayed by DNA, reported MEIL won MMRDA's Rs 14,400 crore Thane-Borivali tunnel about a month later.",
+          "sources": [
+            "s5",
+            "s13"
+          ]
+        },
+        {
+          "text": "Siasat set Rs 5 crore of bonds in October 2019 beside the Polavaram award (November 2019). It set Rs 20 crore in October 2020 beside the Zojila award; ECI lists show DMK got that money.",
+          "sources": [
+            "s3",
+            "s13"
+          ]
+        },
+        {
+          "text": "In May 2025 the Supreme Court questioned L&T's disqualification from two MMRDA projects worth about Rs 14,000 crore. The Wire said MEIL was the lowest bidder. On 30 May MMRDA told the court it had decided to scrap that tender.",
+          "sources": [
+            "s6",
+            "s4",
+            "s7"
+          ]
+        },
+        {
+          "text": "In April 2024 the CBI booked MEIL and eight NMDC officials over alleged bribery in a Rs 315 crore steel project, DNA reported. In March 2025 the Bombay High Court dismissed a PIL for a bond probe.",
+          "sources": [
+            "s14",
+            "s9"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "MEIL chairman P.V. Krishna Reddy declined to answer questions on bond contributions and said many companies have won large projects. Zafar Islam said the party gets the most donations because it has the most elected members, and that quid pro quo claims are unfair.",
+        "sources": [
+          "s11",
+          "s12"
+        ]
+      },
+      "verdict": "A firm the Income Tax Department visited in 2019 became the largest single source of bond money for the BJP and kept winning large public works. The CBI booked it in 2024 over a different steel project. No court or agency has tied the bonds to any award.",
+      "timeline": [
+        {
+          "date": "2019-04-12",
+          "kind": "donation",
+          "text": "MEIL buys its first electoral bonds.",
+          "source": "s1"
+        },
+        {
+          "date": "2019-10",
+          "kind": "probe",
+          "text": "Income Tax inspects MEIL's office; MEIL calls it routine, not a search.",
+          "source": "s2"
+        },
+        {
+          "date": "2019-10-03",
+          "kind": "donation",
+          "text": "MEIL buys Rs 5 crore of bonds; BJP redeems them 11 October.",
+          "source": "s13"
+        },
+        {
+          "date": "2019-11",
+          "kind": "contract",
+          "text": "MEIL gets Polavaram project, Rs 4,358 crore, after Rs 5 crore of bonds.",
+          "source": "s3"
+        },
+        {
+          "date": "2020-10",
+          "kind": "contract",
+          "text": "Zojila tunnel awarded. MEIL's Rs 20 crore bonds that month went to DMK.",
+          "source": "s3"
+        },
+        {
+          "date": "2023-04-11",
+          "kind": "donation",
+          "text": "MEIL buys Rs 140 crore of bonds; BJP redeems Rs 115 crore on 12 April.",
+          "source": "s13"
+        },
+        {
+          "date": "2023-05",
+          "kind": "contract",
+          "text": "MEIL secures MMRDA's Rs 14,400 crore Thane-Borivali twin tunnel.",
+          "source": "s5"
+        },
+        {
+          "date": "2024-03-21",
+          "kind": "report",
+          "text": "ECI publishes bond buyer and party data; MEIL ranks second.",
+          "source": "s13"
+        },
+        {
+          "date": "2024-04-13",
+          "kind": "probe",
+          "text": "CBI books MEIL in Rs 315 crore steel-project bribery case, per DNA.",
+          "source": "s14"
+        },
+        {
+          "date": "2025-03-18",
+          "kind": "verdict",
+          "text": "Bombay High Court dismisses PIL seeking CBI or SIT probe.",
+          "source": "s9"
+        },
+        {
+          "date": "2025-05-30",
+          "kind": "event",
+          "text": "MMRDA tells Supreme Court it decided to scrap the earlier tender.",
+          "source": "s7"
+        },
+        {
+          "date": "2025-12-18",
+          "kind": "verdict",
+          "text": "Supreme Court refuses to revive MEIL's media gag order.",
+          "source": "s10"
+        }
+      ],
+      "people": [
+        "c-megha-engineering",
+        "p-pv-krishna-reddy",
+        "party-bjp",
+        "party-brs",
+        "i-income-tax",
+        "i-mmrda",
+        "c-larsen-toubro",
+        "s-electoral-bonds"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Electoral bonds: Lottery firm charged by ED, infra company raided by IT dept emerge as top 2 donors",
+          "outlet": "ThePrint",
+          "date": "2024-03-15",
+          "url": "https://theprint.in/economy/electoral-bonds-lottery-firm-charged-by-ed-infra-company-raided-by-it-dept-emerge-as-top-2-donors/2001775",
+          "type": "news",
+          "supports": "MEIL bought 966 bonds of Rs 1 crore from 12 April 2019 to 12 October 2023; IT raids in October 2019; Rs 140 crore on 11 April 2023.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Top electoral bond purchasers include companies raided or under scanner",
+          "outlet": "ADR (Association for Democratic Reforms)",
+          "date": "2024-03-15",
+          "url": "https://www.adrindia.org/content/top-electoral-bond-purchasers-include-companies-raided-or-under-scanner",
+          "type": "investigation",
+          "supports": "Records an October 2019 Income Tax inspection of MEIL and MEIL calling it routine. ADR counted Rs 980 crore; the ECI lists give Rs 966 crore.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Hyderabad-based MEIL's electoral bond purchases close to bagging contracts",
+          "outlet": "Siasat",
+          "date": "2024-03-22",
+          "url": "https://www.siasat.com/hyderabad-based-meils-electoral-bond-purchases-close-to-bagging-contracts-2996952/",
+          "type": "news",
+          "supports": "Party-wise split of MEIL bonds and award dates for Zojila, Polavaram and bullet train station set against bond purchase dates.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Supreme Court, electoral bonds and the MMRDA tender: Megha Engineering",
+          "outlet": "The Wire",
+          "date": "2025-05-28",
+          "url": "https://m.thewire.in/article/law/supreme-court-electoral-bonds-mmrda-megha-engineering",
+          "type": "news",
+          "supports": "MEIL's Rs 966 crore bonds, about 60 percent (Rs 584 crore) to BJP per ECI data; MEIL as lowest bidder in the 2025 MMRDA tenders.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "This company got Rs 14,400 crore Mumbai project month after buying electoral bonds worth Rs 140 crore",
+          "outlet": "DNA India",
+          "date": "2024-03-15",
+          "url": "https://www.dnaindia.com/business/report-this-company-got-rs-14400-crore-mumbai-project-month-after-buying-electoral-bonds-worth-rs-140-crore-3082247/amp",
+          "type": "news",
+          "supports": "Relays the Indian Express finding: Rs 140 crore bought on 11 April 2023, Rs 14,400 crore Thane-Borivali twin tunnel won about a month apart.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Supreme Court questions L&T's disqualification from Rs 6,000 crore infra project in Mumbai",
+          "outlet": "Bar and Bench",
+          "date": "2025-05-30",
+          "url": "https://www.barandbench.com/news/litigation/supreme-court-questions-lts-disqualification-from-6000-crore-infra-project-in-mumbai",
+          "type": "news",
+          "supports": "CJI Gavai-led bench questioned the rationale for L&T's disqualification in L&T v MMRDA.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Relief for L&T as MMRDA scraps tender for Mumbai elevated roads, tunnel projects after Supreme Court rap",
+          "outlet": "Bar and Bench",
+          "date": "2025-05-30",
+          "url": "https://www.barandbench.com/news/relief-for-lt-as-mmrda-scraps-tender-for-mumbai-elevated-roads-tunnel-projects-after-supreme-court-rap",
+          "type": "news",
+          "supports": "MMRDA told the Supreme Court it would scrap the tender for the Rs 8,000 crore road tunnel and Rs 6,000 crore elevated road.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Business Today: Lifting the Megha veil",
+          "outlet": "Business Today",
+          "date": "2024-04-26",
+          "url": "https://businesstoday.in/magazine/story/lifting-the-megha-veil-427103-2024-04-26",
+          "type": "news",
+          "supports": "Megha beat L&T for the Rs 14,400 crore Thane-Borivali project; chairman's response on the bonds.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Bombay High Court junks PIL against bank guarantees in Rs 16k crore Borivali-Thane tunnel project",
+          "outlet": "Bar and Bench",
+          "date": "2025-03-18",
+          "url": "https://www.barandbench.com/news/litigation/bombay-high-court-junks-pil-against-16k-crore-bank-guarantees-in-borivali-thane-tunnel-project",
+          "type": "news",
+          "supports": "PIL sought a CBI or SIT probe into MEIL's bond purchases and bank guarantees for the twin tunnel; Bombay High Court dismissed it.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "Supreme Court refuses to revive trial court media gag in Megha Engineering defamation case",
+          "outlet": "Bar and Bench",
+          "date": "2025-12-18",
+          "url": "https://www.barandbench.com/news/litigation/supreme-court-refuses-to-revive-trial-court-media-gag-in-megha-engineering-defamation-case",
+          "type": "news",
+          "supports": "Supreme Court dismissed MEIL's appeal; Telangana High Court had set aside the gag and ordered the defamation trial finished in two years.",
+          "checked": true
+        },
+        {
+          "id": "s11",
+          "title": "Lifting the Megha veil (chairman's response)",
+          "outlet": "Business Today",
+          "date": "2024-04-26",
+          "url": "https://businesstoday.in/magazine/story/lifting-the-megha-veil-427103-2024-04-26",
+          "type": "news",
+          "supports": "Chairman Reddy declined to answer questions on bond contributions and said many companies have won large projects.",
+          "checked": true
+        },
+        {
+          "id": "s12",
+          "title": "India's electoral bonds laundry: Corrupt firms paid parties, got cleansed",
+          "outlet": "Al Jazeera",
+          "date": "2024-04-04",
+          "url": "https://www.aljazeera.com/news/2024/4/4/indias-electoral-bonds-laundry-corrupt-firms-paid-parties-got-cleansed",
+          "type": "international",
+          "supports": "BJP spokesperson Zafar Islam's defence; IT search of MEIL in October 2019; MEIL gave no comment.",
+          "checked": true
+        },
+        {
+          "id": "s13",
+          "title": "Disclosure of Electoral Bonds: SBI purchase and redemption lists (submitted 21 March 2024)",
+          "outlet": "Election Commission of India",
+          "date": "2024-03-21",
+          "url": "https://www.eci.gov.in/disclosure-of-electoral-bonds",
+          "type": "govt",
+          "supports": "SBI purchase list: 966 bonds of Rs 1 crore, 12 April 2019 to 12 October 2023; redemption list matched by bond number: BJP Rs 584 crore, BRS 195, DMK 85, YSRCP 37, TDP 28, Congress 18.",
+          "checked": true
+        },
+        {
+          "id": "s14",
+          "title": "CBI books Megha Engineering, second-biggest electoral bond donor, in Rs 315 crore corruption case",
+          "outlet": "DNA India",
+          "date": "2024-04-13",
+          "url": "https://www.dnaindia.com/india/report-cbi-books-megha-engineering-second-biggest-electoral-bond-donor-in-rs-315-crore-corruption-case-3085294",
+          "type": "news",
+          "supports": "CBI took action against MEIL and eight NMDC/NISP officials over alleged bribery in a Rs 315 crore steel project. Not about the bonds.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.eci.gov.in/disclosure-of-electoral-bonds",
+          "caption": "ECI page with the SBI bond purchaser and party redemption lists used to match MEIL's bonds.",
+          "credit": "Election Commission of India",
+          "sourcePage": "https://www.eci.gov.in/disclosure-of-electoral-bonds"
+        }
+      ],
+      "links": [
+        {
+          "to": "c-megha-engineering",
+          "why": "Donor company"
+        },
+        {
+          "to": "party-bjp",
+          "why": "Received about Rs 584 crore"
+        },
+        {
+          "to": "sc-refuses-bond-quid-pro-quo-sit-and-aftermath",
+          "why": "Court refused a probe of such pairs"
+        }
+      ],
+      "tags": [
+        "electoral-bonds",
+        "megha-engineering",
+        "income-tax",
+        "mmrda",
+        "tunnel",
+        "thane-borivali"
+      ]
+    },
+    {
+      "id": "future-gaming-ed-probe-bonds-who-got-what",
+      "chapter": "bonds-money",
+      "headline": "Top bond buyer, under ED probe, gave BJP just Rs 100 crore",
+      "dek": "Santiago Martin's Future Gaming was the biggest bond buyer, and the ED had attached its assets in 2019 and 2022. Most of the money went to TMC, DMK and YSRCP. The ECI lists show Rs 100 crore to the BJP, plus Rs 100 crore to a trust that gives most of its funds to the BJP.",
+      "dateStart": "2019-07",
+      "dateEnd": "2024-11",
+      "where": "National, West Bengal, Tamil Nadu, Sikkim",
+      "money": {
+        "crore": 1368,
+        "label": "Rs 1,368 crore in bonds; Rs 100 crore of it to BJP"
+      },
+      "evidence": "official-data",
+      "outcome": "pending",
+      "outcomeText": "CBI chargesheet and ED case pending; no 2025 or 2026 ruling found.",
+      "whatHappened": [
+        {
+          "text": "Future Gaming and Hotel Services bought Rs 1,368 crore of bonds from 21 October 2020 to 9 January 2024, all in Rs 1 crore units. ED had attached Rs 120 crore of its assets on 23 July 2019.",
+          "sources": [
+            "s1",
+            "s2",
+            "s11"
+          ]
+        },
+        {
+          "text": "Matching bond numbers across the ECI lists: TMC Rs 542 crore, DMK Rs 503 crore, YSRCP Rs 154 crore, BJP Rs 100 crore, Congress Rs 50 crore, Sikkim parties Rs 16 crore.",
+          "sources": [
+            "s11",
+            "s3"
+          ]
+        },
+        {
+          "text": "The BJP's Rs 100 crore came as Rs 50 crore bought on 5 October 2021 (redeemed 13 October) and Rs 50 crore bought on 5 January 2022 (redeemed 10 January), before ED attached more assets in April 2022.",
+          "sources": [
+            "s11",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 2 April 2022 ED attached Rs 409.92 crore. Five days later, on 7 April 2022, the firm bought Rs 100 crore of bonds. The ECI lists show the DMK redeemed all of them on 11 April 2022.",
+          "sources": [
+            "s5",
+            "s2",
+            "s11"
+          ]
+        },
+        {
+          "text": "Separately, Future Gaming gave Rs 100 crore to Prudent Electoral Trust in March 2021. The News Minute reported the trust gave 84 percent of its Rs 245 crore that year to the BJP.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "The CBI chargesheeted the firm over Sikkim lottery sales in Kerala, which allegedly cost Sikkim Rs 910 crore. That case is not about the bond donations.",
+          "sources": [
+            "s8"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "BJP spokespersons argued the top ED-probed donors gave mostly to opposition parties such as TMC and DMK, which undercuts the claim of extortion by central agencies. BJP's Zafar Islam said the quid pro quo claims were very unfair and that agencies act independently. Future Gaming did not respond to Al Jazeera.",
+        "sources": [
+          "s4"
+        ]
+      },
+      "verdict": "The BJP was not the main recipient: TMC, DMK and YSRCP got most. ED attached Rs 409.92 crore on 2 April 2022, and five days later the firm bought Rs 100 crore of bonds, which the DMK redeemed. The ED attachments were public; the bond-to-party links were not until the 2024 disclosure.",
+      "timeline": [
+        {
+          "date": "2019-07-23",
+          "kind": "raid",
+          "text": "ED attaches Rs 120 crore of Future Gaming assets.",
+          "source": "s2"
+        },
+        {
+          "date": "2020-10-21",
+          "kind": "donation",
+          "text": "Future Gaming begins buying electoral bonds.",
+          "source": "s9"
+        },
+        {
+          "date": "2021-03",
+          "kind": "donation",
+          "text": "Rs 100 crore given to Prudent Electoral Trust.",
+          "source": "s6"
+        },
+        {
+          "date": "2021-10-05",
+          "kind": "donation",
+          "text": "Rs 50 crore of bonds bought; BJP redeems them 13 October.",
+          "source": "s11"
+        },
+        {
+          "date": "2022-01-05",
+          "kind": "donation",
+          "text": "Another Rs 50 crore bought; BJP redeems it 10 January.",
+          "source": "s11"
+        },
+        {
+          "date": "2022-04-02",
+          "kind": "raid",
+          "text": "ED attaches Rs 409.92 crore of assets.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-04-07",
+          "kind": "donation",
+          "text": "Firm buys Rs 100 crore of bonds; DMK redeems them 11 April.",
+          "source": "s11"
+        },
+        {
+          "date": "2023-04-10",
+          "kind": "donation",
+          "text": "Congress redeems Rs 50 crore of Future Gaming bonds (10 and 11 April).",
+          "source": "s11"
+        },
+        {
+          "date": "2024-03-21",
+          "kind": "report",
+          "text": "ECI publishes bond data; Future Gaming ranks first as top buyer.",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "c-future-gaming",
+        "p-santiago-martin",
+        "i-ed",
+        "party-bjp",
+        "party-tmc",
+        "party-dmk",
+        "party-ysrcp",
+        "party-inc",
+        "c-prudent-electoral-trust"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Project Electoral Bond: Of 41 companies that donated to BJP, 18 bought bonds of Rs 2,010 crore",
+          "outlet": "Newslaundry",
+          "date": "2024-03-15",
+          "url": "https://www.newslaundry.com/2024/03/15/2024/03/15/of-41-companies-that-donated-to-bjp-18-bought-electoral-bonds-of-rs-2010-crore",
+          "type": "investigation",
+          "supports": "Future Gaming bought about Rs 1,368 crore from 21 October 2020 to 9 January 2024.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Top electoral bond purchasers include companies raided or under scanner",
+          "outlet": "ADR",
+          "date": "2024-03-15",
+          "url": "https://www.adrindia.org/content/top-electoral-bond-purchasers-include-companies-raided-or-under-scanner",
+          "type": "investigation",
+          "supports": "ED attached Rs 120 crore on 23 July 2019 and Rs 409.92 crore reported 2 April 2022; about Rs 100 crore bought 7 April 2022.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Lottery king Santiago Martin's company gave most electoral bonds to TMC, DMK and YSRCP",
+          "outlet": "Newslaundry",
+          "date": "2024-03-21",
+          "url": "https://www.newslaundry.com/2024/03/21/lottery-king-santiago-martins-company-gave-most-electoral-bonds-to-tmc-dmk-and-ysrcp",
+          "type": "investigation",
+          "supports": "Party-wise split of Future Gaming bonds, SKM and SDF amounts, and Rs 100 crore to Prudent Electoral Trust.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "India's electoral bonds laundry: Corrupt firms paid parties, got cleansed",
+          "outlet": "Al Jazeera",
+          "date": "2024-04-04",
+          "url": "https://www.aljazeera.com/news/2024/4/4/indias-electoral-bonds-laundry-corrupt-firms-paid-parties-got-cleansed",
+          "type": "international",
+          "supports": "BJP received Rs 100 crore in two Rs 50 crore tranches (October 2021, January 2022); BJP's defence; firm gave no comment.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "ED attaches assets worth Rs 409.92 crore in lottery scam case",
+          "outlet": "Lokmat Times",
+          "date": "2022-04-02",
+          "url": "https://www.lokmattimes.com/business/ed-attaches-assets-worth-rs-40992-crore-in-lottery-scam-case",
+          "type": "news",
+          "supports": "ED press release of 2 April 2022 attached Rs 409.92 crore of bank balances and mutual funds of Future Gaming.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        },
+        {
+          "id": "s6",
+          "title": "TNM-NL investigation: 30 firms facing ED, IT probe donated Rs 335 crore to BJP",
+          "outlet": "The News Minute and Newslaundry",
+          "date": "2024-02-21",
+          "url": "https://www.thenewsminute.com/news/tnm-nl-investigation-30-firms-facing-ed-it-probe-donated-rs-335-cr-to-bjp",
+          "type": "investigation",
+          "supports": "Future Gaming searched in May 2019; Rs 100 crore to Prudent Electoral Trust in March 2021, which gave 84 percent of Rs 245 crore to BJP.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Electoral bonds: Lottery firm charged by ED, infra company raided by IT dept emerge as top 2 donors",
+          "outlet": "ThePrint",
+          "date": "2024-03-15",
+          "url": "https://theprint.in/economy/electoral-bonds-lottery-firm-charged-by-ed-infra-company-raided-by-it-dept-emerge-as-top-2-donors/2001775",
+          "type": "news",
+          "supports": "ED prosecution complaint against Future Gaming and 14 firms announced 22 September 2023; Rs 411 crore proceeds of crime attached.",
+          "checked": false
+        },
+        {
+          "id": "s8",
+          "title": "ED probes lottery king Santiago Martin over Rs 1,368 crore electoral bond contributions",
+          "outlet": "Free Press Journal",
+          "date": "2024-03-15",
+          "url": "https://www.freepressjournal.in/india/ed-probes-lottery-king-santiago-martin-for-alleged-money-laundering-in-1368-crore-electoral-bond-scheme-contributions",
+          "type": "news",
+          "supports": "CBI chargesheet on Sikkim lottery sales in Kerala, alleged Rs 910 crore loss to Sikkim; ED probe into the contributions.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s9",
+          "title": "Top electoral bond purchasers include companies raided or under scanner",
+          "outlet": "ADR",
+          "date": "2024-03-15",
+          "url": "https://www.adrindia.org/content/top-electoral-bond-purchasers-include-companies-raided-or-under-scanner",
+          "type": "investigation",
+          "supports": "Purchase window for Future Gaming bonds and total of Rs 1,368 crore.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "Ex-BJP MP's firm gave Rs 30 cr to Congress via electoral bonds; top donor Vedanta over Rs 100 cr",
+          "outlet": "ThePrint",
+          "date": "2024-03",
+          "url": "https://theprint.in/politics/ex-bjp-mps-firm-gave-rs-30-cr-to-congress-via-electoral-bonds-top-donor-vedanta-ltd-over-rs-100-cr/2010945",
+          "type": "news",
+          "supports": "Congress encashed Rs 50 crore of Future Gaming bonds in April 2023 (10 and 11 April per ECI lists).",
+          "checked": true
+        },
+        {
+          "id": "s11",
+          "title": "Disclosure of Electoral Bonds: SBI purchase and redemption lists (submitted 21 March 2024)",
+          "outlet": "Election Commission of India",
+          "date": "2024-03-21",
+          "url": "https://www.eci.gov.in/disclosure-of-electoral-bonds",
+          "type": "govt",
+          "supports": "SBI purchase list: Future Gaming bought 1,368 bonds of Rs 1 crore from 21 October 2020 to 9 January 2024. Matched redemptions: TMC 542, DMK 503, YSRCP 154, BJP 100, Congress 50, Sikkim parties 16, Rs 3 crore unredeemed.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "c-future-gaming",
+          "why": "Donor company"
+        },
+        {
+          "to": "party-bjp",
+          "why": "Rs 100 crore direct, more via Prudent trust"
+        },
+        {
+          "to": "raid-then-bond-36-firms-4392-crore",
+          "why": "Largest firm in the pattern count"
+        }
+      ],
+      "tags": [
+        "electoral-bonds",
+        "future-gaming",
+        "santiago-martin",
+        "ed",
+        "lottery",
+        "prudent-electoral-trust"
+      ]
+    },
+    {
+      "id": "vedanta-cairn-licence-extension-bonds",
+      "chapter": "bonds-money",
+      "headline": "Vedanta's licence extended. 18 days later, Rs 100 crore went to BJP.",
+      "dek": "On 27 October 2022 the petroleum ministry extended Vedanta unit Cairn's Rajasthan oil and gas licence to 2030. On 14 November 2022 Vedanta bought Rs 110 crore of bonds. The BJP redeemed Rs 100 crore of them and Congress Rs 10 crore. Over 2019 to 2023 the BJP redeemed about Rs 230 crore of Vedanta-named bonds.",
+      "dateStart": "2019-04",
+      "dateEnd": "2024-03",
+      "where": "National, Rajasthan",
+      "money": {
+        "crore": 230,
+        "label": "Rs 230 crore in bonds to BJP (Rs 402 crore total)"
+      },
+      "evidence": "official-data",
+      "outcome": "ignored",
+      "outcomeText": "No probe of the licence or donations found. Off-record ministry source called link mischievous.",
+      "whatHappened": [
+        {
+          "text": "Vedanta-named buyers bought Rs 402.4 crore of bonds from 16 April 2019 to 9 November 2023, the ECI list shows. The BJP redeemed about Rs 230 crore (57 percent), Congress Rs 125 crore, BJD Rs 40 crore.",
+          "sources": [
+            "s4",
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "CBI booked Vedanta in March 2020. ED questioned its unit Talwandi Sabo Power in August 2022. Vedanta disputes that the 2022 action was a raid.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 27 October 2022 the Union petroleum ministry approved extending Cairn Oil and Gas's licence to explore and produce in Rajasthan until May 2030.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 14 November 2022, 18 days later, Vedanta bought Rs 110 crore of bonds. The ECI lists show the BJP redeemed Rs 100 crore of them on 16 November 2022 and Congress Rs 10 crore.",
+          "sources": [
+            "s1",
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "An off-record ministry source told The Quint that linking the extension to donations would be mischievous, that the ministry was not aware of any donations, and that it has extended 50-plus licences.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "The dates are on record: a government approval, then a Rs 100 crore bond payment to the ruling party 18 days later. No court or agency has shown the two are linked. The Supreme Court held a probe premature in August 2024, leaving ordinary remedies open.",
+      "timeline": [
+        {
+          "date": "2019-04-16",
+          "kind": "donation",
+          "text": "Vedanta buys its first electoral bonds.",
+          "source": "s3"
+        },
+        {
+          "date": "2020-03",
+          "kind": "probe",
+          "text": "CBI books Vedanta (and Haldia Energy) in a case.",
+          "source": "s3"
+        },
+        {
+          "date": "2022-08",
+          "kind": "raid",
+          "text": "ED action on Vedanta unit Talwandi Sabo Power; Vedanta disputes 'raid'.",
+          "source": "s3"
+        },
+        {
+          "date": "2022-10-27",
+          "kind": "contract",
+          "text": "Ministry extends Cairn's Rajasthan licence to May 2030.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-11-14",
+          "kind": "donation",
+          "text": "Vedanta buys Rs 110 crore of bonds; BJP redeems Rs 100 crore on 16 November.",
+          "source": "s4"
+        },
+        {
+          "date": "2024-03-21",
+          "kind": "report",
+          "text": "ECI data release shows BJP redeemed about Rs 230 crore of Vedanta bonds.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-07-13",
+          "kind": "donation",
+          "text": "Telangana Today reports Vedanta gave BJP Rs 97 crore in FY25.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "c-vedanta",
+        "party-bjp",
+        "party-inc",
+        "party-bjd",
+        "i-cbi",
+        "i-ed"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Electoral bonds: Days after approval to expand project in Rajasthan, Vedanta gave Rs 110 crore to BJP",
+          "outlet": "The Quint",
+          "date": "2024-03-22",
+          "url": "https://www.thequint.com/news/politics/electoral-bonds-days-after-approval-to-expand-project-in-rajasthan-vedanta-gave-rs-110-crore-to-bjp",
+          "type": "news",
+          "supports": "Licence extension on 27 October 2022; Rs 110 crore bought 14 November 2022; Rs 100 crore to BJP; totals and party split; ministry response.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Top donors to BJP via electoral bonds: Megha Engg, Reliance-linked firm, Keventer group top list",
+          "outlet": "ThePrint",
+          "date": "2024-03",
+          "url": "https://theprint.in/economy/top-10-donors-to-bjp-via-electoral-bonds-megha-engg-reliance-linked-firm-keventers-group-top-list/2010905",
+          "type": "news",
+          "supports": "Vedanta Rs 230.15 crore to BJP, fifth-largest donor to the party.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "At least 10 buyers of electoral bonds faced action from agencies, some bought first bond soon after",
+          "outlet": "ThePrint",
+          "date": "2024-03-16",
+          "url": "https://theprint.in/india/at-least-10-buyers-of-electoral-bonds-faced-action-from-agencies-some-bought-1st-bond-soon-after/2002812",
+          "type": "news",
+          "supports": "Vedanta first bought 16 April 2019; CBI booked it March 2020; ED enquiry August 2022, which Vedanta disputes as a raid.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Disclosure of Electoral Bonds: SBI purchase and redemption lists (submitted 21 March 2024)",
+          "outlet": "Election Commission of India",
+          "date": "2024-03-21",
+          "url": "https://www.eci.gov.in/disclosure-of-electoral-bonds",
+          "type": "govt",
+          "supports": "SBI purchase list: 14 November 2022, Vedanta Ltd bought Rs 110 crore. Redemption list: BJP Rs 100 crore (16 November 2022), Congress Rs 10 crore. Across 2019 to 2023 Vedanta names bought Rs 402.4 crore; BJP Rs 230.15 crore.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Vedanta donates Rs 97 crore to BJP in FY25, Nearly 4x rise",
+          "outlet": "Telangana Today",
+          "date": "2025-07-13",
+          "url": "https://telanganatoday.com/vedanta-donates-rs-97-crore-to-bjp-in-fy25-nearly-4x-rise",
+          "type": "news",
+          "supports": "Reports Vedanta donated Rs 97 crore to the BJP in FY25, nearly four times the earlier year.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "c-vedanta",
+          "why": "Donor company"
+        },
+        {
+          "to": "party-bjp",
+          "why": "Received about Rs 230 crore"
+        }
+      ],
+      "tags": [
+        "electoral-bonds",
+        "vedanta",
+        "cairn",
+        "rajasthan",
+        "licence",
+        "petroleum-ministry"
+      ]
+    },
+    {
+      "id": "dlf-cbi-raid-then-rs-170-crore-bonds-to-bjp",
+      "chapter": "bonds-money",
+      "headline": "CBI raided DLF-linked premises. Its bonds, Rs 170 crore, went to BJP.",
+      "dek": "ThePrint reported a CBI action on DLF-linked premises in January 2019. DLF group companies bought Rs 170 crore of bonds from October 2019 to November 2022. The ECI lists show the BJP redeemed all of it. In April 2023 Haryana's BJP government told a court no rules were violated in a DLF-Vadra land deal.",
+      "dateStart": "2019-01",
+      "dateEnd": "2023-11",
+      "where": "National, Haryana",
+      "money": {
+        "crore": 170,
+        "label": "Rs 170 crore in bonds, all to BJP (DLF group)"
+      },
+      "evidence": "official-data",
+      "outcome": "ignored",
+      "outcomeText": "No bond probe. ED land case taken on cognizance April 2026; DLF not named.",
+      "whatHappened": [
+        {
+          "text": "ThePrint reported a CBI action on DLF-linked premises in January 2019, in a land allotment case. The ED raided DLF premises in November 2023 in a Supertech probe.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The SBI list shows Rs 170 crore: DLF Commercial Developers Rs 130 crore, DLF Luxury Homes Rs 25 crore, DLF Garden City Indore Rs 15 crore. Purchases fell on six dates from 9 October 2019 to 15 November 2022.",
+          "sources": [
+            "s7",
+            "s2"
+          ]
+        },
+        {
+          "text": "Matching bond numbers shows the BJP redeemed all 170 bonds. Al Jazeera reported the same. ThePrint's matched list puts DLF seventh among the BJP's bond donors. DLF made no purchases in 2023, before or after the ED raid.",
+          "sources": [
+            "s7",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "In December 2022 Noida issued DLF a Rs 235 crore compensation notice, per TNM and Newslaundry. In April 2023 Haryana's BJP government told the High Court no rules were violated in the DLF-Vadra land deal.",
+          "sources": [
+            "s5",
+            "s3"
+          ]
+        },
+        {
+          "text": "The Reporters' Collective found DLF Commercial lost Rs 210 crore in FY2019-20 and gave Rs 20 crore that year. ECI shows Rs 30 crore bought that year and Rs 130 crore overall, all to the BJP.",
+          "sources": [
+            "s6",
+            "s7"
+          ]
+        },
+        {
+          "text": "The Vadra land deal dates from 2012, under the Hooda-era Congress government. A Haryana police FIR of 1 September 2018, filed under the BJP government, named DLF executives.",
+          "sources": [
+            "s9"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "BJP spokesperson Zafar Islam said the BJP gets the most donations because it has the most elected members, and that agencies act independently. DLF told ThePrint its purchases are fully disclosed in its books of accounts. DLF did not respond to Al Jazeera.",
+        "sources": [
+          "s3",
+          "s1"
+        ]
+      },
+      "verdict": "Every rupee DLF put into matched bonds went to the BJP. Haryana defended the Congress-era DLF-Vadra deal in court in 2023. A court took cognizance of an ED land-deal complaint in April 2026, though DLF is not among the named accused.",
+      "timeline": [
+        {
+          "date": "2019-01",
+          "kind": "raid",
+          "text": "CBI acts on DLF-linked premises in a land allotment case, per ThePrint.",
+          "source": "s1"
+        },
+        {
+          "date": "2019-10-09",
+          "kind": "donation",
+          "text": "DLF companies buy their first bonds, Rs 25 crore; BJP redeems them.",
+          "source": "s7"
+        },
+        {
+          "date": "2022-11-15",
+          "kind": "donation",
+          "text": "Last DLF bond purchase, Rs 25 crore; BJP redeems it next day.",
+          "source": "s7"
+        },
+        {
+          "date": "2022-12",
+          "kind": "probe",
+          "text": "Noida issues Rs 235 crore compensation notice to DLF.",
+          "source": "s5"
+        },
+        {
+          "date": "2023-04",
+          "kind": "relief",
+          "text": "Haryana tells court no rules broken in DLF-Vadra land deal.",
+          "source": "s3"
+        },
+        {
+          "date": "2023-11",
+          "kind": "raid",
+          "text": "ED raids DLF premises in a Supertech money-laundering probe, per Scroll.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-03-21",
+          "kind": "report",
+          "text": "ECI data shows all DLF bonds went to the BJP.",
+          "source": "s7"
+        },
+        {
+          "date": "2026-04-15",
+          "kind": "verdict",
+          "text": "Rouse Avenue court takes cognizance of ED land-deal complaint against Vadra and others.",
+          "source": "s8"
+        }
+      ],
+      "people": [
+        "c-dlf",
+        "party-bjp",
+        "i-cbi",
+        "i-ed"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "At least 10 buyers of electoral bonds faced action from agencies, some bought first bond soon after",
+          "outlet": "ThePrint",
+          "date": "2024-03-16",
+          "url": "https://theprint.in/india/at-least-10-buyers-of-electoral-bonds-faced-action-from-agencies-some-bought-1st-bond-soon-after/2002812",
+          "type": "news",
+          "supports": "CBI raid on DLF in January 2019, ED raid in November 2023, and bond buying by three DLF entities from October 2019 to November 2022. The story put the total at Rs 185 crore; the ECI list shows Rs 170 crore, all redeemed by the BJP.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "After raids by central agencies, these 21 companies purchased electoral bonds",
+          "outlet": "Scroll",
+          "date": "2024-03-15",
+          "url": "https://scroll.in/article/1065267/after-raids-by-central-agencies-these-21-companies-purchased-electoral-bonds",
+          "type": "investigation",
+          "supports": "DLF group Rs 170 crore, October 2019 to November 2022; ED raid November 2023 in Supertech probe; no purchases after the raid.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "India's electoral bonds laundry: Corrupt firms paid parties, got cleansed",
+          "outlet": "Al Jazeera",
+          "date": "2024-04-04",
+          "url": "https://www.aljazeera.com/news/2024/4/4/indias-electoral-bonds-laundry-corrupt-firms-paid-parties-got-cleansed",
+          "type": "international",
+          "supports": "DLF bonds all to BJP; Haryana's April 2023 court statement on the Vadra land deal; DLF gave no comment.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Top donors to BJP via electoral bonds: Megha Engg, Reliance-linked firm, Keventer group top list",
+          "outlet": "ThePrint",
+          "date": "2024-03",
+          "url": "https://theprint.in/economy/top-10-donors-to-bjp-via-electoral-bonds-megha-engg-reliance-linked-firm-keventers-group-top-list/2010905",
+          "type": "news",
+          "supports": "DLF Group Rs 170 crore to BJP, seventh among BJP bond donors.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Scores of companies raided by central agencies bought electoral bonds",
+          "outlet": "The News Minute",
+          "date": "2024-03-15",
+          "url": "https://www.thenewsminute.com/long-form/scores-of-companies-raided-by-central-agencies-bought-electoral-bonds",
+          "type": "investigation",
+          "supports": "Noida Rs 235 crore compensation notice to DLF in December 2022 and the ED raid of November 2023.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Electoral bonds: the art of extracting wealth from loss-making firms",
+          "outlet": "The Reporters' Collective",
+          "date": "2024-03-22",
+          "url": "https://www.reporters-collective.in/trc/electoral-bonds-the-art-of-extracting-wealth-from-loss-making-firms",
+          "type": "investigation",
+          "supports": "DLF Commercial Developers donated Rs 20 crore in FY2019-20 despite a Rs 210 crore loss; Rs 130 crore in bonds, all to BJP.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Disclosure of Electoral Bonds: SBI purchase and redemption lists (submitted 21 March 2024)",
+          "outlet": "Election Commission of India",
+          "date": "2024-03-21",
+          "url": "https://www.eci.gov.in/disclosure-of-electoral-bonds",
+          "type": "govt",
+          "supports": "SBI purchase list: DLF Commercial Developers Rs 130 crore, DLF Luxury Homes Rs 25 crore, DLF Garden City Indore Rs 15 crore, 9 October 2019 to 15 November 2022. Redemption list: every one of the 170 bonds redeemed by the BJP.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Rouse Avenue court order on cognizance, ED v Robert Vadra and others (ECIR/06/HIU/2018)",
+          "outlet": "Delhi Rouse Avenue Court (via LiveLaw)",
+          "date": "2026-04-15",
+          "url": "https://www.livelaw.in/pdf_upload/2026/04/16/dlct110006852025152026-04-15-667939.pdf",
+          "type": "court",
+          "supports": "Court took cognizance of the ED complaint over the 2012 Gurugram land sale and issued summons to Vadra and others. DLF is not named.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "After Rs 170 crore to BJP, DLF got 'clean chit' in Vadra land deal from Haryana government",
+          "outlet": "Newslaundry",
+          "date": "2024-03-22",
+          "url": "https://www.newslaundry.com/2024/03/22/after-rs-170-crore-to-bjp-dlf-got-clean-chit-in-vadra-land-deal-from-haryana-government",
+          "type": "investigation",
+          "supports": "Haryana police FIR of 1 Sept 2018 named Vadra, Hooda and DLF executives; the 2012 deal was under the Hooda Congress government.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "c-dlf",
+          "why": "Donor company"
+        },
+        {
+          "to": "party-bjp",
+          "why": "Received all matched DLF bonds"
+        },
+        {
+          "to": "raid-then-bond-36-firms-4392-crore",
+          "why": "DLF is in the 36-firm count"
+        }
+      ],
+      "tags": [
+        "electoral-bonds",
+        "dlf",
+        "cbi",
+        "haryana",
+        "vadra",
+        "real-estate"
+      ]
+    },
+    {
+      "id": "shirdi-sai-rungta-raided-december-2023-bonds-january-2024",
+      "chapter": "bonds-money",
+      "headline": "Raided in December 2023. Bought Rs 90 crore of bonds in January.",
+      "dek": "Income Tax raided Rungta Sons on 7 December 2023 and Shirdi Sai Electricals on 20 December 2023. Both bought bonds on 11 January 2024: Rs 50 crore and Rs 40 crore. The BJP redeemed Rungta's Rs 50 crore on 19 January. The Telugu Desam Party redeemed Shirdi Sai's Rs 40 crore on 12 January.",
+      "dateStart": "2023-12",
+      "dateEnd": "2024-01",
+      "where": "Chhattisgarh, Andhra Pradesh, Telangana",
+      "money": {
+        "crore": 90,
+        "label": "Rs 90 crore bought on 11 January 2024, 22 to 35 days after raids: Rs 50 crore redeemed by BJP, Rs 40 crore by TDP"
+      },
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "No probe of these purchases found. Scheme struck down 15 February 2024.",
+      "whatHappened": [
+        {
+          "text": "Income Tax raided Rungta Sons on 7 December 2023. The firm had bought Rs 50 crore of bonds on 5 April 2021, redeemed by the BJD. On 11 January 2024, 35 days later, it bought Rs 50 crore more.",
+          "sources": [
+            "s2",
+            "s10",
+            "s11"
+          ]
+        },
+        {
+          "text": "Shirdi Sai Electricals was raided on 20 December 2023. Its only bond purchase on record was 40 bonds of Rs 1 crore on 11 January 2024, 22 days later.",
+          "sources": [
+            "s3",
+            "s10"
+          ]
+        },
+        {
+          "text": "The News Minute noted the Andhra Pradesh BJP had alleged the state gave about 2.5 lakh acres to private firms, including Shirdi Sai, in violation of norms.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "The BJP redeemed Rungta's Rs 50 crore on 19 January 2024. The TDP redeemed Shirdi Sai's Rs 40 crore on 12 January, per ECI; Deccan Chronicle said 11 January. TDP leaders alleged the firm fronted for a YSRCP MP.",
+          "sources": [
+            "s10",
+            "s7"
+          ]
+        },
+        {
+          "text": "The Supreme Court struck down the bond scheme on 15 February 2024, five weeks after these purchases.",
+          "sources": [
+            "s9"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "No response from Rungta Sons or Shirdi Sai Electricals appears in the reports checked. The Supreme Court said in August 2024 that the quid pro quo petitions rested on assumptions at the present stage, and held an SIT premature.",
+        "sources": [
+          "s6"
+        ]
+      },
+      "verdict": "Two firms raided by Income Tax in December bought Rs 90 crore of bonds on 11 January 2024. The BJP redeemed the Rungta half and the TDP the Shirdi Sai half. No court or agency has found a link between the raids and the purchases.",
+      "timeline": [
+        {
+          "date": "2021-04-05",
+          "kind": "donation",
+          "text": "Rungta Sons buys Rs 50 crore of bonds.",
+          "source": "s2"
+        },
+        {
+          "date": "2023-12-07",
+          "kind": "raid",
+          "text": "Income Tax raids Rungta Sons.",
+          "source": "s2"
+        },
+        {
+          "date": "2023-12-20",
+          "kind": "raid",
+          "text": "Income Tax raids Shirdi Sai Electricals.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-01-11",
+          "kind": "donation",
+          "text": "Rungta buys Rs 50 crore, Shirdi Sai Rs 40 crore of bonds.",
+          "source": "s10"
+        },
+        {
+          "date": "2024-01-12",
+          "kind": "donation",
+          "text": "TDP redeems Shirdi Sai's Rs 40 crore of bonds.",
+          "source": "s10"
+        },
+        {
+          "date": "2024-01-19",
+          "kind": "donation",
+          "text": "BJP redeems Rungta's Rs 50 crore of bonds.",
+          "source": "s10"
+        },
+        {
+          "date": "2024-02-15",
+          "kind": "verdict",
+          "text": "Supreme Court strikes down the electoral bond scheme.",
+          "source": "s9"
+        }
+      ],
+      "people": [
+        "c-shirdi-sai-electricals",
+        "c-rungta-sons",
+        "i-income-tax",
+        "party-tdp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "At least 10 buyers of electoral bonds faced action from agencies, some bought first bond soon after",
+          "outlet": "ThePrint",
+          "date": "2024-03-16",
+          "url": "https://theprint.in/india/at-least-10-buyers-of-electoral-bonds-faced-action-from-agencies-some-bought-1st-bond-soon-after/2002812",
+          "type": "news",
+          "supports": "Shirdi Sai Electricals raided December 2023, first purchase 11 January 2024 of 40 bonds of Rs 1 crore.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "After raids by central agencies, these 21 companies purchased electoral bonds",
+          "outlet": "Scroll",
+          "date": "2024-03-15",
+          "url": "https://scroll.in/article/1065267/after-raids-by-central-agencies-these-21-companies-purchased-electoral-bonds",
+          "type": "investigation",
+          "supports": "Rungta Sons raid 7 December 2023, bonds 5 April 2021 and 11 January 2024; Shirdi Sai raid 20 December 2023, Rs 40 crore on 11 January 2024.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Scores of companies raided by central agencies bought electoral bonds",
+          "outlet": "The News Minute",
+          "date": "2024-03-15",
+          "url": "https://www.thenewsminute.com/long-form/scores-of-companies-raided-by-central-agencies-bought-electoral-bonds",
+          "type": "investigation",
+          "supports": "Shirdi Sai raided 20 December 2023, Rs 40 crore bonds on 11 January 2024; party redemption not yet known at publication.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Scores of companies raided by central agencies bought electoral bonds",
+          "outlet": "The News Minute",
+          "date": "2024-03-15",
+          "url": "https://www.thenewsminute.com/long-form/scores-of-companies-raided-by-central-agencies-bought-electoral-bonds",
+          "type": "investigation",
+          "supports": "Andhra Pradesh BJP's allegation about land given to private firms including Shirdi Sai.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Agency action, BJP's share: here's why Modi's claims on electoral bonds don't add up",
+          "outlet": "Newslaundry",
+          "date": "2024-04-20",
+          "url": "https://www.newslaundry.com/2024/04/20/agency-action-bjps-share-heres-why-modis-claims-on-electoral-bonds-dont-add-up",
+          "type": "investigation",
+          "supports": "Lists Rungta Sons (Rs 100 crore, raid December 2023) and Shirdi Sai (Rs 40 crore) among firms facing agency action.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Common Cause v Union of India, W.P.(C) 266/2024, order of 2 August 2024",
+          "outlet": "Supreme Court of India",
+          "date": "2024-08-02",
+          "url": "https://api.sci.gov.in/supremecourt/2024/17622/17622_2024_1_30_54391_Order_02-Aug-2024.pdf",
+          "type": "court",
+          "supports": "Court called the quid pro quo petitions assumptions at the present stage, held an SIT premature and inappropriate, and dismissed them.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "TDP under fire for accepting funds from Shirdi Sai Electricals",
+          "outlet": "Deccan Chronicle",
+          "date": "2024-03-22",
+          "url": "https://deccanchronicle.com/news/politics/tdp-under-fire-for-accepting-funds-from-shirdi-sai-electricals-886139",
+          "type": "news",
+          "supports": "TDP redeemed Shirdi Sai Electricals' Rs 40 crore of bonds on 11 January 2024; TDP leaders' earlier allegations about the firm.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s9",
+          "title": "India's Supreme Court scraps electoral bonds, calls it unconstitutional",
+          "outlet": "Al Jazeera",
+          "date": "2024-02-15",
+          "url": "https://www.aljazeera.com/news/2024/2/15/indias-supreme-court-scraps-electoral-bonds-calls-it-unconstitutional",
+          "type": "news",
+          "supports": "The Supreme Court struck down the electoral bond scheme on 15 February 2024.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "Disclosure of Electoral Bonds: SBI purchase and redemption lists (submitted 21 March 2024)",
+          "outlet": "Election Commission of India",
+          "date": "2024-03-21",
+          "url": "https://www.eci.gov.in/disclosure-of-electoral-bonds",
+          "type": "govt",
+          "supports": "SBI purchase list: Rungta Sons Rs 50 crore on 5 April 2021 and Rs 50 crore on 11 January 2024; Shirdi Sai Electricals Rs 40 crore on 11 January 2024. Redemption list: BJD (12 April 2021), BJP (19 January 2024), TDP (12 January 2024).",
+          "checked": true
+        },
+        {
+          "id": "s11",
+          "title": "BJD 5th Highest Beneficiary Of Electoral Bonds; 3 Companies From Odisha Contribute Over Rs 100 Cr Each",
+          "outlet": "OdishaBytes",
+          "date": "2024-03-22",
+          "url": "https://odishabytes.com/bjd-5th-highest-beneficiary-of-electoral-bonds-3-companies-from-odisha-contribute-over-rs-100-cr-each/",
+          "type": "news",
+          "supports": "Lists Rungta Sons among three Odisha firms that bought bonds worth Rs 100 crore in total.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "c-shirdi-sai-electricals",
+          "why": "Raided 20 December 2023"
+        },
+        {
+          "to": "raid-then-bond-36-firms-4392-crore",
+          "why": "Both firms are in the 36-firm count"
+        },
+        {
+          "to": "party-tdp",
+          "why": "Encashed Shirdi Sai's Rs 40 crore"
+        }
+      ],
+      "tags": [
+        "electoral-bonds",
+        "income-tax",
+        "shirdi-sai",
+        "rungta",
+        "january-2024"
+      ]
+    },
+    {
+      "id": "navayuga-2018-it-raid-55-crore-bonds-silkyara",
+      "chapter": "bonds-money",
+      "headline": "Silkyara tunnel builder gave BJP Rs 55 crore after 2018 tax raid",
+      "dek": "Income Tax raided Navayuga Engineering on 26 October 2018. It bought Rs 30 crore of bonds on 18 April 2019 and Rs 55 crore in all. The ECI lists show the BJP redeemed every bond. Navayuga was the contractor on the Silkyara tunnel that collapsed on 12 November 2023.",
+      "dateStart": "2018-10",
+      "dateEnd": "2024-03",
+      "where": "Uttarakhand, Telangana, Andhra Pradesh",
+      "money": {
+        "crore": 55,
+        "label": "Rs 55 crore in bonds, all redeemed by BJP (ECI lists)"
+      },
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "No probe linking raid, bonds and contracts found. No FIR filed against firm, per RTI.",
+      "whatHappened": [
+        {
+          "text": "On 26 October 2018 a team of Income Tax officials from Delhi raided Navayuga on allegations of tax violations and money laundering. In July 2018 a registrar inspection had found about 47 firms registered at its Hyderabad address.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Navayuga bought Rs 30 crore of bonds on 18 April 2019, about six months after the raid, then Rs 15 crore on 10 October 2019 and Rs 10 crore on 10 October 2022. The BJP redeemed all Rs 55 crore.",
+          "sources": [
+            "s1",
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "text": "In mid-2020 Navayuga was granted the Rishikesh-Karnaprayag rail link project, The Wire reported. It was also building the Silkyara-Barkot tunnel in the Char Dham road project.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The Silkyara tunnel collapsed in November 2023 and trapped 41 workers for 17 days, per Scroll.",
+          "sources": [
+            "s1",
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "No Navayuga statement on the raid or bonds appears in the Scroll or Wire reports checked. The BJP has said it receives the most donations because it has the most elected members.",
+        "sources": [
+          "s1",
+          "s2",
+          "s8"
+        ]
+      },
+      "verdict": "A firm raided in 2018 put Rs 55 crore into bonds that the ECI lists credit entirely to the BJP, and kept winning national projects. It was the contractor when the Silkyara tunnel failed. No court or agency has linked the bonds to any contract.",
+      "timeline": [
+        {
+          "date": "2018-07",
+          "kind": "probe",
+          "text": "Registrar inspection finds about 47 firms at Navayuga's address.",
+          "source": "s1"
+        },
+        {
+          "date": "2018-10-26",
+          "kind": "raid",
+          "text": "Income Tax raids Navayuga offices.",
+          "source": "s2"
+        },
+        {
+          "date": "2019-04-18",
+          "kind": "donation",
+          "text": "Navayuga buys Rs 30 crore of bonds; BJP redeems them 23 April.",
+          "source": "s5"
+        },
+        {
+          "date": "2019-10-10",
+          "kind": "donation",
+          "text": "Navayuga buys Rs 15 crore more; BJP redeems them 15 October.",
+          "source": "s5"
+        },
+        {
+          "date": "2020-06",
+          "kind": "contract",
+          "text": "Navayuga gets Rishikesh-Karnaprayag rail link project, mid-2020.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-10-10",
+          "kind": "donation",
+          "text": "Navayuga buys Rs 10 crore; total reaches Rs 55 crore, all redeemed by BJP.",
+          "source": "s5"
+        },
+        {
+          "date": "2023-11-12",
+          "kind": "event",
+          "text": "Silkyara tunnel collapses; 41 workers trapped for 17 days.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-01-07",
+          "kind": "event",
+          "text": "The Wire reports NHIDCL RTI reply: no FIR filed against the contractor.",
+          "source": "s6"
+        },
+        {
+          "date": "2024-03-21",
+          "kind": "report",
+          "text": "ECI data shows every Navayuga bond redeemed by the BJP.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "c-navayuga-engineering",
+        "party-bjp",
+        "i-income-tax"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Telangana-Andhra firm bought bonds worth Rs 55 crore six months after tax raids",
+          "outlet": "Scroll",
+          "date": "2024-03-15",
+          "url": "https://scroll.in/article/1065221/telangana-andhra-firm-bought-bonds-worth-rs-55-crore-six-months-after-tax-raids",
+          "type": "investigation",
+          "supports": "October 2018 raid, 18 April 2019 purchase of Rs 30 crore, up to Rs 55 crore, Silkyara tunnel with 41 trapped for 17 days.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Navayuga Engineering, responsible for building the collapsed Silkyara tunnel, bought Rs 55 crore of bonds",
+          "outlet": "The Wire",
+          "date": "2024-03-15",
+          "url": "https://m.thewire.in/article/business/navayuga-engineering-responsible-for-building-the-collapsed-silkyara-tunnel-bought-rs-55-cr-of-bonds",
+          "type": "investigation",
+          "supports": "Raid on 26 October 2018; every bond redeemed by BJP; Rishikesh-Karnaprayag project in mid-2020.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Scores of companies raided by central agencies bought electoral bonds",
+          "outlet": "The News Minute",
+          "date": "2024-03-15",
+          "url": "https://www.thenewsminute.com/long-form/scores-of-companies-raided-by-central-agencies-bought-electoral-bonds",
+          "type": "investigation",
+          "supports": "Navayuga raid October 2018, Rs 55 crore in April 2019 and October 2022; Adani Ports bought Krishnapatnam port from the group in April 2021 for Rs 2,800 crore.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "After raids by central agencies, these 21 companies purchased electoral bonds",
+          "outlet": "Scroll",
+          "date": "2024-03-15",
+          "url": "https://scroll.in/article/1065267/after-raids-by-central-agencies-these-21-companies-purchased-electoral-bonds",
+          "type": "investigation",
+          "supports": "Navayuga listed with IT raid in October 2018 and Rs 55 crore in bonds.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Disclosure of Electoral Bonds: SBI purchase and redemption lists (submitted 21 March 2024)",
+          "outlet": "Election Commission of India",
+          "date": "2024-03-21",
+          "url": "https://www.eci.gov.in/disclosure-of-electoral-bonds",
+          "type": "govt",
+          "supports": "SBI purchase list: Navayuga Engineering bought Rs 30 crore on 18 April 2019, Rs 15 crore on 10 October 2019, Rs 10 crore on 10 October 2022. Redemption list: all 55 bonds redeemed by the BJP.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "NHIDCL hasn't filed FIR against contractor responsible for collapsed Silkyara tunnel: RTI response",
+          "outlet": "The Wire",
+          "date": "2024-01-07",
+          "url": "https://thewire.in/government/nhidcl-hasnt-filed-fir-against-contractor-responsible-for-collapsed-silkyara-tunnel-rti-response",
+          "type": "rti",
+          "supports": "Reports an RTI reply that NHIDCL had not filed an FIR against the contractor for the collapse. Headline and date checked.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Hyderabad-based Navayuga Engineering donated Rs 55 cr to BJP in electoral bonds",
+          "outlet": "Siasat",
+          "date": "2024-03-22",
+          "url": "https://www.siasat.com/hyderabad-based-navayuga-engineering-donated-rs-55-cr-to-bjp-in-electoral-bonds-2996847/",
+          "type": "news",
+          "supports": "Lists 55 bonds of Rs 1 crore from 19 April 2019 to 10 October 2022, and the Silkyara collapse and rescue dates.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s8",
+          "title": "India's electoral bonds laundry: corrupt firms paid parties, got cleansed",
+          "outlet": "Al Jazeera",
+          "date": "2024-04-04",
+          "url": "https://www.aljazeera.com/news/2024/4/4/indias-electoral-bonds-laundry-corrupt-firms-paid-parties-got-cleansed",
+          "type": "international",
+          "supports": "BJP spokesperson Zafar Islam said the party gets the most donations because it has the most elected members.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "c-navayuga-engineering",
+          "why": "Raided firm and donor"
+        },
+        {
+          "to": "raid-then-bond-36-firms-4392-crore",
+          "why": "In the 36-firm count"
+        }
+      ],
+      "tags": [
+        "electoral-bonds",
+        "navayuga",
+        "silkyara",
+        "income-tax",
+        "tunnel-collapse"
+      ]
+    },
+    {
+      "id": "hetero-pharma-raid-then-bonds-and-drug-firms",
+      "chapter": "bonds-money",
+      "headline": "Raided in 2021, Hetero's three firms bought Rs 60 crore of bonds.",
+      "dek": "Income Tax searches on Hetero Group began on 6 October 2021. The tax board reported Rs 550 crore of unaccounted income and Rs 142.87 crore in cash. From 7 April 2022 three Hetero companies bought Rs 60 crore of bonds. The ECI lists show BRS redeemed Rs 50 crore and the BJP Rs 10 crore.",
+      "dateStart": "2021-10",
+      "dateEnd": "2024-03",
+      "where": "Telangana, National",
+      "money": {
+        "crore": 60,
+        "label": "Rs 60 crore in bonds from three Hetero companies; BRS Rs 50 crore, BJP Rs 10 crore"
+      },
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "No probe of the timing found. Chairman became BRS Rajya Sabha member, June 2022.",
+      "whatHappened": [
+        {
+          "text": "Income Tax searches on Hetero began on 6 October 2021 at about 50 locations. On 9 October the tax board reported Rs 550 crore of unaccounted income and Rs 142.87 crore of cash.",
+          "sources": [
+            "s8",
+            "s1"
+          ]
+        },
+        {
+          "text": "ECI rows show Hetero Drugs, Labs and Biopharma buying Rs 40 crore on 7 April 2022, Rs 10 crore on 11 July 2023 and Rs 10 crore on 12 October 2023. South First reported Rs 137.5 crore through eight entities.",
+          "sources": [
+            "s7",
+            "s6"
+          ]
+        },
+        {
+          "text": "BRS redeemed the April and July bonds, Rs 50 crore. The BJP redeemed the October 2023 bonds, Rs 10 crore, on 26 October. In June 2022 BRS made Hetero chairman B. Partha Saradhi Reddy a Rajya Sabha member.",
+          "sources": [
+            "s7",
+            "s6"
+          ]
+        },
+        {
+          "text": "Dr Reddy's Laboratories bought Rs 84 crore of bonds, per ECI. Rs 21 crore came on 17 November 2023 (BJP Rs 10 crore, Congress Rs 11 crore). Rs 10 crore came on 4 January 2024, redeemed by TDP.",
+          "sources": [
+            "s7"
+          ]
+        },
+        {
+          "text": "Micro Labs was raided in July 2022, per TNM and Newslaundry. The ECI rows show it bought Rs 6 crore of bonds on 10 October 2022, redeemed by the BJP on 15 October. Its bonds totalled Rs 16 crore.",
+          "sources": [
+            "s4",
+            "s7"
+          ]
+        },
+        {
+          "text": "Trident Chemphar bought Rs 5 crore on 6 July 2022; the TDP redeemed it on 11 July. Scroll linked the firm to an ED case from November 2022.",
+          "sources": [
+            "s2",
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "No statement from Hetero or Dr Reddy's appears in the reports checked. The Supreme Court said in August 2024 that the quid pro quo petitions rested on assumptions at the present stage, and that an SIT was premature.",
+        "sources": [
+          "s5"
+        ]
+      },
+      "verdict": "Hetero went from a raid with Rs 142.87 crore in cash to bond buying that mostly paid BRS, the party then ruling Telangana. BRS then made its chairman an MP. The BJP got Rs 10 crore. It is a raid-then-donate pair, but mostly not a BJP one. No court or agency has linked the raid to the bonds.",
+      "timeline": [
+        {
+          "date": "2021-10-06",
+          "kind": "raid",
+          "text": "Income Tax searches on Hetero begin; Rs 142.87 crore cash seized.",
+          "source": "s8"
+        },
+        {
+          "date": "2022-04-07",
+          "kind": "donation",
+          "text": "Two Hetero firms buy Rs 40 crore of bonds; BRS redeems them 12 April.",
+          "source": "s7"
+        },
+        {
+          "date": "2022-06",
+          "kind": "relief",
+          "text": "BRS makes Hetero chairman Partha Saradhi Reddy a Rajya Sabha member.",
+          "source": "s6"
+        },
+        {
+          "date": "2022-07",
+          "kind": "raid",
+          "text": "Income Tax raids Micro Labs; it buys Rs 6 crore of bonds in October.",
+          "source": "s4"
+        },
+        {
+          "date": "2023-10-12",
+          "kind": "donation",
+          "text": "Hetero buys Rs 10 crore of bonds; BJP redeems them 26 October.",
+          "source": "s7"
+        },
+        {
+          "date": "2023-11",
+          "kind": "raid",
+          "text": "Scroll reports an Income Tax raid on a donor employee; firm not named.",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "c-hetero-group",
+        "i-income-tax",
+        "party-bjp",
+        "party-brs",
+        "party-inc"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Scores of companies raided by central agencies bought electoral bonds",
+          "outlet": "The News Minute",
+          "date": "2024-03-15",
+          "url": "https://www.thenewsminute.com/long-form/scores-of-companies-raided-by-central-agencies-bought-electoral-bonds",
+          "type": "investigation",
+          "supports": "Hetero raid on 9 October 2021: Rs 550 crore unaccounted income, Rs 142 crore cash; about Rs 60 crore of bonds after.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "After raids by central agencies, these 21 companies purchased electoral bonds",
+          "outlet": "Scroll",
+          "date": "2024-03-15",
+          "url": "https://scroll.in/article/1065267/after-raids-by-central-agencies-these-21-companies-purchased-electoral-bonds",
+          "type": "investigation",
+          "supports": "Hetero purchase dates and amounts; Dr Reddy's raid on employee in November 2023; Trident Chemphar ED case.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Project Electoral Bond: Of 41 companies that donated to BJP, 18 bought bonds of Rs 2,010 crore",
+          "outlet": "Newslaundry",
+          "date": "2024-03-15",
+          "url": "https://www.newslaundry.com/2024/03/15/2024/03/15/of-41-companies-that-donated-to-bjp-18-bought-electoral-bonds-of-rs-2010-crore",
+          "type": "investigation",
+          "supports": "Hetero Rs 60 crore from 7 April 2022 to 12 October 2023; Aurobindo Rs 52 crore.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "TNM-NL investigation: 30 firms facing ED, IT probe donated Rs 335 crore to BJP",
+          "outlet": "The News Minute and Newslaundry",
+          "date": "2024-02-21",
+          "url": "https://www.thenewsminute.com/news/tnm-nl-investigation-30-firms-facing-ed-it-probe-donated-rs-335-cr-to-bjp",
+          "type": "investigation",
+          "supports": "Micro Labs donation pattern around its July 2022 Income Tax raid.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Common Cause v Union of India, W.P.(C) 266/2024, order of 2 August 2024",
+          "outlet": "Supreme Court of India",
+          "date": "2024-08-02",
+          "url": "https://api.sci.gov.in/supremecourt/2024/17622/17622_2024_1_30_54391_Order_02-Aug-2024.pdf",
+          "type": "court",
+          "supports": "Court called the quid pro quo petitions assumptions at the present stage, held an SIT premature and inappropriate, and dismissed them.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Hetero Pharma bought Rs 50 crore in electoral bonds months before BRS made its chairman a Rajya Sabha MP",
+          "outlet": "South First",
+          "date": "2024-03-22",
+          "url": "https://thesouthfirst.com/news/hetero-pharma-bought-%e2%82%b950-crore-in-electoral-bonds-months-before-brs-made-its-chairman-a-rajya-sabha-mp",
+          "type": "news",
+          "supports": "Hetero entities bought Rs 137.5 crore; Rs 117.5 crore to BRS, Rs 15 crore to BJP, Rs 5 crore to Congress; June 2022 Rajya Sabha nomination.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s7",
+          "title": "Disclosure of Electoral Bonds: SBI purchase and redemption lists (submitted 21 March 2024)",
+          "outlet": "Election Commission of India",
+          "date": "2024-03-21",
+          "url": "https://www.eci.gov.in/disclosure-of-electoral-bonds",
+          "type": "govt",
+          "supports": "SBI purchase list: Hetero Drugs, Hetero Labs, Hetero Biopharma bought Rs 40 crore on 7 April 2022, Rs 10 crore on 11 July 2023, Rs 10 crore on 12 October 2023. Redemption list: BRS Rs 50 crore, BJP Rs 10 crore. Also Dr Reddy's, Micro Labs, Trident Chemphar purchases.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Raids on Hetero Pharma: I-T Dept says Rs 550 cr unaccounted income detected",
+          "outlet": "The News Minute",
+          "date": "2021-10-10",
+          "url": "https://www.thenewsminute.com/article/raids-hetero-pharma-i-t-dept-says-rs-550-cr-unaccounted-income-detected-156339",
+          "type": "news",
+          "supports": "Income Tax searches on Hetero began on 6 October 2021 at about 50 locations; CBDT statement of 9 October gave Rs 142.87 crore cash and about Rs 550 crore unaccounted income.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "c-hetero-group",
+          "why": "Raided pharma donor"
+        },
+        {
+          "to": "raid-then-bond-36-firms-4392-crore",
+          "why": "Part of the aggregate count"
+        }
+      ],
+      "tags": [
+        "electoral-bonds",
+        "pharma",
+        "hetero",
+        "income-tax",
+        "dr-reddys"
+      ]
+    },
+    {
+      "id": "torrent-group-184-crore-bonds-137-crore-to-bjp",
+      "chapter": "bonds-money",
+      "headline": "Torrent bought Rs 184 crore of bonds; BJP got Rs 137 crore",
+      "dek": "Gujarat's Torrent Group (power and pharma) bought Rs 184 crore of bonds from May 2019 to January 2024. The BJP encashed Rs 137 crore. Newslaundry set that beside a Rs 47,350 crore Gujarat MoU in January 2024 and an NTPC supply contract in March 2024. No probe against Torrent appears in the reports checked.",
+      "dateStart": "2019-05",
+      "dateEnd": "2024-03",
+      "where": "Gujarat, Uttar Pradesh, Maharashtra",
+      "money": {
+        "crore": 137,
+        "label": "Rs 137 crore in bonds to BJP (Rs 184 crore total)"
+      },
+      "evidence": "official-data",
+      "outcome": "ignored",
+      "outcomeText": "No probe or allegation of illegality found in reporting; timing questions only.",
+      "whatHappened": [
+        {
+          "text": "Torrent bought Rs 184 crore of bonds from 7 May 2019 to 10 January 2024, per ECI. The BJP redeemed Rs 137 crore: Rs 76 crore from Torrent Power, Rs 61 crore from Torrent Pharma. Congress got Rs 22 crore.",
+          "sources": [
+            "s4",
+            "s1"
+          ]
+        },
+        {
+          "text": "Torrent also donated Rs 22 crore to the BJP between May and October 2019, plus Rs 9 crore in 2021, Rs 43 crore in 2022 and Rs 50 crore in 2024, per Newslaundry.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "In January 2024 Torrent signed four MoUs with Gujarat to invest Rs 47,350 crore. About a month later Modi laid foundation stones for four Torrent power projects in Uttar Pradesh.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "In March 2024 Torrent won an NTPC contract to supply 388 million units of power from Dahej. In May 2019 Maharashtra ordered Rs 285 crore of property tax not recovered from Torrent Power, reportedly to avoid higher tariffs.",
+          "sources": [
+            "s1",
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Newslaundry's report, as checked, carries no response from Torrent. The Supreme Court said in August 2024 that the quid pro quo petitions rested on assumptions at the present stage.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "Torrent is not accused of any crime. It shows what the bond data lets anyone see: a large donor to the ruling party signing large state and central deals. Whether one led to the other cannot be told from public records.",
+      "timeline": [
+        {
+          "date": "2019-05-07",
+          "kind": "donation",
+          "text": "Torrent begins buying electoral bonds.",
+          "source": "s1"
+        },
+        {
+          "date": "2019-05",
+          "kind": "relief",
+          "text": "Maharashtra orders Rs 285 crore property tax not recovered from Torrent Power.",
+          "source": "s5"
+        },
+        {
+          "date": "2024-01",
+          "kind": "contract",
+          "text": "Torrent signs Rs 47,350 crore MoUs with Gujarat.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-02",
+          "kind": "event",
+          "text": "Modi lays foundation stones for four Torrent power projects in UP.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-03",
+          "kind": "contract",
+          "text": "Torrent wins NTPC contract for 388 million units from Dahej.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "c-torrent-group",
+        "party-bjp",
+        "p-narendra-modi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Torrent Group buys Rs 184 crore electoral bonds, lion's share of Rs 137 crore goes to BJP",
+          "outlet": "Newslaundry",
+          "date": "2024-03-22",
+          "url": "https://www.newslaundry.com/2024/03/22/torrent-group-buys-rs-184-crore-electoral-bonds-lions-share-of-rs-137-crore-goes-to-bjp",
+          "type": "investigation",
+          "supports": "Torrent's bonds, BJP and Congress shares, non-bond donations, January 2024 MoUs, February 2024 foundation stones, March 2024 NTPC contract.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Common Cause v Union of India, W.P.(C) 266/2024, order of 2 August 2024",
+          "outlet": "Supreme Court of India",
+          "date": "2024-08-02",
+          "url": "https://api.sci.gov.in/supremecourt/2024/17622/17622_2024_1_30_54391_Order_02-Aug-2024.pdf",
+          "type": "court",
+          "supports": "Court called the quid pro quo petitions assumptions at the present stage, held an SIT premature and inappropriate, and dismissed them.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Top donors to BJP via electoral bonds: Megha Engg, Reliance-linked firm, Keventer group top list",
+          "outlet": "ThePrint",
+          "date": "2024-03",
+          "url": "https://theprint.in/economy/top-10-donors-to-bjp-via-electoral-bonds-megha-engg-reliance-linked-firm-keventers-group-top-list/2010905",
+          "type": "news",
+          "supports": "Torrent Group Rs 137 crore to BJP, eighth-largest donor to the party.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Disclosure of Electoral Bonds: SBI purchase and redemption lists (submitted 21 March 2024)",
+          "outlet": "Election Commission of India",
+          "date": "2024-03-21",
+          "url": "https://www.eci.gov.in/disclosure-of-electoral-bonds",
+          "type": "govt",
+          "supports": "SBI purchase list: Torrent Power Rs 106.5 crore and Torrent Pharmaceuticals Rs 77.5 crore, 7 May 2019 to 10 January 2024. Redemption list: BJP Rs 137 crore (Power 76, Pharma 61), Congress 22, AAP 8, SKM 7.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Why one of India's biggest electoral bond donors is a touchy topic in Bhiwandi",
+          "outlet": "Newslaundry",
+          "date": "2024-05-06",
+          "url": "https://www.newslaundry.com/2024/05/06/why-one-of-indias-biggest-electoral-bond-donors-is-a-touchy-topic-in-bhiwandi",
+          "type": "investigation",
+          "supports": "Maharashtra order not to recover Rs 285 crore property tax from Torrent Power, dated May 2019, given as avoiding higher tariffs.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "c-torrent-group",
+          "why": "Donor company"
+        },
+        {
+          "to": "party-bjp",
+          "why": "Received Rs 137 crore"
+        }
+      ],
+      "tags": [
+        "electoral-bonds",
+        "torrent",
+        "gujarat",
+        "ntpc",
+        "pharma",
+        "power"
+      ]
+    },
+    {
+      "id": "qwik-supply-chain-rs-375-crore-to-bjp-reliance-directors",
+      "chapter": "bonds-money",
+      "headline": "Qwik gave BJP Rs 375 crore. Its directors overlap with Reliance's.",
+      "dek": "Qwik Supply Chain bought Rs 410 crore of bonds in four lots between January 2022 and November 2023. The ECI lists show the BJP redeemed Rs 375 crore, Shiv Sena Rs 25 crore, NCP Rs 10 crore. The Quint reported some Qwik directors also sit on Reliance entities. The Reliance group denies Qwik is its subsidiary.",
+      "dateStart": "2022-01",
+      "dateEnd": "2024-03",
+      "where": "National",
+      "money": {
+        "crore": 375,
+        "label": "Rs 375 crore in bonds to BJP (Rs 410 crore total)"
+      },
+      "evidence": "official-data",
+      "outcome": "ignored",
+      "outcomeText": "No inquiry into who funded Qwik found. Supreme Court held a probe premature.",
+      "whatHappened": [
+        {
+          "text": "Qwik bought Rs 410 crore of bonds: Rs 225 crore on 5 January 2022, Rs 10 crore on 10 January, Rs 125 crore on 11 November 2022 and Rs 50 crore on 17 November 2023. ADR called it Reliance-linked.",
+          "sources": [
+            "s8",
+            "s1"
+          ]
+        },
+        {
+          "text": "The BJP redeemed Rs 375 crore: Rs 200 crore on 10 January 2022, Rs 125 crore on 14 November 2022 and Rs 50 crore on 20 November 2023. ThePrint ranked Qwik second among BJP donors.",
+          "sources": [
+            "s8",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "The Quint reported that some Qwik directors are also directors of Reliance entities. The Reliance group denies that Qwik is its subsidiary.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "The Reporters' Collective found Qwik gave about 15 times its profit: Rs 375 crore to the BJP, Rs 25 crore to Shiv Sena and Rs 10 crore to NCP. The Hindu listed it among six such firms.",
+          "sources": [
+            "s6",
+            "s7"
+          ]
+        },
+        {
+          "text": "Petitioners in the Supreme Court asked for a probe into the source of funds of shell and loss-making donors. On 2 August 2024 the court dismissed the petitions as premature.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "In March 2025 the Reporters' Collective said Qwik's corporate accounts show it is part of the Reliance Group. Reliance said Qwik is not its subsidiary but did not deny common directors.",
+          "sources": [
+            "s9"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Reliance group denies that Qwik Supply Chain is its subsidiary, The Quint reported. BJP spokesperson Zafar Islam said the party gets the most donations because it has the most elected members and that agencies act independently.",
+        "sources": [
+          "s3",
+          "s5"
+        ]
+      },
+      "verdict": "One company put Rs 375 crore into the BJP, about 15 times its profit. Its directors sit on Reliance entities, and Reporters' Collective found from corporate accounts that Qwik is part of the Reliance Group. The Supreme Court held a probe premature, and no court has ruled on where Qwik's money came from.",
+      "timeline": [
+        {
+          "date": "2022-01-05",
+          "kind": "donation",
+          "text": "Qwik buys Rs 225 crore of bonds; BJP redeems Rs 200 crore on 10 January.",
+          "source": "s8"
+        },
+        {
+          "date": "2022-01-10",
+          "kind": "donation",
+          "text": "Qwik buys Rs 10 crore; NCP redeems it on 11 January.",
+          "source": "s8"
+        },
+        {
+          "date": "2022-11-11",
+          "kind": "donation",
+          "text": "Qwik buys Rs 125 crore of bonds; BJP redeems them 14 November.",
+          "source": "s8"
+        },
+        {
+          "date": "2023-11-17",
+          "kind": "donation",
+          "text": "Qwik buys Rs 50 crore of bonds; BJP redeems them 20 November.",
+          "source": "s8"
+        },
+        {
+          "date": "2024-03-21",
+          "kind": "report",
+          "text": "ECI releases bond data naming Qwik as a Rs 410 crore buyer.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-08-02",
+          "kind": "verdict",
+          "text": "Supreme Court dismisses pleas to probe shell and loss-making donors.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "c-qwik-supply-chain",
+        "c-reliance-industries",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Top electoral bond purchasers include companies raided or under scanner",
+          "outlet": "ADR",
+          "date": "2024-03-15",
+          "url": "https://www.adrindia.org/content/top-electoral-bond-purchasers-include-companies-raided-or-under-scanner",
+          "type": "investigation",
+          "supports": "Qwik Supply Chain, Reliance-linked, Rs 410 crore in purchases on four dates from January 2022 to November 2023.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Top donors to BJP via electoral bonds: Megha Engg, Reliance-linked firm, Keventer group top list",
+          "outlet": "ThePrint",
+          "date": "2024-03",
+          "url": "https://theprint.in/economy/top-10-donors-to-bjp-via-electoral-bonds-megha-engg-reliance-linked-firm-keventers-group-top-list/2010905",
+          "type": "news",
+          "supports": "Qwik Supply Chain Rs 375 crore to BJP, second to MEIL; Keventer Rs 351.92 crore.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Electoral bonds: BJP's top donors include Megha, Keventer, Madanlal, Birla, Airtel, Vedanta, DLF",
+          "outlet": "The Quint",
+          "date": "2024-03",
+          "url": "https://www.thequint.com/news/politics/electoral-bonds-bjp-top-donors-megha-keventer-madanlal-birla-airtel-vedanta-dlf",
+          "type": "news",
+          "supports": "Rs 200 crore to BJP on 5 January 2022; some Qwik directors also direct Reliance entities; Reliance denies Qwik is its subsidiary.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Common Cause v Union of India, W.P.(C) 266/2024, order of 2 August 2024",
+          "outlet": "Supreme Court of India",
+          "date": "2024-08-02",
+          "url": "https://api.sci.gov.in/supremecourt/2024/17622/17622_2024_1_30_54391_Order_02-Aug-2024.pdf",
+          "type": "court",
+          "supports": "Court called the quid pro quo petitions assumptions at the present stage, held an SIT premature and inappropriate, and dismissed them.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "India's electoral bonds laundry: Corrupt firms paid parties, got cleansed",
+          "outlet": "Al Jazeera",
+          "date": "2024-04-04",
+          "url": "https://www.aljazeera.com/news/2024/4/4/indias-electoral-bonds-laundry-corrupt-firms-paid-parties-got-cleansed",
+          "type": "international",
+          "supports": "BJP spokesperson Zafar Islam's defence of the donations.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Electoral bonds: the art of extracting wealth from loss-making firms",
+          "outlet": "The Reporters' Collective",
+          "date": "2024-03-22",
+          "url": "https://www.reporters-collective.in/trc/electoral-bonds-the-art-of-extracting-wealth-from-loss-making-firms",
+          "type": "investigation",
+          "supports": "Qwik donated 15 times its profit; over Rs 375 crore to BJP, Rs 25 crore to Shiv Sena, Rs 10 crore to NCP.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Electoral bonds: 33 loss-making firms donated Rs 582 crore, 75% went to BJP, says report",
+          "outlet": "Scroll",
+          "date": "2024-03-26",
+          "url": "https://scroll.in/latest/1066216/scroll_in",
+          "type": "investigation",
+          "supports": "The Hindu and an independent team found six firms, including Qwik (Rs 410 crore), whose bonds exceeded their net profits.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Disclosure of Electoral Bonds: SBI purchase and redemption lists (submitted 21 March 2024)",
+          "outlet": "Election Commission of India",
+          "date": "2024-03-21",
+          "url": "https://www.eci.gov.in/disclosure-of-electoral-bonds",
+          "type": "govt",
+          "supports": "SBI purchase list: Qwik Supply Chain bought Rs 225 crore (5 January 2022), Rs 10 crore (10 January 2022), Rs 125 crore (11 November 2022), Rs 50 crore (17 November 2023). Redemption list: BJP Rs 375 crore, Shiv Sena Rs 25 crore, NCP Rs 10 crore.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "BJP top pick for two Reliance-linked electoral bond donors. Donated Rs 400 crore in total",
+          "outlet": "The Reporters' Collective",
+          "date": "2025-03-05",
+          "url": "https://www.reporters-collective.in/trc/bjp-top-pick-for-two-reliance-linked-electoral-bond-donors",
+          "type": "investigation",
+          "supports": "From Qwik's corporate accounts, Qwik is part of the Reliance Group; Reliance says it is not a subsidiary.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "c-qwik-supply-chain",
+          "why": "Donor company"
+        },
+        {
+          "to": "c-reliance-industries",
+          "why": "Directors overlap, group denies ownership"
+        },
+        {
+          "to": "sc-refuses-bond-quid-pro-quo-sit-and-aftermath",
+          "why": "Court declined to probe shell donors"
+        }
+      ],
+      "tags": [
+        "electoral-bonds",
+        "qwik-supply-chain",
+        "reliance",
+        "shell-companies",
+        "bjp-top-donors"
+      ]
+    },
+    {
+      "id": "haldia-energy-rpsg-cbi-case-bonds-mostly-to-tmc",
+      "chapter": "bonds-money",
+      "headline": "Goenka's Haldia Energy gave TMC Rs 281 crore, BJP Rs 81 crore",
+      "dek": "Haldia Energy, part of the RP-Sanjiv Goenka group, bought Rs 377 crore of bonds. ThePrint reports the CBI booked it in March 2020. The ECI lists show TMC redeemed Rs 281 crore, the BJP Rs 81 crore and Congress Rs 15 crore. Reporters counted more across the wider group.",
+      "dateStart": "2019-05",
+      "dateEnd": "2024-01",
+      "where": "West Bengal, National",
+      "money": {
+        "crore": 81,
+        "label": "Rs 81 crore of Haldia Energy's Rs 377 crore in bonds to BJP; TMC got Rs 281 crore"
+      },
+      "evidence": "official-data",
+      "outcome": "ignored",
+      "outcomeText": "No CBI case outcome or favour finding found in searches.",
+      "whatHappened": [
+        {
+          "text": "Haldia Energy bought Rs 377 crore of bonds from 7 May 2019 to 5 January 2024, the ECI list shows. Its first purchase was on 7 May 2019, and a Rs 1 crore purchase followed on 1 October 2019.",
+          "sources": [
+            "s6",
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "ThePrint reports the CBI booked Haldia Energy in March 2020. The reports checked do not describe the case.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The Wire reported the RP-Sanjiv Goenka group gave TMC Rs 464 crore, about 76 percent of its bond spending. It gave the BJP Rs 15 crore in the 2019 Lok Sabha election and Rs 41 crore in April 2021.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "ECI lists show TMC redeemed Rs 281 crore of Haldia Energy's bonds, the BJP Rs 81 crore and Congress Rs 15 crore. ThePrint put the whole RPSG group at Rs 126 crore to the BJP, ninth among donors.",
+          "sources": [
+            "s6",
+            "s4"
+          ]
+        },
+        {
+          "text": "Reporters' Collective reports CAG flagged two RPSG firms for coal auction rigging. Three of five bidders for one coal block were group firms, Haldia Energy included. The CAG finding concerns the auction, not the bonds.",
+          "sources": [
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "BJP spokesperson Zafar Islam called quid pro quo claims very unfair, per Al Jazeera. TMC's Saket Gokhale said the BJP sends agencies to West Bengal every week.",
+        "sources": [
+          "s5"
+        ]
+      },
+      "verdict": "A firm the CBI booked in March 2020, per ThePrint, gave the party in power in West Bengal more than three times what it gave the BJP. The ECI lists show who paid whom, and they do not prove that either side did anything for the money.",
+      "timeline": [
+        {
+          "date": "2019-05-07",
+          "kind": "donation",
+          "text": "Haldia Energy buys its first bonds; BJP redeems Rs 15 crore on 10 May.",
+          "source": "s6"
+        },
+        {
+          "date": "2020-03",
+          "kind": "probe",
+          "text": "ThePrint reports CBI booked Haldia Energy.",
+          "source": "s2"
+        },
+        {
+          "date": "2021-04",
+          "kind": "donation",
+          "text": "The Wire reports RPSG group gave BJP Rs 41 crore and TMC Rs 36 crore.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-01-05",
+          "kind": "donation",
+          "text": "Last Haldia Energy purchase, Rs 35 crore; TMC redeems it.",
+          "source": "s6"
+        },
+        {
+          "date": "2024-03-21",
+          "kind": "report",
+          "text": "ECI data published; ADR ranks Haldia Energy fifth-largest donor.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "c-haldia-energy",
+        "i-cbi",
+        "party-tmc",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Top electoral bond purchasers include companies raided or under scanner",
+          "outlet": "ADR",
+          "date": "2024-03-15",
+          "url": "https://www.adrindia.org/content/top-electoral-bond-purchasers-include-companies-raided-or-under-scanner",
+          "type": "investigation",
+          "supports": "Haldia Energy Rs 377 crore, fourth-largest buyer, purchases up to 5 January 2024.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "At least 10 buyers of electoral bonds faced action from agencies, some bought first bond soon after",
+          "outlet": "ThePrint",
+          "date": "2024-03-16",
+          "url": "https://theprint.in/india/at-least-10-buyers-of-electoral-bonds-faced-action-from-agencies-some-bought-1st-bond-soon-after/2002812",
+          "type": "news",
+          "supports": "CBI booked Haldia Energy in March 2020; first purchase 7 May 2019; Rs 377 crore.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Over half of TMC's electoral bond donations came from Santiago Martin and Sanjiv Goenka's firms",
+          "outlet": "The Wire",
+          "date": "2024-03",
+          "url": "https://m.thewire.in/article/business/over-half-of-tmcs-electoral-bond-donations-came-from-santiago-martin-and-sanjiv-goenkas-firms",
+          "type": "news",
+          "supports": "RPSG gave TMC Rs 464 crore; BJP Rs 15 crore in 2019 and Rs 41 crore in April 2021.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Top donors to BJP via electoral bonds: Megha Engg, Reliance-linked firm, Keventer group top list",
+          "outlet": "ThePrint",
+          "date": "2024-03",
+          "url": "https://theprint.in/economy/top-10-donors-to-bjp-via-electoral-bonds-megha-engg-reliance-linked-firm-keventers-group-top-list/2010905",
+          "type": "news",
+          "supports": "RP-Sanjiv Goenka Group Rs 126 crore to BJP, ninth in the ranking.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "India's electoral bonds laundry: Corrupt firms paid parties, got cleansed",
+          "outlet": "Al Jazeera",
+          "date": "2024-04-04",
+          "url": "https://www.aljazeera.com/news/2024/4/4/indias-electoral-bonds-laundry-corrupt-firms-paid-parties-got-cleansed",
+          "type": "international",
+          "supports": "BJP's argument that quid pro quo claims are unfair; TMC's response about agencies in West Bengal.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Disclosure of Electoral Bonds: SBI purchase and redemption lists (submitted 21 March 2024)",
+          "outlet": "Election Commission of India",
+          "date": "2024-03-21",
+          "url": "https://www.eci.gov.in/disclosure-of-electoral-bonds",
+          "type": "govt",
+          "supports": "SBI purchase list: Haldia Energy bought Rs 377 crore from 7 May 2019 to 5 January 2024. Redemption list: TMC Rs 281 crore, BJP Rs 81 crore, Congress Rs 15 crore.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Among top 20 electoral bond donors, two RPSG firms flagged by CAG for coal auction rigging",
+          "outlet": "The Reporters' Collective",
+          "date": "2024-03-22",
+          "url": "https://www.reporters-collective.in/trc/among-top-20-electoral-bond-donors-two-rpsg-firms",
+          "type": "investigation",
+          "supports": "Two RPSG firms flagged by CAG for coal auction rigging; three of five bidders for one coal block were group firms.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "c-haldia-energy",
+          "why": "Donor company"
+        },
+        {
+          "to": "party-tmc",
+          "why": "Main recipient of Goenka bonds"
+        },
+        {
+          "to": "future-gaming-ed-probe-bonds-who-got-what",
+          "why": "Other top donor that paid TMC most"
+        }
+      ],
+      "tags": [
+        "electoral-bonds",
+        "haldia-energy",
+        "rpsg",
+        "goenka",
+        "cbi",
+        "tmc"
+      ]
+    },
+    {
+      "id": "raid-then-bond-36-firms-4392-crore",
+      "chapter": "bonds-money",
+      "headline": "36 probed firms bought Rs 4,392 crore of bonds; BJP got 38%",
+      "dek": "Newslaundry matched ECI data to agency action and found 36 bond buyers whose purchases coincided with ED, CBI or Income Tax action. They bought Rs 4,392 crore. The BJP encashed Rs 1,666 crore (37.93 percent). Modi had said only 26 of 3,000 buyers were under investigation.",
+      "dateStart": "2019",
+      "dateEnd": "2026-02",
+      "where": "National",
+      "money": {
+        "crore": 1666,
+        "label": "Rs 1,666 crore of Rs 4,392 crore from 36 probed firms went to BJP"
+      },
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "No court has tested the pattern; the SIT plea was dismissed as premature.",
+      "whatHappened": [
+        {
+          "text": "In February 2024 TNM and Newslaundry found at least 30 firms that faced central action had donated nearly Rs 335 crore to the BJP in FY2018-19 to FY2022-23. 23 of them had never donated before.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Newslaundry's 41-firm article gives Rs 2,010.5 crore for 18 bond buyers, about five times their other BJP donations. Its later Modi piece gives Rs 1,926.5 crore for the same 18 firms.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "In an April 2024 ANI interview Modi called the scheme a success story. He said only 26 of about 3,000 buyers were under investigation, 16 faced raids, and 37 percent of their bonds went to the BJP.",
+          "sources": [
+            "s3",
+            "s11"
+          ]
+        },
+        {
+          "text": "Newslaundry counted 36 buyers facing agency action. They bought Rs 4,392 crore, redeemed by 16 parties. The BJP got Rs 1,666 crore, 37.93 percent.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Hero MotoCorp, raided March 2022, bought Rs 20 crore on 7 October 2022; the BJP redeemed all of it. Jindal Steel and Power, ED raids April 2022, bought Rs 123 crore: BJD 100, Congress 20, BJP 3.",
+          "sources": [
+            "s4",
+            "s5",
+            "s8"
+          ]
+        },
+        {
+          "text": "Chennai Green Woods, Ramky raided July 2021, bought Rs 105 crore. The ECI lists show BRS redeemed Rs 50 crore, TMC Rs 40 crore and Congress Rs 15 crore, none to the BJP.",
+          "sources": [
+            "s4",
+            "s8"
+          ]
+        },
+        {
+          "text": "Al Jazeera (February 2026) reported a December 2025 Nature study by Devendra Poola and Vinitha Anna John: 26 entities under investigation bought bonds worth $624.7 million, including $223.3 million after enforcement raids.",
+          "sources": [
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Modi told ANI in April 2024 that only 26 of about 3,000 buyers were under investigation, 16 faced raids, and 37 percent of their bonds went to the BJP. BJP spokesperson Zafar Islam said agencies act independently. Overall the BJP redeemed Rs 6,060 crore of Rs 12,769 crore (47.5 percent).",
+        "sources": [
+          "s3",
+          "s10",
+          "s8"
+        ]
+      },
+      "verdict": "Modi's 37 percent figure matches Newslaundry's count. His number of firms does not: Newslaundry counted 36, not the 16 or 26 he cited. Probed firms gave the BJP a smaller share, 37.93 percent, than the 47.5 percent it got overall.",
+      "timeline": [
+        {
+          "date": "2022-10-07",
+          "kind": "donation",
+          "text": "Hero MotoCorp buys Rs 20 crore of bonds, all redeemed by BJP.",
+          "source": "s8"
+        },
+        {
+          "date": "2024-02-21",
+          "kind": "report",
+          "text": "TNM-NL: 30 probed firms gave BJP Rs 335 crore.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-03-15",
+          "kind": "report",
+          "text": "Newslaundry: 18 of 41 probed firms bought Rs 2,010.5 crore of bonds.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-03-21",
+          "kind": "report",
+          "text": "ECI publishes bond buyer and party data.",
+          "source": "s8"
+        },
+        {
+          "date": "2024-04",
+          "kind": "statement",
+          "text": "Modi tells ANI only 26 of 3,000 buyers were probed.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-04-20",
+          "kind": "report",
+          "text": "Newslaundry counts 36 firms, Rs 4,392 crore; BJP Rs 1,666 crore.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-08-02",
+          "kind": "verdict",
+          "text": "Supreme Court dismisses SIT pleas as premature; the pattern is not tested.",
+          "source": "s9"
+        }
+      ],
+      "people": [
+        "p-narendra-modi",
+        "party-bjp",
+        "i-ed",
+        "i-cbi",
+        "i-income-tax",
+        "s-electoral-bonds"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "TNM-NL investigation: 30 firms facing ED, IT probe donated Rs 335 crore to BJP",
+          "outlet": "The News Minute and Newslaundry",
+          "date": "2024-02-21",
+          "url": "https://www.thenewsminute.com/news/tnm-nl-investigation-30-firms-facing-ed-it-probe-donated-rs-335-cr-to-bjp",
+          "type": "investigation",
+          "supports": "At least 30 firms facing central action gave nearly Rs 335 crore to BJP; 23 had never donated before.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Of 41 companies that donated to BJP, 18 bought electoral bonds of Rs 2,010 crore",
+          "outlet": "Newslaundry",
+          "date": "2024-03-15",
+          "url": "https://www.newslaundry.com/2024/03/15/2024/03/15/of-41-companies-that-donated-to-bjp-18-bought-electoral-bonds-of-rs-2010-crore",
+          "type": "investigation",
+          "supports": "41 firms donated to BJP and faced action; 18 bought Rs 2,010.5 crore of bonds, about five times their other BJP donations.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Agency action, BJP's share: here's why Modi's claims on electoral bonds don't add up",
+          "outlet": "Newslaundry",
+          "date": "2024-04-20",
+          "url": "https://www.newslaundry.com/2024/04/20/agency-action-bjps-share-heres-why-modis-claims-on-electoral-bonds-dont-add-up",
+          "type": "investigation",
+          "supports": "Modi's ANI claims; 36 firms, Rs 4,392 crore, encashed by 16 parties; BJP Rs 1,666 crore, 37.93 percent.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "After raids by central agencies, these 21 companies purchased electoral bonds",
+          "outlet": "Scroll",
+          "date": "2024-03-15",
+          "url": "https://scroll.in/article/1065267/after-raids-by-central-agencies-these-21-companies-purchased-electoral-bonds",
+          "type": "investigation",
+          "supports": "Hero MotoCorp raid March 2022 and Rs 20 crore on 7 October 2022; Chennai Green Woods Rs 105 crore after July 2021 Ramky raid.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "At least 10 buyers of electoral bonds faced action from agencies, some bought first bond soon after",
+          "outlet": "ThePrint",
+          "date": "2024-03-16",
+          "url": "https://theprint.in/india/at-least-10-buyers-of-electoral-bonds-faced-action-from-agencies-some-bought-1st-bond-soon-after/2002812",
+          "type": "news",
+          "supports": "Jindal Steel and Power: ED raids April 2022 under FEMA, Rs 123 crore bought October 2022 to November 2023.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Top donors to BJP via electoral bonds: Megha Engg, Reliance-linked firm, Keventer group top list",
+          "outlet": "ThePrint",
+          "date": "2024-03",
+          "url": "https://theprint.in/economy/top-10-donors-to-bjp-via-electoral-bonds-megha-engg-reliance-linked-firm-keventers-group-top-list/2010905",
+          "type": "news",
+          "supports": "Purchases Rs 12,155 crore, encashments Rs 12,769 crore; MEIL's Rs 664 crore is about 11 percent of BJP receipts.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Quid pro quo: How Indian firms fund parties whose governments help them",
+          "outlet": "Al Jazeera",
+          "date": "2026-02-18",
+          "url": "https://www.aljazeera.com/features/2026/2/18/quid-pro-quo-how-indian-firms-fund-parties-whose-governments-help-them",
+          "type": "international",
+          "supports": "Nature study: 26 probed entities bought bonds worth $624.7 million, $223.3 million after raids.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Disclosure of Electoral Bonds: SBI purchase and redemption lists (submitted 21 March 2024)",
+          "outlet": "Election Commission of India",
+          "date": "2024-03-21",
+          "url": "https://www.eci.gov.in/disclosure-of-electoral-bonds",
+          "type": "govt",
+          "supports": "Redemption list totals Rs 12,769.09 crore; BJP Rs 6,060.51 crore (47.5 percent). Hero MotoCorp Rs 20 crore on 7 October 2022, all to BJP. Jindal Steel and Power Rs 123 crore: BJD 100, Congress 20, BJP 3. Chennai Green Woods Rs 105 crore: BRS 50, TMC 40, Congress 15.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Supreme Court order, Common Cause v Union of India, W.P.(C) 266/2024",
+          "outlet": "Supreme Court of India",
+          "date": "2024-08-02",
+          "url": "https://api.sci.gov.in/supremecourt/2024/17622/17622_2024_1_30_54391_Order_02-Aug-2024.pdf",
+          "type": "court",
+          "supports": "Dismissed SIT pleas for bond quid pro quo as premature; petitioners assumptions at the present stage. Does not test the 36-firm pattern.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "India's electoral bonds laundry: corrupt firms paid parties, got cleansed",
+          "outlet": "Al Jazeera",
+          "date": "2024-04-04",
+          "url": "https://www.aljazeera.com/news/2024/4/4/indias-electoral-bonds-laundry-corrupt-firms-paid-parties-got-cleansed",
+          "type": "international",
+          "supports": "BJP spokesperson Zafar Islam said agencies act independently and are free to pursue their own cases.",
+          "checked": true
+        },
+        {
+          "id": "s11",
+          "title": "Only 37% of donations by ED-probed entities went to BJP: Modi",
+          "outlet": "The Federal",
+          "date": "2024-04-15",
+          "url": "https://thefederal.com/category/news/scrapping-of-electoral-bonds-will-be-regretted-in-future-modi-118064",
+          "type": "news",
+          "supports": "Dated report of Modi's 37 percent claim about ED-probed donors.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.eci.gov.in/disclosure-of-electoral-bonds",
+          "caption": "ECI disclosure of electoral bonds: the purchaser and encashment lists used for every match above.",
+          "credit": "Election Commission of India",
+          "sourcePage": "https://www.eci.gov.in/disclosure-of-electoral-bonds"
+        }
+      ],
+      "links": [
+        {
+          "to": "future-gaming-ed-probe-bonds-who-got-what",
+          "why": "Largest firm in the count"
+        },
+        {
+          "to": "meil-megha-bonds-it-search-tunnel-contracts",
+          "why": "Second-largest firm in the count"
+        },
+        {
+          "to": "tnm-nl-30-firms-rs-335-crore-direct-donations-to-bjp",
+          "why": "Earlier analysis of direct donations"
+        }
+      ],
+      "tags": [
+        "electoral-bonds",
+        "pattern",
+        "raid-then-donate",
+        "newslaundry",
+        "modi-claim"
+      ]
+    },
+    {
+      "id": "tnm-nl-30-firms-rs-335-crore-direct-donations-to-bjp",
+      "chapter": "bonds-money",
+      "headline": "30 agency-hit firms gave BJP Rs 335 crore; 23 were new donors",
+      "dek": "Before the bond data came out, The News Minute and Newslaundry matched BJP donation reports to raids and tax actions from FY2018-19 to FY2022-23. They found at least 30 firms that faced agency action and gave the BJP nearly Rs 335 crore. These were direct donations, not bonds.",
+      "dateStart": "2017-09",
+      "dateEnd": "2024-02",
+      "where": "National",
+      "money": {
+        "crore": 335,
+        "label": "Nearly Rs 335 crore donated to BJP by 30 firms facing agency action"
+      },
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "BJP treasurer had not replied at publication. No official inquiry followed.",
+      "whatHappened": [
+        {
+          "text": "TNM and Newslaundry analysed contribution reports and case files. At least 30 firms facing central action gave nearly Rs 335 crore to the BJP. 23 of them (Rs 187.58 crore) had not given between 2014 and their raid year.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "At least four gave Rs 9.05 crore within four months of an agency visit. At least six existing donors gave larger amounts after searches.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "USV was raided September 2017 and gave Rs 9 crore on 17 October. Ramco, raided December 2020, gave Rs 2 crore on 16 March 2021. NTPC ended BGR Mining's contract in July 2019; Rs 5 crore followed 31 October.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Only three of the 32 firms in the wider set donated to Congress in the same period. The reporters wrote that the episodes show a pattern, not proof of causation.",
+          "sources": [
+            "s1"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "TNM and Newslaundry emailed questionnaires to the agencies, the companies and BJP national treasurer Rajesh Agarwal. No reply was reported when the story ran. BJP's Zafar Islam later said agencies act independently and the BJP is not doing it.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "The reporters call it a pattern, not proof. Agencies and firms gave no reply at publication. The Supreme Court refused a court-monitored SIT into bond donations in August 2024, as premature.",
+      "timeline": [
+        {
+          "date": "2017-09",
+          "kind": "raid",
+          "text": "Income Tax raids USV.",
+          "source": "s1"
+        },
+        {
+          "date": "2017-10-17",
+          "kind": "donation",
+          "text": "USV gives BJP Rs 9 crore.",
+          "source": "s1"
+        },
+        {
+          "date": "2019-10-31",
+          "kind": "donation",
+          "text": "BGR Mining gives BJP Rs 5 crore after losing NTPC contract.",
+          "source": "s1"
+        },
+        {
+          "date": "2020-12",
+          "kind": "raid",
+          "text": "Ramco Group raided.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-03-16",
+          "kind": "donation",
+          "text": "Ramco gives BJP Rs 2 crore.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-02-21",
+          "kind": "report",
+          "text": "TNM-NL publish the analysis.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-08-02",
+          "kind": "verdict",
+          "text": "Supreme Court refuses a court-monitored SIT into bond donations as premature.",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "party-bjp",
+        "i-income-tax",
+        "i-ed",
+        "i-cbi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "TNM-NL investigation: 30 firms facing ED, IT probe donated Rs 335 crore to BJP",
+          "outlet": "The News Minute and Newslaundry",
+          "date": "2024-02-21",
+          "url": "https://www.thenewsminute.com/news/tnm-nl-investigation-30-firms-facing-ed-it-probe-donated-rs-335-cr-to-bjp",
+          "type": "investigation",
+          "supports": "All figures: 30 firms, nearly Rs 335 crore, 23 first-time donors, company examples with dates, and the pattern-not-proof caveat.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "India's electoral bonds laundry: Corrupt firms paid parties, got cleansed",
+          "outlet": "Al Jazeera",
+          "date": "2024-04-04",
+          "url": "https://www.aljazeera.com/news/2024/4/4/indias-electoral-bonds-laundry-corrupt-firms-paid-parties-got-cleansed",
+          "type": "international",
+          "supports": "BJP spokesperson's response that agencies act independently.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Supreme Court order, Common Cause v Union of India, W.P.(C) 266/2024",
+          "outlet": "Supreme Court of India",
+          "date": "2024-08-02",
+          "url": "https://api.sci.gov.in/supremecourt/2024/17622/17622_2024_1_30_54391_Order_02-Aug-2024.pdf",
+          "type": "court",
+          "supports": "Dismissed the petitions for a court-monitored SIT into bond quid pro quo as premature; does not address direct donations.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "raid-then-bond-36-firms-4392-crore",
+          "why": "Bond-data follow-up to this analysis"
+        }
+      ],
+      "tags": [
+        "electoral-bonds",
+        "direct-donations",
+        "raid-then-donate",
+        "newslaundry",
+        "tnm"
+      ]
+    },
+    {
+      "id": "sc-refuses-bond-quid-pro-quo-sit-and-aftermath",
+      "chapter": "bonds-money",
+      "headline": "Supreme Court refused a bond quid pro quo probe as premature.",
+      "dek": "On 2 August 2024 the Supreme Court dismissed pleas for a court-monitored SIT into bond donations. A Bengaluru court then sent a police complaint naming Nirmala Sitharaman, and the High Court quash is reported differently.",
+      "dateStart": "2024-04",
+      "dateEnd": "2026-02",
+      "where": "National, Karnataka, Delhi, Maharashtra",
+      "money": {
+        "crore": 16518,
+        "label": "Rs 16,518 crore in bonds the petitions sought to probe or confiscate"
+      },
+      "evidence": "court",
+      "outcome": "buried",
+      "outcomeText": "No SIT. Sitharaman FIR quash scope disputed. Review dismissed April 2025.",
+      "whatHappened": [
+        {
+          "text": "Common Cause and CPIL, argued by Prashant Bhushan, and others asked for a court-monitored SIT into quid pro quo, a probe of shell and loss-making donors, recovery from parties and reopening of tax assessments.",
+          "sources": [
+            "s11",
+            "s1"
+          ]
+        },
+        {
+          "text": "The 2 August 2024 order, by CJI Chandrachud and Justices Pardiwala and Misra, called the petitions assumptions at the present stage. It held an SIT premature because ordinary remedies were not tried.",
+          "sources": [
+            "s11",
+            "s1"
+          ]
+        },
+        {
+          "text": "The court left open a complaint to police or a magistrate, and High Court petitions if police refuse to act or file a closure report. Recovery and tax reassessment were left to statutory authorities.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 27 September 2024 a Bengaluru court sent activist Adarsh R Iyer's complaint to police, naming Sitharaman. The High Court stayed the probe on 30 September. On 3 December it quashed the FIR against Kateel; reports differ on Sitharaman.",
+          "sources": [
+            "s2",
+            "s16",
+            "s3",
+            "s15",
+            "s4"
+          ]
+        },
+        {
+          "text": "In March 2025 the Delhi High Court said a CBI-probe PIL could not rest on media reports. On 18 March 2025 the Bombay High Court dismissed a PIL for a probe into MEIL.",
+          "sources": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "text": "A review petition by Khem Singh Bhati was reported on 23 January 2025. A bench led by CJI Sanjiv Khanna dismissed it, according to a PTI report of 4 April 2025.",
+          "sources": [
+            "s7",
+            "s13"
+          ]
+        },
+        {
+          "text": "Al Jazeera reported in February 2026 that a December 2025 Nature study found 26 probed entities bought bonds worth $624.7 million, $223.3 million after enforcement raids.",
+          "sources": [
+            "s10"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "BJP spokesperson Zafar Islam said agencies are independent and called quid pro quo claims very unfair. Modi told ANI in April 2024 that only 26 of about 3,000 buyers were under investigation. The Supreme Court said ordinary legal remedies must be tried first.",
+        "sources": [
+          "s14",
+          "s8",
+          "s11"
+        ]
+      },
+      "verdict": "The Supreme Court called an SIT premature and left ordinary remedies open. Reports differ on whether the FIR against Sitharaman was quashed, and no court has tested the donor and raid dates.",
+      "timeline": [
+        {
+          "date": "2024-02-15",
+          "kind": "verdict",
+          "text": "Supreme Court strikes down the electoral bond scheme.",
+          "source": "s9"
+        },
+        {
+          "date": "2024-08-02",
+          "kind": "verdict",
+          "text": "Supreme Court dismisses SIT pleas as premature, based on assumptions.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-09-27",
+          "kind": "probe",
+          "text": "Bengaluru court sends extortion complaint against Sitharaman and others to police.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-09-30",
+          "kind": "relief",
+          "text": "Karnataka High Court stays the probe.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-12-03",
+          "kind": "relief",
+          "text": "Karnataka High Court quashes FIR against Kateel; Sitharaman status disputed.",
+          "source": "s15"
+        },
+        {
+          "date": "2025-01-23",
+          "kind": "report",
+          "text": "Review petition against the 2 August order reported.",
+          "source": "s7"
+        },
+        {
+          "date": "2025-03",
+          "kind": "verdict",
+          "text": "Delhi High Court says PIL for CBI probe cannot rest on media reports.",
+          "source": "s5"
+        },
+        {
+          "date": "2025-03-18",
+          "kind": "verdict",
+          "text": "Bombay High Court dismisses PIL on MEIL bonds.",
+          "source": "s6"
+        },
+        {
+          "date": "2025-04-04",
+          "kind": "verdict",
+          "text": "Supreme Court dismisses review of its August 2024 order (reported).",
+          "source": "s13"
+        },
+        {
+          "date": "2026-02-18",
+          "kind": "report",
+          "text": "Corporates turned to electoral trusts, which gave over $450 million in 2024-25.",
+          "source": "s10"
+        }
+      ],
+      "people": [
+        "i-supreme-court",
+        "p-nirmala-sitharaman",
+        "party-bjp",
+        "i-ed",
+        "s-electoral-bonds",
+        "p-narendra-modi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Supreme Court dismisses pleas for SIT investigation into electoral bonds quid pro quo",
+          "outlet": "LiveLaw",
+          "date": "2024-08-02",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-dismisses-pleas-for-sit-investigation-into-electoral-bonds-quid-pro-quo-says-ordinary-remedies-not-invoked-265451",
+          "type": "news",
+          "supports": "Common Cause v Union of India: bench, reliefs sought, SIT premature, assumptions at the present stage, remedies left open.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Electoral Bonds Scheme: Bengaluru court sends complaint against Nirmala Sitharaman to police",
+          "outlet": "Bar and Bench",
+          "date": "2024-09-28",
+          "url": "https://www.barandbench.com/news/litigation/bengaluru-court-directs-police-to-register-fir-against-union-minister-nirmala-sitharaman-following-complaint-about-electoral-bonds-scheme",
+          "type": "news",
+          "supports": "Court sent a complaint alleging BJP members with ED officers extorted private firms under the bond scheme to police.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Karnataka High Court stays probe against Nirmala Sitharaman, others in Electoral Bonds case",
+          "outlet": "Bar and Bench",
+          "date": "2024-09-30",
+          "url": "https://www.barandbench.com/news/karnataka-high-court-stays-probe-nirmala-sitharaman-electoral-bonds-case",
+          "type": "news",
+          "supports": "Karnataka High Court stayed the investigation.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Karnataka High Court quashes Electoral Bonds case against Nirmala Sitharaman, others",
+          "outlet": "Bar and Bench",
+          "date": "2024-12-03",
+          "url": "https://www.barandbench.com/news/karnataka-high-court-quashes-electoral-bonds-case-against-nirmala-sitharaman-others",
+          "type": "news",
+          "supports": "Justice M Nagaprasanna quashed the criminal case against Sitharaman, JP Nadda and Nalin Kumar Kateel.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "PIL can't be based on media reports: Delhi High Court on plea for CBI probe into Electoral Bonds donations",
+          "outlet": "Bar and Bench",
+          "date": "2025-03-20",
+          "url": "https://www.barandbench.com/news/pil-cant-be-based-media-reports-delhi-high-court-plea-cbi-probe-electoral-bonds-donations",
+          "type": "news",
+          "supports": "Delhi High Court took an unfavourable view of Tamankar v CBI, saying it relied on ECI data and newspaper reports.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Bombay High Court junks PIL against bank guarantees in Rs 16k crore Borivali-Thane tunnel project",
+          "outlet": "Bar and Bench",
+          "date": "2025-03-18",
+          "url": "https://www.barandbench.com/news/litigation/bombay-high-court-junks-pil-against-16k-crore-bank-guarantees-in-borivali-thane-tunnel-project",
+          "type": "news",
+          "supports": "PIL for a CBI or SIT probe into MEIL's bonds and bank guarantees dismissed.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Review petition challenges Supreme Court dismissal of plea to probe sale of electoral bonds",
+          "outlet": "Bar and Bench",
+          "date": "2025-01-23",
+          "url": "https://www.barandbench.com/news/review-petition-challenges-supreme-court-dismissal-of-plea-to-probe-sale-of-electoral-bonds",
+          "type": "news",
+          "supports": "Review sought of the 2 August 2024 dismissal of a plea to confiscate Rs 16,518 crore received under the scheme.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Agency action, BJP's share: here's why Modi's claims on electoral bonds don't add up",
+          "outlet": "Newslaundry",
+          "date": "2024-04-20",
+          "url": "https://www.newslaundry.com/2024/04/20/agency-action-bjps-share-heres-why-modis-claims-on-electoral-bonds-dont-add-up",
+          "type": "investigation",
+          "supports": "Modi's April 2024 ANI claims about 26 firms under investigation.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "India's Supreme Court scraps electoral bonds, calls it unconstitutional",
+          "outlet": "Al Jazeera",
+          "date": "2024-02-15",
+          "url": "https://www.aljazeera.com/news/2024/2/15/indias-supreme-court-scraps-electoral-bonds-calls-it-unconstitutional",
+          "type": "news",
+          "supports": "Five-judge bench struck down the electoral bond scheme on 15 February 2024.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "Quid pro quo: How Indian firms fund parties whose governments help them",
+          "outlet": "Al Jazeera",
+          "date": "2026-02-18",
+          "url": "https://www.aljazeera.com/features/2026/2/18/quid-pro-quo-how-indian-firms-fund-parties-whose-governments-help-them",
+          "type": "international",
+          "supports": "Nature study on probed firms and post-raid bonds; electoral trusts gave over $450 million in 2024-25; no new rulings or probes reported after 2024.",
+          "checked": true
+        },
+        {
+          "id": "s11",
+          "title": "Common Cause v Union of India, W.P.(C) 266/2024, order of 2 August 2024",
+          "outlet": "Supreme Court of India",
+          "date": "2024-08-02",
+          "url": "https://api.sci.gov.in/supremecourt/2024/17622/17622_2024_1_30_54391_Order_02-Aug-2024.pdf",
+          "type": "court",
+          "checked": true,
+          "supports": "The order itself: four petitions dismissed; SIT premature and inappropriate; assumptions at the present stage; remedies under criminal procedure left open."
+        },
+        {
+          "id": "s12",
+          "title": "Supreme Court Refuses To Review Dismissal Of Plea To Confiscate Electoral Bond Donations",
+          "outlet": "LiveLaw",
+          "date": "2025-04-04",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-refuses-to-review-dismissal-of-plea-to-confiscate-electoral-bond-donations-288509",
+          "type": "news",
+          "supports": "CJI Khanna-led bench dismissed the review of the 2 August 2024 order (Khem Singh Bhati petition) in a 26 March 2025 order, per search summaries.",
+          "checked": true
+        },
+        {
+          "id": "s13",
+          "title": "SC rejects plea to review ruling on electoral bonds fund confiscation",
+          "outlet": "Business Standard (PTI)",
+          "date": "2025-04-04",
+          "url": "https://www.business-standard.com/india-news/sc-rejects-plea-to-review-ruling-on-electoral-bonds-fund-confiscation-125040400601_1.html",
+          "type": "news",
+          "supports": "Bench led by CJI Sanjiv Khanna dismissed the review plea by Khem Singh Bhati; order made available recently.",
+          "checked": true
+        },
+        {
+          "id": "s14",
+          "title": "India's electoral bonds laundry: corrupt firms paid parties, got cleansed",
+          "outlet": "Al Jazeera",
+          "date": "2024-04-04",
+          "url": "https://www.aljazeera.com/news/2024/4/4/indias-electoral-bonds-laundry-corrupt-firms-paid-parties-got-cleansed",
+          "type": "international",
+          "supports": "BJP spokesperson Zafar Islam said agencies are independent and quid pro quo doubts are very unfair.",
+          "checked": true
+        },
+        {
+          "id": "s15",
+          "title": "Karnataka High Court quashes electoral bonds extortion case against BJP leader Nalin Kumar Kateel",
+          "outlet": "Scroll.in",
+          "date": "2024-12-03",
+          "url": "https://scroll.in/latest/1076381/karnataka-high-court-quashes-electoral-bonds-extortion-fir-against-bjp-leader-nalin-kumar-kateel",
+          "type": "news",
+          "supports": "Per The Hindu, the quash covered only Kateel because Sitharaman had not filed a petition.",
+          "checked": true
+        },
+        {
+          "id": "s16",
+          "title": "FIR Filed Against Nirmala Sitharaman Following Bengaluru Court's Ruling On Electoral Bonds",
+          "outlet": "Oneindia",
+          "date": "2024-09-29",
+          "url": "https://www.oneindia.com/bengaluru/fir-filed-against-nirmala-sitharaman-following-bengaluru-courts-ruling-on-electoral-bonds-3947519.html",
+          "type": "news",
+          "supports": "Names the complainant, activist Adarsh R Iyer, who alleged over Rs 8,000 crore in extortion gains.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2024/10382/10382_2024_1_301_51365_Judgement_11-Mar-2024.pdf",
+          "caption": "Supreme Court order of 11 March 2024 directing SBI to disclose bond details to the ECI.",
+          "credit": "Supreme Court of India",
+          "sourcePage": "https://api.sci.gov.in/supremecourt/2024/10382/10382_2024_1_301_51365_Judgement_11-Mar-2024.pdf"
+        },
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2024/17622/17622_2024_1_30_54391_Order_02-Aug-2024.pdf",
+          "caption": "Supreme Court order of 2 August 2024 dismissing the petitions for a court-monitored SIT into bond donations.",
+          "credit": "Supreme Court of India",
+          "sourcePage": "https://api.sci.gov.in/supremecourt/2024/17622/17622_2024_1_30_54391_Order_02-Aug-2024.pdf"
+        }
+      ],
+      "links": [
+        {
+          "to": "meil-megha-bonds-it-search-tunnel-contracts",
+          "why": "Bombay High Court PIL concerned MEIL"
+        },
+        {
+          "to": "raid-then-bond-36-firms-4392-crore",
+          "why": "The pattern the court declined to probe"
+        },
+        {
+          "to": "i-supreme-court",
+          "why": "Court that dismissed the SIT pleas"
+        }
+      ],
+      "tags": [
+        "electoral-bonds",
+        "supreme-court",
+        "sit",
+        "quid-pro-quo",
+        "sitharaman",
+        "karnataka-high-court",
+        "2026"
+      ]
+    },
+    {
+      "id": "seven-drug-firms-failed-quality-tests-bought-rs-249-crore-bonds",
+      "chapter": "bonds-money",
+      "headline": "Seven drug firms with quality notices bought Rs 249 crore of bonds",
+      "dek": "Newslaundry, Scroll and TNM found seven drug makers that had faced quality notices or test failures, then bought bonds: Hetero, Torrent, Zydus, Glenmark, Cipla, IPCA and Intas. Scroll counted 35 pharma firms that gave Rs 945 crore, of which the BJP got Rs 394 crore.",
+      "dateStart": "2018",
+      "dateEnd": "2024-03",
+      "where": "National, Maharashtra, Gujarat, Telangana, Bihar",
+      "money": {
+        "crore": 394,
+        "label": "Rs 394 crore from 35 drug firms to BJP (Rs 945 crore total)"
+      },
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "Gujarat and Telangana took no action. No inquiry into the bonds found.",
+      "whatHappened": [
+        {
+          "text": "Newslaundry and partners listed seven firms under quality probes that bought bonds. The ECI lists confirm the amounts: Hetero Rs 60 crore, Torrent Pharma Rs 77.5 crore, Zydus 29, Glenmark 9.75, Cipla 39.2, IPCA 13.5, Intas Rs 20 crore.",
+          "sources": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "text": "Maharashtra regulators issued Hetero six notices in the 10 months before April 2022, three over remdesivir. Hetero Drugs and Labs bought Rs 40 crore of bonds on 7 April 2022, all redeemed by BRS. Telangana's regulator did not act.",
+          "sources": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "text": "Torrent Pharma got a US FDA warning in October 2019; Gujarat took no action. Zydus bought Rs 29 crore, Rs 18 crore redeemed by the BJP, after a 2021 remdesivir batch failure. Intas's Rs 20 crore went to the BJP.",
+          "sources": [
+            "s1",
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "text": "Scroll counted 35 drug firms that gave Rs 945 crore. The BJP got Rs 394 crore, BRS Rs 328.5 crore. At least 22 firms gave to the party ruling the state where they make medicines.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Scroll noted that only the state where a plant sits can punish a drug maker. Former health ministry official K.L. Sharma said political interference can make officers avoid strict action.",
+          "sources": [
+            "s2"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "No company or regulator response is recorded in the reports checked. Scroll says Project Electoral Bond sought responses from six firms, with no reply recorded at publication. The Supreme Court said in August 2024 that the quid pro quo petitions rested on assumptions at the present stage.",
+        "sources": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      },
+      "verdict": "The reporting shows drug makers buying bonds after quality notices or test failures. It does not show a deal. Scroll notes that only the state where a plant sits can act against a maker, and that political interference can play a role.",
+      "timeline": [
+        {
+          "date": "2018-08",
+          "kind": "probe",
+          "text": "Cipla RC cough syrup found spurious.",
+          "source": "s1"
+        },
+        {
+          "date": "2019-10",
+          "kind": "probe",
+          "text": "US FDA warning to Torrent.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-07",
+          "kind": "probe",
+          "text": "Maharashtra flags Hetero remdesivir as yellow-coloured.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-12",
+          "kind": "probe",
+          "text": "Maharashtra flags a Hetero remdesivir batch as spurious.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-04-07",
+          "kind": "donation",
+          "text": "Hetero Drugs and Labs buy Rs 40 crore of bonds; BRS redeems them 12 April.",
+          "source": "s4"
+        },
+        {
+          "date": "2022-10",
+          "kind": "donation",
+          "text": "Zydus (Rs 18 crore) and Intas (Rs 20 crore) bonds redeemed by BJP.",
+          "source": "s4"
+        },
+        {
+          "date": "2024-03-18",
+          "kind": "report",
+          "text": "Newslaundry, Scroll and TNM publish the seven-firm analysis.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-03-27",
+          "kind": "report",
+          "text": "Scroll: 35 drug firms gave Rs 945 crore; BJP Rs 394 crore.",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "c-hetero-group",
+        "c-torrent-group",
+        "party-bjp",
+        "party-brs"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "7 firms that failed drug quality test gave money to political parties",
+          "outlet": "Newslaundry",
+          "date": "2024-03-18",
+          "url": "https://www.newslaundry.com/2024/03/18/7-firms-that-failed-drug-quality-test-gave-money-to-political-parties",
+          "type": "investigation",
+          "supports": "Seven drug makers, their quality notices with dates and their bond purchases; Torrent figures are internally inconsistent in the source.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Of Rs 945 crore bonds donated by drug firms, most went to parties ruling states with pharma units",
+          "outlet": "Scroll",
+          "date": "2024-03-27",
+          "url": "https://scroll.in/article/1065817/of-rs-945-crore-bonds-donated-by-drug-firms-most-went-to-parties-ruling-states-with-pharma-units",
+          "type": "investigation",
+          "supports": "35 firms, Rs 945 crore; BJP Rs 394 crore, BRS Rs 328.5 crore; Torrent Rs 61 crore and Zydus Rs 18 crore to BJP; state regulator point.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Common Cause v Union of India, W.P.(C) 266/2024, order of 2 August 2024",
+          "outlet": "Supreme Court of India",
+          "date": "2024-08-02",
+          "url": "https://api.sci.gov.in/supremecourt/2024/17622/17622_2024_1_30_54391_Order_02-Aug-2024.pdf",
+          "type": "court",
+          "supports": "Court called the quid pro quo petitions assumptions at the present stage, held an SIT premature and inappropriate, and dismissed them.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Disclosure of Electoral Bonds: SBI purchase and redemption lists (submitted 21 March 2024)",
+          "outlet": "Election Commission of India",
+          "date": "2024-03-21",
+          "url": "https://www.eci.gov.in/disclosure-of-electoral-bonds",
+          "type": "govt",
+          "supports": "SBI purchase and redemption lists: Hetero Rs 60 crore, Torrent Pharma Rs 77.5 crore, Zydus Rs 29 crore (BJP 18), Glenmark Rs 9.75 crore (all BJP), Cipla Rs 39.2 crore, IPCA Rs 13.5 crore, Intas Rs 20 crore (all BJP, 10 October 2022).",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "hetero-pharma-raid-then-bonds-and-drug-firms",
+          "why": "Hetero tax raid and BRS money"
+        },
+        {
+          "to": "torrent-group-184-crore-bonds-137-crore-to-bjp",
+          "why": "Torrent Pharma is part of Torrent group"
+        }
+      ],
+      "tags": [
+        "electoral-bonds",
+        "pharma",
+        "drug-quality",
+        "state-regulators",
+        "torrent",
+        "zydus"
+      ]
+    },
+    {
+      "id": "loss-making-firms-gave-bjp-rs-434-crore-in-bonds",
+      "chapter": "bonds-money",
+      "headline": "33 loss-making firms gave Rs 582 crore; BJP got Rs 434 crore",
+      "dek": "The Hindu and an independent team found 33 firms with losses or no profit that bought bonds worth about Rs 582 crore. Six more gave more than their total profits. The Reporters' Collective found 16 of the top 200 donors gave while losing money for three straight years.",
+      "dateStart": "2016",
+      "dateEnd": "2024-03",
+      "where": "National",
+      "money": {
+        "crore": 434,
+        "label": "Rs 434.2 crore of Rs 581.7 crore from 33 loss-making firms went to BJP"
+      },
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "No inquiry into who funded these firms. Supreme Court held a probe premature.",
+      "whatHappened": [
+        {
+          "text": "Before 2017 a company could give up to 7.5 percent of its three-year average profit. The 2017 budget struck out that limit, The Reporters' Collective noted.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The Hindu and an independent team found 33 firms with losses or no profit in FY2016-17 to FY2022-23. They gave about Rs 582 crore in bonds, Rs 434.2 crore of it to the BJP.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Six more firms gave Rs 646 crore, more than their total net profits. The BJP encashed Rs 601 crore. They included Qwik Supply Chain (Rs 410 crore) and Madanlal Ltd (Rs 185.5 crore), both confirmed by the ECI lists.",
+          "sources": [
+            "s1",
+            "s6"
+          ]
+        },
+        {
+          "text": "The Reporters' Collective found 16 of the top 200 donors gave Rs 710 crore after three straight loss years, Rs 460 crore of it to the BJP. At least 31 more gave far above their average profit.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Bharti Airtel, with an average loss of Rs 9,716 crore, gave about Rs 198 crore, Rs 197.4 crore to BJP. Castle Liquors, about Rs 6 lakh average profit, gave Rs 7.5 crore to TMC and RJD, none to the BJP.",
+          "sources": [
+            "s2",
+            "s6"
+          ]
+        },
+        {
+          "text": "Petitioners asked the Supreme Court to probe the source of funds of shell and loss-making donors. On 2 August 2024 it dismissed the petitions as premature.",
+          "sources": [
+            "s3"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "BJP spokesperson Zafar Islam said the party gets the most donations because it has the most elected members, and that quid pro quo claims are unfair. No response from Airtel, Qwik or Madanlal appears in the reports checked.",
+        "sources": [
+          "s4",
+          "s2"
+        ]
+      },
+      "verdict": "Companies that lost money, or earned a fraction of what they gave, put hundreds of crores into bonds, and three quarters of it went to one party. The Supreme Court declined a probe as premature in August 2024 and did not assess these firms.",
+      "timeline": [
+        {
+          "date": "2017-02",
+          "kind": "law",
+          "text": "2017 budget removes the 7.5 percent cap on company donations.",
+          "source": "s2"
+        },
+        {
+          "date": "2019-10-09",
+          "kind": "donation",
+          "text": "DLF Commercial Developers buys Rs 15 crore of bonds in a loss year.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-01-05",
+          "kind": "donation",
+          "text": "Qwik buys Rs 225 crore of bonds; BJP redeems Rs 200 crore on 10 January.",
+          "source": "s6"
+        },
+        {
+          "date": "2024-03-22",
+          "kind": "report",
+          "text": "Reporters' Collective publishes its loss-making donors analysis.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-04-04",
+          "kind": "report",
+          "text": "Scroll reports The Hindu finding: 33 loss-making firms, Rs 582 crore.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-08-02",
+          "kind": "verdict",
+          "text": "Supreme Court dismisses plea to probe shell and loss-making donors.",
+          "source": "s3"
+        },
+        {
+          "date": "2025-12-23",
+          "kind": "event",
+          "text": "Newslaundry reports BJP collected over Rs 6,000 crore in 2024-25 donations.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "party-bjp",
+        "c-qwik-supply-chain",
+        "c-dlf",
+        "s-electoral-bonds"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Electoral bonds: 33 loss-making firms donated Rs 582 crore, 75% went to BJP, says report",
+          "outlet": "Scroll",
+          "date": "2024-04-04",
+          "url": "https://scroll.in/latest/1066216/scroll_in",
+          "type": "investigation",
+          "supports": "The Hindu analysis: 33 firms, Rs 576 to 582 crore (figures vary), BJP Rs 434.2 crore; six firms gave Rs 646 crore, BJP Rs 601 crore.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Electoral bonds: the art of extracting wealth from loss-making firms",
+          "outlet": "The Reporters' Collective",
+          "date": "2024-03-22",
+          "url": "https://www.reporters-collective.in/trc/electoral-bonds-the-art-of-extracting-wealth-from-loss-making-firms",
+          "type": "investigation",
+          "supports": "16 of top 200 donors gave Rs 710 crore while loss-making, Rs 460 crore to BJP; Airtel, Castle Liquors, DLF Commercial, Qwik examples.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Common Cause v Union of India, W.P.(C) 266/2024, order of 2 August 2024",
+          "outlet": "Supreme Court of India",
+          "date": "2024-08-02",
+          "url": "https://api.sci.gov.in/supremecourt/2024/17622/17622_2024_1_30_54391_Order_02-Aug-2024.pdf",
+          "type": "court",
+          "supports": "Court called the quid pro quo petitions assumptions at the present stage, held an SIT premature and inappropriate, and dismissed them.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "India's electoral bonds laundry: Corrupt firms paid parties, got cleansed",
+          "outlet": "Al Jazeera",
+          "date": "2024-04-04",
+          "url": "https://www.aljazeera.com/news/2024/4/4/indias-electoral-bonds-laundry-corrupt-firms-paid-parties-got-cleansed",
+          "type": "international",
+          "supports": "BJP spokesperson Zafar Islam's defence of the donations.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Electoral bonds: BJP's top donors include Megha, Keventer, Madanlal, Birla, Airtel, Vedanta, DLF",
+          "outlet": "The Quint",
+          "date": "2024-03",
+          "url": "https://www.thequint.com/news/politics/electoral-bonds-bjp-top-donors-megha-keventer-madanlal-birla-airtel-vedanta-dlf",
+          "type": "news",
+          "supports": "Rs 200 crore from Qwik to BJP on 5 January 2022.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Disclosure of Electoral Bonds: SBI purchase and redemption lists (submitted 21 March 2024)",
+          "outlet": "Election Commission of India",
+          "date": "2024-03-21",
+          "url": "https://www.eci.gov.in/disclosure-of-electoral-bonds",
+          "type": "govt",
+          "supports": "SBI lists: Qwik Supply Chain Rs 410 crore (BJP 375); Madanlal Ltd Rs 185.5 crore, all bought 8 to 10 May 2019 (BJP 175.5); Bharti Airtel about Rs 198 crore (BJP 197.4); DLF Commercial Developers Rs 130 crore (all BJP).",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "From Tata and MEIL to Vedanta, corporates dominate BJP's Rs 6,000 crore donations",
+          "outlet": "Newslaundry",
+          "date": "2025-12-23",
+          "url": "https://www.newslaundry.com/2025/12/23/from-tata-and-meil-to-vedanta-corporates-dominate-bjps-rs-6000-crore-donations",
+          "type": "news",
+          "supports": "BJP collected more than Rs 6,000 crore in 2024-25, about twelve times Congress. A receipts figure, not the bond total.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "qwik-supply-chain-rs-375-crore-to-bjp-reliance-directors",
+          "why": "Gave 15 times its profit"
+        },
+        {
+          "to": "sc-refuses-bond-quid-pro-quo-sit-and-aftermath",
+          "why": "Court declined to probe shell donors"
+        }
+      ],
+      "tags": [
+        "electoral-bonds",
+        "loss-making",
+        "shell-companies",
+        "airtel",
+        "reporters-collective",
+        "the-hindu"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "c-megha-engineering",
+      "name": "Megha Engineering and Infrastructures Ltd (MEIL)",
+      "type": "company",
+      "role": "Hyderabad infrastructure firm of P.V. Krishna Reddy. Second-largest electoral bond buyer, Rs 966 crore."
+    },
+    {
+      "id": "p-pv-krishna-reddy",
+      "name": "P.V. Krishna Reddy",
+      "type": "person",
+      "role": "Chairman of Megha Engineering and Infrastructures. Declined to answer questions on the bonds."
+    },
+    {
+      "id": "c-future-gaming",
+      "name": "Future Gaming and Hotel Services",
+      "type": "company",
+      "role": "Lottery firm of Santiago Martin. Largest electoral bond buyer, Rs 1,368 crore. Under ED investigation since 2019."
+    },
+    {
+      "id": "p-santiago-martin",
+      "name": "Santiago Martin",
+      "type": "person",
+      "role": "Coimbatore lottery businessman behind Future Gaming. Faces CBI and ED cases over Sikkim lottery sales."
+    },
+    {
+      "id": "c-prudent-electoral-trust",
+      "name": "Prudent Electoral Trust",
+      "type": "company",
+      "role": "Electoral trust that received Rs 100 crore from Future Gaming in March 2021. Gave most of its funds to the BJP."
+    },
+    {
+      "id": "c-vedanta",
+      "name": "Vedanta Ltd",
+      "type": "company",
+      "role": "Mining and oil group. Bought about Rs 400 crore of bonds; about Rs 230 crore went to the BJP."
+    },
+    {
+      "id": "c-dlf",
+      "name": "DLF Group",
+      "type": "company",
+      "role": "Real estate group. Bought about Rs 170 crore of bonds, all matched to the BJP."
+    },
+    {
+      "id": "c-shirdi-sai-electricals",
+      "name": "Shirdi Sai Electricals",
+      "type": "company",
+      "role": "Power equipment firm raided by Income Tax on 20 December 2023. Bought Rs 40 crore of bonds on 11 January 2024."
+    },
+    {
+      "id": "c-rungta-sons",
+      "name": "Rungta Sons",
+      "type": "company",
+      "role": "Firm raided by Income Tax on 7 December 2023. Bought Rs 100 crore of bonds in two lots."
+    },
+    {
+      "id": "c-navayuga-engineering",
+      "name": "Navayuga Engineering Company",
+      "type": "company",
+      "role": "Hyderabad contractor raided in 2018. Built the Silkyara tunnel. Bought Rs 55 crore of bonds."
+    },
+    {
+      "id": "c-hetero-group",
+      "name": "Hetero Group",
+      "type": "company",
+      "role": "Hyderabad drug maker raided by Income Tax in October 2021. Bought Rs 60 crore of bonds from April 2022."
+    },
+    {
+      "id": "c-torrent-group",
+      "name": "Torrent Group",
+      "type": "company",
+      "role": "Gujarat power and pharma group. Bought Rs 184 crore of bonds; Rs 137 crore went to the BJP."
+    },
+    {
+      "id": "c-qwik-supply-chain",
+      "name": "Qwik Supply Chain Pvt Ltd",
+      "type": "company",
+      "role": "Firm that bought Rs 410 crore of bonds, Rs 375 crore to the BJP. Some directors also direct Reliance entities."
+    },
+    {
+      "id": "c-reliance-industries",
+      "name": "Reliance Industries",
+      "type": "company",
+      "role": "Mukesh Ambani group. Denies that Qwik Supply Chain is its subsidiary."
+    },
+    {
+      "id": "c-haldia-energy",
+      "name": "Haldia Energy Ltd",
+      "type": "company",
+      "role": "Part of the RP-Sanjiv Goenka group. Bought Rs 377 crore of bonds. CBI booked it in March 2020."
+    },
+    {
+      "id": "c-larsen-toubro",
+      "name": "Larsen and Toubro",
+      "type": "company",
+      "role": "Engineering major. Disqualified from two MMRDA projects in 2025; the Supreme Court questioned why."
+    },
+    {
+      "id": "i-mmrda",
+      "name": "Mumbai Metropolitan Region Development Authority",
+      "type": "agency",
+      "role": "Maharashtra body that tendered the Thane-Borivali tunnel and the 2025 road tunnel and elevated road projects."
+    },
+    {
+      "id": "i-ed",
+      "name": "Enforcement Directorate",
+      "type": "agency",
+      "role": "Central agency that investigates money laundering and foreign exchange cases."
+    },
+    {
+      "id": "i-cbi",
+      "name": "Central Bureau of Investigation",
+      "type": "agency",
+      "role": "Central police agency that investigates corruption and major crimes."
+    },
+    {
+      "id": "i-income-tax",
+      "name": "Income Tax Department",
+      "type": "agency",
+      "role": "Central tax authority. Its searches and surveys are the raids matched against bond purchases."
+    },
+    {
+      "id": "i-supreme-court",
+      "name": "Supreme Court of India",
+      "type": "institution",
+      "role": "Struck down the bond scheme in February 2024. Refused an SIT into quid pro quo in August 2024."
+    },
+    {
+      "id": "s-electoral-bonds",
+      "name": "Electoral Bond Scheme",
+      "type": "scheme",
+      "role": "Anonymous party funding scheme from 2018 to 2024. SBI sold bonds; the Supreme Court struck it down."
+    },
+    {
+      "id": "p-narendra-modi",
+      "name": "Narendra Modi",
+      "type": "person",
+      "role": "Prime Minister since 2014. Defended the bond scheme as a success story in April 2024.",
+      "party": "party-bjp",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Official_Photograph_of_Prime_Minister_Narendra_Modi_Portrait.png?width=640",
+      "photoCredit": "Wikimedia Commons / Prime Minister's Office / GODL-India"
+    },
+    {
+      "id": "p-nirmala-sitharaman",
+      "name": "Nirmala Sitharaman",
+      "type": "person",
+      "role": "Union Finance Minister. Named in a Bengaluru complaint on bond extortion that the Karnataka High Court quashed.",
+      "party": "party-bjp",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Nirmala_Sitharaman_(cropped).jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Shyam1574 / CC BY-SA 3.0"
+    },
+    {
+      "id": "party-bjp",
+      "name": "Bharatiya Janata Party",
+      "type": "party",
+      "role": "Ruling party at the Centre since 2014. Largest recipient of electoral bonds."
+    },
+    {
+      "id": "party-tmc",
+      "name": "Trinamool Congress",
+      "type": "party",
+      "role": "West Bengal ruling party. Second-largest bond recipient; top recipient of Future Gaming and Goenka money."
+    },
+    {
+      "id": "party-dmk",
+      "name": "Dravida Munnetra Kazhagam",
+      "type": "party",
+      "role": "Tamil Nadu ruling party. Received Rs 509 crore from Future Gaming."
+    },
+    {
+      "id": "party-ysrcp",
+      "name": "YSR Congress Party",
+      "type": "party",
+      "role": "Andhra Pradesh party then in government. Received Rs 154 crore from Future Gaming."
+    },
+    {
+      "id": "party-brs",
+      "name": "Bharat Rashtra Samithi",
+      "type": "party",
+      "role": "Telangana party then in government. Received Rs 195 crore from MEIL."
+    },
+    {
+      "id": "party-inc",
+      "name": "Indian National Congress",
+      "type": "party",
+      "role": "Main national opposition party. Received Rs 125 crore from Vedanta."
+    },
+    {
+      "id": "party-bjd",
+      "name": "Biju Janata Dal",
+      "type": "party",
+      "role": "Odisha party then in government. Received Rs 40 crore from Vedanta."
+    },
+    {
+      "id": "party-tdp",
+      "name": "Telugu Desam Party",
+      "type": "party",
+      "role": "Andhra Pradesh party. Encashed Rs 40 crore of bonds bought by Shirdi Sai Electricals on 11 January 2024."
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "Which party encashed Future Gaming's roughly Rs 100 crore of bonds bought on 7 April 2022, five days after ED attached Rs 409.92 crore.",
+      "whatWasFound": "No opened page ties the 7 April 2022 tranche to a party; ECI redemption totals cannot be matched to that tranche, so the case should not attribute it.",
+      "sources": [
+        "https://www.adrindia.org/content/top-electoral-bond-purchasers-include-companies-raided-or-under-scanner"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Chennai Green Woods (Ramky Group, Rs 105 crore): party split.",
+      "whatWasFound": "Search summaries give conflicting party splits and the opened ADR page gives no party breakdown; the Rs 105 crore total and July 2021 Ramky raid are confirmed there.",
+      "sources": [
+        "https://www.thenewsminute.com/long-form/scores-of-companies-raided-by-central-agencies-bought-electoral-bonds"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "The Indian Express analyses (3 of top 5 donors under ED or I-T scrutiny; 26 companies, two-thirds bought bonds after a knock on the door).",
+      "whatWasFound": "The Indian Express article could not be fetched; only secondary reports repeat the 26-company figure, and the two-thirds headline is unconfirmed.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Business Standard: 41 firms facing probes gave Rs 2,471 crore to BJP, Rs 1,698 crore of it after raids.",
+      "whatWasFound": "Business Standard returned 403 and only a headline was seen; the Rs 2,471 crore figure is a petitioners' calculation (other reports give Rs 2,592 crore), not a finding.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Existing draft: Vedanta began buying on 16 April 2019 around environmental clearances for a Rajasthan expansion.",
+      "whatWasFound": "The Rajasthan approval linked to Vedanta's bond buying was a petroleum ministry licence extension granted on 27 October 2022, not an environmental clearance.",
+      "sources": [
+        "https://www.thequint.com/news/politics/electoral-bonds-days-after-approval-to-expand-project-in-rajasthan-vedanta-gave-rs-110-crore-to-bjp"
+      ],
+      "status": "false"
+    },
+    {
+      "claim": "Outcome of the January 2025 review petition against the 2 August 2024 order, and the Karnataka High Court reasons for quashing the Sitharaman case.",
+      "whatWasFound": "The opened Bar and Bench page gives no review outcome and no reasons for the quashing, and the search found no 2025 review filing.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Any agency case against Navayuga, DLF, Vedanta or MEIL that was closed or dropped after their donations.",
+      "whatWasFound": "No opened source shows a case against these firms closed after a donation; Al Jazeera only reports activists suggesting cold storage.",
+      "sources": [
+        "https://www.aljazeera.com/news/2024/4/4/indias-electoral-bonds-laundry-corrupt-firms-paid-parties-got-cleansed"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Whole RP-Sanjiv Goenka group gave TMC Rs 464 crore and BJP Rs 126 crore.",
+      "whatWasFound": "No source found gives the Rs 126 crore BJP total for the group; the ECI lists match only Haldia Energy (TMC Rs 281 crore, BJP Rs 81 crore), and the opened Wire page gave no group figures.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "CBI raided DLF in January 2019 and ED raided DLF in November 2023.",
+      "whatWasFound": "The Business Standard page returned HTTP 403 and ThePrint returned a bot check, so the 25 January 2019 CBI date rests on search snippets only and the November 2023 ED raid is unconfirmed.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "The ThePrint figure of Rs 185 crore of DLF bonds across three entities.",
+      "whatWasFound": "The ECI data shows DLF's three entities bought Rs 170 crore of electoral bonds, not Rs 185 crore.",
+      "sources": [
+        "https://www.eci.gov.in/disclosure-of-electoral-bonds"
+      ],
+      "status": "false"
+    },
+    {
+      "claim": "Whether the Rs 410 crore of Qwik bonds was funded by Reliance.",
+      "whatWasFound": "The ThePrint page returned a bot check; searches show only Reliance's ownership link, directors and denial, and no document on the source of Qwik's funds.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Torrent, Zydus and other pharma firms gave in return for regulatory leniency.",
+      "whatWasFound": "The opened Scroll article reports only regulatory inaction and bond timing, and offers the favour idea as speculation by analysts; no source shows a favour.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Review of the 2 Aug 2024 SC order dismissed on 26 March 2025",
+      "whatWasFound": "The search gave no dated dismissal order, and the Business Standard page returned HTTP 403, so the 26 March 2025 date could not be confirmed.",
+      "sources": [
+        "https://www.business-standard.com/india-news/sc-rejects-plea-to-review-ruling-on-electoral-bonds-fund-confiscation-125040400601_1.html"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Future Gaming: ED prosecution complaint against the firm and 14 others, 22 Sept 2023",
+      "whatWasFound": "Only ThePrint reported it, and ThePrint was not readable from this run (Cloudflare challenge; Wayback rate-limited). Removed from the page. Needs an ED or court record.",
+      "sources": []
+    },
+    {
+      "claim": "Prudent Electoral Trust: 84 percent of Rs 245 crore to BJP in 2021 (Newslaundry 76 percent overall)",
+      "whatWasFound": "The 84 percent figure is TNM-NL, for 2021. The 76 percent Newslaundry figure over the period was not re-checked. Prudent is a trust, not an ECI bond buyer, so bond rows cannot confirm it.",
+      "sources": []
+    },
+    {
+      "claim": "Qwik Supply Chain: Rs 385 crore to BJP (Hans India, ThePrint)",
+      "whatWasFound": "ECI data shows Qwik Supply Chain bonds redeemed by the BJP for Rs 375 crore, not Rs 385 crore.",
+      "sources": [
+        "https://www.eci.gov.in/disclosure-of-electoral-bonds"
+      ],
+      "status": "false"
+    },
+    {
+      "claim": "Dr Reddy's: Income Tax raid on an employee in November 2023",
+      "whatWasFound": "Scroll reports a November 2023 raid on an employee of a donor, but the company named in the text checked is not clear. The page does not name the firm.",
+      "sources": []
+    },
+    {
+      "claim": "Navayuga: government panel put the Silkyara collapse on NHIDCL and the contractor",
+      "whatWasFound": "ThePrint returned a Cloudflare check and the article text could not be read, so the panel finding is not confirmed from an opened page.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Haldia Energy: CBI booked the firm in March 2020",
+      "whatWasFound": "The opened Quint page does not state the March 2020 CBI booking, and the search summary alone does not confirm it.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Shirdi Sai: \"headquarters\" raid location and \"nobody has asked the firms\"",
+      "whatWasFound": "Deccan Chronicle places the raid at the Kadapa factory and the Hyderabad office, and no source supports the claim that nobody asked the firms.",
+      "sources": [],
+      "status": "dropped"
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "hetero-pharma-raid-then-bonds-and-drug-firms",
+      "lead": "Aurobindo Pharma bought Rs 5 crore of bonds 5 days after director Sarath Reddy's ED arrest on 10 Nov 2022, and became approver in June 2023 (covered by r04 agency-delhi)."
+    },
+    {
+      "from": "raid-then-bond-36-firms-4392-crore",
+      "lead": "Jindal Steel and Power (ED raids April 2022, Rs 123 crore of bonds); Naveen Jindal joined BJP in 2024 (r02 washing-rest). Check whether the BJP amount is on record."
+    },
+    {
+      "from": "dlf-cbi-raid-then-rs-170-crore-bonds-to-bjp",
+      "lead": "The Haryana government defended the DLF-Vadra land deal in court in April 2023 (Robert Vadra cases, agency-raj)."
+    },
+    {
+      "from": "navayuga-2018-it-raid-55-crore-bonds-silkyara",
+      "lead": "Silkyara tunnel collapse of 12 November 2023, built by Navayuga (r14 collapse). Adani Ports also bought Krishnapatnam port from the Navayuga group in April 2021 for Rs 2,800 crore (r08 adani-india)."
+    },
+    {
+      "from": "qwik-supply-chain-rs-375-crore-to-bjp-reliance-directors",
+      "lead": "Reliance-linked donor with overlapping directors; Reliance denies ownership (r10 ambani-cronies)."
+    },
+    {
+      "from": "raid-then-bond-36-firms-4392-crore",
+      "lead": "Chennai Green Woods (Rs 105 crore, Ramky raid July 2021) is owned by a YSRCP Rajya Sabha MP. Jagan Reddy cases and YSRCP support for BJP bills (r03 deals)."
+    },
+    {
+      "from": "future-gaming-ed-probe-bonds-who-got-what",
+      "lead": "Prudent Electoral Trust took Rs 100 crore from Future Gaming and gave most of its funds to the BJP (r07 bonds-design, electoral trusts)."
+    },
+    {
+      "from": "sc-refuses-bond-quid-pro-quo-sit-and-aftermath",
+      "lead": "Feb 2024 strike-down judgment, SBI stalling and BJP total share (r07 bonds-design)."
+    },
+    {
+      "from": "meil-megha-bonds-it-search-tunnel-contracts",
+      "lead": "Business Today reported chairman Reddy holds a stake in TV9 through an SPV (r19/r20 media ownership). MEIL won a media gag order in a defamation suit; Telangana High Court set it aside and the Supreme Court refused to revive it in Dec 2025 (r20 muzzled)."
+    },
+    {
+      "from": "raid-then-bond-36-firms-4392-crore",
+      "lead": "Hero MotoCorp: IT raid March 2022, ED seized assets August 2023, Rs 20 crore of bonds on 7 October 2022 (agency-raj)."
+    },
+    {
+      "from": "sc-refuses-bond-quid-pro-quo-sit-and-aftermath",
+      "lead": "Al Jazeera (Feb 2026): Tata-backed Progressive Electoral Trust gave about 83 percent to BJP and donated on 2 April 2024, weeks after two semiconductor approvals; Murugappa-linked Triumph Electoral Trust gave all to BJP after CG Power plant approval in Feb 2024 (r07 electoral trusts)."
+    },
+    {
+      "from": "hetero-pharma-raid-then-bonds-and-drug-firms",
+      "lead": "BRS nominated Hetero chairman Partha Saradhi Reddy to the Rajya Sabha in June 2022 (r03 deals, BRS)."
+    },
+    {
+      "from": "shirdi-sai-rungta-raided-december-2023-bonds-january-2024",
+      "lead": "Shirdi Sai Electricals bonds went to TDP; TDP later allied with BJP in 2024 (r03 deals)."
+    }
+  ]
+}

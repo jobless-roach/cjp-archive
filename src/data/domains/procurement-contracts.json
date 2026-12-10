@@ -1,0 +1,1444 @@
+{
+  "domain": "procurement-contracts",
+  "domainLabel": "Procurement, Regulation & Public Trusts",
+  "description": "Verified judicial orders, CAG audit findings, regulatory orders, RTI disclosures, investigative journalism, and official government and corporate rebuttals across five major cases involving defense procurement, conglomerate regulation, airport privatization, non-RTI public trusts, and surveillance oversight (2014–2026).",
+  "lastUpdated": "2026-12-07",
+  "cases": [
+    {
+      "id": "rafale-fighter-jet-procurement",
+      "domain": "procurement-contracts",
+      "title": "36 Rafale Fighter Jet Inter-Governmental Procurement",
+      "subtitle": "2016 India–France IGA pricing, MoD parallel-negotiation records, CAG audit, Supreme Court dismissals & French judicial inquiry",
+      "period": "2015–2021",
+      "locationOrScope": "India–France (Ministry of Defence / Indian Air Force / Dassault Aviation)",
+      "legalStatus": "Court Dismissed / Clean Chit",
+      "amountDisputedOrInvolved": "€7.87 billion (36-aircraft 2016 IGA package); CAG Audit No. 3 of 2019 calculated 2.86% overall saving and 17.08% saving on India-Specific Enhancements versus 2007 audit-aligned MMRCA baseline",
+      "summary": "Following Prime Minister Narendra Modi's April 10, 2015 announcement in Paris to procure 36 Rafale aircraft in fly-away condition—replacing the stalled 2007 126-aircraft MMRCA tender—India and France signed a €7.87 billion Inter-Governmental Agreement (IGA) on September 23, 2016. Public interest litigations challenging the pricing, decision-making process, and Indian Offset Partner selection were dismissed by the Supreme Court of India on December 14, 2018 and in review on November 14, 2019, while CAG Report No. 3 of 2019 assessed overall pricing as 2.86% lower than the audit-aligned 2007 benchmark. Meanwhile, leaked Ministry of Defence (MoD) notes published by The Hindu (February 2019) documented internal objections to parallel PMO discussions, and French investigative outlet Mediapart reported in 2021 on French Anti-Corruption Agency (AFA) findings of a €1 million payment by Dassault and the June 2021 opening of a French PNF judicial inquiry.",
+      "primaryFindings": [
+        "On December 14, 2018, a three-judge Supreme Court bench led by CJI Ranjan Gogoi in Manohar Lal Sharma v. Narendra Damodardas Modi dismissed petitions for a court-monitored probe, holding that judicial review in defence procurement is narrow and finding no ground to doubt the decision-making process, pricing, or offset selection.",
+        "On February 8, 2019, The Hindu published internal MoD records—including a November 24, 2015 note by Defence Secretary/MoD officials objecting that parallel negotiations conducted by the PMO had weakened the Indian Negotiating Team's position—alongside dissent notes from three domain experts on pricing and sovereign/bank guarantees.",
+        "On February 13, 2019, CAG Performance Audit Report No. 3 of 2019 (Capital Acquisition in Indian Air Force) tabled in Parliament found the 2016 36-aircraft IGA package 2.86% cheaper overall and 17.08% cheaper on India-Specific Enhancements than the audit-aligned 2007 bid, while noting that accepting a French 'Letter of Comfort' instead of a commercial/sovereign bank guarantee yielded cost savings to Dassault Aviation.",
+        "On November 14, 2019, the Supreme Court dismissed review petitions (Yashwant Sinha v. CBI), holding that internal file dissents do not invalidate final Cabinet Committee on Security decisions.",
+        "In April–July 2021, Mediapart (reported in India by The Hindu and National Herald) revealed French Anti-Corruption Agency (AFA) audit flags over €1 million paid by Dassault Aviation for 50 unverified Rafale model replicas and reported that France's Parquet National Financier (PNF) opened an independent judicial investigation in June 2021."
+      ],
+      "officialResponseAndDefense": "The Ministry of Defence and Press Information Bureau (PIB Releases PRID 1519514 and PRID 1591674) maintained that itemised weapon and avionics pricing could not be publicly disclosed under Article 10 of the 2008/2016 India–France classified-information agreement without compromising operational national security, while approximate package costs were shared with Parliament and full pricing was placed before the Supreme Court and CAG. Following the November 14, 2019 Supreme Court dismissal of review petitions, the MoD stated that the Court had brought finality to 'an exercise of vilification' that risked harming armed forces' morale, reiterating that the IGA expedited Indian Air Force combat readiness compared to the inconclusive 126-aircraft MMRCA process and that offset partner selection rested independently with the OEM under Defence Procurement Procedure rules.",
+      "whyUnderReportedOrObscured": "Item-wise commercial pricing, benchmark spreadsheets, and inter-ministerial negotiation annexes were redacted in the public CAG report and withheld from open Parliament debate under bilateral Article 10 secrecy clauses, creating an extended gap between public political summaries and full contractual benchmarks until partial MoD dissent notes and French AFA documents surfaced in investigative press reports.",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "The 2016 IGA secured faster delivery of 36 combat-ready Rafale jets at 2.86% overall savings and 17.08% lower India-Specific Enhancement costs, with complete judicial exoneration by the Supreme Court in 2018 and 2019.",
+        "mainstreamOutletsOrStatements": "Ministry of Defence / PIB Press Releases (Feb 2018, Nov 2019), Parliamentary debates, Sansad TV ('The Big Picture'), and government ministerial briefings.",
+        "primaryRecordOrIndependentFinding": "CAG Report No. 3 of 2019 confirmed the 2.86% audit-aligned benchmark figure alongside bank-guarantee waivers, while The Hindu's leaked MoD notes documented parallel PMO negotiations and Mediapart/PNF investigations flagged €1 million Dassault accounting entries in France.",
+        "independentSourceIds": [
+          "rafale-src-2",
+          "rafale-src-3",
+          "rafale-src-6",
+          "rafale-src-7"
+        ],
+        "officialSourceIds": [
+          "rafale-src-1",
+          "rafale-src-4",
+          "rafale-src-5",
+          "rafale-src-8"
+        ],
+        "framingGapSummary": "Official framing highlighted the Supreme Court dismissals and headline 2.86%/17.08% CAG figures as complete closure, whereas independent journalism and audit texts emphasized redacted pricing tables, parallel PMO negotiation memos, waiver of sovereign bank guarantees, and the subsequent 2021 French judicial inquiry."
+      },
+      "timeline": [
+        {
+          "date": "2015-04-10",
+          "title": "PM announces 36-jet Rafale IGA in Paris",
+          "description": "During an official visit to France, PM Narendra Modi announces India will procure 36 Rafale fighter jets in fly-away condition via an Inter-Governmental Agreement, superseding the stalled 126-jet MMRCA tender.",
+          "sourceId": "rafale-src-1"
+        },
+        {
+          "date": "2015-11-24",
+          "title": "MoD internal note flags PMO parallel negotiations",
+          "description": "Internal Ministry of Defence note later published by The Hindu objects that parallel parleys by the PMO weakened the negotiating position of the MoD and Indian Negotiating Team.",
+          "sourceId": "rafale-src-3"
+        },
+        {
+          "date": "2016-09-23",
+          "title": "India and France sign €7.87 billion Rafale IGA",
+          "description": "Inter-Governmental Agreement for 36 Rafale aircraft, weapons, and India-Specific Enhancements signed in New Delhi, governed by Article 10 classified-information protections.",
+          "sourceId": "rafale-src-2"
+        },
+        {
+          "date": "2018-02-07",
+          "title": "MoD cites bilateral secrecy against detailed price disclosure",
+          "description": "PIB Press Release PRID 1519514 states that disclosing itemised Rafale pricing would compromise national security and breach the India–France security agreement.",
+          "sourceId": "rafale-src-8"
+        },
+        {
+          "date": "2018-12-14",
+          "title": "Supreme Court dismisses PILs seeking probe",
+          "description": "Three-judge bench in Manohar Lal Sharma v. Narendra Damodardas Modi declines to order a court-monitored inquiry into decision-making, pricing, or offset selection.",
+          "sourceId": "rafale-src-1"
+        },
+        {
+          "date": "2019-02-08",
+          "title": "The Hindu publishes leaked MoD dissent records",
+          "description": "N. Ram's investigation reveals November 2015 MoD objections to PMO parallel talks and INT domain-expert dissents on pricing and guarantee waivers.",
+          "sourceId": "rafale-src-3"
+        },
+        {
+          "date": "2019-02-13",
+          "title": "CAG Report No. 3 of 2019 tabled in Parliament",
+          "description": "CAG performance audit calculates 2.86% overall price saving and 17.08% ISE savings versus audit-aligned 2007 MMRCA bid, while noting bank-guarantee waiver gains for Dassault.",
+          "sourceId": "rafale-src-2"
+        },
+        {
+          "date": "2019-11-14",
+          "title": "Supreme Court dismisses Rafale review petitions",
+          "description": "Apex court rejects review petitions in Yashwant Sinha v. CBI; MoD welcomes verdict via PIB Release PRID 1591674.",
+          "sourceId": "rafale-src-5"
+        },
+        {
+          "date": "2021-04-05",
+          "title": "Mediapart reports €1 million AFA audit finding",
+          "description": "French portal Mediapart reports that French Anti-Corruption Agency (AFA) auditors flagged €1 million paid by Dassault for 50 unverified Rafale jet replica models.",
+          "sourceId": "rafale-src-6"
+        },
+        {
+          "date": "2021-11-08",
+          "title": "French PNF judicial probe developments reported",
+          "description": "Following a June 2021 judicial inquiry opened by France's Parquet National Financier (PNF), Mediapart publishes alleged false-invoice documents reviewed by French prosecutors.",
+          "sourceId": "rafale-src-7"
+        }
+      ],
+      "entityIds": [
+        "supreme-court-india",
+        "cag",
+        "ministry-of-defence",
+        "pmo",
+        "indian-air-force",
+        "dassault-aviation",
+        "reliance-group",
+        "narendra-modi",
+        "parliament-of-india",
+        "pib",
+        "cbi",
+        "the-hindu",
+        "mediapart",
+        "french-pnf"
+      ],
+      "sources": [
+        {
+          "id": "rafale-src-1",
+          "title": "Manohar Lal Sharma vs Narendra Damodardas Modi on 14 December, 2018",
+          "publisher": "Supreme Court of India / Indian Kanoon",
+          "date": "2018-12-14",
+          "type": "court_order",
+          "url": "https://indiankanoon.org/doc/95183857/",
+          "excerpt": "Three-judge bench dismissed writ petitions seeking CBI/court-monitored probe into 36 Rafale procurement, holding judicial review in defense acquisitions is confined to Wednesbury unreasonableness or mala fides."
+        },
+        {
+          "id": "rafale-src-2",
+          "title": "Report No. 3 of 2019: Capital Acquisition in Indian Air Force (Performance Audit)",
+          "publisher": "Comptroller and Auditor General of India (via CHRI Archive)",
+          "date": "2019-02-13",
+          "type": "primary_audit",
+          "url": "https://www.humanrightsinitiative.org/download/C&AG-AirForce-CapitalAcq-PerfAudit-Report3-2019.pdf",
+          "excerpt": "Volume II evaluates the 2016 €7.87 billion IGA for 36 Rafale jets, computing a 2.86% overall saving and 17.08% India-Specific Enhancements saving against the audit-aligned 2007 benchmark while detailing Letter of Comfort terms."
+        },
+        {
+          "id": "rafale-src-3",
+          "title": "Defence Ministry protested against PMO undermining Rafale negotiations",
+          "publisher": "The Hindu",
+          "date": "2019-02-08",
+          "type": "investigative_report",
+          "url": "https://www.thehindu.com/news/national/defence-ministry-protested-against-pmo-undermining-rafale-negotiations/article61543714.ece",
+          "excerpt": "N. Ram reports on an internal November 24, 2015 Ministry of Defence file note objecting that parallel negotiations by the PMO weakened the position of the MoD and Indian Negotiating Team."
+        },
+        {
+          "id": "rafale-src-4",
+          "title": "Supreme Court's Judgment on Review Petitions on Rafale Fighter Aircraft Procurement (PRID 1591674)",
+          "publisher": "Press Information Bureau / Ministry of Defence",
+          "date": "2019-11-14",
+          "type": "official_rebuttal",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1591674&reg=48&lang=2",
+          "excerpt": "Official Ministry of Defence statement welcoming the Supreme Court's rejection of review petitions on merits and defending the integrity of the defense acquisition process."
+        },
+        {
+          "id": "rafale-src-5",
+          "title": "Yashwant Sinha vs Central Bureau Of Investigation on 14 November, 2019",
+          "publisher": "Supreme Court of India / Indian Kanoon",
+          "date": "2019-11-14",
+          "type": "court_order",
+          "url": "https://indiankanoon.org/doc/26499003/",
+          "excerpt": "Supreme Court dismisses review petitions against the December 2018 Rafale verdict, ruling there was no error apparent on the face of the record requiring a CBI investigation."
+        },
+        {
+          "id": "rafale-src-6",
+          "title": "Rafale deal: French anti-corruption agency AFA found Dassault paid 1 million euros to middleman: report",
+          "publisher": "The Hindu (citing Mediapart)",
+          "date": "2021-04-05",
+          "type": "investigative_report",
+          "url": "https://www.thehindu.com/news/national/rafale-deal-french-anti-corruption-agency-afa-found-dassault-paid-1-million-euros-to-middleman-report/article34243196.ece",
+          "excerpt": "Summary of Mediapart investigation into French Anti-Corruption Agency (AFA) inspection records questioning €1 million booked by Dassault Aviation for 50 large Rafale model replicas."
+        },
+        {
+          "id": "rafale-src-7",
+          "title": "New evidence of kickbacks in Rafale deal published by French journal Mediapart",
+          "publisher": "National Herald (citing Mediapart)",
+          "date": "2021-11-08",
+          "type": "investigative_report",
+          "url": "https://www.nationalheraldindia.com/india/new-evidence-of-kickbacks-in-rafale-deal-published-by-french-journal-mediapart",
+          "excerpt": "Covers Mediapart disclosures following the June 2021 decision by France's Parquet National Financier (PNF) to open a judicial corruption probe into the 2016 Rafale contract."
+        },
+        {
+          "id": "rafale-src-8",
+          "title": "Information Relating to Inter-Governmental Agreement on Rafale (PRID 1519514)",
+          "publisher": "Press Information Bureau / Ministry of Defence",
+          "date": "2018-02-07",
+          "type": "official_rebuttal",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1519514&reg=48&lang=2",
+          "excerpt": "Ministry of Defence release rejecting pricing allegations and citing Article 10 bilateral security confidentiality against item-wise public disclosure."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-rafale-img",
+          "kind": "image",
+          "title": "Indian Air Force Dassault Rafale DH (RB005)",
+          "caption": "Two-seater Indian Air Force Dassault Rafale DH (RB-005) during pre-delivery flight testing at Bordeaux-Mérignac Airport, February 24, 2021.",
+          "url": "/media/procurement/rafale-iaf.jpg",
+          "thumbnailUrl": "/media/procurement/rafale-iaf.jpg",
+          "sourceName": "Wikimedia Commons (Dylan Agbagni)",
+          "date": "2021-02-24",
+          "licenseOrAttribution": "CC0 1.0 Universal Public Domain Dedication — Dylan Agbagni via Wikimedia Commons (File:RB005_-_Dassault_Rafale_-_Indian_Air_Force_-_50976863128.jpg)"
+        },
+        {
+          "id": "med-rafale-cag-pdf",
+          "kind": "document",
+          "title": "CAG Performance Audit Report No. 3 of 2019 (Full PDF)",
+          "caption": "Official Comptroller and Auditor General of India Performance Audit on Capital Acquisition in Indian Air Force, including Volume II assessment of 36 Rafale procurement.",
+          "url": "https://www.humanrightsinitiative.org/download/C&AG-AirForce-CapitalAcq-PerfAudit-Report3-2019.pdf",
+          "sourceName": "CAG of India / CHRI Archive",
+          "date": "2019-02-13",
+          "licenseOrAttribution": "Public Audit Record tabled in Parliament (archived by Commonwealth Human Rights Initiative)"
+        },
+        {
+          "id": "med-rafale-video",
+          "kind": "video",
+          "title": "The Big Picture - Rafale deal: What does it entail?",
+          "caption": "Parliamentary broadcaster Sansad TV panel discussion examining the 36-aircraft Rafale procurement terms, CAG findings, and national security arguments.",
+          "url": "https://www.youtube.com/watch?v=doPdOa_OkZc",
+          "thumbnailUrl": "https://i.ytimg.com/vi/doPdOa_OkZc/hqdefault.jpg",
+          "sourceName": "Sansad TV (YouTube)",
+          "date": "2019-02-15",
+          "licenseOrAttribution": "Sansad TV official broadcast archive via YouTube"
+        }
+      ],
+      "tags": [
+        "defense-procurement",
+        "cag-audit",
+        "supreme-court",
+        "rafale",
+        "iga",
+        "national-security"
+      ]
+    },
+    {
+      "id": "adani-regulatory-probes-hindenburg-doj",
+      "domain": "procurement-contracts",
+      "title": "Adani Group: DRI Coal Probes, Hindenburg/OCCRP, SEBI & U.S. DOJ Proceedings",
+      "subtitle": "2016 DRI coal over-invoicing notices, 2023 Hindenburg/OCCRP/FT investigations, SC Jan 2024 verdict, SEBI Sept 2025 orders & 2024–2026 U.S. filings",
+      "period": "2014–2026",
+      "locationOrScope": "India, Mauritius, Singapore & United States (SEBI / DRI / Supreme Court / U.S. EDNY)",
+      "legalStatus": "SC Ruling Issued",
+      "amountDisputedOrInvolved": "~₹29,000 crore industry-wide DRI coal over-invoicing probe (2016); >$100 billion temporary market-cap wipeout (Jan 2023); $265 million alleged SECI bribery scheme & $18 million SEC civil consent penalties (2024–2026)",
+      "summary": "Regulatory and legal scrutiny of the Adani Group spans three distinct tracks from 2014 to 2026: (1) a March 2016 Directorate of Revenue Intelligence (DRI) alert alleging ~₹29,000 crore in Indonesian coal over-invoicing across roughly 40 power importers, whose overseas Letters Rogatory the Bombay High Court quashed in October 2019 before a December 2023 Delhi High Court PIL order; (2) January 2023 Hindenburg Research and August/October 2023 OCCRP and Financial Times allegations of offshore FPI opacity and undisclosed related-party transactions, leading to the Supreme Court's January 3, 2024 ruling in Vishal Tiwari v. Union of India declining SIT transfer and SEBI's September 18, 2025 final orders finding allegations against Adicorp Enterprises, Milestone Tradelinks, and Rehvar Infrastructure not established; and (3) November 20, 2024 U.S. DOJ criminal and SEC civil actions alleging a $265 million solar-contract bribery scheme, which ended in 2026 via U.S. DOJ criminal dismissal with prejudice and $18 million in SEC civil consent penalties paid without admission or denial.",
+      "primaryFindings": [
+        "In March 2016, the DRI issued General Alert Circular No. 11/2016/CI investigating ~₹29,000 crore in alleged over-valuation of Indonesian coal imports routed via Dubai/Singapore intermediaries across ~40 firms; on October 17, 2019 the Bombay High Court quashed DRI Letters Rogatory issued against Adani Enterprises, while on December 19, 2023 the Delhi High Court directed CBI/DRI action on a PIL.",
+        "On January 24, 2023, Hindenburg Research accused the Adani Group of stock manipulation, undisclosed related-party transactions, and offshore Mauritius/UAE shell-entity holdings, wiping out over $100 billion in market capitalization; OCCRP (August 31, 2023) and Financial Times (October 12, 2023) published follow-up investigations on FPI ownership and coal import invoices.",
+        "On May 6, 2023 (released May 19, 2023), the Supreme Court-appointed Justice A.M. Sapre Expert Committee reported that it was not possible to conclude there was a regulatory failure by SEBI on price manipulation, while noting FPI ultimate-beneficial-owner tracking challenges; on January 3, 2024, the Supreme Court in Vishal Tiwari v. Union of India declined to transfer probes to an SIT or CBI and noted SEBI had completed 22 of 24 investigations.",
+        "On September 18, 2025, SEBI issued final orders (WTM/KV/CFID/CFID-TPD/31671/2025-26 and WTM/KV/CFID/CFID-SEC1/31672/2025-26) closing proceedings regarding transactions with Adicorp Enterprises, Milestone Tradelinks, and Rehvar Infrastructure, concluding that RPT violations were not established and loans had been repaid with interest.",
+        "On November 20, 2024, the U.S. DOJ (EDNY) and SEC charged Gautam Adani, Sagar Adani, and co-defendants over an alleged $265 million SECI solar-contract bribery scheme and bond-offering disclosures; in May–August 2026, U.S. federal courts dismissed the DOJ criminal indictment with prejudice while entering SEC civil consent judgments totaling $18 million ($6 million Gautam Adani, $12 million Sagar Adani) without admitting or denying wrongdoing."
+      ],
+      "officialResponseAndDefense": "The Adani Group issued a 413-page rebuttal on January 29, 2023 dismissing Hindenburg's claims as 'nothing but a lie' and characterizing the short-seller report as a 'calculated attack on India' intended to profit from a manufactured market downturn. On coal valuation allegations, Adani emphasized that the 2016 DRI circular named roughly 40 public and private power importers, that independent customs tribunals and the Bombay High Court ruled against DRI over-invoicing claims, and that coal tenders were competitively bid. Regarding the November 2024 U.S. indictment, Adani Green Energy called the charges 'baseless' and later pointed to SEBI's September 2025 exoneration orders and the 2026 permanent dismissal of the U.S. DOJ criminal case as vindication of its governance and compliance framework.",
+      "whyUnderReportedOrObscured": "Complex cross-border corporate structures across Mauritius, Singapore, and UAE FPIs, paired with multi-jurisdictional litigation (DRI customs tribunals, Bombay/Delhi High Courts, SEBI quasi-judicial dockets, and U.S. EDNY filings), caused public coverage to oscillate sharply between sensational short-seller claims and fragmented legal/regulatory resolutions across 2016–2026.",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "Successive probes by the Justice Sapre Expert Committee, the Supreme Court (Jan 2024), SEBI's final orders (Sept 2025), and the dismissal of U.S. DOJ criminal charges (2026) established no systemic regulatory failure or proven RPT/MPS manipulation, exposing short-seller and foreign press campaigns as financially or politically motivated.",
+        "mainstreamOutletsOrStatements": "Adani Group 413-page rebuttal (Jan 2023), SEBI final WTM orders (Sept 2025), Supreme Court Vishal Tiwari judgment (Jan 2024), and Indian business television debates.",
+        "primaryRecordOrIndependentFinding": "DRI 2016 coal-import notices, Hindenburg/OCCRP/FT investigative disclosures, Justice Sapre Committee observations on post-2018 FPI UBO disclosure amendments, and the 2024 U.S. DOJ/SEC pleadings (culminating in $18M civil consent penalties alongside criminal dismissal) highlight persistent cross-border disclosure and governance questions.",
+        "independentSourceIds": [
+          "adani-src-1",
+          "adani-src-2",
+          "adani-src-4",
+          "adani-src-6",
+          "adani-src-7"
+        ],
+        "officialSourceIds": [
+          "adani-src-3",
+          "adani-src-5",
+          "adani-src-8",
+          "adani-src-9",
+          "adani-src-10"
+        ],
+        "framingGapSummary": "Corporate and pro-market framing spotlighted final clean chits from SEBI and the 2026 DOJ dismissal as total vindication, whereas investigative and legal reporting focused on structural FPI beneficial-ownership rule changes noted by the Sapre panel, multi-year customs litigation, and the $18 million SEC civil settlement."
+      },
+      "timeline": [
+        {
+          "date": "2019-10-17",
+          "title": "Bombay High Court quashes DRI Letters Rogatory in coal probe",
+          "description": "Following DRI's 2016 General Alert Circular on ~₹29,000 crore coal import valuation across ~40 firms, Bombay High Court rules in favour of Adani Enterprises and quashes overseas Letters Rogatory.",
+          "sourceId": "adani-src-1"
+        },
+        {
+          "date": "2023-01-29",
+          "title": "Adani issues 413-page rebuttal to Hindenburg Research",
+          "description": "Days after Hindenburg's January 24, 2023 fraud and stock-manipulation report triggered a >$100B sell-off, Adani publishes a 413-page rebuttal calling the claims a 'calculated attack on India'.",
+          "sourceId": "adani-src-3"
+        },
+        {
+          "date": "2023-05-19",
+          "title": "Supreme Court releases Justice Sapre Expert Committee report",
+          "description": "Report dated May 6, 2023 finds no basis to conclude SEBI regulatory failure on price manipulation, while flagging FPI beneficial-ownership rule ambiguities.",
+          "sourceId": "adani-src-5"
+        },
+        {
+          "date": "2023-10-13",
+          "title": "Financial Times & OCCRP coal/FPI reports weigh on Adani shares",
+          "description": "Following OCCRP's August 31, 2023 offshore investor report, Financial Times (Oct 12) publishes customs invoice allegations regarding Indonesian coal imports.",
+          "sourceId": "adani-src-4"
+        },
+        {
+          "date": "2023-12-19",
+          "title": "Delhi High Court directs CBI/DRI action on coal over-invoicing PIL",
+          "description": "Delhi High Court orders investigative agencies to look into over-invoicing allegations raised in public interest litigation involving power importers.",
+          "sourceId": "adani-src-2"
+        },
+        {
+          "date": "2024-01-03",
+          "title": "Supreme Court declines SIT transfer in Vishal Tiwari v. Union of India",
+          "description": "Three-judge bench led by CJI D.Y. Chandrachud rejects plea to transfer probe from SEBI, notes SEBI completed 22 of 24 investigations, and rules unverified media reports cannot establish regulatory failure.",
+          "sourceId": "adani-src-6"
+        },
+        {
+          "date": "2024-11-20",
+          "title": "U.S. DOJ unseals criminal indictment & SEC files civil charges",
+          "description": "U.S. Attorney (EDNY) and SEC allege Gautam Adani, Sagar Adani, and executives concealed a $265 million Indian solar-contract bribery scheme from U.S. bond investors; Adani calls charges 'baseless'.",
+          "sourceId": "adani-src-7"
+        },
+        {
+          "date": "2025-09-18",
+          "title": "SEBI issues final orders clearing Adicorp & Milestone/Rehvar matters",
+          "description": "SEBI Whole Time Member orders WTM/KV/CFID/CFID-TPD/31671/2025-26 and 31672/2025-26 hold Hindenburg-linked RPT allegations not established.",
+          "sourceId": "adani-src-8"
+        },
+        {
+          "date": "2026-05-18",
+          "title": "U.S. DOJ drops criminal charges; SEC enters civil consent judgment",
+          "description": "Following May 2026 SEC consent motions ($6M Gautam Adani, $12M Sagar Adani civil penalties without admitting/denying), U.S. DOJ drops criminal charges and federal court dismisses case with prejudice in mid-2026.",
+          "sourceId": "adani-src-10"
+        }
+      ],
+      "entityIds": [
+        "supreme-court-india",
+        "delhi-high-court",
+        "bombay-high-court",
+        "sebi",
+        "dri",
+        "cbi",
+        "adani-group",
+        "gautam-adani",
+        "sagar-adani",
+        "hindenburg-research",
+        "occrp",
+        "us-doj",
+        "us-sec",
+        "dy-chandrachud",
+        "the-hindu",
+        "indian-express",
+        "scroll-in",
+        "newslaundry"
+      ],
+      "sources": [
+        {
+          "id": "adani-src-1",
+          "title": "DRI's Rs 29,000-cr coal case: Bombay HC rules in favour of Adani Enterprises",
+          "publisher": "The Indian Express",
+          "date": "2019-10-17",
+          "type": "investigative_report",
+          "url": "https://indianexpress.com/article/business/companies/dris-29000-cr-coal-case-bombay-hc-rules-in-favour-of-adani-enterprises-6074433/",
+          "excerpt": "Covers the 2016 DRI coal over-invoicing investigation estimated at ₹29,000 crore across roughly 40 importers and the Bombay High Court order quashing DRI's Letters Rogatory."
+        },
+        {
+          "id": "adani-src-2",
+          "title": "Delhi High Court orders CBI, DRI to probe allegations of over-invoicing by Adani, Essar groups",
+          "publisher": "Scroll.in",
+          "date": "2023-12-19",
+          "type": "court_order",
+          "url": "https://scroll.in/latest/1060834/delhi-high-court-orders-cbi-dri-to-probe-allegations-of-over-invoicing-by-adani-essar-groups",
+          "excerpt": "Reports the December 19, 2023 Delhi High Court directive on public interest litigation concerning imported coal over-invoicing allegations."
+        },
+        {
+          "id": "adani-src-3",
+          "title": "Adani's 413-page reply to Hindenburg after $51 billion wipeout",
+          "publisher": "The Times of India",
+          "date": "2023-01-30",
+          "type": "official_rebuttal",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/adanis-413-page-reply-to-hindenburg-after-51-billion-wipeout/articleshow/97429377.cms",
+          "excerpt": "Documents Adani Group's 413-page response rejecting Hindenburg's January 24, 2023 allegations as 'nothing but a lie' and a 'calculated attack on India'."
+        },
+        {
+          "id": "adani-src-4",
+          "title": "Adani Group shares fall after media report on alleged over-invoicing of coal imports",
+          "publisher": "The Hindu",
+          "date": "2023-10-13",
+          "type": "investigative_report",
+          "url": "https://www.thehindu.com/business/markets/adani-group-shares-fall-after-media-report-on-alleged-over-invoicing-of-coal-imports/article67415613.ece",
+          "excerpt": "Summarizes the October 2023 Financial Times investigation alleging coal import price inflation via offshore intermediaries alongside Adani Group denials."
+        },
+        {
+          "id": "adani-src-5",
+          "title": "Adani-Hindenburg case: 'Not possible to conclude there was a regulatory failure on price manipulation allegation,' Sapre panel to SC",
+          "publisher": "Business Today",
+          "date": "2023-05-19",
+          "type": "primary_audit",
+          "url": "https://www.businesstoday.in/latest/corporate/story/adani-hindenburg-case-not-possible-to-conclude-that-there-was-a-regulatory-failure-on-price-manipulation-allegation-sapre-panel-to-sc-381991-2023-05-19",
+          "excerpt": "Details the Supreme Court-appointed Justice A.M. Sapre Expert Committee report finding no conclusive regulatory failure by SEBI while reviewing FPI beneficial ownership rules."
+        },
+        {
+          "id": "adani-src-6",
+          "title": "Vishal Tiwari vs Union Of India on 3 January, 2024",
+          "publisher": "Supreme Court of India / Indian Kanoon",
+          "date": "2024-01-03",
+          "type": "court_order",
+          "url": "https://indiankanoon.org/doc/188573380/",
+          "excerpt": "Supreme Court bench led by CJI D.Y. Chandrachud refuses SIT transfer, directs SEBI to finish remaining 2 of 24 probes, and rules unverified media/short-seller reports are not conclusive proof."
+        },
+        {
+          "id": "adani-src-7",
+          "title": "Billionaire Chairman of Conglomerate and Seven Other Senior Business Executives Indicted in Connection With Scheme to Pay Over $250 Million in Bribes",
+          "publisher": "U.S. Department of Justice (EDNY)",
+          "date": "2024-11-20",
+          "type": "statutory_filing",
+          "url": "https://www.justice.gov/usao-edny/pr/billionaire-chairman-conglomerate-and-seven-other-senior-business-executives-indicted",
+          "excerpt": "Official U.S. DOJ indictment announcement charging Gautam Adani, Sagar Adani, and executives over alleged $265 million bribery scheme linked to SECI solar power contracts and U.S. bond offerings."
+        },
+        {
+          "id": "adani-src-8",
+          "title": "SEBI Final Order in the matter of Adicorp Enterprises Pvt. Ltd. (WTM/KV/CFID/CFID-TPD/31671/2025-26)",
+          "publisher": "Securities and Exchange Board of India (SEBI)",
+          "date": "2025-09-18",
+          "type": "statutory_filing",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/order_matter_adicorp.pdf",
+          "excerpt": "SEBI Whole Time Member order holding that allegations of undisclosed related-party routing via Adicorp Enterprises raised in the Hindenburg report were not established."
+        },
+        {
+          "id": "adani-src-9",
+          "title": "SEBI Final Order in the matter of Milestone Tradelinks Pvt. Ltd. and Rehvar Infrastructure Pvt. Ltd. (WTM/KV/CFID/CFID-SEC1/31672/2025-26)",
+          "publisher": "Securities and Exchange Board of India (SEBI)",
+          "date": "2025-09-18",
+          "type": "statutory_filing",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/order_matter_milestone_rehvar.pdf",
+          "excerpt": "SEBI final order clearing Adani entities of alleged RPT violations involving Milestone Tradelinks and Rehvar Infrastructure, noting loans were repaid with interest."
+        },
+        {
+          "id": "adani-src-10",
+          "title": "U.S. Justice Department drops all charges against Gautam Adani; case closed permanently",
+          "publisher": "The Hindu",
+          "date": "2026-05-18",
+          "type": "court_order",
+          "url": "https://www.thehindu.com/business/Industry/us-justice-department-drops-all-charges-against-gautam-adani-case-closed-permanently/article70995324.ece",
+          "excerpt": "Reports the May 2026 U.S. DOJ decision to drop criminal fraud and bribery charges against Gautam Adani and co-defendants alongside parallel SEC civil resolution."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-adani-sebi",
+          "kind": "image",
+          "title": "SEBI Bhavan Headquarters, Mumbai",
+          "caption": "Head office of the Securities and Exchange Board of India (SEBI) in Bandra Kurla Complex, Mumbai.",
+          "url": "/media/procurement/sebi-bhavan-mumbai.jpg",
+          "thumbnailUrl": "/media/procurement/sebi-bhavan-mumbai.jpg",
+          "sourceName": "Wikimedia Commons (Jimmy vikas)",
+          "date": "2006-10-01",
+          "licenseOrAttribution": "CC BY-SA 3.0 — Jimmy vikas via Wikimedia Commons (File:SEBI_Bhavan.jpg)"
+        },
+        {
+          "id": "med-adani-chair",
+          "kind": "image",
+          "title": "Gautam Adani, Chairman, Adani Group",
+          "caption": "Gautam Adani greeting U.S. diplomatic officials at Adani House in Ahmedabad, Gujarat (2012).",
+          "url": "/media/procurement/gautam-adani.jpg",
+          "thumbnailUrl": "/media/procurement/gautam-adani.jpg",
+          "sourceName": "Wikimedia Commons (U.S. Embassy New Delhi)",
+          "date": "2012-01-26",
+          "licenseOrAttribution": "Public Domain (U.S. Government) — U.S. Embassy New Delhi via Wikimedia Commons (File:Gautam_Adani_01.jpg)"
+        },
+        {
+          "id": "med-adani-sebi-pdf",
+          "kind": "document",
+          "title": "SEBI Final Order: Adicorp Enterprises Matter (Sept 18, 2025)",
+          "caption": "Official SEBI Whole Time Member order (WTM/KV/CFID/CFID-TPD/31671/2025-26) disposing of Hindenburg-linked RPT proceedings.",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/order_matter_adicorp.pdf",
+          "sourceName": "SEBI (sebi.gov.in)",
+          "date": "2025-09-18",
+          "licenseOrAttribution": "Public regulatory order issued by Securities and Exchange Board of India"
+        },
+        {
+          "id": "med-adani-video",
+          "kind": "video",
+          "title": "BBC's Modi documentary, Hindenburg report on Adani | Chhota Hafta",
+          "caption": "Newslaundry media commentary examining Indian newsroom and market coverage of the January 2023 Hindenburg report on the Adani Group.",
+          "url": "https://www.youtube.com/watch?v=Ot3EULRn3Hw",
+          "thumbnailUrl": "https://i.ytimg.com/vi/Ot3EULRn3Hw/hqdefault.jpg",
+          "sourceName": "Newslaundry (YouTube)",
+          "date": "2023-01-28",
+          "licenseOrAttribution": "Newslaundry broadcast via YouTube"
+        }
+      ],
+      "tags": [
+        "sebi",
+        "dri",
+        "hindenburg",
+        "occrp",
+        "adani",
+        "supreme-court",
+        "us-doj"
+      ]
+    },
+    {
+      "id": "aai-six-airports-privatization",
+      "domain": "procurement-contracts",
+      "title": "Privatization of Six AAI Airports & Inter-Ministerial Objections",
+      "subtitle": "2018–2022 50-year PPP leases won by Adani Enterprises, RTI disclosures of DEA & NITI Aayog cautions, MoCA defense & Supreme Court ruling",
+      "period": "2018–2022",
+      "locationOrScope": "Ahmedabad, Lucknow, Mangaluru, Jaipur, Guwahati & Thiruvananthapuram Airports",
+      "legalStatus": "Parliamentary / RTI Disclosure",
+      "amountDisputedOrInvolved": "50-year concessions for 6 AAI airports; Adani Enterprises bid Per Passenger Fees of ₹177 (Ahmedabad), ₹174 (Jaipur), ₹171 (Lucknow), ₹168 (Thiruvananthapuram), ₹160 (Guwahati), ₹115 (Mangaluru); ₹710.88 Cr concession fee paid to AAI till Oct 2022 (PIB)",
+      "summary": "Following Union Cabinet in-principle approval on November 8, 2018 to privatize six Airports Authority of India (AAI) airports under a 50-year Public-Private Partnership (PPP) model, Adani Enterprises emerged on February 25, 2019 as the highest Per Passenger Fee bidder for all six airports—Ahmedabad, Lucknow, Mangaluru, Jaipur, Guwahati, and Thiruvananthapuram—despite lacking prior airport-operations experience. In January 2021, The Indian Express published internal government file notes accessed via RTI revealing that ahead of the December 11, 2018 Public Private Partnership Appraisal Committee (PPPAC) meeting, the Finance Ministry's Department of Economic Affairs (DEA) had recommended capping any single bidder at two airports and NITI Aayog had warned on technical capacity risks. The Ministry of Civil Aviation formally rebutted the report on January 21, 2021, citing open global e-tendering across 25 registered firms, and on October 17, 2022 the Supreme Court dismissed the Kerala government's appeal challenging the Thiruvananthapuram airport handover.",
+      "primaryFindings": [
+        "On January 15, 2021, The Indian Express reported from RTI-obtained file records that on December 10, 2018 the Department of Economic Affairs (DEA) had cautioned that awarding all six capital-intensive airports to one firm posed excessive concentration and financial risk and urged a two-airport cap citing the Delhi/Mumbai precedent—a note not discussed at the December 11, 2018 PPPAC meeting.",
+        "The same RTI records showed NITI Aayog cautioned in a memo that 'a bidder lacking sufficient technical capacity can well jeopardise the project and compromise the quality of services'; the Empowered Group of Secretaries (EGoS) and PPPAC waived prior airport experience as a pre-qualification criterion to widen competition.",
+        "When financial bids opened on February 25, 2019, Adani Enterprises quoted the highest Per Passenger Fee across all six airports: ₹177 (Ahmedabad), ₹174 (Jaipur), ₹171 (Lucknow), ₹168 (Thiruvananthapuram), ₹160 (Guwahati), and ₹115 (Mangaluru), beating KSIDC's ₹135 bid in Thiruvananthapuram beyond the 10% right-of-first-refusal band.",
+        "Parliamentary disclosure (Lok Sabha Unstarred Question No. 240 annexure) and PIB Release PRID 1882715 (December 12, 2022) documented that AAI collected ₹710.88 crore in concession fees from the six leased airports through October 2022.",
+        "On October 17, 2022, a Supreme Court bench of CJI U.U. Lalit and Justice Bela M. Trivedi dismissed the State of Kerala's appeal against the Thiruvananthapuram lease, holding the tender transparent and noting Adani's bid was substantially higher than KSIDC's, while leaving underlying land-title questions open."
+      ],
+      "officialResponseAndDefense": "On January 21, 2021 (PIB Release PRID 1690891), the Ministry of Civil Aviation rejected The Indian Express report as 'factually incorrect', stating that 25 firms registered globally and submitted 32 bids across 10 companies via an open e-tendering portal, with awards decided strictly on the highest Per Passenger Fee quoted and without objections from any competing bidder during tendering. In subsequent parliamentary replies and PIB Release PRID 1882715 (December 12, 2022), the ministry highlighted that waiving prior aviation experience successfully broadened investor competition, generated ₹710.88 crore in concession fees by October 2022, and withstood judicial scrutiny before both the Kerala High Court and the Supreme Court.",
+      "whyUnderReportedOrObscured": "Although the 50-year concessions were finalized in 2019–2020, the internal December 2018 DEA two-airport-cap note and NITI Aayog technical-risk memo remained inside non-public PPPAC/EGoS files until unearthed via RTI applications in January 2021—nearly two years after bids were awarded.",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "Open, transparent global e-tendering with broadened eligibility maximized revenue for AAI (₹710.88 Cr collected by Oct 2022) and was upheld by both the Kerala High Court and the Supreme Court.",
+        "mainstreamOutletsOrStatements": "Ministry of Civil Aviation / PIB Press Releases (Jan 21, 2021 and Dec 12, 2022), Lok Sabha question replies, and corporate infrastructure announcements.",
+        "primaryRecordOrIndependentFinding": "RTI-sourced government file minutes published by The Indian Express and Scroll.in documented formal December 2018 written objections by both the DEA (two-airport cap) and NITI Aayog (technical capacity risks) that were bypassed prior to Adani's clean sweep.",
+        "independentSourceIds": [
+          "airports-src-1",
+          "airports-src-2",
+          "airports-src-6"
+        ],
+        "officialSourceIds": [
+          "airports-src-3",
+          "airports-src-4",
+          "airports-src-5"
+        ],
+        "framingGapSummary": "Official releases emphasized open bidding participation and the highest Per Passenger Fee outcome upheld by courts, whereas RTI investigations highlighted the suppressed inter-ministerial risk warnings on asset concentration and operator experience."
+      },
+      "timeline": [
+        {
+          "date": "2018-11-08",
+          "title": "Union Cabinet approves PPP leasing of 6 AAI airports",
+          "description": "Union Cabinet grants in-principle approval to lease Ahmedabad, Lucknow, Mangaluru, Jaipur, Guwahati, and Thiruvananthapuram airports under 50-year PPP concessions.",
+          "sourceId": "airports-src-2"
+        },
+        {
+          "date": "2018-12-10",
+          "title": "DEA & NITI Aayog record risk notes ahead of PPPAC",
+          "description": "DEA recommends capping single-bidder awards at two airports while NITI Aayog flags technical capacity risks; PPPAC clears RFP on December 11 without adopting the cap.",
+          "sourceId": "airports-src-1"
+        },
+        {
+          "date": "2019-02-25",
+          "title": "Adani Enterprises wins all six airport bids",
+          "description": "Opening of financial bids places Adani Enterprises as highest Per Passenger Fee bidder across all six airports (₹115–₹177 per passenger).",
+          "sourceId": "airports-src-1"
+        },
+        {
+          "date": "2021-01-15",
+          "title": "The Indian Express publishes RTI investigation on DEA & NITI Aayog objections",
+          "description": "Report reveals internal DEA and NITI Aayog memos questioning single-bidder concentration and lack of prior airport-operating experience.",
+          "sourceId": "airports-src-1"
+        },
+        {
+          "date": "2021-01-21",
+          "title": "Ministry of Civil Aviation issues PIB rebuttal",
+          "description": "MoCA release PRID 1690891 calls the report factually incorrect, citing 25 registered firms, 32 bids, and transparent e-tendering on Per Passenger Fee.",
+          "sourceId": "airports-src-3"
+        },
+        {
+          "date": "2022-10-17",
+          "title": "Supreme Court dismisses Kerala plea over Thiruvananthapuram Airport",
+          "description": "Apex court upholds the handover to Adani Enterprises (₹168 vs KSIDC's ₹135 PPF), leaving underlying land-ownership disputes open.",
+          "sourceId": "airports-src-5"
+        },
+        {
+          "date": "2022-12-12",
+          "title": "MoCA discloses ₹710.88 Cr concession fee receipts",
+          "description": "PIB Release PRID 1882715 reports ₹710.88 crore received by AAI from the six PPP airport concessionaires up to October 2022.",
+          "sourceId": "airports-src-4"
+        }
+      ],
+      "entityIds": [
+        "airports-authority-of-india",
+        "ministry-of-civil-aviation",
+        "ministry-of-finance",
+        "niti-aayog",
+        "adani-group",
+        "supreme-court-india",
+        "parliament-of-india",
+        "pib",
+        "indian-express",
+        "scroll-in",
+        "the-hindu",
+        "the-wire"
+      ],
+      "sources": [
+        {
+          "id": "airports-src-1",
+          "title": "Finance Ministry, NITI Aayog red flags before Adani's clean sweep of six airports",
+          "publisher": "The Indian Express",
+          "date": "2021-01-15",
+          "type": "investigative_report",
+          "url": "https://indianexpress.com/article/business/adani-airports-finance-ministry-niti-aayog-7146853/",
+          "excerpt": "RTI-sourced investigation showing December 2018 notes from the Department of Economic Affairs (urging a two-airport bidder cap) and NITI Aayog (warning on technical capacity) were not adopted in PPPAC RFP rules."
+        },
+        {
+          "id": "airports-src-2",
+          "title": "Adani Group won six airport bids despite Finance Ministry, NITI Aayog's objections: Indian Express",
+          "publisher": "Scroll.in",
+          "date": "2021-01-15",
+          "type": "investigative_report",
+          "url": "https://scroll.in/latest/984105/adani-group-won-six-airport-bids-despite-finance-ministry-niti-aayogs-objections-indian-express",
+          "excerpt": "Summarizes the November 8, 2018 Cabinet approval, December 10, 2018 DEA note citing Delhi/Mumbai precedent, and February 25, 2019 bidding results."
+        },
+        {
+          "id": "airports-src-3",
+          "title": "86 Registrations Were Received in the Portal for 6 Airports Under the PPP Bidding Process (PRID 1690891)",
+          "publisher": "Press Information Bureau / Ministry of Civil Aviation",
+          "date": "2021-01-21",
+          "type": "official_rebuttal",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1690891&reg=48&lang=2",
+          "excerpt": "Official Ministry of Civil Aviation rebuttal stating 25 firms across the globe registered and 10 entities submitted 32 bids via transparent e-tendering evaluated on Per Passenger Fee."
+        },
+        {
+          "id": "airports-src-4",
+          "title": "AAI Concession Fees from Six Leased PPP Airports (PRID 1882715)",
+          "publisher": "Press Information Bureau / Ministry of Civil Aviation",
+          "date": "2022-12-12",
+          "type": "parliamentary_reply",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1882715&reg=48&lang=2",
+          "excerpt": "Reports ₹710.88 crore received by AAI as concession fees up to October 2022 across Lucknow, Ahmedabad, Mangaluru, Jaipur, Guwahati, and Thiruvananthapuram airports."
+        },
+        {
+          "id": "airports-src-5",
+          "title": "Supreme Court dismisses Kerala govt's plea against handover of Thiruvananthapuram airport to Adani",
+          "publisher": "The Indian Express",
+          "date": "2022-10-17",
+          "type": "court_order",
+          "url": "https://indianexpress.com/article/india/supreme-court-dismisses-kerala-govts-plea-against-handover-of-thiruvananthapuram-airport-to-adani-8213752/",
+          "excerpt": "Reports the October 17, 2022 Supreme Court judgment dismissing Kerala's challenge to the Thiruvananthapuram lease, noting Adani's ₹168 Per Passenger Fee outbid KSIDC's ₹135."
+        },
+        {
+          "id": "airports-src-6",
+          "title": "Lok Sabha Unstarred Question No. 240 Annexure: Per Passenger Fees & Leasing of Six AAI Airports",
+          "publisher": "Lok Sabha Secretariat (Sansad.in)",
+          "date": "2022-02-03",
+          "type": "parliamentary_reply",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/178/AU240.pdf?source=pqals",
+          "excerpt": "Parliamentary annexure recording the six AAI airports leased under PPP, concessionaire names, and airport-wise Per Passenger Fee bids."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-airports-img",
+          "kind": "image",
+          "title": "Sardar Vallabhbhai Patel International Airport, Ahmedabad",
+          "caption": "Terminal view of Sardar Vallabhbhai Patel International Airport in Ahmedabad, one of six AAI airports awarded on 50-year PPP leases in 2019.",
+          "url": "/media/procurement/ahmedabad-airport.jpg",
+          "thumbnailUrl": "/media/procurement/ahmedabad-airport.jpg",
+          "sourceName": "Wikimedia Commons (Apurba Biswas)",
+          "date": "2022-02-22",
+          "licenseOrAttribution": "CC0 1.0 Universal Public Domain Dedication — Apurba Biswas via Wikimedia Commons (File:Sardar_Vallabhbhai_Patel_International_Airport,_Ahmedabad,_India.jpg)"
+        },
+        {
+          "id": "med-airports-sansad-pdf",
+          "kind": "document",
+          "title": "Lok Sabha Unstarred Question No. 240 Annexure (PDF)",
+          "caption": "Official Lok Sabha parliamentary annexure detailing the six leased AAI airports and Per Passenger Fee bid figures.",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/178/AU240.pdf?source=pqals",
+          "sourceName": "Parliament of India (sansad.in)",
+          "date": "2022-02-03",
+          "licenseOrAttribution": "Official Parliamentary Record (Lok Sabha Secretariat)"
+        },
+        {
+          "id": "med-airports-video",
+          "kind": "video",
+          "title": "Adani's Airport Dominance: Is India Creating a Monopoly? | Indian Express Special",
+          "caption": "The Indian Express video report examining the 2019 six-airport bidding process, Per Passenger Fee structure, and internal DEA/NITI Aayog objections.",
+          "url": "https://www.youtube.com/watch?v=pWEkVkWoNW4",
+          "thumbnailUrl": "https://i.ytimg.com/vi/pWEkVkWoNW4/hqdefault.jpg",
+          "sourceName": "The Indian Express (YouTube)",
+          "date": "2021-01-20",
+          "licenseOrAttribution": "The Indian Express official broadcast via YouTube"
+        }
+      ],
+      "tags": [
+        "privatization",
+        "airports",
+        "aai",
+        "rti-disclosure",
+        "niti-aayog",
+        "adani"
+      ]
+    },
+    {
+      "id": "pm-cares-fund-transparency-rti",
+      "domain": "procurement-contracts",
+      "title": "PM CARES Fund: Legal Status, RTI Exclusion & Audited Corpus",
+      "subtitle": "2020–2025 public charitable trust framework, SC refusal of NDRF transfer, Delhi HC Section 2(h) litigation, PSU CSR flows & audited statements",
+      "period": "2020–2025",
+      "locationOrScope": "National (PMO / Delhi High Court / Supreme Court / Public Sector Undertakings)",
+      "legalStatus": "SC Ruling Issued",
+      "amountDisputedOrInvolved": "₹3,076.62 Cr collected in Mar 2020; ₹10,990.17 Cr total FY 2020–21 receipts; ₹2,105.38 Cr contributed by 38 PSUs via CSR (IE RTI); ₹8,452.07 Cr closing balance in FY 2024–25 audited account",
+      "summary": "Registered on March 27, 2020 as a public charitable trust with the Prime Minister as ex-officio Chairperson and the Defence, Home, and Finance Ministers as ex-officio trustees, the PM CARES Fund collected ₹3,076.62 crore in its first five days and reached ₹10,990.17 crore in FY 2020–21 receipts (with a closing balance of ₹8,452.07 crore in FY 2024–25). On August 18, 2020, the Supreme Court in Centre for Public Interest Litigation v. Union of India declined to order the transfer of PM CARES balances into the statutory National Disaster Response Fund (NDRF) or mandate a CAG audit, holding it to be a separate voluntary public charitable trust. Subsequent RTI filings—and an August 2020 Indian Express investigation revealing ₹2,105.38 crore in CSR contributions from 38 PSUs—fueled petitions before the Delhi High Court (Samyak Gangwal and Girish Mittal) contesting the PMO's stand that the fund is neither a 'public authority' under Section 2(h) of the RTI Act nor 'State' under Article 12.",
+      "primaryFindings": [
+        "Audited Receipt and Payment Accounts published on pmcares.gov.in (audited by SARC & Associates) recorded ₹3,076.62 crore in FY 2019–20 (March 27–31, 2020), ₹10,990.17 crore total receipts and ₹3,976.17 crore spending in FY 2020–21, ₹7,173.03 crore closing balance in FY 2023–24, and ₹8,452.07 crore closing balance in FY 2024–25.",
+        "On August 18, 2020, a three-judge Supreme Court bench in Centre for Public Interest Litigation v. Union of India dismissed the PIL seeking transfer of PM CARES funds to the NDRF and statutory CAG audit, ruling that voluntary public charitable trusts are distinct from the statutory NDRF.",
+        "In August 2020, an Indian Express RTI investigation across 38 Public Sector Undertakings (including ONGC, NTPC, IOCL, PowerGrid, and others) documented ₹2,105.38 crore in CSR and staff contributions transferred to PM CARES following Companies Act CSR-eligibility amendments.",
+        "In affidavits dated September 2021 and January 2023 before the Delhi High Court in Samyak Gangwal v. PMO, the Centre contended PM CARES receives no Consolidated Fund budgetary support, is not controlled by government, and therefore is not a 'public authority' under Section 2(h) of the RTI Act or 'State' under Article 12.",
+        "On January 22, 2024, the Delhi High Court (CPIO / Income Tax Dept v. Girish Mittal) set aside a Central Information Commission order directing tax-exemption disclosures under RTI, holding that tax assessee records must follow Section 138 of the Income Tax Act and Section 11 third-party RTI procedures."
+      ],
+      "officialResponseAndDefense": "In Supreme Court and Delhi High Court affidavits, the Prime Minister's Office and Union Government maintained that PM CARES is an independent public charitable trust established strictly with voluntary donations, receiving zero budgetary funds from the Consolidated Fund of India, and therefore falls outside Section 2(h) of the RTI Act and Article 12 of the Constitution. Officials explained that naming the Prime Minister and Union Ministers as ex-officio trustees ensures continuity for emergency relief without conferring governmental control, while noting that annual Receipt and Payment statements—audited by independent chartered accountants (SARC & Associates) drawn from a CAG-empanelled list—alongside pandemic expenditures on Made-in-India ventilators, PSA oxygen plants, and vaccine drives are proactively published on pmcares.gov.in.",
+      "whyUnderReportedOrObscured": "Because the fund is classified outside Section 2(h) of the RTI Act and outside the Consolidated Fund of India, individual donor lists, contract-level procurement breakdowns, and parliamentary admissibility of questions remain shielded from statutory RTI and CAG scrutiny, leaving public oversight reliant on summary annual financial statements and fragmented PSU-level disclosures.",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "PM CARES is an independent voluntary charitable trust backed by proactive website audits from CAG-empanelled CAs, validated by the Supreme Court's August 2020 refusal to divert its funds to the NDRF.",
+        "mainstreamOutletsOrStatements": "PMO affidavits before the Delhi High Court (2021, 2023), pmcares.gov.in published statements, and government briefings highlighting ventilators and PSA oxygen plants funded during COVID-19.",
+        "primaryRecordOrIndependentFinding": "RTI investigations revealed ₹2,105.38 crore in PSU CSR transfers alongside statutory CSR amendments, while Delhi High Court petitions questioned how a trust bearing state emblems, government-domain hosting, and ex-officio ministers avoids Section 2(h) RTI transparency.",
+        "independentSourceIds": [
+          "pmcares-src-4",
+          "pmcares-src-5",
+          "pmcares-src-6",
+          "pmcares-src-7"
+        ],
+        "officialSourceIds": [
+          "pmcares-src-1",
+          "pmcares-src-2",
+          "pmcares-src-3",
+          "pmcares-src-8"
+        ],
+        "framingGapSummary": "Official framing highlighted SC validation of the trust's distinct legal status and aggregate audited balances, while civil society petitions and RTI reporting focused on massive PSU CSR inflows and the absence of statutory RTI or CAG audit access."
+      },
+      "timeline": [
+        {
+          "date": "2020-03-27",
+          "title": "PM CARES Fund registered as a public charitable trust",
+          "description": "Trust deed registered with the Prime Minister as ex-officio Chairperson and Defence, Home, and Finance Ministers as trustees; ₹3,076.62 Cr received by March 31, 2020.",
+          "sourceId": "pmcares-src-1"
+        },
+        {
+          "date": "2020-08-18",
+          "title": "Supreme Court declines NDRF transfer in CPIL v. Union of India",
+          "description": "Three-judge bench rules PM CARES is a separate charitable trust from the statutory NDRF and declines to direct CAG audit or fund transfer.",
+          "sourceId": "pmcares-src-3"
+        },
+        {
+          "date": "2020-08-19",
+          "title": "Indian Express RTI finds ₹2,105 Cr from 38 PSUs",
+          "description": "Investigation compiling RTI replies from 38 public sector enterprises documents ₹2,105.38 crore contributed from CSR budgets and employee donations.",
+          "sourceId": "pmcares-src-4"
+        },
+        {
+          "date": "2021-09-23",
+          "title": "PMO submits affidavit denying 'public authority' status in Delhi HC",
+          "description": "In Samyak Gangwal's petition, PMO under-secretary files affidavit stating PM CARES is not controlled or financed by government under RTI Section 2(h).",
+          "sourceId": "pmcares-src-6"
+        },
+        {
+          "date": "2023-01-31",
+          "title": "Centre files detailed counter-affidavit in Delhi High Court",
+          "description": "Following court directions, Centre reiterates that PM CARES is not 'State' under Article 12 and highlights independent audits by CAG-empanelled CAs.",
+          "sourceId": "pmcares-src-7"
+        },
+        {
+          "date": "2024-01-22",
+          "title": "Delhi High Court sets aside CIC order on PM CARES tax exemption records",
+          "description": "Justice Subramonium Prasad rules in CPIO / Income Tax Dept v. Girish Mittal that income-tax assessee records must follow Section 138 IT Act procedures rather than direct RTI disclosure.",
+          "sourceId": "pmcares-src-8"
+        },
+        {
+          "date": "2025-03-31",
+          "title": "FY 2024–25 audited statement records ₹8,452.07 Cr closing balance",
+          "description": "SARC & Associates audited Receipt and Payment Account for FY 2024–25 reports ₹1,279.91 Cr receipts, ₹87.85 lakh expenditure, and ₹8,452.07 Cr closing balance.",
+          "sourceId": "pmcares-src-2"
+        }
+      ],
+      "entityIds": [
+        "pm-cares-fund",
+        "pmo",
+        "supreme-court-india",
+        "delhi-high-court",
+        "cag",
+        "ministry-of-finance",
+        "income-tax-dept",
+        "common-cause",
+        "narendra-modi",
+        "sarc-associates",
+        "parliament-of-india",
+        "indian-express",
+        "the-hindu"
+      ],
+      "sources": [
+        {
+          "id": "pmcares-src-1",
+          "title": "PM CARES Fund Audited Receipt and Payment Account (FY 2019–20 & FY 2020–21)",
+          "publisher": "PM CARES Fund Official Portal (SARC & Associates)",
+          "date": "2021-03-31",
+          "type": "statutory_filing",
+          "url": "https://pmcares.gov.in/assets/pdf/Audited_Statement_2020_21.pdf",
+          "excerpt": "Official audited Receipt and Payment statement reporting ₹10,990.17 crore total receipts and ₹3,976.17 crore expenditure in FY 2020–21 following ₹3,076.62 crore opening balance from March 2020."
+        },
+        {
+          "id": "pmcares-src-2",
+          "title": "PM CARES Fund Audited Receipt and Payment Account (FY 2024–25)",
+          "publisher": "PM CARES Fund Official Portal (SARC & Associates)",
+          "date": "2025-03-31",
+          "type": "statutory_filing",
+          "url": "https://pmcares.gov.in/assets/pdf/Audited_Statement_2024_25.pdf",
+          "excerpt": "Audited statement for FY 2024–25 recording ₹7,173.03 crore opening balance, ₹1,279.91 crore receipts, ₹87.85 lakh expenditure, and ₹8,452.07 crore closing balance (₹7,846.65 Cr in fixed deposits)."
+        },
+        {
+          "id": "pmcares-src-3",
+          "title": "Centre For Public Interest Litigation vs Union Of India on 18 August, 2020",
+          "publisher": "Supreme Court of India / Indian Kanoon",
+          "date": "2020-08-18",
+          "type": "court_order",
+          "url": "https://indiankanoon.org/doc/143344903/",
+          "excerpt": "Supreme Court judgment holding PM CARES is a public charitable trust distinct from the statutory NDRF and declining to direct transfer of funds or statutory CAG audit."
+        },
+        {
+          "id": "pmcares-src-4",
+          "title": "Maharatnas to Navratnas: 38 PSUs give Rs 2,105 crore from CSR to PM CARES",
+          "publisher": "The Indian Express",
+          "date": "2020-08-19",
+          "type": "investigative_report",
+          "url": "https://indianexpress.com/article/india/maharatnas-to-navratnas-38-psus-give-rs-2105-crore-from-csr-to-pm-cares-6560452/",
+          "excerpt": "RTI investigation compiling disclosures from 38 Public Sector Undertakings documenting ₹2,105.38 crore contributed via CSR allocations and employee contributions to PM CARES."
+        },
+        {
+          "id": "pmcares-src-5",
+          "title": "Supreme Court Dismisses Petition on PM CARES Fund",
+          "publisher": "Supreme Court Observer",
+          "date": "2020-09-08",
+          "type": "court_order",
+          "url": "https://www.scobserver.in/journal/supreme-court-dismisses-petition-on-pm-cares-fund/",
+          "excerpt": "Legal analysis of the August 18, 2020 CPIL ruling explaining the Court's distinction between statutory NDRF funds audited by the CAG and voluntary charitable trusts."
+        },
+        {
+          "id": "pmcares-src-6",
+          "title": "PM CARES Fund Not A 'Public Authority' Under RTI Act, Not Controlled By Government: PMO Tells Delhi High Court",
+          "publisher": "LiveLaw",
+          "date": "2021-09-23",
+          "type": "official_rebuttal",
+          "url": "https://www.livelaw.in/news-updates/pm-cares-funds-no-public-authority-no-control-of-govt-delhi-hc-182269",
+          "excerpt": "Summarizes the PMO affidavit filed in Samyak Gangwal's petition stating PM CARES does not fall under Section 2(h) of the RTI Act or Article 12."
+        },
+        {
+          "id": "pmcares-src-7",
+          "title": "Delhi HC to hear pleas over legal status of PM-CARES Fund on January 31",
+          "publisher": "The Hindu",
+          "date": "2022-09-16",
+          "type": "investigative_report",
+          "url": "https://www.thehindu.com/news/national/delhi-hc-to-hear-pleas-over-legal-status-of-pm-cares-fund-on-january-31/article65898491.ece",
+          "excerpt": "Reports Delhi High Court scrutiny of PMO responses in Samyak Gangwal's petition seeking declaration of PM CARES as 'State' and 'public authority'."
+        },
+        {
+          "id": "pmcares-src-8",
+          "title": "Cpio/Dy. Commissioner Of Income Tax Hq vs Girish Mittal on 22 January, 2024",
+          "publisher": "Delhi High Court / Indian Kanoon",
+          "date": "2024-01-22",
+          "type": "court_order",
+          "url": "https://indiankanoon.org/doc/101889778/",
+          "excerpt": "Delhi High Court judgment setting aside CIC disclosure directions on PM CARES tax-exemption files, holding Section 138 of the Income Tax Act governs assessee disclosures."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-pmcares-img",
+          "kind": "image",
+          "title": "Secretariat Building, South Block, New Delhi",
+          "caption": "South Block of the Central Secretariat in New Delhi, housing the Prime Minister's Office (PMO).",
+          "url": "/media/procurement/south-block-new-delhi.jpg",
+          "thumbnailUrl": "/media/procurement/south-block-new-delhi.jpg",
+          "sourceName": "Wikimedia Commons (Rswarath)",
+          "date": "2016-08-20",
+          "licenseOrAttribution": "CC BY-SA 4.0 — Rswarath via Wikimedia Commons (File:Secretariat_Building,_South_Block_,_Republic_of_India.jpg)"
+        },
+        {
+          "id": "med-pmcares-sansad",
+          "kind": "image",
+          "title": "Sansad Bhavan (Parliament House), New Delhi",
+          "caption": "Parliament House in New Delhi, where questions regarding PM CARES admissibility and CSR amendments were debated.",
+          "url": "/media/procurement/sansad-bhavan.jpg",
+          "thumbnailUrl": "/media/procurement/sansad-bhavan.jpg",
+          "sourceName": "Wikimedia Commons (David Castor)",
+          "date": "2008-09-17",
+          "licenseOrAttribution": "Public Domain (PD-self) — David Castor via Wikimedia Commons (File:Sansad_Bhavan-1.jpg)"
+        },
+        {
+          "id": "med-pmcares-audit-pdf",
+          "kind": "document",
+          "title": "PM CARES Audited Financial Statement FY 2024–25 (PDF)",
+          "caption": "Official Receipt and Payment Account for FY 2024–25 audited by SARC & Associates and published on pmcares.gov.in.",
+          "url": "https://pmcares.gov.in/assets/pdf/Audited_Statement_2024_25.pdf",
+          "sourceName": "PM CARES Fund (pmcares.gov.in)",
+          "date": "2025-03-31",
+          "licenseOrAttribution": "Official Public Charitable Trust Financial Statement (pmcares.gov.in)"
+        },
+        {
+          "id": "med-pmcares-video",
+          "kind": "video",
+          "title": "PM CARES Fund: Legal Status, PMO Affidavit & Parliamentary Debate",
+          "caption": "The Lallantop Hindi news explainer examining the legal status of PM CARES Fund, PMO notices, and parliamentary transparency debates.",
+          "url": "https://www.youtube.com/watch?v=OtZ9eHrvDrg",
+          "thumbnailUrl": "https://i.ytimg.com/vi/OtZ9eHrvDrg/hqdefault.jpg",
+          "sourceName": "The Lallantop (YouTube)",
+          "date": "2023-02-01",
+          "licenseOrAttribution": "The Lallantop broadcast via YouTube"
+        }
+      ],
+      "tags": [
+        "pm-cares",
+        "rti-exclusion",
+        "public-trust",
+        "csr",
+        "cag",
+        "delhi-high-court"
+      ]
+    },
+    {
+      "id": "pegasus-spyware-procurement-sc-committee",
+      "domain": "procurement-contracts",
+      "title": "Pegasus Spyware Allegations, Defense Deal Claims & SC Technical Committee",
+      "subtitle": "2021 Pegasus Project leaked-number disclosures, 2022 NYT $2B procurement report, Justice Raveendran panel (5/29 phones malware) & 2025 SC hearing",
+      "period": "2017–2025",
+      "locationOrScope": "India–Israel (NSO Group / MeitY / Ministry of Defence / Supreme Court)",
+      "legalStatus": "Under Investigation / Pending",
+      "amountDisputedOrInvolved": "Alleged ~$2 billion 2017 India–Israel defense & missile package reported by The New York Times (denied/dismissed by Union Ministers; neither confirmed nor priced in public SC orders)",
+      "summary": "On July 18, 2021, the Pegasus Project consortium (Forbidden Stories, Amnesty International Security Lab, and The Wire) reported that over 300 verified Indian mobile numbers—including journalists, opposition leaders, ministers, and judges—appeared in a leaked target database linked to Israeli firm NSO Group's Pegasus spyware. On October 27, 2021, the Supreme Court in Manohar Lal Sharma v. Union of India rejected the Union Government's request to rely on a limited affidavit citing 'national security' and appointed an independent Technical Committee overseen by retired Justice R.V. Raveendran. In January 2022, The New York Times reported that India acquired Pegasus alongside missile systems in a ~$2 billion 2017 defense package. On August 25, 2022, the Supreme Court disclosed in open court that the Technical Committee found malware in 5 of 29 examined phones without conclusive proof of Pegasus, while noting the Union Government 'did not cooperate'; in an April 29, 2025 hearing, the Court declined blanket public release of national-security portions of the Raveendran report.",
+      "primaryFindings": [
+        "On July 18, 2021, The Wire and global Pegasus Project partners published records identifying 300+ verified Indian telephone numbers in a leaked NSO Group database, with Amnesty International Security Lab reporting forensic traces of Pegasus infection or targeting on a subset of consented devices.",
+        "On October 27, 2021, a Supreme Court bench led by CJI N.V. Ramana ruled in Manohar Lal Sharma v. Union of India that the state cannot obtain a 'free pass' merely by raising national security, forming a three-member Technical Committee supervised by retired Justice R.V. Raveendran.",
+        "On January 28, 2022, The New York Times reported that India procured Pegasus spyware and a missile system as part of a ~$2 billion defense package negotiated with Israel in 2017.",
+        "On August 25, 2022, the Supreme Court revealed open-court highlights of the Justice Raveendran Technical Committee report: out of 29 mobile phones submitted for forensic examination, 5 contained malware, though none yielded conclusive proof of Pegasus spyware; the Court explicitly recorded that the Government of India did not cooperate with the committee.",
+        "On April 29, 2025, a Supreme Court bench of Justices Surya Kant and N. Kotiswar Singh declined to disclose sections of the Raveendran report touching upon national security and sovereignty while observing that citizens' privacy must be protected and asking if specific affected individuals could seek redacted findings."
+      ],
+      "officialResponseAndDefense": "On July 19, 2021 in the Lok Sabha, Union Electronics and IT Minister Ashwini Vaishnaw dismissed the Pegasus Project revelations as 'highly sensational' with 'no factual basis', asserting that statutory interception in India operates under strict legal oversight (Section 69 of the IT Act and Indian Telegraph Act rules) that prevents unauthorized surveillance. Before the Supreme Court, the Union Government filed a limited affidavit offering to constitute a domain-expert panel while declining to state publicly whether Pegasus was acquired, citing sensitive national security and defence operational considerations. Following the January 2022 New York Times report, Union Minister of State Gen. V.K. Singh dismissed the story as 'Supari Media', and during the April 2025 Supreme Court hearing government counsel argued against public disclosure of security-related technical committee annexes.",
+      "whyUnderReportedOrObscured": "Because the Union Government neither confirmed nor denied Pegasus acquisition on national security grounds and declined cooperation with the Supreme Court's Technical Committee, and because the full Justice R.V. Raveendran report remains sealed under Court custody (reaffirmed in April 2025), any procurement records, vendor contracts, or statutory interception approvals remain non-public.",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "No conclusive proof of Pegasus spyware was established in the 29 phones tested by the Supreme Court Technical Committee, while statutory interception laws govern legitimate national security operations.",
+        "mainstreamOutletsOrStatements": "Union IT Minister Ashwini Vaishnaw's Lok Sabha statement (July 19, 2021), MoS Gen. V.K. Singh's January 2022 rebuttal, and television debates highlighting the lack of conclusive Pegasus attribution in 5 malware-infected devices.",
+        "primaryRecordOrIndependentFinding": "Amnesty International/The Wire forensic disclosures, NYT's January 2022 report on a ~$2 billion 2017 deal, and the Supreme Court's August 25, 2022 open-court record noting the Government of India 'did not cooperate' with the Raveendran probe.",
+        "independentSourceIds": [
+          "pegasus-src-1",
+          "pegasus-src-2",
+          "pegasus-src-3",
+          "pegasus-src-5"
+        ],
+        "officialSourceIds": [
+          "pegasus-src-4",
+          "pegasus-src-6"
+        ],
+        "framingGapSummary": "Official and sympathetic commentary stressed that the Raveendran panel found 'no conclusive proof' of Pegasus in the 29 tested phones, whereas independent outlets and Supreme Court transcripts highlighted the Court's explicit finding of government non-cooperation and continued sealing of the technical report."
+      },
+      "timeline": [
+        {
+          "date": "2021-07-18",
+          "title": "Pegasus Project published by The Wire & global consortium",
+          "description": "International media consortium led by Forbidden Stories, Amnesty Tech, and The Wire reports 300+ verified Indian numbers in a leaked NSO Group database.",
+          "sourceId": "pegasus-src-1"
+        },
+        {
+          "date": "2021-07-19",
+          "title": "IT Minister denies unauthorized surveillance in Lok Sabha",
+          "description": "Ashwini Vaishnaw dismisses Pegasus Project reporting as sensational and asserts statutory interception protocols prevent illegal snooping.",
+          "sourceId": "pegasus-src-4"
+        },
+        {
+          "date": "2021-10-27",
+          "title": "Supreme Court appoints Justice R.V. Raveendran Technical Committee",
+          "description": "Bench led by CJI N.V. Ramana rejects blanket national-security plea in Manohar Lal Sharma v. Union of India and orders independent technical inquiry.",
+          "sourceId": "pegasus-src-2"
+        },
+        {
+          "date": "2022-01-28",
+          "title": "New York Times alleges Pegasus acquired in ~$2B 2017 deal",
+          "description": "NYT investigation claims India acquired Pegasus alongside missile systems in 2017; Indian ministers dismiss the report.",
+          "sourceId": "pegasus-src-3"
+        },
+        {
+          "date": "2022-08-25",
+          "title": "Supreme Court summarizes Raveendran Technical Committee report",
+          "description": "Apex court notes 5 of 29 tested phones showed malware without conclusive Pegasus proof, and records that the Government of India did not cooperate.",
+          "sourceId": "pegasus-src-5"
+        },
+        {
+          "date": "2025-04-29",
+          "title": "Supreme Court declines general public release of Raveendran report",
+          "description": "Bench of Justices Surya Kant and N. Kotiswar Singh refuses blanket disclosure of security-sensitive sections while stressing citizen privacy protections.",
+          "sourceId": "pegasus-src-6"
+        }
+      ],
+      "entityIds": [
+        "supreme-court-india",
+        "meity",
+        "ministry-of-defence",
+        "nso-group",
+        "justice-rv-raveendran",
+        "ashwini-vaishnaw",
+        "parliament-of-india",
+        "the-wire",
+        "the-hindu",
+        "indian-express"
+      ],
+      "sources": [
+        {
+          "id": "pegasus-src-1",
+          "title": "Revealed: How The Wire and Its Partners Cracked the Pegasus Project and What It Means for India",
+          "publisher": "The Wire",
+          "date": "2021-07-30",
+          "type": "investigative_report",
+          "url": "https://m.thewire.in/article/media/revealed-how-the-wire-partners-cracked-pegasus-project-implications-india",
+          "excerpt": "Details the July 18, 2021 Pegasus Project findings identifying over 300 verified Indian numbers and Amnesty International Security Lab forensic analyses."
+        },
+        {
+          "id": "pegasus-src-2",
+          "title": "Manohar Lal Sharma v. Union of India (Pegasus Spyware Probe Case Background)",
+          "publisher": "Supreme Court Observer",
+          "date": "2021-10-27",
+          "type": "court_order",
+          "url": "https://www.scobserver.in/cases/manohar-lal-sharma-v-union-of-india-pegasus-spyware-probe-case-background/",
+          "excerpt": "Tracks the July 2021 petitions, IT Minister Ashwini Vaishnaw's parliamentary statement, and the October 27, 2021 Supreme Court order forming the Justice R.V. Raveendran Technical Committee."
+        },
+        {
+          "id": "pegasus-src-3",
+          "title": "India Bought Pegasus Spyware as Part of $2-Billion Deal With Israel in 2017: NYT Report",
+          "publisher": "The Wire (summarizing The New York Times)",
+          "date": "2022-01-28",
+          "type": "investigative_report",
+          "url": "https://m.thewire.in/article/external-affairs/india-bought-pegasus-israel-nyt-report",
+          "excerpt": "Reports the January 28, 2022 New York Times investigation alleging India acquired Pegasus alongside missile systems in a $2 billion 2017 defense package."
+        },
+        {
+          "id": "pegasus-src-4",
+          "title": "NYT Pegasus report: Congress accuses BJP govt of snooping; Gen V.K. Singh calls outlet 'Supari Media'",
+          "publisher": "India TV News",
+          "date": "2022-01-29",
+          "type": "official_rebuttal",
+          "url": "https://www.indiatvnews.com/news/india/nyt-pegasus-report-congress-accuses-bjp-government-of-snooping-2022-01-29-757009",
+          "excerpt": "Covers Union Minister of State Gen. V.K. Singh's dismissal of the New York Times report alongside opposition privilege motion notices and government denials."
+        },
+        {
+          "id": "pegasus-src-5",
+          "title": "Supreme Court on Pegasus Technical Committee findings explained: Malware in 5 of 29 phones, no conclusive proof",
+          "publisher": "The Indian Express",
+          "date": "2022-08-25",
+          "type": "court_order",
+          "url": "https://indianexpress.com/article/explained/explained-sci-tech/supreme-court-verdict-pegasus-spyware-case-explained-8110710/",
+          "excerpt": "Explains the August 25, 2022 Supreme Court open-court summary of the Justice Raveendran Technical Committee report noting 5 of 29 devices had malware without conclusive Pegasus proof and recording Centre non-cooperation."
+        },
+        {
+          "id": "pegasus-src-6",
+          "title": "Pegasus row: Supreme Court says won't disclose report that touches country's security, sovereignty",
+          "publisher": "The Hindu",
+          "date": "2025-04-29",
+          "type": "court_order",
+          "url": "https://www.thehindu.com/news/national/pegasus-row-supreme-court-says-wont-disclose-report-that-touches-countrys-security-sovereignty/article69504285.ece",
+          "excerpt": "Reports the April 29, 2025 Supreme Court bench hearing declining general publication of national-security sections of the Raveendran Committee report while stressing citizen privacy safeguards."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-pegasus-img",
+          "kind": "image",
+          "title": "Supreme Court of India, Central Wing, New Delhi",
+          "caption": "Central Wing of the Supreme Court of India where the Pegasus Technical Committee petitions were heard across 2021–2025.",
+          "url": "/media/procurement/supreme-court-india.jpg",
+          "thumbnailUrl": "/media/procurement/supreme-court-india.jpg",
+          "sourceName": "Wikimedia Commons (Subhashish Panigrahi)",
+          "date": "2019-12-11",
+          "licenseOrAttribution": "CC BY-SA 4.0 — Subhashish Panigrahi via Wikimedia Commons (File:Supreme_Court_of_India_01.jpg)"
+        },
+        {
+          "id": "med-pegasus-video",
+          "kind": "video",
+          "title": "Pegasus Project Explained: How Ministers, Politicians, Journalists in India Have Been Spied On",
+          "caption": "The Wire video explainer on the Pegasus Project leaked database, forensic verification methodology, and parliamentary responses.",
+          "url": "https://www.youtube.com/watch?v=RXlc_uFxVZY",
+          "thumbnailUrl": "https://i.ytimg.com/vi/RXlc_uFxVZY/hqdefault.jpg",
+          "sourceName": "The Wire (YouTube)",
+          "date": "2021-07-19",
+          "licenseOrAttribution": "The Wire broadcast via YouTube"
+        }
+      ],
+      "tags": [
+        "pegasus",
+        "surveillance",
+        "supreme-court",
+        "national-security",
+        "defense-procurement",
+        "nso-group"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "supreme-court-india",
+      "name": "Supreme Court of India",
+      "type": "court_or_audit",
+      "roleSummary": "Apex constitutional court adjudicating Rafale PILs (2018–2019), Adani–Hindenburg regulatory oversight (2024), airport privatization (2022), PM CARES NDRF transfer (2020), and Pegasus surveillance probes (2021–2025)."
+    },
+    {
+      "id": "delhi-high-court",
+      "name": "Delhi High Court",
+      "type": "court_or_audit",
+      "roleSummary": "High Court hearing Samyak Gangwal and Girish Mittal RTI petitions on PM CARES Fund (2020–2024) and issuing December 2023 directions in coal over-invoicing litigation."
+    },
+    {
+      "id": "bombay-high-court",
+      "name": "Bombay High Court",
+      "type": "court_or_audit",
+      "roleSummary": "High Court that quashed DRI Letters Rogatory in the Indonesian coal valuation probe involving Adani Enterprises in October 2019."
+    },
+    {
+      "id": "cag",
+      "name": "Comptroller and Auditor General of India (CAG)",
+      "type": "court_or_audit",
+      "roleSummary": "Constitutional audit authority that tabled Report No. 3 of 2019 on Rafale/IAF procurement; excluded from auditing PM CARES Fund as a public charitable trust."
+    },
+    {
+      "id": "sebi",
+      "name": "Securities and Exchange Board of India (SEBI)",
+      "type": "court_or_audit",
+      "roleSummary": "Statutory securities regulator investigating 24 Hindenburg-linked matters under Supreme Court oversight and issuing final orders clearing Adicorp, Milestone, and Rehvar transactions in September 2025."
+    },
+    {
+      "id": "dri",
+      "name": "Directorate of Revenue Intelligence (DRI)",
+      "type": "agency",
+      "roleSummary": "Customs intelligence agency under CBIC that issued March 2016 General Alert Circular No. 11/2016/CI probing ~₹29,000 crore in alleged Indonesian coal over-invoicing."
+    },
+    {
+      "id": "cbi",
+      "name": "Central Bureau of Investigation (CBI)",
+      "type": "agency",
+      "roleSummary": "Premier federal investigating agency sought by petitioners in Rafale and Adani–Hindenburg PILs (declined by Supreme Court) and directed by Delhi HC in December 2023 coal PIL."
+    },
+    {
+      "id": "income-tax-dept",
+      "name": "Income Tax Department",
+      "type": "agency",
+      "roleSummary": "Tax administration whose Section 138 confidentiality prevailed over CIC RTI directives on PM CARES tax exemptions in the January 2024 Delhi High Court ruling."
+    },
+    {
+      "id": "pmo",
+      "name": "Prime Minister's Office (PMO)",
+      "type": "ministry",
+      "roleSummary": "Executive office referenced in 2015 MoD Rafale parallel-negotiation notes and respondent defending PM CARES Fund's exclusion from Section 2(h) of the RTI Act."
+    },
+    {
+      "id": "ministry-of-defence",
+      "name": "Ministry of Defence (MoD)",
+      "type": "ministry",
+      "roleSummary": "Contracting ministry for the €7.87B 2016 Rafale IGA and custodian of internal 2015 negotiation files and PIB secrecy/integrity defenses."
+    },
+    {
+      "id": "ministry-of-finance",
+      "name": "Ministry of Finance (DEA)",
+      "type": "ministry",
+      "roleSummary": "Home ministry of the Department of Economic Affairs, whose December 10, 2018 note urged capping single-bidder airport awards at two airports."
+    },
+    {
+      "id": "ministry-of-civil-aviation",
+      "name": "Ministry of Civil Aviation (MoCA)",
+      "type": "ministry",
+      "roleSummary": "Nodal aviation ministry defending the transparent global e-tendering and Per Passenger Fee structure for six AAI airports privatized in 2019."
+    },
+    {
+      "id": "meity",
+      "name": "Ministry of Electronics & Information Technology (MeitY)",
+      "type": "ministry",
+      "roleSummary": "Ministry overseeing IT Act Section 69 lawful interception protocols and issuing parliamentary denials during the 2021 Pegasus controversy."
+    },
+    {
+      "id": "airports-authority-of-india",
+      "name": "Airports Authority of India (AAI)",
+      "type": "agency",
+      "roleSummary": "Statutory airport operator that leased six brownfield airports on 50-year PPP concessions in 2019 and collected ₹710.88 crore in fees through October 2022."
+    },
+    {
+      "id": "niti-aayog",
+      "name": "NITI Aayog",
+      "type": "agency",
+      "roleSummary": "Government public policy think tank whose 2018 memo flagged technical-capacity risks of waiving prior airport operating experience."
+    },
+    {
+      "id": "indian-air-force",
+      "name": "Indian Air Force (IAF)",
+      "type": "agency",
+      "roleSummary": "End-user armed service for the 36 Rafale fighter aircraft and India-Specific Enhancements audited in CAG Report No. 3 of 2019."
+    },
+    {
+      "id": "parliament-of-india",
+      "name": "Parliament of India",
+      "type": "court_or_audit",
+      "roleSummary": "National legislature where CAG Report No. 3 of 2019 was tabled, Lok Sabha airport PPP disclosures (AU240) were answered, and Pegasus/PM CARES debates occurred."
+    },
+    {
+      "id": "pib",
+      "name": "Press Information Bureau (PIB)",
+      "type": "agency",
+      "roleSummary": "Official government press agency publishing Ministry of Defence (Rafale) and Ministry of Civil Aviation (Airport PPP) formal rebuttals."
+    },
+    {
+      "id": "adani-group",
+      "name": "Adani Group / Adani Enterprises Ltd",
+      "type": "company",
+      "roleSummary": "Conglomerate subject to DRI coal probes, Hindenburg/OCCRP/FT reports, SEBI orders, and winner of all six AAI airport concessions in 2019."
+    },
+    {
+      "id": "dassault-aviation",
+      "name": "Dassault Aviation",
+      "type": "company",
+      "roleSummary": "French aerospace manufacturer of the Rafale fighter jet and subject of French AFA audit scrutiny over €1M replica-model entries."
+    },
+    {
+      "id": "reliance-group",
+      "name": "Reliance Group (Reliance Defence / DRAL)",
+      "type": "company",
+      "roleSummary": "Indian corporate group whose joint venture Dassault Reliance Aerospace Ltd (DRAL) became the focal offset partner debated in Rafale petitions."
+    },
+    {
+      "id": "nso-group",
+      "name": "NSO Group",
+      "type": "company",
+      "roleSummary": "Israeli surveillance software vendor developing the Pegasus spyware referenced in the 2021 Pegasus Project and 2022 NYT defense-package report."
+    },
+    {
+      "id": "sarc-associates",
+      "name": "SARC & Associates",
+      "type": "company",
+      "roleSummary": "Independent Chartered Accountants firm auditing the annual Receipt and Payment Accounts of the PM CARES Fund."
+    },
+    {
+      "id": "hindenburg-research",
+      "name": "Hindenburg Research",
+      "type": "company",
+      "roleSummary": "U.S. short-seller research firm whose January 24, 2023 report alleged accounting fraud and offshore FPI manipulation by the Adani Group."
+    },
+    {
+      "id": "occrp",
+      "name": "Organized Crime and Corruption Reporting Project (OCCRP)",
+      "type": "media_outlet",
+      "roleSummary": "Investigative journalism consortium that published August 2023 FPI stock-tethering findings involving offshore Mauritius funds."
+    },
+    {
+      "id": "us-doj",
+      "name": "U.S. Department of Justice (DOJ)",
+      "type": "agency",
+      "roleSummary": "U.S. federal prosecutor (EDNY) that unsealed a November 20, 2024 bribery/fraud indictment against Adani executives before dismissing charges in 2026."
+    },
+    {
+      "id": "us-sec",
+      "name": "U.S. Securities and Exchange Commission (SEC)",
+      "type": "court_or_audit",
+      "roleSummary": "U.S. markets regulator that filed November 2024 civil charges over Adani Green bond disclosures and finalized $18M consent penalties in 2026."
+    },
+    {
+      "id": "french-pnf",
+      "name": "Parquet National Financier (PNF)",
+      "type": "agency",
+      "roleSummary": "French national financial prosecutor's office that opened a judicial investigation in June 2021 into alleged corruption in the Rafale deal."
+    },
+    {
+      "id": "pm-cares-fund",
+      "name": "PM CARES Fund",
+      "type": "scheme_or_project",
+      "roleSummary": "Public charitable trust established March 27, 2020 for emergency relief; exempt from CAG/RTI per government affidavits, holding ₹8,452.07 Cr at FY 2024–25 close."
+    },
+    {
+      "id": "narendra-modi",
+      "name": "Narendra Modi",
+      "type": "person",
+      "roleSummary": "Prime Minister of India who announced the 36-Rafale IGA in Paris (2015) and serves as ex-officio Chairperson of the PM CARES Fund."
+    },
+    {
+      "id": "gautam-adani",
+      "name": "Gautam Adani",
+      "type": "person",
+      "roleSummary": "Chairman of the Adani Group named in the 2024 U.S. DOJ/SEC actions (DOJ criminal charges dismissed 2026; $6M SEC civil consent penalty)."
+    },
+    {
+      "id": "sagar-adani",
+      "name": "Sagar Adani",
+      "type": "person",
+      "roleSummary": "Executive Director of Adani Green Energy Ltd named in the 2024 U.S. DOJ/SEC actions (criminal charges dismissed 2026; $12M SEC civil consent penalty)."
+    },
+    {
+      "id": "dy-chandrachud",
+      "name": "Chief Justice D.Y. Chandrachud",
+      "type": "person",
+      "roleSummary": "Former Chief Justice of India who authored the January 3, 2024 Supreme Court judgment in Vishal Tiwari v. Union of India declining SIT transfer."
+    },
+    {
+      "id": "justice-rv-raveendran",
+      "name": "Justice R.V. Raveendran",
+      "type": "person",
+      "roleSummary": "Retired Supreme Court judge appointed to oversee the three-member Technical Committee probing Pegasus spyware allegations (2021–2022)."
+    },
+    {
+      "id": "ashwini-vaishnaw",
+      "name": "Ashwini Vaishnaw",
+      "type": "person",
+      "roleSummary": "Union Minister for Electronics and IT who delivered the July 19, 2021 Lok Sabha statement denying unauthorized surveillance under Pegasus."
+    },
+    {
+      "id": "common-cause",
+      "name": "Common Cause & CPIL",
+      "type": "agency",
+      "roleSummary": "Public-interest advocacy petitioners (Centre for Public Interest Litigation) filing the 2020 PM CARES NDRF transfer plea and coal-import litigation."
+    },
+    {
+      "id": "the-hindu",
+      "name": "The Hindu",
+      "type": "media_outlet",
+      "roleSummary": "Indian national daily publishing N. Ram's 2019 MoD Rafale leak reports, 2023 FT coal-report coverage, 2025 Pegasus SC hearings, and 2026 DOJ closure coverage."
+    },
+    {
+      "id": "indian-express",
+      "name": "The Indian Express",
+      "type": "media_outlet",
+      "roleSummary": "Indian daily breaking RTI investigations on the six-airport DEA/NITI Aayog objections (2021) and ₹2,105 Cr PSU CSR transfers to PM CARES (2020)."
+    },
+    {
+      "id": "scroll-in",
+      "name": "Scroll.in",
+      "type": "media_outlet",
+      "roleSummary": "Independent digital outlet reporting on the 2023 Delhi HC coal-import directive and 2021 AAI airport-privatization RTI disclosures."
+    },
+    {
+      "id": "the-wire",
+      "name": "The Wire",
+      "type": "media_outlet",
+      "roleSummary": "Indian media partner in the 2021 Pegasus Project consortium and publisher of follow-up reporting on the 2022 NYT defense-package report."
+    },
+    {
+      "id": "newslaundry",
+      "name": "Newslaundry",
+      "type": "media_outlet",
+      "roleSummary": "Independent media critique outlet analyzing broadcast and print coverage of the Adani–Hindenburg controversy."
+    },
+    {
+      "id": "mediapart",
+      "name": "Mediapart",
+      "type": "media_outlet",
+      "roleSummary": "French investigative journal publishing the 'Rafale Papers' on French AFA audit flags and the 2021 PNF judicial inquiry."
+    }
+  ],
+  "links": [
+    {
+      "id": "proc-link-1",
+      "source": "ministry-of-defence",
+      "target": "dassault-aviation",
+      "relationship": "PROCURED_AIRCRAFT_IGA",
+      "description": "€7.87 billion Inter-Governmental Agreement signed September 23, 2016 for 36 Rafale fighter aircraft audited in CAG Report No. 3 of 2019.",
+      "sourceUrl": "https://www.humanrightsinitiative.org/download/C&AG-AirForce-CapitalAcq-PerfAudit-Report3-2019.pdf"
+    },
+    {
+      "id": "proc-link-2",
+      "source": "cag",
+      "target": "rafale-fighter-jet-procurement",
+      "relationship": "AUDITED_PROCUREMENT",
+      "description": "CAG Report No. 3 of 2019 evaluated 36 Rafale IGA pricing (2.86% overall saving, 17.08% ISE saving) and bank-guarantee waiver.",
+      "sourceUrl": "https://www.humanrightsinitiative.org/download/C&AG-AirForce-CapitalAcq-PerfAudit-Report3-2019.pdf"
+    },
+    {
+      "id": "proc-link-3",
+      "source": "supreme-court-india",
+      "target": "rafale-fighter-jet-procurement",
+      "relationship": "DISMISSED_PETITIONS",
+      "description": "Supreme Court dismissed Rafale PILs on December 14, 2018 and review petitions on November 14, 2019.",
+      "sourceUrl": "https://indiankanoon.org/doc/95183857/"
+    },
+    {
+      "id": "proc-link-4",
+      "source": "sebi",
+      "target": "adani-group",
+      "relationship": "INVESTIGATED_AND_DISPOSED",
+      "description": "SEBI investigated 24 Hindenburg-linked matters under Supreme Court supervision and closed Adicorp/Milestone/Rehvar RPT proceedings in September 2025.",
+      "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/order_matter_adicorp.pdf"
+    },
+    {
+      "id": "proc-link-5",
+      "source": "us-doj",
+      "target": "gautam-adani",
+      "relationship": "INDICTED_AND_DISMISSED",
+      "description": "U.S. DOJ unsealed bribery/fraud indictment in November 2024 before dismissing criminal charges with prejudice in 2026 alongside SEC civil consent resolution.",
+      "sourceUrl": "https://www.justice.gov/usao-edny/pr/billionaire-chairman-conglomerate-and-seven-other-senior-business-executives-indicted"
+    },
+    {
+      "id": "proc-link-6",
+      "source": "airports-authority-of-india",
+      "target": "adani-group",
+      "relationship": "AWARDED_50YR_AIRPORT_CONCESSIONS",
+      "description": "AAI awarded 50-year PPP concessions for 6 airports to Adani Enterprises in 2019 based on highest Per Passenger Fee quotes.",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1690891&reg=48&lang=2"
+    },
+    {
+      "id": "proc-link-7",
+      "source": "ministry-of-finance",
+      "target": "aai-six-airports-privatization",
+      "relationship": "RECORDED_INTERNAL_RISK_OBJECTION",
+      "description": "DEA's December 10, 2018 note urged capping single-bidder awards at two airports prior to the December 11 PPPAC approval.",
+      "sourceUrl": "https://indianexpress.com/article/business/adani-airports-finance-ministry-niti-aayog-7146853/"
+    },
+    {
+      "id": "proc-link-8",
+      "source": "niti-aayog",
+      "target": "aai-six-airports-privatization",
+      "relationship": "FLAGGED_TECHNICAL_CAPACITY_RISK",
+      "description": "NITI Aayog memo cautioned against awarding airports to bidders lacking prior operating experience before EGoS waived the criterion.",
+      "sourceUrl": "https://indianexpress.com/article/business/adani-airports-finance-ministry-niti-aayog-7146853/"
+    },
+    {
+      "id": "proc-link-9",
+      "source": "pmo",
+      "target": "pm-cares-fund",
+      "relationship": "DEFENDED_RTI_EXEMPTION",
+      "description": "PMO affidavits to Delhi High Court (2021, 2023) maintained PM CARES is a public charitable trust outside Section 2(h) of the RTI Act.",
+      "sourceUrl": "https://www.livelaw.in/news-updates/pm-cares-funds-no-public-authority-no-control-of-govt-delhi-hc-182269"
+    },
+    {
+      "id": "proc-link-10",
+      "source": "sarc-associates",
+      "target": "pm-cares-fund",
+      "relationship": "AUDITED_TRUST_ACCOUNTS",
+      "description": "Independent Chartered Accountants firm auditing annual Receipt and Payment statements from FY 2019–20 through FY 2024–25 (₹8,452.07 Cr closing balance).",
+      "sourceUrl": "https://pmcares.gov.in/assets/pdf/Audited_Statement_2024_25.pdf"
+    },
+    {
+      "id": "proc-link-11",
+      "source": "supreme-court-india",
+      "target": "pegasus-spyware-procurement-sc-committee",
+      "relationship": "APPOINTED_TECHNICAL_COMMITTEE",
+      "description": "Supreme Court appointed the Justice R.V. Raveendran Technical Committee on October 27, 2021 and ruled in April 2025 against public release of security-sensitive sections.",
+      "sourceUrl": "https://www.thehindu.com/news/national/pegasus-row-supreme-court-says-wont-disclose-report-that-touches-countrys-security-sovereignty/article69504285.ece"
+    },
+    {
+      "id": "proc-link-12",
+      "source": "the-wire",
+      "target": "pegasus-spyware-procurement-sc-committee",
+      "relationship": "PUBLISHED_INVESTIGATIVE_DISCLOSURES",
+      "description": "The Wire served as Indian partner in the Pegasus Project (July 2021) and reported on the 2022 NYT $2B defense-deal investigation.",
+      "sourceUrl": "https://m.thewire.in/article/media/revealed-how-the-wire-partners-cracked-pegasus-project-implications-india"
+    }
+  ]
+}

@@ -1,0 +1,1047 @@
+{
+  "agent": "c02b",
+  "links": [
+    {
+      "from": "hasdeo-arand-adani-coal-forged-consent",
+      "to": "power-ministry-forced-coal-import-order-2022",
+      "why": "Hasdeo coal traced to Adani plants; Adani lowest bidder in 2022 tender"
+    },
+    {
+      "from": "power-ministry-forced-coal-import-order-2022",
+      "to": "adani-godda-india-changed-power-export-rules",
+      "why": "Adani coal-import tender in 2022; Godda power rules changed in 2024"
+    },
+    {
+      "from": "hasdeo-arand-adani-coal-forged-consent",
+      "to": "adani-godda-india-changed-power-export-rules",
+      "why": "Same Adani power projects: Hasdeo coal supply, Godda grid connection"
+    },
+    {
+      "from": "adani-godda-bangladesh-power-deal-terms",
+      "to": "sri-lanka-ceb-chief-modi-pressure-adani-wind",
+      "why": "Adani power and wind deals in neighbours, each later challenged"
+    },
+    {
+      "from": "sri-lanka-ceb-chief-modi-pressure-adani-wind",
+      "to": "kenya-ruto-cancels-adani-jkia-ketraco-deals",
+      "why": "Sri Lanka re-evaluated Adani wind tariff; Kenya cancelled two Adani deals"
+    },
+    {
+      "from": "kenya-ruto-cancels-adani-jkia-ketraco-deals",
+      "to": "adani-godda-bangladesh-power-deal-terms",
+      "why": "Kenya cancelled in 2024; Bangladesh review found 39.7% premium in 2026"
+    },
+    {
+      "from": "adani-godda-bangladesh-power-deal-terms",
+      "to": "adani-godda-india-changed-power-export-rules",
+      "why": "Same Godda plant: Bangladesh export deal, then 2024 Indian grid connection"
+    },
+    {
+      "from": "patanjali-land-discounts-bjp-states",
+      "to": "patanjali-coronil-minister-event-feb-2021",
+      "why": "Same firm: BJP-state land discounts, then Union ministers at Coronil launch"
+    },
+    {
+      "from": "patanjali-coronil-minister-event-feb-2021",
+      "to": "patanjali-supreme-court-contempt-misleading-ads",
+      "why": "Coronil claims in 2021, then ad contempt proceedings in 2023-24"
+    },
+    {
+      "from": "jio-ad-modi-photo-2016",
+      "to": "patanjali-land-discounts-bjp-states",
+      "why": "Modi-era 2016 favours: Jio ads with PM photo, Patanjali land discounts"
+    },
+    {
+      "from": "jio-ad-modi-photo-2016",
+      "to": "jio-institute-eminence-tag-before-campus",
+      "why": "Same Reliance Jio: Modi photo in 2016 ads, 2018 eminence tag"
+    },
+    {
+      "from": "pm-photo-vaccine-certificates-ration-bags",
+      "to": "pm-modi-ads-rs-2586-crore-rti-cbc",
+      "why": "PM-image spending: ration bags in 2024 RTI, ad-spend RTI in 2026"
+    },
+    {
+      "from": "government-advertising-money-and-the-2019-ad-freeze",
+      "to": "pm-photo-vaccine-certificates-ration-bags",
+      "why": "2019 ad freeze on three papers; later PM-image spending questions"
+    },
+    {
+      "from": "government-advertising-money-and-the-2019-ad-freeze",
+      "to": "pm-modi-ads-rs-2586-crore-rti-cbc",
+      "why": "Lok Sabha ad totals and the 2026 CBC RTI: same money question"
+    },
+    {
+      "from": "pm-cares-ventilators-faulty-agva-jyoti-cnc",
+      "to": "pm-modi-ads-rs-2586-crore-rti-cbc",
+      "why": "PM CARES ventilators in 2020; PM-promotion ad spend RTI in 2026"
+    },
+    {
+      "from": "swadesh-darshan-cag-ayodhya-undue-benefit-contractors",
+      "to": "ayodhya-ram-trust-land-2-crore-to-18-crore",
+      "why": "Ayodhya project money: CAG overpayment finding, then Trust land deal"
+    },
+    {
+      "from": "ayodhya-ram-trust-land-2-crore-to-18-crore",
+      "to": "ayodhya-ram-temple-roof-leak-ram-path-cave-in",
+      "why": "Same Ayodhya temple complex: 2021 land row, 2024 roof leak and cave-in"
+    },
+    {
+      "from": "central-vista-lockdown-approval-rs-13169-crore",
+      "to": "new-parliament-building-leaks-lobby-2024",
+      "why": "Same new Parliament building: 2020 approval, 2024 lobby leak"
+    },
+    {
+      "from": "new-parliament-building-leaks-lobby-2024",
+      "to": "airport-canopies-fall-delhi-t1-jabalpur-rajkot-2024",
+      "why": "Two 2024 Modi-era buildings failed: new Parliament lobby, airport canopies"
+    },
+    {
+      "from": "no-deaths-due-to-lack-of-oxygen-rajya-sabha-reply",
+      "to": "kumbh-2021-fake-covid-tests-haridwar",
+      "why": "Same 2021 Covid data story: court-reported deaths; Kumbh test entries"
+    },
+    {
+      "from": "pulwama-malik-aircraft-stay-quiet",
+      "to": "galwan-modi-no-one-intruded",
+      "why": "Modi-era security accounts: Pulwama 2019 claim, Galwan 2020 remark"
+    },
+    {
+      "from": "galwan-modi-no-one-intruded",
+      "to": "pahalgam-lapses-admitted-nobody-accountable",
+      "why": "Galwan 2020 statement, then Pahalgam 2025 lapses still unexplained"
+    },
+    {
+      "from": "pahalgam-lapses-admitted-nobody-accountable",
+      "to": "sindoor-jet-losses-no-count",
+      "why": "Both 2025: lapses admitted; Operation Sindoor jet losses never counted"
+    },
+    {
+      "from": "sindoor-jet-losses-no-count",
+      "to": "sindoor-trump-ceasefire-claims",
+      "why": "Same Operation Sindoor coverage: uncounted jet losses, ceasefire claims"
+    },
+    {
+      "from": "manipur-women-video-78-days-silence",
+      "to": "galwan-modi-no-one-intruded",
+      "why": "Delayed or contested PM statements: Manipur 2023, Galwan 2020"
+    },
+    {
+      "from": "siddique-kappan-hathras-journalist-jailed-uapa",
+      "to": "zubair-alt-news-arrest-and-firs-2022",
+      "why": "Two journalists jailed under UP-linked cases; Supreme Court bail in both"
+    },
+    {
+      "from": "zubair-alt-news-arrest-and-firs-2022",
+      "to": "assam-bns-152-fir-wire-varadarajan-thapar-abhisar-2025",
+      "why": "Same FIR pattern: 2022 UP case, 2025 Assam Wire case, court relief"
+    },
+    {
+      "from": "newsclick-purkayastha-uapa-arrest-struck-down",
+      "to": "siddique-kappan-hathras-journalist-jailed-uapa",
+      "why": "Journalists held under UAPA; Supreme Court ordered release in both"
+    },
+    {
+      "from": "newsclick-purkayastha-uapa-arrest-struck-down",
+      "to": "zubair-alt-news-arrest-and-firs-2022",
+      "why": "Press-freedom arrests: Zubair bail 2022, NewsClick arrest voided 2024"
+    },
+    {
+      "from": "newsclick-purkayastha-uapa-arrest-struck-down",
+      "to": "bhaskar-newslaundry-newsclick-tax-raids-2021",
+      "why": "Feb 2021 ED search and July 2021 tax raids hit media houses"
+    },
+    {
+      "from": "morbi-bridge-collapse-oreva-no-tender",
+      "to": "gujarat-harni-lake-boat-deaths",
+      "why": "Morbi 2022 and Harni 2024: High Court criticised safety lapses"
+    },
+    {
+      "from": "gujarat-harni-lake-boat-deaths",
+      "to": "rajkot-trp-game-zone-fire-no-fire-noc",
+      "why": "Both 2024 Gujarat disasters: courts said safety norms were flouted"
+    },
+    {
+      "from": "gdp-overestimation-subramanian-2019-govt-rebuttal",
+      "to": "nso-consumer-expenditure-survey-2017-18-scrapped",
+      "why": "2019 growth and survey disputes: GDP rebuttal, survey held back"
+    },
+    {
+      "from": "nso-consumer-expenditure-survey-2017-18-scrapped",
+      "to": "census-2021-not-held-welfare-lists-frozen-on-2011-data",
+      "why": "Data gaps: 2019 survey withheld; census not held in 2021"
+    },
+    {
+      "from": "rti-amendment-2019-dpdp-8-1-j-and-commission-vacancies",
+      "to": "nso-consumer-expenditure-survey-2017-18-scrapped",
+      "why": "Same year: RTI amendment passed July 2019; survey withheld November"
+    },
+    {
+      "from": "abg-shipyard-22842-crore-fir-three-years-after-complaint",
+      "to": "yes-bank-collapse-rana-kapoor-dhfl-rescue-at1",
+      "why": "Same lender cycle: ABG complaint 2016, Yes Bank DHFL debentures 2018"
+    },
+    {
+      "from": "yes-bank-collapse-rana-kapoor-dhfl-rescue-at1",
+      "to": "dhfl-34615-crore-fraud-bjp-donations",
+      "why": "Yes Bank bought DHFL debentures; CBI later booked DHFL fraud"
+    },
+    {
+      "from": "sohrabuddin-amit-shah-charged-2010-discharged-2014-acquittals",
+      "to": "judge-loya-death-caravan-supreme-court-natural-causes",
+      "why": "Same Sohrabuddin trial: Loya replaced a transferred judge, died Dec 2014"
+    },
+    {
+      "from": "judge-loya-death-caravan-supreme-court-natural-causes",
+      "to": "zakia-jafri-sc-clean-chit-modi-teesta-setalvad-arrest",
+      "why": "Supreme Court closed both: Loya 2018 natural death; Zakia 2022 plea dismissed"
+    },
+    {
+      "from": "maharashtra-2019-dawn-oath-fadnavis-ajit-pawar",
+      "to": "governors-sat-on-bills-tamil-nadu-punjab-kerala",
+      "why": "Governor decisions: 2019 pre-dawn swearing-in, 2020 bills sat on"
+    },
+    {
+      "from": "governors-sat-on-bills-tamil-nadu-punjab-kerala",
+      "to": "maharashtra-2022-governor-floor-test-shinde",
+      "why": "Governor's role questioned: bills held 2020-23, floor test called 2022"
+    },
+    {
+      "from": "maharashtra-2022-governor-floor-test-shinde",
+      "to": "supreme-court-opinion-nov-2025-no-deadlines-for-governors",
+      "why": "2023 floor-test ruling, then 2025 opinion limiting Governor deadlines"
+    },
+    {
+      "from": "rbi-board-minutes-demonetisation-black-money",
+      "to": "demonetisation-99-percent-notes-returned",
+      "why": "RBI board approved in 2016; 99.3% of banned notes returned by 2018"
+    },
+    {
+      "from": "demonetisation-99-percent-notes-returned",
+      "to": "demonetisation-deaths-official-count-four",
+      "why": "Official gains claim, then official death count of four"
+    },
+    {
+      "from": "demonetisation-deaths-official-count-four",
+      "to": "ahmedabad-cooperative-bank-amit-shah-demonetisation-notes",
+      "why": "Same 2016 ban: disputed deaths and a district bank taking notes"
+    },
+    {
+      "from": "goa-manipur-2017-congress-won-most-seats-bjp-formed-govt",
+      "to": "karnataka-2019-17-mlas-disqualified-then-allowed-to-contest",
+      "why": "Largest-party route to BJP in Goa; coalition collapse in Karnataka"
+    },
+    {
+      "from": "mp-vyapam-deaths-cbi-chargesheet-clean-chit",
+      "to": "mp-nursing-college-scam-cbi-officers-bribed",
+      "why": "MP CBI-linked cases: Vyapam chargesheet 2017, nursing bribes 2024"
+    },
+    {
+      "from": "mp-nursing-college-scam-cbi-officers-bribed",
+      "to": "mp-patwari-exam-2023-nri-college-clean-chit",
+      "why": "MP exam cases: nursing bribes in 2024, patwari clean chit in 2024"
+    },
+    {
+      "from": "karnataka-40-percent-commission-nagamohan-das",
+      "to": "karnataka-ksdl-madal-lokayukta-cash",
+      "why": "Karnataka BJP government 2022-23: 40% claim, then Lokayukta cash trap"
+    },
+    {
+      "from": "great-nicobar-project-tribal-consent-forest-rights",
+      "to": "forest-conservation-amendment-act-2023-forest-definition",
+      "why": "Tribal consent withdrawn 2022; forest definition narrowed 2023"
+    },
+    {
+      "from": "forest-conservation-amendment-act-2023-forest-definition",
+      "to": "aravalli-100-metre-definition-supreme-court",
+      "why": "Court restored forest definition in 2024, then Aravalli rule in 2025"
+    },
+    {
+      "from": "hathras-night-cremation-up-police",
+      "to": "lakhimpur-kheri-ashish-mishra-teni",
+      "why": "UP 2020-21: night cremation and Lakhimpur bail both drew court criticism"
+    },
+    {
+      "from": "lakhimpur-kheri-ashish-mishra-teni",
+      "to": "brij-bhushan-wrestlers-fir-after-supreme-court",
+      "why": "Supreme Court acted in both: Lakhimpur bail cancelled, Brij FIR after notice"
+    },
+    {
+      "from": "lalit-modi-sushma-swaraj-vasundhara-raje-2015",
+      "to": "mallya-lookout-circular-diluted-then-london",
+      "why": "Both 2015: Swaraj aid to Lalit Modi, lookout for Mallya diluted"
+    }
+  ],
+  "threads": [
+    {
+      "id": "hasdeo-coal-import-godda-power-rules",
+      "title": "Hasdeo, a 2022 import tender and a 2024 Godda memo: separate records.",
+      "summary": "Scroll traced Hasdeo coal rejects to three Adani power plants in December 2022. Adani Enterprises was named lowest bidder in a Coal India import tender on 5 July 2022. Swarajya reports that Coal India then cancelled the tender. In August 2024 the Power Ministry amended cross-border export guidelines for the Godda plant, and a transmission utility approved a connection at Lakhisarai. No source links these records.",
+      "steps": [
+        {
+          "date": "2022-07-05",
+          "kind": "contract",
+          "text": "Adani Enterprises named lowest bidder in Coal India tender.",
+          "caseId": "power-ministry-forced-coal-import-order-2022",
+          "sourceUrl": "https://www.outlookbusiness.com/news/adani-enterprises-lowest-bidder-in-coal-india-s-maiden-coal-import-tender-news-206794"
+        },
+        {
+          "date": "2022-07-26",
+          "kind": "event",
+          "text": "Swarajya reports that Coal India cancelled its maiden import tender.",
+          "caseId": "power-ministry-forced-coal-import-order-2022",
+          "sourceUrl": "https://swarajyamag.com/business/coal-india-cancels-its-maiden-tender-for-short-term-import-of-coal-heres-why"
+        },
+        {
+          "date": "2022-12-14",
+          "kind": "report",
+          "text": "Scroll traces Hasdeo reject coal to three Adani power plants.",
+          "caseId": "hasdeo-arand-adani-coal-forged-consent",
+          "sourceUrl": "https://scroll.in/article/1039654/investigation-adani-power-stations-get-coal-from-hasdeo-arand-mine-allocated-to-rajasthan"
+        },
+        {
+          "date": "2024-08-12",
+          "kind": "law",
+          "text": "Power Ministry memo amends the 2018 cross-border export guidelines for the Godda plant.",
+          "caseId": "adani-godda-india-changed-power-export-rules",
+          "sourceUrl": "https://en.prothomalo.com/business/global/lawf7asguk"
+        },
+        {
+          "date": "2024-08-21",
+          "kind": "event",
+          "text": "Central transmission utility approves connection at Lakhisarai.",
+          "caseId": "adani-godda-india-changed-power-export-rules",
+          "sourceUrl": "https://www.tbsnews.net/node/948921"
+        }
+      ]
+    },
+    {
+      "id": "adani-power-deals-bangladesh-sri-lanka-kenya",
+      "title": "Adani deals in Bangladesh, Sri Lanka and Kenya, 2015-2026.",
+      "summary": "Bangladesh signed an electricity export MoU with Adani in August 2015. In June 2022 Sri Lanka's CEB chairman told a parliamentary committee that Modi pressed for the Adani project. The next day he retracted and apologised. A January 2026 Bangladesh review committee report found a 39.7% premium and procedural flaws. On 21 November 2024 Kenya's Ruto ordered cancellation of an airport procurement process, and Al Jazeera puts the related deals at more than $2.5 billion.",
+      "steps": [
+        {
+          "date": "2015-08",
+          "kind": "contract",
+          "text": "Adani signs electricity export MoU with Bangladesh.",
+          "caseId": "adani-godda-bangladesh-power-deal-terms",
+          "sourceUrl": "https://scroll.in/article/1073452/modi-leads-adani-follows-is-indias-diplomacy-in-lockstep-with-a-private-firms-global-expansion"
+        },
+        {
+          "date": "2022-06-10",
+          "kind": "statement",
+          "text": "Ferdinando tells a parliamentary committee the tender went to Adani under pressure from Modi.",
+          "caseId": "sri-lanka-ceb-chief-modi-pressure-adani-wind",
+          "sourceUrl": "https://www.adaderana.lk/news/83002/ceb-chairman-issues-apology-withdr"
+        },
+        {
+          "date": "2022-06-11",
+          "kind": "denial",
+          "text": "Ferdinando retracts the claim and apologises.",
+          "caseId": "sri-lanka-ceb-chief-modi-pressure-adani-wind",
+          "sourceUrl": "https://www.adaderana.lk/news/83002/ceb-chairman-issues-apology-withdraws-controversial-statement-at-cope"
+        },
+        {
+          "date": "2024-11-21",
+          "kind": "event",
+          "text": "Ruto orders cancellation of an airport procurement process. Al Jazeera reports more than $2.5 billion in deals.",
+          "caseId": "kenya-ruto-cancels-adani-jkia-ketraco-deals",
+          "sourceUrl": "https://www.aljazeera.com/economy/2024/11/21/kenya-cancels-more-than-2-5bn-in-deals-with-adani-after-us-indictment"
+        },
+        {
+          "date": "2026-01-20",
+          "kind": "report",
+          "text": "Bangladesh review committee report finds 39.7% premium and procedural flaws.",
+          "caseId": "adani-godda-bangladesh-power-deal-terms",
+          "sourceUrl": "https://finance.yahoo.com/news/bangladesh-panel-says-adani-power-073426348.html"
+        }
+      ]
+    },
+    {
+      "id": "patanjali-land-coronil-contempt",
+      "title": "Patanjali: 2016 land allotment, 2021 Coronil launch, 2024 contempt closed.",
+      "summary": "In September 2016 Madhya Pradesh allotted 40 acres at Pithampur to Patanjali at Rs 25 lakh an acre. In February 2021 Ramdev presented Coronil with two Union ministers on stage. A fact-check said WHO had not certified the product. In 2023-24 the Supreme Court expressed a prima facie view that Patanjali violated its 21 November 2023 undertaking, and issued a show-cause notice. On 13 August 2024 contempt proceedings closed on an unqualified apology and undertakings.",
+      "steps": [
+        {
+          "date": "2016-09-09",
+          "kind": "contract",
+          "text": "Madhya Pradesh allots 40 acres at Pithampur at Rs 25 lakh an acre.",
+          "caseId": "patanjali-land-discounts-bjp-states",
+          "sourceUrl": "https://www.thequint.com/news/india/mp-govt-allots-40-acre-land-at-rs10-cr-to-patanjali-ayurved-indore-food-processing-unit-employment"
+        },
+        {
+          "date": "2021-02-19",
+          "kind": "event",
+          "text": "Ramdev presents Coronil with Harsh Vardhan and Gadkari on stage.",
+          "caseId": "patanjali-coronil-minister-event-feb-2021",
+          "sourceUrl": "https://www.newslaundry.com/2024/04/13/2022/08/25/ramdev-deceptively-sold-coronil-as-a-covid-cure-guess-who-enabled-him"
+        },
+        {
+          "date": "2021-02-21",
+          "kind": "denial",
+          "text": "Fact-check: WHO has not certified Coronil; TV outlets got it wrong.",
+          "caseId": "patanjali-coronil-minister-event-feb-2021",
+          "sourceUrl": "https://thequint.com/news/webqoof/indian-news-outlets-falsely-claim-coronil-got-who-recognition"
+        },
+        {
+          "date": "2024-08-13",
+          "kind": "verdict",
+          "text": "Contempt proceedings closed on apology and undertakings.",
+          "caseId": "patanjali-supreme-court-contempt-misleading-ads",
+          "sourceUrl": "https://api.sci.gov.in/supremecourt/2024/35078/35078_2024_9_1501_54748_Judgement_13-Aug-2024.pdf"
+        }
+      ]
+    },
+    {
+      "id": "pm-photo-and-ad-spend-money-trail",
+      "title": "PM's photo on ration bags; Rs 2,586 crore ads from one agency.",
+      "summary": "Reports say the Election Commission asked the Centre in March 2021 to remove the PM's photo from vaccine certificates in poll states. In February 2024 an RTI reply showed a Rs 13.29 crore order of ration bags with his image from FCI Jaipur, meant for Rajasthan. A written Lok Sabha reply gave Rs 5,987.46 crore spent from 2014-15 to 2024-25. A 2026 RTI reply from the CBC gives Rs 2,586 crore for 2020-26 for that one agency. Recipients are not disclosed, and the RTI filer says it excludes other ministries and PSUs.",
+      "steps": [
+        {
+          "date": "2021-03",
+          "kind": "statement",
+          "text": "Reports say the EC asked the Centre to remove the PM's photo from vaccine certificates in poll states.",
+          "caseId": "pm-photo-vaccine-certificates-ration-bags",
+          "sourceUrl": "https://scroll.in/latest/988739/ec-asks-centre-to-remove-pm-modis-photos-from-coronavirus-vaccination-certificates-reports"
+        },
+        {
+          "date": "2024-02",
+          "kind": "report",
+          "text": "RTI reveals a Rs 13.29 crore ration-bag order with the PM's image from FCI Jaipur, for Rajasthan.",
+          "caseId": "pm-photo-vaccine-certificates-ration-bags",
+          "sourceUrl": "https://www.thenewsminute.com/news/newsrs-13-crore-spent-on-ration-bags-with-pm-modis-image-in-just-one-state"
+        },
+        {
+          "date": "2026-03",
+          "kind": "report",
+          "text": "Lok Sabha is told Rs 5,987.46 crore was spent from 2014-15 to 2024-25.",
+          "caseId": "government-advertising-money-and-the-2019-ad-freeze",
+          "sourceUrl": "https://www.newslaundry.com/2026/03/31/follow-the-money-inside-modi-govts-rs-15-crore-a-day-ad-spend"
+        },
+        {
+          "date": "2026-06-16",
+          "kind": "statement",
+          "text": "CBC replies: Rs 2,586 crore since 2020; recipients withheld.",
+          "caseId": "pm-modi-ads-rs-2586-crore-rti-cbc",
+          "sourceUrl": "https://www.siasat.com/centre-spent-rs-2586-crore-on-pm-modis-ads-from-2020-26-rti-3492198/"
+        }
+      ]
+    },
+    {
+      "id": "ayodhya-swadesh-trust-land-ram-path",
+      "title": "Ayodhya: CAG undue benefit, disputed 2021 land deal, June 2024 flood.",
+      "summary": "CAG flagged undue benefit of Rs 19.73 crore to contractors in six projects, including Ayodhya. In March 2021 a plot bought for Rs 2 crore was sold to the Ram Trust for Rs 18.5 crore. SP and AAP alleged a land deal; the trust says the valuation reflected market rates. In June 2024 rain flooded Ram Path, and UP suspended six PWD and Jal Nigam engineers.",
+      "steps": [
+        {
+          "date": "2021-03-18",
+          "kind": "contract",
+          "text": "A plot bought for Rs 2 crore is sold to the Ram Trust for Rs 18.5 crore. The trust disputes the allegation.",
+          "caseId": "ayodhya-ram-trust-land-2-crore-to-18-crore",
+          "sourceUrl": "https://theprint.in/india/ram-mandir-trust-says-ayodhya-land-deal-is-clean-but-questions-galore-for-missing-owners/678000"
+        },
+        {
+          "date": "2021-09",
+          "kind": "report",
+          "text": "CAG finds a contractor submitted a Rs 1.86 crore guarantee against Rs 3.11 crore required, without reason.",
+          "caseId": "swadesh-darshan-cag-ayodhya-undue-benefit-contractors",
+          "sourceUrl": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-17,-2023,-Union-Government-068b175c1770a89.18136712.pdf"
+        },
+        {
+          "date": "2023",
+          "kind": "contract",
+          "text": "CAG Report 17 of 2023 lists the Ayodhya development project at Rs 127.21 crore.",
+          "caseId": "swadesh-darshan-cag-ayodhya-undue-benefit-contractors",
+          "sourceUrl": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-17,-2023,-Union-Government-068b175c1770a89.18136712.pdf"
+        },
+        {
+          "date": "2024-06-23",
+          "kind": "event",
+          "text": "Rain floods Ram Path; sections cave in",
+          "caseId": "ayodhya-ram-temple-roof-leak-ram-path-cave-in",
+          "sourceUrl": "https://www.theweek.in/news/india/2024/06/29/ayodhya-ram-path-waterlogging-up-govt-suspends-6-officials-undertakes-repair-works.html"
+        },
+        {
+          "date": "2024-06-28",
+          "kind": "probe",
+          "text": "UP suspends six PWD and Jal Nigam engineers",
+          "caseId": "ayodhya-ram-temple-roof-leak-ram-path-cave-in",
+          "sourceUrl": "https://www.theweek.in/news/india/2024/06/29/ayodhya-ram-path-waterlogging-up-govt-suspends-6-officials-undertakes-repair-works.html"
+        }
+      ]
+    },
+    {
+      "id": "central-vista-to-2024-roof-failures",
+      "title": "Central Vista: approved 2020, upheld 2021, cost Rs 13,169.61 crore in 2026.",
+      "summary": "The Central Vista Committee approved the project on 23 April 2020, and on 5 January 2021 the Supreme Court upheld it 2-1. On 12 February 2026 the Lok Sabha was told the sanctioned cost had risen from Rs 12,762.49 crore to Rs 13,169.61 crore.",
+      "steps": [
+        {
+          "date": "2020-04-23",
+          "kind": "event",
+          "text": "Central Vista Committee approves new Parliament building.",
+          "caseId": "central-vista-lockdown-approval-rs-13169-crore",
+          "sourceUrl": "https://scroll.in/article/964355/centres-rs-20000-crore-central-vista-redevelopment-plan-may-sit-at-odds-with-delhi-heritage-rules"
+        },
+        {
+          "date": "2021-01-05",
+          "kind": "verdict",
+          "text": "Supreme Court upholds project 2-1.",
+          "caseId": "central-vista-lockdown-approval-rs-13169-crore",
+          "sourceUrl": "https://www.barandbench.com/news/litigation/central-vista-why-justice-sanjiv-khanna-dissented-from-the-majority-judgment"
+        },
+        {
+          "date": "2026-02-12",
+          "kind": "report",
+          "text": "Lok Sabha told sanctioned cost now Rs 13,169.61 crore.",
+          "caseId": "central-vista-lockdown-approval-rs-13169-crore",
+          "sourceUrl": "https://www.millenniumpost.in/nation/central-vista-redevelopment-advances-cost-rises-to-rs-13169-crore-government-tells-parliament-648148"
+        }
+      ]
+    },
+    {
+      "id": "covid-ventilators-oxygen-replies-kumbh-tests",
+      "title": "Ventilators failed in court. Parliament was told: no oxygen deaths reported.",
+      "summary": "PM CARES ventilator orders in 2020, including AgVa and Jyoti CNC, were challenged in the Bombay High Court in 2021, where 113 of 150 ventilators in Aurangabad were reported faulty. In April 2021 Jaipur Golden Hospital told the Delhi High Court that 25 patients died. A July 2021 Rajya Sabha reply said no state reported deaths specifically due to lack of oxygen.",
+      "steps": [
+        {
+          "date": "2020-04",
+          "kind": "contract",
+          "text": "Centre places ventilator orders including AgVa and Jyoti CNC.",
+          "caseId": "pm-cares-ventilators-faulty-agva-jyoti-cnc",
+          "sourceUrl": "https://scroll.in/article/996384/modi-government-spent-rs-2250-crore-on-buying-ventilators-why-arent-they-working"
+        },
+        {
+          "date": "2021-04-24",
+          "kind": "statement",
+          "text": "Jaipur Golden Hospital tells Delhi High Court 25 patients died.",
+          "caseId": "no-deaths-due-to-lack-of-oxygen-rajya-sabha-reply",
+          "sourceUrl": "https://www.thequint.com/news/india/government-tells-rajya-sabha-no-oxygen-death-reported-but-what-about-states"
+        },
+        {
+          "date": "2021-05-25",
+          "kind": "report",
+          "text": "Bombay High Court told 113 of 150 Aurangabad ventilators faulty.",
+          "caseId": "pm-cares-ventilators-faulty-agva-jyoti-cnc",
+          "sourceUrl": "https://scroll.in/latest/995743/scroll_in"
+        },
+        {
+          "date": "2021-07-20",
+          "kind": "denial",
+          "text": "Rajya Sabha told no oxygen deaths specifically reported by states.",
+          "caseId": "no-deaths-due-to-lack-of-oxygen-rajya-sabha-reply",
+          "sourceUrl": "https://livelaw.in/top-stories/no-deaths-due-to-lack-of-oxygen-reported-by-states-uts-during-2nd-covid-wave-centre-claims-in-rajya-sabha-177840"
+        }
+      ]
+    },
+    {
+      "id": "pulwama-galwan-pahalgam-sindoor-accounts",
+      "title": "Pulwama, Galwan, Pahalgam, Sindoor: official accounts stayed contested or incomplete.",
+      "summary": "Each event has a documented gap between what was said and what was later explained. Malik said in 2023 that the CRPF aircraft request was refused and that he was told to stay quiet. Modi told an all-party meeting in June 2020 that nobody intruded. The PMO later said the opposition mischievously interpreted the remark and called the controversy unnecessary. Officials told an all-party meeting in April 2025 that lapses had occurred in Pahalgam, but The Wire says the government has not specified those lapses or accountability (April 2026). The CDS confirmed early air losses in Operation Sindoor without giving a count.",
+      "steps": [
+        {
+          "date": "2019-02",
+          "kind": "event",
+          "text": "Attack on CRPF convoy at Pulwama kills 40 personnel.",
+          "caseId": "pulwama-malik-aircraft-stay-quiet",
+          "sourceUrl": "https://scroll.in/latest/1047394/narendra-modi-told-me-to-stay-silent-about-lapses-that-led-to-pulwama-attack-claims-ex-j-k-governor"
+        },
+        {
+          "date": "2020-06-19",
+          "kind": "statement",
+          "text": "Modi tells all-party meeting nobody intruded and no post was occupied.",
+          "caseId": "galwan-modi-no-one-intruded",
+          "sourceUrl": "https://www.tribuneindia.com/news/nation/no-intrusion-no-post-under-occupation-pm-101533"
+        },
+        {
+          "date": "2020-06-20",
+          "kind": "denial",
+          "text": "PMO says the opposition mischievously interprets the remark, and the controversy is unnecessary.",
+          "caseId": "galwan-modi-no-one-intruded",
+          "sourceUrl": "https://scroll.in/latest/965201/ladakh-clash-unnecessary-controversy-being-created-to-lower-soldiers-morale-says-pmo"
+        },
+        {
+          "date": "2023-04-14",
+          "kind": "statement",
+          "text": "Malik tells The Wire aircraft request was refused, he was told to stay quiet.",
+          "caseId": "pulwama-malik-aircraft-stay-quiet",
+          "sourceUrl": "https://scroll.in/latest/1047394/narendra-modi-told-me-to-stay-silent-about-lapses-that-led-to-pulwama-attack-claims-ex-j-k-governor"
+        },
+        {
+          "date": "2025-04-22",
+          "kind": "event",
+          "text": "Tourists attacked at Baisaran meadow, Pahalgam.",
+          "caseId": "pahalgam-lapses-admitted-nobody-accountable",
+          "sourceUrl": "https://www.onmanorama.com/news/india/2025/07/14/pahalgam-terror-attack-security-failure-jammu-and-kashmir-governor-manoj-sinha.html"
+        },
+        {
+          "date": "2025-05-31",
+          "kind": "statement",
+          "text": "CDS Chauhan confirms early air losses in Singapore, gives no count.",
+          "caseId": "sindoor-jet-losses-no-count",
+          "sourceUrl": "https://www.aljazeera.com/news/2025/5/31/india-top-general-admits-losses-in-recent-conflict-with-pakistan"
+        },
+        {
+          "date": "2026-04-21",
+          "kind": "report",
+          "text": "The Wire says the government has not specified the Pahalgam lapses or accountability. Officials told the all-party meeting on 24 April 2025 that lapses had occurred.",
+          "caseId": "pahalgam-lapses-admitted-nobody-accountable",
+          "sourceUrl": "https://m.thewire.in/article/security/a-year-after-pahalgam-modi-govt-yet-to-clarify-lapses-that-led-to-attack"
+        }
+      ]
+    },
+    {
+      "id": "journalists-held-under-fir-laws-then-bail",
+      "title": "Journalists arrested over posts and articles; courts intervened.",
+      "summary": "Delhi Police arrested Mohammed Zubair in June 2022 on a charge of hurting religious sentiments. On 20 July 2022 the Supreme Court granted him interim bail in all UP FIRs and transferred them to Delhi Police. In May 2025 the Allahabad High Court refused to quash one FIR against him. In August 2025 Assam Police registered a BNS Section 152 FIR over a Wire article. On 22 August 2025 the Supreme Court barred coercive action against Varadarajan and Thapar.",
+      "steps": [
+        {
+          "date": "2022-06",
+          "kind": "arrest",
+          "text": "Delhi Police arrest Zubair. The charge is hurting religious sentiments.",
+          "caseId": "zubair-alt-news-arrest-and-firs-2022",
+          "sourceUrl": "https://www.hindustantimes.com/india-news/alt-news-co-founder-mohammad-zubair-arrested-for-hurting-religious-sentiments-101656340785690.html"
+        },
+        {
+          "date": "2022-07-20",
+          "kind": "relief",
+          "text": "Supreme Court grants Zubair interim bail in all UP FIRs and transfers them to Delhi Police.",
+          "caseId": "zubair-alt-news-arrest-and-firs-2022",
+          "sourceUrl": "https://www.livelaw.in/top-stories/supreme-court-orders-release-of-mohammed-zubair-forthwith-on-interim-bail-in-all-up-police-firs-204292"
+        },
+        {
+          "date": "2025-05-22",
+          "kind": "verdict",
+          "text": "High Court refuses to quash FIR, protects him from arrest.",
+          "caseId": "zubair-alt-news-arrest-and-firs-2022",
+          "sourceUrl": "https://www.livelaw.in/top-stories/allahabad-high-court-mohammed-zubair-quash-fir-x-posts-yati-narsinghanand-293026"
+        },
+        {
+          "date": "2025-08",
+          "kind": "event",
+          "text": "Assam Police register a Section 152 BNS FIR over a Wire article.",
+          "caseId": "assam-bns-152-fir-wire-varadarajan-thapar-abhisar-2025",
+          "sourceUrl": "https://www.livelaw.in/top-stories/supreme-court-writ-petition-filed-by-the-wire-founding-editor-300611"
+        },
+        {
+          "date": "2025-08-22",
+          "kind": "verdict",
+          "text": "Supreme Court bars coercive action against Varadarajan and Thapar.",
+          "caseId": "assam-bns-152-fir-wire-varadarajan-thapar-abhisar-2025",
+          "sourceUrl": "https://www.livelaw.in/top-stories/supreme-court-section-152-bns-guwahati-sedition-case-summons-to-the-wire-founding-editor-siddharth-varadarajan-karan-thapar-not-to-be-arrested-301638"
+        }
+      ]
+    },
+    {
+      "id": "newsclick-raids-uapa-arrest-quashed",
+      "title": "NewsClick: 2021 searches, 2023 UAPA arrest, 2024 arrest voided.",
+      "summary": "In February 2021 the Enforcement Directorate searched NewsClick and its editors' homes, per LiveLaw. In July 2021 income tax officials searched Dainik Bhaskar's offices. In September 2021 a 13-hour tax survey was held at Newslaundry. NewsClick founder Prabir Purkayastha was arrested under UAPA on 3 October 2023. On 15 May 2024 the Supreme Court held the arrest and remand invalid and ordered his release. On 10 June 2026 LiveLaw reported that the Delhi High Court quashed the FIR and ED case.",
+      "steps": [
+        {
+          "date": "2021-02",
+          "kind": "raid",
+          "text": "ED searches NewsClick and its editors' homes.",
+          "caseId": "newsclick-purkayastha-uapa-arrest-struck-down",
+          "sourceUrl": "https://www.livelaw.in/high-court/delhi-high-court/gross-abuse-of-law-delhi-high-court-quashes-fir-ed-case-against-newsclick-prabir-purkayastha-over-foreign-funding-537448"
+        },
+        {
+          "date": "2021-07-22",
+          "kind": "raid",
+          "text": "Income tax officials search Dainik Bhaskar offices in several states, ThePrint reports (22 July 2021).",
+          "caseId": "bhaskar-newslaundry-newsclick-tax-raids-2021",
+          "sourceUrl": "https://theprint.in/india/income-tax-dept-raids-dainik-bhaskar-media-group-modified-emergency-says-opposition/700585/"
+        },
+        {
+          "date": "2021-09-10",
+          "kind": "raid",
+          "text": "13-hour tax survey at Newslaundry.",
+          "caseId": "bhaskar-newslaundry-newsclick-tax-raids-2021",
+          "sourceUrl": "https://www.newslaundry.com/2021/09/21/it-dept-tells-high-court-that-material-seized-during-newslaundry-survey-is-in-safe-custody"
+        },
+        {
+          "date": "2023-10-03",
+          "kind": "arrest",
+          "text": "Purkayastha arrested under UAPA.",
+          "caseId": "newsclick-purkayastha-uapa-arrest-struck-down",
+          "sourceUrl": "https://www.livelaw.in/top-stories/supreme-court-newsclick-prabir-purkayastha-uapa-arrest-remand-judgment-257956"
+        },
+        {
+          "date": "2024-05-15",
+          "kind": "verdict",
+          "text": "Supreme Court voids arrest and remand, orders release.",
+          "caseId": "newsclick-purkayastha-uapa-arrest-struck-down",
+          "sourceUrl": "https://www.livelaw.in/top-stories/supreme-court-newsclick-prabir-purkayastha-uapa-arrest-remand-judgment-257956"
+        },
+        {
+          "date": "2026-06-10",
+          "kind": "verdict",
+          "text": "LiveLaw reports Delhi HC quashing FIR and ED case.",
+          "caseId": "newsclick-purkayastha-uapa-arrest-struck-down",
+          "sourceUrl": "https://www.livelaw.in/high-court/delhi-high-court/gross-abuse-of-law-delhi-high-court-quashes-fir-ed-case-against-newsclick-prabir-purkayastha-over-foreign-funding-537448"
+        }
+      ]
+    },
+    {
+      "id": "data-held-back-gdp-survey-census",
+      "title": "GDP doubts (2019), survey not released (Nov 2019), census delayed.",
+      "summary": "In June 2019 ex-adviser Subramanian said growth was about 4.5%, not 7%, and the PM's economic council called his paper an attempt to sensationalise. In November 2019 the ministry said it would not release the 2017-18 consumer expenditure survey, citing data quality, and denied reports that it was withheld over adverse findings. The 2021 census was not held, citing Covid-19. The first phase was notified in January 2026.",
+      "steps": [
+        {
+          "date": "2019-06-11",
+          "kind": "report",
+          "text": "Subramanian says growth is about 4.5%, not 7%.",
+          "caseId": "gdp-overestimation-subramanian-2019-govt-rebuttal",
+          "sourceUrl": "https://scroll.in/latest/926618/scroll_in"
+        },
+        {
+          "date": "2019-06-12",
+          "kind": "denial",
+          "text": "PM's economic council calls the paper an attempt to sensationalise.",
+          "caseId": "gdp-overestimation-subramanian-2019-govt-rebuttal",
+          "sourceUrl": "https://scroll.in/latest/926787/scroll_in"
+        },
+        {
+          "date": "2019-07-25",
+          "kind": "law",
+          "text": "Rajya Sabha passes RTI Amendment Bill by voice vote.",
+          "caseId": "rti-amendment-2019-dpdp-8-1-j-and-commission-vacancies",
+          "sourceUrl": "https://www.livelaw.in/amp/news-updates/rti-amendment-bill-passed-by-parliament-146671"
+        },
+        {
+          "date": "2019-11",
+          "kind": "cover-up",
+          "text": "Ministry says the survey will not be released, citing data quality.",
+          "caseId": "nso-consumer-expenditure-survey-2017-18-scrapped",
+          "sourceUrl": "https://scroll.in/latest/943876/scroll_in"
+        },
+        {
+          "date": "2021",
+          "kind": "cover-up",
+          "text": "Census delayed, citing Covid-19.",
+          "caseId": "census-2021-not-held-welfare-lists-frozen-on-2011-data",
+          "sourceUrl": "https://www.thenewsminute.com/news/census-to-be-conducted-in-2027-union-government-issues-notification"
+        },
+        {
+          "date": "2026-01-08",
+          "kind": "event",
+          "text": "Centre notifies first phase, house-listing from 1 April 2026.",
+          "caseId": "census-2021-not-held-welfare-lists-frozen-on-2011-data",
+          "sourceUrl": "https://newsonair.gov.in/centre-issues-notification-for-first-phase-of-census-of-india-2027/"
+        }
+      ]
+    },
+    {
+      "id": "abg-yes-bank-dhfl-bjp-donation-claim",
+      "title": "Yes Bank, DHFL, ABG: CBI cases 2020-22; a 2019 donation claim.",
+      "summary": "The CBI charges that Yes Bank invested Rs 3,700 crore in DHFL debentures (chargesheet June 2020). In January 2019 Cobrapost alleged that linked firms gave Rs 19.5 crore to the BJP for 2014-15 to 2016-17. That is an unproven allegation. In June 2022 the CBI booked DHFL and the Wadhawans for Rs 34,615 crore of fraud.",
+      "steps": [
+        {
+          "date": "2016-10",
+          "kind": "event",
+          "text": "Standard Chartered files complaint against ABG over Rs 200 crore",
+          "caseId": "abg-shipyard-22842-crore-fir-three-years-after-complaint",
+          "sourceUrl": "https://en.wikipedia.org/wiki/ABG_Shipyard"
+        },
+        {
+          "date": "2018",
+          "kind": "event",
+          "text": "Yes Bank invests Rs 3,700 crore in DHFL debentures, the CBI charges.",
+          "caseId": "yes-bank-collapse-rana-kapoor-dhfl-rescue-at1",
+          "sourceUrl": "https://www.thequint.com/news/business/yes-bank-case-cbi-files-chargesheet-rana-kapoor-wadhawans-named"
+        },
+        {
+          "date": "2019-01-29",
+          "kind": "statement",
+          "text": "Cobrapost alleges Rs 31,000 crore siphoned and Rs 19.5 crore to BJP",
+          "caseId": "dhfl-34615-crore-fraud-bjp-donations",
+          "sourceUrl": "https://www.newslaundry.com/2019/01/29/cobrapost-expose-finds-dhfl-promoters-siphoned-over-rs31000-crore-of-public-money"
+        },
+        {
+          "date": "2019-11-08",
+          "kind": "probe",
+          "text": "SBI first complains to the CBI.",
+          "caseId": "abg-shipyard-22842-crore-fir-three-years-after-complaint",
+          "sourceUrl": "https://www.deccanherald.com/india/cbi-books-abg-shipyard-directors-in-rs-22842-crore-loan-fraud-1080784.html"
+        },
+        {
+          "date": "2020-06-25",
+          "kind": "chargesheet",
+          "text": "CBI chargesheets Rana Kapoor and the Wadhawans",
+          "caseId": "yes-bank-collapse-rana-kapoor-dhfl-rescue-at1",
+          "sourceUrl": "https://www.thequint.com/news/business/yes-bank-case-cbi-files-chargesheet-rana-kapoor-wadhawans-named"
+        },
+        {
+          "date": "2022-02-07",
+          "kind": "probe",
+          "text": "CBI registers an FIR on 7 February 2022.",
+          "caseId": "abg-shipyard-22842-crore-fir-three-years-after-complaint",
+          "sourceUrl": "https://www.deccanherald.com/india/cbi-books-abg-shipyard-directors-in-rs-22842-crore-loan-fraud-1080784.html"
+        },
+        {
+          "date": "2022-06-22",
+          "kind": "probe",
+          "text": "CBI books DHFL and Wadhawans for Rs 34,615 crore fraud",
+          "caseId": "dhfl-34615-crore-fraud-bjp-donations",
+          "sourceUrl": "https://scroll.in/latest/1026715/scroll_in"
+        }
+      ]
+    },
+    {
+      "id": "shah-sohrabuddin-loya-zakia-setalvad",
+      "title": "Shah charged 2010, discharged 30 Dec 2014. Loya died 1 Dec 2014.",
+      "summary": "The CBI filed a chargesheet naming Amit Shah in the Sohrabuddin case in July 2010. Judge Loya, who replaced a transferred judge in June 2014, died on 1 December 2014. Judge Gosavi discharged Shah on 30 December 2014. In April 2018 the Supreme Court found that Loya died of natural causes and dismissed petitions seeking a further inquiry. In June 2022 the Supreme Court dismissed Zakia Jafri's plea, and Teesta Setalvad was detained the next day.",
+      "steps": [
+        {
+          "date": "2010-07",
+          "kind": "arrest",
+          "text": "CBI files a chargesheet naming Amit Shah.",
+          "caseId": "sohrabuddin-amit-shah-charged-2010-discharged-2014-acquittals",
+          "sourceUrl": "https://www.oneindia.com/2010/07/23/cbifiles-chargesheet-against-shah-14-others-insohrabbu.html"
+        },
+        {
+          "date": "2014-06-25",
+          "kind": "event",
+          "text": "Bombay HC transfers Judge Utpat from the Sohrabuddin trial; Loya replaces him.",
+          "caseId": "judge-loya-death-caravan-supreme-court-natural-causes",
+          "sourceUrl": "https://api.sci.gov.in/supremecourt/2017/40744/40744_2017_Judgement_19-Apr-2018.pdf"
+        },
+        {
+          "date": "2014-12-01",
+          "kind": "event",
+          "text": "Judge Loya dies in Nagpur.",
+          "caseId": "judge-loya-death-caravan-supreme-court-natural-causes",
+          "sourceUrl": "https://api.sci.gov.in/supremecourt/2017/40744/40744_2017_Judgement_19-Apr-2018.pdf"
+        },
+        {
+          "date": "2014-12-30",
+          "kind": "verdict",
+          "text": "Judge Gosavi discharges Amit Shah.",
+          "caseId": "sohrabuddin-amit-shah-charged-2010-discharged-2014-acquittals",
+          "sourceUrl": "https://api.sci.gov.in/supremecourt/2017/40744/40744_2017_Judgement_19-Apr-2018.pdf"
+        },
+        {
+          "date": "2018-04-19",
+          "kind": "verdict",
+          "text": "Supreme Court dismisses petitions, finds natural death.",
+          "caseId": "judge-loya-death-caravan-supreme-court-natural-causes",
+          "sourceUrl": "https://api.sci.gov.in/supremecourt/2017/40744/40744_2017_Judgement_19-Apr-2018.pdf"
+        },
+        {
+          "date": "2022-06-25",
+          "kind": "arrest",
+          "text": "Setalvad detained in Mumbai; Sreekumar arrested in Gandhinagar.",
+          "caseId": "zakia-jafri-sc-clean-chit-modi-teesta-setalvad-arrest",
+          "sourceUrl": "https://scroll.in/latest/1026938/scroll_in"
+        }
+      ]
+    },
+    {
+      "id": "governors-dawn-oath-bills-floor-test-deadlines",
+      "title": "Governors: 2019 Maharashtra oath, 2022 floor test, 2025 bill ruling.",
+      "summary": "In November 2019 the Supreme Court ordered a floor test in Maharashtra, and Fadnavis resigned on 26 November. Tamil Nadu's first of 12 bills was sent to Governor Ravi on 13 January 2020. On 8 April 2025 the Supreme Court held his action illegal and deemed 10 bills assented. In May 2023 a Constitution Bench held that the Governor was not justified in calling the 2022 floor test. In November 2025 a five-judge bench said there are no fixed timelines and no deemed assent, but courts can issue a limited mandamus for long delay.",
+      "steps": [
+        {
+          "date": "2019-11-26",
+          "kind": "verdict",
+          "text": "Supreme Court orders a floor test. Fadnavis resigns on 26 November 2019.",
+          "caseId": "maharashtra-2019-dawn-oath-fadnavis-ajit-pawar",
+          "sourceUrl": "https://gulfnews.com/world/asia/india/why-the-lotus-failed-to-bloom-in-indias-richest-state-1.68096785"
+        },
+        {
+          "date": "2020-01-13",
+          "kind": "event",
+          "text": "First of 12 Tamil Nadu bills sent to Governor Ravi.",
+          "caseId": "governors-sat-on-bills-tamil-nadu-punjab-kerala",
+          "sourceUrl": "https://api.sci.gov.in/supremecourt/2023/45314/45314_2023_11_1501_60770_Judgement_08-Apr-2025.pdf"
+        },
+        {
+          "date": "2022-06-29",
+          "kind": "verdict",
+          "text": "Supreme Court refuses to stay floor test; Thackeray resigns.",
+          "caseId": "maharashtra-2022-governor-floor-test-shinde",
+          "sourceUrl": "https://www.scobserver.in/cases/challenge-to-mla-disqualification-proceedings-against-eknath-shinde-and-others/"
+        },
+        {
+          "date": "2023-05-11",
+          "kind": "verdict",
+          "text": "Constitution Bench: Governor not justified in calling floor test.",
+          "caseId": "maharashtra-2022-governor-floor-test-shinde",
+          "sourceUrl": "https://api.sci.gov.in/supremecourt/2022/20234/20234_2022_1_1502_44512_Judgement_11-May-2023.pdf"
+        },
+        {
+          "date": "2025-04-08",
+          "kind": "verdict",
+          "text": "Supreme Court holds Ravi's action illegal, deems 10 bills assented.",
+          "caseId": "governors-sat-on-bills-tamil-nadu-punjab-kerala",
+          "sourceUrl": "https://api.sci.gov.in/supremecourt/2023/45314/45314_2023_11_1501_60770_Judgement_08-Apr-2025.pdf"
+        },
+        {
+          "date": "2025-11-20",
+          "kind": "verdict",
+          "text": "Five-judge bench: no timelines, no deemed assent; limited mandamus for long delay.",
+          "caseId": "supreme-court-opinion-nov-2025-no-deadlines-for-governors",
+          "sourceUrl": "https://api.sci.gov.in/supremecourt/2025/39157/39157_2025_1_1501_66169_Judgement_20-Nov-2025.pdf"
+        }
+      ]
+    },
+    {
+      "id": "demonetisation-rbi-board-district-bank-deaths",
+      "title": "Demonetisation deaths, 2016-18; RTI on Shah-director district bank.",
+      "summary": "The Wire counted 82 deaths linked to demonetisation by 2 December 2016. In June 2018 RTI replies reported by The Quint showed that the Ahmedabad District Cooperative Bank, where Amit Shah was a director, had the highest deposits among district cooperative banks: Rs 745.59 crore in five days. In December 2018 Jaitley told the Rajya Sabha that four deaths were reported by SBI.",
+      "steps": [
+        {
+          "date": "2016-12-02",
+          "kind": "report",
+          "text": "The Wire puts its tally at 82 deaths.",
+          "caseId": "demonetisation-deaths-official-count-four",
+          "sourceUrl": "https://thewire.in/uncategorised/the-costs-of-demonetisation-death-toll-rises-to-82-eight-million-bidi-workers-remain-unpaid"
+        },
+        {
+          "date": "2018-06-22",
+          "kind": "probe",
+          "text": "RTI figures on district cooperative bank deposits are reported.",
+          "caseId": "ahmedabad-cooperative-bank-amit-shah-demonetisation-notes",
+          "sourceUrl": "https://www.thequint.com/news/india/bank-with-amit-shah-as-director-got-highest-number-of-demonetised-notes"
+        },
+        {
+          "date": "2018-12-19",
+          "kind": "statement",
+          "text": "Jaitley names four SBI-reported deaths in Rajya Sabha.",
+          "caseId": "demonetisation-deaths-official-count-four",
+          "sourceUrl": "https://www.oneindia.com/india/after-two-years-of-denial-govt-admits-death-due-to-demonetisation-2824960.html"
+        }
+      ]
+    },
+    {
+      "id": "goa-karnataka-mp-switches-to-bjp",
+      "title": "Goa 2017 and Karnataka 2019 events; ADR's national count of 182.",
+      "summary": "In March 2017 Congress won 17 of 40 seats in Goa, and BJP won the trust vote on 16 March 2017 to form the government. On 10 July 2019, 10 of 15 Goa Congress MLAs merged with BJP. In December 2019 BJP won 12 of the 15 bypoll seats in Karnataka. ADR counted 182 of 405 switching MLAs who joined BJP between 2016 and 2020.",
+      "steps": [
+        {
+          "date": "2017-03-11",
+          "kind": "event",
+          "text": "Goa: Congress wins 17 of 40 seats.",
+          "caseId": "goa-manipur-2017-congress-won-most-seats-bjp-formed-govt",
+          "sourceUrl": "https://scroll.in/latest/831921/goa-floor-test-begins-soon-bjp-set-to-prove-majority-with-support-from-regional-parties"
+        },
+        {
+          "date": "2017-03-16",
+          "kind": "verdict",
+          "text": "Goa BJP wins the trust vote on 16 March 2017.",
+          "caseId": "goa-manipur-2017-congress-won-most-seats-bjp-formed-govt",
+          "sourceUrl": "https://scroll.in/latest/831921/goa-floor-test-begins-soon-bjp-set-to-prove-majority-with-support-from-regional-parties"
+        },
+        {
+          "date": "2019-07-10",
+          "kind": "switch",
+          "text": "10 of 15 Goa Congress MLAs merge with BJP; BJP reaches 27 of 40.",
+          "caseId": "mlas-switch-sides-182-to-bjp-2016-2020",
+          "sourceUrl": "https://scroll.in/latest/930095/scroll_in"
+        },
+        {
+          "date": "2019-12-09",
+          "kind": "event",
+          "text": "BJP wins 12 of the 15 bypoll seats in Karnataka.",
+          "caseId": "karnataka-2019-17-mlas-disqualified-then-allowed-to-contest",
+          "sourceUrl": "https://scroll.in/latest/946245/scroll_in"
+        },
+        {
+          "date": "2021-03-12",
+          "kind": "report",
+          "text": "ADR: 182 of 405 switching MLAs joined BJP between 2016 and 2020.",
+          "caseId": "mlas-switch-sides-182-to-bjp-2016-2020",
+          "sourceUrl": "https://scroll.in/latest/989317/scroll_in"
+        }
+      ]
+    },
+    {
+      "id": "gujarat-morbi-harni-rajkot-safety",
+      "title": "Morbi 2022, Harni 2024, Rajkot 2024: safety lapses, court scrutiny.",
+      "summary": "Morbi's Oreva-run bridge reopened after renovation on 26 October 2022 without a fitness certificate. In November 2022 the High Court questioned the state's largesse to Oreva. In January 2024 a boat capsized on Harni lake, killing 12 children and two teachers. The High Court took suo motu cognisance on 19 January 2024 and said safety norms were flouted. In May 2024 a fire at the Rajkot TRP Game Zone killed 27 by official count, while Scroll and the High Court cite 33. Six officials were suspended.",
+      "steps": [
+        {
+          "date": "2022-10-26",
+          "kind": "event",
+          "text": "Oreva reopens bridge after seven months, no fitness certificate",
+          "caseId": "morbi-bridge-collapse-oreva-no-tender",
+          "sourceUrl": "https://theprint.in/india/collapsed-morbi-suspension-bridge-had-reopened-4-days-back-after-7-month-long-repair-work-lacked-civic-bodys-fitness-certificate/1188340"
+        },
+        {
+          "date": "2022-11-15",
+          "kind": "probe",
+          "text": "High Court questions the state's largesse to Oreva.",
+          "caseId": "morbi-bridge-collapse-oreva-no-tender",
+          "sourceUrl": "https://www.freepressjournal.in/amp/india/morbi-bridge-collapse-gujarat-hc-questions-states-largesse-to-oreva"
+        },
+        {
+          "date": "2024-01-18",
+          "kind": "event",
+          "text": "Boat capsizes on Harni lake; 12 children, 2 teachers die.",
+          "caseId": "gujarat-harni-lake-boat-deaths",
+          "sourceUrl": "https://theprint.in/india/gujarat-boat-tragedy-hc-seeks-action-taken-report-from-state-by-jan-29/1933064/"
+        },
+        {
+          "date": "2024-01-19",
+          "kind": "verdict",
+          "text": "High Court takes suo motu cognisance; says norms flouted.",
+          "caseId": "gujarat-harni-lake-boat-deaths",
+          "sourceUrl": "https://theprint.in/india/gujarat-boat-tragedy-hc-seeks-action-taken-report-from-state-by-jan-29/1933064/"
+        },
+        {
+          "date": "2024-05-27",
+          "kind": "event",
+          "text": "Six officials suspended after the Rajkot fire.",
+          "caseId": "rajkot-trp-game-zone-fire-no-fire-noc",
+          "sourceUrl": "https://scroll.in/latest/1068421/scroll_in"
+        }
+      ]
+    },
+    {
+      "id": "mp-vyapam-nursing-patwari-cases",
+      "title": "Vyapam CM clean chit (2017); nursing bribes and HC order (2024).",
+      "summary": "The CBI chargesheeted the Vyapam case in October 2017 and, per Rediff, gave the CM a virtual clean chit after claims that his data files were tampered. In May 2024 CBI inspectors were among 13 arrested over nursing college bribes, and a High Court ordered re-investigation of 169 colleges. In the patwari exam, a clean chit was followed by appointment orders in February 2024.",
+      "steps": [
+        {
+          "date": "2015-07-09",
+          "kind": "probe",
+          "text": "Supreme Court hands Vyapam cases and deaths to CBI.",
+          "caseId": "mp-vyapam-deaths-cbi-chargesheet-clean-chit",
+          "sourceUrl": "https://www.npr.org/sections/thetwo-way/2015/07/09/421453926/indias-top-court-orders-federal-investigation-into-exam-scam"
+        },
+        {
+          "date": "2017-10-31",
+          "kind": "chargesheet",
+          "text": "CBI chargesheets the Vyapam case and clears the CM over a hard-disk tampering claim.",
+          "caseId": "mp-vyapam-deaths-cbi-chargesheet-clean-chit",
+          "sourceUrl": "https://m.rediff.com/news/report/vyapam-scam-cbi-files-chargesheet-gives-virtual-clean-chit-to-mp-cm/20171031.htm"
+        },
+        {
+          "date": "2023-07-20",
+          "kind": "report",
+          "text": "Newslaundry reports that 7 toppers came from one BJP MLA's centre.",
+          "caseId": "mp-patwari-exam-2023-nri-college-clean-chit",
+          "sourceUrl": "https://www.newslaundry.com/2023/07/20/30-with-fake-disability-217-below-age-7-toppers-from-bjp-mlas-centre-mps-new-vyapam-scam"
+        },
+        {
+          "date": "2024-02-15",
+          "kind": "verdict",
+          "text": "Clean chit; appointment orders issued.",
+          "caseId": "mp-patwari-exam-2023-nri-college-clean-chit",
+          "sourceUrl": "https://www.freepressjournal.in/bhopal/mp-controversial-patwari-recruitment-2023-gets-clean-chit-appointment-orders-issued-for-group-2-sub-group-4"
+        },
+        {
+          "date": "2024-05",
+          "kind": "arrest",
+          "text": "13 arrested, including two CBI inspectors, over nursing college bribes.",
+          "caseId": "mp-nursing-college-scam-cbi-officers-bribed",
+          "sourceUrl": "https://scroll.in/latest/1068199/scroll_in"
+        },
+        {
+          "date": "2024-05-30",
+          "kind": "verdict",
+          "text": "High Court orders re-investigation of 169 cleared colleges.",
+          "caseId": "mp-nursing-college-scam-cbi-officers-bribed",
+          "sourceUrl": "https://www.barandbench.com/news/nursing-college-scam-supreme-court-upholds-mp-high-court-order-cbi-reinvestigation-169-colleges"
+        }
+      ]
+    }
+  ]
+}

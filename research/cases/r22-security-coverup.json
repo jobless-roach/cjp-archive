@@ -1,0 +1,1894 @@
+{
+  "agent": "r22-security-coverup",
+  "generatedAt": "2026-12-07",
+  "cases": [
+    {
+      "id": "pulwama-malik-aircraft-stay-quiet",
+      "chapter": "cover-up",
+      "headline": "Malik said CRPF's aircraft were not provided. Shah questioned Malik.",
+      "dek": "In April 2023 Satya Pal Malik, governor when 40 CRPF men died at Pulwama in 2019, said the aircraft were not provided and that Modi told him to stay silent. Amit Shah replied that the BJP had nothing to hide.",
+      "dateStart": "2019-02",
+      "dateEnd": "2025-08",
+      "where": "Jammu and Kashmir / National",
+      "evidence": "allegation",
+      "outcome": "ignored",
+      "outcomeText": "Shah replied April 2023. No probe found. Malik died August 2025.",
+      "whatHappened": [
+        {
+          "text": "In February 2019 an attack on a CRPF convoy at Pulwama killed 40 personnel. Satya Pal Malik was the last Governor of Jammu and Kashmir, serving from August 2018 to October 2019.",
+          "sources": [
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "text": "On 14 April 2023 Malik told The Wire in an interview that the CRPF had asked for aircraft for its 78-vehicle convoy and they were not provided. He said five were needed.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 15 April 2023 Congress demanded the outcome of the 2019 Pulwama probe and asked why CRPF was denied aircraft.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "Malik said Modi told him to stay silent about the lapses, and that National Security Adviser Ajit Doval said the same. He said a car with 300 kg of explosives moved around the state for 10 to 15 days unnoticed.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Pakistan's foreign ministry said Malik's remarks vindicated its stance on Pulwama.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 22 April 2023 Home Minister Amit Shah told India Today the BJP had nothing to hide. He said Malik should have spoken in his tenure and asked why he was making such claims now.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Malik died on 5 August 2025, aged 79. We found no official statement saying whether the CRPF did or did not make the aircraft request.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Amit Shah said the BJP had nothing to hide about Pulwama. He said Malik should have raised any irregularities while in office, and asked why he was making such claims now.",
+        "sources": [
+          "s3"
+        ]
+      },
+      "verdict": "Malik, governor when 40 CRPF personnel died, said the aircraft were not provided and that Modi told him to stay silent. Shah said the BJP had nothing to hide, and no official record on the aircraft request has been found.",
+      "timeline": [
+        {
+          "date": "2019-02",
+          "kind": "event",
+          "text": "Attack on CRPF convoy at Pulwama kills 40 personnel.",
+          "source": "s2"
+        },
+        {
+          "date": "2023-04-14",
+          "kind": "statement",
+          "text": "Malik claims aircraft were not provided and that Modi told him to stay quiet.",
+          "source": "s2"
+        },
+        {
+          "date": "2023-04-17",
+          "kind": "report",
+          "text": "Pakistan says Malik's remarks vindicate its stance on Pulwama.",
+          "source": "s4"
+        },
+        {
+          "date": "2023-04-22",
+          "kind": "denial",
+          "text": "Shah says BJP has nothing to hide, asks why Malik speaks now.",
+          "source": "s3"
+        },
+        {
+          "date": "2025-08-05",
+          "kind": "event",
+          "text": "Malik dies at 79 in a Delhi hospital.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-satya-pal-malik",
+        "p-narendra-modi",
+        "p-amit-shah",
+        "p-ajit-doval",
+        "p-karan-thapar",
+        "i-crpf",
+        "i-home-ministry",
+        "m-the-wire",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Modi Silenced Me On Pulwama Lapses, Is Ignorant on J&K, Has No Problem With Corruption: Ex-Gov Malik",
+          "outlet": "The Wire (YouTube)",
+          "date": "2023-04-14",
+          "url": "https://www.youtube.com/watch?v=b8wmHUhLvOI",
+          "type": "video",
+          "supports": "The full Karan Thapar interview in which Malik made the Pulwama claims. Title and channel confirmed through YouTube oEmbed.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Narendra Modi told me to stay silent about lapses that led to Pulwama attack, claims ex-J&K governor",
+          "outlet": "Scroll.in",
+          "date": "2023-04-15",
+          "url": "https://scroll.in/latest/1047394/narendra-modi-told-me-to-stay-silent-about-lapses-that-led-to-pulwama-attack-claims-ex-j-k-governor",
+          "type": "news",
+          "supports": "Summarises Malik's claims: aircraft request for a 78-vehicle convoy, told to stay silent, 300 kg of explosives.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "BJP has nothing to hide about Pulwama attack, claims Amit Shah after Satya Pal Malik's allegations",
+          "outlet": "Scroll.in",
+          "date": "2023-04-23",
+          "url": "https://scroll.in/latest/1047860/bjp-has-nothing-to-hide-about-pulwama-attack-claims-amit-shah-after-satya-pal-maliks-allegations",
+          "type": "news",
+          "supports": "Amit Shah's 22 April 2023 India Today remarks (PTI via Scroll): nothing to hide, Malik should have spoken in tenure.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Pakistan reacts to ex-Kashmir governor's revelations on Pulwama",
+          "outlet": "Al Jazeera",
+          "date": "2023-04-17",
+          "url": "https://www.aljazeera.com/news/2023/4/17/pakistan-reacts-to-ex-kashmir-governors-revelations-on-pulwama",
+          "type": "international",
+          "supports": "Reports Malik's claims and Pakistan's reaction, which said the remarks 'vindicate its stance'.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "J&K former governor Satyapal Malik dies at 79",
+          "outlet": "The Tribune",
+          "date": "2025-08-05",
+          "url": "https://www.tribuneindia.com/news/j-k/jk-former-governor-satyapal-malik-dies-79",
+          "type": "news",
+          "supports": "Malik died on 5 August 2025 aged 79 in Delhi. He was the last governor of J&K, August 2018 to October 2019.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Former J&K Guv Satypal Malik's comments on Pulwama attack create political storm",
+          "outlet": "Kashmir Images",
+          "date": "2023-04-16",
+          "url": "https://thekashmirimages.com/2023/04/16/former-jk-guv-satypal-maliks-comments-on-pulwama-attack-create-political-storm/",
+          "type": "news",
+          "supports": "Congress general secretary Jairam Ramesh demanded the 2019 probe outcome and asked why CRPF was denied aircraft.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=b8wmHUhLvOI",
+          "thumb": "https://i.ytimg.com/vi/b8wmHUhLvOI/hqdefault.jpg",
+          "caption": "Malik tells Karan Thapar he was told to stay quiet on Pulwama lapses. The interview that started the row.",
+          "credit": "The Wire",
+          "sourcePage": "https://www.youtube.com/watch?v=b8wmHUhLvOI"
+        }
+      ],
+      "links": [
+        {
+          "to": "malik-rs300-crore-claim-kiru-chargesheet",
+          "why": "Same man: later charged by the CBI in the Kiru case"
+        },
+        {
+          "to": "p-satya-pal-malik",
+          "why": "The governor who made the claims"
+        },
+        {
+          "to": "p-amit-shah",
+          "why": "Answered by questioning Malik's credibility"
+        }
+      ],
+      "tags": [
+        "pulwama",
+        "crpf",
+        "satya-pal-malik",
+        "national-security",
+        "interview"
+      ]
+    },
+    {
+      "id": "malik-rs300-crore-claim-kiru-chargesheet",
+      "chapter": "cover-up",
+      "headline": "Malik alleged a Rs 300 crore bribe. CBI charged him over tenders.",
+      "dek": "In 2021 Satya Pal Malik said he was offered Rs 300 crore to clear two files. In May 2025 the CBI charged him over the Rs 2,200 crore Kiru hydropower tender, and he died in August 2025.",
+      "dateStart": "2021-10",
+      "dateEnd": "2025-08",
+      "where": "Jammu and Kashmir / Delhi",
+      "money": {
+        "crore": 2200,
+        "label": "Rs 2,200 crore Kiru hydropower civil works contract in the CBI chargesheet"
+      },
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Chargesheet May 2025. Malik died August 2025. Later status not found.",
+      "whatHappened": [
+        {
+          "text": "In October 2021 Malik said he was told he would get Rs 300 crore to clear two files: the Kiru hydropower project and a health insurance scheme for J&K employees. He said he cancelled both deals and told Modi.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The CBI registered an FIR in April 2022 over the Kiru civil works award. The FIR did not name Malik. In February 2024 the CBI searched sites linked to him: three premises per PTI, more than 30 locations per Tribune.",
+          "sources": [
+            "s1",
+            "s2",
+            "s3",
+            "s6"
+          ]
+        },
+        {
+          "text": "After the searches Malik said agencies were being misused to intimidate him and that his driver and assistant were harassed.",
+          "sources": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "On 22 May 2025 the CBI filed a chargesheet in a Jammu special court. It said the transparent re-tender and reverse auction protocol was not followed, and the Rs 2,200 crore contract went to Patel Engineering.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "Malik was in Delhi's RML hospital for a urinary infection, sepsis and dialysis when the chargesheet came out. He posted that he could not talk to anyone. He died on 5 August 2025.",
+          "sources": [
+            "s1",
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The CBI says the protocol for transparent re-tendering and reverse auction was not followed, and the contract went to Patel Engineering. Malik said agencies were being misused to intimidate him.",
+        "sources": [
+          "s2",
+          "s3"
+        ]
+      },
+      "verdict": "Malik said in 2021 he was offered Rs 300 crore. The CBI charged him over the Kiru contract tender, not the bribe claim. No one has been charged over the bribe offer in the sources checked.",
+      "timeline": [
+        {
+          "date": "2021-10",
+          "kind": "statement",
+          "text": "Malik says he was offered Rs 300 crore to clear two files.",
+          "source": "s1"
+        },
+        {
+          "date": "2022",
+          "kind": "probe",
+          "text": "CBI registers FIR on Kiru hydropower contract award.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-02",
+          "kind": "raid",
+          "text": "CBI searches three premises linked to Malik.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-05-22",
+          "kind": "chargesheet",
+          "text": "CBI chargesheet names Malik and others in Kiru case.",
+          "source": "s3"
+        },
+        {
+          "date": "2025-08-05",
+          "kind": "event",
+          "text": "Malik dies in Delhi hospital aged 79.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-satya-pal-malik",
+        "p-narendra-modi",
+        "i-cbi",
+        "c-patel-engineering"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "CBI files chargesheet against Satya Pal Malik, six others in Kiru hydropower corruption case",
+          "outlet": "Scroll.in",
+          "date": "2025-05-23",
+          "url": "https://scroll.in/latest/1082704/cbi-files-chargesheet-against-satya-pal-malik-six-others-in-kiru-hydropower-corruption-case",
+          "type": "news",
+          "supports": "Chargesheet details, February 2024 CBI searches, Malik's October 2021 Rs 300 crore claim, his reaction and hospitalisation.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "CBI chargesheets J&K ex-Guv Malik, 7 others",
+          "outlet": "The Tribune",
+          "date": "2025-05-23",
+          "url": "https://www.tribuneindia.com/news/india/cbi-chargesheets-jk-ex-guv-malik-7-others",
+          "type": "news",
+          "supports": "Special court in Jammu, contract above Rs 2,200 crore, skipped re-tender despite board resolution, award to Patel Engineering.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "CBI charges J&K ex-governor Satyapal Malik, 6 others in Kiru power plant kickbacks case",
+          "outlet": "ThePrint (PTI)",
+          "date": "2025-05-22",
+          "url": "https://theprint.in/india/kiru-hydropower-corruption-case-cbi-files-chargesheet-against-former-j-k-governor-satyapal-malik/2634165",
+          "type": "news",
+          "supports": "FIR registered in 2022, February 2024 searches, chargesheet on 22 May 2025, Malik's denial and statements.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "J&K former governor Satyapal Malik dies at 79",
+          "outlet": "The Tribune",
+          "date": "2025-08-05",
+          "url": "https://www.tribuneindia.com/news/j-k/jk-former-governor-satyapal-malik-dies-79",
+          "type": "news",
+          "supports": "Malik died on 5 August 2025 in Delhi aged 79.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Satya Pal Malik, former J&K governor, in ICU and unconscious, among 6 charged by CBI in Kiru hydel case",
+          "outlet": "The Wire",
+          "date": "2025-05-23",
+          "url": "https://thewire.in/government/satya-pal-malik-former-jk-governor-in-icu-and-unconscious-among-6-charged-by-cbi-in-kiru-hydel-case",
+          "type": "news",
+          "supports": "Headline confirms six people including Malik were charged while he was in hospital. Body text not retrieved.",
+          "checked": false
+        },
+        {
+          "id": "s6",
+          "title": "Pan-India CBI raids over Rs 2200 crore civil works contract allotment of Kishtwar's Kiru power project",
+          "outlet": "The Chenab Times",
+          "date": "2022-04-22",
+          "url": "https://thechenabtimes.com/2022/04/22/pan-india-cbi-raids-over-rs-2200-crore-civil-works-contract-allotment-of-kishtwars-kiru-power-project/",
+          "type": "news",
+          "supports": "April 2022 FIR over the Kiru award named Navin Choudhary, MS Babu, Arun Kumar Mishra and Patel Engineering; Malik not named.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Governor_of_Bihar_Satya_Pal_Malik.jpg?width=640",
+          "caption": "Satya Pal Malik as Governor, before his J&K posting.",
+          "credit": "Wikimedia Commons / Vice President Office, Government of India / GODL-India",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Governor_of_Bihar_Satya_Pal_Malik.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "pulwama-malik-aircraft-stay-quiet",
+          "why": "Malik's Pulwama claims, made between the FIR and the raids"
+        },
+        {
+          "to": "p-satya-pal-malik",
+          "why": "Accused and accuser in the same files"
+        },
+        {
+          "to": "i-cbi",
+          "why": "Filed the chargesheet"
+        }
+      ],
+      "tags": [
+        "satya-pal-malik",
+        "cbi",
+        "kiru",
+        "hydropower",
+        "bribe-claim"
+      ]
+    },
+    {
+      "id": "galwan-modi-no-one-intruded",
+      "chapter": "cover-up",
+      "headline": "Modi said nobody intruded. His office then said the attempt was foiled.",
+      "dek": "Four days after 20 soldiers died at Galwan, the PM told an all-party meeting nobody had intruded into Indian territory and no post was occupied. The next day his office qualified it. In September the Defence Minister described Chinese moves at several Ladakh points.",
+      "dateStart": "2020-06",
+      "dateEnd": "2024-11",
+      "where": "Ladakh / National",
+      "evidence": "official-data",
+      "outcome": "pending",
+      "outcomeText": "PMO called critics mischievous. Jaishankar, Dec 2024: buffer-zone patrols could be revisited.",
+      "whatHappened": [
+        {
+          "text": "On 15 June 2020 a clash with Chinese troops in Galwan Valley killed 20 Indian soldiers. On 17 June Jaishankar told a Chinese diplomat the clash began after China tried to build a structure on India's side.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 19 June Modi told a virtual all-party meeting that there was no intrusion into India's territory and none of its posts was under occupation. Sonia Gandhi asked whether intelligence had failed.",
+          "sources": [
+            "s1",
+            "s2",
+            "s8"
+          ]
+        },
+        {
+          "text": "On 20 June the PMO said the remark referred to the Chinese attempt to build structures being foiled by the army, and that critics were creating unnecessary controversy that could lower soldiers' morale.",
+          "sources": [
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "text": "On 15 September 2020 Defence Minister Rajnath Singh told the Lok Sabha that Chinese actions disrupted patrolling in Galwan in early May and that China tried to cross the LAC at Kongka La, Gogra and Pangong's north bank in mid-May.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 21 October 2024 India and China agreed on patrolling at Depsang and Demchok. Reports citing officials said the buffer-zone patrol moratoriums at Galwan and Pangong were not part of that deal. We found no official text confirming either way.",
+          "sources": [
+            "s5",
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The PMO said the remark referred to the bravery of soldiers who foiled a Chinese attempt on 15 June, and that critics were misreading the Prime Minister.",
+        "sources": [
+          "s3",
+          "s7"
+        ]
+      },
+      "verdict": "Modi said on 19 June that no intrusion had happened and no post was occupied. The PMO then said the army had foiled a Chinese attempt to build structures, and in September Rajnath Singh listed Chinese moves at several points.",
+      "timeline": [
+        {
+          "date": "2020-06-15",
+          "kind": "event",
+          "text": "Galwan clash kills 20 Indian soldiers.",
+          "source": "s1"
+        },
+        {
+          "date": "2020-06-19",
+          "kind": "statement",
+          "text": "Modi tells all-party meeting nobody intruded and no post was occupied.",
+          "source": "s2"
+        },
+        {
+          "date": "2020-06-20",
+          "kind": "denial",
+          "text": "PMO says remark misread, calls controversy unnecessary.",
+          "source": "s3"
+        },
+        {
+          "date": "2020-09-15",
+          "kind": "statement",
+          "text": "Rajnath Singh lists Chinese moves at Galwan, Kongka La, Gogra, Pangong.",
+          "source": "s4"
+        },
+        {
+          "date": "2024-10-21",
+          "kind": "event",
+          "text": "India and China agree Depsang and Demchok patrolling arrangement.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-narendra-modi",
+        "p-rajnath-singh",
+        "p-s-jaishankar",
+        "p-sonia-gandhi",
+        "i-pmo",
+        "party-inc"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Modi denies Chinese incursion into India before deadly clash",
+          "outlet": "Al Jazeera",
+          "date": "2020-06-19",
+          "url": "https://www.aljazeera.com/news/2020/6/19/modi-denies-chinese-incursion-into-india-before-deadly-clash",
+          "type": "international",
+          "supports": "Modi's denial of any intrusion, 20 soldiers killed, and Jaishankar's earlier statement that China tried to build a structure on India's side.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "No intrusion, no post under occupation: PM",
+          "outlet": "The Tribune",
+          "date": "2020-06-19",
+          "url": "https://www.tribuneindia.com/news/nation/no-intrusion-no-post-under-occupation-pm-101533",
+          "type": "news",
+          "supports": "Modi's words at the all-party meeting and Sonia Gandhi's questions about the sequence of events and intelligence failure.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Ladakh clash: PMO clarifies Modi's 'no intrusion' remarks, says Opposition is creating controversy",
+          "outlet": "Scroll.in",
+          "date": "2020-06-20",
+          "url": "https://scroll.in/latest/965201/ladakh-clash-unnecessary-controversy-being-created-to-lower-soldiers-morale-says-pmo",
+          "type": "news",
+          "supports": "The PMO statement of 20 June: remark referred to foiled Chinese attempt; critics accused of unnecessary controversy.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Govt admits Ladakh challenge in Lok Sabha, Rajnath confident of countering China aggression",
+          "outlet": "ThePrint",
+          "date": "2020-09-15",
+          "url": "https://theprint.in/defence/govt-admits-ladakh-challenge-in-lok-sabha-rajnath-confident-of-countering-china-aggression/503233",
+          "type": "news",
+          "supports": "Rajnath Singh's 15 September 2020 Lok Sabha account of Chinese moves at Galwan, Kongka La, Gogra and Pangong.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "India, China begin joint verification patrols in Ladakh's Demchok, Depsang",
+          "outlet": "Scroll.in",
+          "date": "2024-11-02",
+          "url": "https://scroll.in/latest/1075181/scroll_in",
+          "type": "news",
+          "supports": "21 October 2024 agreement restored Indian access to Depsang patrolling points and Demchok. Buffer zones are not discussed in the article.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "India-China deal limited to Depsang, Demchok; patrolling moratorium to continue in Galwan, Pangong Tso",
+          "outlet": "Deccan Herald",
+          "date": "2024-10-22",
+          "url": "https://deccanherald.com/amp/story/india%2Findia-china-deal-limited-to-depsang-demchok-patrolling-moratorium-to-continue-in-galwan-pangong-tso-3244164",
+          "type": "news",
+          "supports": "Per the headline and search summary, officials said the deal covered only Depsang and Demchok. Page body could not be opened.",
+          "checked": false
+        },
+        {
+          "id": "s7",
+          "title": "Statement on All Party Meeting of 19th June 2020 (PMO clarification)",
+          "outlet": "Press Information Bureau",
+          "date": "2020-06-20",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1632856&reg=48&lang=2",
+          "type": "govt",
+          "supports": "PMO statement of 20 June 2020 saying a mischievous interpretation was being given to the PM's remarks, and that the army foiled a Chinese attempt to erect structures. Search result only; page returned 403.",
+          "checked": false
+        },
+        {
+          "id": "s8",
+          "title": "PM holds All Party Meeting to discuss situation in India-China border areas",
+          "outlet": "Press Information Bureau",
+          "date": "2020-06-19",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1632743&reg=48&lang=2",
+          "type": "govt",
+          "supports": "Official readout of the 19 June 2020 meeting carrying the Prime Minister's line on territory and posts. Search result only; page returned 403.",
+          "checked": false
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "p-narendra-modi",
+          "why": "Made the all-party statement"
+        },
+        {
+          "to": "p-rajnath-singh",
+          "why": "Gave the later Lok Sabha account"
+        }
+      ],
+      "tags": [
+        "galwan",
+        "ladakh",
+        "china",
+        "lac",
+        "all-party-meeting",
+        "buffer-zone"
+      ]
+    },
+    {
+      "id": "manipur-women-video-78-days-silence",
+      "chapter": "cover-up",
+      "headline": "Manipur: FIR took 14 days, Modi spoke on day 78",
+      "dek": "Two Kuki women were paraded by a mob on 4 May 2023. A zero FIR came on 18 May. Action followed a viral video in July. The PM first spoke on Manipur on 20 July and first visited in September 2025.",
+      "dateStart": "2023-05",
+      "dateEnd": "2025-09",
+      "where": "Manipur",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "CBI filed a chargesheet in 2023. No trial verdict found in sources checked.",
+      "whatHappened": [
+        {
+          "text": "Ethnic violence began on 3 May 2023. On 4 May a mob in Kangpokpi district stripped and paraded two Kuki women. A CBI chargesheet alleges police drove them to the mob.",
+          "sources": [
+            "s1",
+            "s2",
+            "s3",
+            "s8"
+          ]
+        },
+        {
+          "text": "The zero FIR was registered on 18 May. On 31 July 2023 the Supreme Court asked what the police did for 14 days. Actual action reportedly began only after the video went viral on 19 July.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 20 July Modi first spoke on Manipur, about 78 days in, calling the incident shameful. The chief minister announced arrests and defended the FIR delay, citing hundreds of similar cases and the internet shutdown.",
+          "sources": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "By 28 February 2024 the Governor told the Assembly 219 people had been killed, about 60,000 displaced and about 10,000 FIRs registered. By 9 February 2025 Scroll counted at least 258 dead and more than 59,000 displaced.",
+          "sources": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "text": "Modi first visited Manipur on 13 September 2025, more than two years after the violence began. He announced projects worth about Rs 8,500 crore at Churachandpur and Imphal.",
+          "sources": [
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Solicitor General Tushar Mehta, for the Manipur government, told the Supreme Court the case was transferred to the CBI with the state's consent. Chief Minister Biren Singh blamed the delay on hundreds of similar cases and the internet shutdown.",
+        "sources": [
+          "s1",
+          "s3"
+        ]
+      },
+      "verdict": "Two women were paraded on 4 May 2023. The zero FIR came on 18 May, and the Supreme Court asked what police did in between. The video went viral on 19 July and the PM spoke on 20 July. The Governor later counted 219 dead, and the PM reached Manipur 28 months in.",
+      "timeline": [
+        {
+          "date": "2023-05-04",
+          "kind": "event",
+          "text": "Mob parades two Kuki women in Kangpokpi district.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-05-18",
+          "kind": "probe",
+          "text": "Zero FIR registered, 14 days later.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-07-20",
+          "kind": "statement",
+          "text": "Modi calls Manipur incident shameful, first public remarks.",
+          "source": "s2"
+        },
+        {
+          "date": "2023-07-31",
+          "kind": "verdict",
+          "text": "Supreme Court asks what police did for 14 days.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-02-28",
+          "kind": "report",
+          "text": "Governor tells Assembly 219 killed, about 60,000 displaced.",
+          "source": "s5"
+        },
+        {
+          "date": "2025-09-13",
+          "kind": "event",
+          "text": "Modi makes first visit to Manipur since violence began.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "p-narendra-modi",
+        "p-n-biren-singh",
+        "i-supreme-court",
+        "i-cbi",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "'Horrendous': SC raps cops for delaying Manipur gang-rape FIR, hints at SIT probe",
+          "outlet": "The Tribune",
+          "date": "2023-08-01",
+          "url": "https://www.tribuneindia.com/news/nation/horrendous-sc-raps-cops-for-delaying-manipur-gang-rape-fir-hints-at-sit-probe-530795/amp",
+          "type": "news",
+          "supports": "Supreme Court hearing of 31 July 2023: 14-day delay, zero FIR on 18 May, action after video, Solicitor General's submissions.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Why Prime Minister Modi's speech on Manipur is worse than his silence",
+          "outlet": "Scroll.in",
+          "date": "2023-07-20",
+          "url": "https://scroll.in/article/1052988/why-pm-modis-speech-on-manipur-is-worse-than-his-silence",
+          "type": "news",
+          "supports": "Modi first spoke on 20 July 2023, about 78 days after the clashes began, after the video surfaced.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "India's government finally responds to violence in Manipur",
+          "outlet": "Human Rights Watch",
+          "date": "2023-07-21",
+          "url": "https://www.hrw.org/news/2023/07/21/indian-government-finally-responds-violence-manipur",
+          "type": "international",
+          "supports": "Video from 4 May of a Meitei mob parading two Kuki women, Modi's first remarks, CM's defence of the delay, internet shutdown.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Modi says India shamed after video shows mob parading women naked in Manipur",
+          "outlet": "Dawn",
+          "date": "2023-07-20",
+          "url": "https://www.dawn.com/news/1765805",
+          "type": "international",
+          "supports": "Modi spoke on 20 July 2023, a suspect was arrested that day, and the Chief Justice said the court would act otherwise.",
+          "checked": true,
+          "archiveUrl": "http://web.archive.org/web/20250420105218/https://www.dawn.com/news/1765805"
+        },
+        {
+          "id": "s5",
+          "title": "Manipur: 219 killed in ethnic violence since May, 10,000 FIRs registered, says governor",
+          "outlet": "Scroll.in",
+          "date": "2024-02-29",
+          "url": "https://scroll.in/latest/1064482/manipur-219-killed-in-ethnic-violence-since-may-10000-firs-registered-says-governor",
+          "type": "news",
+          "supports": "Governor's 28 February 2024 address: 219 killed, about 60,000 displaced, about 10,000 FIRs, CBI probing 29 cases.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "N Biren Singh quits as Manipur CM nearly two years after start of ethnic conflict",
+          "outlet": "Scroll.in",
+          "date": "2025-02-09",
+          "url": "https://scroll.in/latest/1078613/scroll_in",
+          "type": "news",
+          "supports": "At least 258 dead and more than 59,000 displaced by 9 February 2025, when Singh resigned.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Amid opposition criticism, PM Modi reaches Imphal to inaugurate projects worth over Rs 8,500 crore",
+          "outlet": "Free Press Journal",
+          "date": "2025-09-13",
+          "url": "https://www.freepressjournal.in/india/amid-opposition-criticism-pm-modi-reaches-imphal-to-inaugurate-projects-worth-over-8500-crore",
+          "type": "news",
+          "supports": "Modi's visit on 13 September 2025, his first since the May 2023 violence, with about Rs 8,500 crore in projects.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Manipur cops drove two Kuki women to mob that paraded them naked: CBI",
+          "outlet": "The Tribune (PTI)",
+          "date": "2024-05-01",
+          "url": "https://www.tribuneindia.com/news/india/manipur-cops-drove-two-kuki-women-to-mob-that-paraded-them-naked-cbi-616498",
+          "type": "news",
+          "supports": "PTI report of the CBI chargesheet: Manipur police allegedly drove the two women to a mob. Chargesheet itself not read.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "manipur-biren-singh-tapes-resignation",
+          "why": "Same CM, tapes and resignation"
+        },
+        {
+          "to": "p-n-biren-singh",
+          "why": "Chief Minister during the delay"
+        },
+        {
+          "to": "p-narendra-modi",
+          "why": "Silent for 78 days, visited after 28 months"
+        }
+      ],
+      "tags": [
+        "manipur",
+        "kuki",
+        "meitei",
+        "women-paraded",
+        "zero-fir",
+        "modi-silence",
+        "supreme-court"
+      ]
+    },
+    {
+      "id": "manipur-biren-singh-tapes-resignation",
+      "chapter": "cover-up",
+      "headline": "Manipur CM tapes: forensic analysis says clips were manipulated.",
+      "dek": "A Kuki NGO gave the Supreme Court audio said to be CM Biren Singh describing his role in the violence, and he resigned in February 2025. An NFSU analysis reported in August 2026 found the clips manipulated.",
+      "dateStart": "2025-02",
+      "dateEnd": "2026-04",
+      "where": "Manipur / Supreme Court",
+      "evidence": "allegation",
+      "outcome": "pending",
+      "outcomeText": "NFSU found the clips manipulated, LiveLaw reported in Aug 2026.",
+      "whatHappened": [
+        {
+          "text": "The Kuki Organization for Human Rights Trust petitioned the Supreme Court over audio said to capture Singh on the violence. Its lawyer cited a 93% match from private lab Truth Labs. That is the lawyer's claim, not a court finding.",
+          "sources": [
+            "s1",
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "text": "On 3 February 2025 a bench of Chief Justice Sanjiv Khanna and Justice Sanjay Kumar sought a sealed-cover report from the Central Forensic Science Laboratory. The Manipur government called the audio doctored.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 9 February 2025 Singh resigned, the day before the Assembly session where Congress said it would move a no-confidence motion. President's Rule followed days later and lasted until a new chief minister took office on 4 February 2026.",
+          "sources": [
+            "s2",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "In August 2025 the court sent the clips to the National Forensic Sciences University (NFSU). In October it said they appeared tampered with and could not say whose voice it was.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Petitioners said police sent only short, edited clips. A month after a December hearing, the court ordered a check of a 48-minute recording. On 30 April 2026 it asked NFSU to compare the full clip with Singh.",
+          "sources": [
+            "s3",
+            "s6"
+          ]
+        },
+        {
+          "text": "On 7 August 2026 LiveLaw reported that an NFSU analysis found the clips manipulated. The Supreme Court allowed the Kuki group to access the report.",
+          "sources": [
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Manipur government called the audio doctored. Solicitor General Tushar Mehta argued the petitioner should first go to the Manipur High Court, and said an FIR had been lodged and an investigation begun. Singh's own response to the audio is not in the sources checked.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "A recording said to be Manipur's chief minister has been before the Supreme Court since February 2025. An NFSU analysis reported in August 2026 found the clips manipulated, and the Kuki group was allowed to access that report.",
+      "timeline": [
+        {
+          "date": "2025-02-03",
+          "kind": "probe",
+          "text": "Supreme Court seeks sealed forensic report on Biren Singh audio.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-02-09",
+          "kind": "event",
+          "text": "Biren Singh resigns as Manipur Chief Minister.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-10",
+          "kind": "report",
+          "text": "NFSU says clips appear tampered, cannot confirm voice.",
+          "source": "s3"
+        },
+        {
+          "date": "2026-01",
+          "kind": "probe",
+          "text": "Court orders forensic check of 48-minute recording.",
+          "source": "s3"
+        },
+        {
+          "date": "2026-04-30",
+          "kind": "probe",
+          "text": "Court orders NFSU to compare full recording with Singh's voice.",
+          "source": "s3"
+        },
+        {
+          "date": "2026-08-07",
+          "kind": "report",
+          "text": "LiveLaw reports NFSU found the clips manipulated.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "p-n-biren-singh",
+        "i-supreme-court",
+        "party-bjp",
+        "party-inc",
+        "i-nfsu"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Manipur Violence: Forensic Report on Tapes Alleging CM Biren Singh's Role Ordered",
+          "outlet": "Newsreel Asia",
+          "date": "2025-02-03",
+          "url": "https://www.newsreel.asia/articles/manipur-violence-tapes-biren-singh-supreme-court",
+          "type": "news",
+          "supports": "3 February 2025 Supreme Court order for sealed CFSL report; Manipur government calls audio doctored; Solicitor General's submission.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "N Biren Singh quits as Manipur CM nearly two years after start of ethnic conflict",
+          "outlet": "Scroll.in",
+          "date": "2025-02-09",
+          "url": "https://scroll.in/latest/1078613/scroll_in",
+          "type": "news",
+          "supports": "Resignation on 9 February 2025, Congress ready with no-confidence motion, resignation letter, tapes petition, 258 dead.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "SC directs forensic examination of full audio clip allegedly linking Manipur violence to ex-CM",
+          "outlet": "Scroll.in",
+          "date": "2026-05-01",
+          "url": "https://scroll.in/latest/1092516/sc-directs-forensic-examination-of-full-audio-clip-allegedly-linking-manipur-violence-to-ex-cm",
+          "type": "news",
+          "supports": "Chronology from Truth Labs 93% to CFSL, NFSU October 2025 finding, December 2025 hearing, and the April 2026 order. President's Rule until February 2026.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "President's Rule Imposed In Manipur Days After Biren Singh's Resignation",
+          "outlet": "NDTV",
+          "date": "2025-02-13",
+          "url": "https://www.ndtv.com/india-news/presidents-rule-imposed-in-manipur-days-after-biren-singhs-resignation-7703218",
+          "type": "news",
+          "supports": "Headline confirms President's Rule imposed days after the resignation. Page could not be opened.",
+          "checked": false
+        },
+        {
+          "id": "s5",
+          "title": "India: Authorities must uphold human rights and end violence in Manipur following Biren Singh's resignation",
+          "outlet": "Amnesty International",
+          "date": "2025-02-11",
+          "url": "https://www.amnesty.org/en/latest/news/2025/02/india-authorities-must-uphold-human-rights-and-end-violence-in-manipur-following-biren-singhs-resignation/",
+          "type": "international",
+          "supports": "Over 250 dead, over 60,000 displaced, tapes alleging Singh's role, and failures of accountability by state and central governments.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "SC orders forensic test of audio linking ex-CM Biren to violence",
+          "outlet": "The Tribune",
+          "date": "2026-05-01",
+          "url": "https://www.tribuneindia.com/news/india/sc-orders-forensic-test-of-audio-linking-ex-cm-biren-to-violence/",
+          "type": "news",
+          "supports": "NFSU to compare voice in the full 2 hour 36 minute clip with Singh's admitted recordings; earlier 7 January order on 48-minute clip.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Biren Singh Audio Clips Manipulated, Says NFSU Analysis; Supreme Court Allows Kuki Group To Access Report",
+          "outlet": "LiveLaw",
+          "date": "2026-08-07",
+          "url": "https://www.livelaw.in/top-stories/biren-singh-audio-clips-manipulated-says-nfsu-analysis-supreme-court-allows-kuki-group-to-access-report-544793",
+          "type": "court",
+          "supports": "LiveLaw report of 7 Aug 2026 (headline): NFSU analysis found Singh audio clips manipulated; Supreme Court let the Kuki group access the report.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/N._Biren_Singh.jpg?width=640",
+          "caption": "N. Biren Singh, Manipur Chief Minister from 2017 until his resignation on 9 February 2025.",
+          "credit": "Wikimedia Commons / Ministry of Youth Affairs and Sports / GODL-India",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:N._Biren_Singh.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "manipur-women-video-78-days-silence",
+          "why": "The delay and violence under the same CM"
+        },
+        {
+          "to": "p-n-biren-singh",
+          "why": "The CM on the tapes"
+        },
+        {
+          "to": "i-supreme-court",
+          "why": "Ordered the forensic checks"
+        }
+      ],
+      "tags": [
+        "manipur",
+        "biren-singh",
+        "audio-tapes",
+        "forensics",
+        "presidents-rule",
+        "supreme-court"
+      ]
+    },
+    {
+      "id": "sindoor-jet-losses-no-count",
+      "chapter": "cover-up",
+      "headline": "IAF gave no numbers. The CDS admitted losses, still no count.",
+      "dek": "After Operation Sindoor in May 2025, the IAF declined to give numbers. On 31 May CDS Gen Anil Chauhan confirmed early air losses without a figure. A defence attache said political limits caused them, and the embassy said his remarks were quoted out of context.",
+      "dateStart": "2025-05",
+      "dateEnd": "2025-06",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Losses admitted by CDS. No official count in sources checked.",
+      "whatHappened": [
+        {
+          "text": "On 11 May 2025 Air Marshal AK Bharti said losses are part of combat. He declined to give numbers or aircraft types, saying any comment would be 'to the advantage of the adversary'. All IAF pilots were back home.",
+          "sources": [
+            "s1",
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "text": "On 31 May, at the Shangri-La Dialogue in Singapore, CDS Gen Anil Chauhan told Bloomberg TV and Reuters India had suffered early losses in the air, and said the reasons mattered more than the number. He gave no count.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Chauhan called Pakistan's claim of six downed Indian jets absolutely incorrect. He said India 'rectified tactics' and went back on 7, 8 and 10 May.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 10 June Navy Captain Shiv Kumar, defence attache in Jakarta, said jets were lost on 7 May because political leaders barred strikes on Pakistan's military targets and air defences. The Indian embassy said he was quoted out of context.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Congress accused the government of misleading the public and hiding the losses. Kharge and Jairam Ramesh renewed demands for a special Parliament session and an all-party meeting, which the government has not accepted.",
+          "sources": [
+            "s3"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Air Marshal Bharti said details would be 'to the advantage of the adversary'. The Indian embassy in Jakarta said the attache's remarks 'have been quoted out of context' and that media reports were a 'mis-representation'.",
+        "sources": [
+          "s5",
+          "s3"
+        ]
+      },
+      "verdict": "India's air force would not say what it lost. The CDS confirmed losses on 31 May but gave no figure. A serving officer then blamed political limits, and the embassy called that out of context. No official count appears in the sources checked.",
+      "timeline": [
+        {
+          "date": "2025-05-07",
+          "kind": "event",
+          "text": "Aircraft lost in first phase of Operation Sindoor, per attache and CDS.",
+          "source": "s3"
+        },
+        {
+          "date": "2025-05-11",
+          "kind": "denial",
+          "text": "Air Marshal Bharti declines to give numbers: losses part of combat.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-05-31",
+          "kind": "statement",
+          "text": "CDS Chauhan confirms early air losses in Singapore, gives no count.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-06-10",
+          "kind": "statement",
+          "text": "Defence attache says jets lost due to political constraint.",
+          "source": "s3"
+        },
+        {
+          "date": "2025-06-29",
+          "kind": "denial",
+          "text": "Indian embassy says attache's remarks taken out of context.",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "p-anil-chauhan",
+        "i-indian-air-force",
+        "i-pmo",
+        "party-inc",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "CDS Gen Chauhan admits to losses during Op Sindoor, rejects Pakistan's claim of 6 fighters downed",
+          "outlet": "ThePrint",
+          "date": "2025-05-31",
+          "url": "https://theprint.in/defence/cds-gen-chauhan-admits-to-losses-during-op-sindoor-rejects-pakistans-claim-of-6-fighters-downed/",
+          "type": "news",
+          "supports": "Chauhan's Singapore remarks, the 11 May IAF briefing by Air Marshal Bharti, and that India had not confirmed details of losses.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "India top general admits aerial 'losses' in recent conflict with Pakistan",
+          "outlet": "Al Jazeera",
+          "date": "2025-05-31",
+          "url": "https://www.aljazeera.com/news/2025/5/31/india-top-general-admits-losses-in-recent-conflict-with-pakistan",
+          "type": "international",
+          "supports": "Chauhan told Reuters of initial losses, no details, rejected Pakistan's claim; Bharti's 11 May statement.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Why did India lose jets to Pakistani fire in May fight?",
+          "outlet": "Al Jazeera",
+          "date": "2025-06-30",
+          "url": "https://www.aljazeera.com/news/2025/6/30/political-limits-why-did-india-lose-jets-to-pakistani-fire-in-may-fight",
+          "type": "international",
+          "supports": "Attache's 10 June remark, embassy rebuttal, Congress charge of hiding losses, and the government's refusal of a special session.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "India confirms it lost fighter jets in Pakistan conflict (video)",
+          "outlet": "Bloomberg",
+          "date": "2025-05-31",
+          "url": "https://www.bloomberg.com/news/videos/2025-05-31/india-confirms-it-lost-fighter-jets-in-pakistan-conflict-video",
+          "type": "video",
+          "supports": "Bloomberg's own page for the CDS interview, per the URL and search result. Page not opened.",
+          "checked": false
+        },
+        {
+          "id": "s5",
+          "title": "'Losses Are Part of Combat', IAF Says But Declines to Share Details of What Platforms India Lost",
+          "outlet": "The Wire",
+          "date": "2025-05-11",
+          "url": "https://m.thewire.in/article/security/losses-part-of-combat-no-further-details-iaf-sindoor",
+          "type": "news",
+          "supports": "Air Marshal Bharti's 11 May 2025 briefing: losses are part of combat; details would be to the adversary's advantage.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/General_Anil_Chauhan.jpg?width=640",
+          "caption": "General Anil Chauhan, Chief of Defence Staff, who confirmed the air losses in Singapore on 31 May 2025.",
+          "credit": "Wikimedia Commons / Ministry of Defence / GODL-India",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:General_Anil_Chauhan.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "sindoor-trump-ceasefire-claims",
+          "why": "Same conflict, second disputed account"
+        },
+        {
+          "to": "p-anil-chauhan",
+          "why": "Made the admission"
+        }
+      ],
+      "tags": [
+        "operation-sindoor",
+        "iaf",
+        "jet-losses",
+        "cds",
+        "shangri-la-dialogue",
+        "transparency"
+      ]
+    },
+    {
+      "id": "sindoor-trump-ceasefire-claims",
+      "chapter": "cover-up",
+      "headline": "Trump kept claiming the ceasefire. In Parliament, Modi would not name him.",
+      "dek": "In May 2025 US President Trump began saying he stopped the India-Pakistan fighting, at times citing trade threats. India's line is that the two militaries' DGMOs agreed directly. On 29 July Modi told the Lok Sabha no world leader asked him to stop, without naming Trump.",
+      "dateStart": "2025-05",
+      "dateEnd": "2025-08",
+      "where": "National / International",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "India answered; Trump kept repeating the claim into August 2025.",
+      "whatHappened": [
+        {
+          "text": "On 12 May 2025 Trump said the threat of cutting trade pushed India and Pakistan to stop and that the US stopped a nuclear conflict. Unnamed Indian sources rejected the trade claim. The Wire reported no on-record government response.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 17 June Modi told Trump by phone, per Foreign Secretary Vikram Misri, that the ceasefire came from direct military talks, that trade and mediation were not discussed, and that India has not accepted mediation.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Trump repeated the claim on 18 June. On 29 July Rahul Gandhi told the Lok Sabha that Trump had said 29 times that he stopped the war. He dared Modi to say Trump was lying.",
+          "sources": [
+            "s2",
+            "s4",
+            "s6",
+            "s7"
+          ]
+        },
+        {
+          "text": "In that debate Modi said no world leader asked India to stop Operation Sindoor. The Wire reported he skipped naming Trump.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "On 25 August Trump said India and Pakistan had 'already shot down 7 jets' and that he stopped it using trade. Outlook said he did not say whose jets. India restated that the DGMOs agreed the ceasefire.",
+          "sources": [
+            "s3"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "India says the cessation of hostilities was agreed through direct talks between the two countries' military operations chiefs. Modi told Parliament no world leader asked India to stop, and Jaishankar said there was no third-party role.",
+        "sources": [
+          "s2",
+          "s3"
+        ]
+      },
+      "verdict": "Trump kept repeating his claim that he stopped the India-Pakistan fighting, into August 2025. India answered through a Foreign Secretary readout, unnamed officials, and a Modi speech in Parliament that did not name Trump.",
+      "timeline": [
+        {
+          "date": "2025-05-12",
+          "kind": "statement",
+          "text": "Trump says trade threat stopped India-Pakistan fighting.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-06-17",
+          "kind": "statement",
+          "text": "Modi tells Trump no mediation or trade talks, per Misri.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-07-29",
+          "kind": "statement",
+          "text": "Modi says no world leader asked India to stop Operation Sindoor.",
+          "source": "s5"
+        },
+        {
+          "date": "2025-08-25",
+          "kind": "statement",
+          "text": "Trump again claims credit, cites seven jets shot down.",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "p-donald-trump",
+        "p-narendra-modi",
+        "p-s-jaishankar",
+        "p-vikram-misri",
+        "p-rahul-gandhi",
+        "i-parliament"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Trump says trade threat ended India-Pakistan conflict; Indian authorities refuse to comment on record",
+          "outlet": "The Wire",
+          "date": "2025-05-13",
+          "url": "https://m.thewire.in/article/diplomacy/trump-says-trade-threat-ended-india-pakistan-conflict-no-say-indian-sources/amp",
+          "type": "news",
+          "supports": "Trump's 12 May claim, no on-record Indian response, unnamed sources rejecting the trade claim, Modi's address saying Pakistan's army contacted the DGMO.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Trump says he stopped India-Pakistan war after India says no US mediation",
+          "outlet": "Khaleej Times",
+          "date": "2025-06-18",
+          "url": "https://www.khaleejtimes.com/world/asia/trump-stopped-india-pakistan-war-modi-says-no-us-mediation",
+          "type": "international",
+          "supports": "Modi's 17 June call with Trump as relayed by Misri, and Trump's 18 June repeat of the claim.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Trump says he averted India-Pakistan nuclear war after 7 jets downed",
+          "outlet": "Outlook India",
+          "date": "2025-08-26",
+          "url": "https://www.outlookindia.com/international/trump-says-he-averted-india-pakistan-nuclear-war-after-7-jets-downed",
+          "type": "news",
+          "supports": "Trump's 25 August remark on seven jets, and India's stated position: DGMO talks, Modi in Parliament, Jaishankar on no third-party role.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "PM should call Trump's bluff on brokering India-Pakistan ceasefire, Rahul taunts Modi",
+          "outlet": "ThePrint",
+          "date": "2025-07-29",
+          "url": "https://theprint.in/india/pm-should-call-trumps-bluff-on-brokering-india-pakistan-ceasefire-rahul-taunts-modi/2706467",
+          "type": "news",
+          "supports": "Rahul Gandhi's Lok Sabha challenge to Modi on 29 July 2025, as reported by ThePrint.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "No world leader asked India to stop Operation Sindoor: Modi in Parliament, skips naming Trump",
+          "outlet": "The Wire",
+          "date": "2025-07-29",
+          "url": "https://thewire.in/politics/no-world-leader-asked-stop-op-sindoor-modi-parliament",
+          "type": "news",
+          "supports": "Headline confirms Modi's Lok Sabha line and that he skipped naming Trump. Body text not retrieved.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "'If Trump is lying, say it in Parliament': Rahul Gandhi challenges PM Modi",
+          "outlet": "Business Today",
+          "date": "2025-07-29",
+          "url": "https://www.businesstoday.in/india/story/if-trump-is-lying-say-it-in-parliament-rahul-gandhi-challenges-pm-modi-486874-2025-07-29",
+          "type": "news",
+          "supports": "Gandhi's 29 July Lok Sabha words: Trump 'said 29 times' he stopped the war, and the dare to call him a liar.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "PM didn't clearly say Trump is lying, didn't mention China: Rahul Gandhi",
+          "outlet": "Greater Kashmir",
+          "date": "2025-07-30",
+          "url": "https://www.greaterkashmir.com/front-page-2/pm-didnt-clearly-say-trump-is-lying-didnt-mention-china-rahul-gandhi/",
+          "type": "news",
+          "supports": "Kashmir outlet's report of Gandhi's 29 July dare to Modi to say Trump is lying in the Lok Sabha.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "sindoor-jet-losses-no-count",
+          "why": "Same conflict, undisclosed losses"
+        },
+        {
+          "to": "p-donald-trump",
+          "why": "Made the claims"
+        }
+      ],
+      "tags": [
+        "operation-sindoor",
+        "trump",
+        "ceasefire",
+        "mediation",
+        "parliament",
+        "dgmo"
+      ]
+    },
+    {
+      "id": "pahalgam-lapses-admitted-nobody-accountable",
+      "chapter": "cover-up",
+      "headline": "Government admitted Pahalgam lapses. A year on, it has not specified them.",
+      "dek": "After the 22 April 2025 attack at Baisaran meadow, a minister said officials explained why and how lapses occurred. The Lieutenant Governor later took responsibility. The Wire reported in April 2026 that the government had yet to specify the lapses.",
+      "dateStart": "2025-04",
+      "dateEnd": "2026-04",
+      "where": "Jammu and Kashmir",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "No public specification of lapses, remedies or accountability, per The Wire, April 2026.",
+      "whatHappened": [
+        {
+          "text": "On 22 April 2025 militants attacked tourists at Baisaran meadow near Pahalgam. No security forces were stationed at the meadow.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 24 April, after an all-party meeting, minister Kiren Rijiju said Home Ministry and Intelligence Bureau officials explained why and how lapses occurred. The briefing focused on checks to stop a repeat.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 7 May 2025 CRPF sought a report from its Pahalgam unit commander, whose team was \"the first to reach Baisaran meadow\".",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "The Wire later reported home ministry officials told that meeting police permission was not sought to open Baisaran, and that reports say one of two CRPF companies for the area had been moved before the attack.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 14 July 2025 Lieutenant Governor Manoj Sinha told the Times of India he took full responsibility for an undoubted security failure, and also blamed Pakistan.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 21 April 2026 The Wire reported the government had not specified the lapses, the fixes, or accountability. It said no concrete action has been taken against officials.",
+          "sources": [
+            "s3"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Rijiju said officials briefed parties on the lapses and the new checks. Sinha said the attack was a security failure, took responsibility, and blamed Pakistan.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "The government said in public that lapses happened, and the Lieutenant Governor called it a security failure. A year on, The Wire reported that the government had not specified the lapses and no concrete action had been taken against officials.",
+      "timeline": [
+        {
+          "date": "2025-04-22",
+          "kind": "event",
+          "text": "Tourists attacked at Baisaran meadow, Pahalgam.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-04-24",
+          "kind": "statement",
+          "text": "Rijiju says officials explained why and how lapses occurred.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-07-14",
+          "kind": "statement",
+          "text": "Sinha says he takes full responsibility for security failure.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-04-21",
+          "kind": "report",
+          "text": "The Wire finds no public account of lapses or accountability.",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "p-manoj-sinha",
+        "p-kiren-rijiju",
+        "p-amit-shah",
+        "i-home-ministry",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Pahalgam attack: Govt admits to lapses, gets Oppn backing on action at all-party meeting",
+          "outlet": "The Tribune",
+          "date": "2025-04-25",
+          "url": "https://www.tribuneindia.com/news/india/pahalgam-attack-govt-admits-to-lapses-gets-oppn-backing-on-action-at-all-party-meeting",
+          "type": "news",
+          "supports": "Rijiju said Home Ministry and IB officials explained why and how lapses occurred at the 24 April all-party meeting.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Pahalgam terror attack was a security failure: J&K Lt Governor Manoj Sinha",
+          "outlet": "Onmanorama",
+          "date": "2025-07-14",
+          "url": "https://www.onmanorama.com/news/india/2025/07/14/pahalgam-terror-attack-security-failure-jammu-and-kashmir-governor-manoj-sinha.html",
+          "type": "news",
+          "supports": "Sinha's 14 July 2025 Times of India interview: full responsibility, security failure, no forces at the meadow.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "A year after Pahalgam, Modi govt yet to clarify lapses that led to attack",
+          "outlet": "The Wire",
+          "date": "2026-04-21",
+          "url": "https://m.thewire.in/article/security/a-year-after-pahalgam-modi-govt-yet-to-clarify-lapses-that-led-to-attack",
+          "type": "news",
+          "supports": "Unprotected meadow, reported CRPF redeployment, police permission not sought, and no public account of lapses or accountability a year on.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "CRPF seeks report from Pahalgam unit commanding officer about Baisaran incident",
+          "outlet": "Kashmir Images",
+          "date": "2025-05-07",
+          "url": "https://thekashmirimages.com/2025/05/07/crpf-seeks-report-from-pahalgam-unit-commanding-officer-about-baisaran-incident/",
+          "type": "news",
+          "supports": "CRPF sought a report from its Pahalgam unit commander; the unit was 'the first to reach Baisaran meadow'.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "sindoor-jet-losses-no-count",
+          "why": "The attack that led to Operation Sindoor"
+        },
+        {
+          "to": "p-manoj-sinha",
+          "why": "Took responsibility publicly"
+        }
+      ],
+      "tags": [
+        "pahalgam",
+        "baisaran",
+        "security-lapse",
+        "jammu-kashmir",
+        "accountability"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "p-satya-pal-malik",
+      "name": "Satya Pal Malik",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Last Governor of Jammu and Kashmir (2018-19). Alleged Pulwama lapses and a bribe offer. Died 5 August 2025.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Governor_of_Bihar_Satya_Pal_Malik.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Vice President Office, Government of India / GODL-India"
+    },
+    {
+      "id": "p-narendra-modi",
+      "name": "Narendra Modi",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Prime Minister of India since May 2014.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/The_official_portrait_of_Shri_Narendra_Modi,_the_Prime_Minister_of_the_Republic_of_India.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Prime Minister's Office / GODL-India"
+    },
+    {
+      "id": "p-amit-shah",
+      "name": "Amit Shah",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Union Home Minister since 2019."
+    },
+    {
+      "id": "p-ajit-doval",
+      "name": "Ajit Doval",
+      "type": "person",
+      "role": "National Security Adviser. Malik said Doval also told him to stay silent on Pulwama."
+    },
+    {
+      "id": "p-karan-thapar",
+      "name": "Karan Thapar",
+      "type": "person",
+      "role": "Journalist who interviewed Malik for The Wire in April 2023."
+    },
+    {
+      "id": "p-n-biren-singh",
+      "name": "N. Biren Singh",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Manipur Chief Minister 2017 to 9 February 2025. Subject of alleged audio tapes.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/N._Biren_Singh.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Ministry of Youth Affairs and Sports / GODL-India"
+    },
+    {
+      "id": "p-anil-chauhan",
+      "name": "Gen Anil Chauhan",
+      "type": "person",
+      "role": "Chief of Defence Staff. Confirmed IAF losses in Singapore on 31 May 2025.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/General_Anil_Chauhan.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Ministry of Defence / GODL-India"
+    },
+    {
+      "id": "p-rajnath-singh",
+      "name": "Rajnath Singh",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Union Defence Minister. Gave the 15 September 2020 Lok Sabha statement on Ladakh."
+    },
+    {
+      "id": "p-s-jaishankar",
+      "name": "S. Jaishankar",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "External Affairs Minister. Said there was no third-party role in the May 2025 ceasefire."
+    },
+    {
+      "id": "p-manoj-sinha",
+      "name": "Manoj Sinha",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Lieutenant Governor of Jammu and Kashmir. Took responsibility for the Pahalgam security failure."
+    },
+    {
+      "id": "p-kiren-rijiju",
+      "name": "Kiren Rijiju",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Union Parliamentary Affairs Minister. Said officials explained Pahalgam lapses to parties."
+    },
+    {
+      "id": "p-donald-trump",
+      "name": "Donald Trump",
+      "type": "person",
+      "role": "US President. Repeatedly claimed credit for the May 2025 India-Pakistan ceasefire."
+    },
+    {
+      "id": "p-vikram-misri",
+      "name": "Vikram Misri",
+      "type": "person",
+      "role": "Foreign Secretary. Relayed Modi's 17 June 2025 call with Trump."
+    },
+    {
+      "id": "p-rahul-gandhi",
+      "name": "Rahul Gandhi",
+      "type": "person",
+      "party": "party-inc",
+      "role": "Leader of Opposition in Lok Sabha. Challenged Modi to call Trump's claim a lie."
+    },
+    {
+      "id": "p-sonia-gandhi",
+      "name": "Sonia Gandhi",
+      "type": "person",
+      "party": "party-inc",
+      "role": "Congress leader. Asked for answers on Galwan at the 19 June 2020 meeting."
+    },
+    {
+      "id": "c-patel-engineering",
+      "name": "Patel Engineering",
+      "type": "company",
+      "role": "Construction firm that won the Rs 2,200 crore Kiru civil works contract, per the CBI chargesheet."
+    },
+    {
+      "id": "i-cbi",
+      "name": "Central Bureau of Investigation",
+      "type": "agency",
+      "role": "Central police agency. Charged Malik in the Kiru case and took over the Manipur video case."
+    },
+    {
+      "id": "i-pmo",
+      "name": "Prime Minister's Office",
+      "type": "institution",
+      "role": "The PM's office. Issued the 20 June 2020 clarification on the Galwan remark."
+    },
+    {
+      "id": "i-supreme-court",
+      "name": "Supreme Court of India",
+      "type": "institution",
+      "role": "Questioned the Manipur FIR delay and ordered forensic checks on the Biren Singh tapes."
+    },
+    {
+      "id": "i-parliament",
+      "name": "Parliament of India",
+      "type": "institution",
+      "role": "Venue of Modi's 29 July 2025 reply on Operation Sindoor."
+    },
+    {
+      "id": "i-crpf",
+      "name": "Central Reserve Police Force",
+      "type": "agency",
+      "role": "Paramilitary force whose convoy was attacked at Pulwama in 2019."
+    },
+    {
+      "id": "i-home-ministry",
+      "name": "Ministry of Home Affairs",
+      "type": "institution",
+      "role": "Controls CRPF and J&K security policy. Named by Malik as refusing aircraft."
+    },
+    {
+      "id": "i-indian-air-force",
+      "name": "Indian Air Force",
+      "type": "agency",
+      "role": "Declined to give figures for its losses in Operation Sindoor."
+    },
+    {
+      "id": "i-nfsu",
+      "name": "National Forensic Sciences University",
+      "type": "institution",
+      "role": "Examining the Biren Singh audio clips for the Supreme Court."
+    },
+    {
+      "id": "m-the-wire",
+      "name": "The Wire",
+      "type": "media",
+      "role": "News site that ran the Malik interview and reported on Pahalgam and Manipur."
+    },
+    {
+      "id": "party-bjp",
+      "name": "Bharatiya Janata Party",
+      "type": "party",
+      "role": "Governs at the Centre and ran Manipur until February 2025."
+    },
+    {
+      "id": "party-inc",
+      "name": "Indian National Congress",
+      "type": "party",
+      "role": "Main opposition party."
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "The CRPF requested aircraft for the Pulwama convoy and the Home Ministry refused.",
+      "whatWasFound": "Only Malik's 2023 account. We found no official statement from the Home Ministry or CRPF confirming or denying the request. Amit Shah's reply attacked Malik's credibility without addressing it. Hence evidence is marked allegation."
+    },
+    {
+      "claim": "Eleven intelligence inputs warned of the Pulwama attack and were ignored (Frontline).",
+      "whatWasFound": "The Frontline URL appeared in a Wikipedia reference list but the page could not be opened. Not used as a source.",
+      "sources": [
+        "https://frontline.thehindu.com/cover-story/pulwama-attack-intelligence-inputs-ignored-national-security-leak-compromise-balakot-bjp-win-2019/article64755942.ece"
+      ]
+    },
+    {
+      "claim": "Malik's Rs 300 crore bribe offer: who offered it and which companies were behind the two files.",
+      "whatWasFound": "Reports say Malik named a health insurance scheme and the Kiru project but the articles we opened do not say who made the offer. We found no report that the CBI charged anyone over the offer."
+    },
+    {
+      "claim": "That the CBI case against Malik was retaliation for his Pulwama or bribe claims.",
+      "whatWasFound": "No evidence either way. Malik said agencies were being misused. The CBI case rests on the Kiru re-tender decision. The sequence is documented, the motive is not. Reports also differ on the number of co-accused (five, six or seven)."
+    },
+    {
+      "claim": "Buffer zones at Galwan and Pangong remain after the October 2024 agreement.",
+      "whatWasFound": "Reported by Deccan Herald and others citing unnamed officials. We could not open the page or find an official text. Wikipedia says External Affairs Minister Jaishankar stated on 3 December 2024 that disengagement was achieved in full; not verified at source."
+    },
+    {
+      "claim": "Official PIB text of the PMO's 20 June 2020 clarification and Modi's 19 June remarks.",
+      "whatWasFound": "The PIB page (PRID=1632856) returned HTTP 403. Wording is taken from Scroll, Tribune and Al Jazeera reports."
+    },
+    {
+      "claim": "Manipur official toll of 306 killed and 49 missing (Manipur Home Minister, Assembly).",
+      "whatWasFound": "Cited in Wikipedia with a The Hindu link that could not be opened. We used the 219 (February 2024) and 258 (February 2025) figures that we could open.",
+      "sources": [
+        "https://www.thehindu.com/news/national/manipur/306-killed-49-missing-in-ethnic-violence-since-may-2023-manipur-home-minister-tells-assembly/article71423134.ece"
+      ]
+    },
+    {
+      "claim": "Biren Singh publicly apologised for the violence on 31 December 2024.",
+      "whatWasFound": "Mentioned only in one Quint opinion piece. No news report of the apology was opened."
+    },
+    {
+      "claim": "President's Rule imposed in Manipur on 13 February 2025.",
+      "whatWasFound": "NDTV headline says 'days after' the 9 February resignation. The exact date comes only from Wikipedia. Timeline avoids the date."
+    },
+    {
+      "claim": "Government has never published the number of IAF jets lost in Operation Sindoor, and the IAF chief later claimed shooting down Pakistani aircraft.",
+      "whatWasFound": "As of June 2025 reports said no official number was given. We did not find or verify later statements, including any by the Air Chief in August 2025."
+    },
+    {
+      "claim": "Baisaran meadow was opened to tourists two months early without security clearance.",
+      "whatWasFound": "Reported by National Herald and others, and by The Wire citing the 24 April meeting. Rests on unnamed sources. Not stated as established fact in the cases."
+    },
+    {
+      "claim": "Pahalgam death toll of 26, NIA chargesheet in December 2025.",
+      "whatWasFound": "Only seen in Wikipedia. No news or NIA source was opened, so the numbers are left out of the Pahalgam case."
+    },
+    {
+      "claim": "Trump's total number of ceasefire claims.",
+      "whatWasFound": "Rahul Gandhi said 29 times on 29 July 2025. We did not find an independent count and attribute the figure to him."
+    },
+    {
+      "claim": "Primary records (Parliament, PIB, ministry) for the Galwan, Sindoor and Pahalgam statements; Supreme Court order of 31 July 2023 on the Manipur video FIR.",
+      "whatWasFound": "The PIB statement of 20 June 2020 is cited but returned 403 (search result only). No Lok Sabha transcript or ministry document was found for the Sindoor, Trump and Pahalgam cases. Badges for those three cases and the Manipur video case were downgraded to \"investigation\" because every opened source is a news report."
+    },
+    {
+      "claim": "Malik's remark that the agency would find 'only a few kurtas and pyjamas'",
+      "whatWasFound": "Not in fetched text. Removed from the case.",
+      "sources": [
+        "s1"
+      ]
+    },
+    {
+      "claim": "Malik 'denied wrongdoing' on the Kiru chargesheet",
+      "whatWasFound": "Not in fetched text. Removed from the case and the verdict.",
+      "sources": [
+        "s1",
+        "s3"
+      ]
+    },
+    {
+      "claim": "Kiru chargesheet names Malik and six others vs seven others",
+      "whatWasFound": "Reports differ: Tribune says seven others; Scroll and PTI say six. Not stated in the case.",
+      "sources": [
+        "s1",
+        "s2",
+        "s3"
+      ]
+    },
+    {
+      "claim": "Malik case status after his death (trial, abatement)",
+      "whatWasFound": "No hearing, cognisance or abatement record found in sources checked. Stated as unknown.",
+      "sources": [
+        "s4"
+      ]
+    },
+    {
+      "claim": "Biren Singh: his resignation letter thanked the Centre; he blamed Myanmar infiltrators",
+      "whatWasFound": "Not in fetched text. Removed; his response to the audio is stated as not found.",
+      "sources": [
+        "s2"
+      ]
+    },
+    {
+      "claim": "Biren Singh: 2 hour 36 minute clip and 7 January 2026 order date",
+      "whatWasFound": "Scroll says the 48-minute check came a month after the December hearing; the length is given as over two hours.",
+      "sources": [
+        "s3",
+        "s6"
+      ]
+    },
+    {
+      "claim": "Manipur women: Centre had no objection to court monitoring",
+      "whatWasFound": "Not in fetched text. The Solicitor General appeared for the Manipur government. Removed.",
+      "sources": [
+        "s1"
+      ]
+    },
+    {
+      "claim": "Pahalgam: 'the government says Operation Sindoor was its answer'",
+      "whatWasFound": "No source checked for it. Removed.",
+      "sources": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "claim": "Sindoor: IAF said the focus was whether terror camps were destroyed",
+      "whatWasFound": "Not in fetched text. Removed.",
+      "sources": [
+        "s1"
+      ]
+    },
+    {
+      "claim": "Pulwama: Scroll and Al Jazeera reported no government or BJP response in the first days",
+      "whatWasFound": "Not in fetched text. Shah replied on 22 April 2023, so the claim is wrong as stated. Removed.",
+      "sources": [
+        "s2",
+        "s4"
+      ]
+    },
+    {
+      "claim": "Trump: PTI count of more than 40 repeats by late August 2025",
+      "whatWasFound": "Not checked against the PTI text. Gandhi count of 29 is attributed to him only.",
+      "sources": [
+        "s6"
+      ]
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "sindoor-jet-losses-no-count",
+      "lead": "r19-godi-lies: TV channels aired fake claims of Karachi port destroyed and Lahore captured during Operation Sindoor, while the IAF would not give its own losses."
+    },
+    {
+      "from": "sindoor-jet-losses-no-count",
+      "lead": "r21-hidden-data: government non-disclosure of casualty and loss figures fits the pattern of withheld data."
+    },
+    {
+      "from": "malik-rs300-crore-claim-kiru-chargesheet",
+      "lead": "r10-ambani-cronies / r05-agency-others: the second Rs 300 crore file was a J&K health insurance scheme. Malik's reports do not name the insurer in the pages we opened."
+    },
+    {
+      "from": "pulwama-malik-aircraft-stay-quiet",
+      "lead": "r26-top-two: Malik also said he was moved from Goa to Meghalaya in August 2020 after raising corruption with the PM (Scroll, 15 April 2023)."
+    },
+    {
+      "from": "manipur-women-video-78-days-silence",
+      "lead": "r20-muzzled: Manipur internet shutdown during the violence and the CM's use of it to explain the FIR delay."
+    },
+    {
+      "from": "manipur-biren-singh-tapes-resignation",
+      "lead": "r23-protected: Manipur police complicity in the May 2023 case and accountability for Meitei and Kuki accused."
+    },
+    {
+      "from": "galwan-modi-no-one-intruded",
+      "lead": "r19-godi-lies: TV coverage of the all-party remark and the PMO clarification in June 2020."
+    },
+    {
+      "from": "pahalgam-lapses-admitted-nobody-accountable",
+      "lead": "r21-hidden-data: no public report on who was accountable for Pahalgam, despite admitted lapses."
+    }
+  ]
+}

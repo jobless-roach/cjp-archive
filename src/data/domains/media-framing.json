@@ -1,0 +1,1753 @@
+{
+  "domain": "media-framing",
+  "domainLabel": "Media Ownership & Information Access",
+  "description": "Primary regulatory filings, parliamentary disclosures, NBDSA adjudication orders, judicial rulings, tax survey records, and independent fact-check and transparency reports examining Indian media ownership concentration, state advertising allocation, broadcast regulation, digital takedowns, and Right to Information governance (2014–2026).",
+  "lastUpdated": "2026-12-07",
+  "cases": [
+    {
+      "id": "corporate-media-consolidation-ndtv-jiostar",
+      "domain": "media-framing",
+      "title": "Corporate Media Consolidation: Adani–NDTV Takeover & Reliance–Disney JioStar Merger",
+      "subtitle": "Debt-to-warrant acquisition of NDTV (2009–2023), $8.5 billion Reliance–Viacom18–Disney JioStar combination (2024), and cross-media ownership data",
+      "period": "2014–2026",
+      "locationOrScope": "National (SEBI, CCI, TRAI, BSE/NSE Listed Broadcasters & Digital News Platforms)",
+      "legalStatus": "Regulatory Order / Penalty",
+      "amountDisputedOrInvolved": "₹403.85 Cr 2009–2010 VCPL loan / ₹113.74 Cr VCPL acquisition yielding >64% Adani Group stake in NDTV (2022–2023); $8.5 billion Reliance–Disney JioStar JV approved by CCI (Aug 2024)",
+      "summary": "Between 2014 and 2024, ownership of major Indian television and digital news ecosystems consolidated under diversified industrial conglomerates. Following Reliance Industries Limited's (RIL) 2014 takeover of Network18, RIL and The Walt Disney Company merged Viacom18 and Star India into the $8.5 billion JioStar joint venture cleared by the Competition Commission of India (CCI) in August 2024. Separately, in August–December 2022, Adani Group subsidiary AMG Media Networks Limited acquired Vishvapradhan Commercial Private Limited (VCPL)—which held convertible warrants linked to a 2009–2010 ₹403.85 crore loan to NDTV promoter RRPR Holding—triggering a SEBI open offer at ₹294 per share and founder exits that lifted Adani's shareholding in NDTV past 64%.",
+      "primaryFindings": [
+        "In 2009–2010, NDTV founders Prannoy Roy and Radhika Roy's promoter vehicle RRPR Holding Pvt. Ltd. took a ₹403.85 crore interest-free loan routed through VCPL carrying warrants convertible into a 29.18% equity stake in NDTV; in June 2018 SEBI held that VCPL had indirectly acquired control in 2009, while SEBI separately disposed of 2018 disclosure proceedings against NDTV without penalty on May 29, 2026.",
+        "In August 2022, Adani Enterprises subsidiary AMG Media Networks Ltd. acquired VCPL for ₹113.74 crore and exercised warrants to take a 99.5% stake in RRPR Holding (29.18% of NDTV), triggering a 26% SEBI open offer at ₹294 per share that added 8.26% before founder share sales pushed Adani's cumulative NDTV stake above 64%.",
+        "On November 29–30, 2022, Prannoy Roy and Radhika Roy resigned as directors of RRPR Holding (and later exited NDTV), while senior anchor Ravish Kumar resigned citing moral grounds.",
+        "On August 28, 2024, the CCI approved the ~$8.5 billion combination of RIL, Viacom18, Digital18, Star India (SIPL), and STPL (forming JioStar, effective November 2024) subject to voluntary modifications, uniting major TV channels, JioCinema, and Disney+ Hotstar under majority Reliance control alongside RIL's ~56.89% control of Network18.",
+        "The Media Ownership Monitor (MOM) India by Reporters Without Borders (RSF) and DataLEADS rated risks to media pluralism as high, while the Reuters Institute Digital News Report recorded 38% overall trust in news in India (2023), 56% (2023) and 54% (2024) weekly news reliance on YouTube, and NDTV leading surveyed urban English-speaker reach in 2024 (32% TV, 27% online, matching The Times of India's 27% combined reach)."
+      ],
+      "officialResponseAndDefense": "Adani Group Chairman Gautam Adani and AMG Media Networks CEO Sanjay Pugalia framed the NDTV acquisition not as political interference but as a commercial and institutional 'responsibility' to build a globally competitive Indian news network, pledging in internal town halls to protect newsroom independence while scaling digital and regional operations. All acquisition steps, warrant conversions, and the ₹294/share open offer complied with SEBI Takeover Regulations. For the JioStar merger, Reliance Industries and Disney submitted voluntary modifications accepted by the CCI on August 28, 2024 to address antitrust concerns; broadcasters and the I&B Ministry note that India hosts hundreds of private TV channels and thousands of registered publications operating under statutory licensing rules without cross-media prohibition.",
+      "whyUnderReportedOrObscured": "Although stock exchange notices, SEBI orders, and CCI press releases are public, the underlying debt-and-warrant architecture (such as the 2009 VCPL loan routed via complex holding vehicles) remained largely opaque to viewers for over a decade, and TRAI's August 12, 2014 Recommendations on Issues Relating to Media Ownership—proposing Herfindahl-Hirschman Index concentration metrics and vertical integration disclosures—remained unimplemented in binding cross-media statute.",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "Corporate consolidation injects capital, digital scale, and global competitiveness into debt-free or fragmented legacy outlets, while SEBI and CCI clearances ensure market compliance.",
+        "mainstreamOutletsOrStatements": "Adani Group media releases (Aug 2022), Gautam Adani & AMG Media CEO Sanjay Pugalia public assurances (Nov 2022), and PIB CCI approval release (Aug 28, 2024).",
+        "primaryRecordOrIndependentFinding": "Statutory filings and independent studies document how debt-warrant takeovers and $8.5B conglomerate mergers place top news and entertainment networks inside energy, telecom, and infrastructure empires heavily exposed to state policy.",
+        "independentSourceIds": [
+          "src-mc-mom-india",
+          "src-mc-dnr-2023",
+          "src-mc-dnr-2024",
+          "src-mc-trai-2014",
+          "src-mc-hindu-rrpr",
+          "src-mc-scroll-rrpr"
+        ],
+        "officialSourceIds": [
+          "src-mc-adani-pr",
+          "src-mc-sebi-poa",
+          "src-mc-sebi-2026",
+          "src-mc-pib-jiostar"
+        ],
+        "framingGapSummary": "Official announcements emphasize regulatory compliance and global brand building, whereas TRAI's 2014 ownership report and MOM India/Reuters Institute studies warn that unchecked vertical integration and non-media conglomerate control narrow internal editorial plurality."
+      },
+      "timeline": [
+        {
+          "date": "2014-08-12",
+          "title": "TRAI issues Recommendations on Media Ownership",
+          "description": "TRAI submits recommendations to the I&B Ministry proposing cross-media concentration thresholds (HHI) and corporate control disclosure norms.",
+          "sourceId": "src-mc-trai-2014"
+        },
+        {
+          "date": "2022-08-23",
+          "title": "Adani's AMG Media Networks acquires VCPL to trigger NDTV stake",
+          "description": "AMG Media Networks Ltd. acquires VCPL and exercises warrants in RRPR Holding for a 29.18% indirect stake in NDTV while announcing an open offer.",
+          "sourceId": "src-mc-adani-pr"
+        },
+        {
+          "date": "2022-11-25",
+          "title": "Gautam Adani calls media foray 'a responsibility, not a business'",
+          "description": "During open offer window (Nov 22–Dec 5, 2022 at ₹294/share), Gautam Adani states NDTV's editorial independence would be maintained alongside global expansion.",
+          "sourceId": "src-mc-nl-adani"
+        },
+        {
+          "date": "2022-11-29",
+          "title": "Prannoy Roy and Radhika Roy resign as RRPR directors",
+          "description": "NDTV founders step down from the board of promoter entity RRPR Holding after VCPL completes 99.5% equity conversion.",
+          "sourceId": "src-mc-hindu-rrpr"
+        },
+        {
+          "date": "2022-12-05",
+          "title": "SEBI Post-Offer Advertisement records open offer completion",
+          "description": "VCPL, AMNL, and Adani Enterprises conclude the open offer acquiring 8.26% additional public stake before subsequent founder block transfers lift holding past 64%.",
+          "sourceId": "src-mc-sebi-poa"
+        },
+        {
+          "date": "2024-06-17",
+          "title": "Reuters Institute Digital News Report 2024 tracks India reach",
+          "description": "DNR 2024 finds 54% weekly YouTube news reliance among surveyed online Indians, with NDTV (32% TV, 27% online) and TOI (27%) leading legacy reach.",
+          "sourceId": "src-mc-dnr-2024"
+        },
+        {
+          "date": "2024-08-28",
+          "title": "CCI clears Reliance–Viacom18–Disney JioStar JV with modifications",
+          "description": "Competition Commission of India approves the $8.5B merger of Viacom18 and Star India subject to voluntary commitments (PIB PRID 2049484).",
+          "sourceId": "src-mc-pib-jiostar"
+        },
+        {
+          "date": "2026-05-29",
+          "title": "SEBI disposes of 2018 NDTV disclosure proceedings without penalty",
+          "description": "SEBI Adjudicating Officer closes SCRA proceedings initiated after a July 2018 shareholder complaint regarding RRPR/VCPL control disclosures without monetary penalty.",
+          "sourceId": "src-mc-sebi-2026"
+        }
+      ],
+      "entityIds": [
+        "adani-group",
+        "ndtv",
+        "rrpr-holding",
+        "vcpl",
+        "gautam-adani",
+        "prannoy-radhika-roy",
+        "reliance-group",
+        "network18-media",
+        "mukesh-ambani",
+        "sebi",
+        "cci",
+        "trai",
+        "mib",
+        "pib",
+        "rsf",
+        "reuters-institute",
+        "reporters-collective",
+        "the-hindu",
+        "scroll-in",
+        "newslaundry",
+        "times-group"
+      ],
+      "sources": [
+        {
+          "id": "src-mc-adani-pr",
+          "title": "AMG Media Networks Limited to Indirectly Acquire 29.18% Stake in NDTV and Launch Open Offer",
+          "publisher": "Adani Group (Official Media Release)",
+          "date": "2022-08-23",
+          "type": "official_rebuttal",
+          "url": "https://www.adani.com/newsroom/media-releases/amg-media-networks-limited-to-indirectly-acquire-2918-stake-in-ndtv-and-launch-open-offer",
+          "excerpt": "Official Adani Group announcement detailing VCPL's warrant exercise over RRPR Holding (29.18% NDTV stake) and mandatory open offer for up to 26% additional equity."
+        },
+        {
+          "id": "src-mc-sebi-poa",
+          "title": "Post Offer Advertisement — Open Offer for Acquisition of Equity Shares of New Delhi Television Limited (NDTV)",
+          "publisher": "Securities and Exchange Board of India (SEBI)",
+          "date": "2022-12-05",
+          "type": "statutory_filing",
+          "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2022/New_Delhi_POA_p.pdf",
+          "excerpt": "Statutory SEBI takeover filing detailing the ₹294 per share open offer conducted by VCPL, AMG Media Networks, and Adani Enterprises."
+        },
+        {
+          "id": "src-mc-sebi-2026",
+          "title": "Adjudication Order in the matter of New Delhi Television Limited (Order/JS/DP/2026-27/32428)",
+          "publisher": "Securities and Exchange Board of India (SEBI)",
+          "date": "2026-05-29",
+          "type": "court_order",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/may-2026/ORDER_1780046247.pdf",
+          "excerpt": "Adjudicating Officer Jai Sebastian disposed of 2018-era SCRA disclosure proceedings against NDTV regarding RRPR control disclosures without imposing monetary penalty."
+        },
+        {
+          "id": "src-mc-hindu-rrpr",
+          "title": "NDTV says Prannoy, Radhika Roy resign as RRPR directors",
+          "publisher": "The Hindu",
+          "date": "2022-11-29",
+          "type": "investigative_report",
+          "url": "https://www.thehindu.com/business/ndtv-says-prannoy-radhika-roy-resign-as-rrpr-directors/article66202097.ece",
+          "excerpt": "Reports exchange filing confirming NDTV founders stepped down from promoter entity RRPR Holding Pvt. Ltd. after VCPL exercised warrants."
+        },
+        {
+          "id": "src-mc-scroll-rrpr",
+          "title": "Prannoy Roy, Radhika Roy resign as directors of NDTV's promoter company",
+          "publisher": "Scroll.in",
+          "date": "2022-11-30",
+          "type": "investigative_report",
+          "url": "https://scroll.in/latest/1038638/prannoy-roy-radhika-roy-resign-as-directors-of-ndtvs-promoter-company",
+          "excerpt": "Documents the ₹403.85 crore 2009–2010 VCPL loan structure, ₹113.74 crore Adani acquisition of VCPL, and promoter board transition."
+        },
+        {
+          "id": "src-mc-nl-adani",
+          "title": "Gautam Adani says his push into media is a 'responsibility', not a business",
+          "publisher": "Newslaundry",
+          "date": "2022-11-25",
+          "type": "investigative_report",
+          "url": "https://www.newslaundry.com/2022/11/25/gautam-adani-says-his-push-into-media-is-a-responsibility-not-a-business",
+          "excerpt": "Quotes Gautam Adani's interview arguing the capital cost of building a global media presence is negligible and pledging editorial independence."
+        },
+        {
+          "id": "src-mc-pib-jiostar",
+          "title": "CCI approves combination involving Reliance Industries Limited (RIL), Viacom18, Digital18, Star India (SIPL) and STPL",
+          "publisher": "Press Information Bureau (Competition Commission of India)",
+          "date": "2024-08-28",
+          "type": "statutory_filing",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2049484&reg=48&lang=2",
+          "excerpt": "Official CCI clearance (PRID 2049484) approving the Reliance–Viacom18–Disney Star India combination subject to compliance with voluntary modifications."
+        },
+        {
+          "id": "src-mc-trai-2014",
+          "title": "Recommendations on Issues Relating to Media Ownership",
+          "publisher": "Telecom Regulatory Authority of India (TRAI)",
+          "date": "2014-08-12",
+          "type": "primary_audit",
+          "url": "https://www.trai.gov.in/sites/default/files/2024-09/Recommendations_on_Media_Ownership.pdf",
+          "excerpt": "115-page TRAI regulatory study recommending cross-media ownership rules, vertical integration safeguards, and corporate control transparency."
+        },
+        {
+          "id": "src-mc-mom-india",
+          "title": "Media Ownership Monitor (MOM) India — Who Owns the Media",
+          "publisher": "Reporters Without Borders (RSF) & DataLEADS",
+          "date": "2019-05-01",
+          "type": "investigative_report",
+          "url": "https://india.mom-gmr.org/",
+          "excerpt": "Empirical database profiling concentration across Indian print, TV, radio, and digital outlets, flagging high conglomerate ownership risks."
+        },
+        {
+          "id": "src-mc-dnr-2023",
+          "title": "Digital News Report 2023 — India Chapter",
+          "publisher": "Reuters Institute for the Study of Journalism (Oxford)",
+          "date": "2023-06-14",
+          "type": "primary_audit",
+          "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2023/india",
+          "excerpt": "Survey of urban English-speaking online news consumers recording 38% overall news trust and 56% weekly news consumption on YouTube."
+        },
+        {
+          "id": "src-mc-dnr-2024",
+          "title": "Digital News Report 2024 — India Chapter",
+          "publisher": "Reuters Institute for the Study of Journalism (Oxford)",
+          "date": "2024-06-17",
+          "type": "primary_audit",
+          "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2024/india",
+          "excerpt": "Documents 54% weekly YouTube news usage, legislative impacts (DPDP Act, Telecom Act), and top weekly brand reach (NDTV 32% TV / 27% online, TOI 27%)."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-mc-ndtv-bse",
+          "kind": "image",
+          "title": "NDTV Profit Broadcast Screen at Bombay Stock Exchange (BSE)",
+          "caption": "NDTV display screen inside the Bombay Stock Exchange — NDTV became the focus of a landmark 2022–2023 SEBI open offer and corporate takeover by Adani's AMG Media Networks.",
+          "url": "/media/media/ndtv-bse-screen.jpg",
+          "sourceName": "Wikimedia Commons",
+          "date": "2008-08-04",
+          "licenseOrAttribution": "Photo by Yfe.bvcoe at en.wikipedia, Public Domain, via Wikimedia Commons"
+        },
+        {
+          "id": "med-mc-adani",
+          "kind": "image",
+          "title": "Gautam Adani, Chairman of Adani Group",
+          "caption": "Gautam Adani, whose conglomerate acquired controlling ownership (>64%) of NDTV in 2022–2023 through AMG Media Networks and VCPL.",
+          "url": "/media/media/gautam-adani.jpg",
+          "sourceName": "Wikimedia Commons / U.S. Embassy New Delhi",
+          "date": "2015-01-26",
+          "licenseOrAttribution": "U.S. Embassy New Delhi (derivative by PawełMM), Public Domain, via Wikimedia Commons"
+        },
+        {
+          "id": "med-mc-ambani",
+          "kind": "image",
+          "title": "Mukesh Ambani, Chairman of Reliance Industries",
+          "caption": "Mukesh Ambani, head of Reliance Industries, which controls Network18 and merged Viacom18 with Disney's Star India to form JioStar in 2024.",
+          "url": "/media/media/mukesh-ambani.jpg",
+          "sourceName": "Wikimedia Commons / World Economic Forum",
+          "date": "2009-11-09",
+          "licenseOrAttribution": "World Economic Forum, CC BY-SA 2.0, via Wikimedia Commons"
+        },
+        {
+          "id": "med-mc-trai-pdf",
+          "kind": "document",
+          "title": "TRAI Recommendations on Issues Relating to Media Ownership (2014)",
+          "caption": "Official 115-page TRAI policy document analyzing cross-media concentration, vertical integration, and editorial plurality in India.",
+          "url": "https://www.trai.gov.in/sites/default/files/2024-09/Recommendations_on_Media_Ownership.pdf",
+          "sourceName": "Telecom Regulatory Authority of India (TRAI)",
+          "date": "2014-08-12",
+          "licenseOrAttribution": "Official Public Regulatory Document of TRAI, Government of India"
+        },
+        {
+          "id": "med-mc-sebi-2026-pdf",
+          "kind": "document",
+          "title": "SEBI Adjudication Order in NDTV Matter (May 29, 2026)",
+          "caption": "21-page SEBI Adjudication Order No. Order/JS/DP/2026-27/32428 disposing of 2018-era RRPR/VCPL disclosure proceedings against NDTV without penalty.",
+          "url": "https://www.sebi.gov.in/sebi_data/attachdocs/may-2026/ORDER_1780046247.pdf",
+          "sourceName": "Securities and Exchange Board of India (SEBI)",
+          "date": "2026-05-29",
+          "licenseOrAttribution": "Public Quasi-Judicial Order of SEBI"
+        },
+        {
+          "id": "med-mc-nl-video",
+          "kind": "video",
+          "title": "BBC's Modi documentary, Hindenburg report on Adani | Chhota Hafta",
+          "caption": "Newslaundry media analysis examining corporate media ownership, Adani's market scrutiny, and broadcast news coverage dynamics.",
+          "url": "https://www.youtube.com/watch?v=Ot3EULRn3Hw",
+          "thumbnailUrl": "https://i.ytimg.com/vi/Ot3EULRn3Hw/hqdefault.jpg",
+          "sourceName": "Newslaundry (YouTube)",
+          "date": "2023-01-27",
+          "licenseOrAttribution": "Newslaundry Official YouTube Channel"
+        }
+      ],
+      "tags": [
+        "media-ownership",
+        "adani-ndtv",
+        "reliance-network18",
+        "jiostar",
+        "sebi",
+        "cci",
+        "trai",
+        "reuters-institute"
+      ]
+    },
+    {
+      "id": "cbc-state-advertising-and-press-freedom-index",
+      "domain": "media-framing",
+      "title": "CBC State Advertising Spend, Newspaper Empanelment & Press Freedom Disputes",
+      "subtitle": "Parliamentary disclosures on ₹6,491.56 Cr / ₹2,320.14 Cr CBC ad spending, 2019 ad-freeze reports, and GoI rebuttal of RSF World Press Freedom Index",
+      "period": "2014–2026",
+      "locationOrScope": "National (Central Bureau of Communication, Ministry of I&B, Parliament of India)",
+      "legalStatus": "Parliamentary / RTI Disclosure",
+      "amountDisputedOrInvolved": "₹6,491.56 Cr print & electronic spend (2014–Dec 2022, Lok Sabha reply); ₹967.46 Cr print spend (2019–Dec 2023); ₹2,320.14 Cr CBC spend (2020–Aug 2025, 84%+ surge from 2020–21 to 2024–25)",
+      "summary": "Parliamentary replies tabled by the Ministry of Information and Broadcasting (MIB) establish that the Central Bureau of Communication (CBC, formerly DAVP) disbursed ₹6,491.56 crore on print and electronic advertisements from 2014 to December 2022, and ₹2,320.14 crore across 2020–21 through August 2025—with annual outlay rising sharply from ₹349.24 crore (2020–21) to ₹656.08 crore (2023–24) and ₹643.63 crore (2024–25). Alongside these disclosures, 2019 reports documented abrupt government ad suspensions to The Times Group, ABP Group (The Telegraph), and The Hindu, while India's low ranking on Reporters Without Borders' (RSF) World Press Freedom Index (161st in 2023, 159th in 2024, 151st in 2025) drew formal parliamentary and NITI Aayog rebuttals.",
+      "primaryFindings": [
+        "On December 8, 2022, Union I&B Minister Anurag Singh Thakur informed the Lok Sabha that the government spent ₹6,491.56 crore on media advertisements since 2014 (₹3,260.79 crore on electronic media and ₹3,230.77 crore on print media, with zero spend in foreign media).",
+        "Rajya Sabha Unstarred Question No. 2479 (answered August 10, 2023) disclosed CBC spending of ₹197.49 Cr print / ₹167.90 Cr electronic (2020–21), ₹179.04 Cr print / ₹101.24 Cr electronic / ₹1.60 Cr social media (2021–22), and ₹220.34 Cr print / ₹155.27 Cr electronic / ₹3.29 Cr social media (2022–23); a December 19, 2023 Lok Sabha reply added ₹967.46 Cr spent solely on print from 2019–20 to Dec 12, 2023.",
+        "DAVP/CBC portal figures compiled after Rajya Sabha questions in August 2025 (reported by The New Indian Express) showed overall CBC ad spending jumped over 84% from ₹349.24 crore (2020–21) and ₹274.87 crore (2021–22) to ₹656.08 crore in pre-election FY 2023–24 and ₹643.63 crore in FY 2024–25, totaling ₹2,320.14 crore through August 2025.",
+        "In June 2019, Scroll.in and ThePrint (citing Reuters) reported an unwritten suspension of DAVP advertisements to The Times Group (Times of India, Economic Times), ABP Group (The Telegraph, Anandabazar Patrika), and The Hindu following critical election, Rafale, and unemployment reporting—an episode raised in the Lok Sabha by Congress leader Adhir Ranjan Chowdhury.",
+        "On December 17, 2025 (PIB PRID 2205747) and March 20, 2026 (Rajya Sabha Q. 3284), MoS L. Murugan reported expanding digital outreach under the Development Communication and Information Dissemination (DCID) scheme and Digital Advertisement Policy, 2023, while directing MPs to www.davp.nic.in for disaggregated data—drawing opposition criticism over non-tabling of granular figures."
+      ],
+      "officialResponseAndDefense": "The Ministry of Information and Broadcasting maintains that CBC empanelment and ad distribution are strictly objective and non-discriminatory. Under the Print Media Advertisement Policy (framed June 10, 2016 and updated in 2020, cited in Lok Sabha Q. 3123 on August 8, 2023), publications are scored on a 100-point marking system (25 marks for ABC/RNI circulation, 20 for employee EPF, 20 for page count, 15 for wire-service subscriptions, 10 for own printing press, and 10 for Press Council of India fees) vetted by a Panel Advisory Committee, with releases governed by campaign reach and client ministry budgets. The BJP rejected 2019 ad-freeze accusations as baseless, pointing to daily critical coverage as proof of press freedom. Separately, I&B Minister Anurag Thakur and a NITI Aayog policy paper formally rejected RSF's World Press Freedom Index for relying on a small sample (83 questions sent to 18 NGOs and ~150 correspondents), opaque methodology, and ignoring India's constitutional guarantees under Article 19(1)(a) and the statutory Press Council of India.",
+      "whyUnderReportedOrObscured": "Because CBC spending is spread across dozens of central ministries and routed through dynamic portal databases (www.davp.nic.in) rather than uniform single-table parliamentary annexures—a shift criticized by MPs in August 2025 and March 2026—selective drops in ad allocations to specific newspapers rarely appear as formal cancellation orders.",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "Government publicity campaigns transparently promote welfare schemes through objective empanelment scoring and modern digital outreach, whereas foreign press-freedom indices rely on biased, small-sample surveys.",
+        "mainstreamOutletsOrStatements": "Lok Sabha & Rajya Sabha replies by Anurag Thakur (2022–2023) and Dr. L. Murugan (2025–2026), PIB Print Policy release (2016), DCID release (Dec 2025), and NITI Aayog WPFI critique.",
+        "primaryRecordOrIndependentFinding": "Parliamentary and DAVP portal records show ₹6,491.56 Cr in 2014–2022 ad spending and an 84%+ pre-election surge in 2023–2025, alongside documented 2019 ad-suspension reports affecting major critical dailies.",
+        "independentSourceIds": [
+          "src-cbc-ht-6491",
+          "src-cbc-hindu-967",
+          "src-cbc-nie-2025",
+          "src-cbc-scroll-2019",
+          "src-cbc-print-2019",
+          "src-cbc-ie-rsf"
+        ],
+        "officialSourceIds": [
+          "src-cbc-rs-2479",
+          "src-cbc-ls-3123",
+          "src-cbc-rs-3284",
+          "src-cbc-pib-2016",
+          "src-cbc-pib-2025",
+          "src-cbc-niti-rsf",
+          "src-cbc-week-rsf"
+        ],
+        "framingGapSummary": "Government replies stress formal policy neutrality and reject international rankings on methodological grounds, whereas independent analyses focus on pre-election spending spikes, the shift from floor disclosures to portal links, and informal ad leverage over outlets."
+      },
+      "timeline": [
+        {
+          "date": "2016-06-10",
+          "title": "I&B Ministry notifies Print Media Advertisement Policy",
+          "description": "Introduces a 100-mark objective scoring system covering ABC/RNI circulation, EPF compliance, pages, wire services, printing press ownership, and PCI subscription.",
+          "sourceId": "src-cbc-pib-2016"
+        },
+        {
+          "date": "2019-06-28",
+          "title": "Ad-freeze reports hit Times Group, ABP Group & The Hindu",
+          "description": "Investigative reports document central DAVP ad slowdowns/freezes affecting major newspapers following critical coverage, prompting Lok Sabha protests.",
+          "sourceId": "src-cbc-scroll-2019"
+        },
+        {
+          "date": "2022-07-21",
+          "title": "Centre formally rejects RSF World Press Freedom Index in Parliament",
+          "description": "I&B Minister Anurag Thakur tells Parliament the government rejects RSF rankings due to very low sample size and non-transparent methodology.",
+          "sourceId": "src-cbc-week-rsf"
+        },
+        {
+          "date": "2022-12-08",
+          "title": "Lok Sabha told ₹6,491.56 Cr spent on print & electronic ads since 2014",
+          "description": "Written reply breaks down ₹3,260.79 Cr electronic and ₹3,230.77 Cr print spending with zero expenditure in foreign media.",
+          "sourceId": "src-cbc-ht-6491"
+        },
+        {
+          "date": "2023-08-10",
+          "title": "Rajya Sabha Q. 2479 details 2020–2023 medium-wise CBC spending",
+          "description": "Tables print, electronic, and emerging social media ad outlays (₹0 Cr social in 2020–21 rising to ₹3.29 Cr in 2022–23) alongside August 8 Lok Sabha reply on Panel Advisory Committee.",
+          "sourceId": "src-cbc-rs-2479"
+        },
+        {
+          "date": "2023-12-19",
+          "title": "Lok Sabha reply records ₹967.46 Cr print spend (2019–Dec 2023)",
+          "description": "MIB reports ₹967.46 crore spent via CBC exclusively on print media publicity campaigns between 2019–20 and December 12, 2023.",
+          "sourceId": "src-cbc-hindu-967"
+        },
+        {
+          "date": "2025-08-11",
+          "title": "DAVP portal data shows 84%+ surge to ₹656 Cr in 2023–24 & ₹643 Cr in 2024–25",
+          "description": "Analysis following Rajya Sabha questions totals ₹2,320.14 crore spent from 2020–21 through August 2025 while MPs question website referrals.",
+          "sourceId": "src-cbc-nie-2025"
+        },
+        {
+          "date": "2026-03-20",
+          "title": "Rajya Sabha Q. 3284 tracks growing digital media outreach",
+          "description": "MoS L. Murugan affirms CBC multi-platform outreach under Digital Advertisement Policy, 2023 and refers disaggregated expenditure queries to davp.nic.in.",
+          "sourceId": "src-cbc-rs-3284"
+        }
+      ],
+      "entityIds": [
+        "cbc",
+        "mib",
+        "pib",
+        "parliament-of-india",
+        "bjp",
+        "inc",
+        "anurag-thakur",
+        "l-murugan",
+        "times-group",
+        "abp-group",
+        "the-hindu",
+        "indian-express",
+        "scroll-in",
+        "rsf"
+      ],
+      "sources": [
+        {
+          "id": "src-cbc-rs-2479",
+          "title": "Rajya Sabha Unstarred Question No. 2479: Government Spending on Advertisements",
+          "publisher": "Ministry of Information & Broadcasting (Parliament of India)",
+          "date": "2023-08-10",
+          "type": "parliamentary_reply",
+          "url": "https://sansad.in/getFile/annex/260/AU2479.pdf?source=pqars",
+          "excerpt": "Written reply detailing CBC expenditure for 2020–21 to 2022–23 across print (₹197.49 Cr, ₹179.04 Cr, ₹220.34 Cr), electronic (₹167.90 Cr, ₹101.24 Cr, ₹155.27 Cr), and social media (₹0, ₹1.60 Cr, ₹3.29 Cr)."
+        },
+        {
+          "id": "src-cbc-ls-3123",
+          "title": "Lok Sabha Unstarred Question No. 3123: Newspapers Pending for Media Empanelment",
+          "publisher": "Ministry of Information & Broadcasting (Parliament of India)",
+          "date": "2023-08-08",
+          "type": "parliamentary_reply",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/1712/AU3123.pdf?source=lsapps",
+          "excerpt": "States CBC newspaper empanelment is governed by the Print Media Advertisement Policy, 2020 and scrutinized by a Panel Advisory Committee."
+        },
+        {
+          "id": "src-cbc-rs-3284",
+          "title": "Rajya Sabha Unstarred Question No. 3284: Expenditure on Government Advertisements in Digital Media by CBC",
+          "publisher": "Ministry of Information & Broadcasting (Parliament of India)",
+          "date": "2026-03-20",
+          "type": "parliamentary_reply",
+          "url": "https://sansad.in/getFile/annex/270/AU3284_i6GIzv.pdf?source=pqars",
+          "excerpt": "MoS Dr. L. Murugan states CBC incurs ad spending per ministry requirements across print, electronic, outdoor, digital, and social media, directing MPs to www.davp.nic.in."
+        },
+        {
+          "id": "src-cbc-ht-6491",
+          "title": "₹6,491 cr spent on advertisements in media in eight years: I&B Ministry",
+          "publisher": "Hindustan Times",
+          "date": "2022-12-13",
+          "type": "parliamentary_reply",
+          "url": "https://www.hindustantimes.com/india-news/6491cr-spent-on-advertisements-in-media-in-eight-years-i-b-ministry-101670957676039.html",
+          "excerpt": "Reports Dec 8, 2022 Lok Sabha reply citing ₹6,491.56 crore spent since 2014 (₹3,260.79 Cr electronic, ₹3,230.77 Cr print, ₹0 foreign media)."
+        },
+        {
+          "id": "src-cbc-hindu-967",
+          "title": "Govt spent ₹967.46 crore on advertisements in print media from 2019–20 to 2023–24",
+          "publisher": "The Hindu",
+          "date": "2023-12-19",
+          "type": "parliamentary_reply",
+          "url": "https://www.thehindu.com/news/national/govt-spent-96746-crore-on-advertisements-in-print-media-from-2019-20-to-2023-24/article67654389.ece",
+          "excerpt": "Lok Sabha written reply by Anurag Thakur confirming ₹967.46 Cr print media expenditure via CBC up to December 12, 2023."
+        },
+        {
+          "id": "src-cbc-nie-2025",
+          "title": "Central govt's advertising budget up by 84% since 2020–21: TMC quotes official data",
+          "publisher": "The New Indian Express",
+          "date": "2025-08-11",
+          "type": "investigative_report",
+          "url": "https://www.newindianexpress.com/india/2025/Aug/11/central-govts-advertising-budget-up-by-84-since-2020-21-tmc-quotes-official-data",
+          "excerpt": "Compiles DAVP portal figures after Rajya Sabha reply: ₹349.24 Cr (2020–21), ₹274.87 Cr (2021–22), ₹347.38 Cr (2022–23), ₹656.08 Cr (2023–24), ₹643.63 Cr (2024–25), totaling ₹2,320.14 Cr through Aug 2025."
+        },
+        {
+          "id": "src-cbc-scroll-2019",
+          "title": "Centre freezes advertisements to the Times Group, ABP Group and The Hindu: Report",
+          "publisher": "Scroll.in",
+          "date": "2019-06-28",
+          "type": "investigative_report",
+          "url": "https://scroll.in/latest/928790/centre-freezes-advertisements-to-the-times-group-abp-group-and-the-hindu-report",
+          "excerpt": "Documents industry reports of DAVP ad freezes to three major newspaper groups and Lok Sabha opposition criticism vs BJP rebuttal."
+        },
+        {
+          "id": "src-cbc-print-2019",
+          "title": "How The Times of India, The Hindu, The Telegraph were 'banned' from receiving govt ads",
+          "publisher": "ThePrint",
+          "date": "2019-06-29",
+          "type": "investigative_report",
+          "url": "https://theprint.in/india/how-the-times-of-india-the-hindu-the-telegraph-were-banned-from-receiving-govt-ads/255412/",
+          "excerpt": "Details critical coverage (Rafale deal, election code, unemployment) preceding alleged DAVP ad suspensions and parliamentary uproar."
+        },
+        {
+          "id": "src-cbc-pib-2016",
+          "title": "I&B Ministry frames New Print Media Advertisement policy",
+          "publisher": "Press Information Bureau (Ministry of I&B)",
+          "date": "2016-06-10",
+          "type": "official_rebuttal",
+          "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=146099&reg=48&lang=2",
+          "excerpt": "Establishes the 100-point objective marking system (circulation, EPF, pages, wire services, own press, PCI fee) for transparent DAVP ad releases."
+        },
+        {
+          "id": "src-cbc-pib-2025",
+          "title": "Ministry of I&B Expands Digital and Local Outreach through DCID",
+          "publisher": "Press Information Bureau (Ministry of I&B)",
+          "date": "2025-12-18",
+          "type": "official_rebuttal",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2205747&reg=48&lang=2",
+          "excerpt": "Lok Sabha submission (Dec 17, 2025) explaining CBC outreach under Digital Advertisement Policy, 2023 and DCID scheme aligned with ministry targets."
+        },
+        {
+          "id": "src-cbc-niti-rsf",
+          "title": "Deciphering the World Press Freedom Index",
+          "publisher": "NITI Aayog (Government of India)",
+          "date": "2020-05-01",
+          "type": "official_rebuttal",
+          "url": "https://www.niti.gov.in/deciphering-world-press-freedom-index",
+          "excerpt": "Critiques RSF's 83-question survey of 18 NGOs and ~150 correspondents for lack of objectivity, small sample bias, and opaque scoring."
+        },
+        {
+          "id": "src-cbc-week-rsf",
+          "title": "Govt rejects World Press Freedom Index findings, says methodology questionable, non-transparent",
+          "publisher": "The Week",
+          "date": "2022-07-21",
+          "type": "official_rebuttal",
+          "url": "https://www.theweek.in/news/india/2022/07/21/gov-rejects-world-press-freedom-index-findings-says-methodology-questionable-non-transparent.html",
+          "excerpt": "Records I&B Minister Anurag Thakur's formal parliamentary rejection of RSF rankings citing low sample size and disregard for democratic fundamentals."
+        },
+        {
+          "id": "src-cbc-ie-rsf",
+          "title": "World Press Freedom Index: Methodology and India's 2023 ranking explained",
+          "publisher": "The Indian Express",
+          "date": "2023-05-05",
+          "type": "investigative_report",
+          "url": "https://indianexpress.com/article/explained/world-press-freedom-index-methodology-india-explained-8593782/",
+          "excerpt": "Explains RSF's five-indicator methodology (political, economic, legislative, sociocultural, safety) placing India at 161/180 in 2023 (and 159 in 2024, 151 in 2025)."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-cbc-mib",
+          "kind": "image",
+          "title": "Office of the Ministry of Information and Broadcasting, Shastri Bhawan, New Delhi",
+          "caption": "Shastri Bhawan headquarters of the Ministry of Information and Broadcasting, parent ministry of the Central Bureau of Communication (CBC/DAVP).",
+          "url": "/media/media/mib-shastri-bhawan.jpg",
+          "sourceName": "Wikimedia Commons",
+          "date": "2022-08-29",
+          "licenseOrAttribution": "Photo by Pinakpani, CC BY-SA 4.0, via Wikimedia Commons"
+        },
+        {
+          "id": "med-cbc-rs2479-pdf",
+          "kind": "document",
+          "title": "Rajya Sabha Unstarred Question No. 2479 Official Reply PDF (Aug 10, 2023)",
+          "caption": "Official Parliament PDF signed under MIB detailing CBC ad expenditure across print, electronic, and social media (2020–2023).",
+          "url": "https://sansad.in/getFile/annex/260/AU2479.pdf?source=pqars",
+          "sourceName": "Digital Sansad (Parliament of India)",
+          "date": "2023-08-10",
+          "licenseOrAttribution": "Official Parliamentary Record of the Rajya Sabha"
+        },
+        {
+          "id": "med-cbc-rs3284-pdf",
+          "kind": "document",
+          "title": "Rajya Sabha Unstarred Question No. 3284 Official Reply PDF (Mar 20, 2026)",
+          "caption": "March 2026 Parliament reply by MoS L. Murugan on CBC digital media ad spending and portal disclosures (davp.nic.in).",
+          "url": "https://sansad.in/getFile/annex/270/AU3284_i6GIzv.pdf?source=pqars",
+          "sourceName": "Digital Sansad (Parliament of India)",
+          "date": "2026-03-20",
+          "licenseOrAttribution": "Official Parliamentary Record of the Rajya Sabha"
+        },
+        {
+          "id": "med-cbc-rsf-video",
+          "kind": "video",
+          "title": "World Press Freedom Index | Reporters Without Borders | Latest Update",
+          "caption": "Policy explainer reviewing India's ranking trajectory on the RSF World Press Freedom Index alongside official methodological critiques.",
+          "url": "https://www.youtube.com/watch?v=U0GHnrMkjM4",
+          "thumbnailUrl": "https://i.ytimg.com/vi/U0GHnrMkjM4/hqdefault.jpg",
+          "sourceName": "Drishti IAS : English (YouTube)",
+          "date": "2023-05-04",
+          "licenseOrAttribution": "Drishti IAS English Official YouTube Channel"
+        },
+        {
+          "id": "med-cbc-dap-video",
+          "kind": "video",
+          "title": "Digital Advertisement Policy, 2023 || News in Focus",
+          "caption": "Explainer on the Central Bureau of Communication's Digital Advertisement Policy, 2023 governing empanelment of websites, OTTs, and podcasts.",
+          "url": "https://www.youtube.com/watch?v=ZRu5ED0BgR4",
+          "thumbnailUrl": "https://i.ytimg.com/vi/ZRu5ED0BgR4/hqdefault.jpg",
+          "sourceName": "APTI PLUS Academy (YouTube)",
+          "date": "2023-11-12",
+          "licenseOrAttribution": "APTI PLUS Academy Official YouTube Channel"
+        }
+      ],
+      "tags": [
+        "cbc",
+        "davp",
+        "government-ads",
+        "parliamentary-reply",
+        "press-freedom-index",
+        "rsf",
+        "print-policy"
+      ]
+    },
+    {
+      "id": "nbdsa-broadcast-orders-sc-hate-speech",
+      "domain": "media-framing",
+      "title": "NBDSA Orders, Judicial Rebuke of Broadcast Sensationalism & Fact-Check Audits",
+      "subtitle": "Supreme Court rulings on Sudarshan TV and 'TRP-driven' anchor accountability, NBDSA fines on Times Now Navbharat & News18 India, and 2024 graded penalty overhaul",
+      "period": "2020–2025",
+      "locationOrScope": "National (Supreme Court of India, NBDSA, Ministry of I&B, Major Hindi/English News Channels)",
+      "legalStatus": "Regulatory Order / Penalty",
+      "amountDisputedOrInvolved": "₹1,00,000 fine on Times Now Navbharat & ₹50,000 fine on News18 India (Feb 28, 2024); NBDA amended graded penalty cap raised from ₹1 lakh to ₹25 lakh (Jun 28, 2024)",
+      "summary": "Between 2020 and 2024, India's television news ecosystem faced unprecedented scrutiny from both the Supreme Court and the News Broadcasting & Digital Standards Authority (NBDSA), chaired by retired Justice A.K. Sikri. Following the Supreme Court's 2020 stay on Sudarshan TV's 'UPSC Jihad' series and Justice K.M. Joseph's January 13, 2023 rebuke warning that 'TRP-driven' channels were creating societal divisions, the NBDSA issued landmark February–November 2024 orders fining Times Now Navbharat (₹1,00,000) and News18 India (₹50,000), warning Aaj Tak in Orders No. 177(2024) and 181(2024), and ordering 7-day digital video takedowns. Simultaneously, independent fact-checkers BOOM and Alt News documented recurring broadcast amplification of unverified communal claims.",
+      "primaryFindings": [
+        "In Firoz Iqbal Khan v. Union of India (September 15, 2020), the Supreme Court stayed Sudarshan TV's remaining 'Bindas Bol: UPSC Jihad' episodes for seeking to vilify the Muslim community; on November 18, 2020, the I&B Ministry cautioned the channel that the episodes were 'not in good taste, offensive and had the likelihood of promoting communal attitudes'.",
+        "On January 13, 2023, a Supreme Court bench of Justices K.M. Joseph and B.V. Nagarathna stated TV channels were dividing society under commercial TRP and funder agendas, warning that erring anchors should face heavy fines or be taken off air; in subsequent 2023 proceedings, the Court criticized the unchanged 2008 ₹1 lakh NBDSA fine cap as non-deterrent and called for profit-linked 'disgorgement' penalties.",
+        "On February 28, 2024, NBDSA fined Times Now Navbharat ₹1,00,000 (over a May 31, 2023 Shraddha Walkar 'love jihad' debate) and News18 India ₹50,000 (for four Nov 2022 shows), warned Aaj Tak in Order No. 177(2024) over omitted facts and inflammatory tickers ('Aaj Muslim ilaake, Kal Muslim Bharat') in a March 31, 2023 Nalanda violence broadcast, and directed takedown of all offending online videos within 7 days.",
+        "In Order No. 186(2024) dated November 4, 2024, NBDSA further penalized Times Now Navbharat over a May 22, 2023 'Rashtravad' broadcast targeting madrasas and foreign funding claims.",
+        "BOOM's annual Media Misreporting audits documented 20 mainstream media fact-checks led by Zee News in 2022 and ranked News18 (with regional arms) atop mainstream misreporting in 2023 alongside Times Now and Zee News, while Alt News tracked recurring communal framing across prime-time debates and digital portals."
+      ],
+      "officialResponseAndDefense": "In response to Supreme Court criticism of weak self-regulation, the News Broadcasters & Digital Association (NBDA)—representing channels commanding over 80% of Indian news television viewership—issued an official Press Release on June 28, 2024 defending its 15-year independent self-regulatory mechanism under retired Supreme Court judges and amending its Regulations to cover digital news platforms and OTTs while introducing tiered penalties: up to ₹2 lakh (first violation), ₹5 lakh (second violation), and up to 1% of total annual turnover capped at ₹25 lakh plus 1-week programme suspension and/or 1-month anchor suspension (third violation). Both the Supreme Court and NBDA reiterated that independent self-regulation is preferable to direct state censorship under Article 19(1)(a), while individual NBDSA orders record broadcasters' submissions and clarify that regulatory findings do not constitute civil or criminal admissions.",
+      "whyUnderReportedOrObscured": "Offending prime-time broadcasts air live to millions during high-TRP evening slots, whereas NBDSA adjudication orders and 7-day YouTube takedowns typically arrive 9 to 18 months later via text-light PDF uploads without mandatory equal-duration prime-time on-air apologies in every case.",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "Mainstream broadcasters argue heated debates reflect legitimate public interest and newsroom autonomy, while NBDA maintains self-regulation under retired judges provides effective redressal without government censorship.",
+        "mainstreamOutletsOrStatements": "NBDA June 28, 2024 Amended Regulations Press Release, broadcaster compliance responses recorded in NBDSA orders, and I&B Ministry Programme Code caution in Sudarshan TV (Nov 2020).",
+        "primaryRecordOrIndependentFinding": "Supreme Court benches, NBDSA signed orders, and BOOM/Alt News empirical logs document systematic communal stereotyping, factual omissions, and commercial TRP incentives driving repeat Programme Code breaches.",
+        "independentSourceIds": [
+          "src-nbdsa-sc-firoz",
+          "src-nbdsa-bb-joseph",
+          "src-nbdsa-ll-1lakh",
+          "src-nbdsa-177",
+          "src-nbdsa-186",
+          "src-nbdsa-hindu-2024",
+          "src-nbdsa-boom-2023",
+          "src-nbdsa-altnews-2024"
+        ],
+        "officialSourceIds": [
+          "src-nbdsa-regs-2024",
+          "src-nbdsa-hindu-ib"
+        ],
+        "framingGapSummary": "Self-regulatory announcements highlight institutional reform and constitutional free-speech safeguards, whereas judicial transcripts and fact-check datasets show that delayed takedowns and modest pre-2024 fines failed to deter sensationalized prime-time framing."
+      },
+      "timeline": [
+        {
+          "date": "2020-09-15",
+          "title": "Supreme Court stays Sudarshan TV 'UPSC Jihad' episodes",
+          "description": "Three-judge bench in Firoz Iqbal Khan v. Union of India stays remaining episodes of Bindas Bol, observing it appeared intended to vilify Muslims.",
+          "sourceId": "src-nbdsa-sc-firoz"
+        },
+        {
+          "date": "2020-11-18",
+          "title": "I&B Ministry cautions Sudarshan TV under Programme Code",
+          "description": "MIB informs Supreme Court the programme was 'not in good taste, offensive and had the likelihood of promoting communal attitudes', directing moderation of future runs.",
+          "sourceId": "src-nbdsa-hindu-ib"
+        },
+        {
+          "date": "2023-01-13",
+          "title": "Justice K.M. Joseph bench rebukes 'TRP-driven' hate speech on TV",
+          "description": "Supreme Court observes TV anchors are creating divisions in society under funder and TRP pressures, suggesting heavy fines or taking anchors off air.",
+          "sourceId": "src-nbdsa-bb-joseph"
+        },
+        {
+          "date": "2023-08-29",
+          "title": "Supreme Court critiques ₹1 lakh fine cap as non-deterrent",
+          "description": "Bench questions NBDSA's unchanged 2008 ₹1 lakh ceiling and calls for profit-linked disgorgement penalties while affirming preference for self-regulation.",
+          "sourceId": "src-nbdsa-ll-1lakh"
+        },
+        {
+          "date": "2023-12-27",
+          "title": "BOOM 2023 audit identifies top TV & digital misreporting trends",
+          "description": "Annual BOOMRewind tracks mainstream outlets caught misreporting in 2023, led by News18 and regional arms alongside Times Now and Zee News.",
+          "sourceId": "src-nbdsa-boom-2023"
+        },
+        {
+          "date": "2024-02-28",
+          "title": "NBDSA fines Times Now Navbharat ₹1L & News18 ₹50k; warns Aaj Tak",
+          "description": "Justice A.K. Sikri-chaired NBDSA passes Order No. 177(2024) and companion orders mandating 7-day digital removals over communal harmony violations.",
+          "sourceId": "src-nbdsa-177"
+        },
+        {
+          "date": "2024-06-28",
+          "title": "NBDA overhauls Regulations with ₹25 lakh graded penalty cap",
+          "description": "Amended NBDSA Regulations extend to OTT/digital publishers and raise maximum fines to ₹2L / ₹5L / 1% annual turnover capped at ₹25 lakh plus anchor suspension.",
+          "sourceId": "src-nbdsa-regs-2024"
+        },
+        {
+          "date": "2024-11-04",
+          "title": "NBDSA issues Order No. 186(2024) against Times Now Navbharat",
+          "description": "Penalizes channel over May 22, 2023 Rashtravad broadcast on madrasas and foreign funding for violating impartiality and communal harmony rules.",
+          "sourceId": "src-nbdsa-186"
+        }
+      ],
+      "entityIds": [
+        "nbdsa",
+        "supreme-court-india",
+        "mib",
+        "ak-sikri",
+        "km-joseph",
+        "dy-chandrachud",
+        "times-group",
+        "news18-india",
+        "network18-media",
+        "aaj-tak",
+        "zee-news",
+        "sudarshan-tv",
+        "boom-live",
+        "alt-news",
+        "the-hindu"
+      ],
+      "sources": [
+        {
+          "id": "src-nbdsa-sc-firoz",
+          "title": "Firoz Iqbal Khan v. Union of India — Supreme Court Orders on Sudarshan TV",
+          "publisher": "Supreme Court of India (via Indian Kanoon)",
+          "date": "2020-09-15",
+          "type": "court_order",
+          "url": "https://indiankanoon.org/doc/5223823/",
+          "excerpt": "Supreme Court proceedings staying telecast of Sudarshan TV's 'UPSC Jihad' episodes under the Cable Television Networks Programme Code."
+        },
+        {
+          "id": "src-nbdsa-hindu-ib",
+          "title": "Sudarshan TV's 'Bindas Bol: UPSC Jihad' programme is offensive, says I&B Ministry",
+          "publisher": "The Hindu",
+          "date": "2020-11-18",
+          "type": "official_rebuttal",
+          "url": "https://www.thehindu.com/news/national/sudarshan-tvs-bindas-bol-upsc-jihad-programme-is-offensive-says-ib-ministry/article33127976.ece",
+          "excerpt": "Reports I&B Ministry order filed before the SC finding the broadcast 'not in good taste, offensive' and cautioning the channel to moderate future content."
+        },
+        {
+          "id": "src-nbdsa-bb-joseph",
+          "title": "Hate speech: TV channels driven by agenda, creating divisions in society: Supreme Court",
+          "publisher": "Bar and Bench",
+          "date": "2023-01-13",
+          "type": "court_order",
+          "url": "https://www.barandbench.com/news/hate-speech-tv-channels-driven-agenda-creating-divisions-society-supreme-court",
+          "excerpt": "Records Justice K.M. Joseph's bench warning that TRP-driven channels divide society and urging heavy fines or removal of erring anchors off air."
+        },
+        {
+          "id": "src-nbdsa-ll-1lakh",
+          "title": "Supreme Court says ₹1 lakh fine on TV channels ineffective; calls for disgorgement action",
+          "publisher": "LiveLaw",
+          "date": "2023-08-29",
+          "type": "court_order",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-media-self-regulation-mechanism-nbdsa-news-broadcasting-association-penalty-tv-channels-235149",
+          "excerpt": "Documents Supreme Court critique of the unchanged 2008 ₹1 lakh NBDSA fine cap while reaffirming self-regulation over direct state censorship."
+        },
+        {
+          "id": "src-nbdsa-177",
+          "title": "NBDSA Order No. 177(2024) — Indrajeet Ghorpade v. Aaj Tak (Black & White)",
+          "publisher": "News Broadcasting & Digital Standards Authority (NBDSA)",
+          "date": "2024-02-28",
+          "type": "primary_audit",
+          "url": "https://www.nbdanewdelhi.com/assets/uploads/pdf/179__ORDER_NO__177(2024)_DT__28_02_2024_W.pdf",
+          "excerpt": "Signed order by Justice A.K. Sikri warning Aaj Tak and ordering 7-day removal of YouTube/web links after finding tickers and factual omissions breached communal harmony guidelines."
+        },
+        {
+          "id": "src-nbdsa-186",
+          "title": "NBDSA Order No. 186(2024) — CJP v. Times Now Navbharat (Rashtravad)",
+          "publisher": "News Broadcasting & Digital Standards Authority (NBDSA)",
+          "date": "2024-11-04",
+          "type": "primary_audit",
+          "url": "https://www.nbdanewdelhi.com/assets/uploads/pdf/188_ORDER_NO_186(2024)_DT_04_11_2024.pdf",
+          "excerpt": "Official 19-page NBDSA adjudication order on May 22, 2023 Rashtravad debate concerning madrasas and foreign funding."
+        },
+        {
+          "id": "src-nbdsa-hindu-2024",
+          "title": "NBDSA takes action against three TV news channels for violating guidelines on communal issues",
+          "publisher": "The Hindu",
+          "date": "2024-03-01",
+          "type": "investigative_report",
+          "url": "https://www.thehindu.com/business/Industry/nbdsa-takes-action-against-three-tv-news-channels-for-violating-guidelines-on-communal-issues/article67905171.ece",
+          "excerpt": "Summarizes Feb 28, 2024 NBDSA orders imposing ₹1,00,000 fine on Times Now Navbharat, ₹50,000 on News18 India, and warning plus takedowns on Aaj Tak."
+        },
+        {
+          "id": "src-nbdsa-regs-2024",
+          "title": "Press Release: Amendments to News Broadcasting & Digital Standards Regulations",
+          "publisher": "News Broadcasters & Digital Association (NBDA)",
+          "date": "2024-06-28",
+          "type": "official_rebuttal",
+          "url": "https://www.nbdanewdelhi.com/assets/uploads/pdf/115_Press_Release_Amendments_to_News_Broadcasting_Digital_Standards_Regulations_(1).pdf",
+          "excerpt": "NBDA details broadened jurisdiction over OTT/digital publishers and graded penalties up to ₹2L, ₹5L, and 1% turnover capped at ₹25 lakh plus anchor suspension."
+        },
+        {
+          "id": "src-nbdsa-boom-2023",
+          "title": "Media Misreporting 2023: BOOM Fact-Check Annual Review",
+          "publisher": "BOOM (BoomLive)",
+          "date": "2023-12-27",
+          "type": "fact_check",
+          "url": "https://www.boomlive.in/fact-check/media-misreporting-2023-boom-fact-check-24001",
+          "excerpt": "Empirical fact-check audit documenting mainstream TV and digital misreporting incidents led by News18, Times Now, and Zee News in 2023."
+        },
+        {
+          "id": "src-nbdsa-altnews-2024",
+          "title": "2024: The Year When Misinformation Shaped Elections, Fuelled Hate and Aided Conspiracy Theories",
+          "publisher": "Alt News",
+          "date": "2024-12-30",
+          "type": "fact_check",
+          "url": "https://www.altnews.in/2024-the-year-when-misinformation-shaped-elections-fuelled-hate-and-aided-conspiracy-theories/",
+          "excerpt": "Annual fact-check documentation tracing how unverified social media clips and communal narratives were amplified across TV and digital broadcasts."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-nbdsa-sc",
+          "kind": "image",
+          "title": "Supreme Court of India Exterior, New Delhi",
+          "caption": "Supreme Court of India, where benches in 2020 and 2023 rebuked TRP-driven hate speech on television and pressed NBDSA to replace the ₹1 lakh penalty cap with deterrent sanctions.",
+          "url": "/media/media/supreme-court-india.jpg",
+          "sourceName": "Wikimedia Commons",
+          "date": "2019-12-11",
+          "licenseOrAttribution": "Photo by Subhashish Panigrahi, CC BY-SA 4.0, via Wikimedia Commons"
+        },
+        {
+          "id": "med-nbdsa-177-pdf",
+          "kind": "document",
+          "title": "NBDSA Order No. 177(2024) PDF (Aaj Tak — Black & White)",
+          "caption": "Official signed 10-page NBDSA adjudication order dated February 28, 2024 issuing formal warning and 7-day takedown directive.",
+          "url": "https://www.nbdanewdelhi.com/assets/uploads/pdf/179__ORDER_NO__177(2024)_DT__28_02_2024_W.pdf",
+          "sourceName": "NBDSA",
+          "date": "2024-02-28",
+          "licenseOrAttribution": "Public Self-Regulatory Order of NBDSA"
+        },
+        {
+          "id": "med-nbdsa-186-pdf",
+          "kind": "document",
+          "title": "NBDSA Order No. 186(2024) PDF (Times Now Navbharat — Rashtravad)",
+          "caption": "Official 19-page NBDSA order dated November 4, 2024 adjudicating complaint on May 2023 madrasa funding debate.",
+          "url": "https://www.nbdanewdelhi.com/assets/uploads/pdf/188_ORDER_NO_186(2024)_DT_04_11_2024.pdf",
+          "sourceName": "NBDSA",
+          "date": "2024-11-04",
+          "licenseOrAttribution": "Public Self-Regulatory Order of NBDSA"
+        },
+        {
+          "id": "med-nbdsa-regs-pdf",
+          "kind": "document",
+          "title": "NBDA Press Release: Amended Regulations & Graded Penalties (June 28, 2024)",
+          "caption": "Official NBDA release announcing ₹25 lakh graded penalty ceiling, anchor suspension powers, and coverage of digital/OTT publishers.",
+          "url": "https://www.nbdanewdelhi.com/assets/uploads/pdf/115_Press_Release_Amendments_to_News_Broadcasting_Digital_Standards_Regulations_(1).pdf",
+          "sourceName": "News Broadcasters & Digital Association (NBDA)",
+          "date": "2024-06-28",
+          "licenseOrAttribution": "Official NBDA Regulatory Press Release"
+        },
+        {
+          "id": "med-nbdsa-livelaw-vid",
+          "kind": "video",
+          "title": "Why Is Centre A Mute Witness?: Supreme Court Slams Hate Speech On TV Channels",
+          "caption": "LiveLaw video report covering Justice K.M. Joseph's bench remarks on TV anchor responsibility and NBDSA oversight.",
+          "url": "https://www.youtube.com/watch?v=9DAlFauXjoI",
+          "thumbnailUrl": "https://i.ytimg.com/vi/9DAlFauXjoI/hqdefault.jpg",
+          "sourceName": "Live Law (YouTube)",
+          "date": "2023-01-13",
+          "licenseOrAttribution": "Live Law Official YouTube Channel"
+        }
+      ],
+      "tags": [
+        "nbdsa",
+        "hate-speech",
+        "supreme-court",
+        "sudarshan-tv",
+        "fact-check",
+        "boom-live",
+        "alt-news"
+      ]
+    },
+    {
+      "id": "bbc-documentary-blocking-and-media-tax-surveys",
+      "domain": "media-framing",
+      "title": "Section 69A Blocking of BBC Documentary & Tax/Legal Surveys on News Outlets",
+      "subtitle": "Emergency IT Rules takedowns of 'India: The Modi Question', CBDT transfer-pricing survey at BBC India (2023), and parallel court outcomes for Newslaundry, NewsClick & Dainik Bhaskar",
+      "period": "2021–2025",
+      "locationOrScope": "New Delhi & Mumbai (MIB, MEA, Income Tax Dept / CBDT, Delhi High Court, Supreme Court)",
+      "legalStatus": "Under Investigation / Pending",
+      "amountDisputedOrInvolved": "₹700 Cr alleged tax evasion claimed by I-T Dept against Dainik Bhaskar (Jul 2021); undisclosed BBC foreign remittances & transfer pricing cited by CBDT (Feb 2023); SC NewsClick UAPA release (May 2024)",
+      "summary": "In January 2023, the Ministry of Information and Broadcasting invoked emergency powers under Section 69A of the IT Act and IT Rules 2021 to direct YouTube and Twitter to block links to the BBC documentary 'India: The Modi Question', prompting Supreme Court petitions by N. Ram, Prashant Bhushan, and Mahua Moitra. Weeks later, on February 14–16, 2023, the Income Tax Department conducted Section 133A surveys at BBC offices in Delhi and Mumbai. Across a broader 2021–2024 pattern, tax surveys and enforcement probes also targeted Dainik Bhaskar (July 2021), Newslaundry, and NewsClick (September 2021), generating mixed judicial outcomes including Delhi court dismissal of I-T criminal complaints against Newslaundry and a landmark May 2024 Supreme Court ruling voiding NewsClick founder Prabir Purkayastha's UAPA arrest.",
+      "primaryFindings": [
+        "On January 20–21, 2023, MIB Senior Adviser Kanchan Gupta confirmed emergency blocking orders under Section 69A of the IT Act and IT Rules 2021 directing YouTube and Twitter to take down clips and links to 'India: The Modi Question'; on February 3, 2023, a Supreme Court bench of Justices Sanjiv Khanna and M.M. Sundresh issued notice on petitions challenging the unreasoned/unpublished blocking orders.",
+        "From February 14–16, 2023, Income Tax officials conducted Section 133A surveys at BBC offices in New Delhi and Mumbai; on February 17, 2023, the CBDT (PIB PRID 1900214) alleged income/profits were not commensurate with Indian-language scale, unpaid withholding tax on seconded employee reimbursements, and transfer-pricing discrepancies (FAR analysis and ALP comparables).",
+        "Following the July 2021 searches on Dainik Bhaskar—which followed critical COVID-19 reporting—the I-T Department alleged ₹700 crore in tax evasion through alleged employee/shell transactions, which the media group contested.",
+        "After September 2021 Section 133A surveys at Newslaundry and NewsClick, the Delhi High Court on September 21, 2021 recorded the I-T Department's binding undertaking that seized journalistic data was in safe custody and would not be leaked; in November 2022, a Delhi court dismissed the I-T Department's criminal valuation complaint against Newslaundry.",
+        "Following October 3, 2023 UAPA arrests at NewsClick, the Supreme Court on May 15, 2024 invalidated founder Prabir Purkayastha's arrest and remand for violating Article 22(1) by failing to supply written grounds of arrest, ordering his release."
+      ],
+      "officialResponseAndDefense": "The Ministry of External Affairs (Spokesperson Arindam Bagchi) dismissed the BBC documentary as a 'propaganda piece' showing 'bias, lack of objectivity, and a continuing colonial mindset', while I&B officials defended Section 69A blocking orders as necessary under sovereignty, public order, and Supreme Court integrity grounds. On the tax actions, CBDT's February 17, 2023 official release (PRID 1900214) stated the BBC survey was strictly confined to Section 133A business premises over 'deliberate non-compliance with transfer pricing rules' and unpaid TDS on foreign remittances—emphasizing that only key finance/production staff statements were recorded while regular broadcasts continued. Similarly, tax authorities maintained that the 2021 Dainik Bhaskar and Newslaundry/NewsClick surveys followed statutory financial intelligence rather than editorial stances.",
+      "whyUnderReportedOrObscured": "Under Rule 16 of the Information Technology (Procedure and Safeguards for Blocking for Access of Information by Public) Rules, 2009, Section 69A blocking orders and review-committee records are designated confidential, leaving citizens unable to inspect exact legal grounds unless produced before courts—while Section 133A tax surveys operate outside criminal search-warrant thresholds.",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "Section 69A takedowns countered foreign 'hostile propaganda' undermining Indian courts and sovereignty, while CBDT surveys were routine, law-abiding transfer-pricing and tax compliance inquiries.",
+        "mainstreamOutletsOrStatements": "MEA briefing by Arindam Bagchi (Jan 2023), MIB Adviser Kanchan Gupta announcements (Jan 20, 2023), and CBDT Press Release PRID 1900214 (Feb 17, 2023).",
+        "primaryRecordOrIndependentFinding": "The proximity of Section 69A bans and Section 133A surveys to critical journalism—alongside judicial rulings quashing Newslaundry tax complaints and NewsClick's UAPA remand—fueled domestic and international scrutiny over due process and press freedom.",
+        "independentSourceIds": [
+          "src-bbc-hindu-69a",
+          "src-bbc-ll-sc",
+          "src-bbc-cbs-stmt",
+          "src-bbc-nl-hc",
+          "src-bbc-ll-nl",
+          "src-bbc-hindu-nc",
+          "src-bbc-scroll-db"
+        ],
+        "officialSourceIds": [
+          "src-bbc-pib-cbdt"
+        ],
+        "framingGapSummary": "Official releases treat emergency online takedowns and tax surveys as siloed, technical statutory actions, whereas court challenges and media-freedom monitors examine their cumulative chilling timing and procedural defects."
+      },
+      "timeline": [
+        {
+          "date": "2021-07-24",
+          "title": "I-T Department alleges ₹700 Cr tax evasion after Dainik Bhaskar searches",
+          "description": "Days after nationwide tax searches on Dainik Bhaskar following critical pandemic coverage, tax officials allege ₹700 Cr evasion.",
+          "sourceId": "src-bbc-scroll-db"
+        },
+        {
+          "date": "2021-09-21",
+          "title": "Delhi HC records I-T undertaking in Newslaundry survey challenge",
+          "description": "Following Sept 2021 Section 133A survey, I-T Dept assures Delhi High Court seized editorial material is in safe custody and will not be leaked.",
+          "sourceId": "src-bbc-nl-hc"
+        },
+        {
+          "date": "2022-11-26",
+          "title": "Delhi court dismisses I-T criminal valuation complaint against Newslaundry",
+          "description": "Court finds no criminal conspiracy or material irregularities in valuation report and junks the Income Tax Department's prosecution complaint.",
+          "sourceId": "src-bbc-ll-nl"
+        },
+        {
+          "date": "2023-01-21",
+          "title": "Centre invokes Section 69A to block BBC documentary links",
+          "description": "MIB directs YouTube and Twitter to remove links and tweets sharing 'India: The Modi Question', citing sovereignty and public order.",
+          "sourceId": "src-bbc-hindu-69a"
+        },
+        {
+          "date": "2023-02-03",
+          "title": "Supreme Court issues notice on N. Ram, Bhushan & Moitra blocking PILs",
+          "description": "Bench of Justices Sanjiv Khanna and M.M. Sundresh directs Central Government to produce original Section 69A blocking records.",
+          "sourceId": "src-bbc-ll-sc"
+        },
+        {
+          "date": "2023-02-17",
+          "title": "CBDT issues official statement after 3-day BBC Delhi & Mumbai tax survey",
+          "description": "CBDT (PRID 1900214) cites non-commensurate profits, unpaid TDS on seconded staff, and transfer-pricing discrepancies; BBC affirms cooperation and ongoing reporting.",
+          "sourceId": "src-bbc-pib-cbdt"
+        },
+        {
+          "date": "2024-05-15",
+          "title": "Supreme Court voids NewsClick founder Prabir Purkayastha's UAPA arrest",
+          "description": "Bench rules arrest and remand invalid under Article 22(1) for failing to supply written grounds of arrest prior to remand, ordering release.",
+          "sourceId": "src-bbc-hindu-nc"
+        }
+      ],
+      "entityIds": [
+        "bbc",
+        "mib",
+        "mea",
+        "cbdt",
+        "income-tax-dept",
+        "enforcement-directorate",
+        "pib",
+        "supreme-court-india",
+        "delhi-high-court",
+        "sanjiv-khanna",
+        "newslaundry",
+        "newsclick",
+        "dainik-bhaskar",
+        "the-hindu",
+        "the-wire",
+        "scroll-in",
+        "narendra-modi"
+      ],
+      "sources": [
+        {
+          "id": "src-bbc-hindu-69a",
+          "title": "I&B Ministry orders blocking of BBC documentary critical of PM Modi on YouTube, Twitter",
+          "publisher": "The Hindu",
+          "date": "2023-01-21",
+          "type": "investigative_report",
+          "url": "https://www.thehindu.com/news/national/ib-ministry-orders-blocking-of-bbc-documentary-india-the-modi-question-critical-of-pm-modi-on-youtube-twitter/article66416654.ece",
+          "excerpt": "Details MIB emergency Section 69A blocking orders against YouTube videos and tweets sharing the BBC documentary and MEA's 'propaganda' rebuttal."
+        },
+        {
+          "id": "src-bbc-ll-sc",
+          "title": "Centre violated citizens' right to know by blocking BBC documentary: N. Ram, Prashant Bhushan, Mahua Moitra tell SC",
+          "publisher": "LiveLaw",
+          "date": "2023-02-03",
+          "type": "court_order",
+          "url": "https://www.livelaw.in/top-stories/centre-violated-citizens-right-to-know-by-blocking-bbc-documentary-on-modi-n-ram-prashant-bhushan-mahua-moitra-tell-supreme-court-220216",
+          "excerpt": "Covers Supreme Court notice directing the Union Government to produce original records of Section 69A blocking orders."
+        },
+        {
+          "id": "src-bbc-pib-cbdt",
+          "title": "Income Tax Department carries out survey operations in Delhi & Mumbai",
+          "publisher": "Press Information Bureau (Central Board of Direct Taxes, Ministry of Finance)",
+          "date": "2023-02-17",
+          "type": "official_rebuttal",
+          "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1900214&reg=48&lang=2",
+          "excerpt": "Official CBDT statement (PRID 1900214) detailing Section 133A survey findings on non-commensurate profits, unpaid withholding tax on seconded employees, and transfer-pricing FAR/ALP discrepancies."
+        },
+        {
+          "id": "src-bbc-cbs-stmt",
+          "title": "India tax authorities raid BBC offices weeks after airing of critical Narendra Modi documentary",
+          "publisher": "CBS News",
+          "date": "2023-02-15",
+          "type": "investigative_report",
+          "url": "https://www.cbsnews.com/news/india-bbc-raid-tax-department-search-survey-narendra-modi-documentary/",
+          "excerpt": "Reports BBC's official statement confirming cooperation with tax authorities while continuing editorial output, alongside domestic/international reactions."
+        },
+        {
+          "id": "src-bbc-nl-hc",
+          "title": "I-T Dept tells High Court that material seized during Newslaundry survey is in safe custody",
+          "publisher": "Newslaundry",
+          "date": "2021-09-21",
+          "type": "court_order",
+          "url": "https://www.newslaundry.com/2021/09/21/it-dept-tells-high-court-that-material-seized-during-newslaundry-survey-is-in-safe-custody",
+          "excerpt": "Delhi High Court records formal Income Tax undertaking under Section 138 not to leak seized journalistic data and notes leaks are ethically and legally wrong."
+        },
+        {
+          "id": "src-bbc-ll-nl",
+          "title": "No criminal conspiracy, no material irregularities in valuation report: Delhi court junks Income Tax Dept complaint against Newslaundry",
+          "publisher": "LiveLaw",
+          "date": "2022-11-26",
+          "type": "court_order",
+          "url": "https://www.livelaw.in/news-updates/no-criminal-conspiracy-no-material-irregularities-in-valuation-report-delhi-court-junks-income-tax-dept-complaint-against-newslaundry-215346",
+          "excerpt": "Records judicial dismissal of I-T Department's criminal valuation complaint against Newslaundry and co-founder Abhinandan Sekhri."
+        },
+        {
+          "id": "src-bbc-hindu-nc",
+          "title": "NewsClick founder Prabir Purkayastha's arrest invalid, orders SC; directs his release on bail bonds",
+          "publisher": "The Hindu",
+          "date": "2024-05-15",
+          "type": "court_order",
+          "url": "https://www.thehindu.com/news/national/newsclick-founder-prabir-purkayasthas-arrest-invalid-orders-sc-directs-his-release-on-furnishing-of-bail-bonds/article68177596.ece",
+          "excerpt": "Supreme Court bench of Justices B.R. Gavai and Sandeep Mehta holds NewsClick founder's Oct 2023 UAPA arrest and remand unconstitutional under Article 22(1)."
+        },
+        {
+          "id": "src-bbc-scroll-db",
+          "title": "Dainik Bhaskar group evaded tax worth Rs 700 crore, alleges I-T department days after raids",
+          "publisher": "Scroll.in",
+          "date": "2021-07-24",
+          "type": "investigative_report",
+          "url": "https://scroll.in/latest/1001023/dainik-bhaskar-group-evaded-tax-worth-rs-700-crore-alleges-it-department-days-after-raids",
+          "excerpt": "Reports I-T Department allegations of ₹700 crore tax evasion following searches at Dainik Bhaskar offices, contrasted with press freedom protests."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-bbc-house",
+          "kind": "image",
+          "title": "BBC Broadcasting House Entrance, London",
+          "caption": "Entrance to BBC Broadcasting House — BBC's Indian operations faced Section 69A online blocking of 'India: The Modi Question' (Jan 2023) and a 3-day Income Tax survey in Delhi and Mumbai (Feb 2023).",
+          "url": "/media/media/bbc-broadcasting-house.jpg",
+          "sourceName": "Wikimedia Commons",
+          "date": "2014-08-29",
+          "licenseOrAttribution": "Photo by Paul Gillett, CC BY-SA 2.0, via Wikimedia Commons"
+        },
+        {
+          "id": "med-bbc-wire-vid",
+          "kind": "video",
+          "title": "Explained: The 'Emergency' Rules Invoked By The Modi Govt to Ban The BBC Documentary",
+          "caption": "Video legal explainer by The Wire analyzing Section 69A and IT Rules 2021 invoked in January 2023.",
+          "url": "https://www.youtube.com/watch?v=ruh0NnYwxaw",
+          "thumbnailUrl": "https://i.ytimg.com/vi/ruh0NnYwxaw/hqdefault.jpg",
+          "sourceName": "The Wire (YouTube)",
+          "date": "2023-01-23",
+          "licenseOrAttribution": "The Wire Official YouTube Channel"
+        },
+        {
+          "id": "med-bbc-it-vid",
+          "kind": "video",
+          "title": "BBC Issues Statement On I-T Searches: 'Hope Situation Resolved As Soon As Possible'",
+          "caption": "Broadcast news coverage of BBC's official response during the February 2023 Income Tax Department survey operations.",
+          "url": "https://www.youtube.com/watch?v=IfiGUK_Z-Tk",
+          "thumbnailUrl": "https://i.ytimg.com/vi/IfiGUK_Z-Tk/hqdefault.jpg",
+          "sourceName": "India Today (YouTube)",
+          "date": "2023-02-15",
+          "licenseOrAttribution": "India Today Official YouTube Channel"
+        }
+      ],
+      "tags": [
+        "bbc-documentary",
+        "section-69a",
+        "cbdt",
+        "income-tax-survey",
+        "newslaundry",
+        "newsclick",
+        "dainik-bhaskar"
+      ]
+    },
+    {
+      "id": "rti-amendment-2019-and-commission-vacancies",
+      "domain": "media-framing",
+      "title": "RTI (Amendment) Act 2019, DPDP Section 8(1)(j) Revision & Commission Vacancies",
+      "subtitle": "Removal of statutory salary/tenure parity, Satark Nagrik Sangathan's 4,05,509-case backlog report card, Supreme Court compliance orders in Anjali Bhardwaj (2019–2025), and DoPT portal defense",
+      "period": "2018–2026",
+      "locationOrScope": "National (Central Information Commission, 28 State Information Commissions, DoPT, Parliament, Supreme Court)",
+      "legalStatus": "SC Ruling Issued",
+      "amountDisputedOrInvolved": "4,05,509 appeals/complaints pending across 29 commissions as of Jun 30, 2024 (SNS); CIC operating at 3 of 11 posts (1 CIC + 2 ICs vs 10 sanctioned IC posts, SC Order Jan 7, 2025); 29,034 appeals + 3,577 complaints pending at CIC as of Feb 1, 2026 (PIB)",
+      "summary": "The Right to Information (Amendment) Act, 2019 removed statutory fixed five-year tenures and Election Commissioner salary parity for Central and State Information Commissioners, empowering the Central Government to prescribe service terms by rules (reducing tenure to three years on October 24, 2019), followed by the DPDP Act 2023 expanding Section 8(1)(j) personal-data exemptions. According to Satark Nagrik Sangathan's (SNS) 2023–24 Report Card, chronic executive delays left 4,05,509 appeals and complaints pending across 29 commissions as of June 30, 2024, with seven commissions defunct during the period and the CIC operating at 3 commissioners against 8 vacancies—prompting repeated Supreme Court compliance orders in Anjali Bhardwaj v. Union of India including on January 7, 2025.",
+      "primaryFindings": [
+        "In Anjali Bhardwaj v. Union of India (February 15, 2019), the Supreme Court directed Union and State governments to initiate commissioner selection 1–2 months before vacancies arise and publicly disclose search committee compositions and applicant lists.",
+        "Passed by Lok Sabha (July 22, 2019) and Rajya Sabha (July 25, 2019), the RTI (Amendment) Act, 2019 modified Sections 13, 16, and 27 to transfer tenure and salary determination to Central Government rules; Rules notified October 24, 2019 cut commissioner tenure from 5 years to 3 years.",
+        "In August 2023, the Digital Personal Data Protection (DPDP) Act amended Section 8(1)(j) of the RTI Act, removing earlier public-interest and parliamentary-disclosure provisos on personal information exemptions (documented in SNS Report Card 2023–24).",
+        "Satark Nagrik Sangathan's 2023–24 Report Card (findings released October 2024; published January 2025) documented 4,05,509 pending appeals and complaints across 29 information commissions as of June 30, 2024 (up from 3,88,886 in June 2023), led by Maharashtra (1,08,641), Karnataka (50,277), and Tamil Nadu (41,241), with estimated disposal wait times reaching 5 years 2 months in Chhattisgarh and 4 years 6 months in Bihar.",
+        "SNS found Jharkhand, Telangana, and Tripura SICs remained defunct throughout 2023–24 while Madhya Pradesh (~6 months), Uttar Pradesh (16 days), and Chhattisgarh (5 days) went temporarily defunct, and the CIC functioned with only 3 commissioners (1 Chief + 2 ICs) while 8 posts lay vacant; on January 7, 2025 (MA 1979/2019), the Supreme Court noted the CIC still had 1 CIC and 2 ICs against 10 sanctioned IC posts and ordered a DoPT Joint Secretary affidavit within two weeks."
+      ],
+      "officialResponseAndDefense": "Piloting the 2019 Amendment in the Rajya Sabha on July 25, 2019 (PIB PRID 1580352), MoS Personnel Dr. Jitendra Singh stated there was 'no motivation to curtail the independence of the RTI Act', arguing that the Election Commission is a constitutional body whereas Information Commissions are statutory bodies requiring distinct administrative parity. The government highlighted the DoPT RTI Online Portal and mobile application as major citizen-centric reforms enabling 24/7 digital filing and proactive Section 4 disclosures. In a written Rajya Sabha reply on February 12, 2026 (PIB PRID 2226915), Dr. Jitendra Singh cited CIC Annual Reports showing that the RTI application rejection rate across central public authorities declined from 7.21% in 2013–14 to 3.26% in 2024–25 (13,80,509 requests replied to vs 58,501 rejected), while CIC pending second appeals stood at 29,034 and complaints at 3,577 as of February 1, 2026.",
+      "whyUnderReportedOrObscured": "High headline central RTI disposal volumes and declining initial-stage rejection percentages (3.26%) mask multi-year second-appeal backlogs caused by prolonged commissioner vacancies and defunct state commissions, which rarely generate day-to-day national TV coverage.",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "The 2019 Amendment corrected a statutory vs. constitutional anomaly without weakening independence, while the DoPT RTI Online Portal drove central rejection rates down to 3.26%.",
+        "mainstreamOutletsOrStatements": "PIB PRID 1580352 (Dr. Jitendra Singh Rajya Sabha statement, Jul 25, 2019) and PIB PRID 2226915 (Rajya Sabha disposal/rejection reply, Feb 12, 2026).",
+        "primaryRecordOrIndependentFinding": "Supreme Court compliance orders (2019–2025) and SNS's 90-page Report Card document 4,05,509 pending cases nationwide, defunct state commissions, reduced 3-year executive-controlled tenures, and severe CIC understaffing.",
+        "independentSourceIds": [
+          "src-rti-prs-2019",
+          "src-rti-ik-2019",
+          "src-rti-sc-jan25",
+          "src-rti-sns-2024",
+          "src-rti-dte-2024"
+        ],
+        "officialSourceIds": [
+          "src-rti-pib-2019",
+          "src-rti-pib-2026"
+        ],
+        "framingGapSummary": "Official statistics measure first-tier RTI application disposal and rejection rates at central ministries, whereas court orders and civil-society audits track appellate paralysis from unfilled CIC/SIC seats and weakened statutory tenure protection."
+      },
+      "timeline": [
+        {
+          "date": "2019-02-15",
+          "title": "Supreme Court issues landmark vacancy judgment in Anjali Bhardwaj",
+          "description": "Court directs Union and State governments to initiate Information Commissioner appointments 1–2 months prior to vacancies and publish search criteria.",
+          "sourceId": "src-rti-ik-2019"
+        },
+        {
+          "date": "2019-07-25",
+          "title": "Parliament passes Right to Information (Amendment) Bill, 2019",
+          "description": "Following Lok Sabha passage (July 22), Rajya Sabha clears the Bill removing statutory fixed 5-year tenures and Election Commissioner salary parity.",
+          "sourceId": "src-rti-pib-2019"
+        },
+        {
+          "date": "2019-10-24",
+          "title": "Centre notifies RTI Rules cutting commissioner tenure to 3 years",
+          "description": "DoPT rules prescribe a 3-year tenure (subject to age 65 cap) and executive-determined pay for Central and State Information Commissioners.",
+          "sourceId": "src-rti-prs-2019"
+        },
+        {
+          "date": "2024-10-15",
+          "title": "SNS 2023–24 Report Card reveals 4,05,509 pending appeals & 7 defunct ICs",
+          "description": "Key findings show 4,05,509 backlog across 29 commissions as of June 30, 2024 and CIC operating with 3 of 11 sanctioned seats (published in full Jan 2025).",
+          "sourceId": "src-rti-sns-2024"
+        },
+        {
+          "date": "2025-01-07",
+          "title": "Supreme Court orders DoPT affidavit on CIC & State vacancies",
+          "description": "Justices Surya Kant and N. Kotiswar Singh note CIC has only 1 Chief + 2 ICs against 10 sanctioned IC posts and mandate binding appointment timelines.",
+          "sourceId": "src-rti-sc-jan25"
+        },
+        {
+          "date": "2026-02-12",
+          "title": "Rajya Sabha reply reports 3.26% RTI rejection rate & 32,611 CIC pendency",
+          "description": "Dr. Jitendra Singh informs Parliament that central RTI rejection fell from 7.21% (2013–14) to 3.26% (2024–25) while CIC held 29,034 appeals and 3,577 complaints on Feb 1, 2026.",
+          "sourceId": "src-rti-pib-2026"
+        }
+      ],
+      "entityIds": [
+        "rti-framework",
+        "dopt",
+        "cic",
+        "parliament-of-india",
+        "supreme-court-india",
+        "jitendra-singh",
+        "satark-nagrik-sangathan",
+        "anjali-bhardwaj",
+        "pib",
+        "bjp"
+      ],
+      "sources": [
+        {
+          "id": "src-rti-prs-2019",
+          "title": "The Right to Information (Amendment) Bill, 2019 — Legislative Brief & Status",
+          "publisher": "PRS Legislative Research",
+          "date": "2019-08-01",
+          "type": "statutory_filing",
+          "url": "https://prsindia.org/billtrack/the-right-to-information-amendment-bill-2019",
+          "excerpt": "Tracks amendments to Sections 13, 16, and 27 removing fixed 5-year terms and CEC/EC salary parity in favor of Central Government rulemaking."
+        },
+        {
+          "id": "src-rti-pib-2019",
+          "title": "Rajya Sabha passes RTI Amendment Bill, 2019: 'No motivation to curtail independence of RTI Act': Dr. Jitendra Singh",
+          "publisher": "Press Information Bureau (Ministry of Personnel, Public Grievances & Pensions)",
+          "date": "2019-07-25",
+          "type": "official_rebuttal",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1580352&reg=48&lang=2",
+          "excerpt": "Official statement defending statutory-vs-constitutional distinction between CIC and Election Commission, RTI Mobile App, and proactive disclosures."
+        },
+        {
+          "id": "src-rti-ik-2019",
+          "title": "Anjali Bhardwaj & Ors. v. Union of India & Ors. — Supreme Court Judgment (WP(C) No. 436/2018)",
+          "publisher": "Supreme Court of India (via Indian Kanoon)",
+          "date": "2019-02-15",
+          "type": "court_order",
+          "url": "https://indiankanoon.org/doc/125167281/",
+          "excerpt": "Judgment holding timely Information Commissioner appointments vital to Article 19(1)(a) and directing 1–2 months advance selection and public search records."
+        },
+        {
+          "id": "src-rti-sns-2024",
+          "title": "Report Card of Information Commissions in India, 2023–24",
+          "publisher": "Satark Nagrik Sangathan (SNS)",
+          "date": "2025-01-15",
+          "type": "primary_audit",
+          "url": "https://www.snsindia.org/wp-content/uploads/2025/02/RC2024.pdf",
+          "excerpt": "90-page empirical audit (key findings Oct 2024) documenting 4,05,509 pending appeals/complaints as of June 30, 2024, 7 defunct commissions, and 8 vacant CIC posts."
+        },
+        {
+          "id": "src-rti-dte-2024",
+          "title": "20 years of RTI Act: Here is the report card on the performance of information commissions in India",
+          "publisher": "Down To Earth",
+          "date": "2024-10-15",
+          "type": "investigative_report",
+          "url": "https://www.downtoearth.org.in/governance/20-years-of-rti-act-here-is-the-report-card-on-the-performance-of-information-commissions-in-india",
+          "excerpt": "Summarizes SNS 2023–24 Report Card findings on 4,05,509 pending cases, 7 defunct commissions, and multi-year waiting times across state panels."
+        },
+        {
+          "id": "src-rti-sc-jan25",
+          "title": "Supreme Court Order in Anjali Bhardwaj & Ors. v. Union of India (MA No. 1979/2019 in WP(C) No. 436/2018)",
+          "publisher": "Supreme Court of India",
+          "date": "2025-01-07",
+          "type": "court_order",
+          "url": "https://api.sci.gov.in/supremecourt/2019/32947/32947_2019_3_9_58311_Order_07-Jan-2025.pdf",
+          "excerpt": "7-page Supreme Court order noting CIC had only 1 Chief + 2 ICs out of 10 sanctioned IC posts and directing DoPT Joint Secretary to submit binding timeline affidavit."
+        },
+        {
+          "id": "src-rti-pib-2026",
+          "title": "Parliament Question: Disposal of RTI Requests (Rajya Sabha Reply)",
+          "publisher": "Press Information Bureau (Ministry of Personnel, Public Grievances & Pensions)",
+          "date": "2026-02-12",
+          "type": "parliamentary_reply",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226915&reg=3&lang=1",
+          "excerpt": "Rajya Sabha written reply (PRID 2226915) reporting central RTI rejections fell from 7.21% (2013–14) to 3.26% (2024–25), with 29,034 appeals and 3,577 complaints at CIC on Feb 1, 2026."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-rti-cic-bldg",
+          "kind": "image",
+          "title": "New Premises of the Central Information Commission (CIC), New Delhi",
+          "caption": "Central Information Commission building in New Delhi — operated with 1 Chief and 2 Information Commissioners against 10 sanctioned IC posts as recorded in the Supreme Court's Jan 7, 2025 order.",
+          "url": "/media/media/cic-new-delhi.jpg",
+          "sourceName": "Wikimedia Commons / PMO India",
+          "date": "2018-03-06",
+          "licenseOrAttribution": "Prime Minister's Office, Government Open Data License – India (GODL-India), via Wikimedia Commons"
+        },
+        {
+          "id": "med-rti-parl",
+          "kind": "image",
+          "title": "Parliament of India (Samvidhan Sadan), New Delhi",
+          "caption": "Historic Parliament House in New Delhi where the Right to Information (Amendment) Bill, 2019 was passed by the Lok Sabha and Rajya Sabha in July 2019.",
+          "url": "/media/media/parliament-india.jpg",
+          "sourceName": "Wikimedia Commons",
+          "date": "2011-01-01",
+          "licenseOrAttribution": "Photo by User:Deepak, CC BY-SA 3.0, via Wikimedia Commons"
+        },
+        {
+          "id": "med-rti-sns-pdf",
+          "kind": "document",
+          "title": "SNS Report Card of Information Commissions in India 2023–24 (PDF)",
+          "caption": "90-page civil-society audit of 29 information commissions documenting 4,05,509 pending appeals/complaints, defunct state panels, and DPDP Section 8(1)(j) impacts.",
+          "url": "https://www.snsindia.org/wp-content/uploads/2025/02/RC2024.pdf",
+          "sourceName": "Satark Nagrik Sangathan (SNS)",
+          "date": "2025-01-15",
+          "licenseOrAttribution": "CC BY-NC-SA 4.0, Satark Nagrik Sangathan"
+        },
+        {
+          "id": "med-rti-sc-pdf",
+          "kind": "document",
+          "title": "Supreme Court Compliance Order in Anjali Bhardwaj v. UoI (Jan 7, 2025)",
+          "caption": "Official 7-page Supreme Court order directing DoPT and State Chief Secretaries to notify strict selection timelines for CIC and SIC vacancies.",
+          "url": "https://api.sci.gov.in/supremecourt/2019/32947/32947_2019_3_9_58311_Order_07-Jan-2025.pdf",
+          "sourceName": "Supreme Court of India",
+          "date": "2025-01-07",
+          "licenseOrAttribution": "Public Judicial Record of the Supreme Court of India"
+        },
+        {
+          "id": "med-rti-talk-vid",
+          "kind": "video",
+          "title": "People's Right to Information in India | Anjali Bharadwaj",
+          "caption": "Public lecture by Satark Nagrik Sangathan co-founder Anjali Bharadwaj examining the 2019 RTI Amendment, commission vacancies, and grassroots accountability.",
+          "url": "https://www.youtube.com/watch?v=Ksz4Cq5BQ6s",
+          "thumbnailUrl": "https://i.ytimg.com/vi/Ksz4Cq5BQ6s/hqdefault.jpg",
+          "sourceName": "Manthan India (YouTube)",
+          "date": "2020-02-20",
+          "licenseOrAttribution": "Manthan India Official YouTube Channel"
+        }
+      ],
+      "tags": [
+        "rti-act",
+        "rti-amendment-2019",
+        "cic-vacancies",
+        "satark-nagrik-sangathan",
+        "dopt",
+        "dpdp-act",
+        "supreme-court"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "adani-group",
+      "name": "Adani Group (AMG Media Networks)",
+      "type": "company",
+      "roleSummary": "Industrial conglomerate whose subsidiary AMG Media Networks acquired >64% controlling stake in NDTV in 2022–2023."
+    },
+    {
+      "id": "ndtv",
+      "name": "New Delhi Television Ltd (NDTV)",
+      "type": "media_outlet",
+      "roleSummary": "Legacy broadcast and digital news network acquired by Adani Group in 2022–2023 following VCPL warrant conversion and open offer."
+    },
+    {
+      "id": "rrpr-holding",
+      "name": "RRPR Holding Private Limited",
+      "type": "company",
+      "roleSummary": "Promoter holding company of NDTV holding 29.18% stake, acquired 99.5% by VCPL upon warrant exercise in 2022."
+    },
+    {
+      "id": "vcpl",
+      "name": "Vishvapradhan Commercial Private Limited (VCPL)",
+      "type": "company",
+      "roleSummary": "Entity that extended ₹403.85 Cr loan with warrants to RRPR Holding in 2009–2010 and was acquired by AMG Media Networks for ₹113.74 Cr in Aug 2022."
+    },
+    {
+      "id": "reliance-group",
+      "name": "Reliance Industries / Reliance Group",
+      "type": "company",
+      "roleSummary": "Conglomerate controlling Network18 and majority-backing the $8.5 billion Viacom18–Disney Star India (JioStar) media merger."
+    },
+    {
+      "id": "network18-media",
+      "name": "Network18 & Viacom18 (JioStar)",
+      "type": "media_outlet",
+      "roleSummary": "India's largest broadcast and streaming media umbrella controlled by Reliance Industries, expanding via the 2024 Disney Star JV."
+    },
+    {
+      "id": "gautam-adani",
+      "name": "Gautam Adani",
+      "type": "person",
+      "roleSummary": "Chairman of Adani Group; described NDTV acquisition as a 'responsibility' while pledging editorial independence."
+    },
+    {
+      "id": "mukesh-ambani",
+      "name": "Mukesh Ambani",
+      "type": "person",
+      "roleSummary": "Chairman of Reliance Industries, controlling Network18 and the JioStar media combination."
+    },
+    {
+      "id": "prannoy-radhika-roy",
+      "name": "Prannoy Roy & Radhika Roy",
+      "type": "person",
+      "roleSummary": "Co-founders of NDTV who resigned from RRPR Holding in Nov 2022 and divested majority promoter shares during the Adani takeover."
+    },
+    {
+      "id": "sebi",
+      "name": "Securities and Exchange Board of India (SEBI)",
+      "type": "court_or_audit",
+      "roleSummary": "Capital markets regulator overseeing the 2022 NDTV open offer and adjudicating 2018–2026 RRPR/VCPL disclosure orders."
+    },
+    {
+      "id": "cci",
+      "name": "Competition Commission of India (CCI)",
+      "type": "court_or_audit",
+      "roleSummary": "Antitrust regulator that approved the Reliance–Viacom18–Disney JioStar combination in August 2024 with voluntary modifications."
+    },
+    {
+      "id": "trai",
+      "name": "Telecom Regulatory Authority of India (TRAI)",
+      "type": "court_or_audit",
+      "roleSummary": "Telecom and broadcast regulator whose 2014 recommendations addressed cross-media ownership and vertical integration risks."
+    },
+    {
+      "id": "mib",
+      "name": "Ministry of Information and Broadcasting (MIB)",
+      "type": "ministry",
+      "roleSummary": "Union ministry overseeing CBC advertising policies, TV licensing/Programme Code, Section 69A online blocking, and parliamentary replies on press freedom."
+    },
+    {
+      "id": "cbc",
+      "name": "Central Bureau of Communication (CBC / DAVP)",
+      "type": "agency",
+      "roleSummary": "Nodal central government media advertising agency managing print, electronic, outdoor, and digital empanelment and campaign disbursements."
+    },
+    {
+      "id": "pib",
+      "name": "Press Information Bureau (PIB)",
+      "type": "agency",
+      "roleSummary": "Official Union Government communication and press-release agency publishing parliamentary, CBDT, CCI, and policy records."
+    },
+    {
+      "id": "parliament-of-india",
+      "name": "Parliament of India",
+      "type": "court_or_audit",
+      "roleSummary": "Lok Sabha and Rajya Sabha forums where CBC ad expenditure, RTI Amendment 2019, and RSF Press Freedom Index critiques were debated and tabled."
+    },
+    {
+      "id": "bjp",
+      "name": "Bharatiya Janata Party (BJP)",
+      "type": "party",
+      "roleSummary": "Ruling national party defending CBC outreach transparency, RTI 2019 administrative parity, and India's press freedom record."
+    },
+    {
+      "id": "inc",
+      "name": "Indian National Congress (INC)",
+      "type": "party",
+      "roleSummary": "Principal opposition party raising 2019 DAVP ad-freeze allegations in Lok Sabha and opposing the 2019 RTI Amendment."
+    },
+    {
+      "id": "narendra-modi",
+      "name": "Narendra Modi",
+      "type": "person",
+      "roleSummary": "Prime Minister of India; subject of the 2023 BBC documentary 'India: The Modi Question' blocked under Section 69A."
+    },
+    {
+      "id": "anurag-thakur",
+      "name": "Anurag Singh Thakur",
+      "type": "person",
+      "roleSummary": "Former Union I&B Minister who tabled CBC ad spend figures (₹6,491.56 Cr / ₹967.46 Cr) and rejected RSF rankings in Parliament."
+    },
+    {
+      "id": "l-murugan",
+      "name": "Dr. L. Murugan",
+      "type": "person",
+      "roleSummary": "Minister of State for I&B who answered 2025–2026 Parliament questions on DCID, Digital Advertisement Policy 2023, and davp.nic.in disclosures."
+    },
+    {
+      "id": "times-group",
+      "name": "The Times Group (BCCL / Times Now Navbharat)",
+      "type": "media_outlet",
+      "roleSummary": "Major media conglomerate reported in 2019 DAVP ad-freeze coverage and fined ₹1 lakh by NBDSA in Feb 2024 (Times Now Navbharat)."
+    },
+    {
+      "id": "abp-group",
+      "name": "ABP Group (The Telegraph / Anandabazar Patrika)",
+      "type": "media_outlet",
+      "roleSummary": "Major print and broadcast group named in June 2019 reports of central government DAVP advertisement suspension."
+    },
+    {
+      "id": "rsf",
+      "name": "Reporters Without Borders (RSF)",
+      "type": "agency",
+      "roleSummary": "International NGO publishing the World Press Freedom Index and co-authoring Media Ownership Monitor India with DataLEADS."
+    },
+    {
+      "id": "reuters-institute",
+      "name": "Reuters Institute for the Study of Journalism",
+      "type": "agency",
+      "roleSummary": "Oxford research institute tracking Indian news trust (38%), YouTube news reach (54%–56%), and top brand usage."
+    },
+    {
+      "id": "nbdsa",
+      "name": "News Broadcasting & Digital Standards Authority (NBDSA)",
+      "type": "court_or_audit",
+      "roleSummary": "Independent broadcast self-regulatory body chaired by Justice A.K. Sikri (Retd.), issuing fines, warnings, and takedowns."
+    },
+    {
+      "id": "news18-india",
+      "name": "News18 India",
+      "type": "media_outlet",
+      "roleSummary": "Hindi news channel under Network18 fined ₹50,000 by NBDSA (Feb 2024) and topped BOOM's 2023 mainstream misreporting review."
+    },
+    {
+      "id": "aaj-tak",
+      "name": "Aaj Tak (TV Today Network)",
+      "type": "media_outlet",
+      "roleSummary": "Leading Hindi news channel warned and ordered to remove online videos within 7 days in NBDSA Orders No. 177(2024) and 181(2024)."
+    },
+    {
+      "id": "zee-news",
+      "name": "Zee News",
+      "type": "media_outlet",
+      "roleSummary": "National Hindi news broadcaster subject to NBDSA takedowns and leading BOOM's 2022 mainstream media misreporting tally."
+    },
+    {
+      "id": "sudarshan-tv",
+      "name": "Sudarshan TV",
+      "type": "media_outlet",
+      "roleSummary": "Broadcast channel whose 'UPSC Jihad' series was stayed by the Supreme Court (2020) and cautioned by the I&B Ministry."
+    },
+    {
+      "id": "ak-sikri",
+      "name": "Justice A.K. Sikri (Retd.)",
+      "type": "person",
+      "roleSummary": "Former Supreme Court judge chairing NBDSA and authoring 2024 orders and amended graded-penalty regulations."
+    },
+    {
+      "id": "km-joseph",
+      "name": "Justice K.M. Joseph",
+      "type": "person",
+      "roleSummary": "Former Supreme Court judge whose Jan 2023 bench rebuked TRP-driven hate speech on TV news channels."
+    },
+    {
+      "id": "dy-chandrachud",
+      "name": "Chief Justice D.Y. Chandrachud",
+      "type": "person",
+      "roleSummary": "Former Chief Justice of India who sat on the 2020 Sudarshan TV bench affirming limits on communal vilification."
+    },
+    {
+      "id": "sanjiv-khanna",
+      "name": "Justice Sanjiv Khanna",
+      "type": "person",
+      "roleSummary": "Supreme Court judge who issued notice in Feb 2023 on petitions seeking production of BBC documentary Section 69A blocking records."
+    },
+    {
+      "id": "supreme-court-india",
+      "name": "Supreme Court of India",
+      "type": "court_or_audit",
+      "roleSummary": "Apex court adjudicating Sudarshan TV, TV hate speech, Section 69A BBC blocking notice, NewsClick UAPA arrest, and Anjali Bhardwaj RTI vacancies."
+    },
+    {
+      "id": "delhi-high-court",
+      "name": "Delhi High Court",
+      "type": "court_or_audit",
+      "roleSummary": "High Court recording I-T Department's 'safe custody' undertaking in the 2021 Newslaundry survey petition."
+    },
+    {
+      "id": "boom-live",
+      "name": "BOOM (BoomLive)",
+      "type": "media_outlet",
+      "roleSummary": "Independent IFCN-certified Indian fact-checking platform publishing annual media misreporting reviews."
+    },
+    {
+      "id": "alt-news",
+      "name": "Alt News",
+      "type": "media_outlet",
+      "roleSummary": "Independent Indian fact-checking outlet tracking communal narratives and TV/digital misinformation."
+    },
+    {
+      "id": "bbc",
+      "name": "British Broadcasting Corporation (BBC)",
+      "type": "media_outlet",
+      "roleSummary": "UK public broadcaster whose Jan 2023 documentary 'India: The Modi Question' was blocked under Section 69A ahead of Feb 2023 I-T surveys."
+    },
+    {
+      "id": "mea",
+      "name": "Ministry of External Affairs (MEA)",
+      "type": "ministry",
+      "roleSummary": "Union ministry whose spokesperson Arindam Bagchi dismissed the 2023 BBC documentary as a biased 'propaganda piece'."
+    },
+    {
+      "id": "cbdt",
+      "name": "Central Board of Direct Taxes (CBDT)",
+      "type": "agency",
+      "roleSummary": "Apex direct tax policy body issuing the Feb 17, 2023 official statement on transfer-pricing and TDS findings from the BBC survey."
+    },
+    {
+      "id": "income-tax-dept",
+      "name": "Income Tax Department",
+      "type": "agency",
+      "roleSummary": "Revenue agency executing Section 133A surveys on BBC India (2023), Newslaundry/NewsClick (2021), and searches on Dainik Bhaskar (2021)."
+    },
+    {
+      "id": "enforcement-directorate",
+      "name": "Enforcement Directorate (ED)",
+      "type": "agency",
+      "roleSummary": "Financial enforcement agency pursuing parallel money-laundering inquiries alongside Police/I-T actions in the NewsClick case."
+    },
+    {
+      "id": "newslaundry",
+      "name": "Newslaundry",
+      "type": "media_outlet",
+      "roleSummary": "Independent reader-funded media outlet subjected to Sept 2021 I-T survey; criminal valuation complaint dismissed by Delhi court in Nov 2022."
+    },
+    {
+      "id": "newsclick",
+      "name": "NewsClick",
+      "type": "media_outlet",
+      "roleSummary": "Digital news portal subject to 2021 I-T survey and 2023 UAPA arrests; SC voided founder Prabir Purkayastha's arrest in May 2024."
+    },
+    {
+      "id": "dainik-bhaskar",
+      "name": "Dainik Bhaskar Group",
+      "type": "media_outlet",
+      "roleSummary": "Major Hindi newspaper group searched by I-T Dept in July 2021 over alleged ₹700 Cr tax evasion following critical COVID-19 reporting."
+    },
+    {
+      "id": "dopt",
+      "name": "Department of Personnel and Training (DoPT)",
+      "type": "ministry",
+      "roleSummary": "Nodal central ministry administering the RTI Act, RTI Online Portal, 2019 Rules, and CIC appointment processes."
+    },
+    {
+      "id": "cic",
+      "name": "Central Information Commission (CIC)",
+      "type": "court_or_audit",
+      "roleSummary": "Apex statutory RTI appellate body facing 8 vacant posts (operating with 3 commissioners in 2024–Jan 2025) alongside 32,611 pending cases in Feb 2026."
+    },
+    {
+      "id": "jitendra-singh",
+      "name": "Dr. Jitendra Singh",
+      "type": "person",
+      "roleSummary": "Union MoS (Personnel) who piloted the RTI Amendment Bill 2019 and tabled 2026 RTI disposal/rejection statistics in Rajya Sabha."
+    },
+    {
+      "id": "satark-nagrik-sangathan",
+      "name": "Satark Nagrik Sangathan (SNS)",
+      "type": "agency",
+      "roleSummary": "Transparency watchdog publishing annual Report Cards documenting 4,05,509 pending RTI appeals/complaints and commission vacancies."
+    },
+    {
+      "id": "anjali-bhardwaj",
+      "name": "Anjali Bhardwaj",
+      "type": "person",
+      "roleSummary": "RTI activist and lead petitioner in Anjali Bhardwaj v. Union of India (WP(C) 436/2018) monitoring CIC/SIC vacancies at the Supreme Court."
+    },
+    {
+      "id": "rti-framework",
+      "name": "Right to Information (Amendment) Act, 2019 & CIC/SIC Regime",
+      "type": "scheme_or_project",
+      "roleSummary": "Statutory transparency regime altered in 2019 (3-year executive rules) and 2023 (DPDP Act Section 8(1)(j) amendment)."
+    },
+    {
+      "id": "indian-express",
+      "name": "The Indian Express",
+      "type": "media_outlet",
+      "roleSummary": "National daily reporting on RSF methodology, Supreme Court media-regulation debates, and parliamentary records."
+    },
+    {
+      "id": "scroll-in",
+      "name": "Scroll.in",
+      "type": "media_outlet",
+      "roleSummary": "Independent digital outlet covering NDTV ownership filings, 2019 DAVP ad-freeze reports, and Dainik Bhaskar I-T allegations."
+    },
+    {
+      "id": "reporters-collective",
+      "name": "The Reporters' Collective",
+      "type": "media_outlet",
+      "roleSummary": "Investigative journalism collective examining corporate-state political economy and regulatory alignments."
+    },
+    {
+      "id": "the-hindu",
+      "name": "The Hindu",
+      "type": "media_outlet",
+      "roleSummary": "National daily reporting parliamentary CBC replies, NBDSA penalties, NewsClick SC verdict, and named in 2019 DAVP ad-freeze coverage."
+    },
+    {
+      "id": "the-wire",
+      "name": "The Wire",
+      "type": "media_outlet",
+      "roleSummary": "Independent digital news outlet producing legal explainers on Section 69A documentary blocking."
+    }
+  ],
+  "links": [
+    {
+      "id": "link-mf-1",
+      "source": "adani-group",
+      "target": "ndtv",
+      "relationship": "ACQUIRED_CONTROLLING_STAKE",
+      "description": "AMG Media Networks acquired VCPL (₹113.74 Cr), converted RRPR warrants (29.18%), completed an 8.26% open offer at ₹294/share, and lifted Adani's stake in NDTV past 64% (2022–2023).",
+      "sourceUrl": "https://www.adani.com/newsroom/media-releases/amg-media-networks-limited-to-indirectly-acquire-2918-stake-in-ndtv-and-launch-open-offer"
+    },
+    {
+      "id": "link-mf-2",
+      "source": "vcpl",
+      "target": "rrpr-holding",
+      "relationship": "EXERCISED_DEBT_WARRANTS",
+      "description": "VCPL converted warrants tied to a 2009–2010 ₹403.85 Cr loan into a 99.5% equity stake in NDTV promoter vehicle RRPR Holding in August–November 2022.",
+      "sourceUrl": "https://www.thehindu.com/business/ndtv-says-prannoy-radhika-roy-resign-as-rrpr-directors/article66202097.ece"
+    },
+    {
+      "id": "link-mf-3",
+      "source": "reliance-group",
+      "target": "network18-media",
+      "relationship": "CONSOLIDATED_MEDIA_JV",
+      "description": "Reliance Industries controls Network18 and secured CCI approval on Aug 28, 2024 to merge Viacom18 with Disney's Star India into the $8.5B JioStar joint venture.",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2049484&reg=48&lang=2"
+    },
+    {
+      "id": "link-mf-4",
+      "source": "cci",
+      "target": "network18-media",
+      "relationship": "APPROVED_WITH_MODIFICATIONS",
+      "description": "CCI cleared the Reliance–Viacom18–Disney Star India combination subject to voluntary modifications addressing competition concerns.",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2049484&reg=48&lang=2"
+    },
+    {
+      "id": "link-mf-5",
+      "source": "cbc",
+      "target": "mib",
+      "relationship": "DISBURSED_STATE_AD_FUNDS",
+      "description": "Operating under MIB, CBC disbursed ₹6,491.56 Cr across print/electronic media (2014–Dec 2022) and ₹2,320.14 Cr across 2020–Aug 2025 under Print and Digital Ad Policies.",
+      "sourceUrl": "https://sansad.in/getFile/annex/260/AU2479.pdf?source=pqars"
+    },
+    {
+      "id": "link-mf-6",
+      "source": "mib",
+      "target": "rsf",
+      "relationship": "REJECTED_PRESS_INDEX",
+      "description": "MIB (Anurag Thakur) and NITI Aayog formally rejected RSF's World Press Freedom Index methodology in Parliament, citing small sample size and opacity.",
+      "sourceUrl": "https://www.niti.gov.in/deciphering-world-press-freedom-index"
+    },
+    {
+      "id": "link-mf-7",
+      "source": "nbdsa",
+      "target": "times-group",
+      "relationship": "IMPOSED_PENALTY_AND_TAKEDOWN",
+      "description": "NBDSA fined Times Now Navbharat ₹1,00,000 (Feb 2024) and issued Order No. 186(2024) (Nov 2024) for communal harmony guideline breaches.",
+      "sourceUrl": "https://www.nbdanewdelhi.com/assets/uploads/pdf/188_ORDER_NO_186(2024)_DT_04_11_2024.pdf"
+    },
+    {
+      "id": "link-mf-8",
+      "source": "nbdsa",
+      "target": "news18-india",
+      "relationship": "IMPOSED_PENALTY_AND_TAKEDOWN",
+      "description": "NBDSA imposed a ₹50,000 fine and 7-day digital removal order on News18 India (Feb 28, 2024) over four Nov 2022 broadcasts.",
+      "sourceUrl": "https://www.thehindu.com/business/Industry/nbdsa-takes-action-against-three-tv-news-channels-for-violating-guidelines-on-communal-issues/article67905171.ece"
+    },
+    {
+      "id": "link-mf-9",
+      "source": "nbdsa",
+      "target": "aaj-tak",
+      "relationship": "ISSUED_WARNING_AND_TAKEDOWN",
+      "description": "NBDSA issued Order No. 177(2024) warning Aaj Tak and directing 7-day removal of Black & White Nalanda violence links.",
+      "sourceUrl": "https://www.nbdanewdelhi.com/assets/uploads/pdf/179__ORDER_NO__177(2024)_DT__28_02_2024_W.pdf"
+    },
+    {
+      "id": "link-mf-10",
+      "source": "supreme-court-india",
+      "target": "nbdsa",
+      "relationship": "DIRECTED_DETERRENT_SANCTIONS",
+      "description": "Supreme Court benches rebuked TRP-driven hate speech (Jan 2023) and the ₹1 lakh fine ceiling (Aug 2023), prompting NBDA's June 2024 overhaul to a ₹25 lakh graded cap.",
+      "sourceUrl": "https://www.nbdanewdelhi.com/assets/uploads/pdf/115_Press_Release_Amendments_to_News_Broadcasting_Digital_Standards_Regulations_(1).pdf"
+    },
+    {
+      "id": "link-mf-11",
+      "source": "mib",
+      "target": "bbc",
+      "relationship": "BLOCKED_UNDER_SECTION_69A",
+      "description": "MIB invoked Section 69A of the IT Act and IT Rules 2021 in January 2023 to block YouTube videos and tweets sharing 'India: The Modi Question'.",
+      "sourceUrl": "https://www.thehindu.com/news/national/ib-ministry-orders-blocking-of-bbc-documentary-india-the-modi-question-critical-of-pm-modi-on-youtube-twitter/article66416654.ece"
+    },
+    {
+      "id": "link-mf-12",
+      "source": "income-tax-dept",
+      "target": "bbc",
+      "relationship": "CONDUCTED_TAX_SURVEY",
+      "description": "I-T Department conducted a 3-day Section 133A survey at BBC Delhi/Mumbai offices in Feb 2023 alleging transfer-pricing discrepancies and unpaid TDS on seconded staff.",
+      "sourceUrl": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1900214&reg=48&lang=2"
+    },
+    {
+      "id": "link-mf-13",
+      "source": "supreme-court-india",
+      "target": "newsclick",
+      "relationship": "QUASHED_UAPA_ARREST",
+      "description": "On May 15, 2024, the Supreme Court declared NewsClick founder Prabir Purkayastha's Oct 2023 arrest invalid under Article 22(1) and ordered his release.",
+      "sourceUrl": "https://www.thehindu.com/news/national/newsclick-founder-prabir-purkayasthas-arrest-invalid-orders-sc-directs-his-release-on-furnishing-of-bail-bonds/article68177596.ece"
+    },
+    {
+      "id": "link-mf-14",
+      "source": "dopt",
+      "target": "cic",
+      "relationship": "PRESCRIBED_RULES_AND_APPOINTMENTS",
+      "description": "Under RTI (Amendment) Act 2019, DoPT cut commissioner tenure to 3 years; CIC operated with 3 of 11 posts while 8 remained vacant in 2024–Jan 2025.",
+      "sourceUrl": "https://api.sci.gov.in/supremecourt/2019/32947/32947_2019_3_9_58311_Order_07-Jan-2025.pdf"
+    },
+    {
+      "id": "link-mf-15",
+      "source": "supreme-court-india",
+      "target": "dopt",
+      "relationship": "MANDATED_VACANCY_TIMELINES",
+      "description": "In Anjali Bhardwaj v. Union of India (2019–2025), Supreme Court directed DoPT to submit binding selection timelines and public search-committee records.",
+      "sourceUrl": "https://api.sci.gov.in/supremecourt/2019/32947/32947_2019_3_9_58311_Order_07-Jan-2025.pdf"
+    },
+    {
+      "id": "link-mf-16",
+      "source": "satark-nagrik-sangathan",
+      "target": "cic",
+      "relationship": "AUDITED_BACKLOG_AND_VACANCIES",
+      "description": "SNS 2023–24 Report Card documented 4,05,509 pending appeals across 29 commissions, 7 defunct SICs, and 8 vacant CIC seats as of June–Oct 2024.",
+      "sourceUrl": "https://www.snsindia.org/wp-content/uploads/2025/02/RC2024.pdf"
+    }
+  ]
+}

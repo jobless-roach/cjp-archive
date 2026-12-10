@@ -1,0 +1,24 @@
+# deps and build output
+node_modules/
+dist/
+.wrangler/
+
+# local tooling and private notes (never publish)
+.claude/
+_private/
+legacy/
+work-dump*.txt
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# research: only the inputs the build reads are public.
+# Agent notes, caches, scratch scripts and downloaded PDFs stay local.
+research/*
+!research/cases/
+!research/canonical-entities.json
+!research/charts*.json
+!research/connections*.json

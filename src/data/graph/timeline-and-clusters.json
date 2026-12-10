@@ -1,0 +1,2632 @@
+{
+  "generatedAt": "2026-12-07T14:10:00.000Z",
+  "timeline": [
+    {
+      "id": "fcra-retrospective-amendments-corporate-cap::tl-1",
+      "date": "2014-03-28",
+      "sortKey": "2014-03-28",
+      "caseId": "fcra-retrospective-amendments-corporate-cap",
+      "caseTitle": "FCRA Retrospective Amendments (2016/2018) & Removal of 7.5% Corporate Profit Cap",
+      "domain": "electoral-bonds",
+      "title": "Delhi HC rules BJP & INC violated FCRA via Vedanta donations",
+      "description": "Division Bench holds Sterlite and Sesa Goa constituted 'foreign sources' under FCRA 1976 and directs Centre/ECI action within six months.",
+      "sourceUrl": "http://adrindia.org/media/adr-in-news/vedanta-donation-congress-bjp-violated-fcra-delhi-hc",
+      "sourcePublisher": "Association for Democratic Reforms (Media Archive)"
+    },
+    {
+      "id": "corporate-media-consolidation-ndtv-jiostar::tl-1",
+      "date": "2014-08-12",
+      "sortKey": "2014-08-12",
+      "caseId": "corporate-media-consolidation-ndtv-jiostar",
+      "caseTitle": "Corporate Media Consolidation: Adani–NDTV Takeover & Reliance–Disney JioStar Merger",
+      "domain": "media-framing",
+      "title": "TRAI issues Recommendations on Media Ownership",
+      "description": "TRAI submits recommendations to the I&B Ministry proposing cross-media concentration thresholds (HHI) and corporate control disclosure norms.",
+      "sourceUrl": "https://www.trai.gov.in/sites/default/files/2024-09/Recommendations_on_Media_Ownership.pdf",
+      "sourcePublisher": "Telecom Regulatory Authority of India (TRAI)"
+    },
+    {
+      "id": "rafale-fighter-jet-procurement::tl-1",
+      "date": "2015-04-10",
+      "sortKey": "2015-04-10",
+      "caseId": "rafale-fighter-jet-procurement",
+      "caseTitle": "36 Rafale Fighter Jet Inter-Governmental Procurement",
+      "domain": "procurement-contracts",
+      "title": "PM announces 36-jet Rafale IGA in Paris",
+      "description": "During an official visit to France, PM Narendra Modi announces India will procure 36 Rafale fighter jets in fly-away condition via an Inter-Governmental Agreement, superseding the stalled 126-jet MMRCA tender.",
+      "sourceUrl": "https://indiankanoon.org/doc/95183857/",
+      "sourcePublisher": "Supreme Court of India / Indian Kanoon"
+    },
+    {
+      "id": "mp-vyapam-cbi-and-patwari-exam-controversy::tl-1",
+      "date": "2015-07-07",
+      "sortKey": "2015-07-07",
+      "caseId": "mp-vyapam-cbi-and-patwari-exam-controversy",
+      "caseTitle": "Madhya Pradesh Vyapam CBI Probe & 2023 Patwari Recruitment Controversy",
+      "domain": "agencies-states",
+      "title": "CM Shivraj Singh Chouhan Requests CBI Probe into Vyapam",
+      "description": "Amid national outcry over linked deaths and Supreme Court petitions, MP Chief Minister agrees to seek a CBI takeover.",
+      "sourceUrl": "https://indianexpress.com/article/india/india-others/after-public-outcry-shivraj-singh-chouhan-requests-for-cbi-probe-into-vyapam-scam/",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "rafale-fighter-jet-procurement::tl-2",
+      "date": "2015-11-24",
+      "sortKey": "2015-11-24",
+      "caseId": "rafale-fighter-jet-procurement",
+      "caseTitle": "36 Rafale Fighter Jet Inter-Governmental Procurement",
+      "domain": "procurement-contracts",
+      "title": "MoD internal note flags PMO parallel negotiations",
+      "description": "Internal Ministry of Defence note later published by The Hindu objects that parallel parleys by the PMO weakened the negotiating position of the MoD and Indian Negotiating Team.",
+      "sourceUrl": "https://www.thehindu.com/news/national/defence-ministry-protested-against-pmo-undermining-rafale-negotiations/article61543714.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "fcra-retrospective-amendments-corporate-cap::tl-2",
+      "date": "2016-05-14",
+      "sortKey": "2016-05-14",
+      "caseId": "fcra-retrospective-amendments-corporate-cap",
+      "caseTitle": "FCRA Retrospective Amendments (2016/2018) & Removal of 7.5% Corporate Profit Cap",
+      "domain": "electoral-bonds",
+      "title": "Finance Act, 2016 amends FCRA back to 2010",
+      "description": "Section 236 modifies 'foreign source' definition retrospectively from September 26, 2010 via Money Bill.",
+      "sourceUrl": "https://www.scobserver.in/wp-content/uploads/2021/10/fin-act2016.pdf",
+      "sourcePublisher": "Government of India (via Supreme Court Observer)"
+    },
+    {
+      "id": "cbc-state-advertising-and-press-freedom-index::tl-1",
+      "date": "2016-06-10",
+      "sortKey": "2016-06-10",
+      "caseId": "cbc-state-advertising-and-press-freedom-index",
+      "caseTitle": "CBC State Advertising Spend, Newspaper Empanelment & Press Freedom Disputes",
+      "domain": "media-framing",
+      "title": "I&B Ministry notifies Print Media Advertisement Policy",
+      "description": "Introduces a 100-mark objective scoring system covering ABC/RNI circulation, EPF compliance, pages, wire services, printing press ownership, and PCI subscription.",
+      "sourceUrl": "https://www.pib.gov.in/newsite/PrintRelease.aspx?relid=146099&reg=48&lang=2",
+      "sourcePublisher": "Press Information Bureau (Ministry of I&B)"
+    },
+    {
+      "id": "rafale-fighter-jet-procurement::tl-3",
+      "date": "2016-09-23",
+      "sortKey": "2016-09-23",
+      "caseId": "rafale-fighter-jet-procurement",
+      "caseTitle": "36 Rafale Fighter Jet Inter-Governmental Procurement",
+      "domain": "procurement-contracts",
+      "title": "India and France sign €7.87 billion Rafale IGA",
+      "description": "Inter-Governmental Agreement for 36 Rafale aircraft, weapons, and India-Specific Enhancements signed in New Delhi, governed by Article 10 classified-information protections.",
+      "sourceUrl": "https://www.humanrightsinitiative.org/download/C&AG-AirForce-CapitalAcq-PerfAudit-Report3-2019.pdf",
+      "sourcePublisher": "Comptroller and Auditor General of India (via CHRI Archive)"
+    },
+    {
+      "id": "fcra-retrospective-amendments-corporate-cap::tl-3",
+      "date": "2017-03-31",
+      "sortKey": "2017-03-31",
+      "caseId": "fcra-retrospective-amendments-corporate-cap",
+      "caseTitle": "FCRA Retrospective Amendments (2016/2018) & Removal of 7.5% Corporate Profit Cap",
+      "domain": "electoral-bonds",
+      "title": "Finance Act, 2017 removes 7.5% corporate donation cap",
+      "description": "Amends Section 182 of Companies Act, 2013 to permit unlimited corporate political contributions and remove recipient party disclosure.",
+      "sourceUrl": "https://www.adrindia.org/content/electoral-bonds-case-how-going-back-way-forward",
+      "sourcePublisher": "Association for Democratic Reforms"
+    },
+    {
+      "id": "sc-strikes-down-electoral-bonds::tl-1",
+      "date": "2017-03-31",
+      "sortKey": "2017-03-31",
+      "caseId": "sc-strikes-down-electoral-bonds",
+      "caseTitle": "Supreme Court Strikes Down Electoral Bonds Scheme & Mandates SBI–ECI Disclosure",
+      "domain": "electoral-bonds",
+      "title": "Finance Act, 2017 receives Presidential Assent",
+      "description": "Enacted amendments to the RBI Act, Income Tax Act, Representation of the People Act, and Companies Act Section 182 to enable Electoral Bonds.",
+      "sourceUrl": "https://www.thehindu.com/news/national/the-legality-of-the-electoral-bonds-scheme-explained/article67461007.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "udan-regional-connectivity-sustainability-audit::tl-1",
+      "date": "2017-04-27",
+      "sortKey": "2017-04-27",
+      "caseId": "udan-regional-connectivity-sustainability-audit",
+      "caseTitle": "UDAN Regional Connectivity Scheme Viability & Route Attrition Audit",
+      "domain": "cag-infrastructure",
+      "title": "First UDAN flight flagged off from Shimla Airport",
+      "description": "Inaugural Regional Connectivity Scheme flight operates on the Shimla–Delhi sector under UDAN-1.",
+      "sourceUrl": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.22-English-064d5dc4be9bf67.48739275.pdf",
+      "sourcePublisher": "Comptroller and Auditor General of India (CAG)"
+    },
+    {
+      "id": "swadesh-darshan-ayodhya-development-audit::tl-1",
+      "date": "2017-09-27",
+      "sortKey": "2017-09-27",
+      "caseId": "swadesh-darshan-ayodhya-development-audit",
+      "caseTitle": "Swadesh Darshan Scheme & Ayodhya Development Project Audit",
+      "domain": "cag-infrastructure",
+      "title": "Ayodhya Ramayana Circuit sanctioned under Swadesh Darshan",
+      "description": "Ministry of Tourism sanctions Ayodhya development works under the Ramayana Circuit at an approved cost of ₹127.21 crore (with ₹115.46 crore subsequently released).",
+      "sourceUrl": "https://www.financialexpress.com/india-news/cag-flags-undue-benefits-to-contractors-in-ayodhya-development-project/3207550/",
+      "sourcePublisher": "The Financial Express"
+    },
+    {
+      "id": "bharatmala-phase1-cost-overruns-escrow-tendering::tl-1",
+      "date": "2017-10-24",
+      "sortKey": "2017-10-24",
+      "caseId": "bharatmala-phase1-cost-overruns-escrow-tendering",
+      "caseTitle": "Bharatmala Pariyojana Phase-I Cost Overruns, Escrow & Toll Audits",
+      "domain": "cag-infrastructure",
+      "title": "CCEA approves Bharatmala Pariyojana Phase-I",
+      "description": "Union Cabinet approves Phase-I covering 34,800 km at an estimated ₹5,35,000 crore outlay (notified in PIB summary on 18 Dec 2017).",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1513060",
+      "sourcePublisher": "Press Information Bureau (Ministry of Road Transport & Highways)"
+    },
+    {
+      "id": "dwarka-expressway-cost-escalation::tl-1",
+      "date": "2017-10-24",
+      "sortKey": "2017-10-24",
+      "caseId": "dwarka-expressway-cost-escalation",
+      "caseTitle": "Dwarka Expressway (NH-248BB) Cost Escalation",
+      "domain": "cag-infrastructure",
+      "title": "CCEA approves Bharatmala Pariyojana Phase-I",
+      "description": "Cabinet Committee on Economic Affairs approves Phase-I of Bharatmala Pariyojana for 34,800 km at a ₹5,35,000 crore outlay, using ₹18.20 Cr/km normative cost for National Corridors Efficiency Improvement.",
+      "sourceUrl": "https://cag.gov.in/en/audit-report/details/119177",
+      "sourcePublisher": "Comptroller and Auditor General of India (CAG)"
+    },
+    {
+      "id": "mp-vyapam-cbi-and-patwari-exam-controversy::tl-2",
+      "date": "2017-10-31",
+      "sortKey": "2017-10-31",
+      "caseId": "mp-vyapam-cbi-and-patwari-exam-controversy",
+      "caseTitle": "Madhya Pradesh Vyapam CBI Probe & 2023 Patwari Recruitment Controversy",
+      "domain": "agencies-states",
+      "title": "CBI Files 490-Accused Chargesheet & Clears Hard-Disk Claims",
+      "description": "Based on CFSL forensic analysis, CBI reports the seized Vyapam hard disk was untampered and contained no authentic 'CM' files.",
+      "sourceUrl": "https://m.rediff.com/news/report/vyapam-scam-cbi-files-chargesheet-gives-virtual-clean-chit-to-mp-cm/20171031.htm",
+      "sourcePublisher": "Rediff.com"
+    },
+    {
+      "id": "maharashtra-agency-closures-and-realignments::tl-1",
+      "date": "2017-12-22",
+      "sortKey": "2017-12-22",
+      "caseId": "maharashtra-agency-closures-and-realignments",
+      "caseTitle": "Maharashtra Agency Probe Closures & Coalition Realignments",
+      "domain": "agencies-states",
+      "title": "Bombay HC Quashes Governor's Sanction Against Ashok Chavan",
+      "description": "High Court sets aside 2016 Adarsh sanction holding CBI presented no fresh admissible evidence beyond what was rejected in 2013; Chavan later joins BJP in Feb 2024.",
+      "sourceUrl": "https://www.livelaw.in/bombay-hc-set-aside-guvs-sanction-ashok-chavan-adarsh-scam-case-read-judgment",
+      "sourcePublisher": "LiveLaw"
+    },
+    {
+      "id": "sc-strikes-down-electoral-bonds::tl-2",
+      "date": "2018-01-02",
+      "sortKey": "2018-01-02",
+      "caseId": "sc-strikes-down-electoral-bonds",
+      "caseTitle": "Supreme Court Strikes Down Electoral Bonds Scheme & Mandates SBI–ECI Disclosure",
+      "domain": "electoral-bonds",
+      "title": "Electoral Bond Scheme 2018 notified",
+      "description": "Ministry of Finance notified Gazette S.O. 29(E) establishing bearer bonds in denominations up to ₹1 crore sold exclusively through designated SBI branches.",
+      "sourceUrl": "https://www.scobserver.in/wp-content/uploads/2021/10/Electoral-Bonds-Scheme-2018.pdf",
+      "sourcePublisher": "Ministry of Finance (via Supreme Court Observer)"
+    },
+    {
+      "id": "party-wise-redemptions-donor-concentration::tl-1",
+      "date": "2018-01-03",
+      "sortKey": "2018-01-03",
+      "caseId": "party-wise-redemptions-donor-concentration",
+      "caseTitle": "Party-Wise Bond Concentration, Unmatched Pre-2019 Tranches & Low-Profit Donors",
+      "domain": "electoral-bonds",
+      "title": "Amit Shah defends Electoral Bonds as reform",
+      "description": "BJP President Amit Shah states Electoral Bonds reflect the government's resolve to eliminate cash black money and reform election funding.",
+      "sourceUrl": "https://economictimes.indiatimes.com/news/politics-and-nation/bonds-underline-govts-resolve-for-electoral-reforms-amit-shah/articleshow/62341893.cms?from=mdr",
+      "sourcePublisher": "The Economic Times"
+    },
+    {
+      "id": "rafale-fighter-jet-procurement::tl-4",
+      "date": "2018-02-07",
+      "sortKey": "2018-02-07",
+      "caseId": "rafale-fighter-jet-procurement",
+      "caseTitle": "36 Rafale Fighter Jet Inter-Governmental Procurement",
+      "domain": "procurement-contracts",
+      "title": "MoD cites bilateral secrecy against detailed price disclosure",
+      "description": "PIB Press Release PRID 1519514 states that disclosing itemised Rafale pricing would compromise national security and breach the India–France security agreement.",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1519514&reg=48&lang=2",
+      "sourcePublisher": "Press Information Bureau / Ministry of Defence"
+    },
+    {
+      "id": "fcra-retrospective-amendments-corporate-cap::tl-4",
+      "date": "2018-03-07",
+      "sortKey": "2018-03-07",
+      "caseId": "fcra-retrospective-amendments-corporate-cap",
+      "caseTitle": "FCRA Retrospective Amendments (2016/2018) & Removal of 7.5% Corporate Profit Cap",
+      "domain": "electoral-bonds",
+      "title": "MHA defends 2018 retrospective FCRA clause",
+      "description": "Ministry of Home Affairs issues PIB release explaining Clause 217 (Section 220) extending FCRA amendment back to August 5, 1976.",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1522983&reg=48&lang=2",
+      "sourcePublisher": "Press Information Bureau (Ministry of Home Affairs)"
+    },
+    {
+      "id": "fcra-retrospective-amendments-corporate-cap::tl-5",
+      "date": "2018-03-29",
+      "sortKey": "2018-03-29",
+      "caseId": "fcra-retrospective-amendments-corporate-cap",
+      "caseTitle": "FCRA Retrospective Amendments (2016/2018) & Removal of 7.5% Corporate Profit Cap",
+      "domain": "electoral-bonds",
+      "title": "Finance Act, 2018 receives Presidential Assent",
+      "description": "Enacts Section 220, retroactively condoning pre-2010 corporate foreign-subsidiary donations back to 1976.",
+      "sourceUrl": "https://thewire.in/politics/finance-bill-seeks-amend-fcra-condone-illegal-donations-bjp-congress-received-foreign-companies",
+      "sourcePublisher": "The Wire"
+    },
+    {
+      "id": "ayushman-bharat-pmjay-beneficiary-audit::tl-1",
+      "date": "2018-09-23",
+      "sortKey": "2018-09-23",
+      "caseId": "ayushman-bharat-pmjay-beneficiary-audit",
+      "caseTitle": "Ayushman Bharat (PM-JAY) Beneficiary Verification & Claims Audit",
+      "domain": "cag-infrastructure",
+      "title": "Ayushman Bharat PM-JAY launched nationwide",
+      "description": "PM Narendra Modi launches AB-PMJAY in Ranchi covering 10.74 crore vulnerable families (50 crore individuals) up to ₹5 lakh per family per year.",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1546948",
+      "sourcePublisher": "Press Information Bureau (Ministry of Health & Family Welfare)"
+    },
+    {
+      "id": "pharma-infra-bonds-regulatory-windows::tl-1",
+      "date": "2018-10-26",
+      "sortKey": "2018-10-26",
+      "caseId": "pharma-infra-bonds-regulatory-windows",
+      "caseTitle": "Pharmaceutical & Infrastructure Firms Buying Bonds Around Arrests, Raids & Tender Windows",
+      "domain": "electoral-bonds",
+      "title": "Income Tax raids on Navayuga Engineering",
+      "description": "I-T Department conducts searches at Navayuga Engineering offices in Hyderabad and Visakhapatnam; six months later (April 2019) Navayuga buys ₹30 Cr in bonds.",
+      "sourceUrl": "https://scroll.in/article/1065221/telangana-andhra-firm-bought-bonds-worth-rs-55-crore-six-months-after-tax-raids",
+      "sourcePublisher": "Scroll.in"
+    },
+    {
+      "id": "aai-six-airports-privatization::tl-1",
+      "date": "2018-11-08",
+      "sortKey": "2018-11-08",
+      "caseId": "aai-six-airports-privatization",
+      "caseTitle": "Privatization of Six AAI Airports & Inter-Ministerial Objections",
+      "domain": "procurement-contracts",
+      "title": "Union Cabinet approves PPP leasing of 6 AAI airports",
+      "description": "Union Cabinet grants in-principle approval to lease Ahmedabad, Lucknow, Mangaluru, Jaipur, Guwahati, and Thiruvananthapuram airports under 50-year PPP concessions.",
+      "sourceUrl": "https://scroll.in/latest/984105/adani-group-won-six-airport-bids-despite-finance-ministry-niti-aayogs-objections-indian-express",
+      "sourcePublisher": "Scroll.in"
+    },
+    {
+      "id": "aai-six-airports-privatization::tl-2",
+      "date": "2018-12-10",
+      "sortKey": "2018-12-10",
+      "caseId": "aai-six-airports-privatization",
+      "caseTitle": "Privatization of Six AAI Airports & Inter-Ministerial Objections",
+      "domain": "procurement-contracts",
+      "title": "DEA & NITI Aayog record risk notes ahead of PPPAC",
+      "description": "DEA recommends capping single-bidder awards at two airports while NITI Aayog flags technical capacity risks; PPPAC clears RFP on December 11 without adopting the cap.",
+      "sourceUrl": "https://indianexpress.com/article/business/adani-airports-finance-ministry-niti-aayog-7146853/",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "rafale-fighter-jet-procurement::tl-5",
+      "date": "2018-12-14",
+      "sortKey": "2018-12-14",
+      "caseId": "rafale-fighter-jet-procurement",
+      "caseTitle": "36 Rafale Fighter Jet Inter-Governmental Procurement",
+      "domain": "procurement-contracts",
+      "title": "Supreme Court dismisses PILs seeking probe",
+      "description": "Three-judge bench in Manohar Lal Sharma v. Narendra Damodardas Modi declines to order a court-monitored inquiry into decision-making, pricing, or offset selection.",
+      "sourceUrl": "https://indiankanoon.org/doc/95183857/",
+      "sourcePublisher": "Supreme Court of India / Indian Kanoon"
+    },
+    {
+      "id": "rafale-fighter-jet-procurement::tl-6",
+      "date": "2019-02-08",
+      "sortKey": "2019-02-08",
+      "caseId": "rafale-fighter-jet-procurement",
+      "caseTitle": "36 Rafale Fighter Jet Inter-Governmental Procurement",
+      "domain": "procurement-contracts",
+      "title": "The Hindu publishes leaked MoD dissent records",
+      "description": "N. Ram's investigation reveals November 2015 MoD objections to PMO parallel talks and INT domain-expert dissents on pricing and guarantee waivers.",
+      "sourceUrl": "https://www.thehindu.com/news/national/defence-ministry-protested-against-pmo-undermining-rafale-negotiations/article61543714.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "rafale-fighter-jet-procurement::tl-7",
+      "date": "2019-02-13",
+      "sortKey": "2019-02-13",
+      "caseId": "rafale-fighter-jet-procurement",
+      "caseTitle": "36 Rafale Fighter Jet Inter-Governmental Procurement",
+      "domain": "procurement-contracts",
+      "title": "CAG Report No. 3 of 2019 tabled in Parliament",
+      "description": "CAG performance audit calculates 2.86% overall price saving and 17.08% ISE savings versus audit-aligned 2007 MMRCA bid, while noting bank-guarantee waiver gains for Dassault.",
+      "sourceUrl": "https://www.humanrightsinitiative.org/download/C&AG-AirForce-CapitalAcq-PerfAudit-Report3-2019.pdf",
+      "sourcePublisher": "Comptroller and Auditor General of India (via CHRI Archive)"
+    },
+    {
+      "id": "rti-amendment-2019-and-commission-vacancies::tl-1",
+      "date": "2019-02-15",
+      "sortKey": "2019-02-15",
+      "caseId": "rti-amendment-2019-and-commission-vacancies",
+      "caseTitle": "RTI (Amendment) Act 2019, DPDP Section 8(1)(j) Revision & Commission Vacancies",
+      "domain": "media-framing",
+      "title": "Supreme Court issues landmark vacancy judgment in Anjali Bhardwaj",
+      "description": "Court directs Union and State governments to initiate Information Commissioner appointments 1–2 months prior to vacancies and publish search criteria.",
+      "sourceUrl": "https://indiankanoon.org/doc/125167281/",
+      "sourcePublisher": "Supreme Court of India (via Indian Kanoon)"
+    },
+    {
+      "id": "aai-six-airports-privatization::tl-3",
+      "date": "2019-02-25",
+      "sortKey": "2019-02-25",
+      "caseId": "aai-six-airports-privatization",
+      "caseTitle": "Privatization of Six AAI Airports & Inter-Ministerial Objections",
+      "domain": "procurement-contracts",
+      "title": "Adani Enterprises wins all six airport bids",
+      "description": "Opening of financial bids places Adani Enterprises as highest Per Passenger Fee bidder across all six airports (₹115–₹177 per passenger).",
+      "sourceUrl": "https://indianexpress.com/article/business/adani-airports-finance-ministry-niti-aayog-7146853/",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "top-donors-ed-it-raids-timeline::tl-1",
+      "date": "2019-04-16",
+      "sortKey": "2019-04-16",
+      "caseId": "top-donors-ed-it-raids-timeline",
+      "caseTitle": "Top Bond Purchasers & Central Agency Investigation / Contract Timelines",
+      "domain": "electoral-bonds",
+      "title": "Vedanta begins Electoral Bond purchases",
+      "description": "Vedanta purchases an initial ₹39.65 Cr tranche (eventually totaling ₹400.65 Cr across BJP, INC, and BJD) alongside Rajasthan oil/gas regulatory clearances.",
+      "sourceUrl": "https://m.thewire.in/article/politics/mining-giant-vedanta-bought-electoral-bonds-worth-rs-400-65-crore",
+      "sourcePublisher": "The Wire"
+    },
+    {
+      "id": "cbc-state-advertising-and-press-freedom-index::tl-2",
+      "date": "2019-06-28",
+      "sortKey": "2019-06-28",
+      "caseId": "cbc-state-advertising-and-press-freedom-index",
+      "caseTitle": "CBC State Advertising Spend, Newspaper Empanelment & Press Freedom Disputes",
+      "domain": "media-framing",
+      "title": "Ad-freeze reports hit Times Group, ABP Group & The Hindu",
+      "description": "Investigative reports document central DAVP ad slowdowns/freezes affecting major newspapers following critical coverage, prompting Lok Sabha protests.",
+      "sourceUrl": "https://scroll.in/latest/928790/centre-freezes-advertisements-to-the-times-group-abp-group-and-the-hindu-report",
+      "sourcePublisher": "Scroll.in"
+    },
+    {
+      "id": "rti-amendment-2019-and-commission-vacancies::tl-2",
+      "date": "2019-07-25",
+      "sortKey": "2019-07-25",
+      "caseId": "rti-amendment-2019-and-commission-vacancies",
+      "caseTitle": "RTI (Amendment) Act 2019, DPDP Section 8(1)(j) Revision & Commission Vacancies",
+      "domain": "media-framing",
+      "title": "Parliament passes Right to Information (Amendment) Bill, 2019",
+      "description": "Following Lok Sabha passage (July 22), Rajya Sabha clears the Bill removing statutory fixed 5-year tenures and Election Commissioner salary parity.",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1580352&reg=48&lang=2",
+      "sourcePublisher": "Press Information Bureau (Ministry of Personnel, Public Grievances & Pensions)"
+    },
+    {
+      "id": "ed-cbi-political-crossovers-and-pmla-convictions::tl-1",
+      "date": "2019-08-01",
+      "sortKey": "2019-08-01",
+      "caseId": "ed-cbi-political-crossovers-and-pmla-convictions",
+      "caseTitle": "Central Agency Probes, Political Crossovers & PMLA Conviction Disclosures",
+      "domain": "agencies-states",
+      "title": "Finance (No. 2) Act, 2019 PMLA Closure Proviso Enforced",
+      "description": "Insertion of proviso to Section 44(1)(b) of PMLA requires ED to file formal Closure Reports before Special Courts where no money-laundering offence is made out (93 such closures filed through Dec 2025).",
+      "sourceUrl": "https://sansad.in/getFile/annex/270/AU412_Jc0wMc.pdf?source=pqars",
+      "sourcePublisher": "Parliament of India / Ministry of Finance"
+    },
+    {
+      "id": "top-donors-ed-it-raids-timeline::tl-2",
+      "date": "2019-10-11",
+      "sortKey": "2019-10-11",
+      "caseId": "top-donors-ed-it-raids-timeline",
+      "caseTitle": "Top Bond Purchasers & Central Agency Investigation / Contract Timelines",
+      "domain": "electoral-bonds",
+      "title": "Income Tax officials inspect MEIL headquarters",
+      "description": "I-T Department conducts financial inspections at MEIL's Hyderabad head office, which MEIL terms a routine verification.",
+      "sourceUrl": "https://www.thehindu.com/news/cities/Hyderabad/it-officials-inspect-meil-head-office/article29660193.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "adani-regulatory-probes-hindenburg-doj::tl-1",
+      "date": "2019-10-17",
+      "sortKey": "2019-10-17",
+      "caseId": "adani-regulatory-probes-hindenburg-doj",
+      "caseTitle": "Adani Group: DRI Coal Probes, Hindenburg/OCCRP, SEBI & U.S. DOJ Proceedings",
+      "domain": "procurement-contracts",
+      "title": "Bombay High Court quashes DRI Letters Rogatory in coal probe",
+      "description": "Following DRI's 2016 General Alert Circular on ~₹29,000 crore coal import valuation across ~40 firms, Bombay High Court rules in favour of Adani Enterprises and quashes overseas Letters Rogatory.",
+      "sourceUrl": "https://indianexpress.com/article/business/companies/dris-29000-cr-coal-case-bombay-hc-rules-in-favour-of-adani-enterprises-6074433/",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "rti-amendment-2019-and-commission-vacancies::tl-3",
+      "date": "2019-10-24",
+      "sortKey": "2019-10-24",
+      "caseId": "rti-amendment-2019-and-commission-vacancies",
+      "caseTitle": "RTI (Amendment) Act 2019, DPDP Section 8(1)(j) Revision & Commission Vacancies",
+      "domain": "media-framing",
+      "title": "Centre notifies RTI Rules cutting commissioner tenure to 3 years",
+      "description": "DoPT rules prescribe a 3-year tenure (subject to age 65 cap) and executive-determined pay for Central and State Information Commissioners.",
+      "sourceUrl": "https://prsindia.org/billtrack/the-right-to-information-amendment-bill-2019",
+      "sourcePublisher": "PRS Legislative Research"
+    },
+    {
+      "id": "rafale-fighter-jet-procurement::tl-8",
+      "date": "2019-11-14",
+      "sortKey": "2019-11-14",
+      "caseId": "rafale-fighter-jet-procurement",
+      "caseTitle": "36 Rafale Fighter Jet Inter-Governmental Procurement",
+      "domain": "procurement-contracts",
+      "title": "Supreme Court dismisses Rafale review petitions",
+      "description": "Apex court rejects review petitions in Yashwant Sinha v. CBI; MoD welcomes verdict via PIB Release PRID 1591674.",
+      "sourceUrl": "https://indiankanoon.org/doc/26499003/",
+      "sourcePublisher": "Supreme Court of India / Indian Kanoon"
+    },
+    {
+      "id": "mp-vyapam-cbi-and-patwari-exam-controversy::tl-3",
+      "date": "2020-01-04",
+      "sortKey": "2020-01-04",
+      "caseId": "mp-vyapam-cbi-and-patwari-exam-controversy",
+      "caseTitle": "Madhya Pradesh Vyapam CBI Probe & 2023 Patwari Recruitment Controversy",
+      "domain": "agencies-states",
+      "title": "CBI Crosses 94 Convictions Across Vyapam Special Trials",
+      "description": "Across 155 registered FIRs, Special CBI Courts in Madhya Pradesh convict 94+ accused over four years of prosecution.",
+      "sourceUrl": "https://www.thehindu.com/news/national/vyapam-scam-cbi-has-secured-94-convictions-in-four-years/article30480652.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "pm-cares-fund-transparency-rti::tl-1",
+      "date": "2020-03-27",
+      "sortKey": "2020-03-27",
+      "caseId": "pm-cares-fund-transparency-rti",
+      "caseTitle": "PM CARES Fund: Legal Status, RTI Exclusion & Audited Corpus",
+      "domain": "procurement-contracts",
+      "title": "PM CARES Fund registered as a public charitable trust",
+      "description": "Trust deed registered with the Prime Minister as ex-officio Chairperson and Defence, Home, and Finance Ministers as trustees; ₹3,076.62 Cr received by March 31, 2020.",
+      "sourceUrl": "https://pmcares.gov.in/assets/pdf/Audited_Statement_2020_21.pdf",
+      "sourcePublisher": "PM CARES Fund Official Portal (SARC & Associates)"
+    },
+    {
+      "id": "pm-cares-fund-transparency-rti::tl-2",
+      "date": "2020-08-18",
+      "sortKey": "2020-08-18",
+      "caseId": "pm-cares-fund-transparency-rti",
+      "caseTitle": "PM CARES Fund: Legal Status, RTI Exclusion & Audited Corpus",
+      "domain": "procurement-contracts",
+      "title": "Supreme Court declines NDRF transfer in CPIL v. Union of India",
+      "description": "Three-judge bench rules PM CARES is a separate charitable trust from the statutory NDRF and declines to direct CAG audit or fund transfer.",
+      "sourceUrl": "https://indiankanoon.org/doc/143344903/",
+      "sourcePublisher": "Supreme Court of India / Indian Kanoon"
+    },
+    {
+      "id": "pm-cares-fund-transparency-rti::tl-3",
+      "date": "2020-08-19",
+      "sortKey": "2020-08-19",
+      "caseId": "pm-cares-fund-transparency-rti",
+      "caseTitle": "PM CARES Fund: Legal Status, RTI Exclusion & Audited Corpus",
+      "domain": "procurement-contracts",
+      "title": "Indian Express RTI finds ₹2,105 Cr from 38 PSUs",
+      "description": "Investigation compiling RTI replies from 38 public sector enterprises documents ₹2,105.38 crore contributed from CSR budgets and employee donations.",
+      "sourceUrl": "https://indianexpress.com/article/india/maharatnas-to-navratnas-38-psus-give-rs-2105-crore-from-csr-to-pm-cares-6560452/",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "nbdsa-broadcast-orders-sc-hate-speech::tl-1",
+      "date": "2020-09-15",
+      "sortKey": "2020-09-15",
+      "caseId": "nbdsa-broadcast-orders-sc-hate-speech",
+      "caseTitle": "NBDSA Orders, Judicial Rebuke of Broadcast Sensationalism & Fact-Check Audits",
+      "domain": "media-framing",
+      "title": "Supreme Court stays Sudarshan TV 'UPSC Jihad' episodes",
+      "description": "Three-judge bench in Firoz Iqbal Khan v. Union of India stays remaining episodes of Bindas Bol, observing it appeared intended to vilify Muslims.",
+      "sourceUrl": "https://indiankanoon.org/doc/5223823/",
+      "sourcePublisher": "Supreme Court of India (via Indian Kanoon)"
+    },
+    {
+      "id": "nbdsa-broadcast-orders-sc-hate-speech::tl-2",
+      "date": "2020-11-18",
+      "sortKey": "2020-11-18",
+      "caseId": "nbdsa-broadcast-orders-sc-hate-speech",
+      "caseTitle": "NBDSA Orders, Judicial Rebuke of Broadcast Sensationalism & Fact-Check Audits",
+      "domain": "media-framing",
+      "title": "I&B Ministry cautions Sudarshan TV under Programme Code",
+      "description": "MIB informs Supreme Court the programme was 'not in good taste, offensive and had the likelihood of promoting communal attitudes', directing moderation of future runs.",
+      "sourceUrl": "https://www.thehindu.com/news/national/sudarshan-tvs-bindas-bol-upsc-jihad-programme-is-offensive-says-ib-ministry/article33127976.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "aai-six-airports-privatization::tl-4",
+      "date": "2021-01-15",
+      "sortKey": "2021-01-15",
+      "caseId": "aai-six-airports-privatization",
+      "caseTitle": "Privatization of Six AAI Airports & Inter-Ministerial Objections",
+      "domain": "procurement-contracts",
+      "title": "The Indian Express publishes RTI investigation on DEA & NITI Aayog objections",
+      "description": "Report reveals internal DEA and NITI Aayog memos questioning single-bidder concentration and lack of prior airport-operating experience.",
+      "sourceUrl": "https://indianexpress.com/article/business/adani-airports-finance-ministry-niti-aayog-7146853/",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "aai-six-airports-privatization::tl-5",
+      "date": "2021-01-21",
+      "sortKey": "2021-01-21",
+      "caseId": "aai-six-airports-privatization",
+      "caseTitle": "Privatization of Six AAI Airports & Inter-Ministerial Objections",
+      "domain": "procurement-contracts",
+      "title": "Ministry of Civil Aviation issues PIB rebuttal",
+      "description": "MoCA release PRID 1690891 calls the report factually incorrect, citing 25 registered firms, 32 bids, and transparent e-tendering on Per Passenger Fee.",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1690891&reg=48&lang=2",
+      "sourcePublisher": "Press Information Bureau / Ministry of Civil Aviation"
+    },
+    {
+      "id": "rafale-fighter-jet-procurement::tl-9",
+      "date": "2021-04-05",
+      "sortKey": "2021-04-05",
+      "caseId": "rafale-fighter-jet-procurement",
+      "caseTitle": "36 Rafale Fighter Jet Inter-Governmental Procurement",
+      "domain": "procurement-contracts",
+      "title": "Mediapart reports €1 million AFA audit finding",
+      "description": "French portal Mediapart reports that French Anti-Corruption Agency (AFA) auditors flagged €1 million paid by Dassault for 50 unverified Rafale jet replica models.",
+      "sourceUrl": "https://www.thehindu.com/news/national/rafale-deal-french-anti-corruption-agency-afa-found-dassault-paid-1-million-euros-to-middleman-report/article34243196.ece",
+      "sourcePublisher": "The Hindu (citing Mediapart)"
+    },
+    {
+      "id": "karnataka-40-percent-commission-and-ksdl-lokayukta::tl-1",
+      "date": "2021-07-06",
+      "sortKey": "2021-07-06",
+      "caseId": "karnataka-40-percent-commission-and-ksdl-lokayukta",
+      "caseTitle": "Karnataka 40% Commission Allegations, Santosh Patil Case & KSDL Lokayukta Trap",
+      "domain": "agencies-states",
+      "title": "KSCA Writes to PM Modi Alleging 40% Kickbacks",
+      "description": "Karnataka State Contractors' Association president D. Kempanna submits a complaint alleging systemic commission demands on state public works.",
+      "sourceUrl": "https://www.thehindu.com/news/national/karnataka/karnataka-cm-siddaramaiah-receives-report-on-40-commission-allegations/article69324715.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "pegasus-spyware-procurement-sc-committee::tl-1",
+      "date": "2021-07-18",
+      "sortKey": "2021-07-18",
+      "caseId": "pegasus-spyware-procurement-sc-committee",
+      "caseTitle": "Pegasus Spyware Allegations, Defense Deal Claims & SC Technical Committee",
+      "domain": "procurement-contracts",
+      "title": "Pegasus Project published by The Wire & global consortium",
+      "description": "International media consortium led by Forbidden Stories, Amnesty Tech, and The Wire reports 300+ verified Indian numbers in a leaked NSO Group database.",
+      "sourceUrl": "https://m.thewire.in/article/media/revealed-how-the-wire-partners-cracked-pegasus-project-implications-india",
+      "sourcePublisher": "The Wire"
+    },
+    {
+      "id": "pegasus-spyware-procurement-sc-committee::tl-2",
+      "date": "2021-07-19",
+      "sortKey": "2021-07-19",
+      "caseId": "pegasus-spyware-procurement-sc-committee",
+      "caseTitle": "Pegasus Spyware Allegations, Defense Deal Claims & SC Technical Committee",
+      "domain": "procurement-contracts",
+      "title": "IT Minister denies unauthorized surveillance in Lok Sabha",
+      "description": "Ashwini Vaishnaw dismisses Pegasus Project reporting as sensational and asserts statutory interception protocols prevent illegal snooping.",
+      "sourceUrl": "https://www.indiatvnews.com/news/india/nyt-pegasus-report-congress-accuses-bjp-government-of-snooping-2022-01-29-757009",
+      "sourcePublisher": "India TV News"
+    },
+    {
+      "id": "bbc-documentary-blocking-and-media-tax-surveys::tl-1",
+      "date": "2021-07-24",
+      "sortKey": "2021-07-24",
+      "caseId": "bbc-documentary-blocking-and-media-tax-surveys",
+      "caseTitle": "Section 69A Blocking of BBC Documentary & Tax/Legal Surveys on News Outlets",
+      "domain": "media-framing",
+      "title": "I-T Department alleges ₹700 Cr tax evasion after Dainik Bhaskar searches",
+      "description": "Days after nationwide tax searches on Dainik Bhaskar following critical pandemic coverage, tax officials allege ₹700 Cr evasion.",
+      "sourceUrl": "https://scroll.in/latest/1001023/dainik-bhaskar-group-evaded-tax-worth-rs-700-crore-alleges-it-department-days-after-raids",
+      "sourcePublisher": "Scroll.in"
+    },
+    {
+      "id": "swadesh-darshan-ayodhya-development-audit::tl-2",
+      "date": "2021-09-01",
+      "sortKey": "2021-09-01",
+      "caseId": "swadesh-darshan-ayodhya-development-audit",
+      "caseTitle": "Swadesh Darshan Scheme & Ayodhya Development Project Audit",
+      "domain": "cag-infrastructure",
+      "title": "Reduced contractor performance guarantee accepted in Ayodhya",
+      "description": "At contract renewal in September 2021, UPRNN accepts a ₹1.86 crore performance guarantee instead of the mandatory 5% (₹3.11 crore) on a ₹62.17 crore contract without recorded reasons.",
+      "sourceUrl": "https://indianexpress.com/article/india/cag-undue-benefits-to-contractors-in-ayodhya-development-project-8886869/",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "bbc-documentary-blocking-and-media-tax-surveys::tl-2",
+      "date": "2021-09-21",
+      "sortKey": "2021-09-21",
+      "caseId": "bbc-documentary-blocking-and-media-tax-surveys",
+      "caseTitle": "Section 69A Blocking of BBC Documentary & Tax/Legal Surveys on News Outlets",
+      "domain": "media-framing",
+      "title": "Delhi HC records I-T undertaking in Newslaundry survey challenge",
+      "description": "Following Sept 2021 Section 133A survey, I-T Dept assures Delhi High Court seized editorial material is in safe custody and will not be leaked.",
+      "sourceUrl": "https://www.newslaundry.com/2021/09/21/it-dept-tells-high-court-that-material-seized-during-newslaundry-survey-is-in-safe-custody",
+      "sourcePublisher": "Newslaundry"
+    },
+    {
+      "id": "pm-cares-fund-transparency-rti::tl-4",
+      "date": "2021-09-23",
+      "sortKey": "2021-09-23",
+      "caseId": "pm-cares-fund-transparency-rti",
+      "caseTitle": "PM CARES Fund: Legal Status, RTI Exclusion & Audited Corpus",
+      "domain": "procurement-contracts",
+      "title": "PMO submits affidavit denying 'public authority' status in Delhi HC",
+      "description": "In Samyak Gangwal's petition, PMO under-secretary files affidavit stating PM CARES is not controlled or financed by government under RTI Section 2(h).",
+      "sourceUrl": "https://www.livelaw.in/news-updates/pm-cares-funds-no-public-authority-no-control-of-govt-delhi-hc-182269",
+      "sourcePublisher": "LiveLaw"
+    },
+    {
+      "id": "pharma-infra-bonds-regulatory-windows::tl-2",
+      "date": "2021-10-06",
+      "sortKey": "2021-10-06",
+      "caseId": "pharma-infra-bonds-regulatory-windows",
+      "caseTitle": "Pharmaceutical & Infrastructure Firms Buying Bonds Around Arrests, Raids & Tender Windows",
+      "domain": "electoral-bonds",
+      "title": "I-T searches on Hetero Pharma Group",
+      "description": "Income Tax raids across Hetero Pharma premises report ₹550 Cr unaccounted income and ₹142 Cr cash; group begins buying ₹60 Cr in bonds from April 2022.",
+      "sourceUrl": "https://indianexpress.com/article/india/of-26-companies-which-faced-agencies-heat-two-thirds-bought-electoral-bonds-after-a-knock-on-door-9232255/",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "pegasus-spyware-procurement-sc-committee::tl-3",
+      "date": "2021-10-27",
+      "sortKey": "2021-10-27",
+      "caseId": "pegasus-spyware-procurement-sc-committee",
+      "caseTitle": "Pegasus Spyware Allegations, Defense Deal Claims & SC Technical Committee",
+      "domain": "procurement-contracts",
+      "title": "Supreme Court appoints Justice R.V. Raveendran Technical Committee",
+      "description": "Bench led by CJI N.V. Ramana rejects blanket national-security plea in Manohar Lal Sharma v. Union of India and orders independent technical inquiry.",
+      "sourceUrl": "https://www.scobserver.in/cases/manohar-lal-sharma-v-union-of-india-pegasus-spyware-probe-case-background/",
+      "sourcePublisher": "Supreme Court Observer"
+    },
+    {
+      "id": "rafale-fighter-jet-procurement::tl-10",
+      "date": "2021-11-08",
+      "sortKey": "2021-11-08",
+      "caseId": "rafale-fighter-jet-procurement",
+      "caseTitle": "36 Rafale Fighter Jet Inter-Governmental Procurement",
+      "domain": "procurement-contracts",
+      "title": "French PNF judicial probe developments reported",
+      "description": "Following a June 2021 judicial inquiry opened by France's Parquet National Financier (PNF), Mediapart publishes alleged false-invoice documents reviewed by French prosecutors.",
+      "sourceUrl": "https://www.nationalheraldindia.com/india/new-evidence-of-kickbacks-in-rafale-deal-published-by-french-journal-mediapart",
+      "sourcePublisher": "National Herald (citing Mediapart)"
+    },
+    {
+      "id": "pegasus-spyware-procurement-sc-committee::tl-4",
+      "date": "2022-01-28",
+      "sortKey": "2022-01-28",
+      "caseId": "pegasus-spyware-procurement-sc-committee",
+      "caseTitle": "Pegasus Spyware Allegations, Defense Deal Claims & SC Technical Committee",
+      "domain": "procurement-contracts",
+      "title": "New York Times alleges Pegasus acquired in ~$2B 2017 deal",
+      "description": "NYT investigation claims India acquired Pegasus alongside missile systems in 2017; Indian ministers dismiss the report.",
+      "sourceUrl": "https://m.thewire.in/article/external-affairs/india-bought-pegasus-israel-nyt-report",
+      "sourcePublisher": "The Wire (summarizing The New York Times)"
+    },
+    {
+      "id": "top-donors-ed-it-raids-timeline::tl-3",
+      "date": "2022-04-02",
+      "sortKey": "2022-04-02",
+      "caseId": "top-donors-ed-it-raids-timeline",
+      "caseTitle": "Top Bond Purchasers & Central Agency Investigation / Contract Timelines",
+      "domain": "electoral-bonds",
+      "title": "ED attaches ₹409.92 Cr assets of Future Gaming",
+      "description": "Enforcement Directorate issues provisional PMLA attachment against Santiago Martin's Future Gaming; five days later (April 7, 2022) Future Gaming buys ₹100 Cr in bonds.",
+      "sourceUrl": "https://indianexpress.com/article/india/3-of-top-5-donors-bought-electoral-bonds-with-ed-and-i-t-knocking-on-their-door-9214783/",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "karnataka-40-percent-commission-and-ksdl-lokayukta::tl-2",
+      "date": "2022-04-12",
+      "sortKey": "2022-04-12",
+      "caseId": "karnataka-40-percent-commission-and-ksdl-lokayukta",
+      "caseTitle": "Karnataka 40% Commission Allegations, Santosh Patil Case & KSDL Lokayukta Trap",
+      "domain": "agencies-states",
+      "title": "Contractor Santosh Patil Suicide & Minister Resignation",
+      "description": "Contractor Santosh Patil dies in Udupi after accusing RDPR Minister K.S. Eshwarappa of 40% commission demands; Eshwarappa steps down.",
+      "sourceUrl": "https://www.thenewsminute.com/karnataka/cops-give-bjp-leader-eshwarappa-clean-chit-contractor-santhosh-patil-death-166044",
+      "sourcePublisher": "The News Minute"
+    },
+    {
+      "id": "karnataka-40-percent-commission-and-ksdl-lokayukta::tl-3",
+      "date": "2022-07-20",
+      "sortKey": "2022-07-20",
+      "caseId": "karnataka-40-percent-commission-and-ksdl-lokayukta",
+      "caseTitle": "Karnataka 40% Commission Allegations, Santosh Patil Case & KSDL Lokayukta Trap",
+      "domain": "agencies-states",
+      "title": "Udupi Police File 'B' Report Clearing Eshwarappa",
+      "description": "Investigators submit closure report stating lack of direct documentary or call-record evidence tying Eshwarappa to abetment of suicide.",
+      "sourceUrl": "https://www.thenewsminute.com/karnataka/cops-give-bjp-leader-eshwarappa-clean-chit-contractor-santhosh-patil-death-166044",
+      "sourcePublisher": "The News Minute"
+    },
+    {
+      "id": "cbc-state-advertising-and-press-freedom-index::tl-3",
+      "date": "2022-07-21",
+      "sortKey": "2022-07-21",
+      "caseId": "cbc-state-advertising-and-press-freedom-index",
+      "caseTitle": "CBC State Advertising Spend, Newspaper Empanelment & Press Freedom Disputes",
+      "domain": "media-framing",
+      "title": "Centre formally rejects RSF World Press Freedom Index in Parliament",
+      "description": "I&B Minister Anurag Thakur tells Parliament the government rejects RSF rankings due to very low sample size and non-transparent methodology.",
+      "sourceUrl": "https://www.theweek.in/news/india/2022/07/21/gov-rejects-world-press-freedom-index-findings-says-methodology-questionable-non-transparent.html",
+      "sourcePublisher": "The Week"
+    },
+    {
+      "id": "corporate-media-consolidation-ndtv-jiostar::tl-2",
+      "date": "2022-08-23",
+      "sortKey": "2022-08-23",
+      "caseId": "corporate-media-consolidation-ndtv-jiostar",
+      "caseTitle": "Corporate Media Consolidation: Adani–NDTV Takeover & Reliance–Disney JioStar Merger",
+      "domain": "media-framing",
+      "title": "Adani's AMG Media Networks acquires VCPL to trigger NDTV stake",
+      "description": "AMG Media Networks Ltd. acquires VCPL and exercises warrants in RRPR Holding for a 29.18% indirect stake in NDTV while announcing an open offer.",
+      "sourceUrl": "https://www.adani.com/newsroom/media-releases/amg-media-networks-limited-to-indirectly-acquire-2918-stake-in-ndtv-and-launch-open-offer",
+      "sourcePublisher": "Adani Group (Official Media Release)"
+    },
+    {
+      "id": "pegasus-spyware-procurement-sc-committee::tl-5",
+      "date": "2022-08-25",
+      "sortKey": "2022-08-25",
+      "caseId": "pegasus-spyware-procurement-sc-committee",
+      "caseTitle": "Pegasus Spyware Allegations, Defense Deal Claims & SC Technical Committee",
+      "domain": "procurement-contracts",
+      "title": "Supreme Court summarizes Raveendran Technical Committee report",
+      "description": "Apex court notes 5 of 29 tested phones showed malware without conclusive Pegasus proof, and records that the Government of India did not cooperate.",
+      "sourceUrl": "https://indianexpress.com/article/explained/explained-sci-tech/supreme-court-verdict-pegasus-spyware-case-explained-8110710/",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "maharashtra-agency-closures-and-realignments::tl-2",
+      "date": "2022-09-16",
+      "sortKey": "2022-09-16",
+      "caseId": "maharashtra-agency-closures-and-realignments",
+      "caseTitle": "Maharashtra Agency Probe Closures & Coalition Realignments",
+      "domain": "agencies-states",
+      "title": "Court Accepts EOW Closure in Topsgrup-MMRDA Case Linked to Pratap Sarnaik",
+      "description": "Mumbai magistrate accepts C-summary report finding no criminality in the MMRDA security contract FIR.",
+      "sourceUrl": "https://indianexpress.com/article/cities/mumbai/ed-probe-against-pratap-sarnaik-court-accepts-closure-report-by-eow-against-topsgrup-8153883/",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "aai-six-airports-privatization::tl-6",
+      "date": "2022-10-17",
+      "sortKey": "2022-10-17",
+      "caseId": "aai-six-airports-privatization",
+      "caseTitle": "Privatization of Six AAI Airports & Inter-Ministerial Objections",
+      "domain": "procurement-contracts",
+      "title": "Supreme Court dismisses Kerala plea over Thiruvananthapuram Airport",
+      "description": "Apex court upholds the handover to Adani Enterprises (₹168 vs KSIDC's ₹135 PPF), leaving underlying land-ownership disputes open.",
+      "sourceUrl": "https://indianexpress.com/article/india/supreme-court-dismisses-kerala-govts-plea-against-handover-of-thiruvananthapuram-airport-to-adani-8213752/",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "pharma-infra-bonds-regulatory-windows::tl-3",
+      "date": "2022-11-10",
+      "sortKey": "2022-11-10",
+      "caseId": "pharma-infra-bonds-regulatory-windows",
+      "caseTitle": "Pharmaceutical & Infrastructure Firms Buying Bonds Around Arrests, Raids & Tender Windows",
+      "domain": "electoral-bonds",
+      "title": "ED arrests Aurobindo Pharma director P. Sarath Chandra Reddy",
+      "description": "ED arrests Reddy in the Delhi Excise Policy PMLA investigation; five days later (Nov 15, 2022) Aurobindo buys ₹5 Cr in electoral bonds.",
+      "sourceUrl": "https://indianexpress.com/article/india/days-after-aurobindo-pharma-directors-arrest-bjp-encashed-5-crore-bonds-bought-by-firm-9227644/",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "pharma-infra-bonds-regulatory-windows::tl-4",
+      "date": "2022-11-21",
+      "sortKey": "2022-11-21",
+      "caseId": "pharma-infra-bonds-regulatory-windows",
+      "caseTitle": "Pharmaceutical & Infrastructure Firms Buying Bonds Around Arrests, Raids & Tender Windows",
+      "domain": "electoral-bonds",
+      "title": "BJP encashes ₹5 Cr Aurobindo Pharma bonds",
+      "description": "SBI alphanumeric records confirm BJP redeemed the ₹5 Cr bonds bought immediately after Reddy's arrest; ₹30 Cr more followed after he turned approver in 2023.",
+      "sourceUrl": "https://indianexpress.com/article/india/days-after-aurobindo-pharma-directors-arrest-bjp-encashed-5-crore-bonds-bought-by-firm-9227644/",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "corporate-media-consolidation-ndtv-jiostar::tl-3",
+      "date": "2022-11-25",
+      "sortKey": "2022-11-25",
+      "caseId": "corporate-media-consolidation-ndtv-jiostar",
+      "caseTitle": "Corporate Media Consolidation: Adani–NDTV Takeover & Reliance–Disney JioStar Merger",
+      "domain": "media-framing",
+      "title": "Gautam Adani calls media foray 'a responsibility, not a business'",
+      "description": "During open offer window (Nov 22–Dec 5, 2022 at ₹294/share), Gautam Adani states NDTV's editorial independence would be maintained alongside global expansion.",
+      "sourceUrl": "https://www.newslaundry.com/2022/11/25/gautam-adani-says-his-push-into-media-is-a-responsibility-not-a-business",
+      "sourcePublisher": "Newslaundry"
+    },
+    {
+      "id": "bbc-documentary-blocking-and-media-tax-surveys::tl-3",
+      "date": "2022-11-26",
+      "sortKey": "2022-11-26",
+      "caseId": "bbc-documentary-blocking-and-media-tax-surveys",
+      "caseTitle": "Section 69A Blocking of BBC Documentary & Tax/Legal Surveys on News Outlets",
+      "domain": "media-framing",
+      "title": "Delhi court dismisses I-T criminal valuation complaint against Newslaundry",
+      "description": "Court finds no criminal conspiracy or material irregularities in valuation report and junks the Income Tax Department's prosecution complaint.",
+      "sourceUrl": "https://www.livelaw.in/news-updates/no-criminal-conspiracy-no-material-irregularities-in-valuation-report-delhi-court-junks-income-tax-dept-complaint-against-newslaundry-215346",
+      "sourcePublisher": "LiveLaw"
+    },
+    {
+      "id": "corporate-media-consolidation-ndtv-jiostar::tl-4",
+      "date": "2022-11-29",
+      "sortKey": "2022-11-29",
+      "caseId": "corporate-media-consolidation-ndtv-jiostar",
+      "caseTitle": "Corporate Media Consolidation: Adani–NDTV Takeover & Reliance–Disney JioStar Merger",
+      "domain": "media-framing",
+      "title": "Prannoy Roy and Radhika Roy resign as RRPR directors",
+      "description": "NDTV founders step down from the board of promoter entity RRPR Holding after VCPL completes 99.5% equity conversion.",
+      "sourceUrl": "https://www.thehindu.com/business/ndtv-says-prannoy-radhika-roy-resign-as-rrpr-directors/article66202097.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "corporate-media-consolidation-ndtv-jiostar::tl-5",
+      "date": "2022-12-05",
+      "sortKey": "2022-12-05",
+      "caseId": "corporate-media-consolidation-ndtv-jiostar",
+      "caseTitle": "Corporate Media Consolidation: Adani–NDTV Takeover & Reliance–Disney JioStar Merger",
+      "domain": "media-framing",
+      "title": "SEBI Post-Offer Advertisement records open offer completion",
+      "description": "VCPL, AMNL, and Adani Enterprises conclude the open offer acquiring 8.26% additional public stake before subsequent founder block transfers lift holding past 64%.",
+      "sourceUrl": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2022/New_Delhi_POA_p.pdf",
+      "sourcePublisher": "Securities and Exchange Board of India (SEBI)"
+    },
+    {
+      "id": "cbc-state-advertising-and-press-freedom-index::tl-4",
+      "date": "2022-12-08",
+      "sortKey": "2022-12-08",
+      "caseId": "cbc-state-advertising-and-press-freedom-index",
+      "caseTitle": "CBC State Advertising Spend, Newspaper Empanelment & Press Freedom Disputes",
+      "domain": "media-framing",
+      "title": "Lok Sabha told ₹6,491.56 Cr spent on print & electronic ads since 2014",
+      "description": "Written reply breaks down ₹3,260.79 Cr electronic and ₹3,230.77 Cr print spending with zero expenditure in foreign media.",
+      "sourceUrl": "https://www.hindustantimes.com/india-news/6491cr-spent-on-advertisements-in-media-in-eight-years-i-b-ministry-101670957676039.html",
+      "sourcePublisher": "Hindustan Times"
+    },
+    {
+      "id": "aai-six-airports-privatization::tl-7",
+      "date": "2022-12-12",
+      "sortKey": "2022-12-12",
+      "caseId": "aai-six-airports-privatization",
+      "caseTitle": "Privatization of Six AAI Airports & Inter-Ministerial Objections",
+      "domain": "procurement-contracts",
+      "title": "MoCA discloses ₹710.88 Cr concession fee receipts",
+      "description": "PIB Release PRID 1882715 reports ₹710.88 crore received by AAI from the six PPP airport concessionaires up to October 2022.",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1882715&reg=48&lang=2",
+      "sourcePublisher": "Press Information Bureau / Ministry of Civil Aviation"
+    },
+    {
+      "id": "nbdsa-broadcast-orders-sc-hate-speech::tl-3",
+      "date": "2023-01-13",
+      "sortKey": "2023-01-13",
+      "caseId": "nbdsa-broadcast-orders-sc-hate-speech",
+      "caseTitle": "NBDSA Orders, Judicial Rebuke of Broadcast Sensationalism & Fact-Check Audits",
+      "domain": "media-framing",
+      "title": "Justice K.M. Joseph bench rebukes 'TRP-driven' hate speech on TV",
+      "description": "Supreme Court observes TV anchors are creating divisions in society under funder and TRP pressures, suggesting heavy fines or taking anchors off air.",
+      "sourceUrl": "https://www.barandbench.com/news/hate-speech-tv-channels-driven-agenda-creating-divisions-society-supreme-court",
+      "sourcePublisher": "Bar and Bench"
+    },
+    {
+      "id": "bbc-documentary-blocking-and-media-tax-surveys::tl-4",
+      "date": "2023-01-21",
+      "sortKey": "2023-01-21",
+      "caseId": "bbc-documentary-blocking-and-media-tax-surveys",
+      "caseTitle": "Section 69A Blocking of BBC Documentary & Tax/Legal Surveys on News Outlets",
+      "domain": "media-framing",
+      "title": "Centre invokes Section 69A to block BBC documentary links",
+      "description": "MIB directs YouTube and Twitter to remove links and tweets sharing 'India: The Modi Question', citing sovereignty and public order.",
+      "sourceUrl": "https://www.thehindu.com/news/national/ib-ministry-orders-blocking-of-bbc-documentary-india-the-modi-question-critical-of-pm-modi-on-youtube-twitter/article66416654.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "adani-regulatory-probes-hindenburg-doj::tl-2",
+      "date": "2023-01-29",
+      "sortKey": "2023-01-29",
+      "caseId": "adani-regulatory-probes-hindenburg-doj",
+      "caseTitle": "Adani Group: DRI Coal Probes, Hindenburg/OCCRP, SEBI & U.S. DOJ Proceedings",
+      "domain": "procurement-contracts",
+      "title": "Adani issues 413-page rebuttal to Hindenburg Research",
+      "description": "Days after Hindenburg's January 24, 2023 fraud and stock-manipulation report triggered a >$100B sell-off, Adani publishes a 413-page rebuttal calling the claims a 'calculated attack on India'.",
+      "sourceUrl": "https://timesofindia.indiatimes.com/business/india-business/adanis-413-page-reply-to-hindenburg-after-51-billion-wipeout/articleshow/97429377.cms",
+      "sourcePublisher": "The Times of India"
+    },
+    {
+      "id": "pm-cares-fund-transparency-rti::tl-5",
+      "date": "2023-01-31",
+      "sortKey": "2023-01-31",
+      "caseId": "pm-cares-fund-transparency-rti",
+      "caseTitle": "PM CARES Fund: Legal Status, RTI Exclusion & Audited Corpus",
+      "domain": "procurement-contracts",
+      "title": "Centre files detailed counter-affidavit in Delhi High Court",
+      "description": "Following court directions, Centre reiterates that PM CARES is not 'State' under Article 12 and highlights independent audits by CAG-empanelled CAs.",
+      "sourceUrl": "https://www.thehindu.com/news/national/delhi-hc-to-hear-pleas-over-legal-status-of-pm-cares-fund-on-january-31/article65898491.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "bbc-documentary-blocking-and-media-tax-surveys::tl-5",
+      "date": "2023-02-03",
+      "sortKey": "2023-02-03",
+      "caseId": "bbc-documentary-blocking-and-media-tax-surveys",
+      "caseTitle": "Section 69A Blocking of BBC Documentary & Tax/Legal Surveys on News Outlets",
+      "domain": "media-framing",
+      "title": "Supreme Court issues notice on N. Ram, Bhushan & Moitra blocking PILs",
+      "description": "Bench of Justices Sanjiv Khanna and M.M. Sundresh directs Central Government to produce original Section 69A blocking records.",
+      "sourceUrl": "https://www.livelaw.in/top-stories/centre-violated-citizens-right-to-know-by-blocking-bbc-documentary-on-modi-n-ram-prashant-bhushan-mahua-moitra-tell-supreme-court-220216",
+      "sourcePublisher": "LiveLaw"
+    },
+    {
+      "id": "bbc-documentary-blocking-and-media-tax-surveys::tl-6",
+      "date": "2023-02-17",
+      "sortKey": "2023-02-17",
+      "caseId": "bbc-documentary-blocking-and-media-tax-surveys",
+      "caseTitle": "Section 69A Blocking of BBC Documentary & Tax/Legal Surveys on News Outlets",
+      "domain": "media-framing",
+      "title": "CBDT issues official statement after 3-day BBC Delhi & Mumbai tax survey",
+      "description": "CBDT (PRID 1900214) cites non-commensurate profits, unpaid TDS on seconded staff, and transfer-pricing discrepancies; BBC affirms cooperation and ongoing reporting.",
+      "sourceUrl": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1900214&reg=48&lang=2",
+      "sourcePublisher": "Press Information Bureau (Central Board of Direct Taxes, Ministry of Finance)"
+    },
+    {
+      "id": "cec-appointment-act-2023-and-vvpat-rulings::tl-1",
+      "date": "2023-03-02",
+      "sortKey": "2023-03-02",
+      "caseId": "cec-appointment-act-2023-and-vvpat-rulings",
+      "caseTitle": "Election Commission Appointment Law (2023) & VVPAT Supreme Court Rulings",
+      "domain": "agencies-states",
+      "title": "Anoop Baranwal Constitution Bench Judgment Delivered",
+      "description": "Five-judge bench orders CEC/EC appointments on advice of PM, Leader of Opposition, and CJI until Parliament enacts a law under Article 324(2).",
+      "sourceUrl": "https://www.scobserver.in/wp-content/uploads/2021/10/1458_2015_3_1501_42634_Judgement_02-Mar-2023.pdf",
+      "sourcePublisher": "Supreme Court of India (SC Observer Archive)"
+    },
+    {
+      "id": "karnataka-40-percent-commission-and-ksdl-lokayukta::tl-4",
+      "date": "2023-03-02",
+      "sortKey": "2023-03-02",
+      "caseId": "karnataka-40-percent-commission-and-ksdl-lokayukta",
+      "caseTitle": "Karnataka 40% Commission Allegations, Santosh Patil Case & KSDL Lokayukta Trap",
+      "domain": "agencies-states",
+      "title": "Lokayukta Trap Seizes Over ₹8 Crore in KSDL Bribery Case",
+      "description": "Prashanth Madal is caught accepting ₹40 lakh; raids on MLA Madal Virupakshappa's office and son's residence yield ₹8+ crore in cash.",
+      "sourceUrl": "https://indianexpress.com/article/cities/bangalore/karnataka-bjp-mlas-son-bribe-rs-40-lakh-rs-6-crore-seized-residence-8476950/",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "top-donors-ed-it-raids-timeline::tl-4",
+      "date": "2023-04-11",
+      "sortKey": "2023-04-11",
+      "caseId": "top-donors-ed-it-raids-timeline",
+      "caseTitle": "Top Bond Purchasers & Central Agency Investigation / Contract Timelines",
+      "domain": "electoral-bonds",
+      "title": "MEIL buys ₹140 Cr bonds prior to MMRDA tender",
+      "description": "MEIL purchases ₹140 Cr in electoral bonds one month before winning the ₹14,400 Cr MMRDA Thane-Borivali twin tunnel contract in May 2023.",
+      "sourceUrl": "https://indianexpress.com/article/india/megha-engg-bought-electoral-bonds-worth-rs-140-crore-month-before-getting-maharashtra-project-9214896/",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "adani-regulatory-probes-hindenburg-doj::tl-3",
+      "date": "2023-05-19",
+      "sortKey": "2023-05-19",
+      "caseId": "adani-regulatory-probes-hindenburg-doj",
+      "caseTitle": "Adani Group: DRI Coal Probes, Hindenburg/OCCRP, SEBI & U.S. DOJ Proceedings",
+      "domain": "procurement-contracts",
+      "title": "Supreme Court releases Justice Sapre Expert Committee report",
+      "description": "Report dated May 6, 2023 finds no basis to conclude SEBI regulatory failure on price manipulation, while flagging FPI beneficial-ownership rule ambiguities.",
+      "sourceUrl": "https://www.businesstoday.in/latest/corporate/story/adani-hindenburg-case-not-possible-to-conclude-that-there-was-a-regulatory-failure-on-price-manipulation-allegation-sapre-panel-to-sc-381991-2023-05-19",
+      "sourcePublisher": "Business Today"
+    },
+    {
+      "id": "karnataka-40-percent-commission-and-ksdl-lokayukta::tl-5",
+      "date": "2023-07-19",
+      "sortKey": "2023-07-19",
+      "caseId": "karnataka-40-percent-commission-and-ksdl-lokayukta",
+      "caseTitle": "Karnataka 40% Commission Allegations, Santosh Patil Case & KSDL Lokayukta Trap",
+      "domain": "agencies-states",
+      "title": "Special Court Accepts 'B' Report in Santosh Patil Case",
+      "description": "Bengaluru Special Court accepts police closure report; Patil's family announces appeal to higher court.",
+      "sourceUrl": "https://timesofindia.indiatimes.com/city/hubballi/clean-chit-to-kse-contractors-kin-to-move-higher-court/articleshow/101908044.cms",
+      "sourcePublisher": "The Times of India"
+    },
+    {
+      "id": "mp-vyapam-cbi-and-patwari-exam-controversy::tl-4",
+      "date": "2023-07-20",
+      "sortKey": "2023-07-20",
+      "caseId": "mp-vyapam-cbi-and-patwari-exam-controversy",
+      "caseTitle": "Madhya Pradesh Vyapam CBI Probe & 2023 Patwari Recruitment Controversy",
+      "domain": "agencies-states",
+      "title": "Gwalior NRI College Patwari Topper Clustering Exposed",
+      "description": "Reports highlight 7 of top 10 MP Patwari scorers appeared at a BJP MLA's Gwalior college, prompting protests and an appointment freeze.",
+      "sourceUrl": "https://www.newslaundry.com/2023/07/20/30-with-fake-disability-217-below-age-7-toppers-from-bjp-mlas-centre-mps-new-vyapam-scam",
+      "sourcePublisher": "Newslaundry"
+    },
+    {
+      "id": "ayushman-bharat-pmjay-beneficiary-audit::tl-2",
+      "date": "2023-08-08",
+      "sortKey": "2023-08-08",
+      "caseId": "ayushman-bharat-pmjay-beneficiary-audit",
+      "caseTitle": "Ayushman Bharat (PM-JAY) Beneficiary Verification & Claims Audit",
+      "domain": "cag-infrastructure",
+      "title": "CAG Report No. 11 of 2023 tabled in Parliament",
+      "description": "Performance audit covering September 2018 to March 2021 highlights BIS phone anomalies, SECC matching gaps, and TMS deceased-patient claims.",
+      "sourceUrl": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-11-of-2023_PA-on-PMJAY_English-PDF-A-064d22bab2b83b5.38721048.pdf",
+      "sourcePublisher": "Comptroller and Auditor General of India (CAG)"
+    },
+    {
+      "id": "ayushman-bharat-pmjay-beneficiary-audit::tl-3",
+      "date": "2023-08-09",
+      "sortKey": "2023-08-09",
+      "caseId": "ayushman-bharat-pmjay-beneficiary-audit",
+      "caseTitle": "Ayushman Bharat (PM-JAY) Beneficiary Verification & Claims Audit",
+      "domain": "cag-infrastructure",
+      "title": "7.49 lakh linked to single phone; MoHFW clarifies Aadhaar e-KYC",
+      "description": "Indian Express reports 7.5 lakh recipients linked to '9999999999'; Health Ministry tells The Hindu mobile numbers were used only for outreach, not verification.",
+      "sourceUrl": "https://www.thehindu.com/news/national/health-ministry-defends-pmjay-as-cag-audit-exposes-multiple-frauds/article67175861.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "swadesh-darshan-ayodhya-development-audit::tl-3",
+      "date": "2023-08-09",
+      "sortKey": "2023-08-09",
+      "caseId": "swadesh-darshan-ayodhya-development-audit",
+      "caseTitle": "Swadesh Darshan Scheme & Ayodhya Development Project Audit",
+      "domain": "cag-infrastructure",
+      "title": "CAG Report No. 17 of 2023 tabled in Parliament",
+      "description": "Performance Audit on Swadesh Darshan Scheme (2015–March 2022) tabled, flagging ₹19.73 Cr undue contractor benefits across six states including Ayodhya.",
+      "sourceUrl": "https://cag.gov.in/en/audit-report/details/119135",
+      "sourcePublisher": "Comptroller and Auditor General of India (CAG)"
+    },
+    {
+      "id": "cec-appointment-act-2023-and-vvpat-rulings::tl-2",
+      "date": "2023-08-10",
+      "sortKey": "2023-08-10",
+      "caseId": "cec-appointment-act-2023-and-vvpat-rulings",
+      "caseTitle": "Election Commission Appointment Law (2023) & VVPAT Supreme Court Rulings",
+      "domain": "agencies-states",
+      "title": "CEC and Other Election Commissioners Bill Introduced in Rajya Sabha",
+      "description": "Bill proposes replacing the Chief Justice of India on the selection panel with a Union Cabinet Minister nominated by the PM.",
+      "sourceUrl": "https://prsindia.org/files/bills_acts/bills_parliament/2023/Bill_Text_Chief_Election_Commissioner_and_other_Election_Commissioners_Bill_2023.pdf",
+      "sourcePublisher": "PRS Legislative Research"
+    },
+    {
+      "id": "bharatmala-phase1-cost-overruns-escrow-tendering::tl-2",
+      "date": "2023-08-10",
+      "sortKey": "2023-08-10",
+      "caseId": "bharatmala-phase1-cost-overruns-escrow-tendering",
+      "caseTitle": "Bharatmala Pariyojana Phase-I Cost Overruns, Escrow & Toll Audits",
+      "domain": "cag-infrastructure",
+      "title": "CAG tables Report No. 19 (Bharatmala) & Report No. 7 (NHAI Tolls)",
+      "description": "CAG tables performance audit of Bharatmala Phase-I (₹8,46,588 Cr sanctioned; ₹3,598.52 Cr escrow diversion) and Southern India toll audit (₹132.05 Cr excess fees).",
+      "sourceUrl": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-19,-2023,-Union-Government-068b1756bd99986.27522696.pdf",
+      "sourcePublisher": "Comptroller and Auditor General of India (CAG)"
+    },
+    {
+      "id": "bharatmala-phase1-cost-overruns-escrow-tendering::tl-3",
+      "date": "2023-08-10",
+      "sortKey": "2023-08-10",
+      "caseId": "bharatmala-phase1-cost-overruns-escrow-tendering",
+      "caseTitle": "Bharatmala Pariyojana Phase-I Cost Overruns, Escrow & Toll Audits",
+      "domain": "cag-infrastructure",
+      "title": "PRS Legislative Research publishes Bharatmala CAG summary",
+      "description": "PRS highlights that 49% (34,972 km) of NHAI's 70,050 km target pool comprised pre-existing highways already built or awarded prior to Bharatmala.",
+      "sourceUrl": "https://prsindia.org/policy/report-summaries/implementation-of-phase-1-of-bharatmala-pariyojana",
+      "sourcePublisher": "PRS Legislative Research"
+    },
+    {
+      "id": "dwarka-expressway-cost-escalation::tl-2",
+      "date": "2023-08-10",
+      "sortKey": "2023-08-10",
+      "caseId": "dwarka-expressway-cost-escalation",
+      "caseTitle": "Dwarka Expressway (NH-248BB) Cost Escalation",
+      "domain": "cag-infrastructure",
+      "title": "CAG Report No. 19 of 2023 tabled in Parliament",
+      "description": "CAG tables the performance audit on Bharatmala Phase-I, highlighting ₹250.77 Cr/km civil cost on the Dwarka Expressway against the ₹18.20 Cr/km CCEA baseline.",
+      "sourceUrl": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-19-of-203--Bharatmala-English-064d5db7bc63c20.06754442.pdf",
+      "sourcePublisher": "Comptroller and Auditor General of India (CAG)"
+    },
+    {
+      "id": "udan-regional-connectivity-sustainability-audit::tl-2",
+      "date": "2023-08-10",
+      "sortKey": "2023-08-10",
+      "caseId": "udan-regional-connectivity-sustainability-audit",
+      "caseTitle": "UDAN Regional Connectivity Scheme Viability & Route Attrition Audit",
+      "domain": "cag-infrastructure",
+      "title": "CAG Report No. 22 of 2023 tabled in Parliament",
+      "description": "CAG tables compliance audit on RCS-UDAN showing 403 of 774 routes never commenced and only 54 routes (7%) sustained past 3-year VGF.",
+      "sourceUrl": "https://cag.gov.in/en/audit-report/details/119178",
+      "sourcePublisher": "Comptroller and Auditor General of India (CAG)"
+    },
+    {
+      "id": "cbc-state-advertising-and-press-freedom-index::tl-5",
+      "date": "2023-08-10",
+      "sortKey": "2023-08-10",
+      "caseId": "cbc-state-advertising-and-press-freedom-index",
+      "caseTitle": "CBC State Advertising Spend, Newspaper Empanelment & Press Freedom Disputes",
+      "domain": "media-framing",
+      "title": "Rajya Sabha Q. 2479 details 2020–2023 medium-wise CBC spending",
+      "description": "Tables print, electronic, and emerging social media ad outlays (₹0 Cr social in 2020–21 rising to ₹3.29 Cr in 2022–23) alongside August 8 Lok Sabha reply on Panel Advisory Committee.",
+      "sourceUrl": "https://sansad.in/getFile/annex/260/AU2479.pdf?source=pqars",
+      "sourcePublisher": "Ministry of Information & Broadcasting (Parliament of India)"
+    },
+    {
+      "id": "swadesh-darshan-ayodhya-development-audit::tl-4",
+      "date": "2023-08-11",
+      "sortKey": "2023-08-11",
+      "caseId": "swadesh-darshan-ayodhya-development-audit",
+      "caseTitle": "Swadesh Darshan Scheme & Ayodhya Development Project Audit",
+      "domain": "cag-infrastructure",
+      "title": "National press details Ayodhya & Guptar Ghat audit findings",
+      "description": "The Indian Express and Financial Express report UPRNN guarantee shortfall and Guptar Ghat 14-lot splitting by the UP Irrigation Department.",
+      "sourceUrl": "https://indianexpress.com/article/india/cag-undue-benefits-to-contractors-in-ayodhya-development-project-8886869/",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "bharatmala-phase1-cost-overruns-escrow-tendering::tl-4",
+      "date": "2023-08-13",
+      "sortKey": "2023-08-13",
+      "caseId": "bharatmala-phase1-cost-overruns-escrow-tendering",
+      "caseTitle": "Bharatmala Pariyojana Phase-I Cost Overruns, Escrow & Toll Audits",
+      "domain": "cag-infrastructure",
+      "title": "Reporting exposes ineligible bidders and DPR lapses",
+      "description": "The New Indian Express details CAG findings that contractors lacking mandatory RFP experience cleared bids using alternate corporate entity credentials.",
+      "sourceUrl": "https://www.newindianexpress.com/thesundaystandard/2023/Aug/13/cag-red-flags-centres-bharatmala-pariyojana-says-ineligiblebidders-selected-for-highways-project-2604678.html",
+      "sourcePublisher": "The New Indian Express"
+    },
+    {
+      "id": "dwarka-expressway-cost-escalation::tl-3",
+      "date": "2023-08-14",
+      "sortKey": "2023-08-14",
+      "caseId": "dwarka-expressway-cost-escalation",
+      "caseTitle": "Dwarka Expressway (NH-248BB) Cost Escalation",
+      "domain": "cag-infrastructure",
+      "title": "MoRTH issues technical clarification",
+      "description": "Road Transport and Highways Ministry clarifies Dwarka Expressway is an engineering marvel with 8-lane single-pier viaducts, 4-level interchange, and an 8-lane tunnel.",
+      "sourceUrl": "https://newsonair.gov.in/road-transport-and-highways-ministry-issues-clarification-on-high-capital-cost-for-dwarka-expressway/",
+      "sourcePublisher": "Akashvani News (All India Radio / Prasar Bharati)"
+    },
+    {
+      "id": "ayushman-bharat-pmjay-beneficiary-audit::tl-4",
+      "date": "2023-08-17",
+      "sortKey": "2023-08-17",
+      "caseId": "ayushman-bharat-pmjay-beneficiary-audit",
+      "caseTitle": "Ayushman Bharat (PM-JAY) Beneficiary Verification & Claims Audit",
+      "domain": "cag-infrastructure",
+      "title": "PIB issues 'Myths Vs Facts' on deceased-patient claims",
+      "description": "MoHFW clarifies 3-day post-admission pre-authorization window caused death dates to coincide with emergency claims processing and highlights BIS 2.0 rollout.",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1949844",
+      "sourcePublisher": "Press Information Bureau (Ministry of Health & Family Welfare)"
+    },
+    {
+      "id": "dwarka-expressway-cost-escalation::tl-4",
+      "date": "2023-08-17",
+      "sortKey": "2023-08-17",
+      "caseId": "dwarka-expressway-cost-escalation",
+      "caseTitle": "Dwarka Expressway (NH-248BB) Cost Escalation",
+      "domain": "cag-infrastructure",
+      "title": "Highways Ministry contests CAG calculation as 'erroneous'",
+      "description": "Senior MoRTH official states ₹18.20 Cr/km was a program-level norm and notes transparent bidding yielded ~12% savings across 563 lane-km (₹9.35 Cr per lane-km).",
+      "sourceUrl": "https://www.thehindu.com/news/national/cag-report-on-dwarka-expressway-erroneous-says-highways-ministry-official/article67201929.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "udan-regional-connectivity-sustainability-audit::tl-3",
+      "date": "2023-08-21",
+      "sortKey": "2023-08-21",
+      "caseId": "udan-regional-connectivity-sustainability-audit",
+      "caseTitle": "UDAN Regional Connectivity Scheme Viability & Route Attrition Audit",
+      "domain": "cag-infrastructure",
+      "title": "CNBC-TV18 examines 7% UDAN route survival finding",
+      "description": "Business broadcast reviews CAG's UDAN findings alongside Civil Aviation Ministry defenses on regional connectivity demand.",
+      "sourceUrl": "https://www.youtube.com/watch?v=qOY5gey5fUE",
+      "sourcePublisher": "CNBC-TV18"
+    },
+    {
+      "id": "nbdsa-broadcast-orders-sc-hate-speech::tl-4",
+      "date": "2023-08-29",
+      "sortKey": "2023-08-29",
+      "caseId": "nbdsa-broadcast-orders-sc-hate-speech",
+      "caseTitle": "NBDSA Orders, Judicial Rebuke of Broadcast Sensationalism & Fact-Check Audits",
+      "domain": "media-framing",
+      "title": "Supreme Court critiques ₹1 lakh fine cap as non-deterrent",
+      "description": "Bench questions NBDSA's unchanged 2008 ₹1 lakh ceiling and calls for profit-linked disgorgement penalties while affirming preference for self-regulation.",
+      "sourceUrl": "https://www.livelaw.in/top-stories/supreme-court-media-self-regulation-mechanism-nbdsa-news-broadcasting-association-penalty-tv-channels-235149",
+      "sourcePublisher": "LiveLaw"
+    },
+    {
+      "id": "ayushman-bharat-pmjay-beneficiary-audit::tl-5",
+      "date": "2023-10-11",
+      "sortKey": "2023-10-11",
+      "caseId": "ayushman-bharat-pmjay-beneficiary-audit",
+      "caseTitle": "Ayushman Bharat (PM-JAY) Beneficiary Verification & Claims Audit",
+      "domain": "cag-infrastructure",
+      "title": "Media report transfers of IA&AS audit officials",
+      "description": "Scroll reports transfers of officials overseeing PM-JAY and Bharatmala audits; CAG rejects political allegations on 13 October 2023.",
+      "sourceUrl": "https://scroll.in/latest/1057421/cag-transfers-officers-involved-in-audit-reports-alleging-irregularities-in-central-schemes",
+      "sourcePublisher": "Scroll.in"
+    },
+    {
+      "id": "dwarka-expressway-cost-escalation::tl-5",
+      "date": "2023-10-13",
+      "sortKey": "2023-10-13",
+      "caseId": "dwarka-expressway-cost-escalation",
+      "caseTitle": "Dwarka Expressway (NH-248BB) Cost Escalation",
+      "domain": "cag-infrastructure",
+      "title": "CAG defends routine transfers of IA&AS officials",
+      "description": "Following media reports on transfers of officials who oversaw Bharatmala and PM-JAY audits, CAG issues an official denial calling allegations of impropriety 'baseless'.",
+      "sourceUrl": "https://www.thehindu.com/news/national/reports-on-the-transfer-of-officials-who-exposed-corruption-are-baseless-cag-office/article67416611.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "adani-regulatory-probes-hindenburg-doj::tl-4",
+      "date": "2023-10-13",
+      "sortKey": "2023-10-13",
+      "caseId": "adani-regulatory-probes-hindenburg-doj",
+      "caseTitle": "Adani Group: DRI Coal Probes, Hindenburg/OCCRP, SEBI & U.S. DOJ Proceedings",
+      "domain": "procurement-contracts",
+      "title": "Financial Times & OCCRP coal/FPI reports weigh on Adani shares",
+      "description": "Following OCCRP's August 31, 2023 offshore investor report, Financial Times (Oct 12) publishes customs invoice allegations regarding Indonesian coal imports.",
+      "sourceUrl": "https://www.thehindu.com/business/markets/adani-group-shares-fall-after-media-report-on-alleged-over-invoicing-of-coal-imports/article67415613.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "cbc-state-advertising-and-press-freedom-index::tl-6",
+      "date": "2023-12-19",
+      "sortKey": "2023-12-19",
+      "caseId": "cbc-state-advertising-and-press-freedom-index",
+      "caseTitle": "CBC State Advertising Spend, Newspaper Empanelment & Press Freedom Disputes",
+      "domain": "media-framing",
+      "title": "Lok Sabha reply records ₹967.46 Cr print spend (2019–Dec 2023)",
+      "description": "MIB reports ₹967.46 crore spent via CBC exclusively on print media publicity campaigns between 2019–20 and December 12, 2023.",
+      "sourceUrl": "https://www.thehindu.com/news/national/govt-spent-96746-crore-on-advertisements-in-print-media-from-2019-20-to-2023-24/article67654389.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "adani-regulatory-probes-hindenburg-doj::tl-5",
+      "date": "2023-12-19",
+      "sortKey": "2023-12-19",
+      "caseId": "adani-regulatory-probes-hindenburg-doj",
+      "caseTitle": "Adani Group: DRI Coal Probes, Hindenburg/OCCRP, SEBI & U.S. DOJ Proceedings",
+      "domain": "procurement-contracts",
+      "title": "Delhi High Court directs CBI/DRI action on coal over-invoicing PIL",
+      "description": "Delhi High Court orders investigative agencies to look into over-invoicing allegations raised in public interest litigation involving power importers.",
+      "sourceUrl": "https://scroll.in/latest/1060834/delhi-high-court-orders-cbi-dri-to-probe-allegations-of-over-invoicing-by-adani-essar-groups",
+      "sourcePublisher": "Scroll.in"
+    },
+    {
+      "id": "karnataka-40-percent-commission-and-ksdl-lokayukta::tl-6",
+      "date": "2023-12-20",
+      "sortKey": "2023-12-20",
+      "caseId": "karnataka-40-percent-commission-and-ksdl-lokayukta",
+      "caseTitle": "Karnataka 40% Commission Allegations, Santosh Patil Case & KSDL Lokayukta Trap",
+      "domain": "agencies-states",
+      "title": "Karnataka HC Quashes Case Against MLA Virupakshappa, Keeps Son's Trial",
+      "description": "High Court holds no prima facie proof of direct bribe demand by the father while directing trial against Prashanth Madal; Lokayukta appeals to SC in 2024.",
+      "sourceUrl": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-quashes-corruption-charges-against-former-bjp-mla-madal-virupakshappa-245067",
+      "sourcePublisher": "LiveLaw"
+    },
+    {
+      "id": "bharatmala-phase1-cost-overruns-escrow-tendering::tl-5",
+      "date": "2023-12-20",
+      "sortKey": "2023-12-20",
+      "caseId": "bharatmala-phase1-cost-overruns-escrow-tendering",
+      "caseTitle": "Bharatmala Pariyojana Phase-I Cost Overruns, Escrow & Toll Audits",
+      "domain": "cag-infrastructure",
+      "title": "The Hindu documents sharp drop in tabled CAG reports",
+      "description": "Data investigation reveals annual Union CAG reports tabled fell from 40/year (2014–18) to 18 in 2023 alongside shrinking IA&AD staff and budget share.",
+      "sourceUrl": "https://www.thehindu.com/data/data-number-of-cag-audits-on-union-govt-tabled-in-parliament-hits-a-low-in-2023/article67657227.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "cec-appointment-act-2023-and-vvpat-rulings::tl-3",
+      "date": "2023-12-21",
+      "sortKey": "2023-12-21",
+      "caseId": "cec-appointment-act-2023-and-vvpat-rulings",
+      "caseTitle": "Election Commission Appointment Law (2023) & VVPAT Supreme Court Rulings",
+      "domain": "agencies-states",
+      "title": "Parliament Passes CEC and Other Election Commissioners Bill",
+      "description": "Law Minister Arjun Ram Meghwal defends bill as aligned with Article 324(2) and SC's stop-gap direction; Lok Sabha clears bill following Rajya Sabha nod.",
+      "sourceUrl": "https://indianexpress.com/article/india/bill-on-appointment-of-cec-ecs-passed-in-line-with-direction-of-sc-says-minister-9078296/",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "nbdsa-broadcast-orders-sc-hate-speech::tl-5",
+      "date": "2023-12-27",
+      "sortKey": "2023-12-27",
+      "caseId": "nbdsa-broadcast-orders-sc-hate-speech",
+      "caseTitle": "NBDSA Orders, Judicial Rebuke of Broadcast Sensationalism & Fact-Check Audits",
+      "domain": "media-framing",
+      "title": "BOOM 2023 audit identifies top TV & digital misreporting trends",
+      "description": "Annual BOOMRewind tracks mainstream outlets caught misreporting in 2023, led by News18 and regional arms alongside Times Now and Zee News.",
+      "sourceUrl": "https://www.boomlive.in/fact-check/media-misreporting-2023-boom-fact-check-24001",
+      "sourcePublisher": "BOOM (BoomLive)"
+    },
+    {
+      "id": "adani-regulatory-probes-hindenburg-doj::tl-6",
+      "date": "2024-01-03",
+      "sortKey": "2024-01-03",
+      "caseId": "adani-regulatory-probes-hindenburg-doj",
+      "caseTitle": "Adani Group: DRI Coal Probes, Hindenburg/OCCRP, SEBI & U.S. DOJ Proceedings",
+      "domain": "procurement-contracts",
+      "title": "Supreme Court declines SIT transfer in Vishal Tiwari v. Union of India",
+      "description": "Three-judge bench led by CJI D.Y. Chandrachud rejects plea to transfer probe from SEBI, notes SEBI completed 22 of 24 investigations, and rules unverified media reports cannot establish regulatory failure.",
+      "sourceUrl": "https://indiankanoon.org/doc/188573380/",
+      "sourcePublisher": "Supreme Court of India / Indian Kanoon"
+    },
+    {
+      "id": "pm-cares-fund-transparency-rti::tl-6",
+      "date": "2024-01-22",
+      "sortKey": "2024-01-22",
+      "caseId": "pm-cares-fund-transparency-rti",
+      "caseTitle": "PM CARES Fund: Legal Status, RTI Exclusion & Audited Corpus",
+      "domain": "procurement-contracts",
+      "title": "Delhi High Court sets aside CIC order on PM CARES tax exemption records",
+      "description": "Justice Subramonium Prasad rules in CPIO / Income Tax Dept v. Girish Mittal that income-tax assessee records must follow Section 138 IT Act procedures rather than direct RTI disclosure.",
+      "sourceUrl": "https://indiankanoon.org/doc/101889778/",
+      "sourcePublisher": "Delhi High Court / Indian Kanoon"
+    },
+    {
+      "id": "mp-vyapam-cbi-and-patwari-exam-controversy::tl-5",
+      "date": "2024-02-15",
+      "sortKey": "2024-02-15",
+      "caseId": "mp-vyapam-cbi-and-patwari-exam-controversy",
+      "caseTitle": "Madhya Pradesh Vyapam CBI Probe & 2023 Patwari Recruitment Controversy",
+      "domain": "agencies-states",
+      "title": "Justice Verma Commission Clean Chit Unfreezes Patwari Appointments",
+      "description": "Mohan Yadav government accepts retired Justice R.K. Verma's clean chit finding no systemic fraud and resumes Patwari appointment orders.",
+      "sourceUrl": "https://www.hindustantimes.com/cities/bhopal-news/7-months-on-mp-patwari-recruitment-exam-given-a-clean-chit-orders-issued-101708014421838.html",
+      "sourcePublisher": "Hindustan Times"
+    },
+    {
+      "id": "fcra-retrospective-amendments-corporate-cap::tl-6",
+      "date": "2024-02-15",
+      "sortKey": "2024-02-15",
+      "caseId": "fcra-retrospective-amendments-corporate-cap",
+      "caseTitle": "FCRA Retrospective Amendments (2016/2018) & Removal of 7.5% Corporate Profit Cap",
+      "domain": "electoral-bonds",
+      "title": "SC restores 7.5% cap; segregates FCRA challenge",
+      "description": "Supreme Court strikes down deletion of Section 182's 7.5% profit cap under Article 14 while noting the 2016/2018 FCRA Money Bill petitions remain pending separately.",
+      "sourceUrl": "https://www.thehindu.com/news/national/67849714-Electoral-Bond-Judgment-1.pdf",
+      "sourcePublisher": "Supreme Court of India (archived via The Hindu)"
+    },
+    {
+      "id": "party-wise-redemptions-donor-concentration::tl-2",
+      "date": "2024-02-15",
+      "sortKey": "2024-02-15",
+      "caseId": "party-wise-redemptions-donor-concentration",
+      "caseTitle": "Party-Wise Bond Concentration, Unmatched Pre-2019 Tranches & Low-Profit Donors",
+      "domain": "electoral-bonds",
+      "title": "Lok Sabha & ADR record ₹16,518 Cr cumulative sales",
+      "description": "Parliamentary disclosures and ADR analyses confirm ₹16,518 Cr sold across 30 tranches since March 2018, with over 90% in ₹1 Cr bonds.",
+      "sourceUrl": "https://www.adrindia.org/content/bonds-worth-rs-16518-cr-encashed-over-90-had-rs-1-cr-face-value",
+      "sourcePublisher": "Association for Democratic Reforms"
+    },
+    {
+      "id": "sc-strikes-down-electoral-bonds::tl-3",
+      "date": "2024-02-15",
+      "sortKey": "2024-02-15",
+      "caseId": "sc-strikes-down-electoral-bonds",
+      "caseTitle": "Supreme Court Strikes Down Electoral Bonds Scheme & Mandates SBI–ECI Disclosure",
+      "domain": "electoral-bonds",
+      "title": "Supreme Court strikes down Electoral Bonds Scheme",
+      "description": "Five-judge Constitution Bench unanimously invalidates the scheme as unconstitutional under Articles 19(1)(a) and 14, ordering SBI to halt sales and submit records to ECI.",
+      "sourceUrl": "https://www.thehindu.com/news/national/67849714-Electoral-Bond-Judgment-1.pdf",
+      "sourcePublisher": "Supreme Court of India (archived via The Hindu)"
+    },
+    {
+      "id": "nbdsa-broadcast-orders-sc-hate-speech::tl-6",
+      "date": "2024-02-28",
+      "sortKey": "2024-02-28",
+      "caseId": "nbdsa-broadcast-orders-sc-hate-speech",
+      "caseTitle": "NBDSA Orders, Judicial Rebuke of Broadcast Sensationalism & Fact-Check Audits",
+      "domain": "media-framing",
+      "title": "NBDSA fines Times Now Navbharat ₹1L & News18 ₹50k; warns Aaj Tak",
+      "description": "Justice A.K. Sikri-chaired NBDSA passes Order No. 177(2024) and companion orders mandating 7-day digital removals over communal harmony violations.",
+      "sourceUrl": "https://www.nbdanewdelhi.com/assets/uploads/pdf/179__ORDER_NO__177(2024)_DT__28_02_2024_W.pdf",
+      "sourcePublisher": "News Broadcasting & Digital Standards Authority (NBDSA)"
+    },
+    {
+      "id": "cec-appointment-act-2023-and-vvpat-rulings::tl-4",
+      "date": "2024-03-11",
+      "sortKey": "2024-03-11",
+      "caseId": "cec-appointment-act-2023-and-vvpat-rulings",
+      "caseTitle": "Election Commission Appointment Law (2023) & VVPAT Supreme Court Rulings",
+      "domain": "agencies-states",
+      "title": "ECI Briefs 2,150+ General, Police & Expenditure Observers",
+      "description": "CEC Rajiv Kumar directs machine randomization and level playing field protocols ahead of 2024 Lok Sabha elections.",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2013417&reg=48&lang=2",
+      "sourcePublisher": "Press Information Bureau / Election Commission of India"
+    },
+    {
+      "id": "dwarka-expressway-cost-escalation::tl-6",
+      "date": "2024-03-11",
+      "sortKey": "2024-03-11",
+      "caseId": "dwarka-expressway-cost-escalation",
+      "caseTitle": "Dwarka Expressway (NH-248BB) Cost Escalation",
+      "domain": "cag-infrastructure",
+      "title": "Haryana section inaugurated by PM Modi",
+      "description": "Prime Minister Narendra Modi inaugurates the 19 km Haryana stretch of the Dwarka Expressway alongside national highway projects.",
+      "sourceUrl": "https://www.thehindu.com/news/national/pm-modi-opens-haryana-section-of-dwarka-expressway-lays-foundation-stone-for-114-nh-projects-worth-1-lakh-crore/article67938445.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "sc-strikes-down-electoral-bonds::tl-4",
+      "date": "2024-03-11",
+      "sortKey": "2024-03-11",
+      "caseId": "sc-strikes-down-electoral-bonds",
+      "caseTitle": "Supreme Court Strikes Down Electoral Bonds Scheme & Mandates SBI–ECI Disclosure",
+      "domain": "electoral-bonds",
+      "title": "SC rejects SBI extension plea",
+      "description": "Constitution Bench dismisses SBI's request for time until June 30, 2024 and directs immediate disclosure of purchaser and redemption records.",
+      "sourceUrl": "https://www.scobserver.in/reports/sbi-electoral-bonds-supreme-court-orders-complete-disclosure-of-transaction-details-from-state-bank-of-india/",
+      "sourcePublisher": "Supreme Court Observer"
+    },
+    {
+      "id": "ayushman-bharat-pmjay-beneficiary-audit::tl-6",
+      "date": "2024-03-14",
+      "sortKey": "2024-03-14",
+      "caseId": "ayushman-bharat-pmjay-beneficiary-audit",
+      "caseTitle": "Ayushman Bharat (PM-JAY) Beneficiary Verification & Claims Audit",
+      "domain": "cag-infrastructure",
+      "title": "Indian Express investigation reviews 6 years of PM-JAY data",
+      "description": "Follow-up investigation evaluates long-term utilization patterns, hospital empanelment, and claims integrity across six years of PM-JAY.",
+      "sourceUrl": "https://www.youtube.com/watch?v=xT4maTciW_E",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "party-wise-redemptions-donor-concentration::tl-3",
+      "date": "2024-03-15",
+      "sortKey": "2024-03-15",
+      "caseId": "party-wise-redemptions-donor-concentration",
+      "caseTitle": "Party-Wise Bond Concentration, Unmatched Pre-2019 Tranches & Low-Profit Donors",
+      "domain": "electoral-bonds",
+      "title": "₹4,002 Cr pre-April 2019 data gap identified",
+      "description": "The News Minute highlights that 9,159 bonds worth over ₹4,002 Cr sold between March 2018 and April 11, 2019 were outside SBI's matched disclosure window.",
+      "sourceUrl": "https://www.thenewsminute.com/news/electoral-bond-data-worth-over-rs-4002-crore-has-not-been-disclosed-but-why",
+      "sourcePublisher": "The News Minute"
+    },
+    {
+      "id": "pharma-infra-bonds-regulatory-windows::tl-5",
+      "date": "2024-03-15",
+      "sortKey": "2024-03-15",
+      "caseId": "pharma-infra-bonds-regulatory-windows",
+      "caseTitle": "Pharmaceutical & Infrastructure Firms Buying Bonds Around Arrests, Raids & Tender Windows",
+      "domain": "electoral-bonds",
+      "title": "₹900+ Cr pharma donor cluster documented",
+      "description": "The Indian Express maps ~30 pharma/healthcare firms contributing ₹900+ Cr via bonds, including Dr. Reddy's, Torrent, Natco, Hetero, and Aurobindo.",
+      "sourceUrl": "https://indianexpress.com/article/india/30-pharma-and-healthcare-firms-together-bought-electoral-bonds-worth-over-rs-900-crore-9214871/",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "party-wise-redemptions-donor-concentration::tl-4",
+      "date": "2024-03-16",
+      "sortKey": "2024-03-16",
+      "caseId": "party-wise-redemptions-donor-concentration",
+      "caseTitle": "Party-Wise Bond Concentration, Unmatched Pre-2019 Tranches & Low-Profit Donors",
+      "domain": "electoral-bonds",
+      "title": "Qwik Supply Chain ₹410 Cr vs ₹21.72 Cr profit flagged",
+      "description": "The Reporters' Collective and The Indian Express report third-largest buyer Qwik Supply Chain spent ₹360 Cr in FY22 against ₹21.72 Cr profit and shared Reliance-linked executives.",
+      "sourceUrl": "https://www.reporters-collective.in/trc/company-with-reliance-links-third-largest-donor",
+      "sourcePublisher": "The Reporters' Collective"
+    },
+    {
+      "id": "sc-strikes-down-electoral-bonds::tl-5",
+      "date": "2024-03-18",
+      "sortKey": "2024-03-18",
+      "caseId": "sc-strikes-down-electoral-bonds",
+      "caseTitle": "Supreme Court Strikes Down Electoral Bonds Scheme & Mandates SBI–ECI Disclosure",
+      "domain": "electoral-bonds",
+      "title": "SC mandates disclosure of alphanumeric serial numbers",
+      "description": "Court directs SBI Chairman to submit complete transaction records including unique bond serial codes by March 21, 2024.",
+      "sourceUrl": "https://www.scobserver.in/reports/sbi-electoral-bonds-supreme-court-orders-complete-disclosure-of-transaction-details-from-state-bank-of-india/",
+      "sourcePublisher": "Supreme Court Observer"
+    },
+    {
+      "id": "ed-cbi-political-crossovers-and-pmla-convictions::tl-2",
+      "date": "2024-03-21",
+      "sortKey": "2024-03-21",
+      "caseId": "ed-cbi-political-crossovers-and-pmla-convictions",
+      "caseTitle": "Central Agency Probes, Political Crossovers & PMLA Conviction Disclosures",
+      "domain": "agencies-states",
+      "title": "Indian Express Reports 95% Opposition Share in Post-2014 ED Actions",
+      "description": "Analysis highlights that 115 out of 121 prominent political figures booked, raided, questioned, or arrested by ED since 2014 belonged to opposition parties.",
+      "sourceUrl": "https://indianexpress.com/article/political-pulse/kejriwal-arrest-bjp-liquor-policy-case-modi-9227288/",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "party-wise-redemptions-donor-concentration::tl-5",
+      "date": "2024-03-21",
+      "sortKey": "2024-03-21",
+      "caseId": "party-wise-redemptions-donor-concentration",
+      "caseTitle": "Party-Wise Bond Concentration, Unmatched Pre-2019 Tranches & Low-Profit Donors",
+      "domain": "electoral-bonds",
+      "title": "Fact-check on per-MP opposition comparison",
+      "description": "The Quint reviews Home Minister Amit Shah's ₹6,000 Cr vs ₹14,000 Cr opposition comparison against the ₹16,518 Cr official SBI sale total.",
+      "sourceUrl": "https://www.thequint.com/news/webqoof/home-minister-amit-shah-remark-opposition-received-14-thousand-crore-electoral-bonds-fact-check",
+      "sourcePublisher": "The Quint (WebQoof)"
+    },
+    {
+      "id": "sc-strikes-down-electoral-bonds::tl-6",
+      "date": "2024-03-21",
+      "sortKey": "2024-03-21",
+      "caseId": "sc-strikes-down-electoral-bonds",
+      "caseTitle": "Supreme Court Strikes Down Electoral Bonds Scheme & Mandates SBI–ECI Disclosure",
+      "domain": "electoral-bonds",
+      "title": "ECI publishes matched SBI bond records",
+      "description": "ECI uploads complete donor-to-party matched datasets supplied by SBI on its public portal in compliance with SC orders (PIB PRID 2015989).",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2015989&reg=48&lang=2",
+      "sourcePublisher": "Press Information Bureau (Election Commission of India)"
+    },
+    {
+      "id": "cec-appointment-act-2023-and-vvpat-rulings::tl-5",
+      "date": "2024-03-22",
+      "sortKey": "2024-03-22",
+      "caseId": "cec-appointment-act-2023-and-vvpat-rulings",
+      "caseTitle": "Election Commission Appointment Law (2023) & VVPAT Supreme Court Rulings",
+      "domain": "agencies-states",
+      "title": "SC Refuses Interim Stay on 2023 CEC Appointment Act",
+      "description": "Supreme Court declines to stay Section 7(1) or EC appointments on the eve of general elections while keeping constitutional petitions pending.",
+      "sourceUrl": "https://api.sci.gov.in/supremecourt/2024/146/146_2024_2_1501_51762_Judgement_22-Mar-2024.pdf",
+      "sourcePublisher": "Supreme Court of India"
+    },
+    {
+      "id": "pharma-infra-bonds-regulatory-windows::tl-6",
+      "date": "2024-03-22",
+      "sortKey": "2024-03-22",
+      "caseId": "pharma-infra-bonds-regulatory-windows",
+      "caseTitle": "Pharmaceutical & Infrastructure Firms Buying Bonds Around Arrests, Raids & Tender Windows",
+      "domain": "electoral-bonds",
+      "title": "Torrent Group ₹184 Cr bond distribution published",
+      "description": "Newslaundry details Torrent Power and Torrent Pharma's ₹184 Cr bond purchases (₹137 Cr to BJP) alongside January 2024 Gujarat MoUs and NTPC supply contracts.",
+      "sourceUrl": "https://www.newslaundry.com/2024/03/22/torrent-group-buys-rs-184-crore-electoral-bonds-lions-share-of-rs-137-crore-goes-to-bjp",
+      "sourcePublisher": "Newslaundry"
+    },
+    {
+      "id": "top-donors-ed-it-raids-timeline::tl-5",
+      "date": "2024-03-25",
+      "sortKey": "2024-03-25",
+      "caseId": "top-donors-ed-it-raids-timeline",
+      "caseTitle": "Top Bond Purchasers & Central Agency Investigation / Contract Timelines",
+      "domain": "electoral-bonds",
+      "title": "Media data match maps 26 probed firms to bond buys",
+      "description": "The Indian Express publishes multi-company audit matching ED, CBI, and I-T actions against corporate bond purchase dates including Haldia Energy and Vedanta.",
+      "sourceUrl": "https://indianexpress.com/article/india/of-26-companies-which-faced-agencies-heat-two-thirds-bought-electoral-bonds-after-a-knock-on-door-9232255/",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "maharashtra-agency-closures-and-realignments::tl-3",
+      "date": "2024-03-28",
+      "sortKey": "2024-03-28",
+      "caseId": "maharashtra-agency-closures-and-realignments",
+      "caseTitle": "Maharashtra Agency Probe Closures & Coalition Realignments",
+      "domain": "agencies-states",
+      "title": "CBI Files Closure Report in Air India Case Linking Praful Patel",
+      "description": "CBI submits closure report stating insufficient evidence of corruption in the 2017 UPA-era aircraft-leasing probe.",
+      "sourceUrl": "https://www.thehindu.com/news/national/cbi-files-closure-report-in-air-india-leasing-scandal/article68002866.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "ed-cbi-political-crossovers-and-pmla-convictions::tl-3",
+      "date": "2024-04-03",
+      "sortKey": "2024-04-03",
+      "caseId": "ed-cbi-political-crossovers-and-pmla-convictions",
+      "caseTitle": "Central Agency Probes, Political Crossovers & PMLA Conviction Disclosures",
+      "domain": "agencies-states",
+      "title": "25 Political Crossovers & 23 Reprieves Investigation Published",
+      "description": "The Indian Express documents 25 opposition politicians facing central agency probes who joined the BJP since 2014, finding 3 cases closed and 20 stalled or inactive.",
+      "sourceUrl": "https://indianexpress.com/article/express-exclusive/since-2014-25-opposition-leaders-facing-corruption-probe-crossed-over-to-bjp-23-of-them-got-reprieve-9247737/",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "party-wise-redemptions-donor-concentration::tl-6",
+      "date": "2024-04-03",
+      "sortKey": "2024-04-03",
+      "caseId": "party-wise-redemptions-donor-concentration",
+      "caseTitle": "Party-Wise Bond Concentration, Unmatched Pre-2019 Tranches & Low-Profit Donors",
+      "domain": "electoral-bonds",
+      "title": "33 loss-making firms linked to ₹582 Cr in bonds",
+      "description": "The Hindu and The Reporters' Collective publish data showing 33 loss-making companies bought ₹582 Cr in bonds, 75% redeemed by the BJP.",
+      "sourceUrl": "https://www.thehindu.com/data/thirty-three-loss-making-firms-donated-electoral-bonds-worth-582-crore-75-went-to-bjp-data/article68025625.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "ed-cbi-political-crossovers-and-pmla-convictions::tl-4",
+      "date": "2024-04-04",
+      "sortKey": "2024-04-04",
+      "caseId": "ed-cbi-political-crossovers-and-pmla-convictions",
+      "caseTitle": "Central Agency Probes, Political Crossovers & PMLA Conviction Disclosures",
+      "domain": "agencies-states",
+      "title": "Assam CM Himanta Biswa Sarma Issues Legal Notice",
+      "description": "Sarma serves defamation notice on The Indian Express, stating CBI listed him solely as a witness in April 2015 before he joined the BJP in August 2015.",
+      "sourceUrl": "https://pragnews.com/en/assam-cm-himanta-biswa-sarma-sends-legal-notice-to-the-indian-express",
+      "sourcePublisher": "Prag News"
+    },
+    {
+      "id": "maharashtra-agency-closures-and-realignments::tl-4",
+      "date": "2024-04-23",
+      "sortKey": "2024-04-23",
+      "caseId": "maharashtra-agency-closures-and-realignments",
+      "caseTitle": "Maharashtra Agency Probe Closures & Coalition Realignments",
+      "domain": "agencies-states",
+      "title": "EOW Closure Clears Ajit Pawar & Family in MSCB Probe",
+      "description": "Reports surface of Mumbai Police EOW's C-summary closure citing no criminal offence in the ₹25,000 crore MSCB inquiry; ED moves to oppose closure.",
+      "sourceUrl": "https://indianexpress.com/article/cities/mumbai/mscb-case-closure-report-no-criminal-offence-says-eow-clearing-ajit-pawar-wife-sunetra-and-nephew-rohit-9287128/",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "cec-appointment-act-2023-and-vvpat-rulings::tl-6",
+      "date": "2024-04-26",
+      "sortKey": "2024-04-26",
+      "caseId": "cec-appointment-act-2023-and-vvpat-rulings",
+      "caseTitle": "Election Commission Appointment Law (2023) & VVPAT Supreme Court Rulings",
+      "domain": "agencies-states",
+      "title": "SC Delivers VVPAT Judgment (2024 INSC 341)",
+      "description": "Court rejects 100% VVPAT slip counting and paper ballots while mandating 45-day SLU sealing and 5% burnt-memory verification on runner-up request.",
+      "sourceUrl": "https://api.sci.gov.in/supremecourt/2023/10857/10857_2023_2_1501_52646_Judgement_26-Apr-2024.pdf",
+      "sourcePublisher": "Supreme Court of India"
+    },
+    {
+      "id": "bbc-documentary-blocking-and-media-tax-surveys::tl-7",
+      "date": "2024-05-15",
+      "sortKey": "2024-05-15",
+      "caseId": "bbc-documentary-blocking-and-media-tax-surveys",
+      "caseTitle": "Section 69A Blocking of BBC Documentary & Tax/Legal Surveys on News Outlets",
+      "domain": "media-framing",
+      "title": "Supreme Court voids NewsClick founder Prabir Purkayastha's UAPA arrest",
+      "description": "Bench rules arrest and remand invalid under Article 22(1) for failing to supply written grounds of arrest prior to remand, ordering release.",
+      "sourceUrl": "https://www.thehindu.com/news/national/newsclick-founder-prabir-purkayasthas-arrest-invalid-orders-sc-directs-his-release-on-furnishing-of-bail-bonds/article68177596.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "corporate-media-consolidation-ndtv-jiostar::tl-6",
+      "date": "2024-06-17",
+      "sortKey": "2024-06-17",
+      "caseId": "corporate-media-consolidation-ndtv-jiostar",
+      "caseTitle": "Corporate Media Consolidation: Adani–NDTV Takeover & Reliance–Disney JioStar Merger",
+      "domain": "media-framing",
+      "title": "Reuters Institute Digital News Report 2024 tracks India reach",
+      "description": "DNR 2024 finds 54% weekly YouTube news reliance among surveyed online Indians, with NDTV (32% TV, 27% online) and TOI (27%) leading legacy reach.",
+      "sourceUrl": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2024/india",
+      "sourcePublisher": "Reuters Institute for the Study of Journalism (Oxford)"
+    },
+    {
+      "id": "nbdsa-broadcast-orders-sc-hate-speech::tl-7",
+      "date": "2024-06-28",
+      "sortKey": "2024-06-28",
+      "caseId": "nbdsa-broadcast-orders-sc-hate-speech",
+      "caseTitle": "NBDSA Orders, Judicial Rebuke of Broadcast Sensationalism & Fact-Check Audits",
+      "domain": "media-framing",
+      "title": "NBDA overhauls Regulations with ₹25 lakh graded penalty cap",
+      "description": "Amended NBDSA Regulations extend to OTT/digital publishers and raise maximum fines to ₹2L / ₹5L / 1% annual turnover capped at ₹25 lakh plus anchor suspension.",
+      "sourceUrl": "https://www.nbdanewdelhi.com/assets/uploads/pdf/115_Press_Release_Amendments_to_News_Broadcasting_Digital_Standards_Regulations_(1).pdf",
+      "sourcePublisher": "News Broadcasters & Digital Association (NBDA)"
+    },
+    {
+      "id": "top-donors-ed-it-raids-timeline::tl-6",
+      "date": "2024-08-02",
+      "sortKey": "2024-08-02",
+      "caseId": "top-donors-ed-it-raids-timeline",
+      "caseTitle": "Top Bond Purchasers & Central Agency Investigation / Contract Timelines",
+      "domain": "electoral-bonds",
+      "title": "Supreme Court dismisses SIT probe petitions",
+      "description": "Three-judge bench led by CJI D.Y. Chandrachud dismisses Common Cause/CPIL pleas for a court-monitored SIT probe into alleged bond quid pro quo as 'sheer assumptions'.",
+      "sourceUrl": "https://www.thehindu.com/news/national/sit-probe-into-electoral-bonds-supreme-court-says-it-would-be-premature-inappropriate-to-intervene-at-this-stage-under-article-32/article68476839.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "ed-cbi-political-crossovers-and-pmla-convictions::tl-5",
+      "date": "2024-08-06",
+      "sortKey": "2024-08-06",
+      "caseId": "ed-cbi-political-crossovers-and-pmla-convictions",
+      "caseTitle": "Central Agency Probes, Political Crossovers & PMLA Conviction Disclosures",
+      "domain": "agencies-states",
+      "title": "Lok Sabha USQ 2376 Tables 10-Year PMLA Registration & Trial Data",
+      "description": "MHA informs Lok Sabha of 5,297 PMLA cases registered (2014–2024), 40 convictions, and 3 acquittals.",
+      "sourceUrl": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU2376_DGpAbo.pdf?source=pqals",
+      "sourcePublisher": "Parliament of India / Ministry of Home Affairs"
+    },
+    {
+      "id": "corporate-media-consolidation-ndtv-jiostar::tl-7",
+      "date": "2024-08-28",
+      "sortKey": "2024-08-28",
+      "caseId": "corporate-media-consolidation-ndtv-jiostar",
+      "caseTitle": "Corporate Media Consolidation: Adani–NDTV Takeover & Reliance–Disney JioStar Merger",
+      "domain": "media-framing",
+      "title": "CCI clears Reliance–Viacom18–Disney JioStar JV with modifications",
+      "description": "Competition Commission of India approves the $8.5B merger of Viacom18 and Star India subject to voluntary commitments (PIB PRID 2049484).",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2049484&reg=48&lang=2",
+      "sourcePublisher": "Press Information Bureau (Competition Commission of India)"
+    },
+    {
+      "id": "rti-amendment-2019-and-commission-vacancies::tl-4",
+      "date": "2024-10-15",
+      "sortKey": "2024-10-15",
+      "caseId": "rti-amendment-2019-and-commission-vacancies",
+      "caseTitle": "RTI (Amendment) Act 2019, DPDP Section 8(1)(j) Revision & Commission Vacancies",
+      "domain": "media-framing",
+      "title": "SNS 2023–24 Report Card reveals 4,05,509 pending appeals & 7 defunct ICs",
+      "description": "Key findings show 4,05,509 backlog across 29 commissions as of June 30, 2024 and CIC operating with 3 of 11 sanctioned seats (published in full Jan 2025).",
+      "sourceUrl": "https://www.snsindia.org/wp-content/uploads/2025/02/RC2024.pdf",
+      "sourcePublisher": "Satark Nagrik Sangathan (SNS)"
+    },
+    {
+      "id": "nbdsa-broadcast-orders-sc-hate-speech::tl-8",
+      "date": "2024-11-04",
+      "sortKey": "2024-11-04",
+      "caseId": "nbdsa-broadcast-orders-sc-hate-speech",
+      "caseTitle": "NBDSA Orders, Judicial Rebuke of Broadcast Sensationalism & Fact-Check Audits",
+      "domain": "media-framing",
+      "title": "NBDSA issues Order No. 186(2024) against Times Now Navbharat",
+      "description": "Penalizes channel over May 22, 2023 Rashtravad broadcast on madrasas and foreign funding for violating impartiality and communal harmony rules.",
+      "sourceUrl": "https://www.nbdanewdelhi.com/assets/uploads/pdf/188_ORDER_NO_186(2024)_DT_04_11_2024.pdf",
+      "sourcePublisher": "News Broadcasting & Digital Standards Authority (NBDSA)"
+    },
+    {
+      "id": "maharashtra-agency-closures-and-realignments::tl-5",
+      "date": "2024-11-15",
+      "sortKey": "2024-11-15",
+      "caseId": "maharashtra-agency-closures-and-realignments",
+      "caseTitle": "Maharashtra Agency Probe Closures & Coalition Realignments",
+      "domain": "agencies-states",
+      "title": "Court Accepts EOW C-Summary Report Clearing Ravindra Waikar",
+      "description": "Special court accepts EOW finding that the BMC complaint in the Jogeshwari hotel plot case rested on incomplete information.",
+      "sourceUrl": "https://indianexpress.com/article/cities/mumbai/court-accepts-report-filed-eow-against-shiv-sena-ravindra-waikar-9672012/",
+      "sourcePublisher": "The Indian Express"
+    },
+    {
+      "id": "adani-regulatory-probes-hindenburg-doj::tl-7",
+      "date": "2024-11-20",
+      "sortKey": "2024-11-20",
+      "caseId": "adani-regulatory-probes-hindenburg-doj",
+      "caseTitle": "Adani Group: DRI Coal Probes, Hindenburg/OCCRP, SEBI & U.S. DOJ Proceedings",
+      "domain": "procurement-contracts",
+      "title": "U.S. DOJ unseals criminal indictment & SEC files civil charges",
+      "description": "U.S. Attorney (EDNY) and SEC allege Gautam Adani, Sagar Adani, and executives concealed a $265 million Indian solar-contract bribery scheme from U.S. bond investors; Adani calls charges 'baseless'.",
+      "sourceUrl": "https://www.justice.gov/usao-edny/pr/billionaire-chairman-conglomerate-and-seven-other-senior-business-executives-indicted",
+      "sourcePublisher": "U.S. Department of Justice (EDNY)"
+    },
+    {
+      "id": "bharatmala-phase1-cost-overruns-escrow-tendering::tl-6",
+      "date": "2024-11-21",
+      "sortKey": "2024-11-21",
+      "caseId": "bharatmala-phase1-cost-overruns-escrow-tendering",
+      "caseTitle": "Bharatmala Pariyojana Phase-I Cost Overruns, Escrow & Toll Audits",
+      "domain": "cag-infrastructure",
+      "title": "K. Sanjay Murthy takes office as 15th CAG of India",
+      "description": "Former Higher Education Secretary K. Sanjay Murthy assumes office as Comptroller and Auditor General of India.",
+      "sourceUrl": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-19,-2023,-Union-Government-068b1756bd99986.27522696.pdf",
+      "sourcePublisher": "Comptroller and Auditor General of India (CAG)"
+    },
+    {
+      "id": "rti-amendment-2019-and-commission-vacancies::tl-5",
+      "date": "2025-01-07",
+      "sortKey": "2025-01-07",
+      "caseId": "rti-amendment-2019-and-commission-vacancies",
+      "caseTitle": "RTI (Amendment) Act 2019, DPDP Section 8(1)(j) Revision & Commission Vacancies",
+      "domain": "media-framing",
+      "title": "Supreme Court orders DoPT affidavit on CIC & State vacancies",
+      "description": "Justices Surya Kant and N. Kotiswar Singh note CIC has only 1 Chief + 2 ICs against 10 sanctioned IC posts and mandate binding appointment timelines.",
+      "sourceUrl": "https://api.sci.gov.in/supremecourt/2019/32947/32947_2019_3_9_58311_Order_07-Jan-2025.pdf",
+      "sourcePublisher": "Supreme Court of India"
+    },
+    {
+      "id": "bharatmala-phase1-cost-overruns-escrow-tendering::tl-7",
+      "date": "2025-03-06",
+      "sortKey": "2025-03-06",
+      "caseId": "bharatmala-phase1-cost-overruns-escrow-tendering",
+      "caseTitle": "Bharatmala Pariyojana Phase-I Cost Overruns, Escrow & Toll Audits",
+      "domain": "cag-infrastructure",
+      "title": "PAC questions NHAI on Bharatmala delays and toll accounting",
+      "description": "PAC headed by K.C. Venugopal examines NHAI on Bharatmala delays, project-wise toll accounts, and perpetual tolling rules.",
+      "sourceUrl": "https://www.thehindu.com/news/national/pac-questions-nhai-on-delay-in-bharatmala-project/article69299069.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "dwarka-expressway-cost-escalation::tl-7",
+      "date": "2025-03-06",
+      "sortKey": "2025-03-06",
+      "caseId": "dwarka-expressway-cost-escalation",
+      "caseTitle": "Dwarka Expressway (NH-248BB) Cost Escalation",
+      "domain": "cag-infrastructure",
+      "title": "PAC questions NHAI on Bharatmala delays and costs",
+      "description": "Parliament's Public Accounts Committee chaired by K.C. Venugopal questions NHAI over Bharatmala delays, cost escalations, and infrastructure user charges.",
+      "sourceUrl": "https://www.thehindu.com/news/national/pac-questions-nhai-on-delay-in-bharatmala-project/article69299069.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "karnataka-40-percent-commission-and-ksdl-lokayukta::tl-7",
+      "date": "2025-03-12",
+      "sortKey": "2025-03-12",
+      "caseId": "karnataka-40-percent-commission-and-ksdl-lokayukta",
+      "caseTitle": "Karnataka 40% Commission Allegations, Santosh Patil Case & KSDL Lokayukta Trap",
+      "domain": "agencies-states",
+      "title": "Justice Nagamohan Das Commission Submits 20,000-Page Report",
+      "description": "Panel submits report to CM Siddaramaiah flagging widespread tender irregularities while noting absence of conclusive proof of a structured 40% rate; BJP rejects report.",
+      "sourceUrl": "https://www.thehindu.com/news/national/karnataka/karnataka-cm-siddaramaiah-receives-report-on-40-commission-allegations/article69324715.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "ed-cbi-political-crossovers-and-pmla-convictions::tl-6",
+      "date": "2025-03-19",
+      "sortKey": "2025-03-19",
+      "caseId": "ed-cbi-political-crossovers-and-pmla-convictions",
+      "caseTitle": "Central Agency Probes, Political Crossovers & PMLA Conviction Disclosures",
+      "domain": "agencies-states",
+      "title": "Parliamentary Disclosure on 193 Politician PMLA Cases",
+      "description": "Government informs Rajya Sabha that 193 ED cases against serving and former politicians (Apr 2015–Feb 2025) resulted in 2 convictions.",
+      "sourceUrl": "https://theprint.in/india/ed-filed-193-cases-against-serving-ex-politicians-secured-2-convictions-govt-in-parl/2554956/",
+      "sourcePublisher": "ThePrint / PTI"
+    },
+    {
+      "id": "pm-cares-fund-transparency-rti::tl-7",
+      "date": "2025-03-31",
+      "sortKey": "2025-03-31",
+      "caseId": "pm-cares-fund-transparency-rti",
+      "caseTitle": "PM CARES Fund: Legal Status, RTI Exclusion & Audited Corpus",
+      "domain": "procurement-contracts",
+      "title": "FY 2024–25 audited statement records ₹8,452.07 Cr closing balance",
+      "description": "SARC & Associates audited Receipt and Payment Account for FY 2024–25 reports ₹1,279.91 Cr receipts, ₹87.85 lakh expenditure, and ₹8,452.07 Cr closing balance.",
+      "sourceUrl": "https://pmcares.gov.in/assets/pdf/Audited_Statement_2024_25.pdf",
+      "sourcePublisher": "PM CARES Fund Official Portal (SARC & Associates)"
+    },
+    {
+      "id": "cec-appointment-act-2023-and-vvpat-rulings::tl-7",
+      "date": "2025-04-12",
+      "sortKey": "2025-04-12",
+      "caseId": "cec-appointment-act-2023-and-vvpat-rulings",
+      "caseTitle": "Election Commission Appointment Law (2023) & VVPAT Supreme Court Rulings",
+      "domain": "agencies-states",
+      "title": "CEC Gyanesh Kumar Reaffirms Standalone EVM Security",
+      "description": "CEC reiterates EVMs cannot connect to internet or Bluetooth and remain tamper-proof.",
+      "sourceUrl": "https://www.thehindu.com/news/national/electronic-voting-machines-safe-tamper-proof-chief-election-commissioner-gyanesh-kumar/article69442720.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "pegasus-spyware-procurement-sc-committee::tl-6",
+      "date": "2025-04-29",
+      "sortKey": "2025-04-29",
+      "caseId": "pegasus-spyware-procurement-sc-committee",
+      "caseTitle": "Pegasus Spyware Allegations, Defense Deal Claims & SC Technical Committee",
+      "domain": "procurement-contracts",
+      "title": "Supreme Court declines general public release of Raveendran report",
+      "description": "Bench of Justices Surya Kant and N. Kotiswar Singh refuses blanket disclosure of security-sensitive sections while stressing citizen privacy protections.",
+      "sourceUrl": "https://www.thehindu.com/news/national/pegasus-row-supreme-court-says-wont-disclose-report-that-touches-countrys-security-sovereignty/article69504285.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "ed-cbi-political-crossovers-and-pmla-convictions::tl-7",
+      "date": "2025-05-01",
+      "sortKey": "2025-05-01",
+      "caseId": "ed-cbi-political-crossovers-and-pmla-convictions",
+      "caseTitle": "Central Agency Probes, Political Crossovers & PMLA Conviction Disclosures",
+      "domain": "agencies-states",
+      "title": "ED 69th Foundation Day Releases Attachment & Restitution Metrics",
+      "description": "PIB reports ₹1,54,594 Cr under provisional attachment as on March 31, 2025 and ₹15,261 Cr restituted in FY 2024–25.",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2125863&reg=48&lang=2",
+      "sourcePublisher": "Press Information Bureau (Ministry of Finance)"
+    },
+    {
+      "id": "swadesh-darshan-ayodhya-development-audit::tl-5",
+      "date": "2025-08-04",
+      "sortKey": "2025-08-04",
+      "caseId": "swadesh-darshan-ayodhya-development-audit",
+      "caseTitle": "Swadesh Darshan Scheme & Ayodhya Development Project Audit",
+      "domain": "cag-infrastructure",
+      "title": "Ministry of Tourism details adoption of CAG recommendations in SD 2.0",
+      "description": "PIB release outlines Swadesh Darshan 2.0 reforms—TSA fund tracking, DPR templates, and State Perspective Plans—adopted following CAG Report No. 17 of 2023.",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2152159",
+      "sourcePublisher": "Press Information Bureau (Ministry of Tourism)"
+    },
+    {
+      "id": "cbc-state-advertising-and-press-freedom-index::tl-7",
+      "date": "2025-08-11",
+      "sortKey": "2025-08-11",
+      "caseId": "cbc-state-advertising-and-press-freedom-index",
+      "caseTitle": "CBC State Advertising Spend, Newspaper Empanelment & Press Freedom Disputes",
+      "domain": "media-framing",
+      "title": "DAVP portal data shows 84%+ surge to ₹656 Cr in 2023–24 & ₹643 Cr in 2024–25",
+      "description": "Analysis following Rajya Sabha questions totals ₹2,320.14 crore spent from 2020–21 through August 2025 while MPs question website referrals.",
+      "sourceUrl": "https://www.newindianexpress.com/india/2025/Aug/11/central-govts-advertising-budget-up-by-84-since-2020-21-tmc-quotes-official-data",
+      "sourcePublisher": "The New Indian Express"
+    },
+    {
+      "id": "adani-regulatory-probes-hindenburg-doj::tl-8",
+      "date": "2025-09-18",
+      "sortKey": "2025-09-18",
+      "caseId": "adani-regulatory-probes-hindenburg-doj",
+      "caseTitle": "Adani Group: DRI Coal Probes, Hindenburg/OCCRP, SEBI & U.S. DOJ Proceedings",
+      "domain": "procurement-contracts",
+      "title": "SEBI issues final orders clearing Adicorp & Milestone/Rehvar matters",
+      "description": "SEBI Whole Time Member orders WTM/KV/CFID/CFID-TPD/31671/2025-26 and 31672/2025-26 hold Hindenburg-linked RPT allegations not established.",
+      "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/order_matter_adicorp.pdf",
+      "sourcePublisher": "Securities and Exchange Board of India (SEBI)"
+    },
+    {
+      "id": "ed-cbi-political-crossovers-and-pmla-convictions::tl-8",
+      "date": "2026-02-03",
+      "sortKey": "2026-02-03",
+      "caseId": "ed-cbi-political-crossovers-and-pmla-convictions",
+      "caseTitle": "Central Agency Probes, Political Crossovers & PMLA Conviction Disclosures",
+      "domain": "agencies-states",
+      "title": "Rajya Sabha USQ 412 Details 8,391 ECIRs & 94.82% Merit Conviction Rate",
+      "description": "MoS Finance Pankaj Chaudhary reports 55 convictions out of 58 PMLA cases decided on merits through Dec 31, 2025, alongside 1,960 pending Prosecution Complaints.",
+      "sourceUrl": "https://sansad.in/getFile/annex/270/AU412_Jc0wMc.pdf?source=pqars",
+      "sourcePublisher": "Parliament of India / Ministry of Finance"
+    },
+    {
+      "id": "rti-amendment-2019-and-commission-vacancies::tl-6",
+      "date": "2026-02-12",
+      "sortKey": "2026-02-12",
+      "caseId": "rti-amendment-2019-and-commission-vacancies",
+      "caseTitle": "RTI (Amendment) Act 2019, DPDP Section 8(1)(j) Revision & Commission Vacancies",
+      "domain": "media-framing",
+      "title": "Rajya Sabha reply reports 3.26% RTI rejection rate & 32,611 CIC pendency",
+      "description": "Dr. Jitendra Singh informs Parliament that central RTI rejection fell from 7.21% (2013–14) to 3.26% (2024–25) while CIC held 29,034 appeals and 3,577 complaints on Feb 1, 2026.",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226915&reg=3&lang=1",
+      "sourcePublisher": "Press Information Bureau (Ministry of Personnel, Public Grievances & Pensions)"
+    },
+    {
+      "id": "maharashtra-agency-closures-and-realignments::tl-6",
+      "date": "2026-03-16",
+      "sortKey": "2026-03-16",
+      "caseId": "maharashtra-agency-closures-and-realignments",
+      "caseTitle": "Maharashtra Agency Probe Closures & Coalition Realignments",
+      "domain": "agencies-states",
+      "title": "Special Court Rejects ED Intervention & Accepts MSCB Closure",
+      "description": "Court dismisses ED and activist protest petitions, holding there was no dishonest or fraudulent intention in MSCB transactions.",
+      "sourceUrl": "https://theprint.in/india/no-fraudulent-intention-says-court-while-accepting-closure-report-in-mscb-scam/2880784/",
+      "sourcePublisher": "ThePrint / PTI"
+    },
+    {
+      "id": "cbc-state-advertising-and-press-freedom-index::tl-8",
+      "date": "2026-03-20",
+      "sortKey": "2026-03-20",
+      "caseId": "cbc-state-advertising-and-press-freedom-index",
+      "caseTitle": "CBC State Advertising Spend, Newspaper Empanelment & Press Freedom Disputes",
+      "domain": "media-framing",
+      "title": "Rajya Sabha Q. 3284 tracks growing digital media outreach",
+      "description": "MoS L. Murugan affirms CBC multi-platform outreach under Digital Advertisement Policy, 2023 and refers disaggregated expenditure queries to davp.nic.in.",
+      "sourceUrl": "https://sansad.in/getFile/annex/270/AU3284_i6GIzv.pdf?source=pqars",
+      "sourcePublisher": "Ministry of Information & Broadcasting (Parliament of India)"
+    },
+    {
+      "id": "udan-regional-connectivity-sustainability-audit::tl-4",
+      "date": "2026-03-25",
+      "sortKey": "2026-03-25",
+      "caseId": "udan-regional-connectivity-sustainability-audit",
+      "caseTitle": "UDAN Regional Connectivity Scheme Viability & Route Attrition Audit",
+      "domain": "cag-infrastructure",
+      "title": "Union Cabinet approves ₹28,840 Cr Modified UDAN",
+      "description": "Cabinet approves Modified UDAN for FY 2026–27 to FY 2035–36 including ₹12,159 Cr capex for 100 airports and ₹2,577 Cr in capped 3-year O&M support.",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2245096",
+      "sourcePublisher": "Press Information Bureau (Union Cabinet)"
+    },
+    {
+      "id": "udan-regional-connectivity-sustainability-audit::tl-5",
+      "date": "2026-03-30",
+      "sortKey": "2026-03-30",
+      "caseId": "udan-regional-connectivity-sustainability-audit",
+      "caseTitle": "UDAN Regional Connectivity Scheme Viability & Route Attrition Audit",
+      "domain": "cag-infrastructure",
+      "title": "The Hindu editorial flags persistent UDAN viability gaps",
+      "description": "Editorial notes India's regional aviation remains structurally fragile with unresolved route-sustainability issues since the 2023 CAG audit.",
+      "sourceUrl": "https://www.thehindu.com/opinion/editorial/on-a-wing-on-the-modified-udan-scheme/article70799557.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "adani-regulatory-probes-hindenburg-doj::tl-9",
+      "date": "2026-05-18",
+      "sortKey": "2026-05-18",
+      "caseId": "adani-regulatory-probes-hindenburg-doj",
+      "caseTitle": "Adani Group: DRI Coal Probes, Hindenburg/OCCRP, SEBI & U.S. DOJ Proceedings",
+      "domain": "procurement-contracts",
+      "title": "U.S. DOJ drops criminal charges; SEC enters civil consent judgment",
+      "description": "Following May 2026 SEC consent motions ($6M Gautam Adani, $12M Sagar Adani civil penalties without admitting/denying), U.S. DOJ drops criminal charges and federal court dismisses case with prejudice in mid-2026.",
+      "sourceUrl": "https://www.thehindu.com/business/Industry/us-justice-department-drops-all-charges-against-gautam-adani-case-closed-permanently/article70995324.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "corporate-media-consolidation-ndtv-jiostar::tl-8",
+      "date": "2026-05-29",
+      "sortKey": "2026-05-29",
+      "caseId": "corporate-media-consolidation-ndtv-jiostar",
+      "caseTitle": "Corporate Media Consolidation: Adani–NDTV Takeover & Reliance–Disney JioStar Merger",
+      "domain": "media-framing",
+      "title": "SEBI disposes of 2018 NDTV disclosure proceedings without penalty",
+      "description": "SEBI Adjudicating Officer closes SCRA proceedings initiated after a July 2018 shareholder complaint regarding RRPR/VCPL control disclosures without monetary penalty.",
+      "sourceUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/may-2026/ORDER_1780046247.pdf",
+      "sourcePublisher": "Securities and Exchange Board of India (SEBI)"
+    },
+    {
+      "id": "bharatmala-phase1-cost-overruns-escrow-tendering::tl-8",
+      "date": "2026-07-15",
+      "sortKey": "2026-07-15",
+      "caseId": "bharatmala-phase1-cost-overruns-escrow-tendering",
+      "caseTitle": "Bharatmala Pariyojana Phase-I Cost Overruns, Escrow & Toll Audits",
+      "domain": "cag-infrastructure",
+      "title": "MoRTH adopts DPR public consultation guidelines after PAC review",
+      "description": "Roads Ministry issues formal public consultation guidelines for highway DPRs and caps unregulated subcontracting above 8% without NHAI approval.",
+      "sourceUrl": "https://www.thehindu.com/news/national/roads-ministry-issues-public-consultation-guidelines-for-highway-projects-after-public-accounts-committee-makes-recommendations/article71226727.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "dwarka-expressway-cost-escalation::tl-8",
+      "date": "2026-07-15",
+      "sortKey": "2026-07-15",
+      "caseId": "dwarka-expressway-cost-escalation",
+      "caseTitle": "Dwarka Expressway (NH-248BB) Cost Escalation",
+      "domain": "cag-infrastructure",
+      "title": "MoRTH issues DPR public consultation guidelines post-PAC",
+      "description": "Acting on PAC recommendations, MoRTH issues updated guidelines mandating structured public consultations during the DPR stage of highway projects.",
+      "sourceUrl": "https://www.thehindu.com/news/national/roads-ministry-issues-public-consultation-guidelines-for-highway-projects-after-public-accounts-committee-makes-recommendations/article71226727.ece",
+      "sourcePublisher": "The Hindu"
+    },
+    {
+      "id": "karnataka-40-percent-commission-and-ksdl-lokayukta::tl-8",
+      "date": "2026-11-04",
+      "sortKey": "2026-11-04",
+      "caseId": "karnataka-40-percent-commission-and-ksdl-lokayukta",
+      "caseTitle": "Karnataka 40% Commission Allegations, Santosh Patil Case & KSDL Lokayukta Trap",
+      "domain": "agencies-states",
+      "title": "Karnataka HC Quashes BJP Criminal Defamation Case Against Congress Leaders",
+      "description": "High Court rules a political party lacks locus standi for broad defamation prosecution over 2023 campaign advertisements.",
+      "sourceUrl": "https://www.thenewsminute.com/karnataka/karnataka-hc-quashes-bjps-defamation-case-over-congresss-40-commission-ads",
+      "sourcePublisher": "The News Minute"
+    },
+    {
+      "id": "maharashtra-agency-closures-and-realignments::tl-7",
+      "date": "2026-11-06",
+      "sortKey": "2026-11-06",
+      "caseId": "maharashtra-agency-closures-and-realignments",
+      "caseTitle": "Maharashtra Agency Probe Closures & Coalition Realignments",
+      "domain": "agencies-states",
+      "title": "PMLA Court Closes ED Case Against Hasan Mushrif",
+      "description": "Special PMLA court closes money-laundering case after Bombay High Court quashed predicate Kolhapur sugar factory proceedings.",
+      "sourceUrl": "https://www.hindustantimes.com/cities/mumbai-news/pmla-court-closes-ed-case-against-hasan-mushrif-in-kolhapur-sugar-factory-case-101793904644190.html",
+      "sourcePublisher": "Hindustan Times"
+    }
+  ],
+  "mediaComparison": [
+    {
+      "caseId": "sc-strikes-down-electoral-bonds",
+      "caseTitle": "Supreme Court Strikes Down Electoral Bonds Scheme & Mandates SBI–ECI Disclosure",
+      "domain": "electoral-bonds",
+      "legalStatus": "SC Ruling Issued",
+      "officialOrBroadcastClaim": "Electoral Bonds eliminated opaque cash donations by requiring KYC-compliant bank transfers and protected legitimate business donors from political vendettas.",
+      "primaryDocumentEvidence": "A unanimous 5-judge Supreme Court Constitution Bench ruled the scheme violated Article 19(1)(a) and noted that donor anonymity selectively concealed corporate influence from voters while leaving audit metadata accessible inside a state-owned bank.",
+      "independentOutlets": [
+        "Supreme Court of India (archived via The Hindu)",
+        "Supreme Court Observer",
+        "Election Commission of India"
+      ],
+      "officialOutletsOrReplies": [
+        "Press Information Bureau (Election Commission of India)",
+        "The Indian Express",
+        "India Today (Broadcast Interview)"
+      ],
+      "framingGapSummary": "Official defenses framed the scheme strictly as a choice between banking-channel bonds and unregulated cash, whereas the Supreme Court noted transparent non-anonymous banking mechanisms (such as electoral trusts and traceable bank transfers) already existed without sacrificing voter rights."
+    },
+    {
+      "caseId": "top-donors-ed-it-raids-timeline",
+      "caseTitle": "Top Bond Purchasers & Central Agency Investigation / Contract Timelines",
+      "domain": "electoral-bonds",
+      "legalStatus": "Court Dismissed / Clean Chit",
+      "officialOrBroadcastClaim": "Corporate bond purchases reflected lawful political participation across multiple national and regional ruling parties, and temporal coincidence with routine tax inspections or public tenders does not establish corruption.",
+      "primaryDocumentEvidence": "Date-matched SBI–ECI ledgers and agency press notes document major bond tranches occurring days or weeks after ED attachments, I-T searches, CBI FIRs, or ahead of multi-thousand-crore public infrastructure awards.",
+      "independentOutlets": [
+        "The Indian Express",
+        "The Wire"
+      ],
+      "officialOutletsOrReplies": [
+        "The Hindu",
+        "LiveLaw"
+      ],
+      "framingGapSummary": "Investigative outlets highlighted statistically striking post-raid purchase timing as red flags requiring probe, whereas the Supreme Court and official responses drew a strict evidentiary line between journalistic correlation and actionable criminal proof."
+    },
+    {
+      "caseId": "pharma-infra-bonds-regulatory-windows",
+      "caseTitle": "Pharmaceutical & Infrastructure Firms Buying Bonds Around Arrests, Raids & Tender Windows",
+      "domain": "electoral-bonds",
+      "legalStatus": "Under Investigation / Pending",
+      "officialOrBroadcastClaim": "Pharmaceutical and infrastructure enterprises legally supported multiple ruling and opposition parties across states; court-monitored bail/approver proceedings and competitive power or highway tenders operate independently of political donations.",
+      "primaryDocumentEvidence": "Matched SBI bond serial numbers establish exact post-arrest and post-raid purchase windows for Aurobindo (5 days post-arrest), Hetero (6 months post-I-T raid), and Navayuga (6 months post-I-T raid).",
+      "independentOutlets": [
+        "The Indian Express",
+        "Newslaundry",
+        "Scroll.in",
+        "The News Minute"
+      ],
+      "officialOutletsOrReplies": [
+        "The Hindu",
+        "LiveLaw"
+      ],
+      "framingGapSummary": "While official narratives emphasize the absence of proven judicial illegality and cross-party donations, independent datasets show sharp step-changes from zero historical bond purchases to multi-crore tranches immediately after central agency arrests or raids."
+    },
+    {
+      "caseId": "fcra-retrospective-amendments-corporate-cap",
+      "caseTitle": "FCRA Retrospective Amendments (2016/2018) & Removal of 7.5% Corporate Profit Cap",
+      "domain": "electoral-bonds",
+      "legalStatus": "SC Ruling Issued",
+      "officialOrBroadcastClaim": "The FCRA clarification harmonized corporate definitions with FEMA foreign-investment norms, while lifting the 7.5% Companies Act cap discouraged shell intermediaries and off-book cash.",
+      "primaryDocumentEvidence": "Statutory texts and Delhi HC records show the 2016 and 2018 retrospective provisos immunized BJP and INC from an adverse High Court FCRA judgment back to 1976, while the Supreme Court held unlimited corporate funding under amended Section 182 violated Article 14.",
+      "independentOutlets": [
+        "Association for Democratic Reforms (Media Archive)",
+        "The Wire",
+        "Association for Democratic Reforms",
+        "Supreme Court of India (archived via The Hindu)"
+      ],
+      "officialOutletsOrReplies": [
+        "Press Information Bureau (Ministry of Home Affairs)",
+        "Government of India (via Supreme Court Observer)"
+      ],
+      "framingGapSummary": "Government briefings presented the FCRA change as technical alignment with FEMA rules and omitted the immediate legal effect of neutralizing the 2014 Delhi High Court contempt exposure for both BJP and Congress."
+    },
+    {
+      "caseId": "party-wise-redemptions-donor-concentration",
+      "caseTitle": "Party-Wise Bond Concentration, Unmatched Pre-2019 Tranches & Low-Profit Donors",
+      "domain": "electoral-bonds",
+      "legalStatus": "Parliamentary / RTI Disclosure",
+      "officialOrBroadcastClaim": "All major national and state ruling parties—including BJP, TMC, Congress, BRS, BJD, and DMK—received electoral bonds, and BJP's receipts were proportionate to its larger parliamentary representation.",
+      "primaryDocumentEvidence": "SBI/ECI records, Lok Sabha replies (₹16,518 Cr), and ROC financial filings establish that BJP received ~47.5% of matched redemptions, ₹4,002 Cr of pre-April 2019 sales lacked matched buyer records, and loss-making/low-profit entities donated hundreds of crores after the 7.5% cap was removed.",
+      "independentOutlets": [
+        "Association for Democratic Reforms",
+        "The News Minute",
+        "The Hindu",
+        "The Reporters' Collective",
+        "The Quint (WebQoof)"
+      ],
+      "officialOutletsOrReplies": [
+        "The Economic Times",
+        "Press Information Bureau"
+      ],
+      "framingGapSummary": "Per-MP national averages advanced by BJP leadership obscured state-level ruling concentration, pre-2019 unattributed inflows, and the corporate profit-to-donation anomalies enabled by removing Section 182's 7.5% cap."
+    },
+    {
+      "caseId": "dwarka-expressway-cost-escalation",
+      "caseTitle": "Dwarka Expressway (NH-248BB) Cost Escalation",
+      "domain": "cag-infrastructure",
+      "legalStatus": "CAG Audit Tabled",
+      "officialOrBroadcastClaim": "MoRTH press briefings and broadcast business commentary framed Dwarka Expressway as a world-class 'engineering marvel' whose per-lane-km cost (₹9.35 Cr) delivered 12% savings below pre-tender estimates, arguing the CAG compared apples (broad rural widening norms) with oranges (multi-level urban tunnels and viaducts).",
+      "primaryDocumentEvidence": "CAG Report No. 19 of 2023 explicitly recorded that NHAI opted for an elevated 8-lane carriageway plus 6-lane at-grade corridor despite sufficient Right of Way being available in Haryana, without recording adequate cost-benefit justification on file, pushing civil costs to ₹250.77 crore/km against the ₹18.20 crore/km CCEA norm.",
+      "independentOutlets": [
+        "Comptroller and Auditor General of India (CAG)",
+        "Times Of India",
+        "The Hindu"
+      ],
+      "officialOutletsOrReplies": [
+        "Akashvani News (All India Radio / Prasar Bharati)",
+        "The Hindu",
+        "Business Today"
+      ],
+      "framingGapSummary": "Official rebuttals focused on engineering complexity and bid savings against pre-tender DPR estimates (₹184 Cr/km vs ₹206 Cr/km), whereas the core CAG objection—why an elevated 8-lane structure was chosen over at-grade construction when RoW existed—remained secondary in mainstream celebratory inauguration coverage."
+    },
+    {
+      "caseId": "bharatmala-phase1-cost-overruns-escrow-tendering",
+      "caseTitle": "Bharatmala Pariyojana Phase-I Cost Overruns, Escrow & Toll Audits",
+      "domain": "cag-infrastructure",
+      "legalStatus": "CAG Audit Tabled",
+      "officialOrBroadcastClaim": "Government infrastructure messaging highlighted record national highway construction speeds and greenfield corridor expansion, portraying cost increases as quality upgrades and land-cost inflation rather than procurement or monitoring failures.",
+      "primaryDocumentEvidence": "CAG Reports No. 19 and No. 7 of 2023 and PRS Legislative Research documented 158.24% financial commitment before three-quarters physical award, ₹3,598.52 crore escrow diversion, ineligible bid awards, and ₹132.05 crore excess toll extraction from motorists.",
+      "independentOutlets": [
+        "Comptroller and Auditor General of India (CAG)",
+        "PRS Legislative Research",
+        "The New Indian Express",
+        "The Indian Express",
+        "The Hindu"
+      ],
+      "officialOutletsOrReplies": [
+        "Press Information Bureau (Ministry of Road Transport & Highways)",
+        "The Hindu"
+      ],
+      "framingGapSummary": "Official framing emphasized aggregate highway kilometers added and upgraded specifications, whereas primary CAG and PRS records highlighted structural governance gaps in escrow monitoring, DPR accountability, bidder qualification checks, and toll rule compliance."
+    },
+    {
+      "caseId": "ayushman-bharat-pmjay-beneficiary-audit",
+      "caseTitle": "Ayushman Bharat (PM-JAY) Beneficiary Verification & Claims Audit",
+      "domain": "cag-infrastructure",
+      "legalStatus": "CAG Audit Tabled",
+      "officialOrBroadcastClaim": "MoHFW and PIB labeled media claims of fraud against dead beneficiaries 'completely misleading and ill-informed,' attributing both dummy phone numbers and post-death billing timestamps to legacy IT field constraints and emergency 3-day pre-authorization workflows.",
+      "primaryDocumentEvidence": "CAG Report No. 11 of 2023 and PRS policy review established systemic pre-2022 verification weaknesses beyond phone numbers—including 47% of 11 crore cards approved with either zero or missing matching scores, ineligible government-employee beneficiaries, and ₹6.97 crore in claims linked to 3,446 deceased records.",
+      "independentOutlets": [
+        "Comptroller and Auditor General of India (CAG)",
+        "The Indian Express",
+        "Scroll.in",
+        "PRS Legislative Research"
+      ],
+      "officialOutletsOrReplies": [
+        "Press Information Bureau (Ministry of Health & Family Welfare)",
+        "The Hindu"
+      ],
+      "framingGapSummary": "Official rebuttals convincingly contextualized the phone-field bottleneck and 3-day emergency pre-authorization timing, but largely sidestepped CAG's core finding that 47% of approved cards lacked positive SECC matching scores and lacked automated exclusion of ineligible salaried/government employees."
+    },
+    {
+      "caseId": "swadesh-darshan-ayodhya-development-audit",
+      "caseTitle": "Swadesh Darshan Scheme & Ayodhya Development Project Audit",
+      "domain": "cag-infrastructure",
+      "legalStatus": "CAG Audit Tabled",
+      "officialOrBroadcastClaim": "Ministry of Tourism announcements emphasized destination-centric transformation, heritage infrastructure upgrades across 76 SDS and 52 SD 2.0 projects, and adoption of digital monitoring and TSA transparency.",
+      "primaryDocumentEvidence": "CAG Report No. 17 of 2023 and Indian Express / Financial Express reporting documented specific state-level contract favors in Ayodhya—including the ₹1.25 Cr shortfall in contractor performance guarantee under UPRNN and ₹19.13 lakh lost via Guptar Ghat lot-splitting.",
+      "independentOutlets": [
+        "Comptroller and Auditor General of India (CAG)",
+        "The Indian Express",
+        "The Financial Express"
+      ],
+      "officialOutletsOrReplies": [
+        "Press Information Bureau (Ministry of Tourism)"
+      ],
+      "framingGapSummary": "Central Ministry responses transparently pivoted toward systemic policy redesign under Swadesh Darshan 2.0, while accountability outcomes regarding specific state-level UPRNN and Irrigation Department contract lapses in Ayodhya remained unaddressed publicly."
+    },
+    {
+      "caseId": "udan-regional-connectivity-sustainability-audit",
+      "caseTitle": "UDAN Regional Connectivity Scheme Viability & Route Attrition Audit",
+      "domain": "cag-infrastructure",
+      "legalStatus": "CAG Audit Tabled",
+      "officialOrBroadcastClaim": "Civil Aviation Ministry statements and Cabinet releases framed UDAN and Modified UDAN (₹28,840 Cr) as transformative 'Viksit Bharat' democratization of air travel connecting underserved cities.",
+      "primaryDocumentEvidence": "CAG Report No. 22 of 2023 and CNBC-TV18 / The Hindu analyses documented that 52% of awarded UDAN-1 to UDAN-3 routes never launched and only 7% survived past the 3-year VGF subsidy window, questioning permanent fiscal dependence.",
+      "independentOutlets": [
+        "Comptroller and Auditor General of India (CAG)",
+        "CNBC-TV18",
+        "The Hindu"
+      ],
+      "officialOutletsOrReplies": [
+        "Press Information Bureau (Union Cabinet)"
+      ],
+      "framingGapSummary": "Government messaging highlighted aggregate passenger counts and cumulative airport openings, whereas the CAG compliance audit and 2026 editorial scrutiny focused on route attrition once VGF subsidies expired and the recurring public O&M cost burden."
+    },
+    {
+      "caseId": "rafale-fighter-jet-procurement",
+      "caseTitle": "36 Rafale Fighter Jet Inter-Governmental Procurement",
+      "domain": "procurement-contracts",
+      "legalStatus": "Court Dismissed / Clean Chit",
+      "officialOrBroadcastClaim": "The 2016 IGA secured faster delivery of 36 combat-ready Rafale jets at 2.86% overall savings and 17.08% lower India-Specific Enhancement costs, with complete judicial exoneration by the Supreme Court in 2018 and 2019.",
+      "primaryDocumentEvidence": "CAG Report No. 3 of 2019 confirmed the 2.86% audit-aligned benchmark figure alongside bank-guarantee waivers, while The Hindu's leaked MoD notes documented parallel PMO negotiations and Mediapart/PNF investigations flagged €1 million Dassault accounting entries in France.",
+      "independentOutlets": [
+        "Comptroller and Auditor General of India (via CHRI Archive)",
+        "The Hindu",
+        "The Hindu (citing Mediapart)",
+        "National Herald (citing Mediapart)"
+      ],
+      "officialOutletsOrReplies": [
+        "Supreme Court of India / Indian Kanoon",
+        "Press Information Bureau / Ministry of Defence"
+      ],
+      "framingGapSummary": "Official framing highlighted the Supreme Court dismissals and headline 2.86%/17.08% CAG figures as complete closure, whereas independent journalism and audit texts emphasized redacted pricing tables, parallel PMO negotiation memos, waiver of sovereign bank guarantees, and the subsequent 2021 French judicial inquiry."
+    },
+    {
+      "caseId": "adani-regulatory-probes-hindenburg-doj",
+      "caseTitle": "Adani Group: DRI Coal Probes, Hindenburg/OCCRP, SEBI & U.S. DOJ Proceedings",
+      "domain": "procurement-contracts",
+      "legalStatus": "SC Ruling Issued",
+      "officialOrBroadcastClaim": "Successive probes by the Justice Sapre Expert Committee, the Supreme Court (Jan 2024), SEBI's final orders (Sept 2025), and the dismissal of U.S. DOJ criminal charges (2026) established no systemic regulatory failure or proven RPT/MPS manipulation, exposing short-seller and foreign press campaigns as financially or politically motivated.",
+      "primaryDocumentEvidence": "DRI 2016 coal-import notices, Hindenburg/OCCRP/FT investigative disclosures, Justice Sapre Committee observations on post-2018 FPI UBO disclosure amendments, and the 2024 U.S. DOJ/SEC pleadings (culminating in $18M civil consent penalties alongside criminal dismissal) highlight persistent cross-border disclosure and governance questions.",
+      "independentOutlets": [
+        "The Indian Express",
+        "Scroll.in",
+        "The Hindu",
+        "Supreme Court of India / Indian Kanoon",
+        "U.S. Department of Justice (EDNY)"
+      ],
+      "officialOutletsOrReplies": [
+        "The Times of India",
+        "Business Today",
+        "Securities and Exchange Board of India (SEBI)",
+        "The Hindu"
+      ],
+      "framingGapSummary": "Corporate and pro-market framing spotlighted final clean chits from SEBI and the 2026 DOJ dismissal as total vindication, whereas investigative and legal reporting focused on structural FPI beneficial-ownership rule changes noted by the Sapre panel, multi-year customs litigation, and the $18 million SEC civil settlement."
+    },
+    {
+      "caseId": "aai-six-airports-privatization",
+      "caseTitle": "Privatization of Six AAI Airports & Inter-Ministerial Objections",
+      "domain": "procurement-contracts",
+      "legalStatus": "Parliamentary / RTI Disclosure",
+      "officialOrBroadcastClaim": "Open, transparent global e-tendering with broadened eligibility maximized revenue for AAI (₹710.88 Cr collected by Oct 2022) and was upheld by both the Kerala High Court and the Supreme Court.",
+      "primaryDocumentEvidence": "RTI-sourced government file minutes published by The Indian Express and Scroll.in documented formal December 2018 written objections by both the DEA (two-airport cap) and NITI Aayog (technical capacity risks) that were bypassed prior to Adani's clean sweep.",
+      "independentOutlets": [
+        "The Indian Express",
+        "Scroll.in",
+        "Lok Sabha Secretariat (Sansad.in)"
+      ],
+      "officialOutletsOrReplies": [
+        "Press Information Bureau / Ministry of Civil Aviation",
+        "The Indian Express"
+      ],
+      "framingGapSummary": "Official releases emphasized open bidding participation and the highest Per Passenger Fee outcome upheld by courts, whereas RTI investigations highlighted the suppressed inter-ministerial risk warnings on asset concentration and operator experience."
+    },
+    {
+      "caseId": "pm-cares-fund-transparency-rti",
+      "caseTitle": "PM CARES Fund: Legal Status, RTI Exclusion & Audited Corpus",
+      "domain": "procurement-contracts",
+      "legalStatus": "SC Ruling Issued",
+      "officialOrBroadcastClaim": "PM CARES is an independent voluntary charitable trust backed by proactive website audits from CAG-empanelled CAs, validated by the Supreme Court's August 2020 refusal to divert its funds to the NDRF.",
+      "primaryDocumentEvidence": "RTI investigations revealed ₹2,105.38 crore in PSU CSR transfers alongside statutory CSR amendments, while Delhi High Court petitions questioned how a trust bearing state emblems, government-domain hosting, and ex-officio ministers avoids Section 2(h) RTI transparency.",
+      "independentOutlets": [
+        "The Indian Express",
+        "Supreme Court Observer",
+        "LiveLaw",
+        "The Hindu"
+      ],
+      "officialOutletsOrReplies": [
+        "PM CARES Fund Official Portal (SARC & Associates)",
+        "Supreme Court of India / Indian Kanoon",
+        "Delhi High Court / Indian Kanoon"
+      ],
+      "framingGapSummary": "Official framing highlighted SC validation of the trust's distinct legal status and aggregate audited balances, while civil society petitions and RTI reporting focused on massive PSU CSR inflows and the absence of statutory RTI or CAG audit access."
+    },
+    {
+      "caseId": "pegasus-spyware-procurement-sc-committee",
+      "caseTitle": "Pegasus Spyware Allegations, Defense Deal Claims & SC Technical Committee",
+      "domain": "procurement-contracts",
+      "legalStatus": "Under Investigation / Pending",
+      "officialOrBroadcastClaim": "No conclusive proof of Pegasus spyware was established in the 29 phones tested by the Supreme Court Technical Committee, while statutory interception laws govern legitimate national security operations.",
+      "primaryDocumentEvidence": "Amnesty International/The Wire forensic disclosures, NYT's January 2022 report on a ~$2 billion 2017 deal, and the Supreme Court's August 25, 2022 open-court record noting the Government of India 'did not cooperate' with the Raveendran probe.",
+      "independentOutlets": [
+        "The Wire",
+        "Supreme Court Observer",
+        "The Wire (summarizing The New York Times)",
+        "The Indian Express"
+      ],
+      "officialOutletsOrReplies": [
+        "India TV News",
+        "The Hindu"
+      ],
+      "framingGapSummary": "Official and sympathetic commentary stressed that the Raveendran panel found 'no conclusive proof' of Pegasus in the 29 tested phones, whereas independent outlets and Supreme Court transcripts highlighted the Court's explicit finding of government non-cooperation and continued sealing of the technical report."
+    },
+    {
+      "caseId": "ed-cbi-political-crossovers-and-pmla-convictions",
+      "caseTitle": "Central Agency Probes, Political Crossovers & PMLA Conviction Disclosures",
+      "domain": "agencies-states",
+      "legalStatus": "Parliamentary / RTI Disclosure",
+      "officialOrBroadcastClaim": "Central investigative agencies operate strictly on financial evidence as an economic shield against bank fraud and money laundering, achieving a ~95% conviction rate in decided merit trials and restoring tens of thousands of crores to public banks.",
+      "primaryDocumentEvidence": "Parliamentary tables confirm rapid post-2019 PMLA case expansion (5,297 registrations in 2014–2024) alongside a narrow completed-trial pipeline (58 merit verdicts out of 8,391 ECIRs; 2 convictions across 193 politician cases), while investigative tracking documents that 23 of 25 opposition politicians who joined the BJP saw probes closed or stalled.",
+      "independentOutlets": [
+        "The Indian Express",
+        "ThePrint / PTI",
+        "Parliament of India / Ministry of Home Affairs"
+      ],
+      "officialOutletsOrReplies": [
+        "Parliament of India / Ministry of Finance",
+        "Press Information Bureau (Ministry of Finance)",
+        "Directorate of Enforcement, Government of India",
+        "Prag News"
+      ],
+      "framingGapSummary": "Official press releases emphasize completed-trial win percentages and aggregate asset restitutions in fugitive bank fraud cases, while bypassing the high share of opposition figures among political ECIRs, the rarity of completed political trials (2 of 193), and the slowdown or closure of probes following political switches."
+    },
+    {
+      "caseId": "karnataka-40-percent-commission-and-ksdl-lokayukta",
+      "caseTitle": "Karnataka 40% Commission Allegations, Santosh Patil Case & KSDL Lokayukta Trap",
+      "domain": "agencies-states",
+      "legalStatus": "Under Investigation / Pending",
+      "officialOrBroadcastClaim": "Opposition '40% commission' and 'PayCM' attacks were a fabricated electoral smear lacking documentary proof, vindicated by police clean chits and the commission's inability to verify a 40% kickback rate.",
+      "primaryDocumentEvidence": "While KSCA failed to produce vouchers proving a uniform 40% rate and Eshwarappa received a 'B' report, the Lokayukta seized over ₹8 crore in cash in the March 2023 KSDL trap (with the son facing trial and SC reviewing the father's quashing) and Justice Nagamohan Das documented widespread public-works tendering irregularities.",
+      "independentOutlets": [
+        "The Indian Express",
+        "The Hindu",
+        "LiveLaw",
+        "The Times of India"
+      ],
+      "officialOutletsOrReplies": [
+        "Daijiworld",
+        "The News Minute"
+      ],
+      "framingGapSummary": "Partisan framing either treated the Nagamohan Das report as total proof of a 40% rate or as total exoneration of prior governance, overlooking the report's actual split finding: unproven universal percentage versus documented procurement violations."
+    },
+    {
+      "caseId": "mp-vyapam-cbi-and-patwari-exam-controversy",
+      "caseTitle": "Madhya Pradesh Vyapam CBI Probe & 2023 Patwari Recruitment Controversy",
+      "domain": "agencies-states",
+      "legalStatus": "Court Dismissed / Clean Chit",
+      "officialOrBroadcastClaim": "Both the 2017 CBI forensic chargesheet in Vyapam and the 2024 Justice Verma Commission report on the Patwari exam exonerated the state leadership of tampering or systemic rigging, proving merit lists and recruitment governance held up under scrutiny.",
+      "primaryDocumentEvidence": "CBI secured 94+ convictions across 155 Vyapam FIRs confirming multi-year exam fraud even while clearing CM hard-disk claims; in the 2023 Patwari test, 7 of top 10 toppers clustered at a single BJP MLA-linked Gwalior centre before a single-judge state commission cleared the exam without an external CBI audit.",
+      "independentOutlets": [
+        "The Hindu",
+        "Newslaundry",
+        "The Indian Express"
+      ],
+      "officialOutletsOrReplies": [
+        "Rediff.com",
+        "Hindustan Times"
+      ],
+      "framingGapSummary": "Official announcements spotlighted the clean chits clearing political figures and lifting appointment freezes, while independent reporting focused on the 94+ underlying Vyapam convictions and unanswered statistical clustering questions around the Gwalior exam centre."
+    },
+    {
+      "caseId": "maharashtra-agency-closures-and-realignments",
+      "caseTitle": "Maharashtra Agency Probe Closures & Coalition Realignments",
+      "domain": "agencies-states",
+      "legalStatus": "Agency Closure / Stayed",
+      "officialOrBroadcastClaim": "Agencies and courts closed these cases strictly because underlying complaints rested on administrative misunderstandings, lacked mens rea, or lost predicate FIRs upon High Court review.",
+      "primaryDocumentEvidence": "Even where legal defects existed in original complaints, the sharp cluster of EOW re-evaluations and CBI closures following the 2022 Shiv Sena and 2023 NCP splits contrasted starkly with pre-split agency raids, arrests, and political attacks.",
+      "independentOutlets": [
+        "The Indian Express",
+        "The Hindu"
+      ],
+      "officialOutletsOrReplies": [
+        "ThePrint / PTI",
+        "ThePrint",
+        "Hindustan Times",
+        "LiveLaw"
+      ],
+      "framingGapSummary": "Coalition defenders cite court orders validating lack of criminality or quashed predicate offences, whereas investigative reporting highlights how state-police EOW reversals immediately dissolved the predicate basis required for central ED PMLA probes."
+    },
+    {
+      "caseId": "cec-appointment-act-2023-and-vvpat-rulings",
+      "caseTitle": "Election Commission Appointment Law (2023) & VVPAT Supreme Court Rulings",
+      "domain": "agencies-states",
+      "legalStatus": "SC Ruling Issued",
+      "officialOrBroadcastClaim": "The 2023 CEC Act exercised Parliament's explicit constitutional authority under Article 324(2) following the Supreme Court's stop-gap order, and the April 2024 VVPAT ruling comprehensively vindicated ECI's standalone, tamper-proof EVM architecture.",
+      "primaryDocumentEvidence": "While upholding EVM security and refusing an election-eve stay, the Supreme Court's 2024 orders confirmed that Section 7(1)'s constitutionality remains an unresolved live challenge (post-2023 removal of the CJI) and mandated new 45-day SLU sealing and 5% microcontroller checks.",
+      "independentOutlets": [
+        "Supreme Court of India (SC Observer Archive)",
+        "PRS Legislative Research",
+        "Supreme Court of India",
+        "The Hindu"
+      ],
+      "officialOutletsOrReplies": [
+        "The Indian Express",
+        "Press Information Bureau / Election Commission of India",
+        "The Hindu"
+      ],
+      "framingGapSummary": "Official summaries foregrounded the rejection of paper ballots and the passage of a long-pending Article 324(2) statute, whereas legal commentators noted the Act shifted the selection balance from a tripartite Executive–Opposition–Judiciary panel to a 2:1 Executive majority pending final SC review."
+    },
+    {
+      "caseId": "corporate-media-consolidation-ndtv-jiostar",
+      "caseTitle": "Corporate Media Consolidation: Adani–NDTV Takeover & Reliance–Disney JioStar Merger",
+      "domain": "media-framing",
+      "legalStatus": "Regulatory Order / Penalty",
+      "officialOrBroadcastClaim": "Corporate consolidation injects capital, digital scale, and global competitiveness into debt-free or fragmented legacy outlets, while SEBI and CCI clearances ensure market compliance.",
+      "primaryDocumentEvidence": "Statutory filings and independent studies document how debt-warrant takeovers and $8.5B conglomerate mergers place top news and entertainment networks inside energy, telecom, and infrastructure empires heavily exposed to state policy.",
+      "independentOutlets": [
+        "Reporters Without Borders (RSF) & DataLEADS",
+        "Reuters Institute for the Study of Journalism (Oxford)",
+        "Telecom Regulatory Authority of India (TRAI)",
+        "The Hindu",
+        "Scroll.in"
+      ],
+      "officialOutletsOrReplies": [
+        "Adani Group (Official Media Release)",
+        "Securities and Exchange Board of India (SEBI)",
+        "Press Information Bureau (Competition Commission of India)"
+      ],
+      "framingGapSummary": "Official announcements emphasize regulatory compliance and global brand building, whereas TRAI's 2014 ownership report and MOM India/Reuters Institute studies warn that unchecked vertical integration and non-media conglomerate control narrow internal editorial plurality."
+    },
+    {
+      "caseId": "cbc-state-advertising-and-press-freedom-index",
+      "caseTitle": "CBC State Advertising Spend, Newspaper Empanelment & Press Freedom Disputes",
+      "domain": "media-framing",
+      "legalStatus": "Parliamentary / RTI Disclosure",
+      "officialOrBroadcastClaim": "Government publicity campaigns transparently promote welfare schemes through objective empanelment scoring and modern digital outreach, whereas foreign press-freedom indices rely on biased, small-sample surveys.",
+      "primaryDocumentEvidence": "Parliamentary and DAVP portal records show ₹6,491.56 Cr in 2014–2022 ad spending and an 84%+ pre-election surge in 2023–2025, alongside documented 2019 ad-suspension reports affecting major critical dailies.",
+      "independentOutlets": [
+        "Hindustan Times",
+        "The Hindu",
+        "The New Indian Express",
+        "Scroll.in",
+        "ThePrint",
+        "The Indian Express"
+      ],
+      "officialOutletsOrReplies": [
+        "Ministry of Information & Broadcasting (Parliament of India)",
+        "Press Information Bureau (Ministry of I&B)",
+        "NITI Aayog (Government of India)",
+        "The Week"
+      ],
+      "framingGapSummary": "Government replies stress formal policy neutrality and reject international rankings on methodological grounds, whereas independent analyses focus on pre-election spending spikes, the shift from floor disclosures to portal links, and informal ad leverage over outlets."
+    },
+    {
+      "caseId": "nbdsa-broadcast-orders-sc-hate-speech",
+      "caseTitle": "NBDSA Orders, Judicial Rebuke of Broadcast Sensationalism & Fact-Check Audits",
+      "domain": "media-framing",
+      "legalStatus": "Regulatory Order / Penalty",
+      "officialOrBroadcastClaim": "Mainstream broadcasters argue heated debates reflect legitimate public interest and newsroom autonomy, while NBDA maintains self-regulation under retired judges provides effective redressal without government censorship.",
+      "primaryDocumentEvidence": "Supreme Court benches, NBDSA signed orders, and BOOM/Alt News empirical logs document systematic communal stereotyping, factual omissions, and commercial TRP incentives driving repeat Programme Code breaches.",
+      "independentOutlets": [
+        "Supreme Court of India (via Indian Kanoon)",
+        "Bar and Bench",
+        "LiveLaw",
+        "News Broadcasting & Digital Standards Authority (NBDSA)",
+        "The Hindu",
+        "BOOM (BoomLive)",
+        "Alt News"
+      ],
+      "officialOutletsOrReplies": [
+        "News Broadcasters & Digital Association (NBDA)",
+        "The Hindu"
+      ],
+      "framingGapSummary": "Self-regulatory announcements highlight institutional reform and constitutional free-speech safeguards, whereas judicial transcripts and fact-check datasets show that delayed takedowns and modest pre-2024 fines failed to deter sensationalized prime-time framing."
+    },
+    {
+      "caseId": "bbc-documentary-blocking-and-media-tax-surveys",
+      "caseTitle": "Section 69A Blocking of BBC Documentary & Tax/Legal Surveys on News Outlets",
+      "domain": "media-framing",
+      "legalStatus": "Under Investigation / Pending",
+      "officialOrBroadcastClaim": "Section 69A takedowns countered foreign 'hostile propaganda' undermining Indian courts and sovereignty, while CBDT surveys were routine, law-abiding transfer-pricing and tax compliance inquiries.",
+      "primaryDocumentEvidence": "The proximity of Section 69A bans and Section 133A surveys to critical journalism—alongside judicial rulings quashing Newslaundry tax complaints and NewsClick's UAPA remand—fueled domestic and international scrutiny over due process and press freedom.",
+      "independentOutlets": [
+        "The Hindu",
+        "LiveLaw",
+        "CBS News",
+        "Newslaundry",
+        "Scroll.in"
+      ],
+      "officialOutletsOrReplies": [
+        "Press Information Bureau (Central Board of Direct Taxes, Ministry of Finance)"
+      ],
+      "framingGapSummary": "Official releases treat emergency online takedowns and tax surveys as siloed, technical statutory actions, whereas court challenges and media-freedom monitors examine their cumulative chilling timing and procedural defects."
+    },
+    {
+      "caseId": "rti-amendment-2019-and-commission-vacancies",
+      "caseTitle": "RTI (Amendment) Act 2019, DPDP Section 8(1)(j) Revision & Commission Vacancies",
+      "domain": "media-framing",
+      "legalStatus": "SC Ruling Issued",
+      "officialOrBroadcastClaim": "The 2019 Amendment corrected a statutory vs. constitutional anomaly without weakening independence, while the DoPT RTI Online Portal drove central rejection rates down to 3.26%.",
+      "primaryDocumentEvidence": "Supreme Court compliance orders (2019–2025) and SNS's 90-page Report Card document 4,05,509 pending cases nationwide, defunct state commissions, reduced 3-year executive-controlled tenures, and severe CIC understaffing.",
+      "independentOutlets": [
+        "PRS Legislative Research",
+        "Supreme Court of India (via Indian Kanoon)",
+        "Supreme Court of India",
+        "Satark Nagrik Sangathan (SNS)",
+        "Down To Earth"
+      ],
+      "officialOutletsOrReplies": [
+        "Press Information Bureau (Ministry of Personnel, Public Grievances & Pensions)"
+      ],
+      "framingGapSummary": "Official statistics measure first-tier RTI application disposal and rejection rates at central ministries, whereas court orders and civil-society audits track appellate paralysis from unfilled CIC/SIC seats and weakened statutory tenure protection."
+    }
+  ],
+  "domainStats": [
+    {
+      "domain": "electoral-bonds",
+      "label": "Electoral Bonds & Campaign Finance",
+      "caseCount": 5,
+      "sourceCount": 46,
+      "mediaAssetCount": 16,
+      "legalStatusBreakdown": {
+        "SC Ruling Issued": 2,
+        "Under Investigation / Pending": 1,
+        "Court Dismissed / Clean Chit": 1,
+        "Parliamentary / RTI Disclosure": 1
+      }
+    },
+    {
+      "domain": "cag-infrastructure",
+      "label": "CAG Audits & Public Infrastructure",
+      "caseCount": 5,
+      "sourceCount": 42,
+      "mediaAssetCount": 19,
+      "legalStatusBreakdown": {
+        "CAG Audit Tabled": 5
+      }
+    },
+    {
+      "domain": "procurement-contracts",
+      "label": "Procurement, Regulation & Public Trusts",
+      "caseCount": 5,
+      "sourceCount": 38,
+      "mediaAssetCount": 16,
+      "legalStatusBreakdown": {
+        "SC Ruling Issued": 2,
+        "Under Investigation / Pending": 1,
+        "Court Dismissed / Clean Chit": 1,
+        "Parliamentary / RTI Disclosure": 1
+      }
+    },
+    {
+      "domain": "agencies-states",
+      "label": "Enforcement Agencies & State Cases",
+      "caseCount": 5,
+      "sourceCount": 36,
+      "mediaAssetCount": 17,
+      "legalStatusBreakdown": {
+        "SC Ruling Issued": 1,
+        "Under Investigation / Pending": 1,
+        "Court Dismissed / Clean Chit": 1,
+        "Agency Closure / Stayed": 1,
+        "Parliamentary / RTI Disclosure": 1
+      }
+    },
+    {
+      "domain": "media-framing",
+      "label": "Media Ownership & Information Access",
+      "caseCount": 5,
+      "sourceCount": 49,
+      "mediaAssetCount": 24,
+      "legalStatusBreakdown": {
+        "SC Ruling Issued": 1,
+        "Under Investigation / Pending": 1,
+        "Parliamentary / RTI Disclosure": 1,
+        "Regulatory Order / Penalty": 2
+      }
+    }
+  ]
+}

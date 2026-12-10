@@ -1,0 +1,3079 @@
+{
+  "agent": "r19-godi-lies",
+  "generatedAt": "2026-12-07",
+  "cases": [
+    {
+      "id": "cobrapost-operation-136-media-hindutva-sting",
+      "chapter": "godi-media",
+      "headline": "Cobrapost says hidden tapes catch media executives pricing Hindutva campaigns",
+      "dek": "In March and May 2018, Cobrapost released hidden-camera tapes of sales executives at several media houses. Its reporter posed as an agent for a Hindutva group and asked for a paid campaign before the 2019 election. The outlets named denied the claims or said the footage was doctored.",
+      "dateStart": "2018-03",
+      "dateEnd": "2018-05",
+      "where": "National",
+      "money": {
+        "crore": 500,
+        "label": "Rs 500 crore, the top figure Cobrapost claimed was discussed"
+      },
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "Outlets called the tapes doctored. Delhi HC stayed Dainik Bhaskar content, May 2018.",
+      "whatHappened": [
+        {
+          "text": "On 26 March 2018 Cobrapost released Part I of 'Operation 136'. Reporter Pushp Sharma posed as a representative of a fictitious group, the Shrimad Bhagvad Gita Prachar Samiti, and offered Rs 6 crore to Rs 50 crore for a campaign.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "Part I covered representatives of 16 news organisations, including India TV, Dainik Jagran, DNA, Amar Ujala, Punjab Kesari, ScoopWhoop and Rediff. Cobrapost said the plan moved from soft Hindutva to attacks on opposition leaders.",
+          "sources": [
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "text": "On India TV, BOOM reported that officials discussed a Rs 3 crore budget and agreed if Rs 1.5 crore was paid in March.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 25 May 2018 Cobrapost released Part II. It said payments discussed ran from a few crore up to Rs 500 crore. The day before, the Delhi High Court stayed material on Dainik Bhaskar, ex parte.",
+          "sources": [
+            "s1",
+            "s2",
+            "s6"
+          ]
+        },
+        {
+          "text": "The Times Group said the footage was doctored, and India TV denied the claims.",
+          "sources": [
+            "s2",
+            "s4",
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Times Group said the footage was doctored. India TV said the footage was doctored, proposals were rejected and nothing aired.",
+        "sources": [
+          "s2",
+          "s4",
+          "s7"
+        ]
+      },
+      "mediaSpin": {
+        "who": "Times Group, Zee, India Today, India TV and other outlets named by Cobrapost",
+        "claim": "The tapes were doctored, or the outlets had run reverse stings, and no paid Hindutva campaign was agreed.",
+        "reality": "BOOM reports India TV officials seen on camera agreeing to the proposal. No outlet's reverse-sting recording was found in the sources checked.",
+        "sources": [
+          "s4",
+          "s2"
+        ]
+      },
+      "verdict": "Cobrapost says executives on its tapes priced campaigns against Rahul Gandhi, Mayawati and Akhilesh Yadav. The Times Group and India TV denied the claims, and the Times Group said the footage was doctored. The Delhi High Court barred Cobrapost from releasing Dainik Bhaskar material, without ruling on the tapes.",
+      "timeline": [
+        {
+          "date": "2018-03-26",
+          "kind": "report",
+          "text": "Cobrapost releases Part I of Operation 136 in Delhi.",
+          "source": "s4"
+        },
+        {
+          "date": "2018-05-24",
+          "kind": "verdict",
+          "text": "Delhi High Court bars Cobrapost from releasing Dainik Bhaskar footage.",
+          "source": "s2"
+        },
+        {
+          "date": "2018-05-25",
+          "kind": "report",
+          "text": "Cobrapost releases Part II naming Times, HT, India Today, Zee, TV18.",
+          "source": "s1"
+        },
+        {
+          "date": "2018-05-27",
+          "kind": "denial",
+          "text": "Times Group says the footage was doctored.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "m-cobrapost",
+        "m-india-tv",
+        "m-zee-news",
+        "m-times-group",
+        "m-india-today"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "News portal's sting operation claims media houses willing to push Hindutva for money",
+          "outlet": "ThePrint",
+          "date": "2018-05-25",
+          "url": "https://theprint.in/india/governance/news-portal-sting-operation-claims-media-houses-willing-to-push-hindutva-for-money/62864",
+          "type": "news",
+          "supports": "Part II claims: campaign plan, payments from a few crore to Rs 500 crore, Bartaman Patrika and Dainik Sambad refusing.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Cobrapost sting exposes media houses; all deny charges, Times Group and Zee claim reverse stings",
+          "outlet": "ThePrint",
+          "date": "2018-05-27",
+          "url": "https://theprint.in/governance/cobrapost-sting-exposes-media-houses-all-deny-charges-times-group-zee-claim-reverse-stings/63338",
+          "type": "news",
+          "supports": "Responses of India Today, Times Group, Zee and TNIE; Delhi High Court restraint on Dainik Bhaskar content.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Cobrapost exposé: Media houses purportedly agree to run Hindutva campaign for a fee",
+          "outlet": "Newslaundry",
+          "date": "2018-03-26",
+          "url": "https://www.newslaundry.com/2018/03/26/cobrapost-expose-media-houses-purportedly-agree-to-run-hindutva-campaign-for-a-fee",
+          "type": "news",
+          "supports": "Part I: Pushp Sharma's cover identity, Rs 6 to 50 crore offers, executives at DNA, Dainik Jagran, ScoopWhoop and others.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Peddling Hindutva for money: Cobrapost stings media houses in Operation 136",
+          "outlet": "BOOM",
+          "date": "2018-03-27",
+          "url": "https://www.boomlive.in/peddling-hindutva-for-money-cobrapost-stings-media-houses-in-operation-136",
+          "type": "factcheck",
+          "supports": "Outlets named in Part I, India TV officials' alleged agreement, India TV's denial, and BOOM's statement that it could not verify the footage.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "outlet": "Newslaundry",
+          "title": "Cobrapost exposé: The lowdown on what the tapes say",
+          "date": "2018-03-27",
+          "url": "https://www.newslaundry.com/2018/03/27/cobrapost-expose-hindutva-dainik-jagran-india-tv",
+          "type": "news",
+          "supports": "Lists the 16 organisations in Part I and the Dainik Jagran and India TV exchanges; does not support a 36-outlet count.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s6",
+          "outlet": "Newslaundry",
+          "title": "Cobrapost releases part 2 of Operation 136 despite court order",
+          "date": "2018-05-25",
+          "url": "https://www.newslaundry.com/2018/05/25/cobrapost-releases-part-2-of-operation-136-stings-media-houses-hindutva",
+          "type": "news",
+          "supports": "Reports the Delhi High Court ex parte stay of 24 May 2018 on Dainik Bhaskar content, as quoted from Cobrapost.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s7",
+          "outlet": "The News Minute",
+          "title": "Doctored and distorted: accused media groups respond to Cobrapost sting",
+          "date": "2018-05-27",
+          "url": "https://www.thenewsminute.com/news/doctored-and-distorted-accused-media-groups-respond-cobrapost-sting-81975",
+          "type": "news",
+          "supports": "Times Group response of 27 May 2018 calling the footage doctored and falsified.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=pB7UAUP72xg",
+          "thumb": "https://i.ytimg.com/vi/pB7UAUP72xg/hqdefault.jpg",
+          "caption": "The Wire video report on the Cobrapost sting: big media houses say yes to Hindutva, black money, paid news.",
+          "credit": "The Wire",
+          "sourcePage": "https://www.youtube.com/watch?v=pB7UAUP72xg"
+        }
+      ],
+      "links": [
+        {
+          "to": "m-india-tv",
+          "why": "Only outlet whose tape BOOM detailed"
+        }
+      ],
+      "tags": [
+        "cobrapost",
+        "operation-136",
+        "paid-news",
+        "hindutva",
+        "sting",
+        "2019-election"
+      ]
+    },
+    {
+      "id": "arnab-goswami-partho-dasgupta-chats-balakot-trp-case",
+      "chapter": "godi-media",
+      "headline": "Purported chats: Arnab told ex-BARC chief 'something big' before Balakot. Disputed.",
+      "dek": "In January 2021, WhatsApp chats between Republic TV's Arnab Goswami and ex-BARC chief Partho Dasgupta surfaced from a Mumbai Police chargesheet. They show ratings lobbying. The Hindu reported one chat from three days before Balakot. In March 2024 a court let the state drop the TRP case.",
+      "dateStart": "2020-10",
+      "dateEnd": "2024-03-06",
+      "where": "Maharashtra, National",
+      "evidence": "investigation",
+      "outcome": "buried",
+      "outcomeText": "Mumbai court allowed the TRP case to be withdrawn on 6 March 2024.",
+      "whatHappened": [
+        {
+          "text": "In January 2021 hundreds of pages of purported chats between Goswami and Dasgupta became public from a supplementary chargesheet. Newslaundry could not independently authenticate them.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The chats show Dasgupta offering BARC data and urging Goswami to 'play dirty' against a rival. Newslaundry says the chats aimed to give Goswami's channel confidential viewership data.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The Hindu reported on 16 January 2021 that Goswami told Dasgupta 'something big will happen' three days before the 26 February 2019 Balakot strike. Newslaundry called reading that as foreknowledge speculation.",
+          "sources": [
+            "s5",
+            "s9"
+          ]
+        },
+        {
+          "text": "A supplementary chargesheet named Goswami and four others from ARG Outlier Media. In March 2024 a court let the state withdraw it. Witnesses said their statements were wrongly recorded, and BARC never complained.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The state's special prosecutor said in 2024 that continuing the case may not lead to conviction. The withdrawal application said witnesses had disowned their statements, three agencies reached different outcomes and BARC never filed a complaint. In March 2021 the Bombay High Court reportedly said there seemed to be no evidence against Goswami and Republic.",
+        "sources": [
+          "s3",
+          "s4",
+          "s8"
+        ]
+      },
+      "verdict": "The chats were in a police chargesheet. They show the head of India's ratings body trading data with a loud pro-government anchor. The state then withdrew the case, and no court has ruled on the chats.",
+      "timeline": [
+        {
+          "date": "2021-01-15",
+          "kind": "report",
+          "text": "Chats between Goswami and Dasgupta surface from the chargesheet.",
+          "source": "s2"
+        },
+        {
+          "date": "2021-01-16",
+          "kind": "report",
+          "text": "The Hindu reports Balakot hint from three days before the strike.",
+          "source": "s5"
+        },
+        {
+          "date": "2021-01-18",
+          "kind": "statement",
+          "text": "Broadcasters' Association demands Republic's expulsion from industry body.",
+          "source": "s6"
+        },
+        {
+          "date": "2024-03-06",
+          "kind": "relief",
+          "text": "Mumbai court allows state to withdraw the TRP case.",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "p-arnab-goswami",
+        "p-partho-dasgupta",
+        "m-republic-tv",
+        "i-pmo"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "NSA, PMO hooked to Republic: Arnab Goswami WhatsApp chats give TRP scandal new twist",
+          "outlet": "ThePrint",
+          "date": "2021-01-16",
+          "url": "https://theprint.in/india/nsa-pmo-hooked-to-republic-arnab-goswami-whatsapp-chats-give-trp-scandal-new-twist/586423/",
+          "type": "news",
+          "supports": "Purported chats on NSA, PMO, BARC data, 'play dirty' and Dasgupta's request for a PMO adviser post; part of a supplementary chargesheet.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "'One must play dirty': Chats show how Arnab Goswami plotted with BARC CEO",
+          "outlet": "Newslaundry",
+          "date": "2021-01-15",
+          "url": "https://www.newslaundry.com/2021/01/15/one-must-play-dirty-chats-show-how-arnab-goswami-plotted-with-barc-ceo",
+          "type": "news",
+          "supports": "Chats made public via supplementary chargesheet; BARC data and landing-page talk; Newslaundry could not authenticate them.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Mumbai Court allows Police to withdraw TRP Scam case against Arnab Goswami, others",
+          "outlet": "Bar and Bench",
+          "date": "2024-03-06",
+          "url": "https://www.barandbench.com/news/mumbai-court-allows-crime-branch-to-withdraw-trp-scam-case-against-arnab-goswami",
+          "type": "news",
+          "supports": "On 6 March 2024 a Mumbai court allowed withdrawal of the TRP case; prosecutor said continuing may not lead to conviction.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Mumbai Court accepts Maharashtra Govt plea to withdraw prosecution in alleged TRP scam case",
+          "outlet": "LiveLaw",
+          "date": "2024-03-06",
+          "url": "https://www.livelaw.in/news-updates/mumbai-court-accepts-maharashtra-govt-plea-to-withdraw-prosecution-in-alleged-trp-scam-case-in-which-arnab-goswami-is-an-accused-251472",
+          "type": "news",
+          "supports": "Grounds for withdrawal: three agencies, recanting witnesses, no BARC complaint; Goswami and four others named in 2021 supplementary chargesheet.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Three days before Balakot, Arnab tells BARC chief 'something big will happen'",
+          "outlet": "The Hindu",
+          "date": "2021-01-16",
+          "url": "https://www.thehindu.com/news/national/three-days-before-balakot-arnab-tells-barc-chief-something-big-will-happen/article33588655.ece",
+          "type": "news",
+          "supports": "The Hindu reports a chat from three days before Balakot in which Goswami told Dasgupta 'something big will happen', from the Mumbai Police supplementary chargesheet.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Broadcasters association demands Republic TV's expulsion from industry body",
+          "outlet": "The Hindu",
+          "date": "2021-01-18",
+          "url": "https://www.thehindu.com/news/national/broadcasters-association-demands-republic-tvs-expulsion-from-industry-body/article33601683.ece",
+          "type": "news",
+          "supports": "The News Broadcasters Association said the messages showed Goswami and Dasgupta colluding to manipulate ratings and demanded Republic TV's expulsion.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Seems There is No Evidence Against Arnab Goswami and Republic TV in the Alleged TRP Scam, Says Bombay High Court",
+          "outlet": "Organiser",
+          "date": "2021-03-18",
+          "url": "https://organiser.org/2021/03/18/25309/bharat/seems-there-is-no-evidence-against-arnab-goswami-and-republic-tv-in-the-alleged-trp-scam-says-bombay-high-court/",
+          "type": "news",
+          "supports": "Reports a March 2021 Bombay High Court remark that there seemed to be no evidence against Goswami and Republic TV. Report only; the order was not found.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Did Arnab Goswami know about the Balakot strike in advance? Probably not",
+          "outlet": "Newslaundry",
+          "date": "2021-01-19",
+          "url": "https://www.newslaundry.com/2021/01/19/did-arnab-goswami-know-about-the-balakot-strike-in-advance-probably-not",
+          "type": "news",
+          "supports": "Media-watch piece calling the Balakot foreknowledge reading speculation with an ordinary explanation.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=qNKOIW_dB0g",
+          "thumb": "https://i.ytimg.com/vi/qNKOIW_dB0g/hqdefault.jpg",
+          "caption": "NDTV report: opposition demands a probe into the TV anchor's Balakot WhatsApp chat.",
+          "credit": "NDTV",
+          "sourcePage": "https://www.youtube.com/watch?v=qNKOIW_dB0g"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-arnab-goswami",
+          "why": "Chats' central figure and TRP accused"
+        }
+      ],
+      "tags": [
+        "republic-tv",
+        "arnab-goswami",
+        "trp-scam",
+        "balakot",
+        "barc",
+        "whatsapp-chats"
+      ],
+      "statusUpdate": {
+        "date": "2024-03-06",
+        "text": "Mumbai court accepted the state's plea to withdraw the TRP case (Bar and Bench, LiveLaw). No 2025 or 2026 development in the case itself was found.",
+        "url": "https://www.barandbench.com/news/mumbai-court-allows-crime-branch-to-withdraw-trp-scam-case-against-arnab-goswami"
+      }
+    },
+    {
+      "id": "op-sindoor-karachi-port-destroyed-tv-fiction",
+      "chapter": "godi-media",
+      "headline": "Five channels announced Karachi port's destruction. The port was running normally.",
+      "dek": "On the night of 8 and 9 May 2025, Aaj Tak, Zee News, India Today, TV9 Bharatvarsh and ABP News told viewers the Indian Navy had attacked Karachi port, per Alt News. The Karachi Port Trust said it was operating normally. Alt News traced the visuals to unrelated footage.",
+      "dateStart": "2025-05-08",
+      "dateEnd": "2025-05-17",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "ABP Ananda swapped one image without clarification. No other channel correction found.",
+      "whatHappened": [
+        {
+          "text": "Alt News recorded India Today, Aaj Tak, Zee and TV9 Bharatvarsh posting on 8 May that the port was hit. Late on 9 May, ABP News and others declared the attack; an anchor said about 12 explosions were 'reportedly' heard.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On Zee News an anchor said the navy had 'demolished' the port, to applause. Alt News names Aaj Tak's Anjana Om Kashyap, who said the Navy had struck Karachi, and India Today's Sweta Singh.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 9 May the Karachi Port Trust said it was 'operating normally and securely' and called the coverage completely false. Visuals came from a Philadelphia air crash, a 2023 drill and a 2020 Gaza strike.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "ABP Ananda swapped the screengrab on its post for generic images but issued no clarification. On 10 May the Fire Services directorate advised channels to stop using air-raid siren sounds.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "PIB left these claims unmarked while debunking others, such as an NDTV air-route bulletin. Alt News lists Zee News and Times Now Navbharat among channels running Iron Dome footage as Karachi 'destruction'.",
+          "sources": [
+            "s2"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Karachi Port Trust called the Indian coverage completely false. Vice Admiral AN Pramod said on 11 May the navy remains deployed in the northern Arabian Sea in a decisive and deterrent posture.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "mediaSpin": {
+        "who": "Aaj Tak, Zee News, India Today, TV9 Bharatvarsh, ABP News",
+        "claim": "The Indian Navy attacked and destroyed or damaged Karachi port on the night of 8 and 9 May 2025.",
+        "reality": "The Karachi Port Trust denied the attack, and Alt News traced the visuals to unrelated footage.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "Five channels told India its navy had wrecked a Pakistani port. The port authority said it was running normally, and the visuals came from unrelated footage. Alt News records no clarification from ABP Ananda.",
+      "timeline": [
+        {
+          "date": "2025-05-08",
+          "kind": "statement",
+          "text": "India Today, Aaj Tak, Zee, TV9 tweet Karachi port claims.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-05-09",
+          "kind": "statement",
+          "text": "ABP News and others declare the attack late on 9 May.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-05-10",
+          "kind": "relief",
+          "text": "Fire Services directorate tells channels to stop playing air-raid sirens.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-05-17",
+          "kind": "report",
+          "text": "Alt News publishes its analysis of the Karachi fiction.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-05-31",
+          "kind": "report",
+          "text": "Alt News says PIB looked the other way.",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "m-aaj-tak",
+        "m-zee-news",
+        "m-india-today",
+        "m-abp-news",
+        "m-times-now",
+        "p-anjana-om-kashyap"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "The fictional strikes on the Karachi port and what it says about Indian media",
+          "outlet": "Alt News",
+          "date": "2025-05-17",
+          "url": "https://www.altnews.in/the-fictional-strikes-on-the-karachi-port-and-what-it-says-about-indian-media/",
+          "type": "factcheck",
+          "supports": "Which channels aired the Karachi port claims, the Karachi Port Trust denial, the unrelated visuals, ABP Ananda's partial change and the 10 May fire services advisory.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Op Sindoor: As Indian media made false, outrageous claims, PIB looked the other way",
+          "outlet": "Alt News",
+          "date": "2025-05-31",
+          "url": "https://www.altnews.in/op-sindoor-as-indian-media-made-false-outrageous-claims-pib-looked-the-other-way/",
+          "type": "factcheck",
+          "supports": "Zee, Aaj Tak, India Today, ABP and others aired false claims; PIB did not fact-check them while debunking a few others.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=8FAySUW9Oes",
+          "thumb": "https://i.ytimg.com/vi/8FAySUW9Oes/hqdefault.jpg",
+          "caption": "Scroll video on godi media's fake news spreading panic and escalating war tensions.",
+          "credit": "Scroll.in",
+          "sourcePage": "https://www.youtube.com/watch?v=8FAySUW9Oes"
+        }
+      ],
+      "links": [
+        {
+          "to": "op-sindoor-gaza-footage-islamabad-claims",
+          "why": "Same week, same channels, more false claims"
+        }
+      ],
+      "tags": [
+        "operation-sindoor",
+        "karachi-port",
+        "fake-news",
+        "tv-channels",
+        "2025",
+        "alt-news"
+      ]
+    },
+    {
+      "id": "op-sindoor-gaza-footage-islamabad-claims",
+      "chapter": "godi-media",
+      "headline": "Aaj Tak and ABP aired 2023 Gaza strike video as Operation Sindoor",
+      "dek": "During Operation Sindoor in May 2025, Aaj Tak and ABP News aired October 2023 footage of Israeli strikes on Gaza as Indian strikes on Pakistan. Zee News and News18 reported an attack on Islamabad, and four channels called a civilian teacher killed in shelling a terrorist.",
+      "dateStart": "2025-05-07",
+      "dateEnd": "2025-06-13",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "No apology found. PIB fact-checked NDTV and Times Now items, not these claims.",
+      "whatHappened": [
+        {
+          "text": "Alt News dated the 'Operation Sindoor' strike video to October 2023 Israeli strikes on Gaza. Aaj Tak (anchor Anjana Om Kashyap) aired it and posted it on X. ABP News aired it, per BOOM's web story.",
+          "sources": [
+            "s1",
+            "s6",
+            "s7"
+          ]
+        },
+        {
+          "text": "Zee News, News18, News18 Bihar Jharkhand, OneIndia and Sudarshan News claimed Islamabad was under attack and Sharif's house was hit. Zee also said Sharif had surrendered. Alt News found no credible confirmation.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Republic, CNN News18, ABP News and Zee reported a Lashkar terrorist killed in Kotli. Alt News found he was Qari Mohammad Iqbal, a civilian teacher killed in Pakistani shelling. A Poonch court ordered an FIR against Zee and News18.",
+          "sources": [
+            "s2",
+            "s8"
+          ]
+        },
+        {
+          "text": "BOOM found Zee News Telugu claimed on TV that army chief Asim Munir had resigned, and ABP News said he was detained, without sources. Alt News says Firstpost, NDTV and others reported a deepfake of the ISPR chief as real.",
+          "sources": [
+            "s4",
+            "s2"
+          ]
+        },
+        {
+          "text": "Aaj Tak aired gaming footage as missiles fired from India. Zee and Times Now Navbharat used a four-year-old Israeli Iron Dome video for Karachi; Aaj Tak used it for Jaisalmer. PIB flagged NDTV and Times Now claims, not these.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 8 May Aaj Tak's Shweta Singh read out a sourceless 'fidayeen attack' claim and said India had launched a 'massive attack' on Lahore and Islamabad. On Republic, Arnab Goswami said 'massive devastation in Lahore', then corrected himself.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "Alt News said the BJP posted a video of Times Now Navbharat's Sushant Sinha defending the falsehoods as in the national interest. NDTV's ground reports were an exception.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "PIB fact-checked an NDTV bulletin on closure of the Delhi-Mumbai air route on 9 May, but left the channels' war claims alone. Sushant Sinha's defence, posted by the BJP, was that such claims serve the national interest.",
+        "sources": [
+          "s2"
+        ]
+      },
+      "mediaSpin": {
+        "who": "Aaj Tak, ABP News, Zee News, News18, Republic, Sudarshan News",
+        "claim": "Strikes on Pakistan, an attack on Islamabad, a surrendering Pakistani PM and a Lashkar terrorist killed in Kotli.",
+        "reality": "The strike video was Israeli strikes on Gaza from October 2023, per Alt News. No credible source confirmed an Islamabad attack or a surrender. Qari Mohammad Iqbal was a Poonch teacher killed in Pakistani shelling.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "Per Alt News, Aaj Tak and ABP ran a Gaza bombing as India's strike. Four channels called a dead Poonch teacher a Lashkar terrorist. The BJP posted a defence of such claims, and PIB's fact-check unit left them alone.",
+      "timeline": [
+        {
+          "date": "2025-05-07",
+          "kind": "statement",
+          "text": "Aaj Tak and ABP air Gaza footage as Operation Sindoor.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-05-09",
+          "kind": "statement",
+          "text": "Aaj Tak claims a massive attack on Lahore and Islamabad, unconfirmed.",
+          "source": "s5"
+        },
+        {
+          "date": "2025-05-31",
+          "kind": "report",
+          "text": "Alt News documents the false claims and PIB silence.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-06-13",
+          "kind": "report",
+          "text": "Alt News publishes civilian-casualty review of TV coverage.",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "m-aaj-tak",
+        "m-abp-news",
+        "m-zee-news",
+        "m-news18",
+        "m-republic-tv",
+        "m-times-now",
+        "m-sudarshan-news",
+        "p-anjana-om-kashyap",
+        "p-sushant-sinha"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Aaj Tak, ABP, Zee News, others air 2023 footage of Israeli airstrikes in Gaza as visuals of India's Operation Sindoor",
+          "outlet": "Alt News",
+          "date": "2025-05-07",
+          "url": "https://www.altnews.in/aaj-tak-abp-zee-news-others-air-2023-footage-of-israeli-airstrikes-in-gaza-as-visuals-of-indias-operation-sindoor/",
+          "type": "factcheck",
+          "supports": "The strike video is Israeli strikes on Gaza from October 2023; lists channels and anchors that aired it.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Op Sindoor: As Indian media made false, outrageous claims, PIB looked the other way",
+          "outlet": "Alt News",
+          "date": "2025-05-31",
+          "url": "https://www.altnews.in/op-sindoor-as-indian-media-made-false-outrageous-claims-pib-looked-the-other-way/",
+          "type": "factcheck",
+          "supports": "Table of false claims by named channels, PIB's selective fact-checking, and the BJP posting Sushant Sinha's video.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Operation Sindoor: Grief on the ground, glory on TV screens",
+          "outlet": "Alt News",
+          "date": "2025-06-13",
+          "url": "https://www.altnews.in/operation-sindoor-grief-on-the-ground-glory-on-tv-screens/",
+          "type": "factcheck",
+          "supports": "Families of 21 civilians; channels mislabelled victims; Republic, Aaj Tak and ABP claims about a Gurudwara and school closures; NDTV exception.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Indian media misreporting during Operation Sindoor",
+          "outlet": "BOOM",
+          "date": "2025-05-10",
+          "url": "https://www.boomlive.in/fact-check/indian-media-misreporting-operation-sindoor-pakistan-pahalgam-kashmir-jammu-army-28517",
+          "type": "factcheck",
+          "supports": "Table of channels and false claims: Karachi port, Islamabad, Sharif surrender, Munir detained, Iron Dome footage, NDTV deepfake of ISPR chief; no corrections listed.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "TV channels air unverified claims on fidayeen attack, massive devastation in Islamabad",
+          "outlet": "Newslaundry",
+          "date": "2025-05-09",
+          "url": "https://www.newslaundry.com/2025/05/09/tv-channels-air-unverified-claims-on-fidayeen-attack-massive-devastation-in-islamabad",
+          "type": "news",
+          "supports": "Aaj Tak claimed a fidayeen attack and a massive attack on Lahore and Islamabad; Arnab Goswami said Lahore was devastated then corrected himself; no official confirmation.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Old Gaza airstrike video shared as Operation Sindoor (fact-check)",
+          "outlet": "The Quint WebQoof",
+          "date": "2025-05-07",
+          "url": "https://www.thequint.com/news/webqoof/old-video-from-gaza-viral-as-indias-attack-on-pakistan-operation-sindoor-fact-check",
+          "type": "factcheck",
+          "supports": "Traces the clip to Sputnik Armenia (13 Oct 2023) and TRT Haber; says India Today also shared it.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        },
+        {
+          "id": "s7",
+          "title": "Old Gaza airstrike video shared as Operation Sindoor",
+          "outlet": "BOOM",
+          "date": "2025-05-07",
+          "url": "https://www.boomlive.in/fact-check/india-pakistan-operation-sindoor-pahalgam-attack-gaza-airstrike-israel-army-kashmir-fact-check-28486",
+          "type": "factcheck",
+          "supports": "October 2023 dating by reverse image search; names ABP News web story and Business Today and Amar Ujala reuse.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        },
+        {
+          "id": "s8",
+          "title": "Teacher, not 'terrorist': J&K court orders FIR against Zee News, News18 India for Op Sindoor reports",
+          "outlet": "Newslaundry",
+          "date": "2025-06-30",
+          "url": "https://www.newslaundry.com/2025/06/30/jammu-kashmir-court-orders-fir-against-zee-news-news18-india-operation-sindoor",
+          "type": "news",
+          "supports": "Poonch court order of 28 June 2025 directing an FIR against Zee News and News18 India over the Qari Iqbal reports.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=WOmR42b53pg",
+          "thumb": "https://i.ytimg.com/vi/WOmR42b53pg/hqdefault.jpg",
+          "caption": "Alt News video: why PIB ignored Indian media's false Operation Sindoor claims.",
+          "credit": "Alt News",
+          "sourcePage": "https://www.youtube.com/watch?v=WOmR42b53pg"
+        },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=24SB0dFGevk",
+          "thumb": "https://i.ytimg.com/vi/24SB0dFGevk/hqdefault.jpg",
+          "caption": "Newslaundry TV Newsance: anchors bombing the truth during the India-Pakistan conflict.",
+          "credit": "Newslaundry",
+          "sourcePage": "https://www.youtube.com/watch?v=24SB0dFGevk"
+        }
+      ],
+      "links": [
+        {
+          "to": "op-sindoor-karachi-port-destroyed-tv-fiction",
+          "why": "Same week, same channels"
+        }
+      ],
+      "tags": [
+        "operation-sindoor",
+        "gaza-footage",
+        "islamabad",
+        "fake-news",
+        "pib",
+        "2025"
+      ]
+    },
+    {
+      "id": "tablighi-corona-jihad-tv-bombay-hc-nbsa",
+      "chapter": "godi-media",
+      "headline": "TV blamed Tablighi Jamaat for Covid. Bombay HC cited 'propaganda' and scapegoating.",
+      "dek": "From April 2020 channels linked the Nizamuddin gathering to Covid spread, and some aired fake clips. In August 2020 the Bombay High Court quashed FIRs against Tablighi foreigners and criticised the media. In June 2021 the broadcasters' body ordered Aaj Tak to take down its broadcasts.",
+      "dateStart": "2020-04",
+      "dateEnd": "2021-06",
+      "where": "National",
+      "evidence": "court",
+      "outcome": "partial-action",
+      "outcomeText": "NBSA ordered Aaj Tak's broadcasts removed in June 2021. No fine.",
+      "whatHappened": [
+        {
+          "text": "On 11 April 2020 India TV aired a 2017 clip to claim preacher Faiz Syed urged Jamaatis to spit on doctors. A day earlier Syed had called deliberate spitting a sin. Alt News rated it False.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 4 and 5 April 2020 Aaj Tak's Desh Talk tied a spurt in Covid cases to the Tablighi event. In June 2021 the NBSA noted possible errors in the figures and ordered the videos off its website and YouTube.",
+          "sources": [
+            "s2",
+            "s7"
+          ]
+        },
+        {
+          "text": "On 21 August 2020 the Bombay High Court at Aurangabad quashed FIRs against the Tablighi petitioners. Justice Nalawade wrote that there was 'big propaganda' in print and electronic media against the foreigners and that they were probably made scapegoats.",
+          "sources": [
+            "s6",
+            "s3",
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The prosecution said the foreigners were in breach of visa conditions. Aaj Tak told the NBSA its miscalculations were inadvertent and that it never intended to communalise the pandemic.",
+        "sources": [
+          "s2",
+          "s6"
+        ]
+      },
+      "mediaSpin": {
+        "who": "India TV (spitting clip), Aaj Tak (case figures)",
+        "claim": "A Tablighi preacher urged Jamaatis to spit on doctors.",
+        "reality": "The spitting clip was from 2017 and the preacher had condemned the act a day earlier (Alt News). The NBSA found possible errors in Aaj Tak's figures. The Bombay High Court wrote of 'big propaganda' against the foreigners.",
+        "sources": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      },
+      "verdict": "India TV ran a recycled 2017 clip. The broadcasters' body found possible errors in Aaj Tak's Covid numbers and ordered the broadcasts removed. The Bombay High Court wrote of 'big propaganda' in the media against the Tablighi foreigners and said they were probably made scapegoats.",
+      "timeline": [
+        {
+          "date": "2020-04-05",
+          "kind": "statement",
+          "text": "Aaj Tak airs Desh Talk linking Covid spike to Tablighi event.",
+          "source": "s2"
+        },
+        {
+          "date": "2020-04-11",
+          "kind": "statement",
+          "text": "India TV airs 2017 clip as Jamaatis told to spit.",
+          "source": "s1"
+        },
+        {
+          "date": "2020-08-21",
+          "kind": "verdict",
+          "text": "Bombay High Court quashes FIRs, flags media propaganda.",
+          "source": "s6"
+        },
+        {
+          "date": "2021-06-16",
+          "kind": "verdict",
+          "text": "NBSA orders Aaj Tak to take down the broadcasts; complaint closed.",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "m-india-tv",
+        "m-aaj-tak",
+        "m-republic-tv",
+        "p-arnab-goswami",
+        "i-nbdsa"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "India TV uses 2017 video to falsely claim Islamic preacher provoked Jamaatis to 'spit'",
+          "outlet": "Alt News",
+          "date": "2020-04-16",
+          "url": "https://www.altnews.in/india-tv-uses-2017-video-to-falsely-claim-islamic-preacher-provoked-jamaatis-to-spit/",
+          "type": "factcheck",
+          "supports": "India TV's 11 April 2020 broadcast used a 2017 clip; the preacher had condemned spitting; India TV deleted it.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "NBSA directs Aaj Tak to remove certain Tablighi Jamaat broadcasts from website, YouTube",
+          "outlet": "Newslaundry",
+          "date": "2021-06-25",
+          "url": "https://www.newslaundry.com/2021/06/25/nbsa-directs-aaj-tak-to-remove-certain-tablighi-jamaat-broadcasts-from-website-youtube",
+          "type": "news",
+          "supports": "NBSA statement of 16 June 2021 on Desh Talk broadcasts of 4 and 5 April 2020; errors in figures; takedown order; Aaj Tak's defence.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "'Unjust and unfair': What three High Courts said about the arrests of Tablighi Jamaat members",
+          "outlet": "Scroll",
+          "date": "2020-08-24",
+          "url": "https://scroll.in/article/971195/unjust-and-unfair-what-three-high-courts-said-about-the-arrests-of-tablighi-jamaat-members",
+          "type": "news",
+          "supports": "Bombay HC quashed FIRs, scapegoat remark, media propaganda criticism; Madras and Karnataka HC rulings; study of 11,074 stories.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Media propaganda that Tablighi Jamaat attendees spread COVID-19 in India was unwarranted: Bombay HC",
+          "outlet": "LiveLaw",
+          "date": "2020-08-21",
+          "url": "https://www.livelaw.in/top-stories/media-propaganda-that-tablighi-jamaat-attendees-spread-covid-19-in-india-was-unwarranted-bombay-hc-161800",
+          "type": "news",
+          "supports": "21 August 2020 judgment of Justices Nalawade and Sewlikar: propaganda against the religious activity was unwarranted, foreigners made scapegoats, smell of malice.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Bombay High Court (Aurangabad bench) judgment, Criminal Writ Petitions 548, 552 and 554 of 2020 (PDF copy hosted by LiveLaw)",
+          "outlet": "Bombay High Court",
+          "date": "2020-08-21",
+          "url": "https://www.livelaw.in/pdf_upload/pdf_upload-380282.pdf",
+          "type": "court",
+          "supports": "Paragraph 27: big propaganda in print and electronic media against the foreigners, who were probably chosen as scapegoats; FIRs quashed.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "NBSA Order No. 99 (complaint by Farooque Imam against Aaj Tak), 16 June 2021",
+          "outlet": "News Broadcasting Standards Authority",
+          "date": "2021-06-16",
+          "url": "https://www.nbdanewdelhi.com/assets/uploads/pdf/101_ORDER_NO_99_DT__16_6_21.pdf",
+          "type": "investigation",
+          "supports": "Aaj Tak Desh Tak broadcasts of 4 and 5 April 2020; errors in the figures; takedown from website and YouTube; complaint closed.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=2XJDsaIBTWY",
+          "thumb": "https://i.ytimg.com/vi/2XJDsaIBTWY/hqdefault.jpg",
+          "caption": "NDTV report on the Bombay High Court calling Tablighi foreigners scapegoats over Covid.",
+          "credit": "NDTV",
+          "sourcePage": "https://www.youtube.com/watch?v=2XJDsaIBTWY"
+        },
+        {
+          "type": "document",
+          "url": "https://www.livelaw.in/pdf_upload/pdf_upload-380282.pdf",
+          "caption": "Bombay High Court judgment of 21 August 2020 quashing FIRs against Tablighi Jamaat foreigners, paragraph 27 on media propaganda.",
+          "credit": "Bombay High Court (copy hosted by LiveLaw)"
+        }
+      ],
+      "links": [
+        {
+          "to": "sudarshan-news-upsc-jihad-supreme-court-stay",
+          "why": "Same year, same anti-Muslim framing on TV"
+        }
+      ],
+      "tags": [
+        "tablighi-jamaat",
+        "corona-jihad",
+        "nbsa",
+        "bombay-high-court",
+        "islamophobia",
+        "2020"
+      ]
+    },
+    {
+      "id": "sudarshan-news-upsc-jihad-supreme-court-stay",
+      "chapter": "godi-media",
+      "headline": "Sudarshan News ran 'UPSC Jihad'. Supreme Court stopped the rest.",
+      "dek": "In August 2020 Sudarshan News editor Suresh Chavhanke began a 'UPSC Jihad' series claiming Muslims were infiltrating the civil services. Episodes aired on 11 to 14 September. On 15 September 2020 the Supreme Court barred the remaining episodes and said several statements were made in wanton disregard of the truth.",
+      "dateStart": "2020-08",
+      "dateEnd": "2020-11-18",
+      "where": "National",
+      "evidence": "court",
+      "outcome": "partial-action",
+      "outcomeText": "Remaining episodes barred 15 September 2020; ministry issued only a caution. Final outcome not found.",
+      "whatHappened": [
+        {
+          "text": "On 28 August 2020 the Supreme Court declined a pre-broadcast injunction on a 49-second promotional clip of the show.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Episodes aired on 11, 12, 13 and 14 September. Alt News found 42 of 829 qualifiers in 2019 were Muslim, about 5%. Age limits and attempts do not vary by religion.",
+          "sources": [
+            "s4",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 15 September 2020 the Supreme Court said the episodes' intent was prima facie to vilify the Muslim community. It found several statements 'palpably erroneous' and made 'in wanton disregard of the truth'. It barred further similar telecasts.",
+          "sources": [
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "No defence by the channel is quoted in the order text read. The ministry's later position is not verified in this pass.",
+        "sources": [
+          "s4"
+        ]
+      },
+      "mediaSpin": {
+        "who": "Sudarshan News (editor Suresh Chavhanke)",
+        "claim": "Muslims get more UPSC attempts, a higher age limit and lower cut-offs, and a surge in Muslim selections shows an organised plan.",
+        "reality": "The Supreme Court order says there is no relaxation in age limit or attempts for Muslims in the civil services. Alt News found the Muslim share of qualifiers stayed between 3% and 5% from 2015 to 2019.",
+        "sources": [
+          "s4",
+          "s2"
+        ]
+      },
+      "verdict": "A channel aired a series built on false claims about exam rules. The Supreme Court called several statements palpably erroneous and stopped the rest of the series after four episodes had gone out.",
+      "timeline": [
+        {
+          "date": "2020-09-11",
+          "kind": "statement",
+          "text": "Sudarshan News airs 'UPSC Jihad' episodes from 11 to 14 September.",
+          "source": "s4"
+        },
+        {
+          "date": "2020-09-15",
+          "kind": "verdict",
+          "text": "Supreme Court bars remaining six episodes.",
+          "source": "s4"
+        },
+        {
+          "date": "2020-09-24",
+          "kind": "report",
+          "text": "The Wire publishes a fact-check of the show's false claims.",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "m-sudarshan-news",
+        "p-suresh-chavhanke",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s2",
+          "title": "A list of all the false claims made in Sudarshan TV's 'UPSC Jihad' show",
+          "outlet": "The Wire",
+          "date": "2020-09-24",
+          "url": "https://m.thewire.in/article/communalism/sudarshan-news-tv-show-upsc-jihad-suresh-chavhanke-fact-check",
+          "type": "factcheck",
+          "supports": "Fact-check of the show's claims on qualifiers, age limits, attempts, cut-offs, coaching and an interview clip.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Firoz Iqbal Khan v. Union of India, Supreme Court record of proceedings, 15 September 2020",
+          "outlet": "Supreme Court of India",
+          "date": "2020-09-15",
+          "url": "https://indiankanoon.org/doc/166949550/",
+          "type": "court",
+          "supports": "Court finds prima facie intent to vilify Muslims, statements palpably erroneous and in wanton disregard of truth; injuncts further telecast; lists 11 to 14 Sept episodes.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=z-34zKCnd7k",
+          "thumb": "https://i.ytimg.com/vi/z-34zKCnd7k/hqdefault.jpg",
+          "caption": "The Quint: Justice Chandrachud tells Sudarshan News that media cannot target a community.",
+          "credit": "The Quint",
+          "sourcePage": "https://www.youtube.com/watch?v=z-34zKCnd7k"
+        }
+      ],
+      "links": [
+        {
+          "to": "tablighi-corona-jihad-tv-bombay-hc-nbsa",
+          "why": "Same year, same anti-Muslim framing"
+        }
+      ],
+      "tags": [
+        "sudarshan-news",
+        "upsc-jihad",
+        "supreme-court",
+        "chavhanke",
+        "fact-check",
+        "2020"
+      ]
+    },
+    {
+      "id": "nbdsa-aaj-tak-nalanda-muslim-bharat-ticker",
+      "chapter": "godi-media",
+      "headline": "Aaj Tak ticker: 'Muslim Bharat' drew a warning and takedown. No fine.",
+      "dek": "On 31 March 2023 Aaj Tak's show Black and White ran tickers about Muslim areas after Ram Navami violence. The News Broadcasting and Digital Standards Authority took 11 months to rule, then only warned the channel and ordered the video deleted within seven days.",
+      "dateStart": "2023-03-31",
+      "dateEnd": "2024-02-28",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Channel warned and told to delete the video, on 28 February 2024.",
+      "whatHappened": [
+        {
+          "text": "On 31 March 2023 Aaj Tak's Black and White covered Ram Navami violence in Sasaram, Nalanda, Vadodara, Sambhaji Nagar and Howrah. The tickers read 'Aaj Muslim ilaake, Kal Muslim Bharat' and 'Aapne kabhi sikh ya parsi ilaaka suna hai?'",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Complainant Indrajeet Ghorpade said the show left out that a mosque was burnt in Nalanda. His complaint went to the NBDSA on 14 April 2023 after the channel's reply.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The NBDSA, chaired by retired Justice A K Sikri, found the incidents of a few miscreants were generalised against a community, with 'no foundational basis' for the anchor's claims. It breached the code on religious harmony and anchors.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 28 February 2024 it warned Aaj Tak to be careful in future and told it to remove the video and links within seven days. It levied no fine.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 29 February 2024 the NBDSA announced three orders on Indrajeet Ghorpade's complaints: Rs 1 lakh on Times Now Navbharat, Rs 50,000 on News18 India, and the Aaj Tak warning. National Herald says Sudhir Chaudhary anchored the Aaj Tak show.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "The NBDSA's maximum fine was Rs 1 lakh, set in 2008. In August 2023 the Supreme Court asked if that works. In June 2024 the NBDA set fines of up to 1% of annual turnover, capped at Rs 25 lakh.",
+          "sources": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 28 May 2026 the NBDSA reviewed a different Sudhir Chaudhary segment and directed Aaj Tak to edit it. No fine was imposed. That is not the Nalanda ticker.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Aaj Tak told the NBDSA it researched its broadcasts from official sources and ground reporters, was obliged to report communal violence, and that the commentary was about the hazards of demarcating areas by religion. The NBDSA's order says its findings are not admissions or findings of civil or criminal liability.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "mediaSpin": {
+        "who": "Aaj Tak, programme Black and White (anchor Sudhir Chaudhary, per National Herald)",
+        "claim": "The anchor said India has Muslim areas but no Hindu, Parsi, Sikh or Christian areas, and that this was a plan to break India up.",
+        "reality": "The NBDSA found violence by a few miscreants was generalised against a community, and the tickers gave the show a different colour.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "A Hindi news channel ran tickers telling viewers 'Aaj Muslim ilaake, Kal Muslim Bharat'. The broadcasters' own regulator, headed by a retired judge, took 11 months to warn the channel and order the video removed. It levied no fine.",
+      "timeline": [
+        {
+          "date": "2023-03-31",
+          "kind": "statement",
+          "text": "Black and White airs with the 'Muslim Bharat' tickers.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-04-14",
+          "kind": "probe",
+          "text": "Complaint goes to NBDSA; Aaj Tak replies the same day.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-07-06",
+          "kind": "probe",
+          "text": "NBDSA decides to call both sides for a hearing.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-08-14",
+          "kind": "verdict",
+          "text": "Supreme Court questions Rs 1 lakh maximum fine.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-02-28",
+          "kind": "verdict",
+          "text": "Order 177(2024): warning and 7-day takedown, no fine.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-06-28",
+          "kind": "law",
+          "text": "NBDA sets fines at up to 1% of turnover, capped at Rs 25 lakh.",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "m-aaj-tak",
+        "i-nbdsa",
+        "p-sudhir-chaudhary"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "NBDSA Order No. 177(2024): Indrajeet Ghorpade v. Aaj Tak (Black and White)",
+          "outlet": "News Broadcasting and Digital Standards Authority",
+          "date": "2024-02-28",
+          "url": "https://www.nbdanewdelhi.com/assets/uploads/pdf/179__ORDER_NO__177(2024)_DT__28_02_2024_W.pdf",
+          "type": "investigation",
+          "supports": "Full order: broadcast date, tickers, complaint, Aaj Tak's reply, finding of code breach, warning and 7-day takedown. Issued by the broadcasters' self-regulatory body, not a court or the government.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Press release: amendments to News Broadcasting and Digital Standards Regulations",
+          "outlet": "News Broadcasters and Digital Association",
+          "date": "2024-06-28",
+          "url": "https://www.nbdanewdelhi.com/assets/uploads/pdf/115_Press_Release_Amendments_to_News_Broadcasting_Digital_Standards_Regulations_(1).pdf",
+          "type": "investigation",
+          "supports": "Graded penalties: up to Rs 2 lakh, Rs 5 lakh, then up to 1% of turnover capped at Rs 25 lakh, plus anchor suspension for a third breach.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Supreme Court says Rs 1 lakh fine on TV channels ineffective",
+          "outlet": "LiveLaw",
+          "date": "2023-08-14",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-media-self-regulation-mechanism-nbdsa-news-broadcasting-association-penalty-tv-channels-235149",
+          "type": "court",
+          "supports": "On 14 August 2023 CJI Chandrachud, Pardiwala and Misra JJ questioned the Rs 1 lakh maximum fine set in 2008.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "#LoveJihad violations: Rs 1 lakh fine for Times Now, Rs 50,000 for News18, warning for Aaj Tak",
+          "outlet": "National Herald",
+          "date": "2024-03-01",
+          "url": "https://www.nationalheraldindia.com/national/nbdsa-orders-3-tv-channels-to-take-down-shows-spreading-communal-disharmony",
+          "type": "news",
+          "supports": "NBDSA package announced 29 February 2024 on complaints by Indrajeet Ghorpade: Rs 1 lakh on Times Now Navbharat, Rs 50,000 on News18 India, warning to Aaj Tak; Aaj Tak show anchored by Sudhir Chaudhary.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Taj of cards: NBDSA directs Aaj Tak to edit Sudhir Chaudhary's 'history lesson' on 'Tejo Mahalay'",
+          "outlet": "Newslaundry",
+          "date": "2026-05-30",
+          "url": "https://www.newslaundry.com/2026/05/30/taj-of-cards-nbdsa-directs-aaj-tak-to-edit-sudhir-chaudharys-history-lesson-on-tejo-mahalay",
+          "type": "investigation",
+          "supports": "Reports the 28 May 2026 NBDSA review order on a different Sudhir Chaudhary episode; the channel was directed to edit, not penalised.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.nbdanewdelhi.com/assets/uploads/pdf/179__ORDER_NO__177(2024)_DT__28_02_2024_W.pdf",
+          "caption": "NBDSA Order No. 177(2024), 28 February 2024, warning Aaj Tak over the Nalanda broadcast tickers.",
+          "credit": "NBDSA"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "nbdsa",
+        "aaj-tak",
+        "ram-navami",
+        "tickers",
+        "self-regulation",
+        "2024"
+      ]
+    },
+    {
+      "id": "zee-news-jnu-2016-videos-producer-quit-delhi-probe",
+      "chapter": "godi-media",
+      "headline": "Zee producer quit over JNU clip. Delhi probe flagged doctored videos.",
+      "dek": "In February 2016 Zee News aired JNU footage captioned 'Pakistan Zindabad'. Delhi Police built its FIR on that footage and Kanhaiya Kumar was arrested. Zee producer Vishwa Deepak resigned, saying the slogan was inaudible and the caption was added. The Delhi government reportedly ordered action against three channels that aired doctored videos. Zee stands by its footage.",
+      "dateStart": "2016-02",
+      "dateEnd": "2016-03",
+      "where": "Delhi",
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "Zee stands by its footage. Delhi govt reportedly ordered action against three channels.",
+      "whatHappened": [
+        {
+          "text": "Zee News aired footage from JNU's 9 February event with a 'Pakistan Zindabad' caption. The Indian Express reported that this footage formed the basis of Delhi Police's FIR, after which Kanhaiya Kumar was arrested for sedition.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 22 February 2016 The Indian Express reported that Zee producer Vishwa Deepak resigned, saying he could not hear the slogan and a caption was added. Chaudhary called the resignation an internal matter.",
+          "sources": [
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "text": "India Today reported on 19 February 2016 that its forensic experts found the Kanhaiya speech video doctored. In March the Delhi government reportedly ordered legal action against three channels. A Hyderabad lab found two of seven clips tampered with.",
+          "sources": [
+            "s4",
+            "s8",
+            "s9"
+          ]
+        },
+        {
+          "text": "Zee stood by its footage. In May 2016 a Gandhinagar lab found four JNU clips genuine, but its report on the channel-broadcast clips was still awaited.",
+          "sources": [
+            "s3",
+            "s10"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Zee stands by its footage. A Gandhinagar lab found four JNU clips genuine in May 2016, but the report on the channel-broadcast clips was still awaited.",
+        "sources": [
+          "s3",
+          "s10"
+        ]
+      },
+      "verdict": "Zee's own producer said the slogan could not be heard and was captioned in. The Delhi government reportedly ordered action against three channels over doctored videos. Zee stands by its footage. No court has settled the video dispute.",
+      "timeline": [
+        {
+          "date": "2016-02",
+          "kind": "statement",
+          "text": "Zee News airs JNU event footage captioned 'Pakistan Zindabad'.",
+          "source": "s3"
+        },
+        {
+          "date": "2016-02-19",
+          "kind": "report",
+          "text": "India Today: forensic experts say Kanhaiya video was doctored.",
+          "source": "s4"
+        },
+        {
+          "date": "2016-02-22",
+          "kind": "report",
+          "text": "Zee producer Vishwa Deepak quits, says no such slogan in his video.",
+          "source": "s3"
+        },
+        {
+          "date": "2016-03-07",
+          "kind": "probe",
+          "text": "Delhi government reportedly orders action against three channels.",
+          "source": "s8"
+        }
+      ],
+      "people": [
+        "m-zee-news",
+        "p-sudhir-chaudhary",
+        "p-vishwa-deepak",
+        "p-kanhaiya-kumar"
+      ],
+      "sources": [
+        {
+          "id": "s3",
+          "title": "Zee News producer quits: Video we shot had no Pakistan Zindabad slogan",
+          "outlet": "The Indian Express",
+          "date": "2016-02-22",
+          "url": "http://indianexpress.com/article/india/india-news-india/zee-news-producer-quits-video-we-shot-had-no-pakistan-zindabad-slogan/",
+          "type": "news",
+          "supports": "Producer Vishwa Deepak's resignation letter and interview: slogans inaudible, caption added; Zee footage formed the basis of the FIR; Chaudhary's reply and defence of the footage.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Forensic experts say Kanhaiya video was doctored",
+          "outlet": "India Today",
+          "date": "2016-02-19",
+          "url": "https://www.indiatoday.in/india/delhi/story/forensic-experts-say-kanhaiya-video-was-doctored-309626-2016-02-19",
+          "type": "news",
+          "supports": "India Today reported that forensic experts examined Kanhaiya Kumar's speech video in its studio and called it doctored; the Delhi government sent videos to labs.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Exclusive: Zee News producer quits over biased JNU coverage",
+          "outlet": "The Quint (YouTube)",
+          "date": "2016-02-22",
+          "url": "https://www.youtube.com/watch?v=yokQoG51nbw",
+          "type": "video",
+          "supports": "Video title confirms the producer quit over what he called biased JNU coverage. Video not watched in full.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Delhi government orders legal action against TV channels that aired doctored videos of JNU protest: Report",
+          "outlet": "Scroll",
+          "date": "2016-03-07",
+          "url": "https://scroll.in/latest/804741/scroll_in",
+          "type": "news",
+          "supports": "Delhi government ordered action against Zee News, NewsX and Times Now over doctored videos; a Hyderabad lab said two of seven clippings were tampered; magisterial inquiry gave Kumar a clean chit.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "outlet": "The Quint",
+          "title": "JNU Row: Forensic Test Finds Two Videos of Feb 9 Event Doctored",
+          "date": "2016-03-02",
+          "url": "https://www.thequint.com/amp/story/news/india/two-videos-of-jnu-event-manipulated-forensic-report",
+          "type": "news",
+          "supports": "PTI report: a Hyderabad forensic lab found two of seven JNU Feb 9 clips doctored.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        },
+        {
+          "id": "s10",
+          "outlet": "Free Press Journal",
+          "title": "Afzal Guru event: Four video clips found to be genuine",
+          "date": "2016-05-17",
+          "url": "https://www.freepressjournal.in/india/afzal-guru-event-four-video-clips-found-to-be-genuine",
+          "type": "news",
+          "supports": "PTI: Gandhinagar forensic lab found four clips genuine; report on the channel-broadcast clips still awaited.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=yokQoG51nbw",
+          "thumb": "https://i.ytimg.com/vi/yokQoG51nbw/hqdefault.jpg",
+          "caption": "The Quint's report on Zee News producer Vishwa Deepak quitting over the channel's JNU coverage.",
+          "credit": "The Quint",
+          "sourcePage": "https://www.youtube.com/watch?v=yokQoG51nbw"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-sudhir-chaudhary",
+          "why": "Zee editor who defended the footage"
+        }
+      ],
+      "tags": [
+        "jnu",
+        "zee-news",
+        "doctored-video",
+        "sedition",
+        "kanhaiya-kumar",
+        "2016"
+      ]
+    },
+    {
+      "id": "ssr-media-trial-bombay-hc-republic-times-now",
+      "chapter": "godi-media",
+      "headline": "Court called Republic, Times Now Sushant coverage 'prima facie contemptuous'. No action.",
+      "dek": "After Sushant Singh Rajput died on 14 June 2020, TV channels gave the case months of wall-to-wall coverage. On 18 January 2021 the Bombay High Court said media trial obstructs justice and called some Republic TV and Times Now reporting prima facie contemptuous, but took no action. In March 2025 the CBI filed closure reports in two cases.",
+      "dateStart": "2020-06-14",
+      "dateEnd": "2025-03-22",
+      "where": "Maharashtra, National",
+      "evidence": "court",
+      "outcome": "ignored",
+      "outcomeText": "No action against channels. CBI filed closure reports in March 2025.",
+      "whatHappened": [
+        {
+          "text": "The actor was found dead in Mumbai on 14 June 2020. The judgment says his death became the focus of electronic media.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "Nilesh Navalakha and others petitioned the Bombay High Court against media trial.",
+          "sources": [
+            "s4",
+            "s6"
+          ]
+        },
+        {
+          "text": "On 18 January 2021 Chief Justice Dipankar Datta and Justice G S Kulkarni held that media trial interferes with justice. They found Republic TV and Times Now reports 'prima facie contemptuous' but declined contempt action.",
+          "sources": [
+            "s6",
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The judgment says Republic TV and Times Now ran a 'vicious campaign'. It records a 19 August 2020 Supreme Court order, after which Mumbai Police could not be accused of wrongdoing, and calls the criticism prima facie 'not fair'.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "On 22 March 2025 the CBI filed a closure report in a Mumbai court.",
+          "sources": [
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The judgment records the channels' position that their coverage was the media's right to report and question the probe. The High Court did not initiate contempt against either channel.",
+        "sources": [
+          "s6"
+        ]
+      },
+      "mediaSpin": {
+        "who": "Republic TV and Times Now",
+        "claim": "Coverage that Mumbai Police had bungled or covered up the death.",
+        "reality": "The Bombay High Court found the telecasts prima facie criminal contempt and a 'vicious campaign'. The CBI filed closure reports in March 2025, and no court has accepted them.",
+        "sources": [
+          "s6",
+          "s7"
+        ]
+      },
+      "verdict": "A High Court found Republic TV's and Times Now's coverage of the Sushant Singh Rajput case prima facie criminal contempt, then acted against no one. Years later the CBI filed closure reports in two cases, and no court has accepted them.",
+      "timeline": [
+        {
+          "date": "2020-06-14",
+          "kind": "event",
+          "text": "Sushant Singh Rajput found dead in Mumbai.",
+          "source": "s6"
+        },
+        {
+          "date": "2020-08",
+          "kind": "probe",
+          "text": "Petition filed in Bombay High Court against media trial.",
+          "source": "s4"
+        },
+        {
+          "date": "2021-01-18",
+          "kind": "verdict",
+          "text": "Bombay High Court: media trial violates programme code; no action.",
+          "source": "s6"
+        },
+        {
+          "date": "2025-03-22",
+          "kind": "report",
+          "text": "CBI files closure report in a Mumbai court.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "m-republic-tv",
+        "m-times-now",
+        "m-aaj-tak",
+        "m-zee-news",
+        "p-sushant-singh-rajput",
+        "p-rhea-chakraborty",
+        "i-bombay-high-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Media trial hinders justice: Bombay HC on Sushant Singh's death case coverage",
+          "outlet": "ThePrint",
+          "date": "2021-01-18",
+          "url": "https://theprint.in/judiciary/media-trial-hinders-justice-bombay-hc-on-sushant-singhs-death-case-coverage/587694",
+          "type": "news",
+          "supports": "Bench of Datta CJ and Kulkarni J; media trial violates programme code; some Republic and Times Now reporting contemptuous; no action taken.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Sushant Singh death: Republic TV, Times Now reporting 'prima facie contemptuous', says Bombay HC",
+          "outlet": "Scroll",
+          "date": "2021-01-18",
+          "url": "https://scroll.in/latest/984342/scroll_in",
+          "type": "news",
+          "supports": "On 18 January 2021 the Bombay High Court called the two channels' reporting prima facie contemptuous and took no action.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Sushant Singh Rajput: plea in Bombay HC against media trials",
+          "outlet": "Bar and Bench",
+          "date": "2020-08-27",
+          "url": "https://www.barandbench.com/news/litigation/sushant-singh-rajput-plea-in-bombay-hc-against-media-trials",
+          "type": "news",
+          "supports": "Nilesh Navlakha and others petitioned the Bombay High Court on 27 August 2020 over a media trial risking prejudice to justice.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Nilesh Navalakha v. Union of India, Bombay High Court judgment, 18 January 2021",
+          "outlet": "Bombay High Court",
+          "date": "2021-01-18",
+          "url": "https://indiankanoon.org/doc/149102051/",
+          "type": "court",
+          "supports": "Paragraph 329: telecasts by Republic TV and Times Now prima facie criminal contempt; court declines to initiate action. Describes a 'vicious campaign' against Mumbai Police.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Sushant Singh Rajput death: CBI files closure report in Mumbai court",
+          "outlet": "India TV",
+          "date": "2025-03-22",
+          "url": "https://www.indiatvnews.com/news/india/sushant-singh-rajput-s-death-cbi-files-closure-report-on-case-in-mumbai-court-2025-03-22-981839",
+          "type": "news",
+          "supports": "CBI filed a closure report in a Mumbai court on 22 March 2025 (headline and URL date).",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=CL6bPYzeM0g",
+          "thumb": "https://i.ytimg.com/vi/CL6bPYzeM0g/hqdefault.jpg",
+          "caption": "The Quint's explainer on the Bombay High Court's ruling slamming media trial, with Republic and Times Now in the dock.",
+          "credit": "The Quint",
+          "sourcePage": "https://www.youtube.com/watch?v=CL6bPYzeM0g"
+        }
+      ],
+      "links": [
+        {
+          "to": "arnab-goswami-partho-dasgupta-chats-balakot-trp-case",
+          "why": "Same channel, same year, ratings race"
+        }
+      ],
+      "tags": [
+        "sushant-singh-rajput",
+        "media-trial",
+        "bombay-high-court",
+        "republic-tv",
+        "times-now",
+        "nbsa"
+      ]
+    },
+    {
+      "id": "eu-disinfolab-indian-chronicles-ani",
+      "chapter": "godi-media",
+      "headline": "EU DisinfoLab says ANI repackaged content from a 750+ outlet fake network.",
+      "dek": "In December 2020 the Brussels group EU DisinfoLab published 'Indian Chronicles'. It describes a 15-year network of fake outlets and NGOs run by the Srivastava Group. It says news agency ANI repackaged the fake outlets' anti-Pakistan pieces as news.",
+      "dateStart": "2020-12",
+      "where": "National, Europe",
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "No ANI reply found. Government response not verified.",
+      "whatHappened": [
+        {
+          "text": "EU DisinfoLab published 'Indian Chronicles' on 9 December 2020. It reports a network of more than 750 fake media outlets and 550 domains, run since 2005, led by the Srivastava Group.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The EU DisinfoLab report says the network's content was repackaged and disseminated via ANI and obscure local media networks.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "A February 2023 follow-up by the same NGO, reported by The Quint, said ANI quoted sources that do not exist.",
+          "sources": [
+            "s3"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "No reply from ANI is on record in the sources checked. The NGO's investigation found no evidence of ties to the Indian government or a political body, according to Scroll.",
+        "sources": [
+          "s4"
+        ]
+      },
+      "verdict": "A European watchdog says India's main wire agency repeatedly carried copy from fake outlets. ANI's reply is not in the record found. EU DisinfoLab's own figures for countries and outlets vary within its report.",
+      "timeline": [
+        {
+          "date": "2020-12-09",
+          "kind": "report",
+          "text": "EU DisinfoLab publishes Indian Chronicles.",
+          "source": "s1"
+        },
+        {
+          "date": "2020-12-09",
+          "kind": "report",
+          "text": "Report says the operation was amplified by ANI.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-02-24",
+          "kind": "report",
+          "text": "Follow-up reports ANI quoted sources that do not exist.",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "m-ani",
+        "m-eu-disinfolab",
+        "c-srivastava-group"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Indian Chronicles: deep dive into a 15-year operation targeting the EU and UN to serve Indian interests",
+          "outlet": "EU DisinfoLab",
+          "date": "2020-12-09",
+          "url": "https://www.disinfo.eu/publications/indian-chronicles-deep-dive-into-a-15-year-operation-targeting-the-eu-and-un-to-serve-indian-interests/",
+          "type": "investigation",
+          "supports": "750+ fake outlets, 550+ domains, Srivastava Group, ANI amplifying. The page gives inconsistent country counts (95 to 119).",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Indian network lobbying against Pakistan exposed",
+          "outlet": "Dawn",
+          "date": "2020-12-10",
+          "url": "https://www.dawn.com/news/1594928",
+          "type": "news",
+          "supports": "Summarises the report: ANI rewriting EU Chronicle op-eds as news, 13 instances since May 2020, EP Today relaunch, no Indian response reported.",
+          "checked": true,
+          "archiveUrl": "http://web.archive.org/web/20250720010721/https://www.dawn.com/news/1594928"
+        },
+        {
+          "id": "s3",
+          "outlet": "The Quint WebQoof",
+          "title": "New Report by Belgian NGO EU Disinfolab Finds ANI Quoting 'Bad Sources' That Do Not Exist",
+          "date": "2023-02-24",
+          "url": "https://www.thequint.com/news/webqoof/eu-disinfolab-ani-non-existent-sources-report",
+          "type": "factcheck",
+          "supports": "February 2023 follow-up by the NGO: ANI quoted sources that do not exist in its reporting.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        },
+        {
+          "id": "s4",
+          "outlet": "Scroll",
+          "title": "What the EU NGO report claiming to uncover a 15-year Indian disinformation campaign tells us",
+          "date": "2020-12-10",
+          "url": "https://scroll.in/article/980833/scroll_in",
+          "type": "news",
+          "supports": "EU DisinfoLab found no evidence of ties to the Indian government or a political body; it said ANI amplified the operation.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.disinfo.eu/publications/indian-chronicles-deep-dive-into-a-15-year-operation-targeting-the-eu-and-un-to-serve-indian-interests/",
+          "caption": "EU DisinfoLab's Indian Chronicles report page, 9 December 2020.",
+          "credit": "EU DisinfoLab"
+        }
+      ],
+      "links": [
+        {
+          "to": "m-ani",
+          "why": "News agency named as amplifier"
+        }
+      ],
+      "tags": [
+        "eu-disinfolab",
+        "indian-chronicles",
+        "ani",
+        "fake-outlets",
+        "srivastava-group",
+        "2020"
+      ]
+    },
+    {
+      "id": "amit-malviya-clipped-farmer-video-twitter-manipulated-media",
+      "chapter": "godi-media",
+      "headline": "Twitter tagged BJP IT cell chief's clipped farmer video 'manipulated media'",
+      "dek": "On 28 November 2020 BJP IT cell chief Amit Malviya posted a video claiming police never touched a farmer. Longer footage showed two officers swinging batons, and on 2 December Twitter labelled the tweet 'manipulated media'. Alt News had listed 16 misleading posts by Malviya in February 2020.",
+      "dateStart": "2020-11-28",
+      "dateEnd": "2020-12-02",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "Twitter labelled the tweet. No sanction on Malviya found in sources reviewed.",
+      "whatHappened": [
+        {
+          "text": "On 28 November 2020 Rahul Gandhi shared a photo of a police officer with a baton facing an elderly farmer. Malviya called Gandhi the most discredited opposition leader and posted a video saying police never touched the farmer.",
+          "sources": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "Alt News and BOOM said Malviya's clip showed only the second officer, whose baton missed. A longer video showed two officers swinging batons one after the other.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The farmer, 60-year-old Sukhdev Singh, said he was hurt all over his body, his legs and back.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "In May 2025 Karnataka's High Court stayed further investigation of an FIR against Malviya and Arnab Goswami over a claim about a Congress office in Turkey. The case is separate from the 2020 farmer video.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Malviya posted the clip as a rebuttal to Gandhi, saying police did not touch the farmer.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "mediaSpin": {
+        "who": "Amit Malviya, head of the BJP IT cell",
+        "claim": "Police did not even touch the elderly farmer in the viral photo.",
+        "reality": "Longer footage showed two officers swinging batons, and the farmer said he was hurt all over his body. Twitter applied its 'manipulated media' label.",
+        "sources": [
+          "s1",
+          "s3"
+        ]
+      },
+      "verdict": "The head of the ruling party's IT cell posted a clip that showed only the second officer's baton miss. Twitter labelled the tweet 'manipulated media'. Alt News had already logged 16 earlier pieces of misinformation from the same account.",
+      "timeline": [
+        {
+          "date": "2020-02-10",
+          "kind": "report",
+          "text": "Alt News lists 16 pieces of misinformation by Malviya.",
+          "source": "s4"
+        },
+        {
+          "date": "2020-11-28",
+          "kind": "statement",
+          "text": "Malviya tweets clipped video about farmer and police.",
+          "source": "s2"
+        },
+        {
+          "date": "2020-12-02",
+          "kind": "report",
+          "text": "Twitter labels the tweet 'manipulated media'.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "p-amit-malviya",
+        "m-bjp-it-cell",
+        "p-rahul-gandhi",
+        "p-arnab-goswami"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Amit Malviya's tweet about farmer gets 'manipulated media' tag on Twitter",
+          "outlet": "Scroll",
+          "date": "2020-12-02",
+          "url": "https://scroll.in/latest/980043/amit-malviyas-tweet-about-farmer-gets-manipulated-media-tag-on-twitter",
+          "type": "news",
+          "supports": "The 28 November tweet, the clipped video, Alt News and BOOM findings, and Twitter's 2 December label.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "'Manipulated media': Twitter flags Amit Malviya's tweet on farmer protests",
+          "outlet": "Newslaundry",
+          "date": "2020-12-02",
+          "url": "https://www.newslaundry.com/2020/12/02/manipulated-media-twitter-flags-amit-malviyas-tweet-on-farmer-protests",
+          "type": "news",
+          "supports": "Date and text of Malviya's tweet, the label, and no reported reply from Malviya or the BJP.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Farmer in Malviya's video says cops hit him 'all over his body'",
+          "outlet": "The Quint",
+          "date": "2020-12-03",
+          "url": "https://www.thequint.com/amp/story/news/india/elderly-farmer-in-viral-image-amit-malviya-rahul-gandhi-says-police-hit-him-multiple-times",
+          "type": "factcheck",
+          "supports": "Farmer Sukhdev Singh says he was hit; Malviya's clip claimed police did not touch him; longer videos showed otherwise.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Amit Malviya's fake news fountain: 16 pieces of misinformation spread by the BJP IT cell chief",
+          "outlet": "Scroll (from Alt News)",
+          "date": "2020-02-10",
+          "url": "https://scroll.in/article/952731/amit-malviyas-fake-news-fountain-16-pieces-of-misinformation-spread-by-the-bjp-it-cell-chief",
+          "type": "factcheck",
+          "supports": "Alt News's list of Malviya's false or misleading posts from 2017 to 2020, with dates and what the facts were.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Karnataka High Court stay on FIR against Malviya and Goswami (LiveLaw)",
+          "outlet": "LiveLaw",
+          "date": "2025-05-22",
+          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-stay-fir-arnab-goswami-and-amit-malviya-spreading-fake-news-case-293041",
+          "type": "court",
+          "supports": "May 2025 interim stay by the Karnataka High Court on further investigation of an FIR over the Istanbul Congress office claim.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "p-amit-malviya",
+          "why": "BJP IT cell chief"
+        }
+      ],
+      "tags": [
+        "amit-malviya",
+        "bjp-it-cell",
+        "twitter",
+        "manipulated-media",
+        "farmers-protest",
+        "alt-news"
+      ]
+    },
+    {
+      "id": "wrestlers-morphed-smiling-photo-bjp-supporters",
+      "chapter": "godi-media",
+      "headline": "BJP-friendly accounts spread morphed 'smiling' photo of detained wrestlers",
+      "dek": "On 28 May 2023 Delhi Police detained protesting wrestlers. A photo showing Vinesh and Sangeeta Phogat smiling in a police bus went viral to suggest the protest was not serious. The original shows no smile, and a video showed a FaceApp filter was used.",
+      "dateStart": "2023-05-28",
+      "dateEnd": "2023-05-30",
+      "where": "Delhi",
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "Punia blamed the IT cell. No complaint or action found in searches run.",
+      "whatHappened": [
+        {
+          "text": "On 28 May 2023 police detained wrestlers marching towards the new Parliament building. The wrestlers were protesting against BJP MP Brij Bhushan Sharan Singh.",
+          "sources": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "A photo of Vinesh and Sangeeta Phogat smiling in a police bus spread online among users sympathetic to the BJP, as a sign the protest was not serious.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "A reverse image search led to journalist Mandeep Punia's tweet, which showed no smile and was posted hours earlier. AFP's Uzair Rizvi showed the smile came from a FaceApp filter, and BOOM reproduced it.",
+          "sources": [
+            "s1",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "On Sunday 28 May 2023 wrestler Bajrang Punia said 'IT cell people' were spreading the false picture.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "No account that shared the image is quoted in the sources reviewed. BOOM says the edited image was first posted by a 'Pandit' tweet that has since been deleted. The BJP's own position is not in the sources found.",
+        "sources": [
+          "s1",
+          "s4"
+        ]
+      },
+      "mediaSpin": {
+        "who": "Users sympathetic to the BJP, per Scroll; Bajrang Punia named the 'IT cell' in a tweet on 28 May 2023",
+        "claim": "Detained wrestlers were smiling in a police bus, so the protest was not serious.",
+        "reality": "The original photo shows no smile. A FaceApp filter added it.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "While women wrestlers were being hauled away in a police bus, a faked smile was circulated to make them look unserious. The sources name no person responsible, only a 'Pandit' tweet that was later deleted.",
+      "timeline": [
+        {
+          "date": "2023-05-28",
+          "kind": "event",
+          "text": "Wrestlers detained marching to the new Parliament building; smiling photo circulates.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-05-28",
+          "kind": "statement",
+          "text": "Bajrang Punia says IT cell is spreading a morphed photo.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-05-29",
+          "kind": "report",
+          "text": "Scroll reports the FaceApp finding; The Quint calls the photo edited.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "p-bajrang-punia",
+        "p-vinesh-phogat",
+        "m-bjp-it-cell",
+        "p-brij-bhushan-sharan-singh"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "IT cell spreading morphed picture of wrestlers smiling after detention, says Bajrang Punia",
+          "outlet": "Scroll",
+          "date": "2023-05-29",
+          "url": "https://scroll.in/latest/1049957/it-cell-spreading-morphed-picture-of-wrestlers-smiling-after-detention-says-bajrang-punia",
+          "type": "factcheck",
+          "supports": "The morphed photo, original tweet, FaceApp finding, Punia's statement. Says sharers were users sympathetic to the BJP.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "2023 Indian wrestlers' protest",
+          "outlet": "Wikipedia",
+          "date": "2026-12-07",
+          "url": "https://en.wikipedia.org/wiki/2023_Indian_wrestlers%27_protest",
+          "type": "news",
+          "supports": "Context of the 28 May detentions and Punia's morphed-photo claim. Used to locate primary reports.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "This photo of wrestlers Vinesh and Sangeeta Phogat smiling during detention is fake",
+          "outlet": "The Quint WebQoof",
+          "date": "2023-05-29",
+          "url": "https://www.thequint.com/news/webqoof/vinesh-phogat-sakshi-phogat-smiling-wrestlers-protest-fact-check",
+          "type": "factcheck",
+          "supports": "Edited image; original shows no smile; Mandeep Punia tweet shows the genuine image.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Viral Image Debunked: Edited Photo of Vinesh Phogat & Sangeeta Phogat",
+          "outlet": "BOOM",
+          "date": "2023-05-29",
+          "url": "https://www.boomlive.in/fact-check/vinesh-phogat-wrestlers-protest-detained-delhi-police-new-parliament-inauguration-face-app-edited-22105",
+          "type": "factcheck",
+          "supports": "FaceApp screen recording reproduces the viral image; the deleted 'Pandit' tweet; Punia's post with both images and a legal-action warning.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "p-brij-bhushan-sharan-singh",
+          "why": "Accused the wrestlers were protesting against"
+        }
+      ],
+      "tags": [
+        "wrestlers-protest",
+        "morphed-photo",
+        "faceapp",
+        "bjp-it-cell",
+        "2023"
+      ]
+    },
+    {
+      "id": "zee-news-rahul-gandhi-wayanad-clip-udaipur-apology",
+      "chapter": "godi-media",
+      "headline": "Zee passed off Rahul Gandhi's Wayanad remarks as Udaipur killing comment",
+      "dek": "On 1 July 2022 Zee News's DNA, anchored by Rohit Ranjan, aired Rahul Gandhi saying 'children' did something irresponsible as if he meant the Udaipur tailor's killers. He was speaking about the vandals of his Wayanad office. Zee apologised on 2 July and three BJP leaders amplified the clip.",
+      "dateStart": "2022-07-01",
+      "dateEnd": "2022-07-05",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Zee apologised and removed the clip. Jaipur FIR followed; no court outcome found.",
+      "whatHappened": [
+        {
+          "text": "Rahul Gandhi's Wayanad office was vandalised on 24 June 2022. He said the 'children' responsible acted irresponsibly and he felt no anger towards them.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On Friday 1 July Zee's DNA aired the clip claiming Gandhi called the accused in the Udaipur killing 'children' who should be forgiven. Ranjan commented on the remarks.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "BJP leaders Rajyavardhan Singh Rathore, Ajay Sherawat and Subrat Pathak shared the claim. Some deleted their tweets later.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 2 July Zee apologised in a bulletin, saying the clip was broadcast with the wrong context, and removed the video. Ranjan called it human error.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "Jaipur police registered an FIR at Banpark police station against Ranjan and Rathore on a Congress leader's complaint. Congress said a second FIR was filed in Bilaspur against Rathore and Pathak.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Zee News said the clip was broadcast with the wrong context and apologised. Anchor Rohit Ranjan called it human error.",
+        "sources": [
+          "s2",
+          "s3"
+        ]
+      },
+      "mediaSpin": {
+        "who": "Zee News (anchor Rohit Ranjan); BJP leaders Rathore, Sherawat, Pathak",
+        "claim": "Rahul Gandhi called the Udaipur killing accused 'children'.",
+        "reality": "He was talking about the people who vandalised his Wayanad office on 24 June. The same footage is on Asianet and his Facebook page, where he says they 'are also children' and 'it is not fine'.",
+        "sources": [
+          "s1",
+          "s2",
+          "s5"
+        ]
+      },
+      "verdict": "A prime-time anchor framed Gandhi's remarks on Wayanad vandals as a comment on the Udaipur killing. BJP leaders amplified it. Zee apologised the next day.",
+      "timeline": [
+        {
+          "date": "2022-06-24",
+          "kind": "event",
+          "text": "Rahul Gandhi's Wayanad office vandalised.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-07-01",
+          "kind": "statement",
+          "text": "Zee's DNA airs clip as comment on Udaipur killing.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-07-02",
+          "kind": "denial",
+          "text": "Zee apologises and removes the video.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-07-03",
+          "kind": "probe",
+          "text": "Jaipur police FIR against Ranjan and Rathore, reported by 3 July.",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "m-zee-news",
+        "p-rohit-ranjan",
+        "p-rahul-gandhi",
+        "p-rajyavardhan-rathore"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Zee News falsely claims Rahul Gandhi called Udaipur accused 'children'",
+          "outlet": "BOOM",
+          "date": "2022-07-01",
+          "url": "https://www.boomlive.in/fact-check/fact-check-rahul-gandhi-zee-news-fake-dna-wayanad-kerala-udaipur-tailor-beheading-18399",
+          "type": "factcheck",
+          "supports": "What Zee aired on 1 July, what Gandhi actually said on the Wayanad vandalism, and the BJP leaders who amplified the claim.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Zee News apologises for linking Rahul Gandhi's unrelated remarks to Udaipur killing",
+          "outlet": "Newslaundry",
+          "date": "2022-07-02",
+          "url": "https://www.newslaundry.com/2022/07/02/zee-news-apologises-for-linking-rahul-gandhis-unrelated-remarks-to-udaipur-killing",
+          "type": "news",
+          "supports": "DNA segment by Rohit Ranjan, Gandhi's actual words, and Zee's 2 July apology for wrong context.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "BJP's Rajyavardhan Rathore, news anchor booked over misleading Rahul Gandhi video",
+          "outlet": "The News Minute",
+          "date": "2022-07-03",
+          "url": "https://www.thenewsminute.com/article/bjps-rajyavardhan-rathore-news-anchor-booked-over-misleading-rahul-gandhi-video-165504",
+          "type": "news",
+          "supports": "Jaipur police FIR at Banpark against Ranjan and Rathore on a Congress leader's complaint; Ranjan's human error apology.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "outlet": "Scroll",
+          "title": "Congress files FIR against BJP leaders for sharing doctored video of Rahul Gandhi",
+          "date": "2022-07-04",
+          "url": "https://scroll.in/latest/1027574/fir-against-bjp-leaders-for-sharing-doctored-video-of-rahul-gandhi",
+          "type": "news",
+          "supports": "Congress says a second FIR was filed in Bilaspur against Rathore and Pathak over the doctored video; reported as a Congress statement.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "outlet": "Alt News",
+          "title": "Zee News and BJP leaders shared fake news that Rahul Gandhi called Udaipur killers 'children'",
+          "date": "2022-07-02",
+          "url": "https://www.altnews.in/zee-news-and-bjp-leaders-shared-fake-news-that-rahul-gandhi-called-udaipur-killers-children/",
+          "type": "factcheck",
+          "supports": "Zee aired the clip on 1 July and deleted its tweet; full-length Malayalam video shows Gandhi speaking about the vandals.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=ugMLLBhG79c",
+          "thumb": "https://i.ytimg.com/vi/ugMLLBhG79c/hqdefault.jpg",
+          "caption": "HW News report: Zee News falsely claims Rahul Gandhi called Udaipur accused 'children', then says sorry.",
+          "credit": "HW News English",
+          "sourcePage": "https://www.youtube.com/watch?v=ugMLLBhG79c"
+        }
+      ],
+      "links": [
+        {
+          "to": "amit-malviya-clipped-farmer-video-twitter-manipulated-media",
+          "why": "Another clipped video aimed at Rahul Gandhi"
+        }
+      ],
+      "tags": [
+        "zee-news",
+        "rohit-ranjan",
+        "rahul-gandhi",
+        "doctored-clip",
+        "udaipur",
+        "2022"
+      ]
+    },
+    {
+      "id": "odisha-train-crash-2023-communal-fake-claims",
+      "chapter": "godi-media",
+      "headline": "Crash 'mosque' was an ISKCON temple. Sudarshan News tweeted an attack hashtag.",
+      "dek": "Within hours of the 2 June 2023 Balasore crash that killed at least 288 people, accounts blamed Muslims and called it 'rail jihad'. A 'mosque' by the tracks was an ISKCON temple. Odisha Police warned of legal action, and Sudarshan News and a BJP social media co-convener were among those pushing the angle.",
+      "dateStart": "2023-06-02",
+      "dateEnd": "2023-06-14",
+      "where": "Odisha, National",
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "Police warned of action. No prosecution found in the searches run.",
+      "whatHappened": [
+        {
+          "text": "The crash happened on the evening of 2 June 2023 in Balasore district. Hours later accounts suggested Muslims were responsible. One post showed a white-domed structure with the caption 'yesterday was Friday'.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "BOOM and Alt News identified the structure as an ISKCON temple. The post reached about 4 million views by Sunday. Other posts called it 'rail jihad' and sabotage.",
+          "sources": [
+            "s1",
+            "s3",
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "text": "Scroll named Suresh Chavhanke and Sudarshan News for amplifying 'train accident or attack', and Pallavi CT, co-convener of the Mumbai BJP's social media cell, for linking unrelated past incidents.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On Sunday 4 June Odisha Police said it was highly unfortunate that handles were mischievously communalising the accident, and warned of legal action. Railways' preliminary inquiry found a signalling error.",
+          "sources": [
+            "s1"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Odisha Police said the communal posts were mischievous and warned of action against rumour-spreaders. Railways' preliminary inquiry pointed to a signalling error. Railway Minister Ashwini Vaishnaw said a change in electronic interlocking caused the crash. The Railway Board recommended a CBI probe, and the CBI arrested three railway staff in July 2023.",
+        "sources": [
+          "s1",
+          "s6",
+          "s8",
+          "s7"
+        ]
+      },
+      "verdict": "Nearly 300 people were dead and the posts began blaming Muslims. The 'mosque' was a temple, and police said the communal spin was mischievous. The railway's own inquiry pointed to signalling.",
+      "timeline": [
+        {
+          "date": "2023-06-02",
+          "kind": "event",
+          "text": "Coromandel Express crash in Balasore kills at least 288.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-06-04",
+          "kind": "report",
+          "text": "Scroll documents the communal claims and who spread them.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-06-04",
+          "kind": "denial",
+          "text": "Odisha Police warn of action over communal posts.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-06-05",
+          "kind": "report",
+          "text": "AFP fact-check: posts blaming a 'Muslim railway employee' are false.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "m-sudarshan-news",
+        "p-suresh-chavhanke",
+        "m-bjp-it-cell"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Even a train tragedy in India is being blamed on Muslims online",
+          "outlet": "Scroll",
+          "date": "2023-06-04",
+          "url": "https://scroll.in/article/1050311/even-a-train-tragedy-in-india-is-being-blamed-on-muslims-online",
+          "type": "news",
+          "supports": "The false communal posts, who spread them including Sudarshan News and a BJP social media co-convener, the ISKCON temple finding, Odisha Police warning, railway inquiry.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Odisha train crash: photo of ISKCON temple viral as mosque next to tracks",
+          "outlet": "BOOM (YouTube)",
+          "date": "2023-06-04",
+          "url": "https://www.youtube.com/watch?v=nrr8SgvHOYE",
+          "type": "video",
+          "supports": "BOOM's fact-check short on the ISKCON temple falsely called a mosque. Title verified only.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "False posts blaming 'Muslim railway employee' for deadly India train crash share unrelated photo",
+          "outlet": "AFP Fact Check",
+          "date": "2023-06-05",
+          "url": "https://factcheck.afp.com/doc.afp.com.33HC4ZF",
+          "type": "factcheck",
+          "supports": "AFP fact-check of posts blaming a 'Muslim railway employee' for the crash with an unrelated photo. Page could not be opened; headline only.",
+          "checked": false
+        },
+        {
+          "id": "s5",
+          "title": "Odisha Train Crash: Photo of ISKCON temple viral as mosque",
+          "outlet": "BOOM",
+          "date": "2023-06-04",
+          "url": "https://www.boomlive.in/fact-check/viral-photo-mosque-train-accident-odisha-iskcon-false-communal-spin-22156",
+          "type": "factcheck",
+          "supports": "Identifies the ISKCON temple beside the track in Balasore; the photo was a temple, not a mosque.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Image from Odisha train accident shared with false communal spin",
+          "outlet": "The Quint WebQoof",
+          "date": "2023-06-04",
+          "url": "https://www.thequint.com/news/webqoof/temple-shared-as-mosque-odisha-train-mishap-fact-check",
+          "type": "factcheck",
+          "supports": "A rescue worker, anonymously, named the Bahanaga ISKCON temple; Railways' prima facie cause was a signalling error.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        },
+        {
+          "id": "s7",
+          "title": "Odisha train accident: CBI arrests 3 railway employees",
+          "outlet": "Business Today",
+          "date": "2023-07-07",
+          "url": "https://www.businesstoday.in/latest/in-focus/story/odisha-train-accident-cbi-arrests-3-railway-employees-388772-2023-07-07",
+          "type": "news",
+          "supports": "CBI arrest of three railway staff; Railway Board had recommended a CBI probe.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Change in electronic interlocking caused train accident: Ashwini Vaishnaw",
+          "outlet": "Business Standard",
+          "date": "2023-06-04",
+          "url": "https://www.business-standard.com/india-news/change-in-electronic-interlocking-caused-train-accident-ashwini-vaishnaw-123060400395_1.html",
+          "type": "news",
+          "supports": "Railway Minister's 4 June 2023 statement attributing the crash to a change in electronic interlocking.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=nrr8SgvHOYE",
+          "thumb": "https://i.ytimg.com/vi/nrr8SgvHOYE/hqdefault.jpg",
+          "caption": "BOOM fact-check: an ISKCON temple shared as a mosque next to the Odisha crash tracks.",
+          "credit": "BOOM",
+          "sourcePage": "https://www.youtube.com/watch?v=nrr8SgvHOYE"
+        }
+      ],
+      "links": [
+        {
+          "to": "sudarshan-news-upsc-jihad-supreme-court-stay",
+          "why": "Same channel and editor, earlier Supreme Court stay"
+        }
+      ],
+      "tags": [
+        "odisha-train-crash",
+        "balasore",
+        "communal-fake-news",
+        "sudarshan-news",
+        "2023"
+      ]
+    },
+    {
+      "id": "boom-2023-media-misreporting-audit-pentagon-blast",
+      "chapter": "godi-media",
+      "headline": "BOOM caught News18 group 21 times, Times Now 18, Zee 14.",
+      "dek": "BOOM's 2023 audit counted 77 fact-checks of false or misleading reports by Indian news outlets and wire agencies. Zee News and Republic TV ran an AI-made 'Pentagon blast' image, and ANI said a Muslim man had been arrested over the Manipur video, which BOOM found false. ANI retracted and apologised.",
+      "dateStart": "2023-01",
+      "dateEnd": "2023-12",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "ANI retracted and apologised for one Manipur claim.",
+      "whatHappened": [
+        {
+          "text": "BOOM published 77 fact-checks of Indian news outlets and wire agencies in 2023: 62 from mainstream outlets and 15 from agency feeds. Counts were 40 in 2020, 27 in 2021 and 76 in 2022.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Most fact-checked outlets in 2023: News18 (21), Times Now (18), Zee News (14), ABP News (13), Hindustan Times (11), India Today (10). Among wire agencies: ANI (8) and PTI (4).",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Zee News and Republic TV ran an AI image of a supposed Pentagon blast, which Arlington County's fire department said never happened. India Today and Zee reported Dua Lipa would perform at the ICC World Cup, from a hypothetical remark.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "ANI claimed police had arrested a Muslim man, Abdul Hilim, over the Manipur video of two Kuki women paraded naked. BOOM found he was arrested in Imphal in an unrelated case. ANI retracted its post and apologised.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Outlets falsely reported that a Nobel committee member called PM Modi the 'biggest contender' for the Peace Prize.",
+          "sources": [
+            "s1"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The channels' defence is not in BOOM's audit. The News Broadcasters and Digital Association says NBDSA is independent and has been headed by former Supreme Court judges.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "mediaSpin": {
+        "who": "News18, Times Now, Zee News, ABP News, India Today, Republic TV and ANI",
+        "claim": "Reports presented as news: a Pentagon blast (Zee News and Republic TV), a Nobel Peace Prize tip for Modi (several outlets), and a Muslim arrest in Manipur (ANI).",
+        "reality": "BOOM found each report false or misleading. The Pentagon blast never happened and ANI retracted the Manipur claim.",
+        "sources": [
+          "s1",
+          "s3"
+        ]
+      },
+      "verdict": "In one year BOOM logged 77 false or misleading reports from established outlets, and News18, Times Now and Zee led the table. BOOM's audit records ANI's Manipur retraction and apology.",
+      "timeline": [
+        {
+          "date": "2023",
+          "kind": "statement",
+          "text": "Zee and Republic run AI-made 'Pentagon blast' image.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-01-02",
+          "kind": "report",
+          "text": "BOOM publishes its 2023 misreporting audit.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-06-28",
+          "kind": "law",
+          "text": "NBDA amends rules: fines up to 1% of turnover, capped at Rs 25 lakh.",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "m-news18",
+        "m-times-now",
+        "m-zee-news",
+        "m-abp-news",
+        "m-india-today",
+        "m-republic-tv",
+        "m-ani"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Media misreporting 2023: BOOM fact-check annual review",
+          "outlet": "BOOM",
+          "date": "2024-01-02",
+          "url": "https://www.boomlive.in/fact-check/media-misreporting-2023-boom-fact-check-24001",
+          "type": "factcheck",
+          "supports": "77 fact-checks of outlets in 2023; outlet counts; Pentagon blast image, Dua Lipa, Nobel, ANI Manipur retraction; yearly counts 2020 to 2023.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Press release: amendments to News Broadcasting and Digital Standards Regulations",
+          "outlet": "News Broadcasters and Digital Association",
+          "date": "2024-06-28",
+          "url": "https://www.nbdanewdelhi.com/assets/uploads/pdf/115_Press_Release_Amendments_to_News_Broadcasting_Digital_Standards_Regulations_(1).pdf",
+          "type": "investigation",
+          "supports": "NBDA graded penalties: up to Rs 2 lakh, Rs 5 lakh, then up to 1% of turnover capped at Rs 25 lakh, plus anchor suspension for a third breach.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "outlet": "BOOM",
+          "title": "Indian Media Fall For Hoax Post Claiming Explosion At Pentagon",
+          "date": "2023-05-22",
+          "url": "https://www.boomlive.in/fact-check/fact-check-pentagon-explosion-united-states-fake-image-ai-mainstream-media-22040",
+          "type": "factcheck",
+          "supports": "Names News18 MP, First India News, Times Now Navbharat and Zee News carrying the Pentagon hoax; Republic TV shared it and later deleted it.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "op-sindoor-gaza-footage-islamabad-claims",
+          "why": "Same pattern in 2025 war coverage"
+        }
+      ],
+      "tags": [
+        "boom",
+        "media-misreporting",
+        "pentagon-blast",
+        "ani",
+        "news18",
+        "2023"
+      ]
+    },
+    {
+      "id": "poonch-court-fir-zee-news18-teacher-called-terrorist",
+      "chapter": "godi-media",
+      "headline": "Poonch court orders FIR against Zee, News18 over 'terrorist' teacher",
+      "dek": "On 7 May 2025 Qari Mohammad Iqbal, a religious teacher in Poonch, was killed in Pakistani shelling. Zee News called him a terrorist, and News18 India called him a Lashkar commander. On 28 June 2025 a Poonch magistrate ordered an FIR against both channels, as reported by Scroll and Newslaundry.",
+      "dateStart": "2025-05-07",
+      "dateEnd": "2025-06-30",
+      "where": "Jammu and Kashmir, National",
+      "money": {
+        "crore": 5,
+        "label": "Rs 5 crore each sought in legal notices to Zee and News18"
+      },
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Magistrate ordered FIR on 28 June 2025. Registration and any appeal not confirmed.",
+      "whatHappened": [
+        {
+          "text": "Qari Mohammad Iqbal, a teacher at Jamia Zia-ul-Uloom in Poonch, was killed in Pakistani firing on 7 May 2025 buying groceries for his students. Poonch Police said he was respected and had no terror links.",
+          "sources": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "Zee News called him 'NIA's most wanted' who 'brainwashed youths'. News18 said he masterminded Pulwama. News18 India called him a Lashkar commander running 'terror factories' in PoK. Republic World also called him a top Lashkar commander.",
+          "sources": [
+            "s2",
+            "s4",
+            "s9"
+          ]
+        },
+        {
+          "text": "The Network of Women in Media said in May 2025 that only one anchor had admitted airing false news. Others had not issued a retraction or correction.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "Advocate Sheikh Mohammad Saleem asked Poonch police for an FIR on 22 May and got no response. He went to a local court on 28 May.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 28 June 2025 magistrate Shafeeq Ahmed ordered an FIR against Zee News and News18 India staff. Branding a dead civilian a terrorist without verification, he said, is no mere journalistic lapse, and apologies do not cure the mischief.",
+          "sources": [
+            "s1",
+            "s2",
+            "s3",
+            "s6",
+            "s7"
+          ]
+        },
+        {
+          "text": "Global Voices reports defamation suits seeking INR 50 million, about Rs 5 crore. The Leaflet reports legal notices demanding Rs 5 crore from each channel. A civil-society group has also complained to the broadcasters' regulator against News18 MP Chhattisgarh.",
+          "sources": [
+            "s4",
+            "s8"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Poonch police argued the broadcasts came from Delhi, so the court had no territorial jurisdiction. The court rejected that objection. Scroll reports some news channels had tendered an apology, without dating it. The Quint reports Zee and News18 deleted their posts after social media callouts.",
+        "sources": [
+          "s1",
+          "s10"
+        ]
+      },
+      "verdict": "A teacher killed by Pakistani shelling was announced on prime time as a terror commander killed by India. Per press reports, a magistrate called it more than a lapse and ordered a criminal case. No police confirmation of the FIR's registration was found.",
+      "timeline": [
+        {
+          "date": "2025-05-07",
+          "kind": "event",
+          "text": "Qari Mohammad Iqbal killed in Pakistani shelling; channels brand him terrorist.",
+          "source": "s3"
+        },
+        {
+          "date": "2025-05-19",
+          "kind": "statement",
+          "text": "NWMI says only one anchor admitted airing false news.",
+          "source": "s5"
+        },
+        {
+          "date": "2025-05-22",
+          "kind": "probe",
+          "text": "Advocate Saleem asks Poonch police for an FIR.",
+          "source": "s3"
+        },
+        {
+          "date": "2025-05-28",
+          "kind": "probe",
+          "text": "Saleem petitions a Poonch court.",
+          "source": "s3"
+        },
+        {
+          "date": "2025-06-28",
+          "kind": "verdict",
+          "text": "Magistrate orders FIR against Zee News and News18 India staff.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "m-zee-news",
+        "m-news18",
+        "m-republic-tv",
+        "p-qari-mohammad-iqbal"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "J&K court orders FIR against Zee News, News18 for falsely calling teacher 'Pakistani terrorist'",
+          "outlet": "Scroll",
+          "date": "2025-06-30",
+          "url": "https://scroll.in/latest/1084016/j-k-court-orders-fir-against-zee-news-news18-for-falsely-calling-teacher-pakistani-terrorist",
+          "type": "news",
+          "supports": "Poonch magistrate's order: no verification, not a mere journalistic lapse, apology does not cure harm, jurisdiction argument rejected, FIR sections.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Teacher, not 'terrorist': J&K court orders FIR against Zee News, News18 India for Op Sindoor reports",
+          "outlet": "Newslaundry",
+          "date": "2025-06-30",
+          "url": "https://www.newslaundry.com/2025/06/30/jammu-kashmir-court-orders-fir-against-zee-news-news18-india-operation-sindoor",
+          "type": "news",
+          "supports": "What Zee, News18 and News18 India aired about Iqbal; court's finding of serious journalistic misconduct; FIR to be registered within seven days.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "How Poonch residents took on godi media for defaming a Muslim cleric killed in shelling by Pakistan",
+          "outlet": "Scroll",
+          "date": "2025-07-05",
+          "url": "https://scroll.in/article/1084281/how-poonch-residents-took-on-godi-media-for-defaming-a-muslim-cleric-killed-in-shelling-by-pakistan",
+          "type": "news",
+          "supports": "Poonch Police statement, family reaction, legal timeline from 22 May to 28 June, magistrate's remark on apologies.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Fake visuals, defamed civilians, and fabricated wars: how Indian mainstream media failed during Operation Sindoor",
+          "outlet": "Global Voices",
+          "date": "2026-06-24",
+          "url": "https://globalvoices.org/2026/06/24/fake-visuals-defamed-civilians-and-fabricated-wars-how-indian-mainstream-media-failed-during-operation-sindoor/",
+          "type": "international",
+          "supports": "News18, Republic and Zee labelled Iqbal a terrorist; CJP complaint to NBDSA; family's Rs 5 crore suits; no NBDSA ruling reported.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "NWMI condemns reckless conduct of TV news channels, calls for accountability",
+          "outlet": "The News Minute",
+          "date": "2025-05-19",
+          "url": "https://www.thenewsminute.com/news/nwmi-condemns-reckless-conduct-of-tv-news-channels-calls-for-accountability",
+          "type": "news",
+          "supports": "NWMI statement of 16 May 2025 naming Zee News and News18 over the Iqbal reports; no retraction or apology yet.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "J&K court orders FIR against Zee News, News18 and others for defaming an Islamic seminary teacher as a terrorist",
+          "outlet": "The Wire",
+          "date": "2025-06-30",
+          "url": "https://thewire.in/security/jk-court-orders-fir-against-zee-news-news18-and-others-for-defaming-an-islamic-seminary-as-a-terrorist",
+          "type": "news",
+          "supports": "Wire report on the same order. Page not opened.",
+          "checked": false
+        },
+        {
+          "id": "s7",
+          "title": "J&K Court orders FIR against Zee News, News18 over defamatory report during Operation Sindoor coverage",
+          "outlet": "Bar and Bench",
+          "date": "2025-06-28",
+          "url": "https://www.barandbench.com/amp/story/news/jk-court-orders-fir-against-zee-news-news18-over-defamatory-report-during-operation-sindoor-coverage",
+          "type": "news",
+          "supports": "Report of the Poonch magistrate's order of 28 June 2025. The order itself was not found online.",
+          "checked": false
+        },
+        {
+          "id": "s8",
+          "title": "Killed in Poonch shelling, Qari Iqbal was branded a terrorist. Four months on, his family continues the legal struggle",
+          "outlet": "The Leaflet",
+          "date": "2025-09-19",
+          "url": "https://theleaflet.in/amp/story/leaflet-reports/killed-in-poonch-shelling-qari-iqbal-was-branded-a-terrorist-four-months-on-his-family-continues-the-legal-struggle-to-reclaim-dignity",
+          "type": "news",
+          "supports": "Legal notices of 23 June demanding Rs 5 crore from each channel; News18's legal reply; family says it has filed an FIR; no police update.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s9",
+          "title": "His name was Qari Mohammad Iqbal. He was not a terrorist.",
+          "outlet": "Alt News",
+          "date": "2025-05-09",
+          "url": "https://www.altnews.in/his-name-was-qari-mohammad-iqbal-he-was-not-a-terrorist/",
+          "type": "factcheck",
+          "supports": "Names CNN-News18 segment, Zee's ticker calling Iqbal a terrorist, and ABP Majha and News18 MP Chhattisgarh.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        },
+        {
+          "id": "s10",
+          "title": "Media Outlets Falsely Label Maulana Mohd Iqbal as 'Terrorist' Killed in PoK's Kotli",
+          "outlet": "The Quint WebQoof",
+          "date": "2025-05-08",
+          "url": "https://www.thequint.com/amp/story/news/webqoof/maulana-mohd-iqbal-terrorist-killed-poks-kotli-operation-sindoor-fact-check",
+          "type": "factcheck",
+          "supports": "Says Zee News and News18 India deleted the posts after social media callouts.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "op-sindoor-gaza-footage-islamabad-claims",
+          "why": "Same war, same channels, more false claims"
+        },
+        {
+          "to": "op-sindoor-karachi-port-destroyed-tv-fiction",
+          "why": "Same night of false war reporting"
+        }
+      ],
+      "tags": [
+        "operation-sindoor",
+        "poonch",
+        "qari-iqbal",
+        "zee-news",
+        "news18",
+        "court-order",
+        "2025"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "m-cobrapost",
+      "name": "Cobrapost",
+      "type": "media",
+      "role": "Investigative news portal that ran the 2018 Operation 136 sting on media houses."
+    },
+    {
+      "id": "m-times-group",
+      "name": "Times Group (Bennett Coleman)",
+      "type": "media",
+      "role": "Owner of The Times of India, Times Now, Times Now Navbharat and Navbharat Times."
+    },
+    {
+      "id": "m-india-today",
+      "name": "India Today Group",
+      "type": "media",
+      "role": "Owner of India Today TV and Aaj Tak."
+    },
+    {
+      "id": "p-partho-dasgupta",
+      "name": "Partho Dasgupta",
+      "type": "person",
+      "role": "Former CEO of BARC India, the TV ratings body; chargesheeted in the 2020 TRP case."
+    },
+    {
+      "id": "p-anjana-om-kashyap",
+      "name": "Anjana Om Kashyap",
+      "type": "person",
+      "role": "Aaj Tak news anchor."
+    },
+    {
+      "id": "p-sushant-sinha",
+      "name": "Sushant Sinha",
+      "type": "person",
+      "role": "Consulting editor, Times Now Navbharat."
+    },
+    {
+      "id": "p-suresh-chavhanke",
+      "name": "Suresh Chavhanke",
+      "type": "person",
+      "role": "Editor-in-chief of Sudarshan News, host of the 'UPSC Jihad' series."
+    },
+    {
+      "id": "i-nbdsa",
+      "name": "News Broadcasting and Digital Standards Authority (NBDSA)",
+      "type": "institution",
+      "role": "Complaints body of the TV news industry association NBDA, chaired by a retired Supreme Court judge."
+    },
+    {
+      "id": "p-sudhir-chaudhary",
+      "name": "Sudhir Chaudhary",
+      "type": "person",
+      "role": "Television anchor; Zee News editor for years, then Aaj Tak host of Black and White."
+    },
+    {
+      "id": "p-rohit-ranjan",
+      "name": "Rohit Ranjan",
+      "type": "person",
+      "role": "Zee News anchor of the DNA show who aired the Rahul Gandhi clip in July 2022."
+    },
+    {
+      "id": "p-vishwa-deepak",
+      "name": "Vishwa Deepak",
+      "type": "person",
+      "role": "Former Zee News producer who resigned in February 2016 over its JNU coverage."
+    },
+    {
+      "id": "p-kanhaiya-kumar",
+      "name": "Kanhaiya Kumar",
+      "type": "person",
+      "role": "JNU students' union president arrested for sedition in February 2016."
+    },
+    {
+      "id": "p-amit-malviya",
+      "name": "Amit Malviya",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Head of the BJP's national information and technology department, the IT cell."
+    },
+    {
+      "id": "p-rajyavardhan-rathore",
+      "name": "Rajyavardhan Singh Rathore",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP leader and spokesperson who shared the false Rahul Gandhi clip in July 2022."
+    },
+    {
+      "id": "p-sushant-singh-rajput",
+      "name": "Sushant Singh Rajput",
+      "type": "person",
+      "role": "Actor who died on 14 June 2020; his death was the subject of a months-long media campaign."
+    },
+    {
+      "id": "p-rhea-chakraborty",
+      "name": "Rhea Chakraborty",
+      "type": "person",
+      "role": "Actor and Rajput's partner; arrested in a drugs case in 2020, cleared by a 2025 CBI closure report."
+    },
+    {
+      "id": "p-bajrang-punia",
+      "name": "Bajrang Punia",
+      "type": "person",
+      "role": "Olympic medallist wrestler who led the 2023 protest against Brij Bhushan Sharan Singh."
+    },
+    {
+      "id": "p-vinesh-phogat",
+      "name": "Vinesh Phogat",
+      "type": "person",
+      "role": "Wrestler who protested against Brij Bhushan Sharan Singh in 2023."
+    },
+    {
+      "id": "p-brij-bhushan-sharan-singh",
+      "name": "Brij Bhushan Sharan Singh",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP MP and former wrestling federation chief accused by wrestlers of sexual harassment."
+    },
+    {
+      "id": "m-eu-disinfolab",
+      "name": "EU DisinfoLab",
+      "type": "institution",
+      "role": "Brussels non-profit that published the Indian Chronicles report in December 2020."
+    },
+    {
+      "id": "c-srivastava-group",
+      "name": "Srivastava Group",
+      "type": "company",
+      "role": "Indian group that EU DisinfoLab says runs the network of fake outlets and NGOs."
+    },
+    {
+      "id": "i-bombay-high-court",
+      "name": "Bombay High Court",
+      "type": "institution",
+      "role": "High Court that ruled on media trial in the Sushant Singh Rajput coverage in January 2021."
+    },
+    {
+      "id": "p-qari-mohammad-iqbal",
+      "name": "Qari Mohammad Iqbal",
+      "type": "person",
+      "role": "Religious teacher at a Poonch madrasa killed in Pakistani shelling on 7 May 2025; wrongly branded a terrorist on TV."
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "Zee News and Aaj Tak aired the Rs 2000 note 'nano GPS chip' claim in November 2016",
+      "whatWasFound": "Scroll (9 November 2016) says the rumour reached the mainstream media and cites a Zee News online post. Wikipedia says Sudhir Chaudhary's DNA ran it. No broadcast clip, date or Aaj Tak report was found. The RBI and finance minister denials are documented. Dropped as a case for lack of a verified broadcast.",
+      "sources": [
+        "https://scroll.in/article/821078/scroll_in",
+        "https://www.thequint.com/news/india/its-official-new-rs-2000-note-does-not-come-with-nano-gps-chip-narendra-modi"
+      ]
+    },
+    {
+      "claim": "Official Secrets Act action against Goswami over the chats",
+      "whatWasFound": "Wikipedia says Maharashtra's home minister said on 20 January 2021 he was considering action and Congress leaders filed a complaint on 27 January 2021. No outcome was found.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Arnab_Goswami"
+      ]
+    },
+    {
+      "claim": "JNU videos were forensically found doctored and Zee's clips were fake",
+      "whatWasFound": "The evidence is contested. A Delhi government magisterial probe reviewed seven videos and found three edited. India Today (19 February 2016) reported experts calling the Kanhaiya speech video doctored. Zee's own video says a forensic lab validated four of its clips. No court finding on the videos or on the sedition case outcome was verified.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/2016_JNU_sedition_controversy",
+        "https://www.youtube.com/watch?v=y3npBnpkEYc"
+      ]
+    },
+    {
+      "claim": "Later corrections or apologies by Indian channels for Operation Sindoor false claims",
+      "whatWasFound": "Alt News found only ABP Ananda swapping an image, with no clarification. Scroll says some channels apologised in the Iqbal case without naming them. NWMI said on 16 May that Zee and News18 had not apologised. No NBDSA ruling on the CJP complaints was found.",
+      "sources": [
+        "https://www.altnews.in/the-fictional-strikes-on-the-karachi-port-and-what-it-says-about-indian-media/",
+        "https://globalvoices.org/2026/06/24/fake-visuals-defamed-civilians-and-fabricated-wars-how-indian-mainstream-media-failed-during-operation-sindoor/"
+      ]
+    },
+    {
+      "claim": "ANI's response to EU DisinfoLab's Indian Chronicles report",
+      "whatWasFound": "No ANI reply or Indian government response was found in Dawn or EU DisinfoLab's pages. The BBC and The Hindu reports were blocked. EU DisinfoLab's counts of countries and outlets differ within the report.",
+      "sources": [
+        "https://www.dawn.com/news/1594928"
+      ]
+    },
+    {
+      "claim": "Wrestlers' morphed photo was shared by a named BJP IT cell office-bearer",
+      "whatWasFound": "Scroll says only 'users sympathetic to the BJP' shared it, and Bajrang Punia blamed 'IT cell people'. No named BJP functionary was found, and no Alt News or BOOM fact-check was opened.",
+      "sources": [
+        "https://scroll.in/latest/1049957/it-cell-spreading-morphed-picture-of-wrestlers-smiling-after-detention-says-bajrang-punia"
+      ]
+    },
+    {
+      "claim": "Zee anchor Rohit Ranjan won Supreme Court protection over the Rahul Gandhi clip",
+      "whatWasFound": "A search summary says the Supreme Court ordered no coercive steps and noted the apology, but no court report was opened. The Jaipur FIR and Zee's apology are documented.",
+      "sources": [
+        "https://www.thenewsminute.com/article/bjps-rajyavardhan-rathore-news-anchor-booked-over-misleading-rahul-gandhi-video-165504"
+      ]
+    },
+    {
+      "claim": "Odisha crash communal claims led to prosecutions",
+      "whatWasFound": "Odisha Police warned of legal action on 4 June 2023. No prosecution of Sudarshan News, Chavhanke or other amplifiers was found.",
+      "sources": [
+        "https://scroll.in/article/1050311/even-a-train-tragedy-in-india-is-being-blamed-on-muslims-online"
+      ]
+    },
+    {
+      "claim": "NBDSA Order No. 186(2024) against Times Now Navbharat (Rashtravad, 22 May 2023) and Order 181(2024)",
+      "whatWasFound": "The 186(2024) PDF is a scanned image and could not be read. Order 181(2024) was not located. Order 177(2024) was read in full.",
+      "sources": [
+        "https://www.nbdanewdelhi.com/assets/uploads/pdf/188_ORDER_NO_186(2024)_DT_04_11_2024.pdf"
+      ]
+    },
+    {
+      "claim": "Cobrapost's claims were later tested in court or by a regulator",
+      "whatWasFound": "Outlets denied the tapes and BOOM could not verify them. No court or regulator outcome was found.",
+      "sources": [
+        "https://www.boomlive.in/peddling-hindutva-for-money-cobrapost-stings-media-houses-in-operation-136"
+      ]
+    },
+    {
+      "claim": "Arnab Goswami actually knew of the Balakot strike in advance",
+      "whatWasFound": "The Hindu (16 January 2021, opened) quotes a chat three days before the strike: 'something big will happen'. That is the paper's reading of purported chat text from a chargesheet. No court has tested the chats and no official has confirmed advance knowledge. The page states it only as the paper's reading."
+    },
+    {
+      "claim": "Final disposal of the Sudarshan 'UPSC Jihad' petition after 2020",
+      "whatWasFound": "The 15 September 2020 order (opened on Indian Kanoon) is an interim injunction. A later eCourts listing shows it continuing pending further orders. No final judgment was found."
+    },
+    {
+      "claim": "NBSA ordered Aaj Tak, Zee News, News 24 and India TV to air apologies over Sushant Singh Rajput coverage (October 2020)",
+      "whatWasFound": "Cited only to Wikipedia's summary. No NBSA order or news report was opened, so the bullet and timeline entry were removed."
+    },
+    {
+      "claim": "Mumbai Police found over 80,000 fake accounts campaigning against its probe",
+      "whatWasFound": "Cited only to a Wikipedia summary. Not retained as a case claim unless a news report is opened."
+    },
+    {
+      "claim": "Poonch FIR against Zee News and News18 India was registered and survived appeal",
+      "whatWasFound": "Search in December 2026 found reports of the 28 June 2025 order only. No report of registration, a High Court stay or a later ruling. The magistrate's order text was not found."
+    },
+    {
+      "claim": "Media spin on arnab-goswami-partho-dasgupta-chats-balakot-trp-case: Goswami denied manipulating ratings; Republic called the case a vendetta.",
+      "whatWasFound": "No fact-check, court or NBDSA order in sources; the chats are reported via news outlets only. mediaSpin removed.",
+      "sources": [
+        "https://theprint.in/india/nsa-pmo-hooked-to-republic-arnab-goswami-whatsapp-chats-give-trp-scandal-new-twist/586423/",
+        "https://www.newslaundry.com/2021/01/15/one-must-play-dirty-chats-show-how-arnab-goswami-plotted-with-barc-ceo",
+        "https://www.livelaw.in/news-updates/mumbai-court-accepts-maharashtra-govt-plea-to-withdraw-prosecution-in-alleged-trp-scam-case-in-which-arnab-goswami-is-an-accused-251472"
+      ]
+    },
+    {
+      "claim": "Media spin on zee-news-jnu-2016-videos-producer-quit-delhi-probe: The JNU footage showed students shouting 'Pakistan Zindabad'.",
+      "whatWasFound": "No fact-check, court or NBDSA order in sources; rests on Indian Express, Scroll and a Zee video. mediaSpin removed.",
+      "sources": [
+        "http://indianexpress.com/article/india/india-news-india/zee-news-producer-quits-video-we-shot-had-no-pakistan-zindabad-slogan/",
+        "https://scroll.in/latest/804741/scroll_in",
+        "https://www.youtube.com/watch?v=y3npBnpkEYc"
+      ]
+    },
+    {
+      "claim": "Media spin on eu-disinfolab-indian-chronicles-ani: Op-eds from 'independent' European outlets and MEPs as genuine news reports.",
+      "whatWasFound": "EU DisinfoLab is a research investigation, not a fact-check, court or NBDSA order. mediaSpin removed.",
+      "sources": [
+        "https://www.disinfo.eu/publications/indian-chronicles-deep-dive-into-a-15-year-operation-targeting-the-eu-and-un-to-serve-indian-interests/",
+        "https://www.dawn.com/news/1594928"
+      ]
+    },
+    {
+      "claim": "Media spin on odisha-train-crash-2023-communal-fake-claims: Muslims or a conspiracy caused the Balasore train crash; a 'mosque' stood by the tracks.",
+      "whatWasFound": "BOOM and Alt News are cited in the text but not in the sources; remaining sources are news and Wikipedia. mediaSpin removed.",
+      "sources": [
+        "https://scroll.in/article/1050311/even-a-train-tragedy-in-india-is-being-blamed-on-muslims-online",
+        "https://en.wikipedia.org/wiki/2023_Odisha_train_collision"
+      ]
+    },
+    {
+      "claim": "Media spin on poonch-court-fir-zee-news18-teacher-called-terrorist: Iqbal was a top Lashkar commander and Pulwama mastermind killed in Indian strikes in PoK.",
+      "whatWasFound": "No fact-check, court or NBDSA order in sources; rests on Scroll and Newslaundry reporting. mediaSpin removed.",
+      "sources": [
+        "https://scroll.in/latest/1084016/j-k-court-orders-fir-against-zee-news-news18-for-falsely-calling-teacher-pakistani-terrorist",
+        "https://www.newslaundry.com/2025/06/30/jammu-kashmir-court-orders-fir-against-zee-news-news18-india-operation-sindoor",
+        "https://scroll.in/article/1084281/how-poonch-residents-took-on-godi-media-for-defaming-a-muslim-cleric-killed-in-shelling-by-pakistan"
+      ]
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "arnab-goswami-partho-dasgupta-chats-balakot-trp-case",
+      "lead": "Maharashtra government that withdrew the TRP case in March 2024: check who led it and BJP's role (R01/R18)."
+    },
+    {
+      "from": "cobrapost-operation-136-media-hindutva-sting",
+      "lead": "Times Group, India Today, HT Media, Zee ownership and government ad money (R20 muzzled)."
+    },
+    {
+      "from": "op-sindoor-gaza-footage-islamabad-claims",
+      "lead": "PIB fact-check unit's selective debunking and I&B ministry meeting with channels on 9 May 2025 (R20)."
+    },
+    {
+      "from": "eu-disinfolab-indian-chronicles-ani",
+      "lead": "ANI ownership, Reuters-style wire role and 2025 legal fights (R20 muzzled)."
+    },
+    {
+      "from": "wrestlers-morphed-smiling-photo-bjp-supporters",
+      "lead": "Brij Bhushan Sharan Singh case and police action on wrestlers (R23 protected)."
+    },
+    {
+      "from": "odisha-train-crash-2023-communal-fake-claims",
+      "lead": "Rail safety fund and CAG findings on derailments (R13 cag-loot); CBI probe of the crash."
+    },
+    {
+      "from": "sudarshan-news-upsc-jihad-supreme-court-stay",
+      "lead": "Suresh Chavhanke's hate-speech FIRs and Supreme Court hate-speech hearings (R17/R23)."
+    },
+    {
+      "from": "amit-malviya-clipped-farmer-video-twitter-manipulated-media",
+      "lead": "Karnataka FIR over Turkey Congress-office post, May 2025, and BJP IT cell leadership change reported in 2026."
+    }
+  ]
+}

@@ -1,0 +1,1442 @@
+{
+  "domain": "agencies-states",
+  "domainLabel": "Enforcement Agencies & State Cases",
+  "description": "Investigative datasets, parliamentary PMLA/CBI conviction disclosures, state Lokayukta and judicial commission records, agency closure reports after political realignments, and Supreme Court verdicts on electoral institutions (2014–2026).",
+  "lastUpdated": "2026-12-07",
+  "cases": [
+    {
+      "id": "ed-cbi-political-crossovers-and-pmla-convictions",
+      "domain": "agencies-states",
+      "title": "Central Agency Probes, Political Crossovers & PMLA Conviction Disclosures",
+      "subtitle": "Investigations into post-defection probe trajectories alongside Rajya Sabha & Lok Sabha disclosures on ED registration volume, asset restitution, and completed-trial conviction rates",
+      "period": "2014–2026",
+      "locationOrScope": "National (Multi-state; Union Ministries of Finance & Home Affairs, ED, CBI)",
+      "legalStatus": "Parliamentary / RTI Disclosure",
+      "amountDisputedOrInvolved": "₹1,54,594 Cr under ED provisional attachment (as on 31 Mar 2025); ₹15,261 Cr restituted in FY 2024–25 (PIB); 8,391 PMLA ECIRs & 55 merit convictions (Rajya Sabha USQ 412, Feb 2026)",
+      "summary": "Data investigations by The Indian Express documented that 95% of prominent politicians probed by the Enforcement Directorate (ED) and CBI after 2014 belonged to opposition parties, and that out of 25 opposition politicians facing corruption inquiries who joined the BJP between 2014 and April 2024, 23 saw cases closed or stalled. In parallel, Union Government disclosures tabled in Parliament and PIB briefings counter that central agencies act independently against money laundering across non-political economic frauds, highlighting ₹1,54,594 crore in cumulative PMLA attachments, over ₹15,000 crore restituted to banks/claimants in FY 2024–25, and a 94.82% conviction rate when measured across trials decided on merits.",
+      "primaryFindings": [
+        "An April 3, 2024 investigation by The Indian Express tracked 25 prominent opposition politicians facing CBI or ED corruption probes who crossed over to the BJP since 2014 (10 from Congress, 4 each from NCP and Shiv Sena, 3 from TMC, 2 from TDP, and 1 each from SP and YSRCP); 23 received reprieves, with 3 cases closed and 20 stalled or placed in cold storage.",
+        "An earlier Indian Express dataset (updated March 2024) recorded that 115 of 121 prominent political leaders (approximately 95%) subjected to ED booking, raids, questioning, or arrest since 2014 belonged to the political Opposition.",
+        "In Lok Sabha Unstarred Question No. 2376 (August 6, 2024), MoS Home Affairs Nityanand Rai tabled ED figures showing 5,297 PMLA cases registered between 2014 and 2024—rising sharply from 146–195 per year (2014–2019) to 708–1,166 per year (2020–2023)—with 40 convictions and 3 acquittals recorded in that period.",
+        "In a Rajya Sabha reply on March 18, 2025 (reported by PTI on March 19, 2025), MoS Finance Pankaj Chaudhary disclosed that the ED registered 193 cases against serving and former MPs, MLAs, MLCs, and political functionaries between April 2015 and February 2025, securing convictions in 2 cases (one each in 2016–17 and 2019–20) with zero acquittals finalized.",
+        "In Rajya Sabha Unstarred Question No. 412 (February 3, 2026), MoS Finance Pankaj Chaudhary reported 8,391 cumulative PMLA ECIRs recorded as on December 31, 2025, with Prosecution Complaints filed in 1,960 cases and 93 statutory closure reports filed before Special Courts since August 2019 primarily due to quashing or closure of underlying predicate offences."
+      ],
+      "officialResponseAndDefense": "The Union Government and BJP leadership reject allegations of partisan targeting, emphasizing that ED and CBI investigate money trails independently based on predicate FIRs, intelligence inputs, and judicial oversight. At the ED's 69th Foundation Day (May 1, 2025, PIB PRID 2125863), MoS Finance Pankaj Chaudhary and ED Director Rahul Navin reported 5,113 PMLA investigations initiated between 2014 and 2024, cumulative provisional attachments reaching ₹1,54,594 crore as on March 31, 2025, and ₹15,261 crore restituted across 30 cases in FY 2024–25 (alongside official ED ledger restitutions including ₹14,131.60 crore in the Vijay Mallya case and ₹1,112.91 crore in the Nirav Modi case). In Rajya Sabha USQ 412 (February 3, 2026), the Finance Ministry stressed that out of 58 PMLA cases decided on merits by Special Courts, 55 resulted in convictions (convicting 123 accused), representing a 94.82% merit-trial conviction rate, while attributing long trial timelines to complex financial forensics and court pendency. Separately, Assam CM Himanta Biswa Sarma issued a legal notice to The Indian Express in April 2024 contesting his inclusion in the 25-leader list, noting the CBI had named him as a witness—not an accused—in its April 2015 Saradha chargesheet prior to his August 2015 BJP switch.",
+      "whyUnderReportedOrObscured": "Public debate routinely conflates two incompatible denominators for ED conviction statistics: government briefings cite convictions divided by trials completed on merits (55 of 58, or 94.82%), whereas critics divide convictions by total ECIRs registered (8,391 cumulative ECIRs, or 193 politician cases yielding 2 convictions). Additionally, because the Supreme Court has upheld that ECIRs are internal agency documents not automatically disclosed like police FIRs, tracking stalled or dormant probes requires cross-referencing multi-year court dockets and parliamentary annexures.",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "Central investigative agencies operate strictly on financial evidence as an economic shield against bank fraud and money laundering, achieving a ~95% conviction rate in decided merit trials and restoring tens of thousands of crores to public banks.",
+        "mainstreamOutletsOrStatements": "Ministry of Finance Rajya Sabha replies (Feb 2026 & Mar 2025), PIB ED Foundation Day briefing (May 1, 2025), ED official restitution portal, and legal notices by leaders such as Assam CM Himanta Biswa Sarma.",
+        "primaryRecordOrIndependentFinding": "Parliamentary tables confirm rapid post-2019 PMLA case expansion (5,297 registrations in 2014–2024) alongside a narrow completed-trial pipeline (58 merit verdicts out of 8,391 ECIRs; 2 convictions across 193 politician cases), while investigative tracking documents that 23 of 25 opposition politicians who joined the BJP saw probes closed or stalled.",
+        "independentSourceIds": [
+          "src-ie-25",
+          "src-ie-95",
+          "src-print-193",
+          "src-ls-2376"
+        ],
+        "officialSourceIds": [
+          "src-rs-412",
+          "src-pib-ed",
+          "src-ed-restitution",
+          "src-prag-sarma"
+        ],
+        "framingGapSummary": "Official press releases emphasize completed-trial win percentages and aggregate asset restitutions in fugitive bank fraud cases, while bypassing the high share of opposition figures among political ECIRs, the rarity of completed political trials (2 of 193), and the slowdown or closure of probes following political switches."
+      },
+      "timeline": [
+        {
+          "date": "2019-08-01",
+          "title": "Finance (No. 2) Act, 2019 PMLA Closure Proviso Enforced",
+          "description": "Insertion of proviso to Section 44(1)(b) of PMLA requires ED to file formal Closure Reports before Special Courts where no money-laundering offence is made out (93 such closures filed through Dec 2025).",
+          "sourceId": "src-rs-412"
+        },
+        {
+          "date": "2024-03-21",
+          "title": "Indian Express Reports 95% Opposition Share in Post-2014 ED Actions",
+          "description": "Analysis highlights that 115 out of 121 prominent political figures booked, raided, questioned, or arrested by ED since 2014 belonged to opposition parties.",
+          "sourceId": "src-ie-95"
+        },
+        {
+          "date": "2024-04-03",
+          "title": "25 Political Crossovers & 23 Reprieves Investigation Published",
+          "description": "The Indian Express documents 25 opposition politicians facing central agency probes who joined the BJP since 2014, finding 3 cases closed and 20 stalled or inactive.",
+          "sourceId": "src-ie-25"
+        },
+        {
+          "date": "2024-04-04",
+          "title": "Assam CM Himanta Biswa Sarma Issues Legal Notice",
+          "description": "Sarma serves defamation notice on The Indian Express, stating CBI listed him solely as a witness in April 2015 before he joined the BJP in August 2015.",
+          "sourceId": "src-prag-sarma"
+        },
+        {
+          "date": "2024-08-06",
+          "title": "Lok Sabha USQ 2376 Tables 10-Year PMLA Registration & Trial Data",
+          "description": "MHA informs Lok Sabha of 5,297 PMLA cases registered (2014–2024), 40 convictions, and 3 acquittals.",
+          "sourceId": "src-ls-2376"
+        },
+        {
+          "date": "2025-03-19",
+          "title": "Parliamentary Disclosure on 193 Politician PMLA Cases",
+          "description": "Government informs Rajya Sabha that 193 ED cases against serving and former politicians (Apr 2015–Feb 2025) resulted in 2 convictions.",
+          "sourceId": "src-print-193"
+        },
+        {
+          "date": "2025-05-01",
+          "title": "ED 69th Foundation Day Releases Attachment & Restitution Metrics",
+          "description": "PIB reports ₹1,54,594 Cr under provisional attachment as on March 31, 2025 and ₹15,261 Cr restituted in FY 2024–25.",
+          "sourceId": "src-pib-ed"
+        },
+        {
+          "date": "2026-02-03",
+          "title": "Rajya Sabha USQ 412 Details 8,391 ECIRs & 94.82% Merit Conviction Rate",
+          "description": "MoS Finance Pankaj Chaudhary reports 55 convictions out of 58 PMLA cases decided on merits through Dec 31, 2025, alongside 1,960 pending Prosecution Complaints.",
+          "sourceId": "src-rs-412"
+        }
+      ],
+      "entityIds": [
+        "enforcement-directorate",
+        "cbi",
+        "ministry-of-finance",
+        "ministry-of-home-affairs",
+        "parliament-of-india",
+        "bjp",
+        "inc",
+        "pankaj-chaudhary",
+        "himanta-biswa-sarma",
+        "ajit-pawar",
+        "praful-patel",
+        "indian-express",
+        "theprint"
+      ],
+      "sources": [
+        {
+          "id": "src-ie-25",
+          "title": "Since 2014, 25 Opposition leaders facing corruption probe crossed over to BJP, 23 of them got reprieve",
+          "publisher": "The Indian Express",
+          "date": "2024-04-03",
+          "type": "investigative_report",
+          "url": "https://indianexpress.com/article/express-exclusive/since-2014-25-opposition-leaders-facing-corruption-probe-crossed-over-to-bjp-23-of-them-got-reprieve-9247737/",
+          "excerpt": "Since 2014, 25 prominent politicians facing action from Central agencies for alleged corruption crossed over to the BJP; in 23 of these cases, three were closed and 20 remain stalled or in cold storage."
+        },
+        {
+          "id": "src-ie-95",
+          "title": "Kejriwal arrest: 95% of ED cases since BJP came to power in 2014 against Opposition leaders",
+          "publisher": "The Indian Express",
+          "date": "2024-03-21",
+          "type": "investigative_report",
+          "url": "https://indianexpress.com/article/political-pulse/kejriwal-arrest-bjp-liquor-policy-case-modi-9227288/",
+          "excerpt": "Investigative tracking documented that 115 out of 121 prominent political leaders facing ED probes between 2014 and 2024 belonged to opposition parties."
+        },
+        {
+          "id": "src-rs-412",
+          "title": "Rajya Sabha Unstarred Question No. 412: Cases Registered by Enforcement Directorate",
+          "publisher": "Parliament of India / Ministry of Finance",
+          "date": "2026-02-03",
+          "type": "parliamentary_reply",
+          "url": "https://sansad.in/getFile/annex/270/AU412_Jc0wMc.pdf?source=pqars",
+          "excerpt": "As on 31.12.2025, ED recorded 8,391 ECIRs and filed 1,960 Prosecution Complaints; Special Courts decided 58 cases on merits with 55 convictions (94.82%) and 93 post-2019 closure reports."
+        },
+        {
+          "id": "src-ls-2376",
+          "title": "Lok Sabha Unstarred Question No. 2376: Cases Under PMLA and UAPA (2014–2024)",
+          "publisher": "Parliament of India / Ministry of Home Affairs",
+          "date": "2024-08-06",
+          "type": "parliamentary_reply",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU2376_DGpAbo.pdf?source=pqals",
+          "excerpt": "Written reply by MoS Home Nityanand Rai tabling year-wise PMLA totals (2014–2024): 5,297 cases registered, 3 cases acquitted, and 40 cases convicted."
+        },
+        {
+          "id": "src-print-193",
+          "title": "ED filed 193 cases against serving, ex-politicians; secured 2 convictions: Govt in Parl",
+          "publisher": "ThePrint / PTI",
+          "date": "2025-03-19",
+          "type": "parliamentary_reply",
+          "url": "https://theprint.in/india/ed-filed-193-cases-against-serving-ex-politicians-secured-2-convictions-govt-in-parl/2554956/",
+          "excerpt": "MoS Finance Pankaj Chaudhary informed Rajya Sabha on March 18, 2025 that 193 ED cases were registered against current/former MPs, MLAs, and politicians over 10 years with 2 convictions."
+        },
+        {
+          "id": "src-pib-ed",
+          "title": "Union MoS Finance Shri Pankaj Chaudhary presides over the 69th Foundation Day of Directorate of Enforcement",
+          "publisher": "Press Information Bureau (Ministry of Finance)",
+          "date": "2025-05-01",
+          "type": "official_rebuttal",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2125863&reg=48&lang=2",
+          "excerpt": "ED Director Rahul Navin reported 5,113 PMLA probes initiated (2014–2024), ₹1,54,594 crore under provisional attachment as on March 31, 2025, ₹15,261 crore restituted in FY25, and a 93.6% decided-case conviction rate."
+        },
+        {
+          "id": "src-ed-restitution",
+          "title": "Directorate of Enforcement: Restitution of Properties and Assets",
+          "publisher": "Directorate of Enforcement, Government of India",
+          "date": "2025-05-01",
+          "type": "statutory_filing",
+          "url": "https://www.enforcementdirectorate.gov.in/performance/restitution-of-properties-assets/",
+          "excerpt": "Statutory summary of assets restituted under PMLA court orders, including ₹14,131.60 Cr in Vijay Mallya, ₹1,112.91 Cr in Nirav Modi, and ₹670 Cr in SRS Group cases."
+        },
+        {
+          "id": "src-prag-sarma",
+          "title": "Assam CM Himanta Biswa Sarma sends legal notice to The Indian Express",
+          "publisher": "Prag News",
+          "date": "2024-04-04",
+          "type": "official_rebuttal",
+          "url": "https://pragnews.com/en/assam-cm-himanta-biswa-sarma-sends-legal-notice-to-the-indian-express",
+          "excerpt": "Sarma's legal counsel contested inclusion in the April 2024 report, noting CBI named him only as a witness in April 2015 prior to his switch to the BJP."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-ag-cbi-hq",
+          "kind": "image",
+          "title": "Central Bureau of Investigation (CBI) Headquarters, New Delhi",
+          "caption": "CBI Headquarters at Lodhi Road, New Delhi — one of the two principal central investigative agencies examined in cross-party probe and post-crossover case tracking.",
+          "url": "/media/agencies/cbi-headquarters.jpg",
+          "sourceName": "Wikimedia Commons",
+          "date": "2018-10-21",
+          "licenseOrAttribution": "Photo by Pulakit Singh, CC BY-SA 4.0, via Wikimedia Commons"
+        },
+        {
+          "id": "med-ag-rs-412-pdf",
+          "kind": "document",
+          "title": "Rajya Sabha Unstarred Question No. 412 Official Reply PDF (Feb 3, 2026)",
+          "caption": "Official Ministry of Finance reply detailing 8,391 PMLA ECIRs, 1,960 prosecution complaints, 93 post-2019 closures, and 55 merit convictions out of 58 decided cases.",
+          "url": "https://sansad.in/getFile/annex/270/AU412_Jc0wMc.pdf?source=pqars",
+          "sourceName": "Parliament of India (sansad.in)",
+          "date": "2026-02-03",
+          "licenseOrAttribution": "Official Parliamentary Record, Parliament of India"
+        },
+        {
+          "id": "med-ag-ls-2376-pdf",
+          "kind": "document",
+          "title": "Lok Sabha Unstarred Question No. 2376 Official Reply PDF (Aug 6, 2024)",
+          "caption": "Official Ministry of Home Affairs annexure listing year-wise PMLA registrations, acquittals, convictions, and arrests (2014–2024).",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU2376_DGpAbo.pdf?source=pqals",
+          "sourceName": "Parliament of India (sansad.in)",
+          "date": "2024-08-06",
+          "licenseOrAttribution": "Official Parliamentary Record, Parliament of India"
+        },
+        {
+          "id": "med-ag-ed-conv-video",
+          "kind": "video",
+          "title": "ED Conviction Rate | Parliamentary Figures on Cases Against Politicians",
+          "caption": "Broadcast news report on the March 2025 Rajya Sabha disclosure of 193 ED cases against political figures and 2 convictions.",
+          "url": "https://www.youtube.com/watch?v=RCWfcWAvLsY",
+          "thumbnailUrl": "https://i.ytimg.com/vi/RCWfcWAvLsY/hqdefault.jpg",
+          "sourceName": "NDTV (YouTube)",
+          "date": "2025-03-19",
+          "licenseOrAttribution": "NDTV Official Broadcast Archive"
+        }
+      ],
+      "tags": [
+        "enforcement-directorate",
+        "cbi",
+        "pmla",
+        "political-crossovers",
+        "parliamentary-disclosure",
+        "conviction-rate",
+        "asset-restitution"
+      ]
+    },
+    {
+      "id": "karnataka-40-percent-commission-and-ksdl-lokayukta",
+      "domain": "agencies-states",
+      "title": "Karnataka 40% Commission Allegations, Santosh Patil Case & KSDL Lokayukta Trap",
+      "subtitle": "Contractors' association letters, police closure for K.S. Eshwarappa, ₹8+ crore cash seizure linked to BJP MLA Madal Virupakshappa, and the Justice Nagamohan Das Commission report",
+      "period": "2021–2026",
+      "locationOrScope": "Karnataka (Bengaluru, Udupi, Channagiri; Public Works, RDPR, KSDL)",
+      "legalStatus": "Under Investigation / Pending",
+      "amountDisputedOrInvolved": "₹40 lakh bribe trap & over ₹8 Cr cash seized by Karnataka Lokayukta (Mar 2023); ₹4 Cr disputed work bills in Santosh Patil case (2022)",
+      "summary": "Beginning with July 2021 whistleblower complaints by the Karnataka State Contractors' Association (KSCA) alleging systematic kickbacks in public works, Karnataka's accountability disputes centered on two high-profile episodes: the April 2022 suicide of contractor Santosh Patil (who accused RDPR Minister K.S. Eshwarappa of demanding 40% commission, followed by a police 'B' report accepted in July 2023) and the March 2023 Karnataka Lokayukta trap catching KAS officer Prashanth Madal—son of BJP MLA and KSDL Chairman K. Madal Virupakshappa—with ₹40 lakh and uncovering over ₹8 crore in cash. On March 12, 2025, the Justice H.N. Nagamohan Das Commission submitted a 20,000-page report finding widespread tender irregularities while noting no conclusive documentary proof of a uniform 40% kickback system; the BJP dismissed the panel as politically biased, while the Karnataka High Court later quashed both the criminal prosecution of Madal Virupakshappa (pending Supreme Court SLP) and the BJP's criminal defamation case against Congress leaders.",
+      "primaryFindings": [
+        "In July 2021, KSCA President D. Kempanna wrote to Prime Minister Narendra Modi alleging contractors faced demands for kickbacks reaching 40% of tender values across Karnataka public departments.",
+        "On April 12, 2022, Belagavi contractor Santosh Patil died by suicide in Udupi after accusing RDPR Minister K.S. Eshwarappa of withholding ₹4 crore work payments over a 40% commission demand; Eshwarappa resigned, and Udupi Police filed a 'B' closure report on July 20, 2022 citing lack of direct evidence (accepted by the Special Court in July 2023).",
+        "On March 2, 2023, Karnataka Lokayukta trapped BWSSB Chief Accountant Prashanth Madal (son of BJP MLA & KSDL Chairman K. Madal Virupakshappa) accepting a ₹40 lakh bribe and recovered ₹2.02 crore from his office and ₹6.1 crore from his residence—totaling over ₹8 crore in unaccounted cash.",
+        "On March 12, 2025, retired Justice H.N. Nagamohan Das submitted a ~20,000-page commission report to CM Siddaramaiah flagging severe tender violations, inflated payments, and out-of-turn clearances in public works, prompting the state cabinet to approve an SIT probe, even though the commission concluded KSCA lacked direct documentary proof of a structured 40% cut."
+      ],
+      "officialResponseAndDefense": "BJP leaders consistently denied the '40% commission' allegation as an unsubstantiated political campaign. Following the Justice Nagamohan Das report on March 13, 2025, Karnataka Leader of Opposition R. Ashoka rejected it as 'entirely political' and questioned how an inquiry could substantiate an exact 40% figure without verifiable vouchers, pointing out that the panel itself recorded no conclusive documentary proof of a 40% rate and that earlier Lokayukta probes found no basis for the slogan. In individual cases, Udupi Police cleared K.S. Eshwarappa via a 'B' report due to absence of direct call-record or corroborative abetment proof. In the KSDL bribery case, the Karnataka High Court on December 20, 2023 quashed corruption charges against K. Madal Virupakshappa for lack of prima facie proof of personal demand or acceptance (while ordering trial to continue against his son Prashanth Madal; the Lokayukta subsequently challenged the father's discharge via SLP (Crl.) No. 3242 of 2024 before the Supreme Court). Meanwhile, the Karnataka High Court quashed the BJP's criminal defamation suit over Congress's 'PayCM / 40% commission' advertisements in November 2026 on grounds of locus standi.",
+      "whyUnderReportedOrObscured": "Political coverage compressed two distinct tracks—the rhetorical '40% commission' election slogan and individual Lokayukta/police investigations—obscuring the nuanced outcome of the 2025 Nagamohan Das report, which simultaneously failed to substantiate a uniform 40% rate while documenting extensive tendering and billing violations. Similarly, the December 2023 High Court quashing order separated criminal liability between the father (discharged, appealed to SC) and son (sent to trial).",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "Opposition '40% commission' and 'PayCM' attacks were a fabricated electoral smear lacking documentary proof, vindicated by police clean chits and the commission's inability to verify a 40% kickback rate.",
+        "mainstreamOutletsOrStatements": "Karnataka BJP LoP R. Ashoka's March 13, 2025 briefing, Udupi Police 'B' report in the Santosh Patil probe, and BJP criminal defamation filings.",
+        "primaryRecordOrIndependentFinding": "While KSCA failed to produce vouchers proving a uniform 40% rate and Eshwarappa received a 'B' report, the Lokayukta seized over ₹8 crore in cash in the March 2023 KSDL trap (with the son facing trial and SC reviewing the father's quashing) and Justice Nagamohan Das documented widespread public-works tendering irregularities.",
+        "independentSourceIds": [
+          "src-madal-ie",
+          "src-nagamohan-hindu",
+          "src-madal-hc",
+          "src-santosh-toi"
+        ],
+        "officialSourceIds": [
+          "src-bjp-40-daiji",
+          "src-eshwarappa-tnm",
+          "src-bjp-defam-tnm"
+        ],
+        "framingGapSummary": "Partisan framing either treated the Nagamohan Das report as total proof of a 40% rate or as total exoneration of prior governance, overlooking the report's actual split finding: unproven universal percentage versus documented procurement violations."
+      },
+      "timeline": [
+        {
+          "date": "2021-07-06",
+          "title": "KSCA Writes to PM Modi Alleging 40% Kickbacks",
+          "description": "Karnataka State Contractors' Association president D. Kempanna submits a complaint alleging systemic commission demands on state public works.",
+          "sourceId": "src-nagamohan-hindu"
+        },
+        {
+          "date": "2022-04-12",
+          "title": "Contractor Santosh Patil Suicide & Minister Resignation",
+          "description": "Contractor Santosh Patil dies in Udupi after accusing RDPR Minister K.S. Eshwarappa of 40% commission demands; Eshwarappa steps down.",
+          "sourceId": "src-eshwarappa-tnm"
+        },
+        {
+          "date": "2022-07-20",
+          "title": "Udupi Police File 'B' Report Clearing Eshwarappa",
+          "description": "Investigators submit closure report stating lack of direct documentary or call-record evidence tying Eshwarappa to abetment of suicide.",
+          "sourceId": "src-eshwarappa-tnm"
+        },
+        {
+          "date": "2023-03-02",
+          "title": "Lokayukta Trap Seizes Over ₹8 Crore in KSDL Bribery Case",
+          "description": "Prashanth Madal is caught accepting ₹40 lakh; raids on MLA Madal Virupakshappa's office and son's residence yield ₹8+ crore in cash.",
+          "sourceId": "src-madal-ie"
+        },
+        {
+          "date": "2023-07-19",
+          "title": "Special Court Accepts 'B' Report in Santosh Patil Case",
+          "description": "Bengaluru Special Court accepts police closure report; Patil's family announces appeal to higher court.",
+          "sourceId": "src-santosh-toi"
+        },
+        {
+          "date": "2023-12-20",
+          "title": "Karnataka HC Quashes Case Against MLA Virupakshappa, Keeps Son's Trial",
+          "description": "High Court holds no prima facie proof of direct bribe demand by the father while directing trial against Prashanth Madal; Lokayukta appeals to SC in 2024.",
+          "sourceId": "src-madal-hc"
+        },
+        {
+          "date": "2025-03-12",
+          "title": "Justice Nagamohan Das Commission Submits 20,000-Page Report",
+          "description": "Panel submits report to CM Siddaramaiah flagging widespread tender irregularities while noting absence of conclusive proof of a structured 40% rate; BJP rejects report.",
+          "sourceId": "src-nagamohan-hindu"
+        },
+        {
+          "date": "2026-11-04",
+          "title": "Karnataka HC Quashes BJP Criminal Defamation Case Against Congress Leaders",
+          "description": "High Court rules a political party lacks locus standi for broad defamation prosecution over 2023 campaign advertisements.",
+          "sourceId": "src-bjp-defam-tnm"
+        }
+      ],
+      "entityIds": [
+        "karnataka-lokayukta",
+        "karnataka-high-court",
+        "supreme-court-india",
+        "udupi-police",
+        "justice-nagamohan-das-commission",
+        "ksca",
+        "ksdl",
+        "bjp",
+        "inc",
+        "k-madal-virupakshappa",
+        "prashanth-madal",
+        "k-s-eshwarappa",
+        "the-hindu",
+        "indian-express"
+      ],
+      "sources": [
+        {
+          "id": "src-madal-ie",
+          "title": "Over Rs 8 cr seized from office of BJP MLA and his son's home in Karnataka",
+          "publisher": "The Indian Express",
+          "date": "2023-03-03",
+          "type": "investigative_report",
+          "url": "https://indianexpress.com/article/cities/bangalore/karnataka-bjp-mlas-son-bribe-rs-40-lakh-rs-6-crore-seized-residence-8476950/",
+          "excerpt": "Karnataka Lokayukta sleuths caught Prashanth Madal accepting ₹40 lakh and seized ₹2.02 crore from the office and over ₹6.1 crore from his residence."
+        },
+        {
+          "id": "src-madal-hc",
+          "title": "Karnataka High Court Quashes Corruption Case Against Former BJP MLA K Madal Virupakshappa",
+          "publisher": "LiveLaw",
+          "date": "2023-12-21",
+          "type": "court_order",
+          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-quashes-corruption-charges-against-former-bjp-mla-madal-virupakshappa-245067",
+          "excerpt": "Justice M. Nagaprasanna held there was no prima facie evidence of direct demand or acceptance by Virupakshappa, while permitting trial to proceed against his son Prashanth Madal."
+        },
+        {
+          "id": "src-nagamohan-hindu",
+          "title": "Karnataka CM Siddaramaiah receives report on '40% commission' allegations",
+          "publisher": "The Hindu",
+          "date": "2025-03-13",
+          "type": "primary_audit",
+          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-cm-siddaramaiah-receives-report-on-40-commission-allegations/article69324715.ece",
+          "excerpt": "Justice H.N. Nagamohan Das submitted a 20,000-page report on March 12, 2025 flagging systemic tendering irregularities, inflated payments, and violations while noting lack of direct proof of a uniform 40% kickback."
+        },
+        {
+          "id": "src-eshwarappa-tnm",
+          "title": "Cops give BJP leader Eshwarappa clean chit in contractor Santhosh Patil death",
+          "publisher": "The News Minute",
+          "date": "2022-07-20",
+          "type": "statutory_filing",
+          "url": "https://www.thenewsminute.com/karnataka/cops-give-bjp-leader-eshwarappa-clean-chit-contractor-santhosh-patil-death-166044",
+          "excerpt": "Udupi Town Police filed a 'B' closure report stating insufficient evidence linked former RDPR Minister K.S. Eshwarappa to contractor Santosh Patil's suicide."
+        },
+        {
+          "id": "src-santosh-toi",
+          "title": "Clean chit to KSE: Contractor's kin to move higher court",
+          "publisher": "The Times of India",
+          "date": "2023-07-19",
+          "type": "court_order",
+          "url": "https://timesofindia.indiatimes.com/city/hubballi/clean-chit-to-kse-contractors-kin-to-move-higher-court/articleshow/101908044.cms",
+          "excerpt": "Bengaluru Special Court for People's Representatives accepted the Udupi police 'B' report clearing K.S. Eshwarappa, prompting the deceased contractor's family to pursue higher-court appeal."
+        },
+        {
+          "id": "src-bjp-40-daiji",
+          "title": "State BJP criticises Justice Nagamohan Das' report on 40% commission allegations",
+          "publisher": "Daijiworld",
+          "date": "2025-03-13",
+          "type": "official_rebuttal",
+          "url": "https://daijiworld.com/news/newsDisplay?newsID=1275000",
+          "excerpt": "Karnataka LoP R. Ashoka termed the report 'entirely political', questioning the lack of documentary criteria substantiating a 40% figure and accusing the government of partisan inquiry appointments."
+        },
+        {
+          "id": "src-bjp-defam-tnm",
+          "title": "Karnataka HC quashes BJP's defamation case over Congress's '40% commission' ads",
+          "publisher": "The News Minute",
+          "date": "2026-11-05",
+          "type": "court_order",
+          "url": "https://www.thenewsminute.com/karnataka/karnataka-hc-quashes-bjps-defamation-case-over-congresss-40-commission-ads",
+          "excerpt": "On November 4, 2026, Karnataka High Court quashed the BJP's May 2023 criminal defamation complaint against Congress leaders over 40% commission campaign advertisements."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-ag-vidhana",
+          "kind": "image",
+          "title": "Vidhana Soudha, Seat of the Karnataka State Legislature, Bengaluru",
+          "caption": "Vidhana Soudha in Bengaluru, housing the state legislature and executive offices where the 2021–2025 public works commission disputes and inquiry reports unfolded.",
+          "url": "/media/agencies/vidhana-soudha.jpg",
+          "sourceName": "Wikimedia Commons",
+          "date": "2018-09-01",
+          "licenseOrAttribution": "Photo by Harish.halebeed, CC BY-SA 4.0, via Wikimedia Commons"
+        },
+        {
+          "id": "med-ag-santosh-video",
+          "kind": "video",
+          "title": "Contractor Santosh Patil Suicide Case: Udupi Investigation Report",
+          "caption": "Regional broadcast coverage from Udupi detailing the April 2022 lodge investigation into contractor Santosh Patil's death and corruption allegations.",
+          "url": "https://www.youtube.com/watch?v=_LIbv2WOUpU",
+          "thumbnailUrl": "https://i.ytimg.com/vi/_LIbv2WOUpU/hqdefault.jpg",
+          "sourceName": "TV9 Kannada (YouTube)",
+          "date": "2022-04-13",
+          "licenseOrAttribution": "TV9 Kannada Official Broadcast Archive"
+        }
+      ],
+      "tags": [
+        "karnataka-lokayukta",
+        "40-percent-commission",
+        "ksdl-trap",
+        "nagamohan-das-commission",
+        "b-report",
+        "public-works"
+      ]
+    },
+    {
+      "id": "mp-vyapam-cbi-and-patwari-exam-controversy",
+      "domain": "agencies-states",
+      "title": "Madhya Pradesh Vyapam CBI Probe & 2023 Patwari Recruitment Controversy",
+      "subtitle": "Supreme Court transfer of 155 Vyapam FIRs, CFSL clearance of hard-disk tampering claims, 94+ special court convictions, and the Justice Verma Commission clean chit on Gwalior Patwari toppers",
+      "period": "2013–2024",
+      "locationOrScope": "Madhya Pradesh (Bhopal, Gwalior, Indore; MPPEB / ESB, CBI Special Courts)",
+      "legalStatus": "Court Dismissed / Clean Chit",
+      "amountDisputedOrInvolved": "155 CBI FIRs & 490 accused in 2017 PMT chargesheet; 94 convictions secured by CBI (by Jan 2020); 7 of top 10 Patwari rankers from one Gwalior centre (2023)",
+      "summary": "Following revelations of widespread admission and recruitment rigging under Madhya Pradesh's Vyapam board (MPPEB) and dozens of linked unnatural deaths, the Supreme Court transferred the probe to the CBI in July 2015 after Chief Minister Shivraj Singh Chouhan reversed his earlier opposition and requested a central inquiry. The CBI registered 155 FIRs, secured over 94 special court convictions within four years, and in October 2017 cleared Chouhan of opposition claims that a seized hard disk had been altered to delete 'CM' references. Eight years later, in July 2023, the successor Employees Selection Board's Group-2 Sub-Group-4 and Patwari exam triggered fresh protests when 7 of the top 10 rankers appeared from NRI College in Gwalior—owned by a BJP MLA—prompting an appointment freeze and a judicial probe under retired Justice Rajendra Kumar Verma, whose February 2024 clean chit allowed appointments to resume despite opposition demands for a CBI inquiry.",
+      "primaryFindings": [
+        "After the Supreme Court transferred Vyapam cases and death inquiries in July 2015, the CBI took over 155 FIRs involving proxy writers, manipulated OMR sheets, and middlemen across medical entrance and state recruitment tests.",
+        "By January 2020, The Hindu reported that Special CBI Courts across Madhya Pradesh had delivered 94 convictions in Vyapam trials over four years, handing 3-to-10-year sentences to impersonators, candidates, and middlemen.",
+        "On July 20, 2023, Newslaundry and opposition leaders flagged statistical anomalies in the MP Patwari recruitment exam results declared June 30, 2023, showing 7 of the top 10 scorers took the exam at NRI College of Engineering & Management in Gwalior (owned by BJP MLA Sanjeev Kumar Kushwaha), alongside questioned disability and age entries.",
+        "Student protests led then-CM Shivraj Singh Chouhan to halt Patwari appointments in July 2023 and constitute a one-man judicial inquiry under retired MP High Court Justice Rajendra Kumar Verma."
+      ],
+      "officialResponseAndDefense": "In the legacy Vyapam case, then-CM Shivraj Singh Chouhan stated in July 2015 that he personally requested a CBI probe so the administration remained above suspicion; on October 31, 2017, the CBI's 490-accused PMT chargesheet cited Central Forensic Science Laboratory (CFSL) verification to conclude that Vyapam analyst Nitin Mohindra's seized hard disk was untampered and contained no authentic 'CM' references, describing whistleblower pen drives as altered. Regarding the 2023 Patwari examination, the Mohan Yadav-led state government accepted Justice Rajendra Kumar Verma's inquiry report in February 2024, stating no systemic rigging or irregularities were established and noting high selections occurred across multiple centres statewide before releasing appointment orders on February 15, 2024.",
+      "whyUnderReportedOrObscured": "While Vyapam became shorthand in national headlines for political corruption, the detailed forensic distinction in CBI's 2017 CFSL report—separating genuine large-scale impersonation rackets (resulting in 94+ convictions) from unproven political hard-disk tampering claims—rarely received sustained follow-up. Similarly, the February 2024 Patwari clean chit cleared thousands of appointments without publishing complete candidate response logs sought by petitioners and student groups.",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "Both the 2017 CBI forensic chargesheet in Vyapam and the 2024 Justice Verma Commission report on the Patwari exam exonerated the state leadership of tampering or systemic rigging, proving merit lists and recruitment governance held up under scrutiny.",
+        "mainstreamOutletsOrStatements": "CM Shivraj Singh Chouhan's July 2015 CBI request, CBI's October 2017 PMT chargesheet findings, and CM Mohan Yadav administration's February 2024 GAD order clearing Patwari appointments.",
+        "primaryRecordOrIndependentFinding": "CBI secured 94+ convictions across 155 Vyapam FIRs confirming multi-year exam fraud even while clearing CM hard-disk claims; in the 2023 Patwari test, 7 of top 10 toppers clustered at a single BJP MLA-linked Gwalior centre before a single-judge state commission cleared the exam without an external CBI audit.",
+        "independentSourceIds": [
+          "src-vyapam-hindu",
+          "src-patwari-nl",
+          "src-vyapam-ie-2015"
+        ],
+        "officialSourceIds": [
+          "src-vyapam-rediff",
+          "src-patwari-ht"
+        ],
+        "framingGapSummary": "Official announcements spotlighted the clean chits clearing political figures and lifting appointment freezes, while independent reporting focused on the 94+ underlying Vyapam convictions and unanswered statistical clustering questions around the Gwalior exam centre."
+      },
+      "timeline": [
+        {
+          "date": "2015-07-07",
+          "title": "CM Shivraj Singh Chouhan Requests CBI Probe into Vyapam",
+          "description": "Amid national outcry over linked deaths and Supreme Court petitions, MP Chief Minister agrees to seek a CBI takeover.",
+          "sourceId": "src-vyapam-ie-2015"
+        },
+        {
+          "date": "2017-10-31",
+          "title": "CBI Files 490-Accused Chargesheet & Clears Hard-Disk Claims",
+          "description": "Based on CFSL forensic analysis, CBI reports the seized Vyapam hard disk was untampered and contained no authentic 'CM' files.",
+          "sourceId": "src-vyapam-rediff"
+        },
+        {
+          "date": "2020-01-04",
+          "title": "CBI Crosses 94 Convictions Across Vyapam Special Trials",
+          "description": "Across 155 registered FIRs, Special CBI Courts in Madhya Pradesh convict 94+ accused over four years of prosecution.",
+          "sourceId": "src-vyapam-hindu"
+        },
+        {
+          "date": "2023-07-20",
+          "title": "Gwalior NRI College Patwari Topper Clustering Exposed",
+          "description": "Reports highlight 7 of top 10 MP Patwari scorers appeared at a BJP MLA's Gwalior college, prompting protests and an appointment freeze.",
+          "sourceId": "src-patwari-nl"
+        },
+        {
+          "date": "2024-02-15",
+          "title": "Justice Verma Commission Clean Chit Unfreezes Patwari Appointments",
+          "description": "Mohan Yadav government accepts retired Justice R.K. Verma's clean chit finding no systemic fraud and resumes Patwari appointment orders.",
+          "sourceId": "src-patwari-ht"
+        }
+      ],
+      "entityIds": [
+        "cbi",
+        "supreme-court-india",
+        "mppeb-vyapam",
+        "justice-r-k-verma-commission",
+        "nri-college-gwalior",
+        "bjp",
+        "inc",
+        "shivraj-singh-chouhan",
+        "mohan-yadav",
+        "the-hindu",
+        "indian-express",
+        "newslaundry"
+      ],
+      "sources": [
+        {
+          "id": "src-vyapam-ie-2015",
+          "title": "Vyapam scam: Shivraj Singh Chouhan buckles under pressure, seeks CBI probe",
+          "publisher": "The Indian Express",
+          "date": "2015-07-07",
+          "type": "official_rebuttal",
+          "url": "https://indianexpress.com/article/india/india-others/after-public-outcry-shivraj-singh-chouhan-requests-for-cbi-probe-into-vyapam-scam/",
+          "excerpt": "Chouhan stated he was writing to the High Court to request a CBI probe into Vyapam cases and related deaths so that the administration remained above suspicion."
+        },
+        {
+          "id": "src-vyapam-rediff",
+          "title": "Vyapam scam: CBI files chargesheet, gives virtual clean chit to MP CM",
+          "publisher": "Rediff.com",
+          "date": "2017-10-31",
+          "type": "statutory_filing",
+          "url": "https://m.rediff.com/news/report/vyapam-scam-cbi-files-chargesheet-gives-virtual-clean-chit-to-mp-cm/20171031.htm",
+          "excerpt": "CBI chargesheet naming 490 accused in the 2013 PMT case cited CFSL forensics confirming the hard disk seized from Nitin Mohindra was untampered with no authentic 'CM' entries."
+        },
+        {
+          "id": "src-vyapam-hindu",
+          "title": "Vyapam scam: CBI has secured 94 convictions in four years",
+          "publisher": "The Hindu",
+          "date": "2020-01-04",
+          "type": "investigative_report",
+          "url": "https://www.thehindu.com/news/national/vyapam-scam-cbi-has-secured-94-convictions-in-four-years/article30480652.ece",
+          "excerpt": "Out of 155 FIRs taken over following Supreme Court orders, CBI secured 94 convictions across special courts in Madhya Pradesh within four years."
+        },
+        {
+          "id": "src-patwari-nl",
+          "title": "MP's new 'Vyapam scam': 30 with fake disability, 217 below age, 7 toppers from BJP MLA's centre",
+          "publisher": "Newslaundry",
+          "date": "2023-07-20",
+          "type": "investigative_report",
+          "url": "https://www.newslaundry.com/2023/07/20/30-with-fake-disability-217-below-age-7-toppers-from-bjp-mlas-centre-mps-new-vyapam-scam",
+          "excerpt": "Audit of ESB Patwari merit data showed 7 of top 10 candidates sat at NRI College in Gwalior linked to BJP MLA Sanjeev Kushwaha, prompting appointment freeze."
+        },
+        {
+          "id": "src-patwari-ht",
+          "title": "7 months on, MP patwari recruitment exam given a clean chit; orders issued",
+          "publisher": "Hindustan Times",
+          "date": "2024-02-15",
+          "type": "court_order",
+          "url": "https://www.hindustantimes.com/cities/bhopal-news/7-months-on-mp-patwari-recruitment-exam-given-a-clean-chit-orders-issued-101708014421838.html",
+          "excerpt": "Accepting retired Justice Rajendra Kumar Verma's inquiry report finding no proof of rigging, the MP government cleared Patwari appointment letters in February 2024."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-ag-mp-hc",
+          "kind": "image",
+          "title": "High Court of Madhya Pradesh, Principal Seat at Jabalpur",
+          "caption": "Principal seat of the Madhya Pradesh High Court in Jabalpur, which supervised early Vyapam SIT proceedings prior to the Supreme Court's 2015 CBI transfer.",
+          "url": "/media/agencies/mp-high-court.jpg",
+          "sourceName": "Wikimedia Commons",
+          "date": "2024-08-04",
+          "licenseOrAttribution": "Photo by Lakhan Singh Bhargav, CC BY-SA 4.0, via Wikimedia Commons"
+        },
+        {
+          "id": "med-ag-patwari-video",
+          "kind": "video",
+          "title": "MP Patwari Exam Controversy: Interview with Gwalior Centre Topper",
+          "caption": "On-ground journalistic report examining the 2023 Patwari examination results centered on NRI College in Gwalior.",
+          "url": "https://www.youtube.com/watch?v=J4EsDybME-0",
+          "thumbnailUrl": "https://i.ytimg.com/vi/J4EsDybME-0/hqdefault.jpg",
+          "sourceName": "The Lallantop (YouTube)",
+          "date": "2023-07-15",
+          "licenseOrAttribution": "The Lallantop Official Broadcast Archive"
+        }
+      ],
+      "tags": [
+        "vyapam",
+        "madhya-pradesh",
+        "patwari-exam",
+        "cbi-convictions",
+        "judicial-commission",
+        "recruitment-integrity"
+      ]
+    },
+    {
+      "id": "maharashtra-agency-closures-and-realignments",
+      "domain": "agencies-states",
+      "title": "Maharashtra Agency Probe Closures & Coalition Realignments",
+      "subtitle": "Documented Mumbai Police EOW C-summary closures, CBI Air India closure, and PMLA court dismissals across cases involving Ajit Pawar, Praful Patel, Ravindra Waikar, Hasan Mushrif, Pratap Sarnaik, and Ashok Chavan",
+      "period": "2017–2026",
+      "locationOrScope": "Maharashtra (Mumbai, Kolhapur; Mumbai Police EOW, CBI, ED, Special Courts & Bombay HC)",
+      "legalStatus": "Agency Closure / Stayed",
+      "amountDisputedOrInvolved": "₹25,000 Cr alleged cooperative bank losses in MSCB FIR (closure accepted Mar 2026); ₹175 Cr MMRDA-Topsgrup contract value in Sarnaik EOW closure (Sep 2022)",
+      "summary": "Between 2022 and 2026, a series of high-profile corruption and money-laundering investigations in Maharashtra involving politicians who joined or aligned with the ruling Mahayuti (BJP–Shiv Sena–NCP) coalition ended in formal police C-summary closures, CBI closure reports, or court dismissals of predicate offences. Key filings include the September 2022 EOW closure in the MMRDA-Topsgrup case involving Pratap Sarnaik; the March 2024 CBI closure report clearing Praful Patel in the 2017 Air India aircraft-leasing probe; the Mumbai Police EOW closure reports clearing Ajit Pawar, Sunetra Pawar, and co-accused in the ₹25,000 crore MSCB bank case (accepted by the special court in March 2026 despite ED objections); the November 2024 court acceptance of an EOW C-summary report clearing Ravindra Waikar; and the November 2026 PMLA court closure of ED's case against Hasan Mushrif after the Bombay High Court quashed predicate FIRs.",
+      "primaryFindings": [
+        "In September 2022, after Shiv Sena MLA Pratap Sarnaik aligned with the Eknath Shinde faction, a Mumbai magistrate court accepted the Mumbai Police EOW's 'C-summary' closure report finding no criminality in the ₹175 crore MMRDA-Topsgrup security contract FIR that underpinned an ED money-laundering probe.",
+        "On March 28, 2024—roughly eight months after Praful Patel and Ajit Pawar joined Maharashtra's ruling NDA coalition—the CBI filed a closure report in its 2017 UPA-era Air India aircraft-leasing corruption case, reporting insufficient evidence to prosecute.",
+        "In April 2024, The Indian Express reported that the Mumbai Police EOW filed a closure report clearing Ajit Pawar, wife Sunetra Pawar, and nephew Rohit Pawar in the alleged ₹25,000 crore Maharashtra State Cooperative Bank (MSCB) case; on March 16, 2026, the special court rejected ED intervention and protest pleas and accepted the closure, ruling there was 'no dishonest or fraudulent intention'.",
+        "On November 15, 2024, a Mumbai court accepted the EOW's C-summary closure report clearing Shinde-faction MP Ravindra Waikar in the Jogeshwari hotel plot case after investigators stated the BMC complaint rested on 'incomplete information and misunderstanding'.",
+        "On November 6, 2026, a Special PMLA court closed the ED's money-laundering case against NCP minister Hasan Mushrif linked to a Kolhapur sugar factory after the Bombay High Court quashed the underlying predicate proceedings."
+      ],
+      "officialResponseAndDefense": "Investigating agencies, coalition leaders, and courts grounded each closure in specific evidentiary and statutory criteria rather than political alignment. Praful Patel maintained there was 'nothing' against him and noted that as Aviation Minister he did not directly execute Air India leasing contracts. In the MSCB matter, the EOW found no quantifiable financial loss or criminal offence, and the Special Court rejected the ED's objection on March 16, 2026—holding that procedural lapses in cooperative lending do not constitute criminal fraudulent intent (mens rea). In Ravindra Waikar's case, the EOW summoned the BMC complainant and demonstrated the dispute was civil/administrative. In Hasan Mushrif's case, once the Bombay High Court quashed the predicate FIR/RoC complaints, the ED's PMLA prosecution could not legally survive under Supreme Court precedent (Vijay Madanlal Choudhary). Similarly, Ashok Chavan's Adarsh sanction had already been quashed by the Bombay High Court back in December 2017 for lack of fresh admissible evidence, years before he joined the BJP in February 2024.",
+      "whyUnderReportedOrObscured": "Political commentary frequently treats all Maharashtra closures as a single uniform 'washing machine' event, obscuring the sharp legal distinctions across cases—such as the ED actively opposing the Mumbai Police EOW's closure in the MSCB case before losing in Special Court, or Ashok Chavan's Adarsh prosecution sanction having been set aside by the Bombay High Court back in December 2017 rather than in 2024.",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "Agencies and courts closed these cases strictly because underlying complaints rested on administrative misunderstandings, lacked mens rea, or lost predicate FIRs upon High Court review.",
+        "mainstreamOutletsOrStatements": "Praful Patel's March 2024 media statements, Mumbai Special Court orders (Nov 2024, Mar 2026, Nov 2026), and EOW C-summary filings.",
+        "primaryRecordOrIndependentFinding": "Even where legal defects existed in original complaints, the sharp cluster of EOW re-evaluations and CBI closures following the 2022 Shiv Sena and 2023 NCP splits contrasted starkly with pre-split agency raids, arrests, and political attacks.",
+        "independentSourceIds": [
+          "src-mscb-ie",
+          "src-praful-hindu",
+          "src-sarnaik-ie",
+          "src-waikar-ie"
+        ],
+        "officialSourceIds": [
+          "src-mscb-print",
+          "src-praful-print",
+          "src-mushrif-ht",
+          "src-chavan-livelaw"
+        ],
+        "framingGapSummary": "Coalition defenders cite court orders validating lack of criminality or quashed predicate offences, whereas investigative reporting highlights how state-police EOW reversals immediately dissolved the predicate basis required for central ED PMLA probes."
+      },
+      "timeline": [
+        {
+          "date": "2017-12-22",
+          "title": "Bombay HC Quashes Governor's Sanction Against Ashok Chavan",
+          "description": "High Court sets aside 2016 Adarsh sanction holding CBI presented no fresh admissible evidence beyond what was rejected in 2013; Chavan later joins BJP in Feb 2024.",
+          "sourceId": "src-chavan-livelaw"
+        },
+        {
+          "date": "2022-09-16",
+          "title": "Court Accepts EOW Closure in Topsgrup-MMRDA Case Linked to Pratap Sarnaik",
+          "description": "Mumbai magistrate accepts C-summary report finding no criminality in the MMRDA security contract FIR.",
+          "sourceId": "src-sarnaik-ie"
+        },
+        {
+          "date": "2024-03-28",
+          "title": "CBI Files Closure Report in Air India Case Linking Praful Patel",
+          "description": "CBI submits closure report stating insufficient evidence of corruption in the 2017 UPA-era aircraft-leasing probe.",
+          "sourceId": "src-praful-hindu"
+        },
+        {
+          "date": "2024-04-23",
+          "title": "EOW Closure Clears Ajit Pawar & Family in MSCB Probe",
+          "description": "Reports surface of Mumbai Police EOW's C-summary closure citing no criminal offence in the ₹25,000 crore MSCB inquiry; ED moves to oppose closure.",
+          "sourceId": "src-mscb-ie"
+        },
+        {
+          "date": "2024-11-15",
+          "title": "Court Accepts EOW C-Summary Report Clearing Ravindra Waikar",
+          "description": "Special court accepts EOW finding that the BMC complaint in the Jogeshwari hotel plot case rested on incomplete information.",
+          "sourceId": "src-waikar-ie"
+        },
+        {
+          "date": "2026-03-16",
+          "title": "Special Court Rejects ED Intervention & Accepts MSCB Closure",
+          "description": "Court dismisses ED and activist protest petitions, holding there was no dishonest or fraudulent intention in MSCB transactions.",
+          "sourceId": "src-mscb-print"
+        },
+        {
+          "date": "2026-11-06",
+          "title": "PMLA Court Closes ED Case Against Hasan Mushrif",
+          "description": "Special PMLA court closes money-laundering case after Bombay High Court quashed predicate Kolhapur sugar factory proceedings.",
+          "sourceId": "src-mushrif-ht"
+        }
+      ],
+      "entityIds": [
+        "mumbai-police-eow",
+        "cbi",
+        "enforcement-directorate",
+        "bombay-high-court",
+        "bjp",
+        "ncp-ajit-pawar",
+        "shiv-sena-shinde",
+        "ajit-pawar",
+        "praful-patel",
+        "ravindra-waikar",
+        "hasan-mushrif",
+        "ashok-chavan",
+        "mscb",
+        "indian-express",
+        "the-hindu",
+        "theprint"
+      ],
+      "sources": [
+        {
+          "id": "src-mscb-ie",
+          "title": "MSCB case closure report: 'No criminal offence', says EoW, clearing Ajit Pawar, wife Sunetra and nephew Rohit",
+          "publisher": "The Indian Express",
+          "date": "2024-04-23",
+          "type": "statutory_filing",
+          "url": "https://indianexpress.com/article/cities/mumbai/mscb-case-closure-report-no-criminal-offence-says-eow-clearing-ajit-pawar-wife-sunetra-and-nephew-rohit-9287128/",
+          "excerpt": "Mumbai Police's Economic Offences Wing filed a closure report stating no criminal offence or ₹25,000 crore loss was established against Ajit Pawar and co-accused."
+        },
+        {
+          "id": "src-mscb-print",
+          "title": "No fraudulent intention, says court while accepting closure report in MSCB 'scam'",
+          "publisher": "ThePrint / PTI",
+          "date": "2026-03-16",
+          "type": "court_order",
+          "url": "https://theprint.in/india/no-fraudulent-intention-says-court-while-accepting-closure-report-in-mscb-scam/2880784/",
+          "excerpt": "Observing there was no dishonest or fraudulent intention on the part of the accused, the Mumbai court accepted the EOW closure report and dismissed ED and protest petitions."
+        },
+        {
+          "id": "src-praful-hindu",
+          "title": "CBI files closure report in Air India case linking Praful Patel",
+          "publisher": "The Hindu",
+          "date": "2024-03-28",
+          "type": "investigative_report",
+          "url": "https://www.thehindu.com/news/national/cbi-files-closure-report-in-air-india-leasing-scandal/article68002866.ece",
+          "excerpt": "CBI submitted a closure report before the special court in the 2017 Air India aircraft-leasing corruption case involving former Civil Aviation Minister Praful Patel."
+        },
+        {
+          "id": "src-praful-print",
+          "title": "CBI closes Air India corruption case against Praful Patel, Ajit Pawar-led NCP MP",
+          "publisher": "ThePrint",
+          "date": "2024-03-28",
+          "type": "official_rebuttal",
+          "url": "https://theprint.in/india/cbi-closes-air-india-corruption-case-against-praful-patel-ajit-pawar-led-ncp-mp/2018968/",
+          "excerpt": "CBI reported insufficient evidence of corruption in its closure filing; Patel's camp emphasized no wrongdoing was found against him."
+        },
+        {
+          "id": "src-waikar-ie",
+          "title": "Court accepts C-Summary report filed by EOW against Shiv Sena leader Ravindra Waikar, his associates",
+          "publisher": "The Indian Express",
+          "date": "2024-11-15",
+          "type": "court_order",
+          "url": "https://indianexpress.com/article/cities/mumbai/court-accepts-report-filed-eow-against-shiv-sena-ravindra-waikar-9672012/",
+          "excerpt": "After summoning the BMC complainant and hearing the investigating officer, the Mumbai court accepted the EOW C-summary report citing incomplete information and misunderstanding."
+        },
+        {
+          "id": "src-mushrif-ht",
+          "title": "PMLA court closes ED case against Hasan Mushrif in Kolhapur sugar factory case",
+          "publisher": "Hindustan Times",
+          "date": "2026-11-06",
+          "type": "court_order",
+          "url": "https://www.hindustantimes.com/cities/mumbai-news/pmla-court-closes-ed-case-against-hasan-mushrif-in-kolhapur-sugar-factory-case-101793904644190.html",
+          "excerpt": "A special PMLA court closed the ED's money-laundering case against Hasan Mushrif and his sons after the Bombay High Court quashed proceedings in the underlying predicate cases."
+        },
+        {
+          "id": "src-sarnaik-ie",
+          "title": "ED probe against Pratap Sarnaik: Court accepts closure report by EOW against Topsgrup",
+          "publisher": "The Indian Express",
+          "date": "2022-09-16",
+          "type": "court_order",
+          "url": "https://indianexpress.com/article/cities/mumbai/ed-probe-against-pratap-sarnaik-court-accepts-closure-report-by-eow-against-topsgrup-8153883/",
+          "excerpt": "Mumbai court accepted the EOW C-summary closure report in the ₹175 crore MMRDA-Topsgrup security contract case underlying ED action involving Pratap Sarnaik."
+        },
+        {
+          "id": "src-chavan-livelaw",
+          "title": "Why Bombay HC Set Aside Guv's Sanction Against Ashok Chavan In Adarsh Scam Case [Read Judgment]",
+          "publisher": "LiveLaw",
+          "date": "2017-12-22",
+          "type": "court_order",
+          "url": "https://www.livelaw.in/bombay-hc-set-aside-guvs-sanction-ashok-chavan-adarsh-scam-case-read-judgment",
+          "excerpt": "Bombay High Court quashed Governor's 2016 sanction to prosecute Ashok Chavan after finding CBI failed to place any fresh admissible evidence beyond 2013."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-ag-mantralaya",
+          "kind": "image",
+          "title": "Mantralaya, Administrative Headquarters of the Government of Maharashtra",
+          "caption": "Mantralaya in Nariman Point, Mumbai — seat of Maharashtra's successive state coalitions during the 2022–2026 EOW, CBI, and ED probe shifts.",
+          "url": "/media/agencies/mantralaya-mumbai.jpg",
+          "sourceName": "Wikimedia Commons",
+          "date": "2024-12-27",
+          "licenseOrAttribution": "Photo by Archies2804, CC BY-SA 4.0, via Wikimedia Commons"
+        },
+        {
+          "id": "med-ag-washing-video",
+          "kind": "video",
+          "title": "MSCB Bank Case Clean Chit & Opposition 'Washing Machine' Criticism",
+          "caption": "Television news broadcast examining EOW's MSCB closure reports clearing Sunetra Pawar and Ajit Pawar alongside opposition reactions.",
+          "url": "https://www.youtube.com/watch?v=pgfr5ARC0MY",
+          "thumbnailUrl": "https://i.ytimg.com/vi/pgfr5ARC0MY/hqdefault.jpg",
+          "sourceName": "Times Now (YouTube)",
+          "date": "2024-04-23",
+          "licenseOrAttribution": "Times Now Official Broadcast Archive"
+        }
+      ],
+      "tags": [
+        "maharashtra",
+        "eow-c-summary",
+        "mscb-case",
+        "cbi-closure",
+        "pmla-predicate-offence",
+        "coalition-realignment"
+      ]
+    },
+    {
+      "id": "cec-appointment-act-2023-and-vvpat-rulings",
+      "domain": "agencies-states",
+      "title": "Election Commission Appointment Law (2023) & VVPAT Supreme Court Rulings",
+      "subtitle": "Anoop Baranwal Constitution Bench judgment vs. CEC & Other ECs Act 2023 replacing the CJI with a Union Minister, March 2024 stay refusal, and April 2024 EVM-VVPAT directions",
+      "period": "2023–2025",
+      "locationOrScope": "National (Supreme Court of India, Parliament of India, Election Commission of India)",
+      "legalStatus": "SC Ruling Issued",
+      "amountDisputedOrInvolved": "~97 Cr electorate; 5% VVPAT booth verification retained; 45-day SLU sealing & 5% EVM microcontroller burnt-memory verification ordered (SC, Apr 26, 2024)",
+      "summary": "Two landmark Supreme Court cases between March 2023 and April 2024 reshaped India's electoral governance debate. First, in Anoop Baranwal v. Union of India (March 2, 2023), a five-judge Constitution Bench ended exclusive executive control over Election Commission appointments by mandating a selection committee of the Prime Minister, Leader of the Opposition, and Chief Justice of India (CJI)—explicitly stating the arrangement would hold until Parliament enacted a law under Article 324(2). In December 2023, Parliament passed the CEC and Other Election Commissioners Act, 2023, replacing the CJI with a Union Cabinet Minister nominated by the PM; on March 22, 2024, the Supreme Court refused an interim stay before general elections while keeping constitutional challenges pending. Second, on April 26, 2024 (ADR v. ECI, 2024 INSC 341), the Court rejected pleas for 100% VVPAT slip counting or returning to paper ballots, calling tampering doubts unfounded, while ordering 45-day sealing of Symbol Loading Units and 5% post-poll microcontroller burnt-memory checks on runner-up request.",
+      "primaryFindings": [
+        "On March 2, 2023, a unanimous 5-judge Constitution Bench in Anoop Baranwal v. Union of India ((2023) 6 SCC 161) filled a 73-year legislative vacuum under Article 324(2) by directing appointments via a PM–LoP–CJI panel until Parliament legislates.",
+        "Passed in December 2023 (assented December 28, 2023; effective January 2, 2024), Section 7(1) of the CEC and Other Election Commissioners Act, 2023 replaced the CJI with a Union Cabinet Minister nominated by the PM—creating a 2:1 executive majority on the three-member Selection Committee.",
+        "On March 22, 2024 (Dr. Jaya Thakur & Ors. v. Union of India, 2024 INSC 246), a Supreme Court bench of Justices Sanjiv Khanna and Dipankar Datta declined to stay Section 7(1) or recent EC appointments right before Lok Sabha polls to avoid administrative chaos, while holding that substantive constitutional challenges remain sub judice.",
+        "On April 26, 2024 (ADR v. ECI, 2024 INSC 341), the Supreme Court dismissed 100% VVPAT counting and paper-ballot demands across ~97 crore voters, noting only 26 Rule 49MA mismatch complaints had ever been filed (all disproved), while directing (a) 45-day sealed strong-room storage of Symbol Loading Units (SLUs) from May 1, 2024 and (b) manufacturer engineer verification of burnt memory/microcontrollers in 5% of EVMs per assembly segment on paid request by 2nd/3rd-placed candidates within 7 days."
+      ],
+      "officialResponseAndDefense": "Piloting the 2023 Bill in Parliament on December 21, 2023, Union Law Minister Arjun Ram Meghwal argued the legislation strictly fulfilled Article 324(2)—which empowers Parliament to regulate EC appointments—and noted that the Supreme Court itself had framed the PM–LoP–CJI panel purely as a stop-gap until a statute was enacted. The government and Supreme Court's March 2024 stay refusal emphasized judicial restraint against suspending duly enacted Parliamentary legislation prior to nationwide polls. On EVMs and VVPATs, the Election Commission of India (under CEC Rajiv Kumar in 2024 and CEC Gyanesh Kumar in 2025) consistently maintained that Indian EVMs are '100% foolproof' standalone devices lacking Wi-Fi, Bluetooth, or internet connectivity, protected by multi-stage randomization and candidate mock-poll checks—a technical assessment largely endorsed by the Supreme Court's April 26, 2024 verdict.",
+      "whyUnderReportedOrObscured": "Public coverage often framed both rulings in binary winner-loser terms, missing crucial doctrinal nuances: in Anoop Baranwal, the Constitution Bench expressly invited Parliament to legislate rather than freezing the CJI's seat permanently, while in the April 2024 VVPAT ruling, the Court rejected 100% manual counting precisely because manual handling introduces error and delay—yet created new technical audit hooks (45-day SLU sealing and 5% burnt-memory verification) for disputed constituencies.",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "The 2023 CEC Act exercised Parliament's explicit constitutional authority under Article 324(2) following the Supreme Court's stop-gap order, and the April 2024 VVPAT ruling comprehensively vindicated ECI's standalone, tamper-proof EVM architecture.",
+        "mainstreamOutletsOrStatements": "Law Minister Arjun Ram Meghwal's December 2023 Parliamentary reply, PIB ECI observer briefing (March 11, 2024), and CEC Gyanesh Kumar's April 2025 statement.",
+        "primaryRecordOrIndependentFinding": "While upholding EVM security and refusing an election-eve stay, the Supreme Court's 2024 orders confirmed that Section 7(1)'s constitutionality remains an unresolved live challenge (post-2023 removal of the CJI) and mandated new 45-day SLU sealing and 5% microcontroller checks.",
+        "independentSourceIds": [
+          "src-baranwal-pdf",
+          "src-prs-cec-bill",
+          "src-sc-cec-stay",
+          "src-sc-vvpat",
+          "src-meghwal-hindu"
+        ],
+        "officialSourceIds": [
+          "src-meghwal-ie",
+          "src-eci-pib",
+          "src-eci-hindu"
+        ],
+        "framingGapSummary": "Official summaries foregrounded the rejection of paper ballots and the passage of a long-pending Article 324(2) statute, whereas legal commentators noted the Act shifted the selection balance from a tripartite Executive–Opposition–Judiciary panel to a 2:1 Executive majority pending final SC review."
+      },
+      "timeline": [
+        {
+          "date": "2023-03-02",
+          "title": "Anoop Baranwal Constitution Bench Judgment Delivered",
+          "description": "Five-judge bench orders CEC/EC appointments on advice of PM, Leader of Opposition, and CJI until Parliament enacts a law under Article 324(2).",
+          "sourceId": "src-baranwal-pdf"
+        },
+        {
+          "date": "2023-08-10",
+          "title": "CEC and Other Election Commissioners Bill Introduced in Rajya Sabha",
+          "description": "Bill proposes replacing the Chief Justice of India on the selection panel with a Union Cabinet Minister nominated by the PM.",
+          "sourceId": "src-prs-cec-bill"
+        },
+        {
+          "date": "2023-12-21",
+          "title": "Parliament Passes CEC and Other Election Commissioners Bill",
+          "description": "Law Minister Arjun Ram Meghwal defends bill as aligned with Article 324(2) and SC's stop-gap direction; Lok Sabha clears bill following Rajya Sabha nod.",
+          "sourceId": "src-meghwal-ie"
+        },
+        {
+          "date": "2024-03-11",
+          "title": "ECI Briefs 2,150+ General, Police & Expenditure Observers",
+          "description": "CEC Rajiv Kumar directs machine randomization and level playing field protocols ahead of 2024 Lok Sabha elections.",
+          "sourceId": "src-eci-pib"
+        },
+        {
+          "date": "2024-03-22",
+          "title": "SC Refuses Interim Stay on 2023 CEC Appointment Act",
+          "description": "Supreme Court declines to stay Section 7(1) or EC appointments on the eve of general elections while keeping constitutional petitions pending.",
+          "sourceId": "src-sc-cec-stay"
+        },
+        {
+          "date": "2024-04-26",
+          "title": "SC Delivers VVPAT Judgment (2024 INSC 341)",
+          "description": "Court rejects 100% VVPAT slip counting and paper ballots while mandating 45-day SLU sealing and 5% burnt-memory verification on runner-up request.",
+          "sourceId": "src-sc-vvpat"
+        },
+        {
+          "date": "2025-04-12",
+          "title": "CEC Gyanesh Kumar Reaffirms Standalone EVM Security",
+          "description": "CEC reiterates EVMs cannot connect to internet or Bluetooth and remain tamper-proof.",
+          "sourceId": "src-eci-hindu"
+        }
+      ],
+      "entityIds": [
+        "supreme-court-india",
+        "eci",
+        "parliament-of-india",
+        "ministry-of-law-and-justice",
+        "adr",
+        "cec-act-2023",
+        "bjp",
+        "inc",
+        "sanjiv-khanna",
+        "rajiv-kumar",
+        "gyanesh-kumar",
+        "arjun-ram-meghwal",
+        "the-hindu",
+        "indian-express"
+      ],
+      "sources": [
+        {
+          "id": "src-baranwal-pdf",
+          "title": "Anoop Baranwal v. Union of India — Constitution Bench Judgment (WP(C) No. 104 of 2015)",
+          "publisher": "Supreme Court of India (SC Observer Archive)",
+          "date": "2023-03-02",
+          "type": "court_order",
+          "url": "https://www.scobserver.in/wp-content/uploads/2021/10/1458_2015_3_1501_42634_Judgement_02-Mar-2023.pdf",
+          "excerpt": "Five-judge Constitution Bench ruled that until Parliament enacts a law under Article 324(2), CEC and EC appointments shall be made on advice of a committee of the PM, LoP, and CJI."
+        },
+        {
+          "id": "src-prs-cec-bill",
+          "title": "The Chief Election Commissioner and Other Election Commissioners Bill, 2023 (Bill No. LVII of 2023)",
+          "publisher": "PRS Legislative Research",
+          "date": "2023-08-10",
+          "type": "statutory_filing",
+          "url": "https://prsindia.org/files/bills_acts/bills_parliament/2023/Bill_Text_Chief_Election_Commissioner_and_other_Election_Commissioners_Bill_2023.pdf",
+          "excerpt": "Legislative text introducing a three-member Selection Committee comprising the Prime Minister, Leader of Opposition in Lok Sabha, and a nominated Union Cabinet Minister."
+        },
+        {
+          "id": "src-meghwal-hindu",
+          "title": "Parliament gives nod to bill on appointment, service conditions of CEC, ECs",
+          "publisher": "The Hindu",
+          "date": "2023-12-21",
+          "type": "investigative_report",
+          "url": "https://www.thehindu.com/news/national/parliament-gives-nod-to-bill-on-appointment-service-conditions-of-cec-ecs/article67661470.ece",
+          "excerpt": "Parliament cleared the 2023 Bill replacing the CJI on the selection panel with a Union Minister amid opposition protests over Election Commission independence."
+        },
+        {
+          "id": "src-meghwal-ie",
+          "title": "Bill on appointment of CEC, ECs passed; in line with direction of SC, says Minister",
+          "publisher": "The Indian Express",
+          "date": "2023-12-22",
+          "type": "official_rebuttal",
+          "url": "https://indianexpress.com/article/india/bill-on-appointment-of-cec-ecs-passed-in-line-with-direction-of-sc-says-minister-9078296/",
+          "excerpt": "Law Minister Arjun Ram Meghwal argued the legislation fulfilled Article 324(2) and replaced a temporary stop-gap committee instituted by the Supreme Court."
+        },
+        {
+          "id": "src-sc-cec-stay",
+          "title": "Dr. Jaya Thakur & Ors. v. Union of India — Interim Stay Order (2024 INSC 246)",
+          "publisher": "Supreme Court of India",
+          "date": "2024-03-22",
+          "type": "court_order",
+          "url": "https://api.sci.gov.in/supremecourt/2024/146/146_2024_2_1501_51762_Judgement_22-Mar-2024.pdf",
+          "excerpt": "Supreme Court dismissed interim stay applications against Section 7(1) of the 2023 Act before general elections, keeping the substantive constitutional challenge pending."
+        },
+        {
+          "id": "src-sc-vvpat",
+          "title": "Association for Democratic Reforms v. Election Commission of India — Judgment (2024 INSC 341)",
+          "publisher": "Supreme Court of India",
+          "date": "2024-04-26",
+          "type": "court_order",
+          "url": "https://api.sci.gov.in/supremecourt/2023/10857/10857_2023_2_1501_52646_Judgement_26-Apr-2024.pdf",
+          "excerpt": "Court rejected 100% VVPAT slip counting and paper ballots while directing 45-day sealing of Symbol Loading Units and 5% burnt-memory verification upon runner-up request."
+        },
+        {
+          "id": "src-eci-pib",
+          "title": "CEC Rajiv Kumar directs around 2,100 observers to randomise forces, personnel and machines",
+          "publisher": "Press Information Bureau / Election Commission of India",
+          "date": "2024-03-11",
+          "type": "official_rebuttal",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2013417&reg=48&lang=2",
+          "excerpt": "ECI briefed over 2,150 General, Police, and Expenditure Observers on multi-stage EVM randomization and level playing field safeguards for 2024 elections."
+        },
+        {
+          "id": "src-eci-hindu",
+          "title": "Electronic Voting Machines safe, tamper-proof: Chief Election Commissioner Gyanesh Kumar",
+          "publisher": "The Hindu",
+          "date": "2025-04-12",
+          "type": "official_rebuttal",
+          "url": "https://www.thehindu.com/news/national/electronic-voting-machines-safe-tamper-proof-chief-election-commissioner-gyanesh-kumar/article69442720.ece",
+          "excerpt": "CEC Gyanesh Kumar stated Indian EVMs are standalone, tamper-proof devices incapable of connecting to the internet or Bluetooth."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-ag-sc-building",
+          "kind": "image",
+          "title": "Supreme Court of India Central Wing, New Delhi",
+          "caption": "Central Wing of the Supreme Court of India where Constitution and division benches issued the March 2023 Anoop Baranwal, March 2024 CEC stay, and April 2024 VVPAT rulings.",
+          "url": "/media/agencies/supreme-court-india.jpg",
+          "sourceName": "Wikimedia Commons",
+          "date": "2019-12-11",
+          "licenseOrAttribution": "Photo by Subhashish Panigrahi, CC BY-SA 4.0, via Wikimedia Commons"
+        },
+        {
+          "id": "med-ag-evm-vvpat",
+          "kind": "image",
+          "title": "Indian Electronic Voting Machine (EVM) and VVPAT Unit",
+          "caption": "Standard ECI Ballot Unit, Control Unit, and VVPAT paper audit printer examined in the Supreme Court's April 26, 2024 judgment (2024 INSC 341).",
+          "url": "/media/agencies/evm-vvpat.jpg",
+          "sourceName": "Wikimedia Commons / Election Commission of India",
+          "date": "2019-05-02",
+          "licenseOrAttribution": "Election Commission of India, Government Open Data License – India (GODL-India)"
+        },
+        {
+          "id": "med-ag-sansad",
+          "kind": "image",
+          "title": "Sansad Bhavan (Parliament House), New Delhi",
+          "caption": "Parliament House complex in New Delhi where the CEC and Other Election Commissioners Bill, 2023 was debated and passed in December 2023.",
+          "url": "/media/agencies/sansad-bhavan.jpg",
+          "sourceName": "Wikimedia Commons",
+          "date": "2008-09-17",
+          "licenseOrAttribution": "Photo by David Castor, Public Domain, via Wikimedia Commons"
+        },
+        {
+          "id": "med-ag-vvpat-pdf",
+          "kind": "document",
+          "title": "Supreme Court Judgment PDF — ADR v. Election Commission of India (2024 INSC 341)",
+          "caption": "Official reportable Supreme Court judgment delivered on April 26, 2024 detailing SLU 45-day storage and 5% burnt-memory verification.",
+          "url": "https://api.sci.gov.in/supremecourt/2023/10857/10857_2023_2_1501_52646_Judgement_26-Apr-2024.pdf",
+          "sourceName": "Supreme Court of India (api.sci.gov.in)",
+          "date": "2024-04-26",
+          "licenseOrAttribution": "Public Judicial Record of the Supreme Court of India"
+        },
+        {
+          "id": "med-ag-cec-stay-pdf",
+          "kind": "document",
+          "title": "Supreme Court Order PDF — Dr. Jaya Thakur v. Union of India (2024 INSC 246)",
+          "caption": "Official March 22, 2024 Supreme Court order refusing an interim stay on Section 7(1) of the 2023 CEC Appointment Act prior to general elections.",
+          "url": "https://api.sci.gov.in/supremecourt/2024/146/146_2024_2_1501_51762_Judgement_22-Mar-2024.pdf",
+          "sourceName": "Supreme Court of India (api.sci.gov.in)",
+          "date": "2024-03-22",
+          "licenseOrAttribution": "Public Judicial Record of the Supreme Court of India"
+        },
+        {
+          "id": "med-ag-cec-bill-pdf",
+          "kind": "document",
+          "title": "CEC and Other Election Commissioners Bill, 2023 Text PDF",
+          "caption": "Official Parliamentary Bill text as introduced in Rajya Sabha on August 10, 2023 establishing the PM–LoP–Cabinet Minister selection committee.",
+          "url": "https://prsindia.org/files/bills_acts/bills_parliament/2023/Bill_Text_Chief_Election_Commissioner_and_other_Election_Commissioners_Bill_2023.pdf",
+          "sourceName": "PRS Legislative Research",
+          "date": "2023-08-10",
+          "licenseOrAttribution": "Public Legislative Record of Parliament of India via PRS"
+        },
+        {
+          "id": "med-ag-vvpat-video",
+          "kind": "video",
+          "title": "Why Opposition Sought 100% VVPAT Verification? | Supreme Court Hearing Explainer",
+          "caption": "Video explainer outlining petitioner arguments and Supreme Court scrutiny in ADR v. ECI ahead of the April 2024 judgment.",
+          "url": "https://www.youtube.com/watch?v=OTXnCAHtFCo",
+          "thumbnailUrl": "https://i.ytimg.com/vi/OTXnCAHtFCo/hqdefault.jpg",
+          "sourceName": "NEWS9 Live (YouTube)",
+          "date": "2024-04-18",
+          "licenseOrAttribution": "NEWS9 Live Official Broadcast Archive"
+        }
+      ],
+      "tags": [
+        "election-commission",
+        "anoop-baranwal",
+        "cec-act-2023",
+        "vvpat",
+        "evm-verification",
+        "supreme-court"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "enforcement-directorate",
+      "name": "Enforcement Directorate (ED)",
+      "type": "agency",
+      "roleSummary": "Central financial enforcement agency under the Department of Revenue administering PMLA and FEMA investigations, attachments, and prosecution complaints."
+    },
+    {
+      "id": "cbi",
+      "name": "Central Bureau of Investigation (CBI)",
+      "type": "agency",
+      "roleSummary": "India's premier central investigating agency handling Vyapam prosecutions, Air India leasing inquiries, and multi-state corruption cases."
+    },
+    {
+      "id": "supreme-court-india",
+      "name": "Supreme Court of India",
+      "type": "court_or_audit",
+      "roleSummary": "Apex constitutional court that ordered CBI transfer in Vyapam (2015), delivered Anoop Baranwal (2023), refused a stay on the CEC Act (Mar 2024), and ruled on VVPAT verification (Apr 2024)."
+    },
+    {
+      "id": "eci",
+      "name": "Election Commission of India (ECI)",
+      "type": "agency",
+      "roleSummary": "Constitutional authority conducting parliamentary and state elections, respondent in VVPAT petitions and subject of the 2023 CEC appointment statute."
+    },
+    {
+      "id": "parliament-of-india",
+      "name": "Parliament of India",
+      "type": "court_or_audit",
+      "roleSummary": "Bicameral legislature enacting the 2023 CEC Appointment Act and receiving Lok Sabha/Rajya Sabha replies on ED PMLA statistics."
+    },
+    {
+      "id": "ministry-of-finance",
+      "name": "Ministry of Finance",
+      "type": "ministry",
+      "roleSummary": "Union ministry overseeing the Department of Revenue and Enforcement Directorate; tabled Rajya Sabha PMLA data in March 2025 and February 2026."
+    },
+    {
+      "id": "ministry-of-home-affairs",
+      "name": "Ministry of Home Affairs (MHA)",
+      "type": "ministry",
+      "roleSummary": "Union ministry that tabled 2014–2024 PMLA registration, acquittal, and conviction figures in Lok Sabha USQ 2376 (Aug 2024)."
+    },
+    {
+      "id": "ministry-of-law-and-justice",
+      "name": "Ministry of Law and Justice",
+      "type": "ministry",
+      "roleSummary": "Union ministry that piloted the Chief Election Commissioner and Other Election Commissioners Bill, 2023 in Parliament."
+    },
+    {
+      "id": "bjp",
+      "name": "Bharatiya Janata Party (BJP)",
+      "type": "party",
+      "roleSummary": "Ruling national party whose governments defended central agency independence, faced Karnataka 40% commission and MP Vyapam/Patwari criticism, and welcomed 25 probed political crossovers."
+    },
+    {
+      "id": "inc",
+      "name": "Indian National Congress (INC)",
+      "type": "party",
+      "roleSummary": "Principal opposition party and governing party in Karnataka (from May 2023) that spearheaded 'washing machine' and '40% commission' campaigns and appointed the Nagamohan Das Commission."
+    },
+    {
+      "id": "ncp-ajit-pawar",
+      "name": "Nationalist Congress Party (Ajit Pawar Faction)",
+      "type": "party",
+      "roleSummary": "Maharashtra political faction aligned with the ruling NDA/Mahayuti coalition in July 2023 whose senior leaders received EOW, CBI, and PMLA closures."
+    },
+    {
+      "id": "shiv-sena-shinde",
+      "name": "Shiv Sena (Shinde Faction)",
+      "type": "party",
+      "roleSummary": "Maharashtra ruling faction formed in 2022 whose aligned leaders Pratap Sarnaik and Ravindra Waikar received accepted EOW C-summary closures."
+    },
+    {
+      "id": "adr",
+      "name": "Association for Democratic Reforms (ADR)",
+      "type": "agency",
+      "roleSummary": "Civil society petitioner in WP(C) 434 of 2023 seeking 100% EVM-VVPAT cross-verification and challenging the 2023 CEC appointment law."
+    },
+    {
+      "id": "karnataka-lokayukta",
+      "name": "Karnataka Lokayukta",
+      "type": "agency",
+      "roleSummary": "State anti-corruption ombudsman that executed the March 2023 KSDL ₹8+ Cr trap and appealed MLA Madal Virupakshappa's discharge to the Supreme Court."
+    },
+    {
+      "id": "mumbai-police-eow",
+      "name": "Mumbai Police Economic Offences Wing (EOW)",
+      "type": "agency",
+      "roleSummary": "State financial crime unit that filed C-summary closure reports in the Topsgrup-MMRDA, MSCB, and Jogeshwari hotel plot investigations."
+    },
+    {
+      "id": "udupi-police",
+      "name": "Udupi Town Police / Karnataka Police",
+      "type": "agency",
+      "roleSummary": "State investigating police that filed a 'B' closure report clearing former minister K.S. Eshwarappa in the Santosh Patil suicide case."
+    },
+    {
+      "id": "mppeb-vyapam",
+      "name": "Madhya Pradesh Professional Examination Board (Vyapam / ESB)",
+      "type": "agency",
+      "roleSummary": "State examination authority at the center of the 2013 Vyapam PMT/job scam and the 2023 Patwari recruitment topper controversy."
+    },
+    {
+      "id": "karnataka-high-court",
+      "name": "High Court of Karnataka",
+      "type": "court_or_audit",
+      "roleSummary": "State constitutional court that quashed corruption proceedings against MLA K. Madal Virupakshappa (Dec 2023) and BJP's criminal defamation suit against Congress (Nov 2026)."
+    },
+    {
+      "id": "bombay-high-court",
+      "name": "Bombay High Court",
+      "type": "court_or_audit",
+      "roleSummary": "State constitutional court that quashed Adarsh sanction against Ashok Chavan (Dec 2017) and quashed predicate proceedings enabling Hasan Mushrif's PMLA closure."
+    },
+    {
+      "id": "justice-nagamohan-das-commission",
+      "name": "Justice H.N. Nagamohan Das Inquiry Commission",
+      "type": "court_or_audit",
+      "roleSummary": "Karnataka judicial inquiry commission whose March 12, 2025 report flagged widespread public works tender violations without proving a uniform 40% kickback rate."
+    },
+    {
+      "id": "justice-r-k-verma-commission",
+      "name": "Justice Rajendra Kumar Verma Inquiry Commission",
+      "type": "court_or_audit",
+      "roleSummary": "Madhya Pradesh one-man judicial inquiry whose February 2024 clean chit enabled Patwari recruitment appointments to proceed."
+    },
+    {
+      "id": "ksca",
+      "name": "Karnataka State Contractors' Association (KSCA)",
+      "type": "agency",
+      "roleSummary": "Contractors' association led by D. Kempanna whose July 2021 letter to PM Modi sparked the 40% commission controversy."
+    },
+    {
+      "id": "ksdl",
+      "name": "Karnataka Soaps and Detergents Limited (KSDL)",
+      "type": "company",
+      "roleSummary": "State PSU chaired by BJP MLA Madal Virupakshappa whose tender procurement was central to the March 2023 ₹8+ crore Lokayukta trap."
+    },
+    {
+      "id": "mscb",
+      "name": "Maharashtra State Cooperative Bank (MSCB)",
+      "type": "company",
+      "roleSummary": "Apex state cooperative bank at the center of the alleged ₹25,000 crore loan/sugar-mill case closed by Mumbai Police EOW and accepted by Special Court in March 2026."
+    },
+    {
+      "id": "nri-college-gwalior",
+      "name": "NRI College of Engineering & Management, Gwalior",
+      "type": "company",
+      "roleSummary": "Private engineering college linked to BJP MLA Sanjeev Kumar Kushwaha where 7 of top 10 scorers in the 2023 MP Patwari exam appeared."
+    },
+    {
+      "id": "cec-act-2023",
+      "name": "CEC and Other Election Commissioners Act, 2023",
+      "type": "scheme_or_project",
+      "roleSummary": "Parliamentary statute enacted in December 2023 replacing the Chief Justice of India with a Union Cabinet Minister on the Election Commission selection panel."
+    },
+    {
+      "id": "pankaj-chaudhary",
+      "name": "Pankaj Chaudhary",
+      "type": "person",
+      "roleSummary": "Union Minister of State for Finance who tabled ED PMLA ECIR, closure, restitution, and merit-trial conviction figures in Parliament."
+    },
+    {
+      "id": "himanta-biswa-sarma",
+      "name": "Himanta Biswa Sarma",
+      "type": "person",
+      "roleSummary": "Assam Chief Minister who joined BJP in 2015 and issued an April 2024 legal notice contesting his inclusion in The Indian Express crossover list."
+    },
+    {
+      "id": "ajit-pawar",
+      "name": "Ajit Pawar",
+      "type": "person",
+      "roleSummary": "Maharashtra leader who aligned with the ruling coalition in July 2023 and received EOW closure clearance in the ₹25,000 crore MSCB bank case."
+    },
+    {
+      "id": "praful-patel",
+      "name": "Praful Patel",
+      "type": "person",
+      "roleSummary": "Former Union Civil Aviation Minister and NCP (Ajit Pawar) MP cleared by CBI's March 2024 closure report in the 2017 Air India leasing case."
+    },
+    {
+      "id": "ravindra-waikar",
+      "name": "Ravindra Waikar",
+      "type": "person",
+      "roleSummary": "Mumbai North West MP (Shinde Shiv Sena) cleared by a November 2024 court order accepting EOW's C-summary report in the Jogeshwari hotel plot case."
+    },
+    {
+      "id": "hasan-mushrif",
+      "name": "Hasan Mushrif",
+      "type": "person",
+      "roleSummary": "Maharashtra minister whose ED PMLA case linked to a Kolhapur sugar factory was closed by a Special PMLA Court in November 2026 after Bombay HC quashed predicate cases."
+    },
+    {
+      "id": "ashok-chavan",
+      "name": "Ashok Chavan",
+      "type": "person",
+      "roleSummary": "Former Maharashtra CM whose 2016 Adarsh prosecution sanction was quashed by Bombay HC in Dec 2017; resigned from Congress and joined BJP in Feb 2024."
+    },
+    {
+      "id": "k-madal-virupakshappa",
+      "name": "K. Madal Virupakshappa",
+      "type": "person",
+      "roleSummary": "Former BJP MLA and KSDL Chairman implicated after Lokayukta raids seized ₹8+ crore in March 2023; FIR against him was quashed by Karnataka HC in Dec 2023 (appealed to SC)."
+    },
+    {
+      "id": "prashanth-madal",
+      "name": "V. Prashanth Madal",
+      "type": "person",
+      "roleSummary": "KAS officer and son of MLA Madal Virupakshappa caught red-handed taking a ₹40 lakh bribe by Karnataka Lokayukta in March 2023; faces trial."
+    },
+    {
+      "id": "k-s-eshwarappa",
+      "name": "K.S. Eshwarappa",
+      "type": "person",
+      "roleSummary": "Former Karnataka RDPR Minister who resigned in April 2022 after contractor Santosh Patil's suicide allegations and was cleared via Udupi Police 'B' report."
+    },
+    {
+      "id": "shivraj-singh-chouhan",
+      "name": "Shivraj Singh Chouhan",
+      "type": "person",
+      "roleSummary": "Former MP Chief Minister who requested the 2015 Vyapam CBI probe, was cleared of hard-disk tampering in CBI's Oct 2017 chargesheet, and froze Patwari appointments in 2023."
+    },
+    {
+      "id": "mohan-yadav",
+      "name": "Mohan Yadav",
+      "type": "person",
+      "roleSummary": "Madhya Pradesh Chief Minister whose government accepted the Justice Verma Commission clean chit in February 2024 and resumed Patwari appointments."
+    },
+    {
+      "id": "sanjiv-khanna",
+      "name": "Justice Sanjiv Khanna",
+      "type": "person",
+      "roleSummary": "Supreme Court Justice (later CJI) who authored the March 2024 CEC Act stay-refusal order and the April 26, 2024 VVPAT judgment."
+    },
+    {
+      "id": "rajiv-kumar",
+      "name": "Rajiv Kumar (Former CEC)",
+      "type": "person",
+      "roleSummary": "Chief Election Commissioner during the 2024 Lok Sabha elections who defended EVM randomization and standalone security protocols."
+    },
+    {
+      "id": "gyanesh-kumar",
+      "name": "Gyanesh Kumar",
+      "type": "person",
+      "roleSummary": "Chief Election Commissioner appointed under the 2023 CEC Act who publicly reiterated in April 2025 that Indian EVMs cannot connect to internet or Bluetooth."
+    },
+    {
+      "id": "arjun-ram-meghwal",
+      "name": "Arjun Ram Meghwal",
+      "type": "person",
+      "roleSummary": "Union Minister of State (I/C) for Law and Justice who piloted and defended the 2023 CEC Appointment Bill in Parliament."
+    },
+    {
+      "id": "indian-express",
+      "name": "The Indian Express",
+      "type": "media_outlet",
+      "roleSummary": "National daily that published the 2022/2024 investigations on 95% opposition share in ED cases and 23 reprieves among 25 BJP crossovers, plus Maharashtra EOW filings."
+    },
+    {
+      "id": "the-hindu",
+      "name": "The Hindu",
+      "type": "media_outlet",
+      "roleSummary": "National newspaper reporting CBI Vyapam convictions, CEC Bill debates, CBI Air India closure, Justice Nagamohan Das Commission report, and CEC EVM statements."
+    },
+    {
+      "id": "newslaundry",
+      "name": "Newslaundry",
+      "type": "media_outlet",
+      "roleSummary": "Independent digital outlet documenting topper clustering and eligibility discrepancies in the 2023 MP Patwari recruitment results."
+    },
+    {
+      "id": "theprint",
+      "name": "ThePrint",
+      "type": "media_outlet",
+      "roleSummary": "Digital news outlet reporting Rajya Sabha disclosures on 193 politician ED cases, Praful Patel CBI closure, and the 2026 MSCB closure acceptance."
+    }
+  ],
+  "links": [
+    {
+      "id": "ag-link-1",
+      "source": "enforcement-directorate",
+      "target": "ed-cbi-political-crossovers-and-pmla-convictions",
+      "relationship": "INVESTIGATED_AND_DISCLOSED",
+      "description": "ED recorded 8,391 ECIRs through Dec 2025 and 193 politician cases (Apr 2015–Feb 2025), while reporting ₹1,54,594 Cr attached and 94.82% merit-trial convictions.",
+      "sourceUrl": "https://sansad.in/getFile/annex/270/AU412_Jc0wMc.pdf?source=pqars"
+    },
+    {
+      "id": "ag-link-2",
+      "source": "bjp",
+      "target": "ed-cbi-political-crossovers-and-pmla-convictions",
+      "relationship": "POLITICAL_CROSSOVERS",
+      "description": "Indian Express documented 25 opposition politicians facing ED/CBI probes who joined BJP since 2014, of whom 23 saw probes closed or stalled.",
+      "sourceUrl": "https://indianexpress.com/article/express-exclusive/since-2014-25-opposition-leaders-facing-corruption-probe-crossed-over-to-bjp-23-of-them-got-reprieve-9247737/"
+    },
+    {
+      "id": "ag-link-3",
+      "source": "himanta-biswa-sarma",
+      "target": "indian-express",
+      "relationship": "SERVED_LEGAL_NOTICE",
+      "description": "Assam CM Himanta Biswa Sarma issued a defamation notice in April 2024 contesting his inclusion, citing CBI listing him as a witness in April 2015 prior to his Aug 2015 BJP switch.",
+      "sourceUrl": "https://pragnews.com/en/assam-cm-himanta-biswa-sarma-sends-legal-notice-to-the-indian-express"
+    },
+    {
+      "id": "ag-link-4",
+      "source": "karnataka-lokayukta",
+      "target": "prashanth-madal",
+      "relationship": "TRAPPED_AND_PROSECUTED",
+      "description": "Lokayukta trapped Prashanth Madal taking ₹40 lakh and recovered ₹8+ Cr cash in March 2023; Karnataka HC allowed trial against him while quashing charges against his father.",
+      "sourceUrl": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-quashes-corruption-charges-against-former-bjp-mla-madal-virupakshappa-245067"
+    },
+    {
+      "id": "ag-link-5",
+      "source": "justice-nagamohan-das-commission",
+      "target": "karnataka-40-percent-commission-and-ksdl-lokayukta",
+      "relationship": "SUBMITTED_AUDIT_REPORT",
+      "description": "Commission submitted a 20,000-page report on March 12, 2025 flagging public works tendering violations while noting absence of conclusive documentary proof of a uniform 40% kickback.",
+      "sourceUrl": "https://www.thehindu.com/news/national/karnataka/karnataka-cm-siddaramaiah-receives-report-on-40-commission-allegations/article69324715.ece"
+    },
+    {
+      "id": "ag-link-6",
+      "source": "udupi-police",
+      "target": "k-s-eshwarappa",
+      "relationship": "FILED_CLOSURE_B_REPORT",
+      "description": "Udupi Police filed a 'B' closure report clearing former RDPR Minister K.S. Eshwarappa in the Santosh Patil suicide case, accepted by Special Court in July 2023.",
+      "sourceUrl": "https://timesofindia.indiatimes.com/city/hubballi/clean-chit-to-kse-contractors-kin-to-move-higher-court/articleshow/101908044.cms"
+    },
+    {
+      "id": "ag-link-7",
+      "source": "cbi",
+      "target": "mp-vyapam-cbi-and-patwari-exam-controversy",
+      "relationship": "PROSECUTED_AND_CLEARED",
+      "description": "CBI took over 155 Vyapam FIRs after July 2015 SC transfer, securing 94 convictions in 4 years while clearing hard-disk tampering claims against CM Chouhan in Oct 2017.",
+      "sourceUrl": "https://www.thehindu.com/news/national/vyapam-scam-cbi-has-secured-94-convictions-in-four-years/article30480652.ece"
+    },
+    {
+      "id": "ag-link-8",
+      "source": "justice-r-k-verma-commission",
+      "target": "nri-college-gwalior",
+      "relationship": "ISSUED_CLEAN_CHIT",
+      "description": "Justice Verma Commission cleared the 2023 MP Patwari exam after protests over 7 of top 10 toppers sitting at NRI College Gwalior, allowing Feb 2024 appointments.",
+      "sourceUrl": "https://www.hindustantimes.com/cities/bhopal-news/7-months-on-mp-patwari-recruitment-exam-given-a-clean-chit-orders-issued-101708014421838.html"
+    },
+    {
+      "id": "ag-link-9",
+      "source": "cbi",
+      "target": "praful-patel",
+      "relationship": "FILED_CLOSURE_REPORT",
+      "description": "CBI filed a closure report on March 28, 2024 in the 2017 Air India aircraft-leasing probe involving NCP (Ajit Pawar) MP Praful Patel.",
+      "sourceUrl": "https://www.thehindu.com/news/national/cbi-files-closure-report-in-air-india-leasing-scandal/article68002866.ece"
+    },
+    {
+      "id": "ag-link-10",
+      "source": "mumbai-police-eow",
+      "target": "ajit-pawar",
+      "relationship": "FILED_C_SUMMARY_CLOSURE",
+      "description": "Mumbai Police EOW filed C-summary closure reports clearing Ajit Pawar and co-accused in the ₹25,000 Cr MSCB case, accepted by Special Court on March 16, 2026 over ED objections.",
+      "sourceUrl": "https://theprint.in/india/no-fraudulent-intention-says-court-while-accepting-closure-report-in-mscb-scam/2880784/"
+    },
+    {
+      "id": "ag-link-11",
+      "source": "mumbai-police-eow",
+      "target": "ravindra-waikar",
+      "relationship": "FILED_C_SUMMARY_CLOSURE",
+      "description": "Court accepted EOW's C-summary report clearing Ravindra Waikar on November 15, 2024 after finding BMC's Jogeshwari plot complaint stemmed from incomplete information.",
+      "sourceUrl": "https://indianexpress.com/article/cities/mumbai/court-accepts-report-filed-eow-against-shiv-sena-ravindra-waikar-9672012/"
+    },
+    {
+      "id": "ag-link-12",
+      "source": "bombay-high-court",
+      "target": "hasan-mushrif",
+      "relationship": "QUASHED_PREDICATE_PROCEEDINGS",
+      "description": "Bombay High Court quashed predicate proceedings in the Kolhapur sugar factory case, leading a Special PMLA Court to close the ED case against Hasan Mushrif in Nov 2026.",
+      "sourceUrl": "https://www.hindustantimes.com/cities/mumbai-news/pmla-court-closes-ed-case-against-hasan-mushrif-in-kolhapur-sugar-factory-case-101793904644190.html"
+    },
+    {
+      "id": "ag-link-13",
+      "source": "parliament-of-india",
+      "target": "cec-act-2023",
+      "relationship": "ENACTED_STATUTE",
+      "description": "Parliament passed the CEC and Other Election Commissioners Act, 2023 in December 2023 replacing the CJI with a PM-nominated Union Minister on the selection committee.",
+      "sourceUrl": "https://indianexpress.com/article/india/bill-on-appointment-of-cec-ecs-passed-in-line-with-direction-of-sc-says-minister-9078296/"
+    },
+    {
+      "id": "ag-link-14",
+      "source": "supreme-court-india",
+      "target": "eci",
+      "relationship": "ISSUED_VVPAT_DIRECTIONS",
+      "description": "Supreme Court dismissed 100% VVPAT slip counting in ADR v. ECI (Apr 26, 2024) while directing ECI to seal Symbol Loading Units for 45 days and enable 5% burnt-memory verification.",
+      "sourceUrl": "https://api.sci.gov.in/supremecourt/2023/10857/10857_2023_2_1501_52646_Judgement_26-Apr-2024.pdf"
+    }
+  ]
+}

@@ -1,0 +1,3580 @@
+{
+  "agent": "r01-washing-maharashtra",
+  "generatedAt": "2026-12-08",
+  "cases": [
+    {
+      "id": "modi-70000-crore-ncp-speech-ajit-pawar-deputy-cm",
+      "chapter": "washing-machine",
+      "headline": "Modi's Rs 70,000 crore NCP allegation. Pawar was Deputy CM days later.",
+      "dek": "On 27 June 2023 Narendra Modi told BJP workers in Bhopal that the NCP was linked to about Rs 70,000 crore of alleged scams. On 2 July Ajit Pawar broke the NCP and was sworn in as Deputy Chief Minister of a BJP-backed government.",
+      "dateStart": "2023-06-27",
+      "dateEnd": "2023-07-02",
+      "where": "Maharashtra",
+      "money": {
+        "crore": 70000,
+        "label": "Rs 70,000 crore of NCP-linked scams, as stated by Modi"
+      },
+      "evidence": "investigation",
+      "outcome": "rewarded",
+      "outcomeText": "Became Deputy CM. MSCB bank case closed Feb 2026. Pawar died Jan 2026.",
+      "whatHappened": [
+        {
+          "text": "On 27 June 2023, speaking in Bhopal, Modi listed the NCP among parties he called corrupt. He put the alleged NCP scams at about Rs 70,000 crore, Punekar News reported.",
+          "sources": [
+            "s11",
+            "s2"
+          ]
+        },
+        {
+          "text": "Sharad Pawar answered at a Pune press conference on 29 June. He said he had never taken a loan from the Shikhar Bank, and that Fadnavis was Chief Minister when that matter was examined.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 2 July 2023 Ajit Pawar was sworn in as Deputy CM with eight other NCP leaders. FPJ then reported ED scrutiny of four of them. It said the ED had not named Pawar as an accused in its chargesheet.",
+          "sources": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "text": "On 27 October 2023 Uddhav Thackeray said Modi skipped the Rs 70,000 crore figure in a Shirdi speech because someone was sitting on the stage. That was Uddhav's inference, not Modi's stated reason.",
+          "sources": [
+            "s7"
+          ]
+        },
+        {
+          "text": "Pawar was not named in an irrigation FIR, ThePrint reported in January 2026. The Mumbai EOW closed the cooperative bank case in 2024 and a special court accepted that on 27 February 2026.",
+          "sources": [
+            "s8",
+            "s9"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Ajit Pawar denied wrongdoing. The Free Press Journal reported that the ED did not name him as an accused in its April 2023 chargesheet in the cooperative bank case.",
+        "sources": [
+          "s9",
+          "s5"
+        ]
+      },
+      "verdict": "The Prime Minister put a number on NCP corruption and five days later Pawar was sworn in as Deputy CM. No court has tested that number, and a court accepted the closure of the cooperative bank case in February 2026.",
+      "timeline": [
+        {
+          "date": "2023-06-27",
+          "kind": "statement",
+          "text": "Modi in Bhopal accuses NCP of alleged Rs 70,000 crore scams.",
+          "source": "s2"
+        },
+        {
+          "date": "2023-06-29",
+          "kind": "statement",
+          "text": "Sharad Pawar rejects the charge at Pune press conference.",
+          "source": "s2"
+        },
+        {
+          "date": "2023-07-02",
+          "kind": "switch",
+          "text": "Ajit Pawar sworn in as Deputy CM with eight NCP colleagues.",
+          "source": "s4"
+        },
+        {
+          "date": "2023-07-03",
+          "kind": "report",
+          "text": "FPJ reports ED scrutiny of four NCP leaders who switched sides.",
+          "source": "s5"
+        },
+        {
+          "date": "2026-02-27",
+          "kind": "relief",
+          "text": "Special court accepts EOW closure in cooperative bank case.",
+          "source": "s8"
+        }
+      ],
+      "people": [
+        "p-narendra-modi",
+        "p-ajit-pawar",
+        "p-sharad-pawar",
+        "p-uddhav-thackeray",
+        "p-devendra-fadnavis"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "PM Modi addresses public meeting 'Mera Booth Sabse Majboot' in Bhopal (official upload)",
+          "outlet": "Narendra Modi (YouTube)",
+          "date": "2023-06-27",
+          "url": "https://www.youtube.com/watch?v=zoLXsPiDww4",
+          "type": "video",
+          "supports": "Official recording of the 27 June 2023 Bhopal event on the Prime Minister's channel. The oEmbed check confirms the title and channel.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "PM Modi Accuses NCP of Rs 70,000 Crore Corruption; Sharad Pawar Counters in Press Conference",
+          "outlet": "Punekar News",
+          "date": "2023-06-29",
+          "url": "https://www.punekarnews.in/?p=145867",
+          "type": "news",
+          "supports": "Modi accused the NCP of Rs 70,000 crore corruption in Bhopal. Sharad Pawar replied the same week and said Fadnavis was CM when the Shikhar Bank matter was examined.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "PM bats for UCC, blasts oppn over graft, mocks their unity meet",
+          "outlet": "ThePrint (PTI)",
+          "date": "2023-06-27",
+          "url": "https://theprint.in/india/pm-bats-for-uniform-civil-code-blasts-oppn-over-graft-mocks-their-unity-meet/1644782",
+          "type": "news",
+          "supports": "PTI report of the Bhopal speech. Modi named the NCP among parties he accused of corruption. This report does not carry the Rs 70,000 crore figure.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "2023 Nationalist Congress Party split",
+          "outlet": "Wikipedia (lead to primary reports)",
+          "date": "2023-07-02",
+          "url": "https://en.wikipedia.org/wiki/2023_Nationalist_Congress_Party_split",
+          "type": "news",
+          "supports": "Ajit Pawar took oath as Deputy CM at Raj Bhavan, Mumbai, on 2 July 2023 with eight other NCP leaders. Used only for the date.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "ED investigating prominent NCP leaders who switched sides with Ajit Pawar",
+          "outlet": "Free Press Journal",
+          "date": "2023-07-03",
+          "url": "https://www.freepressjournal.in/mumbai/ed-investigating-prominent-ncp-leaders-who-switched-sides-with-ajit-pawar",
+          "type": "news",
+          "supports": "Lists the ED cases against Ajit Pawar, Praful Patel, Hasan Mushrif and Chhagan Bhujbal as they stood when they switched.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "What happened to Rs 70,000 crore scam by NCP? Uddhav takes dig at Modi",
+          "outlet": "ThePrint",
+          "date": "2023-07-11",
+          "url": "https://theprint.in/india/what-happened-to-rs-70000-crore-scam-by-ncp-uddhav-takes-dig-at-modi-as-sharad-pawar-to-be-chief-guest-at-award-event/1664499",
+          "type": "news",
+          "supports": "On 11 July 2023 Uddhav asked about the Rs 70,000 crore scam. The report says Modi cited the cooperative bank, irrigation and illegal mining scams in Bhopal.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Modi should have mentioned Ajit Pawar's Rs 70,000 cr scam, says Uddhav Thackeray",
+          "outlet": "Free Press Journal",
+          "date": "2023-10-27",
+          "url": "https://www.freepressjournal.in/amp/mumbai/modi-should-have-mention-ajit-pawars-70000-cr-scam-says-uddhav-thackeray",
+          "type": "news",
+          "supports": "Uddhav said Modi omitted Ajit Pawar's alleged irrigation scam in a Shirdi speech because Pawar was on stage.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Mumbai court accepts closure report clearing Sunetra Pawar, Ajit Pawar in Rs 25k crore MSCB case",
+          "outlet": "Bar & Bench",
+          "date": "2026-02-27",
+          "url": "https://www.barandbench.com/news/mumbai-court-accepts-closure-report-clearing-sunetra-pawar-ajit-pawar-in-25k-crore-mscb-case",
+          "type": "news",
+          "supports": "A special court accepted the EOW closure report on 27 February 2026 and dismissed protest petitions and an ED intervention plea.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "What is the Maharashtra Irrigation Scam? Rs 70,000-crore fraud, clean chit to Ajit Pawar",
+          "outlet": "ThePrint",
+          "date": "2026-01-28",
+          "url": "https://theprint.in/theprint-essential/maharashtra-irrigation-scam-clean-chit-ajit-pawar/2838627/",
+          "type": "news",
+          "supports": "Explainer published after Pawar's death. Says Pawar denied wrongdoing and was not named in any FIR. Also says he was an accused, which it does not resolve.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "From Adarsh society to cooperatives scams: Why Maharashtra is BJP's biggest laundromat",
+          "outlet": "ThePrint",
+          "date": "2024-02-16",
+          "url": "https://theprint.in/politics/from-adarsh-society-to-cooperatives-scams-why-maharashtra-is-bjps-biggest-laundromat/1968994/",
+          "type": "news",
+          "supports": "ED's April 2023 chargesheet in the cooperative bank case did not name Ajit Pawar. Also covers the EOW closure reports.",
+          "checked": true
+        },
+        {
+          "id": "s11",
+          "title": "PM Modi accuses NCP of Rs 70,000 crore corruption; Sharad Pawar counters",
+          "outlet": "Punekar News",
+          "date": "",
+          "url": "https://www.punekarnews.in/pune-pm-modi-accuses-ncp-of-rs-70000-crore-corruption-sharad-pawar-counters-in-press-conference/",
+          "type": "news",
+          "supports": "Reports Modi accusing the NCP of corruption worth Rs 70,000 crore, and Pawar countering at a press conference.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Rs 20 lakh crore scam guaranteed: PM Modi’s swipe at opposition unity",
+          "outlet": "Business Today",
+          "date": "2023-06-27",
+          "url": "https://www.businesstoday.in/latest/politics/story/rs-20-lakh-crore-scam-guaranteed-pm-modis-swipe-at-opposition-unity-ahead-of-2024-lok-sabha-elections-387256-2023-06-27",
+          "type": "news",
+          "supports": "\"His comments came while interacting with BJP booth workers in Bhopal on June 27.\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=zoLXsPiDww4",
+          "thumb": "https://i.ytimg.com/vi/zoLXsPiDww4/hqdefault.jpg",
+          "caption": "Modi's full Bhopal address of 27 June 2023, on his own channel. The NCP remarks are in the corruption section.",
+          "credit": "Narendra Modi (YouTube)",
+          "sourcePage": "https://www.youtube.com/watch?v=zoLXsPiDww4"
+        }
+      ],
+      "links": [
+        {
+          "to": "ajit-pawar-irrigation-scam-fadnavis-acb",
+          "why": "The irrigation scam Modi pointed to"
+        },
+        {
+          "to": "mscb-bank-case-eow-closure-ajit-pawar",
+          "why": "The cooperative bank case Modi pointed to"
+        },
+        {
+          "to": "indian-express-25-leaders-23-relief",
+          "why": "The wider pattern across parties"
+        },
+        {
+          "to": "p-ajit-pawar",
+          "why": "Sworn in as Deputy CM five days later"
+        }
+      ],
+      "tags": [
+        "modi",
+        "ncp",
+        "ajit-pawar",
+        "bhopal-speech",
+        "maharashtra",
+        "washing-machine"
+      ]
+    },
+    {
+      "id": "ajit-pawar-irrigation-scam-fadnavis-acb",
+      "chapter": "washing-machine",
+      "headline": "Fadnavis said jail in 2014. ACB cleared Pawar within days.",
+      "dek": "In 2014 Devendra Fadnavis made a jail remark about Ajit Pawar over the irrigation scam. After the two were sworn in together on 23 November 2019, the ACB closed nine irrigation inquiries and told the High Court Pawar was not responsible. Its tender probe continued.",
+      "dateStart": "2014",
+      "dateEnd": "2026-01",
+      "where": "Maharashtra",
+      "money": {
+        "crore": 70000,
+        "label": "Rs 70,000 crore, the fraud figure ThePrint cites for the irrigation scam"
+      },
+      "evidence": "investigation",
+      "outcome": "buried",
+      "outcomeText": "ACB never named him an accused. Pawar died in January 2026 as Deputy CM.",
+      "whatHappened": [
+        {
+          "text": "In 2014 Fadnavis made a 'chakki peesing' remark about Pawar over the irrigation scam, Free Press Journal reported. The clip resurfaced in July 2023.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The ACB inquiries centred on tenders of the Vidarbha irrigation corporation, which Pawar chaired. The 2,654 tenders across 45 projects were the subject of the ACB probe that continued after the closures.",
+          "sources": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "text": "On 23 November 2019 Fadnavis and Pawar were sworn in as CM and Deputy CM early on Saturday morning. Two days later, on 25 November, the ACB closed nine irrigation inquiries.",
+          "sources": [
+            "s9",
+            "s4"
+          ]
+        },
+        {
+          "text": "Pawar and Fadnavis both resigned on 26 November. On 27 November the ACB filed a 16-page affidavit in the High Court saying Pawar, as corporation chairman, could not be held responsible for what contractors and officials did.",
+          "sources": [
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "text": "The ACB said the nine closed inquiries did not involve Pawar and that tender cases were still open. Fadnavis called the affidavit very surprising and said he knew nothing of it.",
+          "sources": [
+            "s4",
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "text": "Pawar became Deputy CM again on 2 July 2023. In November 2024 NCP (SP) leader Jayant Patil said BJP used the scam for ten years to blackmail him. Pawar asked if he would have waited ten years.",
+          "sources": [
+            "s1",
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The ACB said none of the nine closed inquiries concerned Pawar, that he was never an accused in its cases, and that its probe into 2,654 tenders across 45 projects continued. Fadnavis said he opposed the clean chit. Pawar rejected the blackmail charge in November 2024.",
+        "sources": [
+          "s4",
+          "s6",
+          "s7"
+        ]
+      },
+      "verdict": "Fadnavis made one 2014 jail remark about Ajit Pawar. The ACB said within days that Pawar was not responsible, though its tender probe continued, and Pawar became Deputy CM again in 2023.",
+      "timeline": [
+        {
+          "date": "2014",
+          "kind": "statement",
+          "text": "Fadnavis makes a 'chakki peesing' jail remark about Pawar.",
+          "source": "s1"
+        },
+        {
+          "date": "2019-11-23",
+          "kind": "switch",
+          "text": "Fadnavis and Pawar sworn in as CM and Deputy CM.",
+          "source": "s3"
+        },
+        {
+          "date": "2019-11-25",
+          "kind": "relief",
+          "text": "ACB order closes nine irrigation inquiries, none linked to Pawar.",
+          "source": "s4"
+        },
+        {
+          "date": "2019-11-27",
+          "kind": "relief",
+          "text": "ACB affidavit says Pawar cannot be held responsible.",
+          "source": "s5"
+        },
+        {
+          "date": "2019-12-06",
+          "kind": "report",
+          "text": "Tribune reports ACB says Pawar was never an accused.",
+          "source": "s6"
+        },
+        {
+          "date": "2023-07-02",
+          "kind": "switch",
+          "text": "Pawar becomes Deputy CM again, this time with BJP and Shinde.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-11-02",
+          "kind": "statement",
+          "text": "Jayant Patil alleges BJP used the scam to blackmail Pawar.",
+          "source": "s7"
+        },
+        {
+          "date": "2026-01-28",
+          "kind": "event",
+          "text": "Ajit Pawar dies in a plane crash at Baramati.",
+          "source": "s8"
+        }
+      ],
+      "people": [
+        "p-devendra-fadnavis",
+        "p-ajit-pawar"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Fadnavis' 2014 'Chakki Peesing & Peesing' remark on Ajit Pawar goes viral again",
+          "outlet": "Free Press Journal",
+          "date": "2023-07-02",
+          "url": "https://www.freepressjournal.in/amp/india/watch-fadnavis-2014-chakki-peesing-peesing-remark-on-ajit-pawar-goes-viral-again",
+          "type": "news",
+          "supports": "Old video of Fadnavis vowing jail and hard labour for Ajit Pawar over the irrigation scam resurfaced as both became deputy CMs. Exact date of the speech not given.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Politics Of Uncertainty: Throwback To Fadnavis' Chakki Jibe On Ajit Pawar",
+          "outlet": "ABP News (YouTube)",
+          "date": "2019-11-23",
+          "url": "https://www.youtube.com/watch?v=hqMNIm2Vg74",
+          "type": "video",
+          "supports": "TV segment replaying Fadnavis's old 'chakki' remark on Ajit Pawar. The oEmbed check confirms title and channel; upload date not checked.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "2019 Maharashtra political crisis",
+          "outlet": "Wikipedia (lead to primary reports)",
+          "date": "2019-11-26",
+          "url": "https://en.wikipedia.org/wiki/2019_Maharashtra_political_crisis",
+          "type": "news",
+          "supports": "Used for dates only: 8 am oath on 23 Nov 2019, resignations of Pawar and Fadnavis on 26 Nov 2019.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Irrigation scam cases closed, not linked to Ajit Pawar, says Maharashtra ACB official",
+          "outlet": "ThePrint (PTI)",
+          "date": "2019-11-26",
+          "url": "https://theprint.in/india/irrigation-scam-cases-closed-not-linked-to-ajit-pawar-says-maharashtra-acb-official/326111",
+          "type": "news",
+          "supports": "ACB closed nine inquiries by order dated 25 Nov 2019. Unit-level closures were months earlier. None involved Pawar. Closure is conditional. 24 FIRs still under investigation.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Ajit Pawar exonerated in irrigation scam, affidavit filed a day before new government took oath",
+          "outlet": "Scroll.in",
+          "date": "2019-11-28",
+          "url": "https://scroll.in/latest/945960/scroll_in",
+          "type": "news",
+          "supports": "ACB filed a 16-page affidavit on 27 Nov 2019 in the High Court. Fadnavis called it surprising and denied knowing of it.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Ajit Pawar gets ACB clean chit in Vidarbha irrigation scam",
+          "outlet": "The Tribune",
+          "date": "2019-12-06",
+          "url": "https://www.tribuneindia.com/news/archive/nation/ajit-pawar-gets-acb-clean-chit-in-vidarbha-irrigation-scam-870997",
+          "type": "news",
+          "supports": "ACB affidavit ruled out Pawar's involvement in Vidarbha projects. It is inquiring into 2,654 tenders in 45 projects. Pawar chaired the corporation 1999-2009.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Jayant Patil claims BJP used irrigation scam to blackmail Ajit Pawar; Fadnavis, NCP chief hit back",
+          "outlet": "ThePrint (PTI)",
+          "date": "2024-11-02",
+          "url": "https://theprint.in/india/jayant-patil-claims-bjp-used-irrigation-scam-to-blackmail-ajit-pawar-fadnavis-ncp-chief-hit-back-2/2339348",
+          "type": "news",
+          "supports": "Patil's blackmail claim. Pawar and Fadnavis rejected it. Pawar asked if he would have waited ten years if blackmailed.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "What is the Maharashtra Irrigation Scam? Rs 70,000-crore fraud, clean chit to Ajit Pawar",
+          "outlet": "ThePrint",
+          "date": "2026-01-28",
+          "url": "https://theprint.in/theprint-essential/maharashtra-irrigation-scam-clean-chit-ajit-pawar/2838627/",
+          "type": "news",
+          "supports": "Explainer after Pawar's death on 28 Jan 2026. Says he was not named in any FIR and denied wrongdoing.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Devendra Fadnavis and Ajit Pawar take oath as CM and Deputy CM",
+          "outlet": "Scroll",
+          "date": "2019-11-23",
+          "url": "https://scroll.in/latest/944618/scroll_in",
+          "type": "news",
+          "supports": "Governor administered the oath to Fadnavis early on Saturday morning, 23 Nov 2019, with Pawar as Deputy CM.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Maha irrigation scam: ACB puts onus on Ajit Pawar",
+          "outlet": "Business Standard",
+          "date": "2018-11-28",
+          "url": "https://www.business-standard.com/amp/article/pti-stories/maha-irrigation-scam-acb-puts-onus-on-ajit-pawar-118112800284_1.html",
+          "type": "news",
+          "supports": "\"has revealed major lapses on part of the state's former deputy chief minister Ajit Pawar\"",
+          "checked": true
+        },
+        {
+          "id": "s21",
+          "title": "What happened to the NCP's alleged Rs 70,000 crore scam? Uddhav takes dig at Modi",
+          "outlet": "Deccan Herald (PTI)",
+          "date": "2023-07-11",
+          "url": "https://www.deccanherald.com/india/what-happened-to-the-ncps-alleged-rs-70000-crore-scam-uddhav-takes-dig-at-modi-1235997.html",
+          "type": "news",
+          "supports": "\"What happened to the Rs 70,000 crore scam? Who all will be there on the stage?\"",
+          "checked": true
+        },
+        {
+          "id": "s22",
+          "title": "WATCH: Fadnavis' 2014 'Chakki Peesing & Peesing' Remark On Ajit Pawar Goes Viral Again",
+          "outlet": "Free Press Journal",
+          "date": "2023-07-02",
+          "url": "https://www.freepressjournal.in/india/watch-fadnavis-2014-chakki-peesing-peesing-remark-on-ajit-pawar-goes-viral-again",
+          "type": "news",
+          "supports": "\"An old video of Fadnavis vowing to send Ajit Pawar to jail for his alleged corruption\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=hqMNIm2Vg74",
+          "thumb": "https://i.ytimg.com/vi/hqMNIm2Vg74/hqdefault.jpg",
+          "caption": "TV throwback to Fadnavis's 'chakki' jibe at Ajit Pawar, replayed when the two joined hands.",
+          "credit": "ABP News (YouTube)",
+          "sourcePage": "https://www.youtube.com/watch?v=hqMNIm2Vg74"
+        },
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shri_Devendra_Gangadharrao_Fadnavis.jpg?width=640",
+          "caption": "Devendra Fadnavis, who promised jail for Ajit Pawar in 2014.",
+          "credit": "Wikimedia Commons / Prime Minister's Office / GODL-India",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Shri_Devendra_Gangadharrao_Fadnavis.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "modi-70000-crore-ncp-speech-ajit-pawar-deputy-cm",
+          "why": "Modi used the same Rs 70,000 crore figure in 2023"
+        },
+        {
+          "to": "mscb-bank-case-eow-closure-ajit-pawar",
+          "why": "The other Pawar case that was closed"
+        },
+        {
+          "to": "p-ajit-pawar",
+          "why": "The accused who became Deputy CM"
+        }
+      ],
+      "tags": [
+        "irrigation-scam",
+        "ajit-pawar",
+        "fadnavis",
+        "acb",
+        "maharashtra",
+        "washing-machine"
+      ]
+    },
+    {
+      "id": "mscb-bank-case-eow-closure-ajit-pawar",
+      "chapter": "washing-machine",
+      "headline": "Rs 25,000 crore bank case closed a month after Pawar's death",
+      "dek": "A police FIR named Ajit Pawar, then a district bank director, over Rs 25,000 crore the EOW alleged was lost. The EOW filed a closure report in early 2024, after he joined the BJP-backed government. A special court accepted it on 27 February 2026.",
+      "dateStart": "2019-08",
+      "dateEnd": "2026-04",
+      "where": "Maharashtra",
+      "money": {
+        "crore": 25000,
+        "label": "Rs 25,000 crore of alleged losses in the EOW's FIR"
+      },
+      "evidence": "investigation",
+      "outcome": "buried",
+      "outcomeText": "Court accepted EOW closure Feb 2026. ED money-laundering case closed April 2026.",
+      "whatHappened": [
+        {
+          "text": "The probe began in 2019 on Bombay High Court directives. The EOW alleged Rs 25,000 crore was lost through irregular loans from 2007 to 2017, and named Ajit Pawar, a district bank director.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The EOW first filed a closure report, which the ED later challenged in the Bombay High Court. Pawar was Deputy CM in the Maha Vikas Aghadi government, which did not include BJP.",
+          "sources": [
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "text": "ED's April 2023 chargesheet did not name Pawar. He joined the BJP-backed government on 2 July 2023. The EOW filed a second closure report in January 2024, and the ED challenged it.",
+          "sources": [
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "text": "Pawar died in a plane crash on 28 January 2026. About a month later, on 27 February, a special MP/MLA court accepted the closure, dismissed protest petitions by Anna Hazare and others, and rejected ED's plea to intervene.",
+          "sources": [
+            "s8",
+            "s2",
+            "s6"
+          ]
+        },
+        {
+          "text": "The reasoned order, public on 16 March, found no dishonest or fraudulent intention. On 22 April the court discharged Rohit Pawar and others and closed ED's money-laundering case, since the predicate case had been closed.",
+          "sources": [
+            "s7",
+            "s9"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The special court said no dishonest or fraudulent intention was shown and no offence was made out. Ajit Pawar denied wrongdoing, and ED's own chargesheet in April 2023 did not name him.",
+        "sources": [
+          "s7",
+          "s5"
+        ]
+      },
+      "verdict": "The EOW filed a second closure report after Pawar joined the BJP-backed government in July 2023, and a court accepted it in February 2026. In April 2026 the court also closed the ED's money-laundering case against Rohit Pawar and others.",
+      "timeline": [
+        {
+          "date": "2019",
+          "kind": "probe",
+          "text": "EOW probe begins on Bombay High Court directives.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-04",
+          "kind": "chargesheet",
+          "text": "ED chargesheet in related sugar mill case does not name Pawar.",
+          "source": "s5"
+        },
+        {
+          "date": "2023-07-02",
+          "kind": "switch",
+          "text": "Ajit Pawar joins BJP-backed government as Deputy CM.",
+          "source": "s5"
+        },
+        {
+          "date": "2024-01",
+          "kind": "relief",
+          "text": "EOW files second closure report; ED challenges it.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-02-27",
+          "kind": "verdict",
+          "text": "Special court accepts closure, rejects Hazare petitions and ED plea.",
+          "source": "s6"
+        },
+        {
+          "date": "2026-04-22",
+          "kind": "relief",
+          "text": "Special court discharges Rohit Pawar and others, ED case closed.",
+          "source": "s10"
+        }
+      ],
+      "people": [
+        "p-ajit-pawar",
+        "p-sunetra-pawar",
+        "p-rohit-pawar",
+        "p-narendra-modi",
+        "i-ed",
+        "i-mumbai-eow"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Sugar mills, Pawars, petitions, ED & EOW probe: the many twists and turns in Rs 25,000 crore MSCB scam",
+          "outlet": "ThePrint",
+          "date": "2026-03-01",
+          "url": "https://theprint.in/politics/sugar-mills-pawars-petitions-ed-eow-probe-the-many-twists-turns-in-rs-25000-crore-mscb-scam/2867298/",
+          "type": "news",
+          "supports": "Chronology: HC order 22 Aug 2019, FIR 26 Aug, closure reports Sept 2020 and 1 Mar 2024, ED chargesheets, Rohit Pawar relief in 2025, closure accepted Feb 2026.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Court accepts closure report in Rs 25,000 crore MSC Bank scam case days after Ajit Pawar's death",
+          "outlet": "Free Press Journal",
+          "date": "2026-02-27",
+          "url": "https://www.freepressjournal.in/mumbai/maharashtra-court-accepts-closure-report-in-25000-crore-msc-bank-scam-case-days-after-ajit-pawars-death",
+          "type": "news",
+          "supports": "Judge Mahesh Jadhav accepted the EOW closure on 27 Feb 2026. ED's intervention was rejected. Pawar named in FIR as bank director. Alleged loss Rs 25,000 crore on sugar mill loans 2007-17.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Maharashtra State Cooperative Bank probe closed; ED's case against Rohit Pawar faces uncertain future",
+          "outlet": "Free Press Journal",
+          "date": "2026-02-28",
+          "url": "https://www.freepressjournal.in/amp/mumbai/maharashtra-state-cooperative-bank-probe-closed-eds-case-against-rohit-pawar-faces-uncertain-future",
+          "type": "news",
+          "supports": "EOW closure Sept 2020, resumed Oct 2022, second closure Jan 2024. ED opposed and was rejected. ED filed three complaints and has a High Court challenge pending.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Mumbai EOW files C-summary in bank scam case against Dy CM Ajit Pawar",
+          "outlet": "Business Standard",
+          "date": "2024-03-04",
+          "url": "https://www.business-standard.com/india-news/mumbai-eow-files-c-summary-in-bank-scam-case-against-dy-cm-ajit-pawar-124030400086_1.html",
+          "type": "news",
+          "supports": "Headline shows the EOW filed a C-summary against Dy CM Ajit Pawar by 4 March 2024. Page blocked (403), body not read.",
+          "checked": false
+        },
+        {
+          "id": "s5",
+          "title": "From Adarsh society to cooperatives scams: Why Maharashtra is BJP's biggest laundromat",
+          "outlet": "ThePrint",
+          "date": "2024-02-16",
+          "url": "https://theprint.in/politics/from-adarsh-society-to-cooperatives-scams-why-maharashtra-is-bjps-biggest-laundromat/1968994/",
+          "type": "news",
+          "supports": "ED's April 2023 chargesheet did not name Pawar. EOW closure reports in Oct 2020 and Jan 2024. Pawar split NCP about three months after the chargesheet.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Mumbai court accepts closure report clearing Sunetra Pawar, Ajit Pawar in Rs 25k crore MSCB case",
+          "outlet": "Bar & Bench",
+          "date": "2026-02-27",
+          "url": "https://www.barandbench.com/news/mumbai-court-accepts-closure-report-clearing-sunetra-pawar-ajit-pawar-in-25k-crore-mscb-case",
+          "type": "news",
+          "supports": "Special court accepted the closure on 27 Feb 2026 and dismissed protest petitions by Anna Hazare and others and an ED intervention plea.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "No fraudulent intention, says court while accepting closure report in MSCB scam",
+          "outlet": "ThePrint (PTI)",
+          "date": "2026-03-16",
+          "url": "https://theprint.in/india/no-fraudulent-intention-says-court-while-accepting-closure-report-in-mscb-scam/2880784",
+          "type": "news",
+          "supports": "Reasoned order made public 16 Mar 2026. Over 20 protest petitions rejected. No offence made out. Closure report was filed 27 Feb.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Ajit Pawar, four others die in plane crash",
+          "outlet": "Scroll.in",
+          "date": "2026-01-28",
+          "url": "https://scroll.in/latest/1090312/scroll_in",
+          "type": "news",
+          "supports": "Ajit Pawar died in a plane crash at Baramati on 28 January 2026. Listed in search results; page not opened.",
+          "checked": false
+        },
+        {
+          "id": "s9",
+          "title": "Mumbai: Special court discharges Rohit Pawar, others in MSC Bank fraud case; ED money laundering probe closed",
+          "outlet": "Free Press Journal",
+          "date": "2026-04-22",
+          "url": "https://www.freepressjournal.in/amp/mumbai/mumbai-special-court-discharges-rohit-pawar-others-in-msc-bank-fraud-case-ed-money-laundering-probe-closed",
+          "type": "news",
+          "supports": "On 22 April 2026 a special court discharged Rohit Pawar, Prajakt Tanpure, Subhash Deshmukh and others because the predicate case was closed. ED money-laundering case closed.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "Court accepts closure report in Maharashtra State Co-operative Bank case involving Ajit Pawar",
+          "outlet": "ThePrint",
+          "date": "2026-02-27",
+          "url": "https://theprint.in/india/court-accepts-closure-report-in-maharashtra-state-co-operative-bank-case-involving-ajit-pawar/2865782",
+          "type": "news",
+          "supports": "Special judge Mahesh Jadhav accepted the EOW closure on Friday 27 Feb 2026 and rejected protest petitions. Describes Pawar as late.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Mumbai: EOW And ED Clash Over Closure Of ₹25,000 Crore MSCB Scam Case, Special Court To Decide",
+          "outlet": "Free Press Journal",
+          "date": "2024-06-28",
+          "url": "https://www.freepressjournal.in/amp/mumbai/mumbai-eow-and-ed-clash-over-closure-of-25000-crore-mscb-scam-case-special-court-to-decide",
+          "type": "news",
+          "supports": "\"The EOW of the Mumbai Police had in September, 2020\"",
+          "checked": true
+        },
+        {
+          "id": "s21",
+          "title": "Mumbai: Special Court Discharges Rohit Pawar, Others In MSC Bank Fraud Case; ED Money Laundering Probe Closed",
+          "outlet": "Free Press Journal",
+          "date": "2026-04-22",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-special-court-discharges-rohit-pawar-others-in-msc-bank-fraud-case-ed-money-laundering-probe-closed",
+          "type": "news",
+          "supports": "\"The decision follows acceptance of the EOW's closure report.\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shri_Ajit_Anantrao_Pawar.jpg?width=640",
+          "caption": "Ajit Pawar, named in the 2019 FIR. Died on 28 January 2026.",
+          "credit": "Wikimedia Commons / Prime Minister's Office / GODL-India",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Shri_Ajit_Anantrao_Pawar.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "modi-70000-crore-ncp-speech-ajit-pawar-deputy-cm",
+          "why": "Modi named this case in June 2023"
+        },
+        {
+          "to": "ajit-pawar-irrigation-scam-fadnavis-acb",
+          "why": "The other Pawar case that ended without charges"
+        },
+        {
+          "to": "indian-express-25-leaders-23-relief",
+          "why": "Pawar is on the Indian Express list"
+        }
+      ],
+      "tags": [
+        "mscb",
+        "cooperative-bank",
+        "eow",
+        "closure-report",
+        "ajit-pawar",
+        "ed",
+        "maharashtra"
+      ]
+    },
+    {
+      "id": "praful-patel-air-india-cbi-closure-ed-attachment-quashed",
+      "chapter": "washing-machine",
+      "headline": "Eight months after Patel switched, CBI filed to close Air India case.",
+      "dek": "Praful Patel sided with Ajit Pawar on 2 July 2023. CBI filed a closure report in its 2017 Air India aircraft-leasing case on 19 March 2024. A tribunal also quashed ED's attachment of seven properties worth nearly Rs 180 crore in June 2024.",
+      "dateStart": "2012",
+      "dateEnd": "2024-06",
+      "where": "Maharashtra",
+      "money": {
+        "crore": 180,
+        "label": "Rs 180 crore of Patel family property attached by ED, quashed in June 2024"
+      },
+      "evidence": "investigation",
+      "outcome": "buried",
+      "outcomeText": "CBI closure report filed March 2024. Tribunal quashed ED attachment in June 2024.",
+      "whatHappened": [
+        {
+          "text": "In 2012 the NGO CPIL went to the Supreme Court alleging Patel and Air India leased aircraft without route studies while he was civil aviation minister (2004-11). After a Supreme Court direction, CBI registered four cases in 2017.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Patel was not named as an accused in any FIR or chargesheet. CBI and ED questioned him in the Deepak Talwar case, and ED's chargesheet called Talwar his friend.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "ED summoned Patel in 2019. In July 2022 it provisionally attached his family's floors in Ceejay House.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "Around 2 July 2023 Patel went with Ajit Pawar's faction. Patel was not sworn in as a minister. Sharad Pawar expelled him for anti-party activities.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "CBI filed a closure report on 19 March 2024 in the aircraft-leasing conspiracy FIR, saying no evidence of corruption was found. The court summoned the investigating officer for 15 April. The Indian Express counted this as relief after the switch.",
+          "sources": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "text": "In an order dated 3 June 2024 the PMLA Appellate Tribunal quashed ED's attachment of seven properties worth nearly Rs 180 crore. It found double attachment and ulterior motive.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "In February 2026 a Special CBI court at Rouse Avenue noted the closure report and fixed it for consideration on 12 March 2026. The reports read do not say whether it accepted the report.",
+          "sources": [
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Patel was never named an accused by CBI. The tribunal found the ED attachment double and had an ulterior motive, since land in the same building had been settled with Mirchi's wife.",
+        "sources": [
+          "s1",
+          "s3"
+        ]
+      },
+      "verdict": "CBI filed a closure report eight months after Patel switched sides. The tribunal ruled only on double attachment and ulterior motive, and ED had held the property for about two years.",
+      "timeline": [
+        {
+          "date": "2012",
+          "kind": "probe",
+          "text": "CPIL petition to Supreme Court on Air India aircraft leasing.",
+          "source": "s1"
+        },
+        {
+          "date": "2017",
+          "kind": "probe",
+          "text": "CBI registers four cases on the aviation ministry's conduct.",
+          "source": "s1"
+        },
+        {
+          "date": "2019",
+          "kind": "probe",
+          "text": "ED summons Patel in a money-laundering probe.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-07",
+          "kind": "raid",
+          "text": "ED provisionally attaches Patel family floors in Ceejay House.",
+          "source": "s2"
+        },
+        {
+          "date": "2023-07-02",
+          "kind": "switch",
+          "text": "Patel goes with Ajit Pawar's NCP faction.",
+          "source": "s4"
+        },
+        {
+          "date": "2024-03-19",
+          "kind": "relief",
+          "text": "CBI files closure report in Air India leasing case.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-06-03",
+          "kind": "relief",
+          "text": "Appellate Tribunal quashes ED attachment of Rs 180 crore.",
+          "source": "s3"
+        },
+        {
+          "date": "2026-02-25",
+          "kind": "probe",
+          "text": "Special CBI court notes closure report, fixes March 12 hearing.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "p-praful-patel",
+        "p-ajit-pawar",
+        "i-cbi",
+        "i-ed"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "CBI closes Air India corruption case against Praful Patel, Ajit Pawar-led NCP MP",
+          "outlet": "ThePrint",
+          "date": "2024-03-28",
+          "url": "https://theprint.in/india/cbi-closes-air-india-corruption-case-against-praful-patel-ajit-pawar-led-ncp-mp/2018968/",
+          "type": "news",
+          "supports": "Closure report filed 19 March 2024 in the 2017 leasing case. Patel not named in any FIR or chargesheet. Court summoned the investigating officer for 15 April.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "ED investigating prominent NCP leaders who switched sides with Ajit Pawar",
+          "outlet": "Free Press Journal",
+          "date": "2023-07-03",
+          "url": "https://www.freepressjournal.in/mumbai/ed-investigating-prominent-ncp-leaders-who-switched-sides-with-ajit-pawar",
+          "type": "news",
+          "supports": "ED questioned Patel in October 2019 and provisionally attached Ceejay House floors in July 2022. The adjudicating authority later confirmed the attachment.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "'Ulterior motive': tribunal order quashing ED attachment of NCP MP Praful Patel's Rs 180 cr properties",
+          "outlet": "ThePrint",
+          "date": "2024-06-10",
+          "url": "https://theprint.in/judiciary/ulterior-motive-tribunal-order-quashing-ed-attachment-of-ncp-mp-praful-patels-rs-180-cr-properties/2123676/",
+          "type": "news",
+          "supports": "PMLA Appellate Tribunal order of 3 June 2024 quashed attachment of seven properties near Rs 180 crore, citing double attachment. Whether ED appealed is not stated.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Praful Patel",
+          "outlet": "Wikipedia (lead to primary reports)",
+          "date": "2023-07-02",
+          "url": "https://en.wikipedia.org/wiki/Praful_Patel",
+          "type": "news",
+          "supports": "NCP working president from June 2023 and vice president until 2 July 2023. Used for dates only.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "23 out of 25 Opposition leaders who joined BJP fold since 2014 let off by central agencies: Report",
+          "outlet": "Scroll.in",
+          "date": "2024-04-03",
+          "url": "https://scroll.in/latest/1066155/scroll_in",
+          "type": "news",
+          "supports": "Relays the Indian Express finding that CBI closed Patel's Air India case about eight months after he joined Ajit Pawar's NCP faction.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Before they joined Shinde camp, Ajit Pawar, Bhujbal, Patel and Mushrif were under ED scanner",
+          "outlet": "Newslaundry",
+          "date": "2023-07-05",
+          "url": "https://www.newslaundry.com/2023/07/05/2023/07/03/before-they-joined-shinde-camp-ajit-pawar-bhujbal-patel-and-mushrif-were-under-ed-scanner",
+          "type": "news",
+          "supports": "Patel joined the Shinde camp without being sworn in. Sharad Pawar expelled him. ED summoned him in June 2019 in the aviation deal matter and named Talwar's friendship in a chargesheet.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "CBI court takes note of closure report in Air India leasing case",
+          "outlet": "Asianet Newsable",
+          "date": "2026-02-25",
+          "url": "https://newsable.asianetnews.com/india/air-india-leasing-case-cbi-court-notes-closure-report-issues-notice-articleshow-dp0bdqr",
+          "type": "news",
+          "supports": "Special CBI court at Rouse Avenue noted the closure report, issued notice to CPIL, and fixed 12 March 2026 for consideration.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Iqbal Mirchi Case: ED attaches four floors of former Minister Praful Patel's Worli property",
+          "outlet": "Free Press Journal",
+          "date": "2023-02-08",
+          "url": "https://www.freepressjournal.in/mumbai/iqbal-mirchi-case-ed-attaches-four-floors-of-former-minister-praful-patels-worli-property",
+          "type": "news",
+          "supports": "\"Patel and his family's four floors at the Ceejay House, including his 15th-floor residence\"",
+          "checked": true
+        },
+        {
+          "id": "s21",
+          "title": "NCP leader Sharad Pawar appoints Supriya Sule, Praful Patel as new working presidents",
+          "outlet": "Business Today",
+          "date": "2023-06-10",
+          "url": "https://www.businesstoday.in/latest/politics/story/ncp-leader-sharad-pawar-appoints-supriya-sule-praful-patel-as-new-working-presidents-385062-2023-06-10",
+          "type": "news",
+          "supports": "\"NCP leader Sharad Pawar appoints Supriya Sule, Praful Patel as new working presidents\"",
+          "checked": true
+        },
+        {
+          "id": "s22",
+          "title": "ED questions Praful Patel for 12 hours in money laundering case",
+          "outlet": "Business Standard (PTI)",
+          "date": "2019-10-18",
+          "url": "https://www.business-standard.com/article/pti-stories/praful-patel-questioned-by-ed-leaves-after-12-hours-119101801592_1.html",
+          "type": "news",
+          "supports": "\"NCP leader Praful Patel was questioned by the Enforcement Directorate (ED) for nearly 12 hours\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Praful_Patel_addressing_at_the_presentation_ceremony_of_the_MoU_Excellence_Awards_%26_SCOPE_Excellence_Awards_for_the_year_2009-10,_in_New_Delhi_on_January_31,_2012.jpg?width=640",
+          "caption": "Praful Patel in 2012, when he was Union Heavy Industries minister.",
+          "credit": "Wikimedia Commons / Ministry of Heavy Industries / GODL-India",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Praful_Patel_addressing_at_the_presentation_ceremony_of_the_MoU_Excellence_Awards_%26_SCOPE_Excellence_Awards_for_the_year_2009-10,_in_New_Delhi_on_January_31,_2012.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "indian-express-25-leaders-23-relief",
+          "why": "Patel's closure is the Indian Express's lead example"
+        },
+        {
+          "to": "modi-70000-crore-ncp-speech-ajit-pawar-deputy-cm",
+          "why": "Same 2 July 2023 split"
+        },
+        {
+          "to": "p-praful-patel",
+          "why": "The leader involved"
+        }
+      ],
+      "tags": [
+        "praful-patel",
+        "air-india",
+        "cbi",
+        "ceejay-house",
+        "ed",
+        "pmla-tribunal",
+        "washing-machine"
+      ]
+    },
+    {
+      "id": "ashok-chavan-adarsh-modi-barb-to-bjp-rajya-sabha",
+      "chapter": "washing-machine",
+      "headline": "Modi reportedly mocked Chavan as 'Adarsh candidate'. BJP nominated him in 2024.",
+      "dek": "Ashok Chavan resigned as Congress Chief Minister over the Adarsh housing scam in 2010. Modi mocked him on that score in 2014. Chavan joined the BJP on February 2024 and was nominated to the Rajya Sabha the next day.",
+      "dateStart": "2010-11",
+      "dateEnd": "2024-04",
+      "where": "Maharashtra",
+      "evidence": "court",
+      "outcome": "rewarded",
+      "outcomeText": "Joined BJP 13 Feb 2024 and was nominated to the Rajya Sabha. Sanction quashed 2017.",
+      "whatHappened": [
+        {
+          "text": "Chavan resigned as Chief Minister in 2010 over the Adarsh Housing Society scam in Mumbai. CBI chargesheeted him in July 2012 for conspiracy and corruption.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "An earlier Governor refused to sanction his prosecution. Governor C. Vidyasagar Rao granted sanction on 4 February 2016, under the Fadnavis government, after CBI brought fresh material.",
+          "sources": [
+            "s1",
+            "s3",
+            "s9"
+          ]
+        },
+        {
+          "text": "At Nanded in March 2014 Modi called Congress shameless. Congress had said no law stopped Chavan contesting. Modi promised special courts to decide cases against politicians within a year.",
+          "sources": [
+            "s7",
+            "s1"
+          ]
+        },
+        {
+          "text": "On 22 December 2017 the Bombay High Court set aside the 2016 sanction. It held CBI had put no fresh admissible evidence before the Governor, and that the Patil Commission report could not serve as such.",
+          "sources": [
+            "s9",
+            "s3"
+          ]
+        },
+        {
+          "text": "Chavan quit Congress on 12 February 2024 and joined the BJP on 13 February. He called Adarsh a political accident. BJP named him a Rajya Sabha candidate on 14 February.",
+          "sources": [
+            "s1",
+            "s4",
+            "s5",
+            "s10"
+          ]
+        },
+        {
+          "text": "As of April 2024 the demolition and regularisation pleas on the Adarsh building were pending in the Supreme Court. ThePrint did not report any move to revive the CBI case against Chavan.",
+          "sources": [
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Chavan called Adarsh a political accident. The High Court found in 2017 that the 2016 sanction rested on no admissible fresh evidence, years before he joined the BJP.",
+        "sources": [
+          "s1",
+          "s3",
+          "s5"
+        ]
+      },
+      "verdict": "Modi reportedly mocked Chavan over Adarsh in 2014. The High Court quashed the sanction in 2017, and in 2024 the same party nominated him for the Rajya Sabha a day after he joined.",
+      "timeline": [
+        {
+          "date": "2010-11",
+          "kind": "event",
+          "text": "Chavan resigns as Chief Minister over Adarsh scam.",
+          "source": "s1"
+        },
+        {
+          "date": "2012-07",
+          "kind": "chargesheet",
+          "text": "CBI chargesheet accuses Chavan of conspiracy and corruption.",
+          "source": "s1"
+        },
+        {
+          "date": "2014-03",
+          "kind": "statement",
+          "text": "Modi at Nanded: Congress 'shameless' for fielding Chavan; promises special courts.",
+          "source": "s7"
+        },
+        {
+          "date": "2016-02-04",
+          "kind": "probe",
+          "text": "Governor grants CBI sanction to prosecute Chavan.",
+          "source": "s9"
+        },
+        {
+          "date": "2017-12-22",
+          "kind": "relief",
+          "text": "Bombay High Court quashes the sanction.",
+          "source": "s9"
+        },
+        {
+          "date": "2024-02-13",
+          "kind": "switch",
+          "text": "Chavan joins BJP a day after quitting Congress.",
+          "source": "s4"
+        },
+        {
+          "date": "2024-02-14",
+          "kind": "contract",
+          "text": "BJP names Chavan Rajya Sabha candidate.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-ashok-chavan",
+        "p-narendra-modi",
+        "p-devendra-fadnavis"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "From Adarsh society to cooperatives scams: Why Maharashtra is BJP's biggest laundromat",
+          "outlet": "ThePrint",
+          "date": "2024-02-16",
+          "url": "https://theprint.in/politics/from-adarsh-society-to-cooperatives-scams-why-maharashtra-is-bjps-biggest-laundromat/1968994/",
+          "type": "news",
+          "supports": "Chavan's CBI chargesheet (July 2012), Feb 2016 sanction under Fadnavis, HC quash, Modi's 2014 'Adarsh candidate' barb at Nanded, Feb 2024 switch.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Adarsh Housing Society scam",
+          "outlet": "Wikipedia (lead to primary reports)",
+          "date": "2024-04-01",
+          "url": "https://en.wikipedia.org/wiki/Adarsh_Housing_Society_scam",
+          "type": "news",
+          "supports": "Used only to locate sources. Timeline of commission report, 2013 governor refusal and 2016 sanction.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Why Bombay HC set aside Guv's sanction against Ashok Chavan in Adarsh scam case",
+          "outlet": "LiveLaw",
+          "date": "2017-12-22",
+          "url": "https://www.livelaw.in/bombay-hc-set-aside-guvs-sanction-ashok-chavan-adarsh-scam-case-read-judgment",
+          "type": "news",
+          "supports": "Bench of Justices Ranjit More and S.S. Jadhav set aside the 4 Feb 2016 sanction. No fresh admissible evidence. The Patil Commission report was not admissible.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "'Taking Modi's inspiration': Ashok Chavan joins BJP, may be nominated for Rajya Sabha polls",
+          "outlet": "ThePrint",
+          "date": "2024-02-13",
+          "url": "https://theprint.in/politics/day-after-quitting-congress-ashok-chavan-announces-he-will-join-bjp-new-beginning-of-my-career/1964446/",
+          "type": "news",
+          "supports": "Chavan formally joined BJP on 13 Feb 2024, a day after resigning from Congress. Fadnavis spoke at the induction.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Defectors, homegrown workers, caste: political messaging behind parties' Maharashtra RS picks",
+          "outlet": "ThePrint",
+          "date": "2024-02-14",
+          "url": "https://theprint.in/politics/defectors-homegrown-workers-caste-political-messaging-behind-parties-maharashtra-rs-picks/1966378/",
+          "type": "news",
+          "supports": "BJP declared Chavan a Rajya Sabha candidate on 14 Feb 2024. A BJP source said his seat was part of negotiations when he left Congress.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Demolition, regularisation pleas pending: Chavan moves on, but Mumbai's Adarsh society languishes",
+          "outlet": "ThePrint",
+          "date": "2024-04-20",
+          "url": "https://theprint.in/india/demolition-regularisation-pleas-pending-chavan-moves-on-but-mumbais-adarsh-society-languishes/2048404/",
+          "type": "news",
+          "supports": "Status of Adarsh litigation in April 2024. HC ruled for Chavan on the sanction. Building pleas pending in Supreme Court.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Narendra Modi for special courts on netas",
+          "outlet": "Deccan Chronicle",
+          "date": "2014-03-31",
+          "url": "https://www.deccanchronicle.com/amp/140331/nation-politics/article/narendra-modi-special-courts-netas",
+          "type": "news",
+          "supports": "Nanded rally of 30 March 2014. Modi called Congress shameless for fielding Chavan, promised special courts for cases against politicians, and said he would not differentiate between opposition and ruling party leaders.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Will you put Ashok Chavan in jail as promised? Congress asks PM Modi",
+          "outlet": "National Herald",
+          "date": "2024-04-20",
+          "url": "https://www.nationalheraldindia.com/amp/story/politics/will-you-put-ashok-chavan-in-jail-as-promised-congress-asks-pm-modi",
+          "type": "news",
+          "supports": "Jairam Ramesh of Congress alleged Modi promised in 2014 to jail Chavan within six months. This is Ramesh's account of the speech, not a verified quote.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Ashok Shankarrao Chavan v. His Excellency Shri Ch. Vidyasagar Rao, Writ Petition 776 of 2016 (judgment of 22 December 2017)",
+          "outlet": "Bombay High Court (via Indian Kanoon)",
+          "date": "2017-12-22",
+          "url": "https://indiankanoon.org/doc/47015928/",
+          "type": "court",
+          "supports": "Bench of Ranjit More and S. S. Jadhav quashed the Governor's 4 February 2016 sanction to prosecute Chavan, finding no fresh admissible material.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "Rajya Sabha polls 2024: BJP nominates Ashok Chavan",
+          "outlet": "Business Today",
+          "date": "2024-02-14",
+          "url": "https://www.businesstoday.in/india/story/rajya-sabha-polls-2024-bjp-nominates-ashok-chavan-shiv-sena-fields-milind-deora-from-maharashtra-417480-2024-02-14",
+          "type": "news",
+          "supports": "BJP nominated Ashok Chavan for the Rajya Sabha on 14 Feb 2024. This is the nomination, not the election result.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Day after quitting Congress, former Maharashtra Chief Minister Ashok Chavan joins BJP",
+          "outlet": "Scroll.in",
+          "date": "2024-02-13",
+          "url": "https://scroll.in/latest/1063628/day-after-quitting-congress-former-maharashtra-chief-minister-ashok-chavan-joins-bjp",
+          "type": "news",
+          "supports": "\"A day after quitting the Congress, former Maharashtra Chief Minister Ashok Chavan on Tuesday joined the Bharatiya Janata Party.\"",
+          "checked": true
+        },
+        {
+          "id": "s21",
+          "title": "Guv refuses to sanction Chavan's prosecution",
+          "outlet": "Deccan Herald",
+          "date": "2013-12-19",
+          "url": "https://www.deccanherald.com/india/guv-refuses-sanction-chavans-prosecution-2300480",
+          "type": "news",
+          "supports": "\"Governor K Sankaranarayanan has refused to sanction his prosecution.\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ashok_Chavan_With_Coat.jpeg?width=640",
+          "caption": "Ashok Chavan, former Maharashtra Chief Minister, joined BJP on February 2024.",
+          "credit": "Wikimedia Commons / Ministry of Ports, Shipping and Waterways / GODL-India",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Ashok_Chavan_With_Coat.jpeg"
+        },
+        {
+          "type": "document",
+          "url": "https://indiankanoon.org/doc/47015928/",
+          "caption": "Bombay High Court judgment of 22 December 2017 quashing the Governor's sanction to prosecute Ashok Chavan in the Adarsh case.",
+          "credit": "Bombay High Court"
+        }
+      ],
+      "links": [
+        {
+          "to": "indian-express-25-leaders-23-relief",
+          "why": "Chavan is on the Indian Express list of 25"
+        },
+        {
+          "to": "p-ashok-chavan",
+          "why": "The leader involved"
+        }
+      ],
+      "tags": [
+        "ashok-chavan",
+        "adarsh",
+        "cbi",
+        "rajya-sabha",
+        "congress-to-bjp",
+        "washing-machine"
+      ]
+    },
+    {
+      "id": "indian-express-25-leaders-23-relief",
+      "chapter": "washing-machine",
+      "headline": "25 probed leaders joined BJP's side. 23 cases closed or stalled.",
+      "dek": "The Indian Express found in April 2024 that 25 opposition politicians facing central agency scrutiny had joined the BJP or its allies since 2014. In 23 of those cases the probe was closed or stalled. Many of the names are from Maharashtra.",
+      "dateStart": "2014",
+      "dateEnd": "2024-04",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "buried",
+      "outcomeText": "Three cases closed, 20 stalled, two with no sign of relief.",
+      "whatHappened": [
+        {
+          "text": "The Indian Express reported on 3 April 2024 that 25 prominent opposition politicians facing central agency action had joined the BJP or an NDA partner since 2014. It found the probe against 23 of them closed or stalled.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Other reports of the story say three cases were closed and 20 had stalled. For Jyoti Mirdha and YS Chowdary the paper found no sign of either.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "By party: ten Congress, four NCP, four Shiv Sena, three Trinamool, two TDP, one Samajwadi Party, one YSRCP. Six switched just before the 2024 Lok Sabha polls.",
+          "sources": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "The Maharashtra names include Ajit Pawar, Praful Patel, Chhagan Bhujbal, Hasan Mushrif, Ashok Chavan, Yamini and Yashwant Jadhav, Bhavana Gawali and Pratap Sarnaik. Most action traces to the 2022 fall of the MVA government and the party splits.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 30 March 2014, Modi had promised special courts to dispose of cases against politicians within a year. He said he would not differentiate between opposition and ruling party leaders.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "The Indian Express reported that CBI, ED and Income Tax did not respond to its questions. It quoted a CBI official saying probes are 'based on evidence'.",
+          "sources": [
+            "s1"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "CBI, ED and Income Tax did not respond on the record to the Indian Express, but a CBI official said all probes are 'based on evidence'. Deputy CM Fadnavis said in a May 2024 interview that alliances are political arrangements that do not bear on corruption charges. Courts quashed or discharged some Maharashtra cases on law, including Chavan's sanction in 2017 and Bhujbal's 2021 discharge.",
+        "sources": [
+          "s1",
+          "s4",
+          "s6"
+        ]
+      },
+      "verdict": "The Indian Express counted 23 of 25 switching leaders with closed or stalled cases, which does not prove a causal link. Courts ruled on some of them on legal grounds, including Chavan in 2017 and Bhujbal in 2021.",
+      "timeline": [
+        {
+          "date": "2014-03",
+          "kind": "statement",
+          "text": "Modi promises special courts for cases against politicians.",
+          "source": "s5"
+        },
+        {
+          "date": "2022",
+          "kind": "event",
+          "text": "MVA government toppled, and Sena split. Indian Express ties most action to it.",
+          "source": "s2"
+        },
+        {
+          "date": "2023-07-02",
+          "kind": "switch",
+          "text": "NCP splits. Ajit Pawar, Patel, Mushrif, Bhujbal go with him.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-03-19",
+          "kind": "relief",
+          "text": "CBI files closure report in Praful Patel's Air India case.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-04-03",
+          "kind": "report",
+          "text": "Indian Express publishes its 25 leaders, 23 relief investigation.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "p-ajit-pawar",
+        "p-praful-patel",
+        "p-ashok-chavan",
+        "p-hasan-mushrif",
+        "p-pratap-sarnaik",
+        "p-bhavana-gawali",
+        "p-yamini-jadhav",
+        "p-yashwant-jadhav",
+        "p-chhagan-bhujbal",
+        "p-narendra-modi",
+        "p-devendra-fadnavis"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Since 2014, 25 Opposition leaders facing corruption probe crossed over to BJP, 23 of them got reprieve",
+          "outlet": "The Indian Express",
+          "date": "2024-04-03",
+          "url": "https://indianexpress.com/article/express-exclusive/since-2014-25-opposition-leaders-facing-corruption-probe-crossed-over-to-bjp-23-of-them-got-reprieve-9247737/",
+          "type": "investigation",
+          "supports": "The original investigation. URL taken from Scroll's report of it. The site blocked automated fetching, so the article itself was not read.",
+          "checked": false
+        },
+        {
+          "id": "s2",
+          "title": "23 out of 25 Opposition leaders who joined BJP fold since 2014 let off by central agencies: Report",
+          "outlet": "Scroll.in",
+          "date": "2024-04-03",
+          "url": "https://scroll.in/latest/1066155/scroll_in",
+          "type": "news",
+          "supports": "Relays the Indian Express numbers: 25 leaders, 23 let off, party breakdown, names, six switches before 2024 polls, no agency response in the piece.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "23 Opposition leaders found reprieve from corruption cases after joining BJP since 2014: Report",
+          "outlet": "Asianet Newsable",
+          "date": "2024-04-03",
+          "url": "https://newsable.asianetnews.com/india/23-opposition-leaders-found-reprieve-from-corruption-cases-after-joining-bjp-report-sbd2mj",
+          "type": "news",
+          "supports": "Relays the story: 3 cases closed, 20 stalled, Mirdha and Chowdary not let off. The summary is internally inconsistent on totals.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Why Kirit Somaiya, Maharashtra BJP's anti-corruption crusader, is miffed with his party",
+          "outlet": "ThePrint",
+          "date": "2024-09-14",
+          "url": "https://theprint.in/politics/why-kirit-somaiya-maharashtra-bjps-anti-corruption-crusader-is-miffed-with-his-party/2266976/",
+          "type": "news",
+          "supports": "Reports Fadnavis's May 2024 interview line that alliances are political arrangements that do not bear on corruption charges.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Narendra Modi for special courts on netas",
+          "outlet": "Deccan Chronicle",
+          "date": "2014-03-31",
+          "url": "https://www.deccanchronicle.com/amp/140331/nation-politics/article/narendra-modi-special-courts-netas",
+          "type": "news",
+          "supports": "At Nanded in March 2014 Modi promised special courts for cases against politicians and said he would not differentiate between opposition and ruling party.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Why Maharashtra is BJP's biggest laundromat",
+          "outlet": "ThePrint",
+          "date": "2024-02-16",
+          "url": "https://theprint.in/politics/from-adarsh-society-to-cooperatives-scams-why-maharashtra-is-bjps-biggest-laundromat/1968994/",
+          "type": "news",
+          "supports": "Case-by-case record for Maharashtra leaders: Chavan, Pawar, Patel, Mushrif, Sarnaik, Gawali, Jadhavs, Bhujbal and others, with dates.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "ajit-pawar-irrigation-scam-fadnavis-acb",
+          "why": "Ajit Pawar's irrigation case"
+        },
+        {
+          "to": "praful-patel-air-india-cbi-closure-ed-attachment-quashed",
+          "why": "The Indian Express's lead example"
+        },
+        {
+          "to": "ashok-chavan-adarsh-modi-barb-to-bjp-rajya-sabha",
+          "why": "Congress to BJP, Rajya Sabha seat"
+        },
+        {
+          "to": "kirit-somaiya-accused-then-joined-ruling-side",
+          "why": "The BJP leader who made many of these accusations"
+        }
+      ],
+      "tags": [
+        "indian-express",
+        "washing-machine",
+        "25-leaders",
+        "23-relief",
+        "maharashtra",
+        "national-pattern"
+      ]
+    },
+    {
+      "id": "ajit-pawar-benami-properties-released-after-oath",
+      "chapter": "washing-machine",
+      "headline": "Tribunal frees Rs 1,000 crore Pawar properties a day after oath",
+      "dek": "In October 2021 the Income Tax department raided Ajit Pawar's family and attached properties worth about Rs 1,000 crore as benami. In early December 2024, right after he was sworn in as Deputy CM again, a tribunal dismissed the tax department's appeal and the properties were released.",
+      "dateStart": "2021-10",
+      "dateEnd": "2024-12",
+      "where": "Maharashtra",
+      "money": {
+        "crore": 1000,
+        "label": "Rs 1,000 crore of properties attached by the Income Tax department as benami"
+      },
+      "evidence": "investigation",
+      "outcome": "buried",
+      "outcomeText": "Appellate tribunal dismissed the tax department's appeal. Properties released December 2024.",
+      "whatHappened": [
+        {
+          "text": "On 7 October 2021 the Income Tax department raided locations linked to Ajit Pawar's family. It attached properties under the Benami Act, including a Satara sugar factory, a Delhi flat and a Goa resort, valued at over Rs 1,000 crore.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 2 July 2023 Pawar joined the BJP-backed Shinde government. After the November 2024 election he was sworn in as Deputy CM again, in Fadnavis's new government.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "Reports of 7 and 8 December 2024 said the Appellate Tribunal for benami property had dismissed the tax department's appeal against Pawar, his wife Sunetra and son Parth. Scroll dates the order to Friday 6 December.",
+          "sources": [
+            "s1",
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "text": "The tribunal found no material to show the Pawars were beneficial owners. It said there was no evidence that they moved funds to buy benami property. The department then released the properties.",
+          "sources": [
+            "s2",
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Pawar's lawyer Prashant Patil said the charges were baseless and motivated and that every transaction went through banking channels. The tribunal found the tax department could not show the Pawars were beneficial owners.",
+        "sources": [
+          "s2",
+          "s5"
+        ]
+      },
+      "verdict": "The central tax department lost its own appeal, and the result came out the day after Pawar was sworn in as Deputy CM. The order rests on a finding of no evidence.",
+      "timeline": [
+        {
+          "date": "2021-10-07",
+          "kind": "raid",
+          "text": "Income Tax raids on Ajit Pawar's family locations.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-07-02",
+          "kind": "switch",
+          "text": "Pawar becomes Deputy CM in BJP-backed government.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-12-05",
+          "kind": "contract",
+          "text": "Pawar sworn in as Deputy CM again.",
+          "source": "s4"
+        },
+        {
+          "date": "2024-12-06",
+          "kind": "relief",
+          "text": "Appellate tribunal dismisses I-T appeal. Reported 7 December.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-12-07",
+          "kind": "report",
+          "text": "Scroll and Free Press Journal report assets of Rs 1,000 crore released.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "p-ajit-pawar",
+        "p-sunetra-pawar",
+        "p-devendra-fadnavis",
+        "i-income-tax"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Day after returning as deputy CM, Ajit Pawar's assets worth Rs 1,000 crore cleared in benami case",
+          "outlet": "Scroll.in",
+          "date": "2024-12-07",
+          "url": "https://scroll.in/latest/1076542",
+          "type": "news",
+          "supports": "Tribunal dismissed 2021 benami charges for insufficient evidence. Order dated Friday 6 Dec 2024 per Scroll. I-T raids on 7 Oct 2021. Properties released.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Days after oath, Ajit Pawar gets relief in Rs 1,000 cr assets case",
+          "outlet": "The Tribune (IANS)",
+          "date": "2024-12-08",
+          "url": "https://www.tribuneindia.com/news/days-after-oath-ajit-pawar-gets-relief-in-1000-cr-assets-case",
+          "type": "news",
+          "supports": "Tribunal found no evidence the Pawar family moved funds to buy benami property. Properties of over Rs 1,000 crore attached in 2021 were cleared. Pawar's lawyer rejected the charges.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "2023 Nationalist Congress Party split",
+          "outlet": "Wikipedia (lead to primary reports)",
+          "date": "2023-07-02",
+          "url": "https://en.wikipedia.org/wiki/2023_Nationalist_Congress_Party_split",
+          "type": "news",
+          "supports": "Used for the 2 July 2023 date only.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Ajit Pawar",
+          "outlet": "Wikipedia (lead to primary reports)",
+          "date": "2024-12-05",
+          "url": "https://en.wikipedia.org/wiki/Ajit_Pawar",
+          "type": "news",
+          "supports": "Cites a Hindu article of 5 December 2024 on his record as Deputy CM. Used to date the new oath.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Maharashtra: DCM Ajit Pawar gets relief in benami property case as tribunal dismisses appeal",
+          "outlet": "Free Press Journal",
+          "date": "2024-12-07",
+          "url": "https://www.freepressjournal.in/mumbai/maharashtra-dcm-ajit-pawar-gets-relief-in-benami-property-case-as-it-tribunal-dismisses-appeal",
+          "type": "news",
+          "supports": "Tribunal dismissed the tax department's appeal against Ajit, Sunetra and Parth Pawar. No material to prove beneficial ownership. Ruling came a day after the oath.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "'Maha' drama: Devendra Fadnavis takes oath as CM",
+          "outlet": "Deccan Herald",
+          "date": "2019-11-23",
+          "url": "https://www.deccanherald.com/elections/maha-drama-devendra-fadnavis-takes-oath-as-cm-779016.html",
+          "type": "news",
+          "supports": "\"sworn in Fadnavis and Pawar at 8 am in Raj Bhavan\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shri_Ajit_Anantrao_Pawar.jpg?width=640",
+          "caption": "Ajit Pawar, sworn in as Deputy CM again in December 2024.",
+          "credit": "Wikimedia Commons / Prime Minister's Office / GODL-India",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Shri_Ajit_Anantrao_Pawar.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "mscb-bank-case-eow-closure-ajit-pawar",
+          "why": "Another Pawar case that ended after the switch"
+        },
+        {
+          "to": "ajit-pawar-irrigation-scam-fadnavis-acb",
+          "why": "The irrigation case"
+        },
+        {
+          "to": "indian-express-25-leaders-23-relief",
+          "why": "Pawar is on the Indian Express list"
+        }
+      ],
+      "tags": [
+        "benami",
+        "income-tax",
+        "ajit-pawar",
+        "tribunal",
+        "maharashtra",
+        "washing-machine"
+      ]
+    },
+    {
+      "id": "hasan-mushrif-ed-sugar-factory-case-closed-2026",
+      "chapter": "washing-machine",
+      "headline": "Hasan Mushrif joined the government. His ED case ended in November 2026.",
+      "dek": "ED raided NCP's Hasan Mushrif in 2023 over a Kolhapur sugar factory. He was sworn in as a minister on 2 July 2023. A police C-summary closed the Kolhapur FIR, and the High Court quashed it in 2025. On 3 November 2026 a PMLA court accepted ED's own closure report.",
+      "dateStart": "2021-09",
+      "dateEnd": "2026-11",
+      "where": "Maharashtra",
+      "evidence": "investigation",
+      "outcome": "buried",
+      "outcomeText": "PMLA court accepted ED's closure report on 3 November 2026.",
+      "whatHappened": [
+        {
+          "text": "On 20 September 2021 BJP's Kirit Somaiya accused Mushrif of benami properties in Kolhapur.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "ED's case (ECIR of 4 April 2022) began from a Pune Companies Act complaint of March 2022. A Kolhapur FIR of February 2023 alleged cheating over share capital raised from farmers for a planned sugar factory.",
+          "sources": [
+            "s5",
+            "s3"
+          ]
+        },
+        {
+          "text": "ED searched Mushrif in early 2023. Newslaundry reported ED's allegation that factory shares went to shell firms run by his sons.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 2 July 2023 Mushrif was sworn in as a minister in Shinde's government after the NCP split.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "ED did not stop at once. In July 2024 it provisionally attached fixed deposits of Rs 2.07 crore and Rs 7.70 lakh in cash, confirmed in December 2024.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "In June 2025 the Bombay High Court quashed the Murgud police FIR after a C-summary was accepted. It quashed the Pune complaint on 6 November 2025. The PMLA court accepted ED's closure report on Tuesday 3 November 2026.",
+          "sources": [
+            "s5",
+            "s3"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "ED told the PMLA court that once the predicate offence is quashed, the offence under the money-laundering law does not survive. The court agreed. Mushrif's lawyers had denied the charges, and the High Court quashed both underlying cases.",
+        "sources": [
+          "s3"
+        ]
+      },
+      "verdict": "The base case closed on a police C-summary, and ED's case fell in November 2026 once the predicate offence was quashed. ED attached assets in July 2024, a year after the switch.",
+      "timeline": [
+        {
+          "date": "2021-09-20",
+          "kind": "statement",
+          "text": "Somaiya accuses Mushrif of benami properties in Kolhapur.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-04-04",
+          "kind": "probe",
+          "text": "ED registers its money-laundering case.",
+          "source": "s3"
+        },
+        {
+          "date": "2023-01",
+          "kind": "raid",
+          "text": "ED searches Mushrif in early 2023.",
+          "source": "s4"
+        },
+        {
+          "date": "2023-07-02",
+          "kind": "switch",
+          "text": "Sworn in as minister in Shinde's government.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-07",
+          "kind": "probe",
+          "text": "ED provisionally attaches Rs 2.07 crore of fixed deposits.",
+          "source": "s3"
+        },
+        {
+          "date": "2026-11-03",
+          "kind": "verdict",
+          "text": "PMLA court accepts ED closure report.",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "p-hasan-mushrif",
+        "p-kirit-somaiya",
+        "p-ajit-pawar",
+        "p-eknath-shinde",
+        "i-ed"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "BJP beats Uddhav govt with law and order stick again, for stopping Kirit Somaiya's Kolhapur visit",
+          "outlet": "ThePrint",
+          "date": "2021-09-20",
+          "url": "https://theprint.in/politics/bjp-beats-uddhav-govt-with-law-order-stick-again-for-stopping-kirit-somaiyas-kolhapur-visit/736761/",
+          "type": "news",
+          "supports": "Somaiya accused Mushrif of graft and benami properties. Kolhapur police stopped him at Karad on 20 Sept 2021. The home minister said he was not detained.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Minister Mushrif's ride from MVA to Mahayuti ends in relief as ED's Kolhapur sugar factory case closed",
+          "outlet": "ThePrint",
+          "date": "2026-11-05",
+          "url": "https://theprint.in/india/minister-mushrifs-ride-from-mva-to-mahayuti-ends-in-relief-as-eds-kolhapur-sugar-factory-case-closed/3091225/",
+          "type": "news",
+          "supports": "Chronology: ED probe 2022, FIR Feb 2023, sworn in 2 July 2023, closure report Oct 2023, ED closure report Aug 2026, PMLA court acceptance. ED attached Rs 2.15 crore in all.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "PMLA case against minister Hasan Mushrif, sons closed, court accepts ED's closure report",
+          "outlet": "ThePrint (PTI)",
+          "date": "2026-11-05",
+          "url": "https://theprint.in/india/pmla-case-against-minister-hasan-mushrif-sons-closed-court-accepts-eds-closure-report/3091608/",
+          "type": "news",
+          "supports": "Special PMLA court (Judge S V Sahare) accepted ED's closure report because the predicate case was quashed. ECIR of 4 April 2022. Attachment of Rs 2.07 crore in July 2024.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Before they joined Shinde camp, Ajit Pawar, Bhujbal, Patel and Mushrif were under ED scanner",
+          "outlet": "Newslaundry",
+          "date": "2023-07-05",
+          "url": "https://www.newslaundry.com/2023/07/05/2023/07/03/before-they-joined-shinde-camp-ajit-pawar-bhujbal-patel-and-mushrif-were-under-ed-scanner",
+          "type": "news",
+          "supports": "Mushrif's Rs 35 crore ED case, first raid in January 2023, anticipatory bail denied, High Court interim protection until 11 July 2023.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "PMLA case against minister Hasan Mushrif, sons closed; court accepts ED closure report",
+          "outlet": "The Week (PTI)",
+          "date": "2026-11-05",
+          "url": "https://www.theweek.in/wire-updates/national/2026/11/05/pmla-case-against-minister-hasan-mushrif-sons-closed-court-accepts-ed-s-closure-report.html",
+          "type": "news",
+          "supports": "PTI wire: PMLA court accepted ED closure report on 3 Nov 2026 after predicate offence quashed; RoC Pune complaint and ECIR details.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "BJP Leader Kirit Somaiya Detained by Police on His Way to Kolhapur",
+          "outlet": "The Wire",
+          "date": "2021-09-20",
+          "url": "https://thewire.in/politics/bjp-kirit-somaiya-stopped-on-way-to-kolhapur",
+          "type": "news",
+          "supports": "\"BJP Leader Kirit Somaiya Detained by Police on His Way to Kolhapur\"",
+          "checked": true
+        },
+        {
+          "id": "s21",
+          "title": "Maharashtra: ED raids NCP leader Hasan Mushrif's house in Kolhapur for 3rd time in two months",
+          "outlet": "Free Press Journal",
+          "date": "2023-03-11",
+          "url": "https://www.freepressjournal.in/amp/mumbai/maharashtra-ed-raids-ncp-leader-hasan-mushrifs-house-in-kolhapur",
+          "type": "news",
+          "supports": "\"It is the third raid in last two months on the former MVA labour minister\"",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "kirit-somaiya-accused-then-joined-ruling-side",
+          "why": "Somaiya made the original accusation"
+        },
+        {
+          "to": "indian-express-25-leaders-23-relief",
+          "why": "Mushrif is on the Indian Express list"
+        },
+        {
+          "to": "modi-70000-crore-ncp-speech-ajit-pawar-deputy-cm",
+          "why": "Went over with Ajit Pawar on 2 July 2023"
+        }
+      ],
+      "tags": [
+        "hasan-mushrif",
+        "ed",
+        "pmla",
+        "kolhapur",
+        "sugar-factory",
+        "predicate-offence",
+        "washing-machine"
+      ]
+    },
+    {
+      "id": "pratap-sarnaik-letter-to-uddhav-ed-topsgrup",
+      "chapter": "washing-machine",
+      "headline": "Facing ED, Sarnaik urged Uddhav to ally with BJP, then joined Shinde",
+      "dek": "In June 2021 Sena MLA Pratap Sarnaik wrote to Uddhav Thackeray that reconciling with the BJP would protect leaders like him from legal trouble. He joined Shinde's rebellion in 2022. A magistrate closed the Topsgrup case in September 2022, but the High Court quashed that closure in June 2025.",
+      "dateStart": "2020-11",
+      "dateEnd": "2025-06",
+      "where": "Maharashtra",
+      "money": {
+        "crore": 175,
+        "label": "Rs 175 crore security contract in the Topsgrup case"
+      },
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "High Court quashed the closure in June 2025 and sent the case back.",
+      "whatHappened": [
+        {
+          "text": "In November 2020 ED searched properties linked to Sarnaik in a money-laundering case against the security firm Tops Group. ED alleged he took over Rs 7 crore in kickbacks linked to a Rs 175 crore security contract.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Sarnaik wrote to CM Uddhav Thackeray in June 2021. A BJP tie-up, he said, would protect leaders like him, Anil Parab and Ravindra Waikar. Reports differ on the exact day.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "In March 2022 ED attached Sarnaik's flats and land worth Rs 11.35 crore in an NSEL case.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "Sarnaik was listed among MLAs in the Shinde rebel camp in June 2022. On 14 September 2022 a magistrate accepted the EOW's closure report in the Topsgrup case. The complainant told court it was a misunderstanding.",
+          "sources": [
+            "s9",
+            "s6"
+          ]
+        },
+        {
+          "text": "On 11 June 2025 the Bombay High Court (Justice Madhav Jamdar), on petitions by ED and Iyer, quashed the closure for want of application of mind and sent the case back.",
+          "sources": [
+            "s7",
+            "s8"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The EOW's closure report found no cognizable offence, and the complainant told the court he had no objection. The reports read show no court has charged Sarnaik.",
+        "sources": [
+          "s6",
+          "s7"
+        ]
+      },
+      "verdict": "A Sena MLA whose properties ED raided asked his party to ally with the BJP, then left with Shinde. A magistrate accepted the closure in 2022, and in 2025 the High Court quashed it on petitions by ED and the complainant, who had earlier raised no objection.",
+      "timeline": [
+        {
+          "date": "2020-11",
+          "kind": "raid",
+          "text": "ED searches properties linked to Sarnaik in Tops Group case.",
+          "source": "s2"
+        },
+        {
+          "date": "2021-06",
+          "kind": "statement",
+          "text": "Sarnaik's letter urging a BJP tie-up is reported.",
+          "source": "s3"
+        },
+        {
+          "date": "2022-03-25",
+          "kind": "probe",
+          "text": "ED attaches Rs 11.35 crore of Sarnaik properties in NSEL case.",
+          "source": "s5"
+        },
+        {
+          "date": "2022-06",
+          "kind": "switch",
+          "text": "Sarnaik is listed among the MLAs in the Shinde rebel camp.",
+          "source": "s9"
+        },
+        {
+          "date": "2022-09-14",
+          "kind": "relief",
+          "text": "Magistrate accepts EOW C-summary in Topsgrup case.",
+          "source": "s6"
+        },
+        {
+          "date": "2025-06-11",
+          "kind": "verdict",
+          "text": "High Court quashes the closure, remands to magistrate.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "p-pratap-sarnaik",
+        "p-uddhav-thackeray",
+        "p-eknath-shinde",
+        "p-kirit-somaiya",
+        "i-ed",
+        "i-mumbai-eow"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "ED raids Shiv Sena MLA Pratap Sarnaik's premises in connection with money laundering case",
+          "outlet": "ThePrint",
+          "date": "2020-11-24",
+          "url": "https://theprint.in/india/ed-raids-shiv-sena-mla-pratap-sarnaiks-premises-in-connection-with-money-laundering-case/550748",
+          "type": "news",
+          "supports": "ED searched 10 locations linked to Sarnaik in Thane and Mumbai on 24 Nov 2020 in the Tops group money-laundering case.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Why Maharashtra is BJP's biggest laundromat",
+          "outlet": "ThePrint",
+          "date": "2024-02-16",
+          "url": "https://theprint.in/politics/from-adarsh-society-to-cooperatives-scams-why-maharashtra-is-bjps-biggest-laundromat/1968994/",
+          "type": "news",
+          "supports": "ED raided Sarnaik in Nov 2020. He wrote to Uddhav in June 2021 and joined Shinde's rebellion in 2022.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Shiv Sena MLA under ED scanner urges Uddhav Thackeray to reconcile with BJP",
+          "outlet": "ThePrint",
+          "date": "2021-06-20",
+          "url": "https://theprint.in/politics/shiv-sena-mla-under-ed-scanner-urges-uddhav-thackeray-to-reconcile-with-bjp/681328",
+          "type": "news",
+          "supports": "Letter dated 10 June 2021. Says a BJP tie-up would protect Sarnaik, Parab and Waikar. Somaiya said they would end up in jail.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Shiv Sena says MLA's letter seeking BJP tie-up driven by ED probe, denies cracks in party",
+          "outlet": "ThePrint",
+          "date": "2021-06-21",
+          "url": "https://theprint.in/politics/shiv-sena-says-mla-letter-seeking-bjp-tie-up-driven-by-ed-probe-denies-cracks-in-party/681874",
+          "type": "news",
+          "supports": "Letter dated 9 June. Sena called it the desperation of an MLA under pressure. Sarnaik faces ED scrutiny in a Rs 175 crore Tops Group case.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Mumbai: ED attaches properties of Shiv Sena leader Pratap Sarnaik worth Rs 11.35 crore in NSEL fraud case",
+          "outlet": "Free Press Journal",
+          "date": "2022-03-25",
+          "url": "https://www.freepressjournal.in/amp/mumbai/mumbai-ed-attaches-properties-of-shiv-sena-leader-pratap-sarnaik-worth-rs-1135-crore-in-nsel-fraud-case",
+          "type": "news",
+          "supports": "ED provisionally attached two flats and land in Thane worth Rs 11.35 crore. ED says firms controlled by Sarnaik's family received the money.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Money laundering case against Tops Group: PMLA court asks ED to reply to discharge plea",
+          "outlet": "Free Press Journal",
+          "date": "2022-09-16",
+          "url": "https://www.freepressjournal.in/amp/mumbai/money-laundering-case-against-tops-group-pmla-court-asks-ed-to-reply-to-discharge-plea",
+          "type": "news",
+          "supports": "Magistrate M S Bade accepted EOW's C-summary on 14 Sept 2022. Complainant said misunderstanding. ED alleges Sarnaik got over Rs 7 crore in kickbacks.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Bombay HC quashes closure report in Rs 175-crore Topsgrup scam case, sends matter back to magistrate for fresh review",
+          "outlet": "Free Press Journal",
+          "date": "2025-06-14",
+          "url": "https://www.freepressjournal.in/mumbai/bombay-hc-quashes-closure-report-in-175-crore-topsgrup-scam-case-sends-matter-back-to-magistrate-for-fresh-review",
+          "type": "news",
+          "supports": "On 11 June 2025 Justice Madhav Jamdar quashed the C-summary acceptance on ED and Iyer petitions and remanded it. Sarnaik is not named in the report.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Pratap Sarnaik",
+          "outlet": "Wikipedia (lead to primary reports)",
+          "date": "2024-12-15",
+          "url": "https://en.wikipedia.org/wiki/Pratap_Sarnaik",
+          "type": "news",
+          "supports": "Used for one date: Sarnaik became Transport Minister on 15 December 2024.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Maharashtra crisis: camp Shinde a unique mix of MLAs",
+          "outlet": "Deccan Herald",
+          "date": "2022-06-24",
+          "url": "https://www.deccanherald.com/india/maharashtra-crisis-camp-shinde-a-unique-mix-of-mlas-1121802.html",
+          "type": "news",
+          "supports": "Lists Pratap Sarnaik (Ovala-Majiwada) among MLAs in the Shinde rebel camp in June 2022.",
+          "checked": false
+        },
+        {
+          "id": "s20",
+          "title": "Under ED scanner, Sena MLA asks Uddhav to consider reconciliation with BJP",
+          "outlet": "The Tribune",
+          "date": "2021-06-20",
+          "url": "https://www.tribuneindia.com/news/nation/under-ed-scanner-sena-mla-asks-uddhav-to-consider-reconciliation-with-bjp-271441",
+          "type": "news",
+          "supports": "\"has written a letter to Maharashtra Chief Minister Uddhav Thackeray appealing to him to reconcile with the BJP\"",
+          "checked": true
+        },
+        {
+          "id": "s21",
+          "title": "Shiv Sena called the 2020 ED raids political vendetta; High Court said it was not ruling o",
+          "outlet": "",
+          "date": "",
+          "url": "https://scroll.in/latest/979371/scroll_in",
+          "type": "news",
+          "supports": "\"The Shiv Sena on Tuesday alleged the Enforcement Directorate raids on party legislator\"",
+          "checked": true
+        },
+        {
+          "id": "s22",
+          "title": "Sena MLA premises raided in PMLA case",
+          "outlet": "The Tribune",
+          "date": "2020-11-24",
+          "url": "https://www.tribuneindia.com/news/nation/sena-mla-premises-raided-in-pmla-case-175374",
+          "type": "news",
+          "supports": "\"Sources said the searches are being conducted by the central agency at 10 locations in Mumbai and neighbouring Thane.\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PratapSarnaik.jpg?width=640",
+          "caption": "Pratap Sarnaik, Shiv Sena MLA.",
+          "credit": "Wikimedia Commons / Pratap Sarnaik / CC0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:PratapSarnaik.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "kirit-somaiya-accused-then-joined-ruling-side",
+          "why": "Somaiya said Sarnaik would go to jail"
+        },
+        {
+          "to": "ravindra-waikar-shinde-switch-eow-closure",
+          "why": "Named in the same letter"
+        },
+        {
+          "to": "indian-express-25-leaders-23-relief",
+          "why": "Sarnaik is on the Indian Express list"
+        }
+      ],
+      "tags": [
+        "pratap-sarnaik",
+        "topsgrup",
+        "ed",
+        "eow",
+        "letter-to-uddhav",
+        "shinde",
+        "washing-machine"
+      ]
+    },
+    {
+      "id": "ravindra-waikar-shinde-switch-eow-closure",
+      "chapter": "washing-machine",
+      "headline": "Waikar switched to Shinde in March. EOW filed closure in July.",
+      "dek": "Mumbai Sena leader Ravindra Waikar was booked by the EOW in September 2023 over a BMC hotel-plot complaint. He joined Shinde's Sena on 10 March 2024. In July 2024 the EOW filed a closure report citing incomplete information and misunderstanding.",
+      "dateStart": "2020-11",
+      "dateEnd": "2024-07",
+      "where": "Maharashtra",
+      "evidence": "investigation",
+      "outcome": "buried",
+      "outcomeText": "Magistrate accepted police closure report, Nov 2024. ED status unconfirmed.",
+      "whatHappened": [
+        {
+          "text": "Sarnaik's June 2021 letter to Uddhav named Waikar among leaders a BJP tie-up would protect, ThePrint reported.",
+          "sources": [
+            "s2",
+            "s1"
+          ]
+        },
+        {
+          "text": "In January 2021 Waikar, then a Sena minister, sought BMC permission for a hotel on a garden plot. BMC cancelled the grant in June 2023. The EOW booked him and his wife in September 2023 on a BMC complaint.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "ED registered a money-laundering case under the PMLA in October 2023.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Waikar joined Shinde's Sena on 10 March 2024. He said there was no alternative to being in power to get people's work done, and cited an Aarey road project costing Rs 173 crore.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On Thursday 4 July 2024 the EOW filed a closure report citing incomplete information and misunderstanding. Waikar was by then an MP. ED's money-laundering case rested on the EOW's FIR, and Scroll gave no update on it.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 15 November 2024 a Girgaon magistrate accepted the police closure report, PTI reported on 16 November.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Waikar said he switched to get constituency work done. The EOW said the BMC complaint was based on incomplete information and a misunderstanding.",
+        "sources": [
+          "s3",
+          "s4"
+        ]
+      },
+      "verdict": "The EOW filed to close the case four months after Waikar switched to Shinde. A Girgaon magistrate accepted that closure on 15 November 2024.",
+      "timeline": [
+        {
+          "date": "2021-06-20",
+          "kind": "statement",
+          "text": "Sarnaik's letter names Waikar among leaders needing protection.",
+          "source": "s2"
+        },
+        {
+          "date": "2023-06",
+          "kind": "probe",
+          "text": "BMC revokes the hotel permission.",
+          "source": "s3"
+        },
+        {
+          "date": "2023-09",
+          "kind": "probe",
+          "text": "EOW books Waikar and his wife for cheating the BMC.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-01-29",
+          "kind": "event",
+          "text": "ED questioned Waikar for nine hours over the Jogeshwari hotel probe",
+          "source": "s21"
+        },
+        {
+          "date": "2024-03-10",
+          "kind": "switch",
+          "text": "Waikar joins Shinde's Shiv Sena.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-07-04",
+          "kind": "relief",
+          "text": "EOW files closure report in the cheating case.",
+          "source": "s4"
+        },
+        {
+          "date": "2024-11-15",
+          "kind": "relief",
+          "text": "Girgaon magistrate accepts police closure report in Waikar case.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-ravindra-waikar",
+        "p-eknath-shinde",
+        "p-uddhav-thackeray",
+        "p-kirit-somaiya",
+        "i-ed",
+        "i-mumbai-eow"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Get tip-off, file RTI, tell Centre: How BJP's targeting Sena leaders on Konkan landholdings",
+          "outlet": "ThePrint",
+          "date": "2021-08-24",
+          "url": "https://theprint.in/politics/get-tip-off-file-rti-tell-centre-how-bjps-targeting-sena-leaders-on-konkan-landholdings/720942/",
+          "type": "news",
+          "supports": "BJP alleged in Nov 2020 that Waikar and Uddhav concealed Alibaug land. Somaiya complained to the State Election Commission in Jan 2021 and the tax authorities in Feb 2021.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Shiv Sena MLA under ED scanner urges Uddhav Thackeray to reconcile with BJP",
+          "outlet": "ThePrint",
+          "date": "2021-06-20",
+          "url": "https://theprint.in/politics/shiv-sena-mla-under-ed-scanner-urges-uddhav-thackeray-to-reconcile-with-bjp/681328",
+          "type": "news",
+          "supports": "Sarnaik's letter said a BJP tie-up would protect Sarnaik, Parab and Waikar. Somaiya said they would end up in jail.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Uddhav aide Ravindra Waikar was in BMC crosshairs till last month, then he joined Shinde's Sena",
+          "outlet": "ThePrint",
+          "date": "2024-03-11",
+          "url": "https://theprint.in/politics/uddhav-aide-ravindra-waikar-was-in-bmc-crosshairs-till-last-month-then-he-joined-shindes-sena/1997484",
+          "type": "news",
+          "supports": "Timeline: permission Jan 2021, revoked June 2023, EOW booking Sept 2023, ED searches Jan 2024, BMC reversal 26 Feb 2024, switch 10 Mar 2024. Waikar's stated reason.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Maharashtra MP cleared in cheating case months after switching to Eknath Shinde-led Shiv Sena",
+          "outlet": "Scroll.in",
+          "date": "2024-07-06",
+          "url": "https://scroll.in/latest/1070275/scroll_in",
+          "type": "news",
+          "supports": "EOW closure report, about four months after the switch, citing incomplete information and misunderstanding. ED registered a PMLA case in October 2023 on the EOW FIR.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Court accepts police closure report in case against Shiv Sena MP Ravindra Waikar",
+          "outlet": "The Week (PTI)",
+          "date": "2024-11-16",
+          "url": "https://www.theweek.in/wire-updates/national/2024/11/16/bom54-mh-court-waikar.html",
+          "type": "news",
+          "supports": "PTI: Girgaon magistrate accepted the police closure report on 15 Nov 2024. Detailed order not yet available.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "BJP leader Kirit Somaiya moves SEC, alleges Uddhav didn't disclose assets in poll affidavit",
+          "outlet": "Mumbai Live",
+          "date": "2021-01-12",
+          "url": "https://www.mumbailive.com/en/politics/bjp-leader-kirit-somaiya-register-a-complaint-against-maharashtra-cm-uddhav-thackeray-in-election-commission-60116",
+          "type": "news",
+          "supports": "\"On Monday, January 11, the BJP leader Kirit Somaiya lodged a complaint with the State Election Commission\"",
+          "checked": true
+        },
+        {
+          "id": "s21",
+          "title": "Luxury hotel on civic plot for garden Shiv Sena UBT MLA questioned by ED for 9 hours",
+          "outlet": "The Week (PTI)",
+          "date": "2024-01-29",
+          "url": "https://www.theweek.in/wire-updates/national/2024/01/29/bom22-mh-ed-waikar.html",
+          "type": "news",
+          "supports": "\"Waikar was questioned for nine hours on Monday by the Enforcement Directorate (ED)\"",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "pratap-sarnaik-letter-to-uddhav-ed-topsgrup",
+          "why": "Sarnaik's letter named Waikar"
+        },
+        {
+          "to": "kirit-somaiya-accused-then-joined-ruling-side",
+          "why": "Somaiya raised the hotel plot and land cases"
+        },
+        {
+          "to": "indian-express-25-leaders-23-relief",
+          "why": "Part of the Sena split pattern"
+        }
+      ],
+      "tags": [
+        "ravindra-waikar",
+        "eow",
+        "ed",
+        "bmc",
+        "jogeshwari",
+        "shinde",
+        "washing-machine"
+      ]
+    },
+    {
+      "id": "gawali-jadhavs-ed-it-probes-then-shinde-camp",
+      "chapter": "washing-machine",
+      "headline": "ED and tax raids hit Gawali and Jadhav. Then they joined Shinde.",
+      "dek": "ED raided Sena MP Bhavana Gawali in August 2021. The Income Tax department searched Yashwant Jadhav, husband of MLA Yamini Jadhav, in early 2022. All three moved to Eknath Shinde's Sena in 2022. No charge, closure or court ruling in these cases was found in the reports read.",
+      "dateStart": "2021-08",
+      "dateEnd": "2022-07",
+      "where": "Maharashtra",
+      "money": {
+        "crore": 130,
+        "label": "Rs 130 crore of unlisted properties the tax department said it found with Yashwant Jadhav"
+      },
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "No charge or ruling found. Indian Express counts all three among 23 closed or stalled.",
+      "whatHappened": [
+        {
+          "text": "On 30 August 2021 ED raided locations linked to Yavatmal-Washim MP Bhavana Gawali. Sanjay Raut said BJP leaders were targeting Sena leader Anil Parab.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "In early 2022 the Income Tax department searched Yashwant Jadhav, BMC standing committee chairman. Reports said 35 places were searched, unlisted properties worth Rs 130 crore were found, and Rs 200 crore of contractors' income went undeclared.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "BJP alleged the Jadhavs bought 36 buildings worth over Rs 1,000 crore. In March 2022 Eknath Shinde, then an MVA minister, said central agencies should investigate those who are really corrupt.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 25 May 2022 ED summoned Yashwant Jadhav under FEMA over cash payments for tenancy rights in Balakadi chambers. The tax department had attached 41 properties and later found 12 more.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "Yamini Jadhav is among 15 Shinde-camp MLAs who petitioned the Supreme Court on 27 June 2022. Gawali was among 12 Sena MPs who joined Shinde on 19 July 2022.",
+          "sources": [
+            "s10",
+            "s9"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Sanjay Raut said in August 2021 that BJP leaders were targeting Anil Parab. Shinde said in March 2022 that agencies should go after the really corrupt. The news reports read for this case show no charge or court ruling against Gawali or the Jadhavs.",
+        "sources": [
+          "s1",
+          "s4"
+        ]
+      },
+      "verdict": "Three Sena leaders faced ED or tax action before the split, and all moved to Shinde within a year. No charge or court ruling turned up in the reports read, and the Indian Express counted all three among closed or stalled cases.",
+      "timeline": [
+        {
+          "date": "2021-08-30",
+          "kind": "raid",
+          "text": "ED raids locations linked to Bhavana Gawali.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-03",
+          "kind": "raid",
+          "text": "Income Tax searches Yashwant Jadhav's premises, reported March 2022.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-03-27",
+          "kind": "statement",
+          "text": "Shinde says agencies should probe the really corrupt.",
+          "source": "s4"
+        },
+        {
+          "date": "2022-05-25",
+          "kind": "probe",
+          "text": "ED summons Yashwant Jadhav under FEMA.",
+          "source": "s5"
+        },
+        {
+          "date": "2022-06-27",
+          "kind": "switch",
+          "text": "Yamini Jadhav listed among 15 rebel MLAs of the Shinde camp.",
+          "source": "s10"
+        },
+        {
+          "date": "2022-07-19",
+          "kind": "switch",
+          "text": "Bhavana Gawali among 12 Sena MPs who join Shinde.",
+          "source": "s9"
+        },
+        {
+          "date": "2024-04-03",
+          "kind": "report",
+          "text": "Indian Express counts all three among 23 closed or stalled cases.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "p-bhavana-gawali",
+        "p-yashwant-jadhav",
+        "p-yamini-jadhav",
+        "p-eknath-shinde",
+        "p-kirit-somaiya",
+        "i-ed",
+        "i-income-tax"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "As ED raids 9 locations related to Bhavana Gawali, here's all you need to know about Shiv Sena's 5-time MP from Yavatmal",
+          "outlet": "Free Press Journal",
+          "date": "2021-08-30",
+          "url": "https://www.freepressjournal.in/mumbai/as-ed-raids-9-locations-related-to-bhavana-gawali-heres-all-you-need-to-know-about-shiv-senas-5-time-mp-from-yavatmal",
+          "type": "news",
+          "supports": "ED raided nine locations in Washim on 30 Aug 2021 over an alleged scam. Raut said Sena leaders were being targeted.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Mumbai: Income Tax department searches premises of Shiv Sena corporator Yashwant Jadhav",
+          "outlet": "ThePrint",
+          "date": "2022-02-25",
+          "url": "https://theprint.in/india/mumbai-income-tax-department-searches-premises-of-shiv-sena-corporator-yashwant-jadhav/847068/",
+          "type": "news",
+          "supports": "Income Tax searched BMC standing committee chairman Yashwant Jadhav on 25 Feb 2022. His wife Yamini is Byculla MLA.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Mumbai: I-T department raids Shiv Sena leader Yashwant Jadhav, finds unlisted properties worth Rs 130 crore",
+          "outlet": "Free Press Journal",
+          "date": "2022-03-20",
+          "url": "https://www.freepressjournal.in/amp/mumbai/mumbai-i-t-department-raids-shiv-sena-leader-yashwant-jadhav-find-unlisted-properties-worth-rs-130-crore",
+          "type": "news",
+          "supports": "35 places searched, 36 properties worth Rs 130 crore not disclosed, Rs 200 crore of contractors' income. BJP alleged 36 buildings worth over Rs 1,000 crore.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Central agencies should investigate those who are really corrupt: Eknath Shinde on I-T dept's raids on Yashwant Jadhav",
+          "outlet": "Free Press Journal",
+          "date": "2022-03-27",
+          "url": "https://www.freepressjournal.in/amp/mumbai/central-agencies-should-investigate-those-who-are-really-corrupt-eknath-shinde-on-i-t-depts-raids-on-yashwant-jadhav",
+          "type": "news",
+          "supports": "Shinde, then a minister in the MVA government, criticised the tax raid and said politically motivated action is wrong.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Mumbai: ED summons Shiv Sena leader Yashwant Jadhav under FEMA",
+          "outlet": "Free Press Journal",
+          "date": "2022-05-25",
+          "url": "https://www.freepressjournal.in/amp/mumbai/mumbai-ed-summons-shiv-sena-leader-yashwant-jadhav-under-fema",
+          "type": "news",
+          "supports": "ED summoned Jadhav on 25 May 2022 over alleged FEMA violations on cash purchase of tenancy rights. Tax department attached 41 properties and found 12 more.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Why Maharashtra is BJP's biggest laundromat",
+          "outlet": "ThePrint",
+          "date": "2024-02-16",
+          "url": "https://theprint.in/politics/from-adarsh-society-to-cooperatives-scams-why-maharashtra-is-bjps-biggest-laundromat/1968994/",
+          "type": "news",
+          "supports": "ED probe of Gawali from 2021, ED summons to Jadhav in May 2022. Gawali joined Shinde's rebellion. The Jadhavs shifted to Shinde's Sena.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "23 out of 25 Opposition leaders who joined BJP fold since 2014 let off by central agencies: Report",
+          "outlet": "Scroll.in",
+          "date": "2024-04-03",
+          "url": "https://scroll.in/latest/1066155/scroll_in",
+          "type": "news",
+          "supports": "Indian Express list includes Yamini Jadhav, Yashwant Jadhav and Bhavana Gawali among the 25. Gawali's MLC date comes from Wikipedia's page on her.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Bhavana Gawali",
+          "outlet": "Wikipedia (lead to primary reports)",
+          "date": "2024-07-28",
+          "url": "https://en.wikipedia.org/wiki/Bhavana_Gawali",
+          "type": "news",
+          "supports": "Used for one fact: Gawali has been a member of the Maharashtra Legislative Council since 28 July 2024. Also dates the 30 Aug 2021 ED raids.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Maha CM Eknath Shinde says 12 Shiv Sena MPs joined him",
+          "outlet": "Lokmat Times (IANS)",
+          "date": "2022-07-19",
+          "url": "https://www.lokmattimes.com/politics/maha-cm-eknath-shinde-says-12-shiv-sena-mps-joined-him",
+          "type": "news",
+          "supports": "Shinde said 12 Shiv Sena MPs, Bhavana Gawali among them, joined him on 19 July 2022.",
+          "checked": false
+        },
+        {
+          "id": "s10",
+          "title": "Maharashtra political crisis: government reshuffles portfolios of 9 rebel MLAs of Shinde camp",
+          "outlet": "Organiser",
+          "date": "2022-06-27",
+          "url": "https://organiser.org/2022/06/27/87992/bharat/maharashtra-political-crisis-maharashtra-govt-reshuffles-portfolios-of-9-rebel-mlas-of-shinde-camp/",
+          "type": "news",
+          "supports": "Lists Yamini Y Jadhav among 15 Shinde-camp MLAs petitioning the Supreme Court on 27 June 2022.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Mumbai: I-T dept searches premises of Shiv Sena corporator Yashwant Jadhav",
+          "outlet": "Free Press Journal",
+          "date": "2022-02-25",
+          "url": "https://www.freepressjournal.in/mumbai/mumbai-i-t-dept-searches-premises-of-shiv-sena-corporator-yashwant-jadhav",
+          "type": "news",
+          "supports": "\"The Income Tax department on Friday began conducting searches on premises linked to Shiv Sena corporator\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yamini_Yashwant_Jadhav.jpg?width=640",
+          "caption": "Yamini Jadhav, Byculla MLA from 2019 to 2024.",
+          "credit": "Wikimedia Commons / Yamini Jadhav / CC0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Yamini_Yashwant_Jadhav.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "pratap-sarnaik-letter-to-uddhav-ed-topsgrup",
+          "why": "Same Sena split, same agency pressure pattern"
+        },
+        {
+          "to": "indian-express-25-leaders-23-relief",
+          "why": "All three are on the Indian Express list"
+        },
+        {
+          "to": "kirit-somaiya-accused-then-joined-ruling-side",
+          "why": "Somaiya made the Jadhav allegations"
+        }
+      ],
+      "tags": [
+        "bhavana-gawali",
+        "yashwant-jadhav",
+        "yamini-jadhav",
+        "ed",
+        "income-tax",
+        "shinde",
+        "washing-machine"
+      ]
+    },
+    {
+      "id": "chhagan-bhujbal-maharashtra-sadan-ed-case-ends",
+      "chapter": "washing-machine",
+      "headline": "Bhujbal's ED case ended in 2026. The base case fell in 2021.",
+      "dek": "Chhagan Bhujbal was arrested by ED in the Maharashtra Sadan case. A court discharged him in the corruption case in September 2021, nearly two years before he sided with Ajit Pawar. ED's money-laundering case ended on 23 January 2026 once the base case was gone.",
+      "dateStart": "2015",
+      "dateEnd": "2026-01",
+      "where": "Maharashtra",
+      "evidence": "court",
+      "outcome": "buried",
+      "outcomeText": "ACB case discharged Sept 2021. ED's PMLA case discharged 23 January 2026.",
+      "whatHappened": [
+        {
+          "text": "In 2015 the ACB filed a case against Bhujbal and 16 others in the Maharashtra Sadan matter. ED alleged kickbacks on government contracts, including Maharashtra Sadan. It arrested him in 2016, and the High Court gave him bail in 2018.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 9 September 2021 a Mumbai court discharged Bhujbal, his son Pankaj and nephew Sameer in the corruption case. That was nearly two years before the NCP split. ED's case was still pending.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 2 July 2023 Bhujbal went with Ajit Pawar. The Free Press Journal reported the next day that he was on bail with the ED case pending in court.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 23 January 2026 a special PMLA court discharged Bhujbal, Pankaj and Sameer. It held that money-laundering charges cannot stand without a base offence. The SAFEMA tribunal had already set aside the property attachments.",
+          "sources": [
+            "s5",
+            "s3"
+          ]
+        },
+        {
+          "text": "Bhujbal was left out of the Fadnavis cabinet in December 2024 and became a minister again in May 2025.",
+          "sources": [
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The special court said the ACB had already discharged the Bhujbals in the base case, that no property remained attached, and that continuing the PMLA case would be like a tree without roots. The reports do not say whether ED appealed.",
+        "sources": [
+          "s3"
+        ]
+      },
+      "verdict": "A court discharged Bhujbal in the ACB case in 2021, before he switched sides. The PMLA court discharged him in January 2026 for lack of a base offence, a legal ground rather than a finding on the money.",
+      "timeline": [
+        {
+          "date": "2015",
+          "kind": "probe",
+          "text": "ACB files Maharashtra Sadan corruption case against Bhujbal.",
+          "source": "s1"
+        },
+        {
+          "date": "2016",
+          "kind": "arrest",
+          "text": "ED arrests Bhujbal in money-laundering case.",
+          "source": "s2"
+        },
+        {
+          "date": "2018",
+          "kind": "relief",
+          "text": "Bombay High Court grants Bhujbal bail.",
+          "source": "s2"
+        },
+        {
+          "date": "2021-09-09",
+          "kind": "relief",
+          "text": "Mumbai court discharges Bhujbal in the ACB corruption case.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-07-02",
+          "kind": "switch",
+          "text": "Bhujbal goes with Ajit Pawar's NCP faction.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-05-20",
+          "kind": "contract",
+          "text": "Bhujbal is a Maharashtra minister again.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-01-23",
+          "kind": "verdict",
+          "text": "Special PMLA court discharges Bhujbal, his son and nephew.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-chhagan-bhujbal",
+        "p-ajit-pawar",
+        "i-ed"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Maharashtra minister Chhagan Bhujbal, his son discharged in corruption case",
+          "outlet": "Scroll.in",
+          "date": "2021-09-09",
+          "url": "https://scroll.in/latest/1005016/scroll_in",
+          "type": "news",
+          "supports": "Court discharged Bhujbal, Pankaj and Sameer on 9 Sept 2021 in the ACB Maharashtra Sadan case. ED case still pending. Reasons not given.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "ED investigating prominent NCP leaders who switched sides with Ajit Pawar",
+          "outlet": "Free Press Journal",
+          "date": "2023-07-03",
+          "url": "https://www.freepressjournal.in/mumbai/ed-investigating-prominent-ncp-leaders-who-switched-sides-with-ajit-pawar",
+          "type": "news",
+          "supports": "ED arrested Bhujbal in 2016 in the Maharashtra Sadan money-laundering case. Bail from the High Court in 2018.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Mumbai Special Court discharges former PWD minister Chhagan Bhujbal in ED's Maharashtra Sadan scam case",
+          "outlet": "LiveLaw",
+          "date": "2026-01-23",
+          "url": "https://www.livelaw.in/news-updates/chhagan-bhujbal-discharged-ed-maharashtra-sadan-scam-520517",
+          "type": "news",
+          "supports": "Special judge Satyanarayan Navander discharged the Bhujbals on 23 Jan 2026. No base offence, attachments already set aside. ACB chargesheet alleged laundering (amount not confirmed).",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Chhagan Bhujbal is a Maharashtra minister, again. The 3 reasons behind his comeback",
+          "outlet": "ThePrint",
+          "date": "2025-05-20",
+          "url": "https://theprint.in/politics/chhagan-bhujbal-is-a-maharashtra-minister-again-the-3-reasons-behind-his-comeback/2631848/",
+          "type": "news",
+          "supports": "Headline and listing: Bhujbal became a minister again in May 2025. He was left out in December 2024. Article body not opened.",
+          "checked": false
+        },
+        {
+          "id": "s5",
+          "title": "Chhagan Bhujbal vs Director of Enforcement, PMLA Special Case 02 of 2016, order of 23 January 2026",
+          "outlet": "Special PMLA Court, Greater Mumbai (order copy hosted by LiveLaw)",
+          "date": "2026-01-23",
+          "url": "https://www.livelaw.in/pdf_upload/chhagan-bhujbal-vs-director-of-enforcement-mumbai-zonal-office-649037.pdf",
+          "type": "court",
+          "supports": "Special Judge Satyanarayan Navander discharged Bhujbal, his son and nephew in the PMLA case on 23 January 2026.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chhagan_Bhujbal.jpg?width=640",
+          "caption": "Chhagan Bhujbal, former Maharashtra Deputy CM.",
+          "credit": "Wikimedia Commons / Bollywood Hungama / CC BY 3.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Chhagan_Bhujbal.jpg"
+        },
+        {
+          "type": "document",
+          "url": "https://www.livelaw.in/pdf_upload/chhagan-bhujbal-vs-director-of-enforcement-mumbai-zonal-office-649037.pdf",
+          "caption": "Special PMLA court order of 23 January 2026 discharging Chhagan Bhujbal, Pankaj Bhujbal and Sameer Bhujbal.",
+          "credit": "Special PMLA Court, Mumbai"
+        },
+        {
+          "type": "document",
+          "url": "https://www.livelaw.in/pdf_upload/chhagan-bhujbal-vs-director-of-enforcement-mumbai-zonal-office-649037.pdf",
+          "caption": "PMLA court order of 23 January 2026 discharging Bhujbal, his son and nephew.",
+          "credit": "Special PMLA Court, Mumbai (via LiveLaw)"
+        }
+      ],
+      "links": [
+        {
+          "to": "indian-express-25-leaders-23-relief",
+          "why": "Bhujbal is on the Indian Express list"
+        },
+        {
+          "to": "modi-70000-crore-ncp-speech-ajit-pawar-deputy-cm",
+          "why": "Went over with Ajit Pawar on 2 July 2023"
+        }
+      ],
+      "tags": [
+        "chhagan-bhujbal",
+        "maharashtra-sadan",
+        "ed",
+        "pmla",
+        "predicate-offence",
+        "counter-example",
+        "washing-machine"
+      ]
+    },
+    {
+      "id": "kirit-somaiya-accused-then-joined-ruling-side",
+      "chapter": "washing-machine",
+      "headline": "Somaiya accused them. Most are now in BJP or allied parties.",
+      "dek": "BJP's Kirit Somaiya publicly accused Ajit Pawar, Hasan Mushrif, Chhagan Bhujbal, Narayan Rane, Pratap Sarnaik, Ravindra Waikar and Yashwant Jadhav of corruption. Each later ended up in the BJP or an allied party. Analyst Hemant Desai told ThePrint that those Somaiya accused are either in the BJP or its allies.",
+      "dateStart": "2017-10",
+      "dateEnd": "2026-06",
+      "where": "Maharashtra",
+      "evidence": "investigation",
+      "outcome": "rewarded",
+      "outcomeText": "Most accused are in BJP or allied parties. Somaiya declined a BJP post in 2024.",
+      "whatHappened": [
+        {
+          "text": "The complaint against Rane was first filed by Somaiya. In October 2017 a PIL alleged the Finance Ministry told ED to stop that probe once Rane signalled he would join the NDA. That is an allegation.",
+          "sources": [
+            "s2",
+            "s1"
+          ]
+        },
+        {
+          "text": "Rane merged his party with the BJP in October 2019. Somaiya also targeted Ajit Pawar, Sunil Tatkare, Hasan Mushrif and Chhagan Bhujbal, now all in the NCP faction allied with BJP.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "In March 2022 BJP alleged that Yashwant Jadhav and his MLA wife Yamini bought 36 buildings worth over Rs 1,000 crore. The Jadhavs, Sarnaik and Waikar all later joined Shinde's Sena.",
+          "sources": [
+            "s6",
+            "s3"
+          ]
+        },
+        {
+          "text": "In February 2024, asked about Fadnavis's statements on defectors, Somaiya said no further comments were required. In May 2024 Fadnavis said alliances do not bear on corruption charges. In September 2024 Somaiya declined a BJP campaign post.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "In June 2026 ThePrint reported that targeted persons often joined the BJP and Somaiya's cause then faded. Somaiya said such people were warned and would have to contest whatever cases were against them.",
+          "sources": [
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Fadnavis said in May 2024 that alliances are political arrangements that do not affect corruption charges and that investigators will do their job. Somaiya said in 2026 that the people he targeted would have to contest whatever cases were against them.",
+        "sources": [
+          "s3",
+          "s7"
+        ]
+      },
+      "verdict": "One BJP leader named a long list of opposition figures as corrupt, and most of those names now sit in the BJP or allied parties. Fadnavis said alliances do not bear on corruption charges, and a Mumbai court discharged Bhujbal in 2021.",
+      "timeline": [
+        {
+          "date": "2017-10-07",
+          "kind": "statement",
+          "text": "PIL alleges ED stopped Rane probe. Somaiya had complained.",
+          "source": "s1"
+        },
+        {
+          "date": "2019-10",
+          "kind": "switch",
+          "text": "Rane merges his party with the BJP.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-03-20",
+          "kind": "statement",
+          "text": "BJP alleges Jadhavs bought 36 buildings worth Rs 1,000 crore.",
+          "source": "s6"
+        },
+        {
+          "date": "2023-07-02",
+          "kind": "switch",
+          "text": "Pawar, Mushrif and Bhujbal join the BJP-backed government.",
+          "source": "s9"
+        },
+        {
+          "date": "2024-03-10",
+          "kind": "switch",
+          "text": "Waikar joins Shinde's Sena.",
+          "source": "s8"
+        },
+        {
+          "date": "2024-09-10",
+          "kind": "event",
+          "text": "Somaiya declines BJP campaign committee post.",
+          "source": "s3"
+        },
+        {
+          "date": "2026-06-09",
+          "kind": "report",
+          "text": "ThePrint profile says those Somaiya accused joined BJP or allies.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "p-kirit-somaiya",
+        "p-narayan-rane",
+        "p-ajit-pawar",
+        "p-hasan-mushrif",
+        "p-chhagan-bhujbal",
+        "p-pratap-sarnaik",
+        "p-ravindra-waikar",
+        "p-yashwant-jadhav",
+        "p-yamini-jadhav",
+        "p-devendra-fadnavis"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "ED going slow on money laundering probe against Narayan Rane, alleges PIL",
+          "outlet": "The Tribune",
+          "date": "2017-10-07",
+          "url": "https://www.tribuneindia.com/news/archive/ed-going-slow-on-money-laundering-probe-against-narayan-rane-alleges-pil-478709",
+          "type": "news",
+          "supports": "Ketan Tirodkar's PIL alleged ED stopped probing Rane after he signalled joining the NDA. The original complaint came from Somaiya. These are allegations.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Why Maharashtra is BJP's biggest laundromat",
+          "outlet": "ThePrint",
+          "date": "2024-02-16",
+          "url": "https://theprint.in/politics/from-adarsh-society-to-cooperatives-scams-why-maharashtra-is-bjps-biggest-laundromat/1968994/",
+          "type": "news",
+          "supports": "Somaiya wrote to ED on Rane's companies. Rane merged with BJP in Oct 2019. Somaiya said no further comments on Fadnavis's statements.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Why Kirit Somaiya, Maharashtra BJP's anti-corruption crusader, is miffed with his party",
+          "outlet": "ThePrint",
+          "date": "2024-09-14",
+          "url": "https://theprint.in/politics/why-kirit-somaiya-maharashtra-bjps-anti-corruption-crusader-is-miffed-with-his-party/2266976/",
+          "type": "news",
+          "supports": "Lists Pawar, Mushrif, Tatkare, Bhujbal, Rane, Waikar as Somaiya targets now in BJP or allies. Fadnavis's May 2024 line. Somaiya's 10 Sept 2024 letter.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Shiv Sena MLA under ED scanner urges Uddhav Thackeray to reconcile with BJP",
+          "outlet": "ThePrint",
+          "date": "2021-06-20",
+          "url": "https://theprint.in/politics/shiv-sena-mla-under-ed-scanner-urges-uddhav-thackeray-to-reconcile-with-bjp/681328",
+          "type": "news",
+          "supports": "Somaiya repeated that Sarnaik, Parab and Waikar would end up in jail.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "BJP beats Uddhav govt with law and order stick again, for stopping Kirit Somaiya's Kolhapur visit",
+          "outlet": "ThePrint",
+          "date": "2021-09-20",
+          "url": "https://theprint.in/politics/bjp-beats-uddhav-govt-with-law-order-stick-again-for-stopping-kirit-somaiyas-kolhapur-visit/736761/",
+          "type": "news",
+          "supports": "Somaiya accused Mushrif of benami properties. Police stopped him at Karad on 20 Sept 2021 before he could file a complaint.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Mumbai: I-T department raids Shiv Sena leader Yashwant Jadhav, finds unlisted properties worth Rs 130 crore",
+          "outlet": "Free Press Journal",
+          "date": "2022-03-20",
+          "url": "https://www.freepressjournal.in/amp/mumbai/mumbai-i-t-department-raids-shiv-sena-leader-yashwant-jadhav-find-unlisted-properties-worth-rs-130-crore",
+          "type": "news",
+          "supports": "BJP alleged the Jadhavs bought 36 buildings worth over Rs 1,000 crore in 24 months. Presented as a BJP allegation.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Right of passage: Kirit Somaiya evolves from anti-corruption crusader to BJP's poster boy in Maharashtra",
+          "outlet": "ThePrint",
+          "date": "2026-06-09",
+          "url": "https://theprint.in/the-fineprint/right-of-passage-kirit-somaiya-evolves-from-anti-corruption-crusader-to-bjps-poster-boy-in-maharashtra/2953957/",
+          "type": "news",
+          "supports": "Names Ajit Pawar, Tatkare, Rane, Kripashankar Singh, Mushrif as accused by Somaiya. Analyst Hemant Desai quoted. Somaiya's reply about warned people facing their cases.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Uddhav aide Ravindra Waikar was in BMC crosshairs till last month, then he joined Shinde's Sena",
+          "outlet": "ThePrint",
+          "date": "2024-03-11",
+          "url": "https://theprint.in/politics/uddhav-aide-ravindra-waikar-was-in-bmc-crosshairs-till-last-month-then-he-joined-shindes-sena/1997484",
+          "type": "news",
+          "supports": "Waikar joined Shinde's Sena on 10 March 2024. Somaiya had first raised the hotel plot and Korlai bungalow issues.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "ED investigating prominent NCP leaders who switched sides with Ajit Pawar",
+          "outlet": "Free Press Journal",
+          "date": "2023-07-03",
+          "url": "https://www.freepressjournal.in/mumbai/ed-investigating-prominent-ncp-leaders-who-switched-sides-with-ajit-pawar",
+          "type": "news",
+          "supports": "Pawar, Mushrif, Bhujbal and Patel switched sides with Ajit Pawar. Their ED cases as of July 2023.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Kirit Somaiya detained on way to visit properties of Maharashtra minister he accused of corruption",
+          "outlet": "Scroll.in (PTI)",
+          "date": "2021-09-20",
+          "url": "https://scroll.in/latest/1005774/scroll_in",
+          "type": "news",
+          "supports": "\"was on Monday detained in Maharashtra’s Satara district while he was on his way to Kohlapur\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kirit_Somaiya.jpg?width=640",
+          "caption": "Kirit Somaiya, BJP leader who made many of the accusations.",
+          "credit": "Wikimedia Commons / Nidhishetty20 / CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kirit_Somaiya.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "hasan-mushrif-ed-sugar-factory-case-closed-2026",
+          "why": "Somaiya accused Mushrif in 2021"
+        },
+        {
+          "to": "pratap-sarnaik-letter-to-uddhav-ed-topsgrup",
+          "why": "Somaiya said Sarnaik would go to jail"
+        },
+        {
+          "to": "ravindra-waikar-shinde-switch-eow-closure",
+          "why": "Somaiya raised Waikar's plot and land"
+        },
+        {
+          "to": "gawali-jadhavs-ed-it-probes-then-shinde-camp",
+          "why": "Somaiya's Jadhav allegations"
+        },
+        {
+          "to": "indian-express-25-leaders-23-relief",
+          "why": "Many of his targets are on the list"
+        }
+      ],
+      "tags": [
+        "kirit-somaiya",
+        "narayan-rane",
+        "accusations",
+        "maharashtra",
+        "washing-machine",
+        "pattern"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "p-narendra-modi",
+      "name": "Narendra Modi",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Prime Minister of India since May 2014 and BJP leader.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/The_official_portrait_of_Shri_Narendra_Modi,_the_Prime_Minister_of_the_Republic_of_India.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Prime Minister's Office / GODL-India"
+    },
+    {
+      "id": "p-devendra-fadnavis",
+      "name": "Devendra Fadnavis",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP leader. Maharashtra Chief Minister 2014-19, briefly in Nov 2019, and again from December 2024.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Shri_Devendra_Gangadharrao_Fadnavis.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Prime Minister's Office / GODL-India"
+    },
+    {
+      "id": "p-ajit-pawar",
+      "name": "Ajit Pawar",
+      "type": "person",
+      "party": "party-ncp",
+      "partyHistory": [
+        {
+          "party": "party-inc",
+          "from": "1982",
+          "to": "1999"
+        },
+        {
+          "party": "party-ncp",
+          "from": "1999"
+        }
+      ],
+      "role": "NCP leader and Maharashtra Deputy CM. Took his NCP faction into BJP's government on 2 July 2023. Died in a plane crash on 28 January 2026.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Shri_Ajit_Anantrao_Pawar.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Prime Minister's Office / GODL-India"
+    },
+    {
+      "id": "p-sunetra-pawar",
+      "name": "Sunetra Pawar",
+      "type": "person",
+      "party": "party-ncp",
+      "role": "Ajit Pawar's wife. Named in the MSCB case, which the EOW closed. Took over NCP leadership after his death.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/President_of_India,_Pratibha_Patil_(left)_with_Sunetra_Ajitdada_Pawar_(right)_at_Rashtrapati_Bhavan_(cropped)_(2).jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Government of India / GODL-India"
+    },
+    {
+      "id": "p-rohit-pawar",
+      "name": "Rohit Pawar",
+      "type": "person",
+      "party": "party-ncp-sp",
+      "role": "NCP (SP) MLA from the Pawar family. ED accused him in the Baramati Agro case. Discharged in April 2026.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/RR_Pawar.png?width=640",
+      "photoCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "p-sharad-pawar",
+      "name": "Sharad Pawar",
+      "type": "person",
+      "party": "party-ncp-sp",
+      "role": "NCP founder. Led the faction that stayed opposed to BJP after the July 2023 split."
+    },
+    {
+      "id": "p-uddhav-thackeray",
+      "name": "Uddhav Thackeray",
+      "type": "person",
+      "party": "party-shiv-sena-ubt",
+      "role": "Shiv Sena (UBT) chief. Maharashtra Chief Minister Nov 2019 to June 2022.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Chief_Minister_of_Maharashtra,_Shri_Uddhav_Thackeray_calling_on_the_Prime_Minister,_Shri_Narendra_Modi,_in_New_Delhi_on_February_21,_2020_(Uddhav_Thackeray)_(cropped).jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Prime Minister's Office / GODL-India"
+    },
+    {
+      "id": "p-praful-patel",
+      "name": "Praful Patel",
+      "type": "person",
+      "party": "party-ncp",
+      "partyHistory": [
+        {
+          "party": "party-ncp",
+          "from": "1999"
+        }
+      ],
+      "role": "NCP Rajya Sabha MP, civil aviation minister 2004-11. Went with Ajit Pawar's faction in July 2023.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Praful_Patel_addressing_at_the_presentation_ceremony_of_the_MoU_Excellence_Awards_%26_SCOPE_Excellence_Awards_for_the_year_2009-10,_in_New_Delhi_on_January_31,_2012.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Ministry of Heavy Industries / GODL-India"
+    },
+    {
+      "id": "p-ashok-chavan",
+      "name": "Ashok Chavan",
+      "type": "person",
+      "party": "party-bjp",
+      "partyHistory": [
+        {
+          "party": "party-inc",
+          "from": "1977",
+          "to": "2024-02-12"
+        },
+        {
+          "party": "party-bjp",
+          "from": "2024-02-13"
+        }
+      ],
+      "role": "Former Congress Chief Minister of Maharashtra, resigned in 2010 over the Adarsh scam. Joined BJP on February 2024.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ashok_Chavan_With_Coat.jpeg?width=640",
+      "photoCredit": "Wikimedia Commons / Ministry of Ports, Shipping and Waterways / GODL-India"
+    },
+    {
+      "id": "p-kirit-somaiya",
+      "name": "Kirit Somaiya",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP leader and former Mumbai North-East MP. Publicly accused many Maharashtra opposition leaders of corruption.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Kirit_Somaiya.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Nidhishetty20 / CC BY-SA 4.0"
+    },
+    {
+      "id": "p-pratap-sarnaik",
+      "name": "Pratap Sarnaik",
+      "type": "person",
+      "party": "party-shiv-sena",
+      "role": "Shiv Sena MLA from Ovala-Majiwada. Sided with Shinde in the June 2022 rebellion. Maharashtra Transport Minister since December 2024.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/PratapSarnaik.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Pratap Sarnaik / CC0",
+      "partyHistory": [
+        {
+          "party": "party-ncp",
+          "from": "1999",
+          "to": "2008-11"
+        },
+        {
+          "party": "party-shiv-sena",
+          "from": "2008-11"
+        }
+      ]
+    },
+    {
+      "id": "p-yamini-jadhav",
+      "name": "Yamini Jadhav",
+      "type": "person",
+      "party": "party-shiv-sena",
+      "role": "Mumbai Shiv Sena MLA (Byculla). Listed among Shinde-camp MLAs on 27 June 2022. Her husband Yashwant also sided with Shinde.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Yamini_Yashwant_Jadhav.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Yamini Jadhav / CC0"
+    },
+    {
+      "id": "p-yashwant-jadhav",
+      "name": "Yashwant Jadhav",
+      "type": "person",
+      "party": "party-shiv-sena",
+      "role": "Former BMC standing committee chairman and Shiv Sena leader. Moved to Shinde's Sena in 2022."
+    },
+    {
+      "id": "p-bhavana-gawali",
+      "name": "Bhavana Gawali",
+      "type": "person",
+      "party": "party-shiv-sena",
+      "role": "Shiv Sena MP from Yavatmal-Washim until 2024. Among 12 Sena MPs who joined Shinde on 19 July 2022."
+    },
+    {
+      "id": "p-ravindra-waikar",
+      "name": "Ravindra Waikar",
+      "type": "person",
+      "party": "party-shiv-sena",
+      "role": "Mumbai Shiv Sena leader and MLA. Moved from Uddhav's Sena to Shinde's Sena in March 2024.",
+      "partyHistory": [
+        {
+          "party": "party-shiv-sena-ubt",
+          "from": "2022-10",
+          "to": "2024-03-09"
+        },
+        {
+          "party": "party-shiv-sena",
+          "from": "2024-03-10"
+        }
+      ]
+    },
+    {
+      "id": "p-hasan-mushrif",
+      "name": "Hasan Mushrif",
+      "type": "person",
+      "party": "party-ncp",
+      "role": "NCP MLA from Kagal, Kolhapur. Joined Ajit Pawar's government as minister in July 2023.",
+      "partyHistory": [
+        {
+          "party": "party-ncp",
+          "from": "1999"
+        }
+      ]
+    },
+    {
+      "id": "p-narayan-rane",
+      "name": "Narayan Rane",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Former Maharashtra Chief Minister. Merged his party with BJP in October 2019. Union minister 2021-24.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Narayan_Rane_with_PM_Modi_(cropped).jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Prime Minister's Office / GODL-India",
+      "partyHistory": [
+        {
+          "party": "party-shiv-sena",
+          "from": "1968",
+          "to": "2005-07-03"
+        },
+        {
+          "party": "party-inc",
+          "from": "2005-07",
+          "to": "2017-09-21"
+        },
+        {
+          "party": "party-msp",
+          "from": "2017-10",
+          "to": "2019-10-15"
+        },
+        {
+          "party": "party-bjp",
+          "from": "2019-10-15"
+        }
+      ]
+    },
+    {
+      "id": "p-chhagan-bhujbal",
+      "name": "Chhagan Bhujbal",
+      "type": "person",
+      "party": "party-ncp",
+      "role": "NCP leader, former Maharashtra Deputy CM. Spent about two years in jail in the Maharashtra Sadan case. Sided with Ajit Pawar in 2023.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Chhagan_Bhujbal.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Bollywood Hungama / CC BY 3.0",
+      "partyHistory": [
+        {
+          "party": "party-shiv-sena",
+          "from": "1966",
+          "to": "1991"
+        },
+        {
+          "party": "party-inc",
+          "from": "1991",
+          "to": "1999"
+        },
+        {
+          "party": "party-ncp",
+          "from": "1999"
+        }
+      ]
+    },
+    {
+      "id": "p-eknath-shinde",
+      "name": "Eknath Shinde",
+      "type": "person",
+      "party": "party-shiv-sena",
+      "role": "Led the 2022 Shiv Sena rebellion. Maharashtra Chief Minister June 2022 to December 2024, then Deputy CM.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Eknath_Shinde_SS.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Real96kmaratha / CC BY-SA 4.0"
+    },
+    {
+      "id": "party-msp",
+      "name": "Maharashtra Swabhiman Paksha",
+      "type": "party",
+      "role": "Party Narayan Rane founded in October 2017. Merged into BJP on 15 October 2019."
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "Ravindra Waikar said he had to choose between jail and switching.",
+      "whatWasFound": "The opened report has no Waikar quote about choosing jail over switching; the jail motive is the reporter's framing, and Waikar called his interview twisted.",
+      "sources": [
+        "https://theprint.in/politics/uddhav-aide-ravindra-waikar-was-in-bmc-crosshairs-till-last-month-then-he-joined-shindes-sena/1997484"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Current status of the irrigation PILs and ACB probes in the Bombay High Court (Nagpur) in 2025-26.",
+      "whatWasFound": "Every report found dates from 2019-2020 (ACB affidavit November 2019, hearing February 2020); no 2025 or 2026 court outcome appeared in the pages that opened, and ThePrint and Tribune pages were blocked or missing.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "The Supreme Court stayed the Adarsh proceedings against Ashok Chavan in 2018, and CBI appealed the 2017 High Court ruling.",
+      "whatWasFound": "The Daily Excelsior pages opened do not mention a Supreme Court stay or a CBI appeal; the search results give a different timeline that the opened pages did not confirm.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "ED closed its case against Ajit Pawar in March 2024 (a relayed summary of the Indian Express story).",
+      "whatWasFound": "The closure report in the Rs 25,000 crore MSC Bank case was filed by the Economic Offences Wing, not the ED.",
+      "sources": [
+        "https://www.freepressjournal.in/mumbai/maharashtra-court-accepts-closure-report-in-25000-crore-msc-bank-scam-case-days-after-ajit-pawars-death"
+      ],
+      "status": "false"
+    },
+    {
+      "claim": "Whether ED or the tax department appealed: Patel tribunal order (June 2024), Bhujbal discharge (Jan 2026), Ajit Pawar benami order (Dec 2024).",
+      "whatWasFound": "None of the reports opened says an appeal was filed or decided; the LiveLaw report on the Bhujbal discharge mentions no ED or state challenge.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Outcome of ED and Income Tax cases against Bhavana Gawali, Yashwant Jadhav and Yamini Jadhav, and the exact dates they joined Shinde's Sena.",
+      "whatWasFound": "The search returned no reports on the Gawali or Jadhav ED or tax cases, and the opened page covers only the MSCB case against Rohit Pawar.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Narayan Rane: ED probe outcome after he joined BJP.",
+      "whatWasFound": "The only opened report is an October 2017 account of a PIL alleging the ED probe was stopped; no source shows the probe's outcome after Rane joined BJP.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Indian Express article says an ED official said it is difficult to proceed if other agencies close their case.",
+      "whatWasFound": "The Scroll report opened paraphrases the agency's position without quoting any ED official, and no search result carried the claimed Indian Express quote.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Exact dates Pratap Sarnaik and Yashwant Jadhav joined Shinde's camp.",
+      "whatWasFound": "The 23 June 2022 rebel list names Partap Sarnaik and Yamini Jadhav, but no opened page gives Yashwant Jadhav's own joining date.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "High Court interim protection from arrest until 11 July 2023",
+      "whatWasFound": "On 11 July 2023 the Bombay High Court extended Mushrif’s interim protection from arrest to 25 July 2023.",
+      "sources": [
+        "https://www.freepressjournal.in/mumbai/mumbai-news-hc-extends-relief-to-ncp-minister-hasan-mushrif"
+      ],
+      "status": "false"
+    },
+    {
+      "claim": "ED filed its own closure report in August 2026",
+      "whatWasFound": "The opened 5 and 7 November 2026 reports confirm the ED closure report was accepted but give no August 2026 filing date.",
+      "sources": [
+        "s3"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "ThePrint: no outcome in the cases by February 2024",
+      "whatWasFound": "A May 2024 report says the Jadhav appeals were still pending, but nothing opened confirms the status as of February 2024.",
+      "sources": [
+        "s6"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Sena sources called the letter an MLA desperation; Somaiya said they would end up in jail",
+      "whatWasFound": "Opened pages show Sanjay Raut calling the letter a sign of harassment, and no opened text has the desperation wording; the jail remark was seen only in a search snippet.",
+      "sources": [
+        "s3",
+        "s4"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Rs 175 crore is an MMRDA contract",
+      "whatWasFound": "The opened Hindustan Times page was a paywall with no text, and no result gave the Rs 175 crore figure with an MMRDA link.",
+      "sources": [
+        "s7"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "BMC told the Supreme Court on 26 February 2024 it would withdraw the revocation",
+      "whatWasFound": "The opened 2023 High Court report does not mention a Supreme Court hearing, and no result confirms a BMC statement on 26 February 2024.",
+      "sources": [
+        "s3"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "High Court order of 22 Aug 2019, FIR on 26 Aug 2019, over 70 accused, ED money-laundering case opened",
+      "whatWasFound": "The opened PTI report on the January 2026 discharge gives no 22 August 2019 order, no 26 August 2019 FIR and no count of over 70 accused.",
+      "sources": [
+        "s1"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "EOW asked court in October 2022 to investigate further",
+      "whatWasFound": "The opened report dates the EOW closure report to September 2020 and says nothing about an October 2022 request for further investigation.",
+      "sources": [
+        "s1"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Modi listed this bank case among NCP scams in June 2023",
+      "whatWasFound": "The opened report says only that Modi cited scams of nearly Rs 70,000 crore at a Bhopal booth workers' meeting, without naming this bank case.",
+      "sources": [
+        "s5"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Second EOW closure report dated 1 March 2024",
+      "whatWasFound": "No opened page gives the date of the second EOW closure report, and search snippets disagree between January and March 2024.",
+      "sources": [
+        "s1",
+        "s3"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Somaiya said on 20 June 2021 that Sarnaik, Parab and Waikar would end up in jail",
+      "whatWasFound": "The opened FPJ report on Sarnaik's letter does not contain Somaiya's jail remark, and the ThePrint source is blocked.",
+      "sources": [
+        "s4"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Rs 900 crore alleged laundering per the ACB chargesheet (as reported by LiveLaw)",
+      "whatWasFound": "No search result or opened page reports a Rs 900 crore laundering figure in an ACB chargesheet.",
+      "sources": [
+        "s3",
+        "s5"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Closures were conditional, and decided by ACB field units two to five months earlier",
+      "whatWasFound": "The ThePrint page returned a bot-check and no readable text; search snippets confirm only a November 2019 conditional closure of nine cases, not who decided it or when.",
+      "sources": [
+        "s4"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Adjudicating authority confirmed the ED attachment on 5 January 2023",
+      "whatWasFound": "The opened February 2023 report says the attachment was confirmed recently, with no 5 January date; no other page found gives that date.",
+      "sources": [
+        "s3"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "BJP source told ThePrint the Rajya Sabha seat was part of talks when Chavan left Congress",
+      "whatWasFound": "The ThePrint page returned a bot-check and no readable text; search snippets report unnamed sources only, so the claim cannot be confirmed.",
+      "sources": [
+        "s4"
+      ],
+      "status": "dropped"
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "mscb-bank-case-eow-closure-ajit-pawar",
+      "lead": "ED's PMLA case against Rohit Pawar (NCP-SP, opposition) ended in April 2026 only because the predicate case closed. Fits agency-raj and the predicate-offence problem in PMLA."
+    },
+    {
+      "from": "hasan-mushrif-ed-sugar-factory-case-closed-2026",
+      "lead": "Same predicate-offence pattern: the Bombay High Court quashed base cases, and ED then closed its PMLA case. Relevant to R04/R05 ED conviction and closure statistics."
+    },
+    {
+      "from": "kirit-somaiya-accused-then-joined-ruling-side",
+      "lead": "Somaiya's INS Vikrant funds case and his 2023 explicit-video controversy are outside this brief. ThePrint says the Vikrant allegations were later proved untrue. Check R05 or R23 if they cover him."
+    },
+    {
+      "from": "indian-express-25-leaders-23-relief",
+      "lead": "Himanta Biswa Sarma, Suvendu Adhikari, Sovan Chatterjee, Naveen Jindal, Sujana Chowdary, CM Ramesh, Geeta Koda, Digambar Kamat, Kripashankar Singh are on the same list: R02 washing-rest."
+    },
+    {
+      "from": "ajit-pawar-irrigation-scam-fadnavis-acb",
+      "lead": "Dawn swearing-in of Fadnavis and Ajit Pawar on 23 November 2019 at 8 am after President's rule was lifted at 5:47 am: R18 power-grab."
+    },
+    {
+      "from": "praful-patel-air-india-cbi-closure-ed-attachment-quashed",
+      "lead": "Deepak Talwar (lobbyist) and Air India aircraft deals: R04 or R05 may cover Talwar's extradition and ED chargesheet."
+    },
+    {
+      "from": "pratap-sarnaik-letter-to-uddhav-ed-topsgrup",
+      "lead": "Bombay High Court on 11 June 2025 held that a magistrate cannot accept a C-summary just because the complainant has no objection. Useful for any 'closure report' pattern across states."
+    },
+    {
+      "from": "ashok-chavan-adarsh-modi-barb-to-bjp-rajya-sabha",
+      "lead": "Modi's 30 March 2014 Nanded promise of special courts to decide cases against politicians within a year: a clean 'in their own words' hook for any chapter."
+    },
+    {
+      "from": "modi-70000-crore-ncp-speech-ajit-pawar-deputy-cm",
+      "lead": "r03-deals case ncp-sena-splits-ed-probes-ec-symbols still reads as if Ajit Pawar holds office; he died in a plane crash on 28 Jan 2026 (Al Jazeera)"
+    },
+    {
+      "from": "indian-express-25-leaders-23-relief",
+      "lead": "Somaiya case W2 and Sarnaik O/W2 rest on ThePrint 2021 items that were blocked; check whether the Somaiya jail remark of 20 June 2021 belongs in the Kirit case"
+    }
+  ]
+}

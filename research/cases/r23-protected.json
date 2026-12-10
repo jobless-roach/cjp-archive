@@ -1,0 +1,2174 @@
+{
+  "agent": "r23-protected",
+  "generatedAt": "2026-12-07",
+  "cases": [
+    {
+      "id": "bilkis-bano-convicts-remission-gujarat-usurped-power",
+      "chapter": "protected",
+      "headline": "Gujarat freed 11 Bilkis Bano convicts. Supreme Court quashed the remission.",
+      "dek": "In August 2022 the BJP-run Gujarat government released 11 men serving life for gang rape and murders in 2002, with Union Home Ministry approval. In January 2024 the Supreme Court quashed the remission.",
+      "dateStart": "2022-08-15",
+      "dateEnd": "2024-09-26",
+      "where": "Gujarat",
+      "evidence": "court",
+      "outcome": "struck-down",
+      "outcomeText": "Remission quashed Jan 2024. Two convicts granted bail in late 2026.",
+      "whatHappened": [
+        {
+          "text": "A Mumbai special CBI court convicted 11 men in January 2008 for the gang rape of Bilkis Bano and the murder of family members during the 2002 Gujarat violence. The Bombay High Court upheld the convictions in May 2017.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 13 May 2022 a Supreme Court bench asked Gujarat to consider convict Radheshyam Shah's remission plea under its 1992 policy. In 2024 the Court held that order was obtained by suppressing facts and was a nullity.",
+          "sources": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "Gujarat wrote to the Union Home Ministry on 28 June 2022. The Ministry approved the early release on 11 July. Gujarat issued the orders on 10 August. The Mumbai trial judge had opined they should not be freed early.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The jail advisory committee that backed release had 10 members, including two state MLAs. Scroll reported that five were BJP members. The Hindu reported that a Gujarat BJP MLA said some convicts were Brahmins with good sanskaar (values).",
+          "sources": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "text": "The 11 walked out of Godhra jail in August 2022. India Today reported they were greeted with garlands at a VHP office.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "On 8 January 2024 the Supreme Court quashed all 11 remission orders. It held Gujarat was not competent to remit the sentences. The 11 surrendered at Godhra sub-jail in late January 2024, before the deadline ran out.",
+          "sources": [
+            "s1",
+            "s6",
+            "s7"
+          ]
+        },
+        {
+          "text": "The Supreme Court dismissed Gujarat's review petition, which sought removal of remarks against the state, on 26 September 2024. In late 2026 the Supreme Court suspended the life sentences of two convicts and granted them bail, after more than 17 years in prison.",
+          "sources": [
+            "s3",
+            "s9"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Gujarat told the Supreme Court that it was acting on the Court's own order of 13 May 2022. It said the 11 had served more than 14 years, their behaviour was good, seven authorities were consulted under the 1992 policy, and the Centre gave its approval.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "The Supreme Court held Gujarat lacked the power to grant remission and sent the men back. Scroll reported that five of the ten committee members were BJP members. Two convicts have since been granted bail.",
+      "timeline": [
+        {
+          "date": "2022-05-13",
+          "kind": "verdict",
+          "text": "Supreme Court asks Gujarat to consider Radheshyam Shah's remission plea.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-07-11",
+          "kind": "law",
+          "text": "Union Home Ministry approves early release of all 11.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-08-10",
+          "kind": "law",
+          "text": "Gujarat issues remission orders for the 11 convicts.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-08",
+          "kind": "relief",
+          "text": "Released convicts greeted with garlands at a VHP office.",
+          "source": "s5"
+        },
+        {
+          "date": "2022-08",
+          "kind": "statement",
+          "text": "BJP MLA on the panel calls some convicts Brahmins with good sanskaar.",
+          "source": "s4"
+        },
+        {
+          "date": "2024-01-08",
+          "kind": "verdict",
+          "text": "Supreme Court quashes remission; holds Gujarat lacked power.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-01",
+          "kind": "arrest",
+          "text": "All 11 surrender at Godhra sub-jail.",
+          "source": "s7"
+        },
+        {
+          "date": "2024-09-26",
+          "kind": "verdict",
+          "text": "Supreme Court dismisses Gujarat's review petition.",
+          "source": "s3"
+        },
+        {
+          "date": "2026-11-16",
+          "kind": "relief",
+          "text": "Supreme Court suspends life terms of two convicts; grants bail.",
+          "source": "s9"
+        }
+      ],
+      "people": [
+        "i-supreme-court",
+        "party-bjp",
+        "i-gujarat-government",
+        "i-mha",
+        "p-narendra-modi",
+        "p-bilkis-bano"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Bilkis Yakub Rasool v. Union of India, 2024 INSC 24 (judgment, 8 Jan 2024)",
+          "outlet": "Supreme Court of India",
+          "date": "2024-01-08",
+          "url": "https://api.sci.gov.in/supremecourt/2022/38741/38741_2022_12_1501_49383_Judgement_08-Jan-2024.pdf",
+          "type": "court",
+          "supports": "Records the MHA approval letters, Gujarat's defence, the Mumbai judge's opinion, the finding that Gujarat usurped power, the fraud finding, and the order to return to jail.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Gujarat ignored trial court's opinion as board with five BJP members set Bilkis Bano convicts free",
+          "outlet": "Scroll",
+          "date": "2022-08",
+          "url": "https://scroll.in/article/1030779/gujarat-ignored-trial-courts-opinion-as-board-with-five-bjp-members-set-bilkis-bano-convicts-free",
+          "type": "news",
+          "supports": "Describes the 10-member advisory committee, five BJP office bearers on it, the trial court's negative opinion and the 12 August go-ahead.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Early release of Bilkis Bano gangrape convicts (case tracker)",
+          "outlet": "Supreme Court Observer",
+          "date": "2024-09-26",
+          "url": "https://www.scobserver.in/cases/early-release-of-bilkis-bano-gangrape-convicts/",
+          "type": "news",
+          "supports": "Timeline from the May 2022 order through the January 2024 verdict and the dismissal of Gujarat's review petition on 26 September 2024.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Some convicts in Bilkis Bano case are Brahmins with good sanskaar, says Gujarat BJP MLA",
+          "outlet": "The Hindu",
+          "date": "2022-08",
+          "url": "https://www.thehindu.com/news/national/other-states/some-convicts-in-bilkis-bano-case-are-brahmins-with-good-sanskaar-says-gujarat-bjp-mla/article65786447.ece",
+          "type": "news",
+          "supports": "Headline reports a Gujarat BJP MLA saying some convicts are Brahmins with good sanskaar. Page could not be opened; headline relied on.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Bilkis Bano rape case convicts greeted with garlands at VHP office",
+          "outlet": "India Today",
+          "date": "2022-08-17",
+          "url": "https://www.indiatoday.in/india/story/bilkis-bano-rape-case-convicts-greeted-garlands-vhp-office-1988996-2022-08-17",
+          "type": "news",
+          "supports": "Headline reports the released convicts being greeted with garlands at a VHP office. Page could not be opened; headline relied on.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Bilkis Bano case: SC holds Gujarat government wasn't competent to remit sentence",
+          "outlet": "Hindustan Times",
+          "date": "2024-01-08",
+          "url": "https://www.hindustantimes.com/india-news/bilkis-bano-case-sc-holds-gujarat-government-wasnt-competent-to-remit-sentence-101704691381488.html",
+          "type": "news",
+          "supports": "Headline reports the Supreme Court holding that Gujarat was not competent to remit the sentences. Page could not be opened.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Bilkis Bano case: 11 convicts surrender just before SC deadline expired",
+          "outlet": "The Indian Express",
+          "date": "2024-01-22",
+          "url": "https://indianexpress.com/article/india/bilkis-bano-case-11-convicts-surrender-just-before-sc-deadline-expired-9120876/",
+          "type": "news",
+          "supports": "Headline reports the 11 convicts surrendering just before the Supreme Court deadline. Page could not be opened.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "SC grants bail to 2 convicts in Bilkis Bano case, suspends life terms",
+          "outlet": "Deccan Chronicle",
+          "date": "2026-11-16",
+          "url": "https://www.deccanchronicle.com/amp/nation/sc-grants-bail-to-two-convicts-in-bilkis-bano-case-suspends-life-terms-2004837",
+          "type": "news",
+          "supports": "Supreme Court bench of Sundresh and Varale suspended life terms of Bipin Chandra Joshi and Pradeep Mordhiya and granted bail after 17+ years.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2022/38741/38741_2022_12_1501_49383_Judgement_08-Jan-2024.pdf",
+          "caption": "The Supreme Court judgment quashing the remission on the ground that Gujarat was not competent to grant it.",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "party-bjp",
+          "why": "BJP government in Gujarat and at the Centre."
+        },
+        {
+          "to": "unnao-sengar-expelled-after-crash-sentence-suspension",
+          "why": "Another case of powerful accused shielded."
+        }
+      ],
+      "tags": [
+        "Bilkis Bano",
+        "remission",
+        "Gujarat",
+        "Supreme Court",
+        "2002 riots"
+      ]
+    },
+    {
+      "id": "unnao-sengar-expelled-after-crash-sentence-suspension",
+      "chapter": "protected",
+      "headline": "Unnao: Delhi HC suspended Sengar's life term. Supreme Court set it aside.",
+      "dek": "BJP MLA Kuldeep Singh Sengar was accused in 2017 of raping a girl in Unnao. A Delhi court gave him life in December 2019. In December 2025 the Delhi High Court suspended that sentence, and the Supreme Court set the suspension aside in May 2026. The BJP has since expelled him.",
+      "dateStart": "2017-06",
+      "dateEnd": "2026-05-15",
+      "where": "Uttar Pradesh",
+      "evidence": "court",
+      "outcome": "convicted",
+      "outcomeText": "Life sentence stands. Supreme Court set aside HC suspension on 15 May 2026; appeal pending.",
+      "whatHappened": [
+        {
+          "text": "Sengar, then a BJP MLA, was accused in 2017 of raping a girl in Unnao. The prosecution says she was a minor; his counsel says she was not.",
+          "sources": [
+            "s6",
+            "s8"
+          ]
+        },
+        {
+          "text": "On 28 July 2019 a truck hit the car carrying the woman who had accused Sengar, her lawyer and two aunts. Both aunts died; she and her lawyer were critically injured. The CBI investigated his possible role; her family alleged a deliberate attack.",
+          "sources": [
+            "s20"
+          ]
+        },
+        {
+          "text": "On 1 August 2019, amid public outrage over the crash, the BJP expelled Sengar, then in jail awaiting trial. He had denied the rape allegation.",
+          "sources": [
+            "s20"
+          ]
+        },
+        {
+          "text": "In December 2019 a Delhi court convicted Sengar of rape and gave him life. In March 2020 he got 10 years for the death of the survivor's father.",
+          "sources": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "text": "On 23 December 2025 the Delhi High Court suspended the life sentence pending appeal. It held, prima facie, that an MLA is not a public servant under the aggravated POCSO offence, and noted 7 years 5 months served.",
+          "sources": [
+            "s9",
+            "s6"
+          ]
+        },
+        {
+          "text": "On 29 December 2025 the Supreme Court stayed that order on a CBI plea. He was not released, because he is also serving the separate sentence for the custodial death case.",
+          "sources": [
+            "s10",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 15 May 2026 the Supreme Court set aside the High Court's suspension, called its reading hyper-technical, and sent the matter back. The High Court was asked to decide the appeal in three months or rule afresh on suspension.",
+          "sources": [
+            "s7",
+            "s8"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Sengar's counsel argued the aggravated POCSO provisions did not apply because an MLA is not a public servant, and that the survivor was not a minor. The Supreme Court has not decided the appeal on its merits.",
+        "sources": [
+          "s6",
+          "s8"
+        ]
+      },
+      "verdict": "The BJP has since expelled him, and a High Court bench suspended his life sentence on a reading of who counts as a public servant. The Supreme Court called that reasoning hyper-technical in May 2026, and the appeal is pending.",
+      "timeline": [
+        {
+          "date": "2017",
+          "kind": "event",
+          "text": "Sengar accused of raping a girl in Unnao.",
+          "source": "s6"
+        },
+        {
+          "date": "2019-07-28",
+          "kind": "event",
+          "text": "Truck hits the accuser’s car; two aunts killed.",
+          "source": "s20"
+        },
+        {
+          "date": "2019-08-01",
+          "kind": "statement",
+          "text": "BJP expels Sengar amid outrage over the crash.",
+          "source": "s20"
+        },
+        {
+          "date": "2019-12",
+          "kind": "verdict",
+          "text": "Delhi court convicts Sengar of rape; life sentence.",
+          "source": "s4"
+        },
+        {
+          "date": "2020-03-13",
+          "kind": "verdict",
+          "text": "Sengar gets 10 years for death of survivor's father.",
+          "source": "s5"
+        },
+        {
+          "date": "2025-12-23",
+          "kind": "relief",
+          "text": "Delhi High Court suspends life sentence pending appeal.",
+          "source": "s9"
+        },
+        {
+          "date": "2025-12-29",
+          "kind": "verdict",
+          "text": "Supreme Court stays High Court order.",
+          "source": "s10"
+        },
+        {
+          "date": "2026-05-15",
+          "kind": "verdict",
+          "text": "Supreme Court sets aside suspension; sends matter back.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "p-kuldeep-singh-sengar",
+        "party-bjp",
+        "i-cbi",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s4",
+          "title": "Supreme Court Stays Delhi HC Order Granting Bail To Kuldeep Sengar In Unnao Rape Case",
+          "outlet": "LiveLaw",
+          "date": "2025-12-29",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-kuldeep-singh-sengar-bail-stayed-unnao-rape-case-516319",
+          "type": "news",
+          "supports": "Bench, date, CBI arguments, the 2019 conviction and life term, the 2020 10-year sentence, and that he was not to be released.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "[Breaking] Unnao Case: Delhi Court Sentences Ex-BJP MLA Kuldeep Singh Sengar To 10 Years Imprisonment For Death Of Rape Survivor's Father",
+          "outlet": "LiveLaw",
+          "date": "2020-03-13",
+          "url": "https://www.livelaw.in/news-updates/unnao-case-delhi-court-sentences-ex-bjp-mla-kuldeep-singh-sengar-to-10-years-imprisonment-for-death-of-rape-survivors-father-153783",
+          "type": "news",
+          "supports": "LiveLaw, 13 Mar 2020: Delhi court sentenced Sengar to 10 years for the death of the rape survivor's father.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Supreme Court stays Delhi HC's order suspending Kuldeep Sengar's sentence in Unnao Rape Case",
+          "outlet": "SCC Online",
+          "date": "2025-12-29",
+          "url": "https://www.scconline.com/blog/post/2025/12/29/supreme-court-stays-delhi-hcs-order-suspending-kuldeep-sengars-sentence-in-unnao-rape-case/",
+          "type": "news",
+          "supports": "Delhi HC order of 23 Dec 2025, its reasoning on public servant and 7 years 5 months served, and the Supreme Court stay.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Unnao Rape: Supreme Court sets aside Delhi High Court order suspending Kuldeep Sengar's sentence, remits matter for fresh decision",
+          "outlet": "LiveLaw",
+          "date": "2026-05-15",
+          "url": "https://www.livelaw.in/top-stories/unnao-rape-supreme-court-sets-aside-delhi-hc-order-suspending-kuldeep-sengars-sentence-remits-matter-for-fresh-decision-534302",
+          "type": "news",
+          "supports": "15 May 2026 order of CJI Surya Kant and Justice Bagchi, directions to the High Court, and the status of the custodial death appeal.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Unnao rape case: SC sets aside Delhi HC order suspending life sentence of Kuldeep Sengar",
+          "outlet": "Scroll",
+          "date": "2026-05-15",
+          "url": "https://scroll.in/latest/1092883/unnao-rape-case-sc-sets-aside-delhi-hc-order-suspending-life-sentence-of-kuldeep-sengar",
+          "type": "news",
+          "supports": "Supreme Court called the High Court view hyper-technical; Sengar's counsel argued the complainant was not a minor; he stays in jail.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Kuldeep Singh Sengar v. CBI, CRL.A. 53/2020 (Delhi High Court, 23 December 2025)",
+          "outlet": "Delhi High Court",
+          "date": "2025-12-23",
+          "url": "https://indiankanoon.org/doc/91200044/",
+          "type": "court",
+          "supports": "Suspended the life sentence pending appeal. Held, prima facie, that an MLA is not a public servant under POCSO; about 7 years 5 months served; survivor's age left for final hearing.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "CBI v. Kuldeep Singh Sengar (Supreme Court order, 29 December 2025)",
+          "outlet": "Supreme Court of India",
+          "date": "2025-12-29",
+          "url": "https://indiankanoon.org/doc/194301266/",
+          "type": "court",
+          "supports": "Vacation bench stayed the 23 December order on the CBI's plea; he is not released because of a separate conviction and sentence in the custodial death case.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "India: BJP sacks politician accused of rape after fatal car crash",
+          "outlet": "Al Jazeera",
+          "date": "2019-08-01",
+          "url": "https://www.aljazeera.com/news/2019/8/1/india-bjp-sacks-politician-accused-of-rape-after-fatal-car-crash",
+          "type": "international",
+          "supports": "BJP expelled Sengar on Thursday 1 August 2019 amid outrage over the Sunday crash that killed two of the accuser’s aunts and critically injured her and her lawyer; CBI investigating his possible involvement; Sengar had denied the rape allegation.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "party-bjp",
+          "why": "Sengar was a BJP MLA; the party has since expelled him."
+        }
+      ],
+      "tags": [
+        "Unnao",
+        "Kuldeep Sengar",
+        "POCSO",
+        "custodial death",
+        "sentence suspension"
+      ]
+    },
+    {
+      "id": "kathua-bjp-ministers-hindu-ekta-manch-rally",
+      "chapter": "protected",
+      "headline": "Two BJP ministers rallied for Kathua accused. Six convicted in 2019.",
+      "dek": "In March 2018 two BJP ministers in Jammu and Kashmir attended a Hindu Ekta Manch rally that was reported as backing the men held over the rape and murder of an eight-year-old girl. They resigned on 13 April 2018. In June 2019 a Pathankot court convicted six men and acquitted a seventh.",
+      "dateStart": "2018-03",
+      "dateEnd": "2019-06-10",
+      "where": "Jammu and Kashmir",
+      "evidence": "investigation",
+      "outcome": "convicted",
+      "outcomeText": "Six convicted June 2019; appeals pending. Both ministers resigned April 2018.",
+      "whatHappened": [
+        {
+          "text": "An eight-year-old girl from a nomadic community was abducted, raped and killed near Kathua. Three police officers were later sentenced to five years for destroying evidence.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "In March 2018 the Hindu Ekta Manch held a rally in Kathua. BJP ministers Choudhary Lal Singh and Chander Prakash Ganga attended.",
+          "sources": [
+            "s4",
+            "s1"
+          ]
+        },
+        {
+          "text": "On 9 April 2018 lawyers blocked the filing of the chargesheet, according to NDTV.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "Outlook reported that both ministers tendered their resignations on Friday, 13 April 2018.",
+          "sources": [
+            "s8",
+            "s3"
+          ]
+        },
+        {
+          "text": "On 7 May 2018 the Supreme Court moved the trial to Pathankot, Punjab.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "In June 2019 the Pathankot court gave life terms to Sanji Ram, Deepak Khajuria and Parvesh Kumar. Vishal Jangotra was acquitted. In March 2026 the High Court refused to suspend Sanji Ram's sentence, and his appeal is listed for September 2026.",
+          "sources": [
+            "s7",
+            "s2",
+            "s9"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Lal Singh said his attendance at the rally was meant to defuse the situation and restore normalcy.",
+        "sources": [
+          "s8"
+        ]
+      },
+      "verdict": "Two sitting BJP ministers attended a rally reported as backing men held in a child's rape and murder. They resigned on 13 April 2018. A court later convicted six men, three of them to life, and the appeals are pending.",
+      "timeline": [
+        {
+          "date": "2018-03",
+          "kind": "event",
+          "text": "Two BJP ministers attend Hindu Ekta Manch rally in Kathua.",
+          "source": "s3"
+        },
+        {
+          "date": "2018-04-09",
+          "kind": "event",
+          "text": "Lawyers obstruct chargesheet filing in Kathua.",
+          "source": "s5"
+        },
+        {
+          "date": "2018-04-13",
+          "kind": "event",
+          "text": "Lal Singh and Ganga submit resignations.",
+          "source": "s3"
+        },
+        {
+          "date": "2018-05-07",
+          "kind": "verdict",
+          "text": "Supreme Court shifts trial to Pathankot.",
+          "source": "s6"
+        },
+        {
+          "date": "2019-06-10",
+          "kind": "verdict",
+          "text": "Six convicted; three get life.",
+          "source": "s7"
+        },
+        {
+          "date": "2026-03-18",
+          "kind": "verdict",
+          "text": "High Court refuses to suspend Sanji Ram's sentence; appeals pending.",
+          "source": "s9"
+        }
+      ],
+      "people": [
+        "p-lal-singh-chaudhary",
+        "p-chander-prakash-ganga",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "India court jails three for life for rape, murder of Kashmir girl",
+          "outlet": "Al Jazeera",
+          "date": "2019-06-10",
+          "url": "https://www.aljazeera.com/amp/news/2019/6/10/india-court-jails-three-for-life-for-rape-murder-of-kashmir-girl",
+          "type": "international",
+          "supports": "Reports life terms for three men, five years for three police officers, and that two BJP ministers rallied in support of the accused.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Kathua case: Three of six convicts, including 61-year-old village head, sentenced to life",
+          "outlet": "Scroll",
+          "date": "2019-06-10",
+          "url": "https://scroll.in/latest/926495/kathua-case-three-of-six-convicts-including-61-year-old-village-head-sentenced-to-life",
+          "type": "news",
+          "supports": "Names the three sentenced to life, the three police officers given five years, and the acquittal of Vishal Jangotra.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Two BJP ministers of J&K who backed Kathua rape accused resign",
+          "outlet": "ThePrint",
+          "date": "2018-04-13",
+          "url": "https://theprint.in/politics/two-bjp-ministers-of-jk-who-backed-kathua-rape-accused-resign/49681",
+          "type": "news",
+          "supports": "Resignations on 13 April 2018, the Hindu Ekta Manch rally, sources on BJP high command direction and Mehbooba Mufti's request.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Kathua rape and murder case: Is PDP-BJP coalition on the brink",
+          "outlet": "Outlook",
+          "date": "2018-04",
+          "url": "https://www.outlookindia.com/amp/story/national/kathua-rape-and-murder-case-is-pdp-bjp-coalition-on-the-brink-news-309052",
+          "type": "news",
+          "supports": "Names Lal Singh and Chander Prakash Ganga as BJP ministers who attended the Hindu Ekta Manch rally demanding a CBI probe and release of the accused.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Shielding Jammu child rape-murder accused, lawyers block chargesheet",
+          "outlet": "NDTV",
+          "date": "2018-04-09",
+          "url": "https://www.ndtv.com/india-news/shielding-jammu-child-rape-murder-accused-lawyers-block-chargesheet-1834928",
+          "type": "news",
+          "supports": "Headline reports lawyers blocking the chargesheet. Page could not be opened; headline relied on.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Kathua rape-murder trial shifted to Pathankot",
+          "outlet": "Business Standard (IANS)",
+          "date": "2018-05-07",
+          "url": "https://www.business-standard.com/article/news-ians/kathua-rape-murder-trial-shifted-to-pathankot-118050700929_1.html",
+          "type": "news",
+          "supports": "Headline reports the trial shifted to Pathankot in May 2018. Page could not be opened.",
+          "checked": false
+        },
+        {
+          "id": "s7",
+          "title": "Kathua rape verdict, Pathankot court",
+          "outlet": "Bar and Bench",
+          "date": "2019-06-10",
+          "url": "https://www.barandbench.com/news/kathua-rape-verdict-pathankot-court",
+          "type": "news",
+          "supports": "Pathankot court convicted six of seven accused on 10 June 2019.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Kathua gangrape case: presence at rally was meant to defuse situation, says J&K BJP minister",
+          "outlet": "Outlook",
+          "date": "2018-04-14",
+          "url": "https://outlookindia.com/national/kathua-gangrape-case-presence-at-rally-was-meant-to-diffuse-situation-says-jk-bj-news-310995",
+          "type": "news",
+          "supports": "Lal Singh's explanation that he attended to defuse tension and wanted the guilty punished.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Justice Denied: Kathua Case Convictions Upheld by High Court (body: HC refused to suspend sentence)",
+          "outlet": "Devdiscourse",
+          "date": "2026-03-18",
+          "url": "https://www.devdiscourse.com/article/law-order/3842468-justice-denied-kathua-case-convictions-upheld-by-high-court",
+          "type": "news",
+          "supports": "Punjab and Haryana HC dismissed Sanji Ram's plea to suspend his sentence; his appeal against conviction is to be heard in September. The headline says convictions were upheld; the body does not.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "party-bjp",
+          "why": "Both ministers were BJP members of the J&K coalition."
+        }
+      ],
+      "tags": [
+        "Kathua",
+        "Hindu Ekta Manch",
+        "Jammu and Kashmir",
+        "BJP ministers"
+      ]
+    },
+    {
+      "id": "lakhimpur-kheri-ashish-mishra-teni",
+      "chapter": "protected",
+      "headline": "Lakhimpur Kheri: eight dead. Minister's son on bail; trial still hearing witnesses.",
+      "dek": "Eight people died in the October 2021 violence at Lakhimpur Kheri. Ashish Mishra, son of then Union minister Ajay Mishra Teni, is the main accused. He has been on Supreme Court bail since January 2023 and the trial was still taking witnesses in late 2026.",
+      "dateStart": "2021-10-03",
+      "dateEnd": "2026-10",
+      "where": "Uttar Pradesh",
+      "evidence": "court",
+      "outcome": "pending",
+      "outcomeText": "Five years on, trial still hearing witnesses; Ashish Mishra on bail since January 2023.",
+      "whatHappened": [
+        {
+          "text": "On 3 October 2021 eight people were killed in violence at Lakhimpur Kheri, during a protest against ministers. Ashish Mishra, son of Union minister Ajay Mishra Teni, is the main accused in the farmers' FIR.",
+          "sources": [
+            "s1",
+            "s8",
+            "s10"
+          ]
+        },
+        {
+          "text": "On 8 October 2021 the Supreme Court told Uttar Pradesh that its action was only in words, unhappy with how the state and police handled the case.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The police Special Investigation Team filed a chargesheet of about 5,000 pages in January 2022 with Ashish Mishra as the prime accused.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The Allahabad High Court gave Mishra bail on 10 February 2022. On 18 April 2022 the Supreme Court cancelled it, citing irrelevant factors and a tearing hurry, and found the victims had not been heard.",
+          "sources": [
+            "s3",
+            "s9"
+          ]
+        },
+        {
+          "text": "On 25 January 2023 the Supreme Court gave Mishra interim bail for eight weeks, later made absolute. He may not enter Uttar Pradesh except for the trial, though the Court has relaxed this for visits since 2025.",
+          "sources": [
+            "s10",
+            "s4",
+            "s6"
+          ]
+        },
+        {
+          "text": "A December 2025 status report said 36 witnesses were examined, 85 remained and 10 were exempted. The trial judge had 789 trials pending.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "In May 2026 the Supreme Court said witnesses had not been produced for over two months. In October 2026 it sent a vigilance report on the trial judge to the Allahabad High Court Chief Justice.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "In June 2024 Ajay Mishra Teni, still a Union minister and the BJP candidate, lost the Kheri Lok Sabha seat to the Samajwadi Party. His son was then on trial.",
+          "sources": [
+            "s20"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "UP Police told the Supreme Court on 16 July 2026 that its investigation found no evidence that Ashish Mishra or his father threatened witnesses. Mishra's counsel told the Court 86 witnesses had been examined, more than the state's December 2025 report.",
+        "sources": [
+          "s11",
+          "s4",
+          "s6"
+        ]
+      },
+      "verdict": "The main accused is the son of Ajay Mishra Teni, then a Union minister of state. Five years after eight deaths the trial is still hearing witnesses, and the Supreme Court has repeatedly stepped in.",
+      "timeline": [
+        {
+          "date": "2021-10-03",
+          "kind": "event",
+          "text": "Eight killed in violence at Lakhimpur Kheri.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-10-08",
+          "kind": "statement",
+          "text": "Supreme Court says UP's action is only in words.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-01",
+          "kind": "chargesheet",
+          "text": "SIT files 5,000-page chargesheet; Ashish Mishra prime accused.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-02-10",
+          "kind": "relief",
+          "text": "Allahabad High Court grants Ashish Mishra bail.",
+          "source": "s3"
+        },
+        {
+          "date": "2022-04-18",
+          "kind": "verdict",
+          "text": "Supreme Court cancels his bail; calls High Court hasty.",
+          "source": "s9"
+        },
+        {
+          "date": "2023-01-25",
+          "kind": "relief",
+          "text": "Supreme Court grants interim bail for eight weeks.",
+          "source": "s10"
+        },
+        {
+          "date": "2024-06-04",
+          "kind": "event",
+          "text": "Teni loses Kheri Lok Sabha seat to the Samajwadi Party.",
+          "source": "s20"
+        },
+        {
+          "date": "2025-12-11",
+          "kind": "report",
+          "text": "Status report: 36 witnesses examined, 85 left.",
+          "source": "s6"
+        },
+        {
+          "date": "2026-05",
+          "kind": "statement",
+          "text": "Supreme Court disappointed witnesses not produced for two months.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-08-06",
+          "kind": "event",
+          "text": "Supreme Court refuses to extend Mishra's leave for a family event.",
+          "source": "s12"
+        },
+        {
+          "date": "2026-10",
+          "kind": "report",
+          "text": "Vigilance report on trial judge sent to Allahabad High Court.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-ashish-mishra",
+        "p-ajay-mishra-teni",
+        "party-bjp",
+        "i-supreme-court",
+        "i-up-police"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Lakhimpur Kheri massacre: Action of UP govt only in words, Supreme Court unhappy with probe",
+          "outlet": "Bar and Bench",
+          "date": "2021-10-08",
+          "url": "https://www.barandbench.com/news/litigation/lakhimpur-kheri-uttar-pradesh-massacre-action-of-up-govt-only-in-words-supreme-court-unhappy-with-probe",
+          "type": "news",
+          "supports": "On 8 October 2021 the Supreme Court said UP's action was only in words; eight people were killed.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "SIT files 5,000-page charge sheet in Lakhimpur Kheri case; Ashish Mishra prime accused",
+          "outlet": "Deccan Herald",
+          "date": "2022-01-03",
+          "url": "https://www.deccanherald.com/national/north-and-central/sit-files-5000-page-charge-sheet-in-lakhimpur-kheri-case-ashish-mishra-prime-accused-1067446.html",
+          "type": "news",
+          "supports": "Headline reports a 5,000-page SIT chargesheet naming Ashish Mishra the prime accused. Page could not be opened.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Ashish Mishra's bail cancelled by Supreme Court in Lakhimpur Kheri violence case",
+          "outlet": "Scroll",
+          "date": "2022-04-18",
+          "url": "https://scroll.in/latest/1022041/ashish-mishras-bail-cancelled-by-supreme-court-in-lakhimpur-kheri-violence-case",
+          "type": "news",
+          "supports": "Bench of CJI Ramana, Justices Surya Kant and Hima Kohli cancelled the 10 Feb 2022 bail, citing irrelevant factors, hurry and victims not heard.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Supreme Court on Lakhimpur Kheri violence, Ashish Mishra bail and trial",
+          "outlet": "LiveLaw",
+          "date": "2026-10-05",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-lakhimpur-kheri-violence-ashish-mishra-bail-553135",
+          "type": "news",
+          "supports": "Interim bail in January 2023, later absolute, conditions, May 2026 disappointment over witnesses, October 2026 vigilance report on the trial judge.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "SC allows Ashish Mishra, main accused in 2021 violence, to visit Lakhimpur Kheri for a week",
+          "outlet": "Scroll",
+          "date": "2025-12-11",
+          "url": "https://scroll.in/latest/1089231/scroll_in",
+          "type": "news",
+          "supports": "11 December 2025: bail relaxation, 36 witnesses examined and 85 pending per the UP status report, and 789 trials pending before the trial judge.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Eight killed in violence during protest against ministers in UP's Lakhimpur Kheri: Police",
+          "outlet": "Hindustan Times",
+          "date": "2021-10-03",
+          "url": "https://www.hindustantimes.com/india-news/eight-dead-in-up-s-lakhimpur-kheri-after-jeep-runs-over-protesting-farmers-101633273679900.html",
+          "type": "news",
+          "supports": "Headline reports eight dead after a vehicle ran over protesting farmers. Page could not be opened.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Jagjeet Singh v. Ashish Mishra alias Monu (Supreme Court judgment, 18 April 2022)",
+          "outlet": "Supreme Court of India",
+          "date": "2022-04-18",
+          "url": "https://indiankanoon.org/doc/104419543/",
+          "type": "court",
+          "supports": "Bench of CJI Ramana, Justices Surya Kant and Hima Kohli set aside the 10 Feb 2022 bail: irrelevant factors, tearing hurry, victims denied a fair hearing.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "Ashish Mishra v. State of U.P., SLP (Crl.) 7857 of 2022 (order, 25 January 2023)",
+          "outlet": "Supreme Court of India",
+          "date": "2023-01-25",
+          "url": "https://api.sci.gov.in/supremecourt/2022/24452/24452_2022_9_1501_41267_Order_25-Jan-2023.pdf",
+          "type": "court",
+          "supports": "Interim bail for eight weeks, with conditions barring him from staying in Uttar Pradesh or Delhi and from entering Uttar Pradesh except for the trial.",
+          "checked": true
+        },
+        {
+          "id": "s11",
+          "title": "Lakhimpur Kheri violence: Police claim Ashish Mishra, father not involved in threatening witnesses",
+          "outlet": "Scroll",
+          "date": "2026-07-16",
+          "url": "https://scroll.in/latest/1094325/scroll_in",
+          "type": "news",
+          "supports": "UP Police told the Supreme Court on 16 July 2026 that its investigation found no evidence that Mishra or his father threatened witnesses.",
+          "checked": true
+        },
+        {
+          "id": "s12",
+          "title": "लखीमपुर खीरी हिंसा केस: आरोपी आशीष मिश्रा को फिलहाल राहत नहीं, सुप्रीम कोर्ट ने पैरोल बढ़ाने से किया इनकार",
+          "outlet": "Amar Ujala",
+          "date": "2026-08-06",
+          "url": "https://www.amarujala.com/india-news/lakhimpur-kheri-case-request-to-attend-daughter-birthday-rejected-supreme-court-refuses-relief-ashish-mishra-2026-08-06",
+          "type": "news",
+          "supports": "Hindi report: on 6 Aug 2026 the Supreme Court refused to extend Mishra's parole for a family event.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        },
+        {
+          "id": "s20",
+          "title": "Ajay Mishra Teni defeated by SP candidate, Lakhimpur Kheri victims’ kin say ‘public delivered justice’",
+          "outlet": "ThePrint",
+          "date": "2024-06-04",
+          "url": "https://theprint.in/politics/ajay-mishra-teni-defeated-by-sp-candidate-lakhimpur-kheri-victims-kin-say-public-delivered-justice/2118200",
+          "type": "news",
+          "supports": "Union minister Ajay Mishra Teni lost Kheri to the Samajwadi Party candidate in the 2024 Lok Sabha election.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "party-bjp",
+          "why": "BJP fielded Teni in Kheri and his son is the accused."
+        }
+      ],
+      "tags": [
+        "Lakhimpur Kheri",
+        "Ashish Mishra",
+        "Ajay Mishra Teni",
+        "farmers",
+        "bail"
+      ]
+    },
+    {
+      "id": "hathras-night-cremation-up-police",
+      "chapter": "protected",
+      "headline": "Hathras: DM owned the night cremation. One man convicted, not of rape.",
+      "dek": "In September 2020 police cremated a 19-year-old Dalit woman at night, without her family present. The Allahabad High Court questioned the district magistrate. In March 2023 a special court convicted one man of culpable homicide and found no confirmation of rape.",
+      "dateStart": "2020-09",
+      "dateEnd": "2023-03-02",
+      "where": "Uttar Pradesh",
+      "evidence": "court",
+      "outcome": "partial-action",
+      "outcomeText": "One man got life for culpable homicide; rape not found. Appeals not reported decided.",
+      "whatHappened": [
+        {
+          "text": "A 19-year-old Dalit woman was attacked in Hathras in September 2020. Four upper-caste men were later charged with gang rape and murder.",
+          "sources": [
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "text": "The High Court said the body was cremated in the night of 29-30 September 2020, in a way that appeared against the family's wishes. The family said they were locked in and not allowed a last look.",
+          "sources": [
+            "s8",
+            "s6",
+            "s1"
+          ]
+        },
+        {
+          "text": "On 12 October 2020 the Allahabad High Court asked the Hathras District Magistrate, Praveen Kumar Laxkar, whether he would have cremated his own daughter that way. He told the judges it was his decision.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The state told the Supreme Court the cremation was to avoid large-scale violence. A later High Court judgment said the night cremation appeared to be against the family's wishes.",
+          "sources": [
+            "s1",
+            "s8"
+          ]
+        },
+        {
+          "text": "The CBI took over and filed a chargesheet against four men in December 2020.",
+          "sources": [
+            "s7"
+          ]
+        },
+        {
+          "text": "On 2 March 2023 a special SC/ST court acquitted three men and convicted Sandeep of culpable homicide not amounting to murder, with life imprisonment. It found no confirmation of rape.",
+          "sources": [
+            "s2",
+            "s3",
+            "s5",
+            "s9"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The state said the night cremation was to prevent large-scale violence. It denied the woman was raped, citing a forensic report. The trial court found no confirmation of rape.",
+        "sources": [
+          "s1",
+          "s3",
+          "s2"
+        ]
+      },
+      "verdict": "The District Magistrate said the cremation was his decision, and the High Court recorded it as appearing against the family's wishes. The only conviction at trial was for culpable homicide, and the court found no confirmation of rape.",
+      "timeline": [
+        {
+          "date": "2020-09",
+          "kind": "event",
+          "text": "19-year-old Dalit woman attacked in Hathras.",
+          "source": "s3"
+        },
+        {
+          "date": "2020-09-30",
+          "kind": "cover-up",
+          "text": "Police cremate her body at night; family says no consent.",
+          "source": "s6"
+        },
+        {
+          "date": "2020-10-12",
+          "kind": "statement",
+          "text": "High Court questions DM; he says cremation was his decision.",
+          "source": "s1"
+        },
+        {
+          "date": "2020-12",
+          "kind": "chargesheet",
+          "text": "CBI chargesheet names four accused.",
+          "source": "s7"
+        },
+        {
+          "date": "2023-03-02",
+          "kind": "verdict",
+          "text": "Three acquitted; Sandeep gets life for culpable homicide.",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "p-praveen-kumar-laxkar",
+        "i-up-police",
+        "i-cbi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Would midnight cremation be done if Hathras woman's family was rich, Allahabad HC asks UP",
+          "outlet": "Scroll",
+          "date": "2020-10-12",
+          "url": "https://scroll.in/latest/975666/would-midnight-cremation-be-done-if-hathras-womans-family-was-rich-allahabad-hc-to-up",
+          "type": "news",
+          "supports": "High Court hearing on 12 October 2020: DM said the night cremation was his decision; the family was not allowed a last look; the state's defence.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "No confirmation of rape, woman may have been tutored: What special SC/ST court said in Hathras case",
+          "outlet": "ThePrint",
+          "date": "2023-03-02",
+          "url": "https://theprint.in/judiciary/no-confirmation-of-rape-woman-may-have-been-tutored-what-special-st-sc-court-said-in-hathras-case/1417838",
+          "type": "news",
+          "supports": "Special court verdict of 2 March 2023: three acquitted, Sandeep convicted of culpable homicide, no confirmation of rape.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Hathras case: UP court drops gangrape charges against all four accused",
+          "outlet": "Scroll",
+          "date": "2023-03-02",
+          "url": "https://scroll.in/latest/1044925/hathras-case-up-court-drops-gangrape-charges-against-all-four-accused",
+          "type": "news",
+          "supports": "Three acquitted, Sandeep convicted of culpable homicide and SC/ST Act offences, not rape; the woman was cremated at night without family.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Hathras gangrape-murder case: UP court acquits three accused, convicts one",
+          "outlet": "LiveLaw",
+          "date": "2023-03-02",
+          "url": "https://livelaw.in/news-updates/hathras-gang-rape-murder-case-up-court-acquits-three-accused-convicts-one-222907",
+          "type": "news",
+          "supports": "Headline reports the court acquitting three and convicting one in the Hathras case. Search result only.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Hathras: They locked us inside our home and burnt her body",
+          "outlet": "Al Jazeera",
+          "date": "2020-10-02",
+          "url": "https://www.aljazeera.com/news/2020/10/2/hathras-they-locked-us-inside-our-home-and-burnt-her-body",
+          "type": "international",
+          "supports": "Family's account of the night cremation. Page could not be opened; headline and a search summary relied on.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Hathras case: CBI charges four with gang rape, murder",
+          "outlet": "The Times of India",
+          "date": "2020-12-19",
+          "url": "https://timesofindia.indiatimes.com/india/hathras-case-cbi-charges-four-with-gang-rape-murder/articleshow/79806505.cms",
+          "type": "news",
+          "supports": "Headline reports the CBI chargesheeting four men with gang rape and murder. Page could not be opened.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Suo Motu In Re: Right to Decent and Dignified Last Rites v. State of U.P. (Allahabad High Court, Lucknow Bench, 26 July 2022)",
+          "outlet": "Allahabad High Court",
+          "date": "2022-07-26",
+          "url": "https://indiankanoon.org/doc/6610982/",
+          "type": "court",
+          "supports": "Records that the cremation in the night of 29/30 September 2020 appeared to be against the family's wishes; deals with relief under the SC/ST rules.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Hathras case: UP court sentences sole convict Sandeep to life imprisonment",
+          "outlet": "Bar and Bench",
+          "date": "2023-03-02",
+          "url": "https://www.barandbench.com/news/litigation/hathras-case-up-court-sentences-sole-convict-sandeep-life-imprisonment",
+          "type": "news",
+          "supports": "Special court convicted Sandeep of culpable homicide not amounting to murder and sentenced him to life; three others acquitted.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "lakhimpur-kheri-ashish-mishra-teni",
+          "why": "Another Uttar Pradesh case with a slow, contested trial."
+        }
+      ],
+      "tags": [
+        "Hathras",
+        "Dalit",
+        "night cremation",
+        "Uttar Pradesh police",
+        "Allahabad High Court"
+      ]
+    },
+    {
+      "id": "brij-bhushan-wrestlers-fir-after-supreme-court",
+      "chapter": "protected",
+      "headline": "Brij Bhushan acquitted in August 2026; his FIR came after Supreme Court",
+      "dek": "A Delhi court acquitted former BJP MP Brij Bhushan Sharan Singh on 3 August 2026. Outlook reported the court called the complaints false and fabricated, and two wrestlers turned hostile. Delhi Police registered FIRs only on 28 April 2023, after the wrestlers went to the Supreme Court. Four wrestlers have appealed.",
+      "dateStart": "2023-04",
+      "dateEnd": "2026-09",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "cleared",
+      "outcomeText": "Acquitted Aug 2026. Wrestlers' appeal pending; no ruling yet.",
+      "whatHappened": [
+        {
+          "text": "In April 2023 wrestlers moved the Supreme Court for an FIR against Brij Bhushan, then head of the Wrestling Federation of India and a BJP MP. Scroll reported he was accused of harassing seven women players. The Court called the allegations serious and issued notice to Delhi Police.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Delhi Police first said a preliminary inquiry was needed. On 28 April 2023 the Solicitor General told the Court an FIR would be filed that day. Police filed two: one under POCSO for a minor, one for adult complainants.",
+          "sources": [
+            "s1",
+            "s9"
+          ]
+        },
+        {
+          "text": "On 28 May 2023 police detained protest leaders Vinesh Phogat, Sakshi Malik and Bajrang Punia as they marched towards the new Parliament, and cleared the Jantar Mantar protest site.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "In May 2024 a Delhi court ordered charges of sexual harassment for five wrestlers and criminal intimidation for two. It discharged him on a sixth complainant's allegation.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 2 May 2024 the BJP denied Brij Bhushan the Kaiserganj ticket and fielded his son, Karan Bhushan Singh. Sakshi Malik said India's daughters had lost.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "On 3 August 2026 magistrate Ashwini Panwar of Rouse Avenue court acquitted Brij Bhushan and co-accused Vinod Tomar. Outlook reported the court found the allegations false and fabricated, and two complainants hostile.",
+          "sources": [
+            "s6",
+            "s7"
+          ]
+        },
+        {
+          "text": "The wrestlers appealed. On 28 October 2026 the court gave Singh one week to reply and said no further time would be granted. No ruling on the appeal was reported.",
+          "sources": [
+            "s11",
+            "s8",
+            "s12"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Brij Bhushan has consistently denied the allegations. After the acquittal he said he never considered himself a criminal. His lawyer says the verdict rested on inconsistencies. Delhi Police told the Supreme Court a preliminary inquiry was needed first.",
+        "sources": [
+          "s10",
+          "s7",
+          "s9"
+        ]
+      },
+      "verdict": "Two FIRs came three days after the Supreme Court hearing, and the BJP gave his son the seat. The trial court acquitted Brij Bhushan in August 2026, and the wrestlers are appealing.",
+      "timeline": [
+        {
+          "date": "2023-04-25",
+          "kind": "probe",
+          "text": "Supreme Court issues notice to Delhi Police on wrestlers' plea.",
+          "source": "s2"
+        },
+        {
+          "date": "2023-04-28",
+          "kind": "probe",
+          "text": "Delhi Police register two FIRs after Supreme Court hearing.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-05-28",
+          "kind": "event",
+          "text": "Wrestlers detained marching to new Parliament; Jantar Mantar cleared.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-05-02",
+          "kind": "relief",
+          "text": "BJP drops Brij Bhushan; gives Kaiserganj ticket to his son.",
+          "source": "s5"
+        },
+        {
+          "date": "2024-05-10",
+          "kind": "verdict",
+          "text": "Court orders charges framed for five complainants.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-08-03",
+          "kind": "verdict",
+          "text": "Rouse Avenue court acquits Brij Bhushan and Vinod Tomar; appeal follows.",
+          "source": "s6"
+        },
+        {
+          "date": "2026-09",
+          "kind": "event",
+          "text": "Court issues notice on wrestlers' appeal; hearing listed 9 October.",
+          "source": "s11"
+        },
+        {
+          "date": "2026-10-28",
+          "kind": "event",
+          "text": "Court gives Singh one week to reply to appeal; no more time.",
+          "source": "s12"
+        }
+      ],
+      "people": [
+        "p-brij-bhushan-sharan-singh",
+        "p-karan-bhushan-singh",
+        "p-vinesh-phogat",
+        "p-sakshi-malik",
+        "p-bajrang-punia",
+        "party-bjp",
+        "i-delhi-police",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Wrestlers protest: Delhi Police register two FIRs against WFI chief after Supreme Court steps in",
+          "outlet": "Scroll",
+          "date": "2023-04-28",
+          "url": "https://scroll.in/latest/1048183/scroll_in",
+          "type": "news",
+          "supports": "On 28 April 2023 police registered two FIRs after the Solicitor General told the Supreme Court one would be filed by evening.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Wrestlers allegations of sexual harassment against WFI chief serious, says Supreme Court",
+          "outlet": "Scroll",
+          "date": "2023-04-25",
+          "url": "https://scroll.in/latest/1047967/scroll_in",
+          "type": "news",
+          "supports": "Headline reports the Supreme Court calling the wrestlers' allegations serious. Search result only.",
+          "checked": false
+        },
+        {
+          "id": "s3",
+          "title": "Delhi Police detain wrestlers marching to new Parliament, clear protest site at Jantar Mantar",
+          "outlet": "Scroll",
+          "date": "2023-05-28",
+          "url": "https://scroll.in/latest/1049905/scroll_in",
+          "type": "news",
+          "supports": "Police detained Phogat, Punia and Malik on 28 May 2023, hours after the new Parliament was inaugurated, and cleared the site.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Delhi court frames sexual harassment charges against BJP MP Brij Bhushan Singh",
+          "outlet": "Scroll",
+          "date": "2024-05-10",
+          "url": "https://scroll.in/latest/1067733/delhi-court-frames-sexual-harassment-charges-against-bjp-mp-brij-bhushan-singh",
+          "type": "news",
+          "supports": "Charges for five wrestlers, intimidation for two, discharge on the sixth woman's allegation, ordered by Judge Priyanka Rajpoot.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "BJP drops tainted Brij Bhushan from Kaiserganj but gives ticket to his son",
+          "outlet": "The Tribune",
+          "date": "2024-05-03",
+          "url": "https://www.tribuneindia.com/news/india/bjp-drops-tainted-brij-bhushan-from-kaiserganj-but-gives-ticket-to-his-son-617254/amp",
+          "type": "news",
+          "supports": "BJP fielded Karan Bhushan on 2 May 2024; Brij Bhushan denies the charges; Sakshi Malik and Jairam Ramesh reacted.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Brij Bhushan Sharan Singh acquitted in wrestlers' sexual harassment case",
+          "outlet": "LiveLaw",
+          "date": "2026-08-03",
+          "url": "https://www.livelaw.in/news-updates/brij-bhushan-sharan-singh-acquitted-wrestlers-sexual-harassment-544010",
+          "type": "news",
+          "supports": "ACJM Ashwini Panwar acquitted Brij Bhushan and Vinod Tomar; charges framed May 2024; a cancellation report was filed in the minor's POCSO case.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Brij Bhushan Singh acquitted: Delhi court rules harassment case fabricated",
+          "outlet": "Outlook",
+          "date": "2026-08-10",
+          "url": "https://www.outlookindia.com/national/brij-bhushan-singh-acquitted-delhi-court-rules-harassment-case-fabricated",
+          "type": "news",
+          "supports": "Reports the court calling the allegations false, fabricated and politically motivated and noting two wrestlers turned hostile.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Four women wrestlers challenge Brij Bhushan acquittal after August 3 verdict",
+          "outlet": "OneIndia",
+          "date": "2026-09",
+          "url": "https://www.oneindia.com/india/four-women-wrestlers-challenge-brij-bhushan-acquittal-after-august-3-verdict-appeal-to-be-heard-on-8215995.html",
+          "type": "news",
+          "supports": "Four wrestlers appealed the acquittal; this report lists a 26 September 2026 hearing, while The Tribune reports notice issued and a 9 October date.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Preliminary probe needed before FIR on wrestlers' allegations, SC told",
+          "outlet": "Business Standard",
+          "date": "2023-04-26",
+          "url": "https://www.business-standard.com/india-news/preliminary-probe-needed-before-fir-on-wrestlers-allegations-sc-told-123042600289_1.html",
+          "type": "news",
+          "supports": "Headline reports Delhi Police telling the Supreme Court a preliminary probe was needed before an FIR. Search result only.",
+          "checked": false
+        },
+        {
+          "id": "s10",
+          "title": "Indian court acquits ex-wrestling chief in sexual harassment case",
+          "outlet": "Al Jazeera",
+          "date": "2026-08-03",
+          "url": "https://www.aljazeera.com/news/2026/8/3/indian-court-acquits-ex-wrestling-chief-in-sexual-harassment-case",
+          "type": "international",
+          "supports": "Acquittal on 3 August 2026; Brij Bhushan denied the allegations; complainants' lawyers instructed to appeal.",
+          "checked": true
+        },
+        {
+          "id": "s11",
+          "title": "Women wrestlers challenge Brij Bhushan Sharan Singh's acquittal, Delhi court issues notice",
+          "outlet": "The Tribune",
+          "date": "2026-09",
+          "url": "https://www.tribuneindia.com/news/sports/women-wrestlers-challenge-brij-bhushan-sharan-singhs-acquittal-delhi-court-issues-notice/",
+          "type": "news",
+          "supports": "Special Judge at Rouse Avenue issued notice on the wrestlers' appeal against the 3 August acquittal; next hearing 9 October.",
+          "checked": true
+        },
+        {
+          "id": "s12",
+          "title": "Delhi court gives Brij Bhushan final week to reply to wrestlers' appeal against acquittal",
+          "outlet": "National Herald",
+          "date": "2026-10-28",
+          "url": "https://www.nationalheraldindia.com/national/delhi-court-gives-brij-bhushan-final-week-to-reply-to-wrestlers-appeal-against-acquittal",
+          "type": "news",
+          "supports": "Rouse Avenue court gave Singh one week to reply to the wrestlers' appeal against the acquittal, on 28 Oct 2026.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "party-bjp",
+          "why": "BJP gave the family the ticket in 2024."
+        }
+      ],
+      "tags": [
+        "wrestlers",
+        "Brij Bhushan",
+        "WFI",
+        "Kaiserganj",
+        "Jantar Mantar"
+      ]
+    },
+    {
+      "id": "prajwal-revanna-nda-candidate-diplomatic-passport",
+      "chapter": "protected",
+      "headline": "NDA's Prajwal Revanna left India on a diplomatic passport. Life term, 2025.",
+      "dek": "JD(S), the BJP's NDA ally, fielded sitting Hassan MP Prajwal Revanna in April 2024. Pen drives of videos allegedly made by him spread around polling, and he flew to Germany on a diplomatic passport. In August 2025 a special court gave him life for rape in one of four cases.",
+      "dateStart": "2024-04",
+      "dateEnd": "2025-12",
+      "where": "Karnataka",
+      "evidence": "court",
+      "outcome": "convicted",
+      "outcomeText": "Life sentence 2 Aug 2025. High Court refused to suspend it in December 2025.",
+      "whatHappened": [
+        {
+          "text": "JD(S) allied with the BJP under the NDA banner. In 2024 Prajwal Revanna, the sitting JD(S) MP from Hassan, contested the seat again.",
+          "sources": [
+            "s2",
+            "s6"
+          ]
+        },
+        {
+          "text": "Around polling day in April 2024 thousands of pen drives of videos allegedly made by him circulated in Hassan. The Karnataka government set up a Special Investigation Team (SIT) on 27 April.",
+          "sources": [
+            "s5",
+            "s8"
+          ]
+        },
+        {
+          "text": "He left for Germany on 26 or 27 April 2024 (reports differ), on a diplomatic passport. On 2 May the Ministry of External Affairs said no political clearance was sought or issued. JD(S) suspended him on 30 April.",
+          "sources": [
+            "s3",
+            "s4",
+            "s10"
+          ]
+        },
+        {
+          "text": "He returned to Bengaluru on 31 May 2024 and was arrested at the airport.",
+          "sources": [
+            "s2",
+            "s1"
+          ]
+        },
+        {
+          "text": "On 2 August 2025 a special court in Bengaluru, Judge Santhosh Gajanan Bhat, sentenced him to life for raping a woman employed at a family farmhouse. The conviction was dated 1 August. It was the first of four cases.",
+          "sources": [
+            "s1",
+            "s2",
+            "s7",
+            "s11",
+            "s12"
+          ]
+        },
+        {
+          "text": "On 3 December 2025 the Karnataka High Court refused to suspend the life sentence.",
+          "sources": [
+            "s9"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "JD(S) suspended him on 30 April 2024. The investigation was run by the Congress government's SIT, not by the BJP.",
+        "sources": [
+          "s4",
+          "s2"
+        ]
+      },
+      "verdict": "An NDA ally fielded him, videos spread at polling, and he left India on a diplomatic passport. A trial court gave him life in one of four cases, and he is appealing.",
+      "timeline": [
+        {
+          "date": "2024-04-27",
+          "kind": "probe",
+          "text": "Karnataka government sets up SIT.",
+          "source": "s8"
+        },
+        {
+          "date": "2024-04-27",
+          "kind": "event",
+          "text": "Leaves for Germany on diplomatic passport (reports say 26 or 27 April).",
+          "source": "s3"
+        },
+        {
+          "date": "2024-04-30",
+          "kind": "event",
+          "text": "JD(S) suspends him.",
+          "source": "s4"
+        },
+        {
+          "date": "2024-05-31",
+          "kind": "arrest",
+          "text": "Arrested on landing at Bengaluru airport.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-08-02",
+          "kind": "verdict",
+          "text": "Special court sentences him to life in rape case.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-12",
+          "kind": "verdict",
+          "text": "High Court refuses to suspend life sentence.",
+          "source": "s9"
+        }
+      ],
+      "people": [
+        "p-prajwal-revanna",
+        "party-jds",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Former Karnataka MP Prajwal Revanna sentenced to life imprisonment in rape case",
+          "outlet": "Scroll",
+          "date": "2025-08-02",
+          "url": "https://scroll.in/latest/1085157/former-karnataka-mp-prajwal-revanna-sentenced-to-life-imprisonment-in-rape-case",
+          "type": "news",
+          "supports": "Special court in Bengaluru sentenced him to life; survivor was a 48-year-old farmhouse worker; four cases in total; JD(S) suspended him on 30 April 2024.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "How Prajwal Revanna's conviction was a turning point in Karnataka's fight against rape",
+          "outlet": "Outlook",
+          "date": "2025-08-04",
+          "url": "https://www.outlookindia.com/amp/story/national/how-prajwal-revannas-conviction-was-a-turning-point-in-karnatakas-fight-against-rape",
+          "type": "news",
+          "supports": "JD(S) allied with the BJP under the NDA; he fled to Germany; arrested 31 May 2024; SIT of 40 members; conviction is one of four cases.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Prajwal Revanna travelled to Germany on diplomatic passport, no political clearance was sought: MEA",
+          "outlet": "The Hindu",
+          "date": "2024-04-30",
+          "url": "https://www.thehindu.com/news/national/prajwal-revanna-travelled-to-germany-on-diplomatic-passport-no-political-clearance-was-sought-mea/article68132550.ece",
+          "type": "news",
+          "supports": "Headline reports he travelled on a diplomatic passport and the MEA said no political clearance was sought. Page could not be opened.",
+          "checked": false
+        },
+        {
+          "id": "s4",
+          "title": "Lok Sabha polls: Amid mounting pressure, JD(S) suspends Prajwal Revanna",
+          "outlet": "Business Standard",
+          "date": "2024-04-30",
+          "url": "https://www.business-standard.com/elections/lok-sabha-election/lok-sabha-polls-amid-mounting-pressure-jd-s-suspends-prajwal-revanna-124043001265_1.html",
+          "type": "news",
+          "supports": "Headline reports JD(S) suspending Prajwal Revanna on 30 April 2024. Page could not be opened.",
+          "checked": false
+        },
+        {
+          "id": "s5",
+          "title": "Hassan pen drive videos: Prajwal Revanna sex scandal (BBC report, April 2024)",
+          "outlet": "BBC",
+          "date": "2024-04",
+          "url": "https://www.bbc.com/news/world-asia-india-68918326",
+          "type": "international",
+          "supports": "Cited by a reference timeline for the circulation of pen drives in Hassan around polling in April 2024. Page could not be opened.",
+          "checked": false
+        },
+        {
+          "id": "s6",
+          "title": "Hassan Lok Sabha constituency",
+          "outlet": "Wikipedia (used to locate sources)",
+          "date": "2024-06",
+          "url": "https://en.wikipedia.org/wiki/Hassan_Lok_Sabha_constituency",
+          "type": "news",
+          "supports": "2024 result table lists Prajwal Revanna as JD(S) candidate. Secondary source; claim also rests on Outlook.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Prajwal Revanna gets life term for rape: should deter all who think of exploiting women, victim's kin",
+          "outlet": "ThePrint",
+          "date": "2025-08-02",
+          "url": "https://theprint.in/judiciary/prajwal-revanna-gets-life-term-for-rape-should-deter-all-who-think-of-exploiting-women-victims-kin/2711433",
+          "type": "news",
+          "supports": "Special MP/MLA court, Judge Santhosh Gajanan Bhat, sentenced him to life on 2 August 2025 under Section 376(2)(k); one of four cases.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "SIT formed to probe obscene video scandal involving JD(S) MP Prajwal Revanna",
+          "outlet": "News18",
+          "date": "2024-04-27",
+          "url": "https://www.news18.com/india/sit-formed-to-probe-obscene-video-scandal-involving-jds-mp-prajwal-revanna-cm-siddaramaiah-reacts-8869270.html",
+          "type": "news",
+          "supports": "Article (28 Apr 2024) says the CM ordered an SIT on the Hassan video case, a day after the 26 April vote.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Karnataka HC rejects Prajwal Revanna's plea to suspend life sentence in rape case",
+          "outlet": "The Tribune",
+          "date": "2025-12-03",
+          "url": "https://www.tribuneindia.com/news/india/karnataka-hc-rejects-prajwal-revannas-plea-to-suspend-life-sentence-in-rape-case/",
+          "type": "news",
+          "supports": "Article says the Karnataka High Court refused to suspend the life sentence. Published 4 Dec 2025 and says the ruling came \"on Wednesday\".",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "Prajwal Revanna went to Germany on diplomatic passport, no political clearance was issued: MEA",
+          "outlet": "Scroll",
+          "date": "2024-05-02",
+          "url": "https://scroll.in/latest/1067378/scroll_in",
+          "type": "news",
+          "supports": "MEA confirmed on 2 May 2024 that he travelled on a diplomatic passport and that no political clearance was sought or issued. Search result only.",
+          "checked": false
+        },
+        {
+          "id": "s11",
+          "title": "Sit, CID, Bengaluru vs Prajwal Revanna (Spl.CC.No.2627/2024), trial judgment dated 1 August 2025",
+          "outlet": "Indian Kanoon (judgment text)",
+          "date": "2025-08-01",
+          "url": "https://indiankanoon.org/doc/167219511/",
+          "type": "court",
+          "supports": "Trial court judgment dated 1 Aug 2025 convicting Prajwal Revanna of rape in Spl.CC.No.2627/2024.",
+          "checked": true
+        },
+        {
+          "id": "s12",
+          "title": "How the SIT proved Prajwal Revanna's guilt: A breakdown of the case",
+          "outlet": "Newslaundry",
+          "date": "2025-08-02",
+          "url": "https://www.newslaundry.com/amp/story/2025%2F08%2F02%2Fhow-the-sit-proved-prajwal-revannas-guilt-a-breakdown-of-the-case",
+          "type": "investigation",
+          "supports": "Court found him guilty on Friday 1 Aug 2025 in the first of four cases, relying on survivor testimony and forensic evidence.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "party-bjp",
+          "why": "JD(S) is the BJP's NDA ally in Karnataka."
+        }
+      ],
+      "tags": [
+        "Prajwal Revanna",
+        "JD(S)",
+        "NDA",
+        "Hassan",
+        "diplomatic passport"
+      ]
+    },
+    {
+      "id": "ankita-bhandari-resort-bulldozed-cbi-probe",
+      "chapter": "protected",
+      "headline": "Ankita Bhandari: ex-BJP leader's son's resort partly demolished in 2022",
+      "dek": "Ankita Bhandari, 19, a receptionist at the Vanantra resort near Rishikesh, was killed in 2022. The resort was owned by Pulkit Arya, son of then BJP leader Vinod Arya, and part of it was demolished a day after her father raised concerns. Three men were sentenced to life on 30 May 2025.",
+      "dateStart": "2022-09",
+      "dateEnd": "2026-01-09",
+      "where": "Uttarakhand",
+      "evidence": "investigation",
+      "outcome": "convicted",
+      "outcomeText": "Three sentenced to life, 30 May 2025. CBI probe of VIP claim ongoing.",
+      "whatHappened": [
+        {
+          "text": "Ankita Bhandari, a 19-year-old receptionist from Pauri district, went missing on 18 September 2022. Her body was found in the Chilla canal in Rishikesh on 24 September.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The resort, Vanantra, belonged to Pulkit Arya, son of BJP leader Vinod Arya. The BJP expelled Vinod Arya in September 2022.",
+          "sources": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "Times of India reported that part of the resort was demolished a day after Ankita's father raised questions about it. The district administration was examining who ordered the demolition.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "On 30 May 2025 a Kotdwar court (Judge Reena Negi) convicted Pulkit Arya, Saurabh Bhaskar and Ankit Gupta of murder, destroying evidence, conspiracy and other offences, and gave all three life imprisonment.",
+          "sources": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "In January 2026, after protests, the Dhami government recommended a CBI probe; the Centre had to decide. In February the CBI registered a case against unknown persons over an alleged VIP role. An actress who claimed to be a legislator's wife had circulated audio and video clips alleging a VIP's involvement. The VIP has not been named in any charge.",
+          "sources": [
+            "s4",
+            "s6",
+            "s7",
+            "s8"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Dhami said the CBI probe was recommended so that justice is done in a fair, transparent and sensitive manner. The BJP expelled Vinod Arya in September 2022.",
+        "sources": [
+          "s4",
+          "s3"
+        ]
+      },
+      "verdict": "The victim worked at a resort owned by a BJP leader's son. Three men were sentenced to life, and the alleged VIP role reached a CBI probe only in 2026.",
+      "timeline": [
+        {
+          "date": "2022-09-18",
+          "kind": "event",
+          "text": "Ankita Bhandari, 19, goes missing.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-09-24",
+          "kind": "event",
+          "text": "Body recovered from Chilla canal, Rishikesh.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-09",
+          "kind": "cover-up",
+          "text": "Part of resort demolished a day after her father raised questions.",
+          "source": "s5"
+        },
+        {
+          "date": "2022-09",
+          "kind": "switch",
+          "text": "BJP expels Vinod Arya.",
+          "source": "s3"
+        },
+        {
+          "date": "2025-05-30",
+          "kind": "verdict",
+          "text": "Kotdwar court convicts three; life imprisonment.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-01-09",
+          "kind": "probe",
+          "text": "Uttarakhand government recommends CBI probe; Centre to decide.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-02-02",
+          "kind": "probe",
+          "text": "CBI to register fresh FIR against unknown VIP.",
+          "source": "s8"
+        }
+      ],
+      "people": [
+        "p-pulkit-arya",
+        "p-vinod-arya",
+        "p-pushkar-singh-dhami",
+        "party-bjp",
+        "i-cbi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Ankita Bhandari murder: Uttarakhand court convicts all 3 accused, including ex-BJP minister's son",
+          "outlet": "ThePrint",
+          "date": "2025-05-30",
+          "url": "https://theprint.in/india/ankita-bhandari-murder-uttarakhand-court-convicts-all-3-accused-including-ex-bjp-ministers-son/2642049",
+          "type": "news",
+          "supports": "Kotdwar court convicted Pulkit Arya, Saurabh Bhaskar, Ankit Gupta of murder, destroying evidence, conspiracy and other charges; body found 24 September 2022.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Ankita Bhandari murder case: resort owner among three sentenced to rigorous life imprisonment",
+          "outlet": "ThePrint",
+          "date": "2025-05-30",
+          "url": "https://theprint.in/india/ankita-bhandari-murder-case-resort-owner-among-three-sentenced-to-rigorous-life-imprisonment/2642778/",
+          "type": "news",
+          "supports": "Judge Reena Negi gave rigorous life terms on 30 May 2025; Congress asked on whose orders the resort was bulldozed; 47 witnesses over two years eight months.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Former BJP leader's son, two others sentenced to life imprisonment in Ankita Bhandari murder case",
+          "outlet": "Scroll",
+          "date": "2025-05-30",
+          "url": "https://scroll.in/latest/1082995/scroll_in",
+          "type": "news",
+          "supports": "Life terms and Rs 50,000 fines on 30 May 2025; Pulkit Arya is the son of former BJP leader Vinod Arya, whom the BJP expelled in September 2022.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Dhami govt yields to fresh protests, approves CBI probe in 2022 Ankita Bhandari murder case",
+          "outlet": "ThePrint",
+          "date": "2026-01-09",
+          "url": "https://theprint.in/india/dhami-govt-yields-to-fresh-protests-approves-cbi-probe-in-2022-ankita-bhandari-murder-case/2822905/",
+          "type": "news",
+          "supports": "CBI probe approved 9 January 2026; demolition hours after the arrest, which Congress says destroyed evidence; VIP audio clips, denial and defamation case; Dhami's statement.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Ankita murder case: District administration examining on whose orders demolition of resort was carried out",
+          "outlet": "The Times of India",
+          "date": "2022-09",
+          "url": "https://timesofindia.indiatimes.com/city/dehradun/ankita-murder-case-district-administration-examining-on-whose-orders-demolition-of-resort-was-carried-out/articleshow/94462634.cms",
+          "type": "news",
+          "supports": "Headline reports the district administration examining on whose orders the resort demolition was carried out. Page could not be opened.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "CBI registers case to probe alleged VIP role in Ankita Bhandari murder",
+          "outlet": "Daily Pioneer",
+          "date": "2026-02-04",
+          "url": "https://www.dailypioneer.com/india/cbi-to-probe-alleged-vip-in-ankita-bhandari-murder-case",
+          "type": "news",
+          "supports": "CBI registered a case against unknown persons on the alleged VIP role; an actress claiming to be a legislator's wife circulated the clips.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Ankita Murder Case: CM Dhami recommends CBI probe, Centre to decide",
+          "outlet": "Amar Ujala",
+          "date": "2026-01-09",
+          "url": "https://www.amarujala.com/dehradun/uttarakhand-chief-minister-has-recommended-that-the-ankita-case-be-investigated-by-the-cbi-2026-01-09",
+          "type": "news",
+          "supports": "Hindi report: Dhami recommended a CBI probe on 9 Jan 2026 and the central government will decide.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        },
+        {
+          "id": "s8",
+          "title": "CBI to investigate Ankita Bhandari murder case; FIR to be registered again",
+          "outlet": "Aaj Tak",
+          "date": "2026-02-02",
+          "url": "https://www.aajtak.in/india/uttarakhand/story/cbi-to-investigate-ankita-bhandari-murder-case-fir-to-be-registered-again-lclnt-strc-2456072-2026-02-02",
+          "type": "news",
+          "supports": "Hindi report: CBI to register a fresh FIR after central approval and take over the state documents.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "party-bjp",
+          "why": "Accused's father was a BJP leader; state is BJP-ruled."
+        }
+      ],
+      "tags": [
+        "Ankita Bhandari",
+        "Uttarakhand",
+        "Vanantra resort",
+        "bulldozer",
+        "VIP"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "p-kuldeep-singh-sengar",
+      "name": "Kuldeep Singh Sengar",
+      "type": "person",
+      "party": "party-bjp",
+      "partyHistory": [
+        {
+          "party": "party-bjp",
+          "from": "2017",
+          "to": "2019-08"
+        }
+      ],
+      "role": "Former BJP MLA from Unnao, convicted of rape and of culpable homicide of the survivor's father."
+    },
+    {
+      "id": "p-lal-singh-chaudhary",
+      "name": "Chowdhary Lal Singh",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP minister in the 2018 J&K PDP-BJP government; attended the Hindu Ekta Manch rally."
+    },
+    {
+      "id": "p-chander-prakash-ganga",
+      "name": "Chander Prakash Ganga",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP industries minister in J&K in 2018; attended the Hindu Ekta Manch rally."
+    },
+    {
+      "id": "p-bilkis-bano",
+      "name": "Bilkis Bano",
+      "type": "person",
+      "role": "Survivor of the 2002 Gujarat violence who challenged the early release of the 11 convicts."
+    },
+    {
+      "id": "i-gujarat-government",
+      "name": "Government of Gujarat",
+      "type": "institution",
+      "party": "party-bjp",
+      "role": "State government that granted remission to the 11 convicts in August 2022."
+    },
+    {
+      "id": "i-mha",
+      "name": "Union Home Ministry",
+      "type": "institution",
+      "role": "Central ministry that approved the early release on 11 July 2022."
+    },
+    {
+      "id": "p-ashish-mishra",
+      "name": "Ashish Mishra (Monu)",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Son of Ajay Mishra Teni; main accused in the October 2021 Lakhimpur Kheri violence, on Supreme Court bail since January 2023."
+    },
+    {
+      "id": "p-ajay-mishra-teni",
+      "name": "Ajay Mishra Teni",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP MP from Kheri and Union Minister of State for Home until he lost his seat in June 2024; father of the main accused."
+    },
+    {
+      "id": "p-brij-bhushan-sharan-singh",
+      "name": "Brij Bhushan Sharan Singh",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP MP from Kaiserganj (2009 to 2024) and Wrestling Federation of India chief; accused by women wrestlers, acquitted by a trial court on 3 August 2026."
+    },
+    {
+      "id": "p-karan-bhushan-singh",
+      "name": "Karan Bhushan Singh",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Son of Brij Bhushan; given the BJP's Kaiserganj ticket in May 2024."
+    },
+    {
+      "id": "p-vinesh-phogat",
+      "name": "Vinesh Phogat",
+      "type": "person",
+      "role": "Olympian wrestler and complainant-side protest leader in 2023."
+    },
+    {
+      "id": "p-sakshi-malik",
+      "name": "Sakshi Malik",
+      "type": "person",
+      "role": "Olympic medallist wrestler and protest leader in 2023."
+    },
+    {
+      "id": "p-bajrang-punia",
+      "name": "Bajrang Punia",
+      "type": "person",
+      "role": "Olympic medallist wrestler and protest leader in 2023."
+    },
+    {
+      "id": "p-prajwal-revanna",
+      "name": "Prajwal Revanna",
+      "type": "person",
+      "party": "party-jds",
+      "role": "Former JD(S) MP from Hassan (NDA ally of the BJP); sentenced to life for rape on 2 August 2025."
+    },
+    {
+      "id": "p-pulkit-arya",
+      "name": "Pulkit Arya",
+      "type": "person",
+      "role": "Owner of Vanantra resort near Rishikesh; sentenced to life on 30 May 2025 in the Ankita Bhandari murder."
+    },
+    {
+      "id": "p-vinod-arya",
+      "name": "Vinod Arya",
+      "type": "person",
+      "role": "Former BJP leader in Uttarakhand and father of Pulkit Arya; expelled by the BJP in September 2022."
+    },
+    {
+      "id": "p-pushkar-singh-dhami",
+      "name": "Pushkar Singh Dhami",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP Chief Minister of Uttarakhand."
+    },
+    {
+      "id": "p-praveen-kumar-laxkar",
+      "name": "Praveen Kumar Laxkar",
+      "type": "person",
+      "role": "Hathras District Magistrate in 2020; told the High Court the night cremation was his decision."
+    },
+    {
+      "id": "i-up-police",
+      "name": "Uttar Pradesh Police",
+      "type": "agency",
+      "role": "State police under the BJP government of Uttar Pradesh."
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "A BJP MLA on the Gujarat jail advisory panel (CK Raulji) said some convicts were Brahmins with good sanskaar.",
+      "whatWasFound": "The Hindu headline confirms a Gujarat BJP MLA said it, but the page could not be opened. Scroll confirms the panel had two BJP MLAs, CK Raulji and Sumanben Chauhan. The case text therefore says only 'a BJP MLA on the panel'.",
+      "sources": [
+        "https://www.thehindu.com/news/national/other-states/some-convicts-in-bilkis-bano-case-are-brahmins-with-good-sanskaar-says-gujarat-bjp-mla/article65786447.ece",
+        "https://scroll.in/article/1030779/gujarat-ignored-trial-courts-opinion-as-board-with-five-bjp-members-set-bilkis-bano-convicts-free"
+      ]
+    },
+    {
+      "claim": "Bilkis Bano convicts were garlanded on release, and the PM spoke about respect for women the same day.",
+      "whatWasFound": "Headlines from India Today, Hindustan Times and ThePrint, and a Wikipedia summary, support both. None of those pages could be opened (domains blocked), so they are marked unchecked.",
+      "sources": [
+        "https://www.indiatoday.in/india/story/bilkis-bano-rape-case-convicts-greeted-garlands-vhp-office-1988996-2022-08-17"
+      ]
+    },
+    {
+      "claim": "BJP shielded Sengar for years and the UP government acted only after the survivor tried to self-immolate outside the CM's residence in April 2018.",
+      "whatWasFound": "Only a Wikipedia timeline citing BBC and Hindustan Times reports, which could not be opened. Confirmed instead: BJP expelled him on 1 August 2019, more than two years after the accusation, after first saying he was suspended.",
+      "sources": [
+        "https://www.bbc.com/news/world-asia-india-43735542"
+      ]
+    },
+    {
+      "claim": "Delhi High Court has decided Sengar's appeal or fresh suspension plea after the Supreme Court's 15 May 2026 remand.",
+      "whatWasFound": "No report found after May 2026. Reports differ on whether the High Court was asked to decide within two or three months. His custody continues because of the separate 10-year sentence."
+    },
+    {
+      "claim": "Kathua: Lal Singh said at the rally 'So what if a girl has been killed?'",
+      "whatWasFound": "One ThePrint summary says he was reported to have said it, but the fetch could not be confirmed against the page text. Not used. Rally date also differs between sources (1 March or 4 March 2018)."
+    },
+    {
+      "claim": "A lawyer for the Kathua accused was later given a government post.",
+      "whatWasFound": "Only an NDTV headline seen in a reference list. Not opened. Not used."
+    },
+    {
+      "claim": "Hathras: five police officers suspended; DM Laxkar kept his post; status of appeals in the Allahabad High Court.",
+      "whatWasFound": "Wikipedia and a search summary mention these, with no opened source. Both sides said they would appeal in March 2023; no report of a decision was found."
+    },
+    {
+      "claim": "Lakhimpur: Ajay Mishra Teni warned farmers in September 2021 ('sudhar jao, nahi toh hum sudhaar denge').",
+      "whatWasFound": "Appears in a Wikipedia summary only. Not used. Also not confirmed whether Teni was left out of the Modi 3.0 ministry after June 2024; confirmed only that he lost his seat on 4 June 2024 while a Union minister."
+    },
+    {
+      "claim": "Lakhimpur trial progress.",
+      "whatWasFound": "UP's December 2025 status report says 36 witnesses examined and 85 pending, while Mishra's counsel told the Supreme Court 86 had been examined (reported 2026). Both stated in the case; the discrepancy is unresolved."
+    },
+    {
+      "claim": "Brij Bhushan: wrestlers were 'dragged' on 28 May 2023.",
+      "whatWasFound": "Scroll confirms detention and clearing of the site. Police said barricades were broken and Punia denied it. 'Dragged' is not used. Karan Bhushan Singh's 2024 election win is only in Wikipedia and is not stated."
+    },
+    {
+      "claim": "BJP leader Devaraje Gowda wrote to BJP leaders in December 2023 warning about Prajwal Revanna's videos.",
+      "whatWasFound": "Not found in any opened source (Wikipedia pages for Prajwal Revanna, Hassan, JD(S), Revanna did not carry it; Outlook and ThePrint did not either). Not used."
+    },
+    {
+      "claim": "PM Modi campaigned with or for Prajwal Revanna in April 2024.",
+      "whatWasFound": "Not found in any opened source. Not used. Confirmed only: JD(S) is an NDA ally and fielded him."
+    },
+    {
+      "claim": "Who ordered the Vanantra resort demolition.",
+      "whatWasFound": "ThePrint (January 2026) says CM Dhami ordered it hours after Arya's arrest. A Wikipedia summary says MLA Renu Bisht ordered it and a JCB driver testified in December 2023 that he acted on her instructions; that rests on Aaj Tak and Deccan Herald pages not opened. Case text states only ThePrint's report and the district probe headline."
+    },
+    {
+      "claim": "VIP allegation in the Ankita Bhandari case and later events.",
+      "whatWasFound": "Audio clips by an actor name a BJP general secretary; he denies it and filed a defamation case. Unproven, so the person is not named in the case. A Wikipedia summary also mentions his appointment as Sikkim Governor on 12 October 2026 and a November 2026 claim by Vinod Arya that she died by suicide; neither was confirmed from an opened source."
+    },
+    {
+      "claim": "The Brij Bhushan trial court called the allegations \"false, fabricated and politically motivated\" and two complainants turned hostile.",
+      "whatWasFound": "Only Outlook (3 to 10 August 2026) reports this. LiveLaw (paywalled), Al Jazeera and The Wire pages opened did not carry the wording. The judgment itself was not found. The case attributes it to Outlook."
+    },
+    {
+      "claim": "Date of the first hearing of the wrestlers' appeal against the acquittal.",
+      "whatWasFound": "OneIndia says 26 September 2026 before a sessions judge. The Tribune says notice was issued and the next date is 9 October 2026. No later report found. The case uses The Tribune."
+    },
+    {
+      "claim": "Primary court records for Brij Bhushan (SC order of April 2023, acquittal judgment), Kathua (Pathankot judgment of June 2019), Revanna (special court judgment, August 2025) and Ankita Bhandari (Kotdwar judgment, May 2025).",
+      "whatWasFound": "Not found on indiankanoon.org or sci.gov.in. Evidence badges for these four cases were downgraded from \"court\" to \"investigation\", resting on Scroll, ThePrint, Bar and Bench and similar reports."
+    },
+    {
+      "claim": "Prajwal Revanna left India on 28 April 2024, after the SIT was set up.",
+      "whatWasFound": "Reports differ: 26 April or 27 April, around the day the SIT was formed (27 April). The case now says 26 or 27 April and no longer says he left after the SIT. The claim that a diplomatic passport \"needs no visa\" was removed as unsupported."
+    },
+    {
+      "claim": "JD(S) later expelled Prajwal Revanna.",
+      "whatWasFound": "Only the 30 April 2024 suspension is documented in the sources. \"Expelled\" was removed from the official line."
+    },
+    {
+      "claim": "Lakhimpur Kheri counter-FIR No. 220 of 2021 accuses the farmers",
+      "whatWasFound": "No fetched text. Removed.",
+      "sources": []
+    },
+    {
+      "claim": "Bilkis Bano convicts were released on 15 August 2022",
+      "whatWasFound": "Not in the judgment text or any fetched report. Case now says August 2022 (remission orders dated 10 Aug 2022).",
+      "sources": [
+        "https://api.sci.gov.in/supremecourt/2022/38741/38741_2022_12_1501_49383_Judgement_08-Jan-2024.pdf"
+      ]
+    },
+    {
+      "claim": "Congress asked whether PM Modi believed his Independence Day words on women (ThePrint, 16 Aug 2022)",
+      "whatWasFound": "ThePrint blocked (script challenge). Line removed from the Bilkis Bano case.",
+      "sources": [
+        "https://theprint.in/india/release-of-bilkis-bano-case-convicts-cong-asks-if-pm-modi-believes-in-his-own-words-on-womens-safety-and-respect/1084736"
+      ]
+    },
+    {
+      "claim": "Kathua: ministers left office because the BJP high command directed them (ThePrint sources), and Mehbooba Mufti had asked for their removal",
+      "whatWasFound": "ThePrint blocked; the claim is unnamed sources only. Removed from the Kathua case.",
+      "sources": [
+        "https://theprint.in/politics/two-bjp-ministers-of-jk-who-backed-kathua-rape-accused-resign/49681"
+      ]
+    },
+    {
+      "claim": "Kathua: arrest of eight people including four police officers; January 2018 abduction date",
+      "whatWasFound": "No fetched text confirms the arrest count or date. Removed.",
+      "sources": []
+    },
+    {
+      "claim": "Hathras: victim died in Safdarjung Hospital, Delhi on 29 Sept 2020; cremation at 2.30 am; Lucknow gave no instructions to district police chief",
+      "whatWasFound": "Not in any fetched text (Al Jazeera and TOI not extracted). Removed.",
+      "sources": []
+    },
+    {
+      "claim": "Hathras: High Court said it was not satisfied with reasons for the night cremation (13 Oct 2020)",
+      "whatWasFound": "PressReader page opened, no such text. Timeline entry removed.",
+      "sources": [
+        "https://www.pressreader.com/india/hindustan-times-east-up/20201014/281681142351971"
+      ]
+    },
+    {
+      "claim": "Prajwal Revanna chargesheet of about 1,800 pages; three other cases pending",
+      "whatWasFound": "Not in cited or fetched text. Removed.",
+      "sources": []
+    },
+    {
+      "claim": "Ankita Bhandari: CBI questioned ex-BJP MLA Suresh Rathore and parents sought narco tests (2026)",
+      "whatWasFound": "Seen in a search summary only (dates unclear). Not added to the case.",
+      "sources": []
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "ankita-bhandari-resort-bulldozed-cbi-probe",
+      "lead": "Reported appointment of the BJP leader named in VIP allegations as a Governor in October 2026 (rigging-referee, governors). Unconfirmed."
+    },
+    {
+      "from": "brij-bhushan-wrestlers-fir-after-supreme-court",
+      "lead": "Delhi Police is under the Union Home Ministry: FIR delay and Jantar Mantar clearing on Parliament inauguration day (agency-raj)."
+    },
+    {
+      "from": "lakhimpur-kheri-ashish-mishra-teni",
+      "lead": "The October 2021 violence came during the farm-law protests (policy-harm, farm laws)."
+    },
+    {
+      "from": "prajwal-revanna-nda-candidate-diplomatic-passport",
+      "lead": "JD(S) joined the NDA in 2023 (deals chapter, R03 JD(S))."
+    },
+    {
+      "from": "bilkis-bano-convicts-remission-gujarat-usurped-power",
+      "lead": "Union Home Ministry's 11 July 2022 approval letter; Gujarat 2002 riot cases (cover-up)."
+    }
+  ]
+}

@@ -1,0 +1,2605 @@
+{
+  "agent": "r02-washing-rest",
+  "generatedAt": "2026-12-08",
+  "cases": [
+    {
+      "id": "himanta-louis-berger-bjp-booklet-to-cm",
+      "chapter": "washing-machine",
+      "headline": "BJP's prime suspect Himanta is CM. CBI sought to close the case.",
+      "dek": "In July 2015 a BJP booklet named Assam minister Himanta Biswa Sarma a prime suspect in the Louis Berger water-supply bribery case. He joined the BJP a month later and called the booklet \"totally wrong\". He became chief minister in 2021. On 12 May 2026, the day he was sworn in for a second term, the CBI recommended dropping the case against all parties.",
+      "dateStart": "2015-07",
+      "dateEnd": "2026-11",
+      "where": "Assam",
+      "evidence": "investigation",
+      "outcome": "buried",
+      "outcomeText": "CBI recommended dropping the case in May 2026. Complainants plan a High Court challenge.",
+      "whatHappened": [
+        {
+          "text": "On 17 July 2015 the US Justice Department said Louis Berger International would pay $17.1 million to settle bribery charges. Court papers said it bribed Indian officials for water projects in Goa and Guwahati. No Indian official was named.",
+          "sources": [
+            "s10",
+            "s4",
+            "s3"
+          ]
+        },
+        {
+          "text": "Himanta Biswa Sarma, then a Congress MLA, was Guwahati Development minister when the project was awarded. On 19 July 2015 he denied any role, said the US papers pointed to a Goa minister,.",
+          "sources": [
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "text": "About 22 July 2015 a BJP booklet released in Delhi called Sarma a prime suspect because of the department he held. The US court had not named the Indian minister. On 23 August he announced he was joining the BJP.",
+          "sources": [
+            "s1",
+            "s8",
+            "s14"
+          ]
+        },
+        {
+          "text": "In September 2017 the Gauhati High Court moved the case from the Assam CID to the CBI, which filed an FIR in Delhi in October 2017. The Wire reported in 2022 that little progress had been made.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "In February 2022 Sarma's own government named an IAS officer who reports to him to look into the matter. Activist Bhaben Handique called it \"a mere eyewash\".",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "On 12 May 2026 the CBI filed a final report saying no prosecutable evidence emerged and recommended dropping proceedings against all parties. That day Sarma began a second term as chief minister, first sworn in May 2021.",
+          "sources": [
+            "s12",
+            "s11",
+            "s15"
+          ]
+        },
+        {
+          "text": "Complainants objected on 8 October 2026, saying a 2016 request to the US was never executed. By 4 November 2026 NE Now reported the CBI court had disposed of the matter; they plan to go to the High Court.",
+          "sources": [
+            "s12",
+            "s13"
+          ]
+        },
+        {
+          "text": "In July 2015 Sarma said he got no complaint until he left office in 2011, and asked the Assam government to institute an enquiry.",
+          "sources": [
+            "s2"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Sarma called the BJP booklet \"totally wrong\" in August 2015, and Assam BJP president Siddhartha Bhattacharya said the party had \"realised and corrected\" the document. Sarma said the US charge sheet referred to a minister in Goa. The US court filing names no Indian minister.",
+        "sources": [
+          "s9",
+          "s2",
+          "s1"
+        ]
+      },
+      "verdict": "The BJP booklet named him a prime suspect and then demanded a CBI probe. He joined the BJP about five weeks later. Ten years and ten months after the US disclosure, the CBI recommended closing the case against everyone, on the day he took oath for a second term.",
+      "timeline": [
+        {
+          "date": "2015-07-17",
+          "kind": "report",
+          "text": "US DOJ: Louis Berger pays $17.1 million over bribes, including Goa and Guwahati projects.",
+          "source": "s4"
+        },
+        {
+          "date": "2015-07-19",
+          "kind": "denial",
+          "text": "Sarma denies involvement; says US papers name no Assam minister.",
+          "source": "s5"
+        },
+        {
+          "date": "2015-07-22",
+          "kind": "statement",
+          "text": "BJP booklet calls Sarma prime suspect in the water supply scam.",
+          "source": "s1"
+        },
+        {
+          "date": "2015-08-23",
+          "kind": "switch",
+          "text": "Sarma announces move to BJP after meeting Amit Shah; formal joining days later.",
+          "source": "s14"
+        },
+        {
+          "date": "2017-09",
+          "kind": "verdict",
+          "text": "Gauhati High Court orders CBI to take over the case from Assam CID.",
+          "source": "s6"
+        },
+        {
+          "date": "2017-10",
+          "kind": "probe",
+          "text": "CBI registers FIR in New Delhi.",
+          "source": "s6"
+        },
+        {
+          "date": "2022-02-05",
+          "kind": "probe",
+          "text": "Sarma government appoints an IAS officer to examine the project.",
+          "source": "s6"
+        },
+        {
+          "date": "2026-05-12",
+          "kind": "relief",
+          "text": "CBI final report recommends dropping proceedings against all parties.",
+          "source": "s12"
+        },
+        {
+          "date": "2026-05-12",
+          "kind": "event",
+          "text": "Sarma sworn in for a second term as Assam CM.",
+          "source": "s11"
+        },
+        {
+          "date": "2026-10-08",
+          "kind": "event",
+          "text": "Complainants file protest petition against the closure report.",
+          "source": "s12"
+        },
+        {
+          "date": "2026-11-04",
+          "kind": "verdict",
+          "text": "CBI court disposed of matter (reported 4 Nov); complainants plan appeal.",
+          "source": "s13"
+        }
+      ],
+      "people": [
+        "p-himanta-biswa-sarma",
+        "p-amit-shah",
+        "party-bjp",
+        "party-inc",
+        "i-cbi",
+        "c-louis-berger"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Himanta key suspect in water supply scam: BJP",
+          "outlet": "The Assam Tribune",
+          "date": "2015-07-22",
+          "url": "https://assamtribune.com/himanta-key-suspect-in-water-supply-scam-bjp",
+          "type": "news",
+          "supports": "BJP booklet named Sarma prime suspect in the Guwahati water scam; US court had not named the Indian minister.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Bribes to provide water",
+          "outlet": "The Sentinel (Assam)",
+          "date": "2015-07-19",
+          "url": "https://www.sentinelassam.com/topheadlines/bribes-to-provide-water",
+          "type": "news",
+          "supports": "Guwahati project details; Sarma says charge sheet refers to a Goa minister; BJP urges CBI inquiry.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Scroll.in report on Louis Berger bribery case (Ipsita Chakravarty)",
+          "outlet": "Scroll.in",
+          "date": "2015-07-24",
+          "url": "https://scroll.in/article/743212/scroll_in",
+          "type": "news",
+          "supports": "DOJ action under US foreign bribery law; $17.1 million agreement; Indian reactions; enforcement concerns.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "US firm paid bribes for Goa & Guwahati water projects",
+          "outlet": "Millennium Post (PTI)",
+          "date": "2015-07-20",
+          "url": "https://www.millenniumpost.in/us-firm-paid-bribes-for-goa-guwahati-water-projects-98533",
+          "type": "news",
+          "supports": "Louis Berger charged with bribing Indian officials for two water projects; $17.1 million penalty; minister not named.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Former Assam minister denies involvement into alleged US firm bribery case",
+          "outlet": "India Blooms",
+          "date": "2015-07-20",
+          "url": "https://www.indiablooms.com/news/former-assam-minister-denies-involvement-into-alleged-us-firm-bribery-case/details",
+          "type": "news",
+          "supports": "Sarma denied involvement at a Guwahati press conference on 19 July 2015.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Why Did the Assam CM Appoint an Enquiry Officer to Look Into a Bribery Case Already Under CBI?",
+          "outlet": "The Wire",
+          "date": "2022-02",
+          "url": "https://thewire.in/politics/assam-louis-berger-himanta-biswa-sarma-bjp",
+          "type": "investigation",
+          "supports": "High Court gave case to CBI in 2017; CBI FIR; little progress; Sarma government appointed its own enquiry officer in 2022.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Louis Berger Bribery Scam",
+          "outlet": "NE Now",
+          "date": "2020-11-12",
+          "url": "https://nenow.in/north-east-news/assam/liberal-democratic-party-question-cbis-delay-in-investigation-into-louis-berger-bribery-scam.html",
+          "type": "news",
+          "supports": "Liberal Democratic Party alleged CBI delay; CBI FIR against unknown officials; cites the 2015 BJP booklet.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "NE Now report on BJP's 2015 booklet naming Himanta Biswa Sarma",
+          "outlet": "NE Now",
+          "date": "2023-04-02",
+          "url": "https://nenow.in/?p=290146",
+          "type": "news",
+          "supports": "BJP booklet called Sarma prime suspect; NE Now names it \"Saga of Scams in Congress ruled states\", while the Assam Tribune report of the July 2015 release names it \"Water Supply Scam 2010 in Goa and Guwahati\"; BJP then wanted CBI probe.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Himanta Biswa Sarma joins BJP",
+          "outlet": "Business Standard (PTI)",
+          "date": "2015-08-28",
+          "url": "https://www.business-standard.com/article/pti-stories/himanta-biswa-sarma-joins-bjp-115082801436_1.html",
+          "type": "news",
+          "supports": "Sarma joined BJP in August 2015 and called the BJP booklet \"totally wrong\"; Assam BJP said the party had \"realised and corrected\" it.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "Louis Berger International Resolves Foreign Bribery Charges",
+          "outlet": "US Department of Justice",
+          "date": "2015-07-17",
+          "url": "https://www.justice.gov/opa/pr/louis-berger-international-resolves-foreign-bribery-charges",
+          "type": "international",
+          "supports": "DOJ press release on the $17.1 million deferred prosecution agreement; page text not retrieved.",
+          "checked": false
+        },
+        {
+          "id": "s11",
+          "title": "Himanta Biswa Sarma sworn in for second straight term as Assam chief minister",
+          "outlet": "ThePrint",
+          "date": "2026-05-12",
+          "url": "https://theprint.in/india/himanta-biswa-sarma-sworn-in-for-second-straight-term-as-assam-chief-minister/2928669/",
+          "type": "news",
+          "supports": "Sarma took oath for a second term on 12 May 2026 in Guwahati.",
+          "checked": true
+        },
+        {
+          "id": "s12",
+          "title": "Louis Berger scam: objection filed in Guwahati court against CBI closure report",
+          "outlet": "NE Now",
+          "date": "2026-10-08",
+          "url": "https://nenow.in/north-east-news/assam/louis-berger-scam-objection-filed-in-guwahati-court-against-cbi-closure-report.html",
+          "type": "news",
+          "supports": "CBI final report of 12 May 2026 recommended dropping proceedings; complainants objected on 8 October 2026; Sarma not named.",
+          "checked": true
+        },
+        {
+          "id": "s13",
+          "title": "Louis Berger scam: complainants to challenge CBI closure report in Gauhati High Court",
+          "outlet": "NE Now",
+          "date": "2026-11-04",
+          "url": "https://nenow.in/north-east-news/assam/louis-berger-scam-complainants-to-challenge-cbi-closure-report-in-gauhati-high-court.html",
+          "type": "news",
+          "supports": "CBI court disposed of the matter on 4 November 2026; complainants plan High Court challenge; letter rogatory of 2016 unexecuted.",
+          "checked": true
+        },
+        {
+          "id": "s14",
+          "title": "Himanta crosses the Rubicon",
+          "outlet": "The Sentinel (Assam)",
+          "date": "2015-08-23",
+          "url": "https://www.sentinelassam.com/guwahati-city/himanta-crosses-the-rubicon",
+          "type": "news",
+          "supports": "On 23 August 2015 Sarma announced his move to BJP after meeting Amit Shah in Delhi; a Guwahati function for formal joining was to follow in a day or two.",
+          "checked": true
+        },
+        {
+          "id": "s15",
+          "title": "Himanta Biswa Sarma sworn-in as 15th Chief Minister of Assam",
+          "outlet": "EastMojo",
+          "date": "2021-05-10",
+          "url": "https://eastmojo.com/assam/2021/05/10/assam-2021-himanta-biswa-sarma-sworn-in-as-chief-minister/",
+          "type": "news",
+          "supports": "Sarma sworn in as Assam chief minister on 10 May 2021.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Himanta_Biswa_Sarma_in_2026.jpg?width=640",
+          "caption": "Himanta Biswa Sarma, Assam chief minister, in 2026.",
+          "credit": "Wikimedia Commons / President's Secretariat / GODL-India",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Himanta_Biswa_Sarma_in_2026.jpg"
+        },
+        {
+          "type": "document",
+          "url": "https://www.justice.gov/opa/pr/louis-berger-international-resolves-foreign-bribery-charges",
+          "caption": "US DOJ release on the Louis Berger bribery settlement, July 2015.",
+          "credit": "US Department of Justice"
+        }
+      ],
+      "links": [
+        {
+          "to": "himanta-saradha-raid-to-cm",
+          "why": "Same leader, second probe that faded after he joined"
+        }
+      ],
+      "tags": [
+        "assam",
+        "louis-berger",
+        "bjp-booklet",
+        "cbi",
+        "washing-machine"
+      ]
+    },
+    {
+      "id": "himanta-saradha-raid-to-cm",
+      "chapter": "washing-machine",
+      "headline": "CBI raided Himanta's home in 2014. He moved to BJP in 2015.",
+      "dek": "In August 2014 the CBI searched Himanta Biswa Sarma's Guwahati home in the Saradha chit fund probe and summoned him to Kolkata that November. He announced his move to the BJP on 23 August 2015. No charge against him has been reported. Assam Congress says the CBI stopped its probe after he joined.",
+      "dateStart": "2014-08",
+      "dateEnd": "2026-05",
+      "where": "Assam, West Bengal",
+      "evidence": "investigation",
+      "outcome": "rewarded",
+      "outcomeText": "No charge reported. Probe status unclear. Sarma is CM since 2021.",
+      "whatHappened": [
+        {
+          "text": "On 28 August 2014 the CBI searched 22 places in the Saradha chit fund case, including the homes and offices of former Assam ministers Himanta Biswa Sarma and Anjan Dutta. Chief Minister Tarun Gogoi had dropped Sarma from his cabinet.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "In November 2014 the CBI summoned Sarma to Kolkata for questioning. The CBI gave no fixed date and time, the Assam Tribune reported.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Sarma announced on 23 August 2015 that he was joining the BJP, nine months after the CBI summons, and was formally inducted days later. He became Assam chief minister in 2021.",
+          "sources": [
+            "s7",
+            "s5",
+            "s8"
+          ]
+        },
+        {
+          "text": "In February 2019 Assam Congress vice-president Pradyut Bordoloi alleged the CBI stopped its Saradha probe in Assam once Sarma joined the BJP. Mamata Banerjee said the day before that he was involved in the scam.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Newslaundry reported in March 2026 that after he crossed over, the CBI and ED summons stopped. It also reported that files in at least two cases went missing. The piece names no official source for either claim.",
+          "sources": [
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "No charge against him in the Saradha case has been reported in the sources reviewed. The sources reviewed contain no response from Sarma to the probe-stalled claims. The BJP has not said the probe was dropped.",
+        "sources": [
+          "s3",
+          "s4"
+        ]
+      },
+      "verdict": "The CBI searched his house and summoned him in 2014. He joined the BJP in 2015, and the public record shows no charge against him. The claim that the probe went quiet rests on opposition statements and one profile.",
+      "timeline": [
+        {
+          "date": "2014-08-28",
+          "kind": "raid",
+          "text": "CBI searches Sarma's Guwahati home in Saradha case, among 22 locations.",
+          "source": "s1"
+        },
+        {
+          "date": "2014-11-22",
+          "kind": "probe",
+          "text": "CBI summons Sarma to Kolkata; no fixed date given.",
+          "source": "s2"
+        },
+        {
+          "date": "2015-08-23",
+          "kind": "switch",
+          "text": "Sarma announces move to BJP after meeting Amit Shah; formal joining days later.",
+          "source": "s7"
+        },
+        {
+          "date": "2019-02-04",
+          "kind": "statement",
+          "text": "Assam Congress alleges CBI halted Saradha probe in Assam after he joined.",
+          "source": "s3"
+        },
+        {
+          "date": "2026-03-23",
+          "kind": "report",
+          "text": "Newslaundry reports summons stopped after he crossed over.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-05-12",
+          "kind": "event",
+          "text": "Sarma sworn in for a second term as CM.",
+          "source": "s6"
+        },
+        {
+          "date": "2026-08-18",
+          "kind": "relief",
+          "text": "Supreme Court grants bail to Saradha founder Sudipta Sen in a CBI case.",
+          "source": "s9"
+        }
+      ],
+      "people": [
+        "p-himanta-biswa-sarma",
+        "party-bjp",
+        "party-tmc",
+        "party-inc",
+        "i-cbi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Saradha scam: CBI searches premises of ex Assam ministers",
+          "outlet": "Millennium Post",
+          "date": "2014-08-30",
+          "url": "https://www.millenniumpost.in/saradha-scam-cbi-searches-premises-of-ex-assam-ministers-211925",
+          "type": "news",
+          "supports": "CBI searched 22 locations including homes and offices of Himanta Biswa Sarma and Anjan Dutta.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Saradha scam: CBI summons Himanta, Anjan",
+          "outlet": "The Assam Tribune",
+          "date": "2014-11-22",
+          "url": "https://assamtribune.com/saradha-scam-cbi-summons-himanta-anjan",
+          "type": "news",
+          "supports": "CBI summoned Sarma and Dutta to Kolkata; page date metadata conflicts with dateline.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "CBI's Saradha scam probe stopped after Himanta joined BJP: APCC",
+          "outlet": "NE Now",
+          "date": "2019-02-04",
+          "url": "https://nenow.in/north-east-news/assam/cbis-saradha-scam-probe-stopped-after-himanta-joined-bjp-apcc.html",
+          "type": "news",
+          "supports": "Congress leader alleged CBI stopped Saradha probe after Sarma joined BJP; cites Mamata Banerjee claim.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Himanta Biswa Sarma: The fixer who found faith",
+          "outlet": "Newslaundry",
+          "date": "2026-03-23",
+          "url": "https://www.newslaundry.com/2026/03/23/himanta-biswa-sarma-the-fixer-who-found-faith",
+          "type": "investigation",
+          "supports": "Profile says summons stopped after he joined the BJP and files in two cases went missing; names no official source.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Himanta Biswa Sarma joins BJP",
+          "outlet": "Business Standard (PTI)",
+          "date": "2015-08-28",
+          "url": "https://www.business-standard.com/article/pti-stories/himanta-biswa-sarma-joins-bjp-115082801436_1.html",
+          "type": "news",
+          "supports": "Sarma joined BJP in August 2015; the page says he was formally inducted days later.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Himanta Biswa Sarma sworn in for second straight term as Assam chief minister",
+          "outlet": "ThePrint",
+          "date": "2026-05-12",
+          "url": "https://theprint.in/india/himanta-biswa-sarma-sworn-in-for-second-straight-term-as-assam-chief-minister/2928669/",
+          "type": "news",
+          "supports": "Sarma sworn in for a second term on 12 May 2026.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Himanta crosses the Rubicon",
+          "outlet": "The Sentinel (Assam)",
+          "date": "2015-08-23",
+          "url": "https://www.sentinelassam.com/guwahati-city/himanta-crosses-the-rubicon",
+          "type": "news",
+          "supports": "On 23 August 2015 Sarma announced his move to BJP after meeting Amit Shah in Delhi; a Guwahati function for formal joining was to follow in a day or two.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Himanta Biswa Sarma sworn-in as 15th Chief Minister of Assam",
+          "outlet": "EastMojo",
+          "date": "2021-05-10",
+          "url": "https://eastmojo.com/assam/2021/05/10/assam-2021-himanta-biswa-sarma-sworn-in-as-chief-minister/",
+          "type": "news",
+          "supports": "Sarma sworn in as Assam chief minister on 10 May 2021.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Supreme Court grants bail to Sudipta Sen, director of Saradha Group, in chit funds case",
+          "outlet": "LiveLaw",
+          "date": "2026-08-18",
+          "url": "https://www.livelaw.in/news-updates/supreme-court-grants-bail-to-sudipta-sen-director-of-saradha-group-in-chit-funds-case-546319",
+          "type": "news",
+          "supports": "Supreme Court granted bail to Sudipta Sen in a CBI case in Assam. Reported from a search summary, not opened.",
+          "checked": false
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Himanta_Biswa_Sarma_in_2026.jpg?width=640",
+          "caption": "Himanta Biswa Sarma, Assam chief minister, in 2026.",
+          "credit": "Wikimedia Commons / President's Secretariat / GODL-India",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Himanta_Biswa_Sarma_in_2026.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "himanta-louis-berger-bjp-booklet-to-cm",
+          "why": "Same leader, bribery case the BJP once accused him in"
+        },
+        {
+          "to": "party-tmc",
+          "why": "Mamata Banerjee said he went scot-free"
+        }
+      ],
+      "tags": [
+        "assam",
+        "saradha",
+        "cbi",
+        "washing-machine"
+      ]
+    },
+    {
+      "id": "suvendu-narada-clip-deleted-to-cm",
+      "chapter": "washing-machine",
+      "headline": "BJP posted the Narada sting. Suvendu joined, and the clip vanished.",
+      "dek": "The 2016 Narada sting showed Trinamool leaders, Suvendu Adhikari among them, taking cash. When he joined the BJP in December 2020, the party deleted the clip from its YouTube channel. The CBI asked for permission to prosecute him in 2019 and, in reports seen, never got it. He became Bengal chief minister in May 2026.",
+      "dateStart": "2016-03",
+      "dateEnd": "2026-11",
+      "where": "West Bengal",
+      "evidence": "investigation",
+      "outcome": "rewarded",
+      "outcomeText": "No prosecution. Sanction request reported pending in 2021; Adhikari CM since May 2026.",
+      "whatHappened": [
+        {
+          "text": "Narada News released secret recordings in March 2016, shot in 2014 by journalist Mathew Samuel. They showed Trinamool leaders allegedly accepting cash. A clip of Adhikari allegedly accepting Rs 5 lakh was later hosted on the BJP's YouTube channel.",
+          "sources": [
+            "s4",
+            "s1"
+          ]
+        },
+        {
+          "text": "The BJP's official YouTube channel also hosted an Amit Shah interview on the Narada scam in which he said the country saw Trinamool leaders taking bribes on camera.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 6 April 2019 the CBI asked Lok Sabha Speaker Om Birla for sanction to prosecute Adhikari and three TMC MPs. By October 2020 it had sent four to five reminders and said it could not chargesheet them without approval.",
+          "sources": [
+            "s3",
+            "s5",
+            "s8"
+          ]
+        },
+        {
+          "text": "Adhikari joined the BJP in Amit Shah's presence in December 2020. A report dated 21 December said the party had removed the Narada clip from its YouTube channel.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 17 May 2021 the CBI filed a chargesheet and said it lacked the competent authority's sanction to prosecute Adhikari, Mukul Roy, Sougata Roy and Kakoli Ghosh Dastidar. Four others were arrested the same day.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Adhikari was sworn in as Bengal chief minister on 9 May 2026. On 14 November 2026 Abhishek Banerjee alleged agencies never summoned him in the Narada case, a claim no agency record found supports. No charge against him is reported.",
+          "sources": [
+            "s6",
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "CBI officials said the sanction of the Lok Sabha Speaker is needed to prosecute sitting or former MPs for acts as MPs, and that the request was pending. They did not say the case was closed. No reason from the BJP for removing the clip was reported in the sources reviewed.",
+        "sources": [
+          "s3",
+          "s2",
+          "s1"
+        ]
+      },
+      "verdict": "The BJP removed the footage from its channel after Adhikari joined, and no source gives a reason. The sanction needed to prosecute him was last reported pending, and he now runs the state.",
+      "timeline": [
+        {
+          "date": "2016-03",
+          "kind": "report",
+          "text": "Narada News releases sting footage before Bengal assembly polls.",
+          "source": "s4"
+        },
+        {
+          "date": "2019-04-06",
+          "kind": "probe",
+          "text": "CBI writes to Lok Sabha Speaker seeking sanction to prosecute Adhikari and three MPs.",
+          "source": "s3"
+        },
+        {
+          "date": "2020-12",
+          "kind": "switch",
+          "text": "Adhikari joins BJP in Amit Shah's presence.",
+          "source": "s1"
+        },
+        {
+          "date": "2020-12-21",
+          "kind": "cover-up",
+          "text": "Narada clip found removed from BJP's YouTube channel.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-05-17",
+          "kind": "chargesheet",
+          "text": "CBI chargesheet says no sanction to prosecute Adhikari and three other MPs.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-05-09",
+          "kind": "event",
+          "text": "Adhikari sworn in as West Bengal's first BJP chief minister.",
+          "source": "s6"
+        },
+        {
+          "date": "2026-11-14",
+          "kind": "statement",
+          "text": "Abhishek Banerjee alleges agencies never summoned CM Adhikari in Narada case.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "p-suvendu-adhikari",
+        "p-amit-shah",
+        "p-mukul-roy",
+        "party-bjp",
+        "party-tmc",
+        "i-cbi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "After they switch to BJP, party removes sting operation of ex-TMC leaders taking bribes",
+          "outlet": "The Logical Indian",
+          "date": "2020-12-21",
+          "url": "https://thelogicalindian.com/trending/mukul-roy-suvendu-adhikari-bjp-removes-narada-sting-operation-video-showing-members-m-taking-bribes-25594",
+          "type": "news",
+          "supports": "BJP removed Narada clip from its YouTube channel after Adhikari joined; Shah interview still hosted; no BJP statement.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Narada case: CBI says it did not have sanction to investigate against Suvendu Adhikari, three others",
+          "outlet": "Scroll.in",
+          "date": "2021-05-19",
+          "url": "https://scroll.in/latest/995265/scroll_in",
+          "type": "news",
+          "supports": "CBI chargesheet of 17 May 2021 said no sanction from Speaker or Rajya Sabha chair to prosecute four then-MPs.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Narada case: CBI found nothing against BJP's Mukul Roy, TMC's Aparupa Poddar",
+          "outlet": "The Tribune",
+          "date": "2021-05-19",
+          "url": "https://www.tribuneindia.com/news/nation/narada-case-cbi-found-nothing-against-bjps-mukul-roy-tmcs-aparupa-poddar-254757",
+          "type": "news",
+          "supports": "Sanction request for Adhikari and three MPs pending with Speaker over two years; CBI wrote on 6 April 2019.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Suvendu Adhikari and the Narada sting case",
+          "outlet": "Newsgram",
+          "date": "2026-04-05",
+          "url": "https://www.newsgram.com/west-bengal-election-2026/2026/04/05/suvendu-adhikari-narada-sting-case-2026-bengal-election",
+          "type": "news",
+          "supports": "Recorded in 2014, released 2016; Adhikari clip deleted from BJP channel after 2020 defection; case remains pending.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Narada sting case: CBI has sought Om Birla's sanction to prosecute three Trinamool MPs",
+          "outlet": "Scroll.in",
+          "date": "2019-08-29",
+          "url": "https://scroll.in/latest/935593/scroll_in",
+          "type": "news",
+          "supports": "Reported CBI sought Speaker sanction to prosecute three TMC MPs and Adhikari; Narada released tapes in March 2016.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Suvendu Adhikari sworn in as West Bengal's first BJP chief minister",
+          "outlet": "Outlook India",
+          "date": "2026-05-09",
+          "url": "https://www.outlookindia.com/national/suvendu-adhikari-sworn-in-as-west-bengals-first-bjp-chief-minister",
+          "type": "news",
+          "supports": "Adhikari took oath on 9 May 2026 at Brigade Parade Grounds; BJP won 207 of 294 seats.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "18 months, 5 reminders: CBI yet to get Speaker nod to prosecute Trinamool MPs in Narada scam",
+          "outlet": "ThePrint",
+          "date": "2020-10-21",
+          "url": "https://theprint.in/india/18-months-5-reminders-cbi-yet-to-get-speaker-nod-to-prosecute-trinamool-mps-in-narada-scam/524869",
+          "type": "news",
+          "supports": "CBI said it sent four to five reminders and could not file a chargesheet against the MPs without Lok Sabha approval.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Suvendu never called for questioning in Narada, I am being harassed: Abhishek",
+          "outlet": "ThePrint (PTI)",
+          "date": "2026-11-14",
+          "url": "https://theprint.in/india/suvendu-never-called-for-questioning-in-narada-i-am-being-harassed-in-false-cases-abhishek/3098898/",
+          "type": "news",
+          "supports": "Abhishek Banerjee alleged agencies never summoned CM Adhikari in Narada case; his claim, not established.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Chief_Minister_of_West_Bengal%2C_Shri_Suvendu_Adhikari_at_Rashtrapati_Bhavan_on_May_22%2C_2026_%28cropped%29.jpg?width=640",
+          "caption": "Suvendu Adhikari, West Bengal chief minister, at Rashtrapati Bhavan, May 2026.",
+          "credit": "Wikimedia Commons / President's Secretariat / GODL-India",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Chief_Minister_of_West_Bengal%2C_Shri_Suvendu_Adhikari_at_Rashtrapati_Bhavan_on_May_22%2C_2026_%28cropped%29.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "narada-sovan-arrested-bjp-mps-spared",
+          "why": "Same case: who was arrested and who was not"
+        },
+        {
+          "to": "mukul-roy-narada-bjp-y-plus-return",
+          "why": "Second Narada accused who joined BJP"
+        }
+      ],
+      "tags": [
+        "west-bengal",
+        "narada",
+        "sanction",
+        "washing-machine"
+      ]
+    },
+    {
+      "id": "narada-sovan-arrested-bjp-mps-spared",
+      "chapter": "washing-machine",
+      "headline": "Narada: Sovan Chatterjee arrested after leaving BJP. Suvendu and Mukul were not.",
+      "dek": "On 17 May 2021 the CBI arrested four Narada accused, including Sovan Chatterjee, who had quit the BJP two months earlier. Suvendu Adhikari and Mukul Roy, in the same sting and then in the BJP, were not arrested.",
+      "dateStart": "2019-08",
+      "dateEnd": "2021-05",
+      "where": "West Bengal",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Four arrested and bailed 2021. Sanction for Suvendu and other MPs last reported pending.",
+      "whatHappened": [
+        {
+          "text": "Sovan Chatterjee, former Kolkata mayor, joined the BJP in August 2019. The CBI summoned him on 31 August for a voice sample in the Narada case. He skipped, citing a divorce case, and complained to a BJP general secretary.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "Chatterjee quit the BJP in March 2021, Scroll reported.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The CBI arrested ministers Firhad Hakim and Subrata Mukherjee, MLA Madan Mitra and Chatterjee on 17 May 2021. A special court granted bail that evening.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The CBI said the Governor had sanctioned prosecution of the four because they were MLAs. For the then-MPs, Adhikari, Mukul Roy and others, it said it lacked the Speaker's or Rajya Sabha chair's sanction.",
+          "sources": [
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "text": "TMC spokesperson Kunal Ghosh asked why Mukul Roy, a BJP vice-president, was not arrested. The CBI told reporters it had found nothing so far against Roy.",
+          "sources": [
+            "s1",
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The CBI said the difference was legal: the Governor's sanction covered those who were MLAs at the time, while prosecuting MPs needs the Speaker or Rajya Sabha chair. It said it had found nothing so far against Mukul Roy.",
+        "sources": [
+          "s2",
+          "s5"
+        ]
+      },
+      "verdict": "A BJP joiner was summoned within days, so membership did not shield Chatterjee, and he was arrested after he quit. Adhikari and Mukul Roy were not arrested; Roy later returned to the Trinamool, and Adhikari became chief minister in May 2026.",
+      "timeline": [
+        {
+          "date": "2019-08",
+          "kind": "switch",
+          "text": "Sovan Chatterjee joins BJP with Baisakhi Banerjee.",
+          "source": "s4"
+        },
+        {
+          "date": "2019-08-31",
+          "kind": "probe",
+          "text": "CBI summons Chatterjee for a voice sample in Narada case.",
+          "source": "s3"
+        },
+        {
+          "date": "2021-03",
+          "kind": "event",
+          "text": "Chatterjee quits the BJP.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-05-17",
+          "kind": "arrest",
+          "text": "CBI arrests Hakim, Mukherjee, Mitra and Chatterjee; bail granted same evening.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-05-17",
+          "kind": "chargesheet",
+          "text": "CBI says no sanction to prosecute Adhikari, Mukul Roy and two TMC MPs.",
+          "source": "s2"
+        },
+        {
+          "date": "2021-05-18",
+          "kind": "statement",
+          "text": "CBI sources: nothing so far against Mukul Roy.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-sovan-chatterjee",
+        "p-suvendu-adhikari",
+        "p-mukul-roy",
+        "party-bjp",
+        "party-tmc",
+        "i-cbi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Narada scam: Four, including two West Bengal ministers, arrested by CBI; later granted bail",
+          "outlet": "Scroll.in",
+          "date": "2021-05-17",
+          "url": "https://scroll.in/latest/995077/scroll_in",
+          "type": "news",
+          "supports": "CBI arrested Hakim, Mukherjee, Mitra and Chatterjee on 17 May 2021; bail same evening; Kunal Ghosh on Mukul Roy.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Narada case: CBI says it did not have sanction to investigate against Suvendu Adhikari, three others",
+          "outlet": "Scroll.in",
+          "date": "2021-05-19",
+          "url": "https://scroll.in/latest/995265/scroll_in",
+          "type": "news",
+          "supports": "CBI said Governor sanctioned the MLAs; no sanction from Speaker or Rajya Sabha chair for four then-MPs.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "CBI summons TMC MP, BJP leader in Narada sting case",
+          "outlet": "The Quint",
+          "date": "2019-08-31",
+          "url": "https://www.thequint.com/news/hot-news/cbi-summons-tmc-mp-bjp-leader-in-narada-sting-case",
+          "type": "news",
+          "supports": "CBI summoned BJP leader Sovan Chatterjee on 31 August 2019 for voice samples in Narada case.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "New dilemma for BJP in Bengal: Conditions set by TMC deserters",
+          "outlet": "The Week",
+          "date": "2019-09-04",
+          "url": "https://www.theweek.in/news/india/2019/09/04/new-dilemma-for-bjp-in-bengal-conditions-set-by-tmc-deserters.html",
+          "type": "news",
+          "supports": "Chatterjee joined BJP August 2019; CBI summoned him days later; he complained to a BJP general secretary.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Narada case: CBI found nothing against BJP's Mukul Roy, TMC's Aparupa Poddar",
+          "outlet": "The Tribune",
+          "date": "2021-05-19",
+          "url": "https://www.tribuneindia.com/news/nation/narada-case-cbi-found-nothing-against-bjps-mukul-roy-tmcs-aparupa-poddar-254757",
+          "type": "news",
+          "supports": "CBI said it had found nothing so far against Roy; no sanction sought for him; Adhikari request pending.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sovan_Chatterjee_-_Kolkata_2015-10-22_6615.JPG?width=640",
+          "caption": "Sovan Chatterjee, former Kolkata mayor, in 2015.",
+          "credit": "Wikimedia Commons / Biswarup Ganguly / CC BY 3.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sovan_Chatterjee_-_Kolkata_2015-10-22_6615.JPG"
+        }
+      ],
+      "links": [
+        {
+          "to": "suvendu-narada-clip-deleted-to-cm",
+          "why": "Adhikari: the sanction request that never reached prosecution"
+        },
+        {
+          "to": "mukul-roy-narada-bjp-y-plus-return",
+          "why": "Roy: CBI found nothing so far"
+        }
+      ],
+      "tags": [
+        "west-bengal",
+        "narada",
+        "cbi",
+        "arrests"
+      ]
+    },
+    {
+      "id": "mukul-roy-narada-bjp-y-plus-return",
+      "chapter": "washing-machine",
+      "headline": "Mukul Roy joined BJP, got Y+ cover. CBI found nothing in Narada.",
+      "dek": "The CBI began examining Mukul Roy's role in Saradha in 2015. He joined the BJP in November 2017 and got Y+ central security the next day. In May 2021 the CBI said it had found nothing so far against him in Narada; he rejoined the TMC that June.",
+      "dateStart": "2015",
+      "dateEnd": "2021-06",
+      "where": "West Bengal",
+      "evidence": "investigation",
+      "outcome": "rewarded",
+      "outcomeText": "Not charged in Narada. Returned to TMC June 2021. Died 23 February 2026.",
+      "whatHappened": [
+        {
+          "text": "In 2015 Trinamool removed Mukul Roy as general secretary after the CBI began examining his role in the Saradha chit fund scam. The CBI summoned him in January 2015.",
+          "sources": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "text": "Trinamool suspended him for six years on 25 September 2017. He resigned from the Rajya Sabha and joined the BJP in November 2017, later becoming its national vice-president.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Y+ armed CRPF cover followed a day after he joined. A senior official told PTI it was granted after intelligence agencies submitted a threat analysis report. Before the 2021 Bengal polls it was upgraded to Z category.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Roy was among 13 accused named in the CBI's Narada FIR. On 18 to 19 May 2021 CBI officials said they had found nothing so far against him and did not seek sanction to prosecute him.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Roy and his son rejoined the TMC in June 2021. He surrendered his Z cover on 17 June 2021. He died in Kolkata on 23 February 2026.",
+          "sources": [
+            "s2",
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "CBI officials said the agency had \"so far\" found nothing against Roy in the Narada case and did not seek prosecution sanction for him. A senior official told PTI that Roy was given VIP security after central intelligence and security agencies submitted a threat analysis report.",
+        "sources": [
+          "s3",
+          "s1"
+        ]
+      },
+      "verdict": "The CBI had examined his role in Saradha and named him in the Narada FIR. In the BJP he got a vice-president post and Y+ cover, and the CBI said it had found nothing against him so far. He rejoined the Trinamool in June 2021 and died on 23 February 2026.",
+      "timeline": [
+        {
+          "date": "2015-01",
+          "kind": "probe",
+          "text": "CBI summons Roy in Saradha scam.",
+          "source": "s5"
+        },
+        {
+          "date": "2017-09-25",
+          "kind": "event",
+          "text": "Trinamool suspends Roy for six years.",
+          "source": "s1"
+        },
+        {
+          "date": "2017-11",
+          "kind": "switch",
+          "text": "Roy joins BJP; Y+ central cover granted the next day.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-05-18",
+          "kind": "statement",
+          "text": "CBI says it found nothing so far against Roy in Narada.",
+          "source": "s3"
+        },
+        {
+          "date": "2021-06",
+          "kind": "switch",
+          "text": "Roy and son Subhrangshu rejoin TMC the week before 17 June.",
+          "source": "s2"
+        },
+        {
+          "date": "2021-06-17",
+          "kind": "event",
+          "text": "Roy surrenders Z-category security cover.",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "p-mukul-roy",
+        "party-bjp",
+        "party-tmc",
+        "i-cbi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Former Trinamool Congress MP Mukul Roy gets Y+ security cover a day after he joins BJP",
+          "outlet": "Scroll.in (PTI)",
+          "date": "2017-11-04",
+          "url": "https://scroll.in/latest/856769/scroll_in",
+          "type": "news",
+          "supports": "Y+ CRPF cover a day after joining BJP; suspended 25 September 2017; removed as general secretary in 2015 after CBI examined Saradha role.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Mukul Roy surrenders Z-category security cover after rejoining Trinamool Congress",
+          "outlet": "Scroll.in",
+          "date": "2021-06-17",
+          "url": "https://scroll.in/latest/997784/scroll_in",
+          "type": "news",
+          "supports": "Y+ cover upgraded to Z before 2021 polls; he rejoined TMC and surrendered cover on 17 June 2021.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Narada case: CBI found nothing against BJP's Mukul Roy, TMC's Aparupa Poddar",
+          "outlet": "The Tribune",
+          "date": "2021-05-19",
+          "url": "https://www.tribuneindia.com/news/nation/narada-case-cbi-found-nothing-against-bjps-mukul-roy-tmcs-aparupa-poddar-254757",
+          "type": "news",
+          "supports": "Roy among 13 accused in the FIR; CBI said nothing found so far and did not seek sanction.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Narada scam: Four arrested by CBI; later granted bail",
+          "outlet": "Scroll.in",
+          "date": "2021-05-17",
+          "url": "https://scroll.in/latest/995077/scroll_in",
+          "type": "news",
+          "supports": "Kunal Ghosh asked why BJP vice-president Mukul Roy was not arrested.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Saradha scam: CBI summons Trinamool MP Mukul Roy",
+          "outlet": "Business Standard (IANS)",
+          "date": "2015-01-12",
+          "url": "https://www.business-standard.com/article/news-ians/saradha-scam-cbi-summons-trinamool-mp-mukul-roy-115011200592_1.html",
+          "type": "news",
+          "supports": "CBI summoned Roy in the Saradha case in January 2015; page not opened (blocked).",
+          "checked": false
+        },
+        {
+          "id": "s6",
+          "title": "Leaders condole demise of former Railway Minister Mukul Roy",
+          "outlet": "All India Radio (Akashvani News)",
+          "date": "2026-02-23",
+          "url": "https://newsonair.gov.in/leaders-condole-demise-of-former-railway-minister-mukul-roy/",
+          "type": "govt",
+          "supports": "Mukul Roy died at a private hospital in Kolkata on 23 February 2026.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mukul_Roy.png?width=640",
+          "caption": "Mukul Roy, former Trinamool general secretary and BJP vice-president.",
+          "credit": "Wikimedia Commons / ETV Andhra Pradesh / CC BY 3.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mukul_Roy.png"
+        }
+      ],
+      "links": [
+        {
+          "to": "narada-sovan-arrested-bjp-mps-spared",
+          "why": "Same case: who was arrested and who was not"
+        },
+        {
+          "to": "suvendu-narada-clip-deleted-to-cm",
+          "why": "The other Narada accused who joined BJP"
+        }
+      ],
+      "tags": [
+        "west-bengal",
+        "saradha",
+        "narada",
+        "security-cover"
+      ]
+    },
+    {
+      "id": "naveen-jindal-coal-accused-bjp-ticket",
+      "chapter": "washing-machine",
+      "headline": "Coal-case accused Naveen Jindal joined BJP and got a ticket within minutes.",
+      "dek": "Naveen Jindal faces CBI and ED coal-block cases that began under the Congress government the BJP attacked over coal in 2012. On 24 March 2024 he quit Congress, joined the BJP and was named its Kurukshetra candidate within minutes. The cases have not faded: courts took fresh steps in 2026.",
+      "dateStart": "2012",
+      "dateEnd": "2026-06",
+      "where": "Haryana, Delhi, Jharkhand, Madhya Pradesh, Chhattisgarh",
+      "evidence": "investigation",
+      "outcome": "rewarded",
+      "outcomeText": "Charges ordered 2019. Delhi court summoned him for 17 July 2026.",
+      "whatHappened": [
+        {
+          "text": "On 18 August 2012 the BJP demanded Manmohan Singh's resignation over the coal block allocations. Sushma Swaraj said the party wanted the PM to quit; Arun Jaitley called him directly, politically and morally responsible.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Jindal Steel and Power and other companies face CBI and ED coal-block cases from the Congress era, including the Amarkonda Murgadangal block. The exact FIR and complaint dates were not confirmed in the sources reviewed.",
+          "sources": [
+            "s9",
+            "s2"
+          ]
+        },
+        {
+          "text": "A special court summoned Naveen Jindal as an accused in the Urtan North block case in May 2017. On 1 July 2019 special judge Bharat Parashar ordered charges framed. Jindal and others signed the formal order on 25 July 2019.",
+          "sources": [
+            "s3",
+            "s9"
+          ]
+        },
+        {
+          "text": "On 24 March 2024 Jindal quit the Congress and joined the BJP in Delhi. The BJP named him its Kurukshetra candidate minutes after he joined. Jairam Ramesh said he needed a \"giant-size washing machine\".",
+          "sources": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "text": "In May 2024 Jindal said the case was before the court, so neither the agency nor the government could do anything about it.",
+          "sources": [
+            "s7"
+          ]
+        },
+        {
+          "text": "A trial court refused the ED's plea to defer a coal case charge order. The ED took that to the Supreme Court in May 2026. On 1 June 2026 a Delhi court summoned him in the Gare Palma IV/1 case.",
+          "sources": [
+            "s2",
+            "s8"
+          ]
+        },
+        {
+          "text": "In June 2013 the CBI registered an FIR against Naveen Jindal and Dasari Narayana Rao over the Amarkonda Murgadangal coal block.",
+          "sources": [
+            "s20"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The BJP said Jindal joined out of conviction in Modi's policies, and denied pressure. Jindal said the case was in court, so the government and agencies cannot do anything about it.",
+        "sources": [
+          "s4",
+          "s7"
+        ]
+      },
+      "verdict": "The BJP led the 2012 attack on coal allocations. In 2024 it gave a ticket to an accused in three coal block cases. Since then the courts have moved the cases, and in May 2026 the ED took one refusal to the Supreme Court.",
+      "timeline": [
+        {
+          "date": "2012-08-18",
+          "kind": "statement",
+          "text": "BJP demands PM's resignation over coal block allocations.",
+          "source": "s1"
+        },
+        {
+          "date": "2017-05",
+          "kind": "probe",
+          "text": "Special court summons Jindal as accused in Urtan North case.",
+          "source": "s3"
+        },
+        {
+          "date": "2019-07-01",
+          "kind": "chargesheet",
+          "text": "Special CBI court orders charges framed against Jindal in Urtan North case.",
+          "source": "s9"
+        },
+        {
+          "date": "2024-03-24",
+          "kind": "switch",
+          "text": "Jindal quits Congress, joins BJP, named Kurukshetra candidate.",
+          "source": "s5"
+        },
+        {
+          "date": "2026-03",
+          "kind": "event",
+          "text": "Trial court refuses ED plea to defer charge order in a coal block case.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-06-01",
+          "kind": "probe",
+          "text": "Delhi court takes cognisance in Gare Palma IV/1 case; summons Jindal.",
+          "source": "s8"
+        }
+      ],
+      "people": [
+        "p-naveen-jindal",
+        "party-bjp",
+        "party-inc",
+        "i-cbi",
+        "i-ed",
+        "c-jindal-steel-and-power"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "BJP wants PM to quit",
+          "outlet": "Millennium Post",
+          "date": "2012-08-18",
+          "url": "https://www.millenniumpost.in/bjp-wants-pm-to-quit-6651",
+          "type": "news",
+          "supports": "BJP demanded Manmohan Singh resign over coal allocations; Swaraj and Jaitley quoted. No mention of Jindal.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "ED moves Supreme Court against refusal to defer order on charge in Jindal Steel-linked coal block case",
+          "outlet": "LiveLaw",
+          "date": "2026-05",
+          "url": "https://www.livelawbiz.com/top-stories/ed-moves-supreme-court-against-special-courts-refusal-to-defer-jindal-coal-block-pmla-proceedings-pending-decision-in-connected-slps-534012",
+          "type": "news",
+          "supports": "CBI FIR 10 June 2013; ED case 2014 and complaint 2018; 25 March 2026 trial court order; ED petition in Supreme Court.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Coal scam: Court summons Naveen Jindal and others",
+          "outlet": "The Quint (PTI)",
+          "date": "2017-05-23",
+          "url": "https://www.thequint.com/news/india/naveen-jindal-summoned-coal-scam-case",
+          "type": "news",
+          "supports": "Special court summoned Jindal as accused in Urtan North coal block case.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Why BJP brought in former Congress MP Naveen Jindal, fielded him from Kurukshetra",
+          "outlet": "ThePrint",
+          "date": "2024-03-27",
+          "url": "https://theprint.in/politics/why-bjp-brought-in-former-congress-mp-naveen-jindal-fielded-him-from-kurukshetra/2017267",
+          "type": "news",
+          "supports": "Joined 24 March 2024; charges framed July 2019 in Urtan North; ED case; BJP denied pressure.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Former Kurukshetra MP Naveen Jindal quits Congress, joins BJP",
+          "outlet": "The Tribune",
+          "date": "2024-03-24",
+          "url": "https://www.tribuneindia.com/news/haryana/naveen-jindal-joins-bjp-is-party-nominee-from-kurukshetra-604004",
+          "type": "news",
+          "supports": "Joined BJP on 24 March 2024; named Kurukshetra candidate minutes after joining.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "After making zero contributions: Congress slams Naveen Jindal after BJP announces his candidacy",
+          "outlet": "Business Today",
+          "date": "2024-03-25",
+          "url": "https://www.businesstoday.in/latest/politics/story/after-making-zero-contributions-congress-slams-naveen-jindal-after-bjp-announces-his-candidacy-422786-2024-03-25",
+          "type": "news",
+          "supports": "Jairam Ramesh said Jindal needed a giant-size washing machine; CBI and ED coal probes noted.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Govt can't do anything about court case: Naveen Jindal on joining BJP, graft charges",
+          "outlet": "Newslaundry",
+          "date": "2024-05-06",
+          "url": "https://www.newslaundry.com/2024/05/06/govt-cant-do-anything-about-court-case-jindal-on-graft-charges-his-embrace-of-bjp-and-hindutva",
+          "type": "news",
+          "supports": "Jindal says case is in court; government and agencies cannot do anything about it.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Delhi court summons Naveen Jindal, former coal secretary PC Parekh",
+          "outlet": "Business Today",
+          "date": "2026-06-03",
+          "url": "https://www.businesstoday.in/india/story/delhi-court-summons-naveen-jindal-former-coal-secretary-pc-parekh-534651-2026-06-03",
+          "type": "news",
+          "supports": "Court took cognisance in Gare Palma IV/1 case; summoned Jindal, JSPL and PC Parekh for 17 July.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Coal scam: Delhi court charges Naveen Jindal, four others with cheating, criminal conspiracy",
+          "outlet": "Scroll.in (PTI)",
+          "date": "2019-07-25",
+          "url": "https://scroll.in/latest/931773/scroll_in",
+          "type": "news",
+          "supports": "Special judge Bharat Parashar ordered charges on 1 July 2019 in the Urtan North case; accused appeared 25 July 2019.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Naveen Jindal, ex-MoS named in CBI's coal scam FIR",
+          "outlet": "Business Standard",
+          "date": "2013-06-12",
+          "url": "https://www.business-standard.com/article/economy-policy/naveen-jindal-ex-mos-named-in-cbi-s-coal-scam-fir-113061100850_1.html",
+          "type": "news",
+          "supports": "\"registered an FIR against two Congress members\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Naveen_Jindal_at_the_India_Economic_Summit_2010_cropped.jpg?width=640",
+          "caption": "Naveen Jindal at the India Economic Summit, 2010.",
+          "credit": "Wikimedia Commons / World Economic Forum (Eric Miller) / CC BY-SA 2.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Naveen_Jindal_at_the_India_Economic_Summit_2010_cropped.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-naveen-jindal",
+          "why": "Coal-case accused who got a BJP ticket"
+        }
+      ],
+      "tags": [
+        "haryana",
+        "coal-scam",
+        "cbi",
+        "ed",
+        "bjp-ticket"
+      ]
+    },
+    {
+      "id": "tdp-rajya-sabha-mps-andhra-mallyas-join-bjp",
+      "chapter": "washing-machine",
+      "headline": "BJP called two TDP MPs 'Andhra Mallyas', then took them in 2019.",
+      "dek": "In November 2018 BJP MP GVL Narasimha Rao called TDP MPs Sujana Chowdary and CM Ramesh \"Andhra Mallyas\", weeks after tax and ED searches. On 20 June 2019, with CBI and tax cases open, they and two other TDP Rajya Sabha MPs merged with the BJP.",
+      "dateStart": "2018-10",
+      "dateEnd": "2024-06",
+      "where": "Andhra Pradesh, Telangana, Delhi",
+      "money": {
+        "crore": 364,
+        "label": "Rs 364 crore bank fraud alleged by the CBI against Best and Crompton, a firm linked to Sujana Chowdary"
+      },
+      "evidence": "investigation",
+      "outcome": "rewarded",
+      "outcomeText": "Chowdary won Vijayawada West on a BJP ticket in 2024. No probe outcome found.",
+      "whatHappened": [
+        {
+          "text": "On 12 October 2018 the income tax department searched TDP MP CM Ramesh: his Hyderabad company and Kadapa home. Reports put the tax probe at about Rs 100 crore and said Rithwik Projects moved Rs 74 crore through untraceable deals.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 24 November 2018 the ED searched the home and office of Sujana Chowdary. It said it found 120 paper companies, seized six cars and claimed over Rs 5,700 crore in bank fraud. Chowdary called the reports false.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "In November 2018 BJP MP and spokesperson GVL Narasimha Rao called both men \"Andhra Mallyas\" and asked the Rajya Sabha Ethics Committee to act.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 2 April 2019 the ED attached Rs 315 crore of property tied to the Sujana group in the CBI case over Best and Crompton, which allegedly cheated three banks of about Rs 364 crore.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 2 June 2019 CBI officials searched premises of Chowdary in a Rs 71 crore Andhra Bank fraud probe linked to Best and Crompton. His name is not in the 2017 FIR, but the CBI suspects he controlled the firm.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 20 June 2019 Chowdary, Ramesh, T G Venkatesh and Garikapati Mohan Rao passed a resolution merging the TDP Rajya Sabha group with the BJP.",
+          "sources": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "text": "In June 2024 Chowdary won Vijayawada West as a BJP candidate in the TDP-BJP-Jana Sena alliance.",
+          "sources": [
+            "s7"
+          ]
+        },
+        {
+          "text": "Ramesh won Anakapalle Lok Sabha seat for BJP by 296,530 votes.",
+          "sources": [
+            "s20"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Chowdary said the Centre targeted him for political reasons, that he was not a director of Best and Crompton, and that his firms publish their accounts. Ramesh alleged the Modi government was using its machinery against him, calling it political vendetta.",
+        "sources": [
+          "s4",
+          "s1"
+        ]
+      },
+      "verdict": "The BJP called two of them Andhra Mallyas in 2018. Eighteen days after the CBI search, one of them was in the party. No charge or court finding against either man was found in these sources.",
+      "timeline": [
+        {
+          "date": "2018-10-12",
+          "kind": "raid",
+          "text": "Income tax department searches TDP MP CM Ramesh's firm and home.",
+          "source": "s1"
+        },
+        {
+          "date": "2018-11-24",
+          "kind": "raid",
+          "text": "ED searches TDP MP Sujana Chowdary's home and office.",
+          "source": "s3"
+        },
+        {
+          "date": "2018-11",
+          "kind": "statement",
+          "text": "BJP's GVL Narasimha Rao calls Chowdary and Ramesh \"Andhra Mallyas\".",
+          "source": "s1"
+        },
+        {
+          "date": "2019-04-02",
+          "kind": "probe",
+          "text": "ED attaches Rs 315 crore of property tied to Sujana group.",
+          "source": "s2"
+        },
+        {
+          "date": "2019-06-02",
+          "kind": "raid",
+          "text": "CBI searches Chowdary's premises in Andhra Bank fraud probe.",
+          "source": "s1"
+        },
+        {
+          "date": "2019-06-20",
+          "kind": "switch",
+          "text": "Four TDP Rajya Sabha MPs merge their group with BJP.",
+          "source": "s5"
+        },
+        {
+          "date": "2024-06-04",
+          "kind": "event",
+          "text": "Chowdary wins Vijayawada West on a BJP ticket.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "p-sujana-chowdary",
+        "p-cm-ramesh",
+        "p-tg-venkatesh",
+        "p-gvl-narasimha-rao",
+        "party-bjp",
+        "party-tdp",
+        "i-cbi",
+        "i-ed",
+        "i-income-tax"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "2 TDP MPs who switched to BJP are facing probe by CBI, ED, IT. One was raided 20 days ago",
+          "outlet": "ThePrint",
+          "date": "2019-06-21",
+          "url": "https://theprint.in/politics/2-tdp-mps-who-switched-to-bjp-are-facing-probe-by-cbi-ed-it-one-was-raided-20-days-ago/252789/",
+          "type": "news",
+          "supports": "Reports the 2 June 2019 CBI search of Chowdary, the probes against Chowdary and Ramesh, and that both had switched to the BJP.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "ED attaches properties worth Rs 315 crore owned by TDP MP for alleged bank fraud",
+          "outlet": "The News Minute",
+          "date": "2019-04-03",
+          "url": "https://www.thenewsminute.com/amp/story/andhra-pradesh/ed-attaches-properties-worth-rs-315-crore-owned-tdp-mp-alleged-bank-fraud-99388",
+          "type": "news",
+          "supports": "ED attached Rs 315 crore of Viceroy Hotels property tied to the Sujana group; CBI FIR on Best and Crompton, about Rs 364 crore loss.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Hyderabad: ED raids TDP Rajya Sabha MP Sujana over bank fraud of Rs 5,700 cr",
+          "outlet": "The Logical Indian",
+          "date": "2018-11-26",
+          "url": "https://thelogicalindian.com/ed-raid-tdp-rajya-sabha-mp-sujana-2/",
+          "type": "news",
+          "supports": "ED said it found 120 companies with no real business and seized six cars; Rs 5,700 crore bank fraud claim; Chowdary called reports false.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "ED raids: Sujana cries foul",
+          "outlet": "The Hans India",
+          "date": "2018-11-25",
+          "url": "https://www.thehansindia.com/posts/index/Telangana/2018-11-25/ED-raids-Sujana-cries-foul-/447665",
+          "type": "news",
+          "supports": "Chowdary said Centre targeted him politically; denied shell companies; said he was not a Best and Crompton director.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Big blow to Naidu as 4 TDP Rajya Sabha MPs join BJP",
+          "outlet": "The Tribune",
+          "date": "2019-06-20",
+          "url": "https://www.tribuneindia.com/news/archive/nation/big-blow-to-naidu-as-4-tdp-rajya-sabha-mps-join-bjp-790590",
+          "type": "news",
+          "supports": "Four TDP Rajya Sabha MPs moved to the BJP on 20 June 2019; page not opened, content seen in search summary.",
+          "checked": false
+        },
+        {
+          "id": "s6",
+          "title": "Four TDP MPs from Rajya Sabha pass resolution to merge legislature party with BJP",
+          "outlet": "Scroll.in",
+          "date": "2019-06-20",
+          "url": "https://scroll.in/latest/927746/scroll_in",
+          "type": "news",
+          "supports": "Resolution to merge TDP Rajya Sabha party with BJP; page not opened, seen in search summary.",
+          "checked": false
+        },
+        {
+          "id": "s7",
+          "title": "Andhra assembly polls: BJP's Sujana Chowdary wins Vijayawada West",
+          "outlet": "The News Minute",
+          "date": "2024-06-04",
+          "url": "https://www.thenewsminute.com/andhra-pradesh/andhra-assembly-polls-bjps-sujana-chowdary-wins-vijayawada-west",
+          "type": "news",
+          "supports": "Chowdary won Vijayawada West with 1,05,669 votes, margin 47,032, in the TDP-BJP-JSP alliance.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Anakapalle Lok Sabha Election Results 2024 Highlights",
+          "outlet": "Aaj Tak",
+          "date": "2024-06-04",
+          "url": "https://www.aajtak.in/elections/lok-sabha-election-2024/andhra-pradesh/anakapalli-constituency-result-1505",
+          "type": "news",
+          "supports": "\"Anakapalle लोकसभा सीट पर C.M. Ramesh को मिली बड़ी जीत\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Set1-3_%28cropped%29.jpg?width=640",
+          "caption": "Sujana Chowdary (Y. S. Chowdary).",
+          "credit": "Wikimedia Commons / Sravan.vijnu / CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Set1-3_%28cropped%29.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-gvl-narasimha-rao",
+          "why": "BJP spokesman who coined \"Andhra Mallyas\""
+        }
+      ],
+      "tags": [
+        "andhra-pradesh",
+        "tdp",
+        "rajya-sabha",
+        "bank-fraud",
+        "washing-machine"
+      ]
+    },
+    {
+      "id": "gali-janardhana-reddy-krpp-merger-conviction",
+      "chapter": "washing-machine",
+      "headline": "BJP took back mining baron Reddy in 2024. Court convicted him 2025.",
+      "dek": "Gali Janardhana Reddy, arrested by the CBI in 2011 over illegal mining, merged his party into the BJP on 25 March 2024. On 6 May 2025 a CBI court gave him seven years. On 11 June 2025 the Telangana High Court suspended the sentence pending appeal.",
+      "dateStart": "2009-12",
+      "dateEnd": "2025-06",
+      "where": "Karnataka, Andhra Pradesh, Telangana",
+      "money": {
+        "crore": 884,
+        "label": "Rs 884 crore loss alleged by prosecutors from illegal mining, 2007 to 2009"
+      },
+      "evidence": "investigation",
+      "outcome": "convicted",
+      "outcomeText": "Convicted May 2025; sentence suspended pending appeal June 2025. MLA seat restored.",
+      "whatHappened": [
+        {
+          "text": "The CBI registered the Obulapuram Mining Company case on 8 December 2009 and filed its first chargesheet on 3 December 2011. Reddy was arrested on 5 September 2011 and got Supreme Court bail on 20 January 2015.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Reddy floated the Kalyana Rajya Pragati Paksha in 2022 and won Gangavathi in 2023. On 25 March 2024 he merged the party with the BJP, saying Amit Shah told him to come to the BJP.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "A court had ordered 82 properties of Reddy and his wife attached in June 2023 over the CBI's claim they were bought with mining proceeds.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 6 May 2025 a special CBI court in Hyderabad sentenced Reddy to seven years. Prosecutors alleged Rs 884 crore in losses. It acquitted former minister Sabitha Indra Reddy and retired IAS officer Kripanandam, citing lack of sufficient evidence.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The Karnataka Assembly disqualified him on 8 May 2025. The Telangana High Court suspended his conviction and sentence pending appeal on 11 June 2025, and the Assembly restored his seat on 19 June.",
+          "sources": [
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Reddy said Amit Shah told him to come to the BJP. The Scroll report on the merger carries no BJP statement on the pending cases.",
+        "sources": [
+          "s2"
+        ]
+      },
+      "verdict": "BJP took in a man the CBI had arrested in 2011, while his trial was still running. A court convicted him in 2025. The Telangana High Court suspended the sentence pending appeal and did not overturn the conviction. No appeal outcome was found in these sources.",
+      "timeline": [
+        {
+          "date": "2009-12-08",
+          "kind": "probe",
+          "text": "CBI registers Obulapuram Mining Company case.",
+          "source": "s1"
+        },
+        {
+          "date": "2011-09-05",
+          "kind": "arrest",
+          "text": "CBI arrests Reddy.",
+          "source": "s1"
+        },
+        {
+          "date": "2015-01-20",
+          "kind": "relief",
+          "text": "Supreme Court grants Reddy bail after about three and a half years.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-03-25",
+          "kind": "switch",
+          "text": "Reddy merges KRPP into the BJP.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-05-06",
+          "kind": "verdict",
+          "text": "CBI court convicts Reddy; seven years.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-06-11",
+          "kind": "relief",
+          "text": "Telangana High Court suspends conviction and sentence.",
+          "source": "s4"
+        },
+        {
+          "date": "2025-06-19",
+          "kind": "relief",
+          "text": "Assembly restores Reddy's membership.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-gali-janardhana-reddy",
+        "party-bjp",
+        "p-amit-shah",
+        "i-cbi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "CBI court sentences ex-Karnataka minister Janardhana Reddy to 7 yrs jail in illegal mining case",
+          "outlet": "The Week (PTI)",
+          "date": "2025-05-06",
+          "url": "https://www.theweek.in/wire-updates/national/2025/05/06/lgm8-tl-court-2ndld-illegal-mining.html",
+          "type": "news",
+          "supports": "Conviction on 6 May 2025; seven years; Rs 884 crore alleged loss; case history including 2011 arrest and 2015 bail.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Former Karnataka minister G Janardhana Reddy merges party with BJP",
+          "outlet": "Scroll.in",
+          "date": "2024-03-25",
+          "url": "https://scroll.in/latest/1065759/scroll_in",
+          "type": "news",
+          "supports": "Merger on 25 March 2024; Reddy quote; June 2023 attachment of 82 properties; no BJP statement reported.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "The iron king falls: the conviction of Gali Janardhan Reddy",
+          "outlet": "Open Magazine",
+          "date": "2025-05",
+          "url": "https://openthemagazine.com/special/the-iron-king-falls-the-conviction-of-gali-janardhan-reddy",
+          "type": "news",
+          "supports": "Reddy founded KRPP in 2022, won Gangavathi in 2023, merged it with BJP on 25 March 2024.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Mining baron Janardhan Reddy disqualified from Assembly for six years",
+          "outlet": "The News Minute",
+          "date": "2025-05-08",
+          "url": "https://www.thenewsminute.com/karnataka/mining-baron-janardhan-reddy-disqualified-from-assembly-for-six-years",
+          "type": "news",
+          "supports": "Assembly disqualified Reddy on 8 May 2025 after conviction.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Janardhana Reddy back as MLA after Telangana HC order",
+          "outlet": "The News Minute",
+          "date": "2025-06-19",
+          "url": "https://www.thenewsminute.com/amp/story/karnataka/janardhana-reddy-back-as-mla-after-telangana-hc-order",
+          "type": "news",
+          "supports": "Telangana HC suspended conviction on 11 June 2025; Assembly restored membership on 19 June.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "p-gali-janardhana-reddy",
+          "why": "Merged into BJP with CBI trial running"
+        }
+      ],
+      "tags": [
+        "karnataka",
+        "illegal-mining",
+        "cbi",
+        "conviction"
+      ]
+    },
+    {
+      "id": "digambar-kamat-louis-berger-bjp-accused-to-minister",
+      "chapter": "washing-machine",
+      "headline": "BJP said 'finger points directly' at Kamat. He joined BJP in 2022.",
+      "dek": "In July 2015 BJP spokesperson MJ Akbar said the Louis Berger bribery trail pointed directly at former Goa chief minister Digambar Kamat. Goa police chargesheeted him in 2016. Kamat joined the BJP in September 2022. A court discharged him in a mining case in February 2025. In May 2026 the High Court set aside the ED cognisance order against him and Churchill Alemao for lack of sanction, and the ED may seek sanction and return.",
+      "dateStart": "2015-07",
+      "dateEnd": "2026-05",
+      "where": "Goa",
+      "evidence": "court",
+      "outcome": "rewarded",
+      "outcomeText": "Mining case discharged Feb 2025. ED case set aside May 2026. Kamat is PWD minister.",
+      "whatHappened": [
+        {
+          "text": "On 20 July 2015, after the US disclosure of bribes for a Goa water project, BJP spokesperson MJ Akbar demanded a CBI inquiry and said the finger pointed directly at Kamat. Kamat denied any minister intervened.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Goa registered an FIR on 21 July 2015; the ED registered its case on 7 August 2015. In October 2016 Goa CM Laxmikant Parsekar denied politics in the timing of the chargesheet against Kamat for conspiracy and evidence tampering.",
+          "sources": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "text": "The ED filed its complaint on 12 July 2018 and a special court took cognisance on 21 July 2018. Charges under the money-laundering law were framed on 22 July 2021.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "In September 2022 Kamat and seven other Congress MLAs joined the BJP.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "On 10 February 2025 a Goa court discharged Kamat and 16 others in a mining lease case for 2007 to 2012, based on a Justice MB Shah commission report. The order copy was not public when reported.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "On 4 May 2026 the Bombay High Court at Goa set aside the 2018 cognisance order against Kamat and Churchill Alemao for want of sanction. The ED had conceded it had no prior sanction. It may return with sanction.",
+          "sources": [
+            "s7",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Kamat said no minister intervened and the tenders followed Central Public Works Department norms. His counsel told the Bombay High Court in September 2015 that the BJP government was taking revenge by implicating him, Herald Goa reported. Goa CM Parsekar said there was no politics in the chargesheet. The High Court ruled only on missing sanction, and the ED can try again.",
+        "sources": [
+          "s1",
+          "s6",
+          "s2",
+          "s7"
+        ]
+      },
+      "verdict": "The BJP said the trail led straight to Kamat in 2015. After he joined in 2022 he became a minister. One case ended in discharge, and the High Court set aside the ED cognisance against him for lack of sanction, leaving the ED able to return with sanction. He has not been convicted in either case.",
+      "timeline": [
+        {
+          "date": "2015-07-20",
+          "kind": "statement",
+          "text": "BJP's MJ Akbar: \"the finger points directly to Digambar Kamat\".",
+          "source": "s1"
+        },
+        {
+          "date": "2015-07-21",
+          "kind": "probe",
+          "text": "Goa registers FIR in Louis Berger bribery case.",
+          "source": "s3"
+        },
+        {
+          "date": "2016-10",
+          "kind": "chargesheet",
+          "text": "Goa police chargesheet against Kamat; CM Parsekar denies politics.",
+          "source": "s2"
+        },
+        {
+          "date": "2018-07-21",
+          "kind": "probe",
+          "text": "Special court takes cognisance of ED complaint against Kamat.",
+          "source": "s3"
+        },
+        {
+          "date": "2021-07-22",
+          "kind": "chargesheet",
+          "text": "Special court frames money-laundering charges.",
+          "source": "s3"
+        },
+        {
+          "date": "2022-09",
+          "kind": "switch",
+          "text": "Kamat and seven other Congress MLAs join BJP.",
+          "source": "s5"
+        },
+        {
+          "date": "2025-02-10",
+          "kind": "relief",
+          "text": "Goa court discharges Kamat and 16 others in mining lease case.",
+          "source": "s5"
+        },
+        {
+          "date": "2026-05-04",
+          "kind": "relief",
+          "text": "High Court sets aside ED cognisance for want of sanction.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "p-digambar-kamat",
+        "p-mj-akbar",
+        "party-bjp",
+        "party-inc",
+        "i-ed",
+        "c-louis-berger"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Bribery case: BJP demands CBI probe, Kamat denies wrongdoing",
+          "outlet": "Millennium Post",
+          "date": "2015-07-21",
+          "url": "https://www.millenniumpost.in/bribery-case-bjp-demands-cbi-probe-kamat-denies-wrongdoing-98770",
+          "type": "news",
+          "supports": "Akbar said finger points directly at Kamat; Tendulkar said delegation would seek CBI inquiry; Kamat denied intervention.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Goa CM says no politics in chargesheet against ex-CM Kamat",
+          "outlet": "The Hans India (IANS)",
+          "date": "2016-10-28",
+          "url": "https://www.thehansindia.com/posts/index/National/2016-10-28/Goa-CM-says-no-politics-in-chargesheet-against-ex-CM-Kamat/261538",
+          "type": "news",
+          "supports": "Chargesheet against Kamat over $976,630 bribe; Parsekar denied political timing; ED also probing.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Bombay High Court sets aside PMLA cognizance order against former Goa CM, ex-minister in Louis Berger case over lack of sanction",
+          "outlet": "LiveLaw",
+          "date": "2026-05-06",
+          "url": "https://www.livelawbiz.com/amp/pmla/high-court/bombay-high-court-sets-aside-pmla-cognizance-order-against-former-goa-cm-ex-minister-in-louis-berger-case-over-lack-of-sanction-533112",
+          "type": "news",
+          "supports": "Chronology: FIR 21 July 2015, ED case 7 August 2015, cognisance 21 July 2018, charges 22 July 2021; ED conceded no sanction.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Louis Berger ED case: Digambar, Churchill get court reprieve",
+          "outlet": "The Goan",
+          "date": "2026-05-05",
+          "url": "https://www.thegoan.net/goa-news/louis-berger-ed-case-digambar-churchill-get-court-reprieve/147692.html",
+          "type": "news",
+          "supports": "High Court quashed the Mapusa special court cognisance order; ED may seek sanction and return.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Goa court discharges former CM Digambar Kamat, 16 others in illegal mining case",
+          "outlet": "Scroll.in",
+          "date": "2025-02-15",
+          "url": "https://scroll.in/latest/1079206/goa-court-discharges-former-cm-digambar-kamat-16-others-in-illegal-mining-case",
+          "type": "news",
+          "supports": "Discharge on 10 February 2025 in mining lease case; Kamat joined BJP in September 2022 with seven MLAs.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "LB bribery case is revenge politics, alleges Digambar",
+          "outlet": "Herald Goa",
+          "date": "2015-09-24",
+          "url": "https://www.heraldgoa.in/goa/lb-bribery-case-is-revenge-politics-alleges-digambar/152575",
+          "type": "news",
+          "supports": "Kamat's counsel told the Bombay High Court in September 2015 that the BJP government was taking revenge by implicating him.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Digambar Vasant Kamat v. Directorate of Enforcement, Criminal Revision Application 22 of 2024 (with CRA 625 of 2021), judgment of 4 May 2026",
+          "outlet": "Bombay High Court at Goa (order copy hosted by LiveLaw)",
+          "date": "2026-05-04",
+          "url": "https://www.livelawbiz.com/pdf_upload/2026/05/06/f23050000625202127-672137.pdf",
+          "type": "court",
+          "supports": "Justice Ashish S. Chavan set aside the Special Court's 21 July 2018 cognisance order for want of prior sanction; ED may return if it obtains sanction.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Digambar_Kamat.jpg?width=640",
+          "caption": "Digambar Kamat, former Goa chief minister, now a BJP minister.",
+          "credit": "Wikimedia Commons / Ministry of Commerce and Industry (India) / GODL-India",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Digambar_Kamat.jpg"
+        },
+        {
+          "type": "document",
+          "url": "https://www.livelawbiz.com/pdf_upload/2026/05/06/f23050000625202127-672137.pdf",
+          "caption": "Bombay High Court at Goa order of 4 May 2026 setting aside ED cognisance against Digambar Kamat and Churchill Alemao.",
+          "credit": "Bombay High Court at Goa"
+        }
+      ],
+      "links": [
+        {
+          "to": "himanta-louis-berger-bjp-booklet-to-cm",
+          "why": "Same Louis Berger scandal, same July 2015 BJP accusations"
+        },
+        {
+          "to": "p-mj-akbar",
+          "why": "BJP spokesperson who named Kamat"
+        }
+      ],
+      "tags": [
+        "goa",
+        "louis-berger",
+        "ed",
+        "mining",
+        "washing-machine"
+      ]
+    },
+    {
+      "id": "hardik-patel-sedition-cases-withdrawn-after-bjp",
+      "chapter": "washing-machine",
+      "headline": "Hardik Patel: sedition cases withdrawn after he joined BJP in 2022.",
+      "dek": "Gujarat police charged Hardik Patel with sedition after the 2015 Patidar agitation. He joined the BJP in 2022. Courts let the state withdraw two sedition cases in 2025, and his lawyer said the state was closing nearly 90 per cent of Patidar cases.",
+      "dateStart": "2015-08",
+      "dateEnd": "2025-12",
+      "where": "Gujarat",
+      "evidence": "investigation",
+      "outcome": "buried",
+      "outcomeText": "Two sedition cases withdrawn in 2025 with court consent. He is a BJP MLA.",
+      "whatHappened": [
+        {
+          "text": "After violence following a Patidar rally in Ahmedabad on 25 August 2015, the Ahmedabad crime branch arrested Hardik Patel and three aides.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "An FIR in October 2015 at Surat's Amroli police station charged him with sedition over his remarks. The chargesheet came in 2016, and the Gujarat High Court upheld the sedition count while striking down another.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Patel joined the Congress in 2019 and moved to the BJP in 2022. He won the Viramgam seat as a BJP candidate in 2022.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "In March 2025 an Ahmedabad sessions court allowed the Gujarat government's application to withdraw the sedition case against Patel and four others, and discharged them. The state's application, not a ruling on the merits, ended the case.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 18 December 2025 a Surat court allowed the state to withdraw the second sedition case against Patel and three others. No 2026 sedition proceedings were found.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Gujarat government sought withdrawal through its special public prosecutor. Patel's lawyer, Yashwant Vala, said the Surat withdrawal followed a state notification closing nearly 90 per cent of Patidar agitation cases, so it was not limited to Patel.",
+        "sources": [
+          "s1",
+          "s3"
+        ]
+      },
+      "verdict": "Gujarat police charged him with sedition in 2015. After he joined the BJP, the Gujarat government asked courts to drop those cases, and they did. Patel's lawyer says the state closed nearly 90 per cent of Patidar cases, his included.",
+      "timeline": [
+        {
+          "date": "2015-08-25",
+          "kind": "event",
+          "text": "Patidar rally in Ahmedabad followed by violence; Patel later arrested.",
+          "source": "s2"
+        },
+        {
+          "date": "2015-10",
+          "kind": "probe",
+          "text": "Sedition FIR against Patel at Surat's Amroli police station.",
+          "source": "s3"
+        },
+        {
+          "date": "2022",
+          "kind": "switch",
+          "text": "Patel joins BJP and later wins Viramgam.",
+          "source": "s4"
+        },
+        {
+          "date": "2025-03-01",
+          "kind": "relief",
+          "text": "Ahmedabad court lets state withdraw sedition case against Patel and four.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-12-18",
+          "kind": "relief",
+          "text": "Surat court allows withdrawal of second sedition case.",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "p-hardik-patel",
+        "party-bjp",
+        "party-inc"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Court allows Gujarat govt's plea to withdraw sedition cases against Hardik Patel, 4 others",
+          "outlet": "ThePrint (PTI)",
+          "date": "2025-03-02",
+          "url": "https://theprint.in/india/gujarat-court-allows-govts-plea-to-withdraw-sedition-cases-against-hardik-patel-4-others/2525283",
+          "type": "news",
+          "supports": "Ahmedabad sessions court allowed state withdrawal and discharged five accused including BJP MLA Hardik Patel.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Court allows Gujarat govt's plea to withdraw sedition cases against Hardik Patel, 4 others",
+          "outlet": "The Tribune",
+          "date": "2025-03-02",
+          "url": "https://www.tribuneindia.com/news/india/court-allows-gujarat-govts-plea-to-withdraw-sedition-cases-against-hardik-patel-4-others",
+          "type": "news",
+          "supports": "Order passed in March 2025; Ahmedabad crime branch arrested Patel and three aides after the 25 August 2015 rally.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Gujarat: Surat court allows govt plea to lift sedition case on BJP MLA Hardik Patel",
+          "outlet": "National Herald",
+          "date": "2025-12-18",
+          "url": "https://www.nationalheraldindia.com/politics/gujarat-surat-court-allows-govt-plea-to-lift-sedition-case-on-bjp-mla-hardik-patel",
+          "type": "news",
+          "supports": "Surat court allowed withdrawal on 18 December 2025; FIR October 2015; lawyer cites notification closing about 90 percent of cases.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Sedition no more: Hardik Patel acquitted amidst shifting political tides",
+          "outlet": "Devdiscourse",
+          "date": "2025-12-18",
+          "url": "https://www.devdiscourse.com/article/law-order/3735122-sedition-no-more-hardik-patel-acquitted-amidst-shifting-political-tides",
+          "type": "news",
+          "supports": "Surat court allowed state to withdraw sedition case against BJP MLA Patel; he moved from Congress to BJP in 2022.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "p-hardik-patel",
+          "why": "Sedition accused turned BJP MLA"
+        }
+      ],
+      "tags": [
+        "gujarat",
+        "sedition",
+        "patidar",
+        "case-withdrawal"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "p-himanta-biswa-sarma",
+      "name": "Himanta Biswa Sarma",
+      "type": "person",
+      "party": "party-bjp",
+      "partyHistory": [
+        {
+          "party": "party-inc",
+          "from": "1991",
+          "to": "2015-08-23"
+        },
+        {
+          "party": "party-bjp",
+          "from": "2015-08-23"
+        }
+      ],
+      "role": "Assam chief minister since 2021, sworn in for a second term in May 2026; ex-Congress minister.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Himanta_Biswa_Sarma_in_2026.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / President's Secretariat / GODL-India"
+    },
+    {
+      "id": "p-suvendu-adhikari",
+      "name": "Suvendu Adhikari",
+      "type": "person",
+      "party": "party-bjp",
+      "partyHistory": [
+        {
+          "party": "party-inc",
+          "from": "1995",
+          "to": "2000"
+        },
+        {
+          "party": "party-tmc",
+          "from": "2000",
+          "to": "2020-12-17"
+        },
+        {
+          "party": "party-bjp",
+          "from": "2020-12-19"
+        }
+      ],
+      "role": "West Bengal chief minister since 9 May 2026; former TMC MP and minister.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Chief_Minister_of_West_Bengal%2C_Shri_Suvendu_Adhikari_at_Rashtrapati_Bhavan_on_May_22%2C_2026_%28cropped%29.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / President's Secretariat / GODL-India"
+    },
+    {
+      "id": "p-mukul-roy",
+      "name": "Mukul Roy",
+      "type": "person",
+      "party": "party-tmc",
+      "partyHistory": [
+        {
+          "party": "party-tmc",
+          "from": "1998",
+          "to": "2017-11-03"
+        },
+        {
+          "party": "party-bjp",
+          "from": "2017-11-03",
+          "to": "2021-06-11"
+        },
+        {
+          "party": "party-tmc",
+          "from": "2021-06-11"
+        }
+      ],
+      "role": "Former Trinamool general secretary and Union railway minister; BJP vice-president 2017 to 2021.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mukul_Roy.png?width=640",
+      "photoCredit": "Wikimedia Commons / ETV Andhra Pradesh / CC BY 3.0"
+    },
+    {
+      "id": "p-sovan-chatterjee",
+      "name": "Sovan Chatterjee",
+      "type": "person",
+      "party": "party-tmc",
+      "partyHistory": [
+        {
+          "party": "party-inc",
+          "from": "1985",
+          "to": "1998"
+        },
+        {
+          "party": "party-tmc",
+          "from": "1998",
+          "to": "2019-08"
+        },
+        {
+          "party": "party-bjp",
+          "from": "2019-08",
+          "to": "2021-03"
+        },
+        {
+          "party": "party-tmc",
+          "from": "2025-11"
+        }
+      ],
+      "role": "Former Kolkata mayor and Trinamool minister; joined BJP in 2019, quit in 2021.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sovan_Chatterjee_-_Kolkata_2015-10-22_6615.JPG?width=640",
+      "photoCredit": "Wikimedia Commons / Biswarup Ganguly / CC BY 3.0"
+    },
+    {
+      "id": "p-naveen-jindal",
+      "name": "Naveen Jindal",
+      "type": "person",
+      "party": "party-bjp",
+      "partyHistory": [
+        {
+          "party": "party-inc",
+          "from": "2004",
+          "to": "2024-03-24"
+        },
+        {
+          "party": "party-bjp",
+          "from": "2024-03-24"
+        }
+      ],
+      "role": "Jindal Steel and Power chairman; ex-Congress MP; BJP candidate from Kurukshetra in 2024.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Naveen_Jindal_at_the_India_Economic_Summit_2010_cropped.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / World Economic Forum (Eric Miller) / CC BY-SA 2.0"
+    },
+    {
+      "id": "p-sujana-chowdary",
+      "name": "Sujana Chowdary (Y. S. Chowdary)",
+      "type": "person",
+      "party": "party-bjp",
+      "partyHistory": [
+        {
+          "party": "party-tdp",
+          "from": "2010",
+          "to": "2019-06-20"
+        },
+        {
+          "party": "party-bjp",
+          "from": "2019-06-20"
+        }
+      ],
+      "role": "Businessman; ex-TDP Union minister and Rajya Sabha MP; BJP MLA from Vijayawada West since 2024.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Set1-3_%28cropped%29.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Sravan.vijnu / CC BY-SA 4.0"
+    },
+    {
+      "id": "p-cm-ramesh",
+      "name": "C. M. Ramesh",
+      "type": "person",
+      "party": "party-bjp",
+      "partyHistory": [
+        {
+          "party": "party-tdp",
+          "from": "2012",
+          "to": "2019-06-20"
+        },
+        {
+          "party": "party-bjp",
+          "from": "2019-06-20"
+        }
+      ],
+      "role": "Contractor and ex-TDP Rajya Sabha MP; joined BJP June 2019; BJP MP for Anakapalle since 2024."
+    },
+    {
+      "id": "p-tg-venkatesh",
+      "name": "T. G. Venkatesh",
+      "type": "person",
+      "party": "party-bjp",
+      "partyHistory": [
+        {
+          "party": "party-tdp",
+          "from": "1990",
+          "to": "2004"
+        },
+        {
+          "party": "party-inc",
+          "from": "2004",
+          "to": "2014-03"
+        },
+        {
+          "party": "party-tdp",
+          "from": "2014-03",
+          "to": "2019-06-20"
+        },
+        {
+          "party": "party-bjp",
+          "from": "2019-06-20"
+        }
+      ],
+      "role": "Ex-TDP Rajya Sabha MP who joined the BJP with three colleagues on 20 June 2019."
+    },
+    {
+      "id": "p-gvl-narasimha-rao",
+      "name": "GVL Narasimha Rao",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP Rajya Sabha MP and national spokesperson who called two TDP MPs \"Andhra Mallyas\" in November 2018."
+    },
+    {
+      "id": "p-gali-janardhana-reddy",
+      "name": "Gali Janardhana Reddy",
+      "type": "person",
+      "party": "party-bjp",
+      "partyHistory": [
+        {
+          "party": "party-bjp",
+          "from": "2008",
+          "to": "2022-12-25"
+        },
+        {
+          "party": "party-krpp",
+          "from": "2022-12-25",
+          "to": "2024-03-25"
+        },
+        {
+          "party": "party-bjp",
+          "from": "2024-03-25"
+        }
+      ],
+      "role": "Mining baron and ex-Karnataka minister; convicted in May 2025; MLA for Gangavathi."
+    },
+    {
+      "id": "c-louis-berger",
+      "name": "Louis Berger International",
+      "type": "company",
+      "role": "US construction-management firm that paid $17.1 million in 2015 to settle foreign bribery charges."
+    },
+    {
+      "id": "c-jindal-steel-and-power",
+      "name": "Jindal Steel and Power",
+      "type": "company",
+      "role": "Steel and power company chaired by Naveen Jindal; coal block allottee named in CBI and ED cases."
+    },
+    {
+      "id": "p-digambar-kamat",
+      "name": "Digambar Kamat",
+      "type": "person",
+      "party": "party-bjp",
+      "partyHistory": [
+        {
+          "party": "party-inc",
+          "from": "1989",
+          "to": "1994"
+        },
+        {
+          "party": "party-bjp",
+          "from": "1994",
+          "to": "2005"
+        },
+        {
+          "party": "party-inc",
+          "from": "2005",
+          "to": "2022-09-14"
+        },
+        {
+          "party": "party-bjp",
+          "from": "2022-09-14"
+        }
+      ],
+      "role": "Goa chief minister 2007 to 2012 for Congress; joined BJP in September 2022; now a Goa minister.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Digambar_Kamat.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Ministry of Commerce and Industry (India) / GODL-India"
+    },
+    {
+      "id": "p-mj-akbar",
+      "name": "M. J. Akbar",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Journalist and BJP spokesperson in 2015 who said the Louis Berger bribery trail pointed at Digambar Kamat.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/M._J._Akbar_cropped.JPG?width=640",
+      "photoCredit": "Wikimedia Commons / Halifax International Security Forum / CC BY-SA 2.0"
+    },
+    {
+      "id": "p-hardik-patel",
+      "name": "Hardik Patel",
+      "type": "person",
+      "party": "party-bjp",
+      "partyHistory": [
+        {
+          "party": "party-inc",
+          "from": "2019-03-12",
+          "to": "2022-05"
+        },
+        {
+          "party": "party-bjp",
+          "from": "2022-06-02"
+        }
+      ],
+      "role": "Patidar quota agitation leader charged with sedition in 2015; BJP MLA from Viramgam since 2022."
+    },
+    {
+      "id": "party-krpp",
+      "name": "Kalyana Rajya Pragathi Paksha",
+      "type": "party",
+      "role": "Party Gali Janardhana Reddy launched in December 2022. He merged it into BJP on 25 March 2024."
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "The CBI closure report in the Louis Berger case cleared Himanta Biswa Sarma by name.",
+      "whatWasFound": "The CBI report was said to recommend dropping proceedings against all parties, but no opened source names Sarma in it, so the by-name claim stays out.",
+      "sources": [
+        "https://nenow.in/north-east-news/assam/louis-berger-scam-complainants-to-challenge-cbi-closure-report-in-gauhati-high-court.html"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "The Saradha probe against Himanta Biswa Sarma stopped because he joined the BJP.",
+      "whatWasFound": "This is an Assam Congress and Mamata Banerjee allegation with no official record, so the site attributes it to them.",
+      "sources": [
+        "https://nenow.in/north-east-news/assam/cbis-saradha-scam-probe-stopped-after-himanta-joined-bjp-apcc.html"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "BJP used the Narada tapes as a main campaign tool in 2016 and 2021.",
+      "whatWasFound": "The opened Logical Indian report shows only that the BJP YouTube channel hosted the 2016 clip and an Amit Shah interview; no campaign use in 2016 or 2021 is confirmed.",
+      "sources": [
+        "https://thelogicalindian.com/trending/mukul-roy-suvendu-adhikari-bjp-removes-narada-sting-operation-video-showing-members-m-taking-bribes-25594"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "The CBI filed a final (closure) report in a coal case against Naveen Jindal in 2017.",
+      "whatWasFound": "The CBI filed a final report on its further probe in January 2017, which the source does not call a closure report, and the case went on to charges.",
+      "sources": [
+        "https://www.business-standard.com/article/news-ians/cbi-files-final-report-in-coal-case-against-jindal-117011300463_1.html"
+      ],
+      "status": "false"
+    },
+    {
+      "claim": "Sukh Ram (Himachal): BJP stalled Parliament over the 1996 telecom scam, allied with him in 1998, took him in 2017.",
+      "whatWasFound": "No source found the 1996 Parliament stalling or the BJP line that the cases were too old, so the claim stays out.",
+      "sources": [
+        "https://theprint.in/politics/himachal-king-maker-telecom-trailblazer-corruption-convict-sukh-ram-leaves-complex-legacy/953261"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Harak Singh Rawat and Vijay Bahuguna (Uttarakhand, joined BJP 2016) and earlier BJP accusations against Bahuguna.",
+      "whatWasFound": "No source found a 2013 land-scam accusation by Bahuguna or Harak Singh Rawat joining the BJP in 2016, so the claim stays out.",
+      "sources": [
+        "https://scroll.in/latest/941502/scroll_in"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Exact party-switch dates in the entity records (Suvendu Adhikari 19 December 2020, Hardik Patel 2 June 2022, Sovan Chatterjee rejoining TMC on 3 November 2025, Gali Janardhana Reddy leaving BJP on 25 December 2022, Kamat 14 September 2022).",
+      "whatWasFound": "Suvendu Adhikari joined the BJP on 19 December 2020 and Hardik Patel on 2 June 2022, but the other exact dates could not be confirmed from opened pages, so they stay out.",
+      "sources": [
+        "https://organiser.org/2020/12/19/132487/bharat/amit-shah-wins-crucial-round/"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Chowdary said the 2019 merger reflected the national mood after the Lok Sabha result.",
+      "whatWasFound": "The Hans India page is a 2018 raid story with no merger or mood remark, and the opened 2019 merger reports do not contain the remark.",
+      "sources": [
+        "https://www.thehansindia.com/posts/index/Telangana/2018-11-25/ED-raids-Sujana-cries-foul-/447665"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Reddy appeal against the conviction was listed for 11 August 2025.",
+      "whatWasFound": "The opened June 2025 report says the appeals were adjourned until August, and no 11 August listing appears in the text.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Saradha: Sarma was alleged to have taken protection money from Sudipta Sen, introduced by singer Sadananda Gogoi.",
+      "whatWasFound": "The alleged protection money from Sudipta Sen is not in the cited Assam Tribune text or in any search result that reports a court or official finding, so it was removed.",
+      "sources": [
+        "https://assamtribune.com/saradha-scam-cbi-summons-himanta-anjan"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Sarma called the Saradha allegations a political conspiracy.",
+      "whatWasFound": "The opened NE Now 2019 text covers the Congress and Mamata allegations but does not contain Sarma calling them a conspiracy.",
+      "sources": [
+        "https://nenow.in/north-east-news/assam/cbis-saradha-scam-probe-stopped-after-himanta-joined-bjp-apcc.html"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Mukul Roy said the state gave him Z+ protection because of threats to his life.",
+      "whatWasFound": "In November 2017 the Centre gave Mukul Roy Y+ cover, not Z+, after a threat analysis report; he had held Z+ cover before he left the Trinamool.",
+      "sources": [
+        "https://scroll.in/latest/856769/scroll_in"
+      ],
+      "status": "false"
+    },
+    {
+      "claim": "Jindal said \"my life is an open book\" and that he has faith in the judiciary.",
+      "whatWasFound": "The \"open book\" quote is not in the fetched Newslaundry text or in search results, so it stays out.",
+      "sources": [
+        "https://www.newslaundry.com/2024/05/06/govt-cant-do-anything-about-court-case-jindal-on-graft-charges-his-embrace-of-bjp-and-hindutva"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Rs 63.5 per dollar exchange rate for July 2015 (Kamat money figure).",
+      "whatWasFound": "No source gives a July 2015 rupee-dollar rate. The only rupee conversion found was approximate, and the page that carried it did not open.",
+      "sources": [],
+      "status": "dropped"
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "himanta-saradha-raid-to-cm",
+      "lead": "Assam PPE kit order to the chief minister's wife's firm (2020) belongs in r16 state-scams."
+    },
+    {
+      "from": "naveen-jindal-coal-accused-bjp-ticket",
+      "lead": "Jindal Steel and Power electoral bond purchases and ED/CBI timing are an r06 bonds-pairs item."
+    },
+    {
+      "from": "tdp-rajya-sabha-mps-andhra-mallyas-join-bjp",
+      "lead": "TDP returned to the NDA in 2024 and Naidu's own cases (r03 deals); GVL attack versus 2019 merger is also a media-quote item."
+    },
+    {
+      "from": "gali-janardhana-reddy-krpp-merger-conviction",
+      "lead": "Bellary illegal mining and Karnataka BJP governments of 2008 to 2013 (r16 state-scams)."
+    },
+    {
+      "from": "suvendu-narada-clip-deleted-to-cm",
+      "lead": "Calcutta High Court 2024 order moving cases against Adhikari to a joint CBI and state police team; agency use against TMC leaders (r05 agency-others)."
+    },
+    {
+      "from": "digambar-kamat-louis-berger-bjp-accused-to-minister",
+      "lead": "Goa mining leases and the Shah Commission report (Rs 35,000 crore illegal mining) fit r16 state-scams; the same Louis Berger scandal links Kamat and Himanta Sarma."
+    },
+    {
+      "from": "hardik-patel-sedition-cases-withdrawn-after-bjp",
+      "lead": "Gujarat notification closing about 90 percent of Patidar agitation cases; sedition use against protesters may fit agency-raj or protected."
+    },
+    {
+      "from": "narada-sovan-arrested-bjp-mps-spared",
+      "lead": "Same agencies used against TMC leaders before the 2021 Bengal polls (r05 agency-others)."
+    }
+  ]
+}

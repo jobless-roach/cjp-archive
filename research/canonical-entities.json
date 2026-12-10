@@ -1,0 +1,406 @@
+[
+  {
+    "id": "p-narendra-modi",
+    "name": "Narendra Modi",
+    "type": "person",
+    "party": "party-bjp",
+    "role": "Prime Minister of India since May 2014; Gujarat Chief Minister 2001-2014"
+  },
+  {
+    "id": "p-amit-shah",
+    "name": "Amit Shah",
+    "type": "person",
+    "party": "party-bjp",
+    "role": "Union Home Minister since 2019; BJP president 2014-2020"
+  },
+  {
+    "id": "p-gautam-adani",
+    "name": "Gautam Adani",
+    "type": "person",
+    "role": "Chairman of the Adani Group"
+  },
+  {
+    "id": "p-mukesh-ambani",
+    "name": "Mukesh Ambani",
+    "type": "person",
+    "role": "Chairman of Reliance Industries"
+  },
+  {
+    "id": "p-anil-ambani",
+    "name": "Anil Ambani",
+    "type": "person",
+    "role": "Chairman of the Reliance Anil Dhirubhai Ambani Group"
+  },
+  {
+    "id": "p-ajit-pawar",
+    "name": "Ajit Pawar",
+    "type": "person",
+    "party": "party-ncp",
+    "role": "NCP leader; split the party in 2023 and became Deputy CM in a BJP-led government"
+  },
+  {
+    "id": "p-devendra-fadnavis",
+    "name": "Devendra Fadnavis",
+    "type": "person",
+    "party": "party-bjp",
+    "role": "BJP leader; Maharashtra Chief Minister"
+  },
+  {
+    "id": "p-nirmala-sitharaman",
+    "name": "Nirmala Sitharaman",
+    "type": "person",
+    "party": "party-bjp",
+    "role": "Union Finance Minister since 2019"
+  },
+  {
+    "id": "p-arun-jaitley",
+    "name": "Arun Jaitley",
+    "type": "person",
+    "party": "party-bjp",
+    "role": "Union Finance Minister 2014-2019; died 2019"
+  },
+  {
+    "id": "p-arnab-goswami",
+    "name": "Arnab Goswami",
+    "type": "person",
+    "role": "Founder and editor-in-chief of Republic TV"
+  },
+  {
+    "id": "p-kirit-somaiya",
+    "name": "Kirit Somaiya",
+    "type": "person",
+    "party": "party-bjp",
+    "role": "BJP leader in Maharashtra who publicly accused many opposition politicians of corruption"
+  },
+  {
+    "id": "p-eknath-shinde",
+    "name": "Eknath Shinde",
+    "type": "person",
+    "party": "party-shiv-sena",
+    "role": "Split the Shiv Sena in 2022; Maharashtra CM 2022-2024 with BJP support"
+  },
+  {
+    "id": "p-rahul-gandhi",
+    "name": "Rahul Gandhi",
+    "type": "person",
+    "party": "party-inc",
+    "role": "Congress leader; Leader of Opposition in the Lok Sabha"
+  },
+  {
+    "id": "p-arvind-kejriwal",
+    "name": "Arvind Kejriwal",
+    "type": "person",
+    "party": "party-aap",
+    "role": "AAP national convenor; Delhi Chief Minister 2015-2024"
+  },
+  {
+    "id": "p-lalu-prasad-yadav",
+    "name": "Lalu Prasad Yadav",
+    "type": "person",
+    "party": "party-rjd",
+    "role": "RJD founder; former Bihar CM and Union Railway Minister"
+  },
+  {
+    "id": "p-madhabi-puri-buch",
+    "name": "Madhabi Puri Buch",
+    "type": "person",
+    "role": "SEBI chairperson 2022-2025"
+  },
+  {
+    "id": "p-satya-pal-malik",
+    "name": "Satya Pal Malik",
+    "type": "person",
+    "role": "Governor of Jammu and Kashmir during the 2019 Pulwama attack; died 2025"
+  },
+  {
+    "id": "p-jay-shah",
+    "name": "Jay Shah",
+    "type": "person",
+    "role": "Son of Amit Shah; BCCI secretary, later ICC chairman"
+  },
+  {
+    "id": "p-himanta-biswa-sarma",
+    "name": "Himanta Biswa Sarma",
+    "type": "person",
+    "party": "party-bjp",
+    "role": "Assam Chief Minister; joined BJP from Congress in 2015"
+  },
+  {
+    "id": "p-suvendu-adhikari",
+    "name": "Suvendu Adhikari",
+    "type": "person",
+    "party": "party-bjp",
+    "role": "BJP leader in West Bengal; joined from TMC in December 2020"
+  },
+  {
+    "id": "p-praful-patel",
+    "name": "Praful Patel",
+    "type": "person",
+    "party": "party-ncp",
+    "role": "NCP leader; former Union Civil Aviation Minister"
+  },
+  {
+    "id": "party-bjp",
+    "name": "Bharatiya Janata Party (BJP)",
+    "type": "party",
+    "role": "Ruling party at the Centre since 2014"
+  },
+  {
+    "id": "party-inc",
+    "name": "Indian National Congress",
+    "type": "party",
+    "role": "Main national opposition party"
+  },
+  {
+    "id": "party-ncp",
+    "name": "Nationalist Congress Party",
+    "type": "party",
+    "role": "Maharashtra party; Ajit Pawar faction allied with BJP since 2023"
+  },
+  {
+    "id": "party-rjd",
+    "name": "Rashtriya Janata Dal",
+    "type": "party",
+    "role": "Bihar opposition party led by the Lalu Prasad family"
+  },
+  {
+    "id": "party-aap",
+    "name": "Aam Aadmi Party",
+    "type": "party",
+    "role": "Party that ran Delhi 2015-2025 and governs Punjab"
+  },
+  {
+    "id": "party-tmc",
+    "name": "Trinamool Congress",
+    "type": "party",
+    "role": "Ruling party in West Bengal"
+  },
+  {
+    "id": "party-tdp",
+    "name": "Telugu Desam Party",
+    "type": "party",
+    "role": "Andhra Pradesh party; BJP ally from 2024"
+  },
+  {
+    "id": "i-ed",
+    "name": "Enforcement Directorate (ED)",
+    "type": "agency",
+    "role": "Central agency that probes money laundering; reports to the Finance Ministry"
+  },
+  {
+    "id": "i-cbi",
+    "name": "Central Bureau of Investigation (CBI)",
+    "type": "agency",
+    "role": "Central police agency; under the Personnel Ministry headed by the PM"
+  },
+  {
+    "id": "i-income-tax",
+    "name": "Income Tax Department",
+    "type": "agency",
+    "role": "Tax agency under the Finance Ministry"
+  },
+  {
+    "id": "i-sebi",
+    "name": "SEBI",
+    "type": "institution",
+    "role": "Securities and Exchange Board of India, the market regulator"
+  },
+  {
+    "id": "i-cag",
+    "name": "Comptroller and Auditor General (CAG)",
+    "type": "institution",
+    "role": "Constitutional auditor of government spending"
+  },
+  {
+    "id": "i-eci",
+    "name": "Election Commission of India",
+    "type": "institution",
+    "role": "Runs national and state elections"
+  },
+  {
+    "id": "i-supreme-court",
+    "name": "Supreme Court of India",
+    "type": "institution",
+    "role": "India's top court"
+  },
+  {
+    "id": "i-sbi",
+    "name": "State Bank of India",
+    "type": "institution",
+    "role": "Largest public sector bank; sole seller of electoral bonds"
+  },
+  {
+    "id": "i-rbi",
+    "name": "Reserve Bank of India",
+    "type": "institution",
+    "role": "India's central bank"
+  },
+  {
+    "id": "i-lic",
+    "name": "Life Insurance Corporation (LIC)",
+    "type": "institution",
+    "role": "State-owned insurer"
+  },
+  {
+    "id": "i-nia",
+    "name": "National Investigation Agency",
+    "type": "agency",
+    "role": "Central anti-terror agency"
+  },
+  {
+    "id": "i-pmo",
+    "name": "Prime Minister's Office",
+    "type": "institution",
+    "role": "Office of the Prime Minister"
+  },
+  {
+    "id": "i-lokpal",
+    "name": "Lokpal",
+    "type": "institution",
+    "role": "Anti-corruption ombudsman set up in 2019"
+  },
+  {
+    "id": "i-cvc",
+    "name": "Central Vigilance Commission",
+    "type": "institution",
+    "role": "Anti-corruption watchdog for central government staff"
+  },
+  {
+    "id": "i-delhi-police",
+    "name": "Delhi Police",
+    "type": "agency",
+    "role": "Police force under the Union Home Ministry"
+  },
+  {
+    "id": "i-mumbai-eow",
+    "name": "Mumbai Police Economic Offences Wing",
+    "type": "agency",
+    "role": "State police unit for financial crime; under the Maharashtra Home Department"
+  },
+  {
+    "id": "i-nta",
+    "name": "National Testing Agency",
+    "type": "agency",
+    "role": "Central body that runs NEET and other national entrance exams"
+  },
+  {
+    "id": "i-parliament",
+    "name": "Parliament of India",
+    "type": "institution",
+    "role": "Lok Sabha and Rajya Sabha"
+  },
+  {
+    "id": "i-finance-ministry",
+    "name": "Ministry of Finance",
+    "type": "institution",
+    "role": "Union ministry in charge of tax, banking and the ED"
+  },
+  {
+    "id": "m-republic-tv",
+    "name": "Republic TV",
+    "type": "media",
+    "role": "English and Hindi news channel founded by Arnab Goswami"
+  },
+  {
+    "id": "m-zee-news",
+    "name": "Zee News",
+    "type": "media",
+    "role": "Hindi news channel of the Zee group"
+  },
+  {
+    "id": "m-aaj-tak",
+    "name": "Aaj Tak",
+    "type": "media",
+    "role": "Hindi news channel of the India Today group"
+  },
+  {
+    "id": "m-times-now",
+    "name": "Times Now",
+    "type": "media",
+    "role": "English news channel of the Times group"
+  },
+  {
+    "id": "m-ndtv",
+    "name": "NDTV",
+    "type": "media",
+    "role": "News network; controlled by the Adani Group since December 2022"
+  },
+  {
+    "id": "m-abp-news",
+    "name": "ABP News",
+    "type": "media",
+    "role": "Hindi news channel of the ABP group"
+  },
+  {
+    "id": "m-news18",
+    "name": "News18",
+    "type": "media",
+    "role": "News network owned by Reliance-controlled Network18"
+  },
+  {
+    "id": "m-ani",
+    "name": "ANI",
+    "type": "media",
+    "role": "News agency that supplies video to most Indian channels"
+  },
+  {
+    "id": "m-sudarshan-news",
+    "name": "Sudarshan News",
+    "type": "media",
+    "role": "Hindi channel run by Suresh Chavhanke"
+  },
+  {
+    "id": "m-india-tv",
+    "name": "India TV",
+    "type": "media",
+    "role": "Hindi news channel run by Rajat Sharma"
+  },
+  {
+    "id": "m-bjp-it-cell",
+    "name": "BJP IT cell",
+    "type": "media",
+    "role": "BJP's social media department, headed by Amit Malviya"
+  },
+  {
+    "id": "s-electoral-bonds",
+    "name": "Electoral Bond Scheme",
+    "type": "scheme",
+    "role": "Anonymous political donation scheme, 2018-2024; struck down by the Supreme Court"
+  },
+  {
+    "id": "s-pm-cares",
+    "name": "PM CARES Fund",
+    "type": "scheme",
+    "role": "Fund set up in March 2020, chaired by the PM, kept outside RTI"
+  },
+  {
+    "id": "s-ayushman-bharat",
+    "name": "Ayushman Bharat PM-JAY",
+    "type": "scheme",
+    "role": "Central health insurance scheme"
+  },
+  {
+    "id": "s-bharatmala",
+    "name": "Bharatmala Pariyojana",
+    "type": "scheme",
+    "role": "Central highway building programme"
+  },
+  {
+    "id": "party-jds",
+    "name": "Janata Dal (Secular)",
+    "type": "party",
+    "role": "Karnataka party led by the Deve Gowda family; BJP ally since 2023"
+  },
+  {
+    "id": "party-ysrcp",
+    "name": "YSR Congress Party",
+    "type": "party",
+    "role": "Andhra Pradesh party led by Jagan Mohan Reddy"
+  },
+  {
+    "id": "party-jdu",
+    "name": "Janata Dal (United)",
+    "type": "party",
+    "role": "Bihar party led by Nitish Kumar; BJP ally"
+  }
+]

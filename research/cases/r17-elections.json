@@ -1,0 +1,2652 @@
+{
+  "agent": "r17-elections",
+  "generatedAt": "2026-12-07",
+  "cases": [
+    {
+      "id": "chandigarh-mayor-poll-ballots-defaced-supreme-court",
+      "chapter": "rigging-referee",
+      "headline": "Officer's 8 ballot marks decided Chandigarh mayor. Supreme Court reversed it.",
+      "dek": "On 30 January 2024 presiding officer Anil Masih declared BJP's Manoj Sonkar mayor after invalidating 8 AAP-Congress votes. On 20 February 2024 the Supreme Court counted them and made AAP's Kuldeep Kumar mayor.",
+      "dateStart": "2024-01-30",
+      "dateEnd": "2026-10",
+      "where": "Chandigarh",
+      "evidence": "court",
+      "outcome": "partial-action",
+      "outcomeText": "Result reversed in three weeks. No penalty reported by Oct 2026; Masih apologised April 2024.",
+      "whatHappened": [
+        {
+          "text": "On 30 January 2024 the Chandigarh mayor election had 36 voters. Presiding officer Anil Masih declared BJP's Manoj Sonkar the winner, 16 to 12, after ruling 8 votes invalid. The joint AAP-Congress candidate was Kuldeep Kumar.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "AAP released seven-camera poll footage on 6 February 2024. The Supreme Court viewed the video on 5 February and said it 'appears to indicate' Masih marked ballots.",
+          "sources": [
+            "s6",
+            "s9"
+          ]
+        },
+        {
+          "text": "On 5 February 2024 the Chief Justice said the Returning Officer should be told the Supreme Court was watching him. The court ordered the ballots and videos kept with the High Court's Registrar General.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 19 February Masih told the court he marked 8 ballots because they were defaced. On 20 February the court found none were defaced and all 8 were valid votes for Kumar. It found a deliberate effort to help Sonkar.",
+          "sources": [
+            "s9"
+          ]
+        },
+        {
+          "text": "CJI D.Y. Chandrachud and Justices J.B. Pardiwala and Manoj Misra counted the 8 votes, making it 20 to 16, and declared Kumar mayor. Sonkar resigned. The court called Masih's statement a patent falsehood and ordered a show-cause notice.",
+          "sources": [
+            "s1",
+            "s3",
+            "s5",
+            "s9"
+          ]
+        },
+        {
+          "text": "An Indian Audit and Accounts Department query on 2 June 2026 asked why the corporation had taken no action against Masih, a nominated councillor. The corporation said the decision was pending with a higher authority. The Tribune reported no penalty by October 2026.",
+          "sources": [
+            "s8"
+          ]
+        },
+        {
+          "text": "In a 15 March 2024 affidavit Masih denied tampering. On 5 April 2024 he apologised unconditionally before the Supreme Court.",
+          "sources": [
+            "s10"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Masih told the court on 19 February that he marked 8 ballots because he found them defaced, to highlight them. He denied tampering in a 15 March 2024 affidavit and apologised in April 2024. The BJP's Chandigarh president said the matter was sub judice and the court should decide.",
+        "sources": [
+          "s6",
+          "s9",
+          "s10"
+        ]
+      },
+      "verdict": "The presiding officer marked eight ballots as defaced, invalidating them, and BJP's candidate was declared mayor. The Supreme Court found a deliberate effort, called his statement a patent falsehood and undid the result. No penalty has been reported, and the Section 340 proceedings are still pending.",
+      "timeline": [
+        {
+          "date": "2024-01-30",
+          "kind": "event",
+          "text": "Masih declares BJP's Sonkar mayor after 8 votes ruled invalid.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-02-05",
+          "kind": "statement",
+          "text": "CJI says the Supreme Court is watching the Returning Officer.",
+          "source": "s4"
+        },
+        {
+          "date": "2024-02-06",
+          "kind": "event",
+          "text": "AAP releases poll video of the presiding officer.",
+          "source": "s6"
+        },
+        {
+          "date": "2024-02-19",
+          "kind": "statement",
+          "text": "Masih tells the court he marked 8 ballots as defaced.",
+          "source": "s9"
+        },
+        {
+          "date": "2024-02-20",
+          "kind": "verdict",
+          "text": "Supreme Court declares AAP's Kuldeep Kumar mayor; Sonkar resigns.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-02-20",
+          "kind": "verdict",
+          "text": "Court orders Section 340 show-cause notice to Masih.",
+          "source": "s9"
+        },
+        {
+          "date": "2026-06-02",
+          "kind": "report",
+          "text": "Auditors ask why no action has been taken against Masih.",
+          "source": "s8"
+        }
+      ],
+      "people": [
+        "p-anil-masih",
+        "p-kuldeep-kumar",
+        "p-manoj-sonkar",
+        "party-bjp",
+        "party-aap",
+        "party-inc",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Supreme Court sets aside Chandigarh mayoral poll result, declares AAP candidate as winner",
+          "outlet": "Scroll",
+          "date": "2024-02-20",
+          "url": "https://scroll.in/latest/1064015/supreme-court-sets-aside-chandigarh-mayoral-poll-results-declares-aap-candidate-as-winner",
+          "type": "news",
+          "supports": "Bench, order setting aside Masih's result, count of 20 for Kumar, Section 340 finding, show-cause direction.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Breaking down the Supreme Court's verdict on Chandigarh mayor polls",
+          "outlet": "SCC Online",
+          "date": "2024-02-22",
+          "url": "https://www.scconline.com/blog/post/2024/02/22/chandigarh-mayor-polls-supreme-court-judgment-overturns-election-results/",
+          "type": "news",
+          "supports": "Kuldeep Kumar v. UT Chandigarh; 12, 16 and 8 invalid votes; Masih admitted marking 8 ballots; Article 142 used.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Chandigarh mayor polls: SC says AAP winner, official defaced ballot papers",
+          "outlet": "Newslaundry",
+          "date": "2024-02-20",
+          "url": "https://www.newslaundry.com/2024/02/20/chandigarh-mayor-polls-sc-says-aap-winner-official-defaced-ballot-papers-in-murder-of-democracy",
+          "type": "news",
+          "supports": "Bench's remarks, patent falsehood finding, show-cause, AAP-Congress had a 20-member majority.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "The Supreme Court is watching: CJI warns presiding officer",
+          "outlet": "Supreme Court Observer",
+          "date": "2024-02-05",
+          "url": "https://www.scobserver.in/journal/the-supreme-court-is-watching-cji-warns-presiding-officer-allegedly-caught-vote-tampering-in-chandigarh-mayoral-elections/",
+          "type": "news",
+          "supports": "5 February 2024 hearing: CJI's warning and order to keep ballots and videos with the High Court Registrar General.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Chandigarh Mayor polls: Supreme Court quashes election result, declares AAP candidate winner",
+          "outlet": "Bar & Bench",
+          "date": "2024-02-20",
+          "url": "https://www.barandbench.com/news/chandigarh-mayor-polls-supreme-court-quashes-election-result-declares-aap-candidate-winner",
+          "type": "news",
+          "supports": "Court quashed the 30 January decision; Sonkar had resigned by the time of the report.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "AAP releases Chandigarh mayoral poll video",
+          "outlet": "The Tribune",
+          "date": "2024-02-07",
+          "url": "https://www.tribuneindia.com/news/chandigarh/aap-releases-chandigarh-mayoral-poll-video-588060",
+          "type": "news",
+          "supports": "AAP councillors got seven-camera footage from the corporation and released it on 6 February; BJP city chief said matter was sub judice.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Chandigarh Mayor Poll: New video of poll officer shows him checking CCTV camera",
+          "outlet": "Outlook",
+          "date": "2024-02-06",
+          "url": "https://www.outlookindia.com/national/chandigarh-mayor-polls-presiding-officer-anil-masih-new-video-cctv-ballot-tampering-aap-bjp",
+          "type": "news",
+          "supports": "Top-angle CCTV clip shows Masih scribbling on ballot papers and glancing at the camera; the Supreme Court also viewed it.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Audit flags delay in action against Masih over ballot paper tampering",
+          "outlet": "The Tribune",
+          "date": "2026-10-03",
+          "url": "https://www.tribuneindia.com/news/chandigarh/audit-flags-delay-in-action-against-masih-over-ballot-paper-tampering-in-2024-chandigarh-mayoral-poll/",
+          "type": "news",
+          "supports": "Auditors' 2 June 2026 query; corporation says decision pending with higher authority; no penal action reported.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Kuldeep Kumar v. UT Chandigarh, 2024 INSC 129 (judgment of 20 February 2024)",
+          "outlet": "Supreme Court of India",
+          "date": "2024-02-20",
+          "url": "https://api.sci.gov.in/supremecourt/2024/4999/4999_2024_1_15_50631_Judgement_20-Feb-2024.pdf",
+          "type": "court",
+          "supports": "Masih's 19 February statement; finding of deliberate defacing; patent falsehood; Section 340 show-cause notice returnable 15 March 2024.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "Chandigarh mayoral polls: Former presiding officer Anil Masih apologises to Supreme Court",
+          "outlet": "Scroll",
+          "date": "2024-04-06",
+          "url": "https://scroll.in/latest/1066316/scroll_in",
+          "type": "news",
+          "supports": "Masih's 15 March 2024 affidavit denying tampering and his unconditional apology before the Supreme Court in April 2024.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2024/4999/4999_2024_1_15_50631_Judgement_20-Feb-2024.pdf",
+          "caption": "The Supreme Court judgment of 20 February 2024 declaring Kuldeep Kumar mayor and ordering Section 340 proceedings against Masih.",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "i-supreme-court",
+          "why": "Reversed the result and ordered show-cause"
+        },
+        {
+          "to": "surat-indore-2024-candidates-vanish-before-polling",
+          "why": "Same year, other contests decided before voters voted"
+        }
+      ],
+      "tags": [
+        "chandigarh",
+        "mayor-election",
+        "ballot-tampering",
+        "cctv",
+        "returning-officer"
+      ]
+    },
+    {
+      "id": "surat-indore-2024-candidates-vanish-before-polling",
+      "chapter": "rigging-referee",
+      "headline": "Surat: BJP won unopposed. Indore: Congress nominee quit, joined BJP.",
+      "dek": "In April 2024 Surat's Congress nomination was rejected over disputed proposer signatures. Eight others withdrew, and BJP's Mukesh Dalal won unopposed. In Indore, Congress's Akshay Kanti Bam withdrew and joined BJP five days after a court ordered an attempt-to-murder charge added to a 2007 case.",
+      "dateStart": "2024-04-21",
+      "dateEnd": "2024-05",
+      "where": "Gujarat; Madhya Pradesh",
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "Results stood. No inquiry into withdrawals; 2007 charge upheld by HC in Nov 2025.",
+      "whatHappened": [
+        {
+          "text": "On 21 April 2024 Surat's district election officer rejected Congress candidate Nilesh Kumbhani's nomination, citing signature discrepancies. His three proposers told the officer in affidavits they had not signed. Congress's substitute, Suresh Padsala, was rejected on the same ground.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Seven independents and a BSP candidate withdrew by 22 April. The returning officer handed BJP's Mukesh Dalal his certificate two weeks before the 7 May poll. Congress's Jairam Ramesh called it match-fixing.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 23 April 2024 Akshay Kanti Bam filed his Congress nomination in Indore. On 24 April an Indore court told police to add attempt to murder (Section 307) and mischief by fire (Section 436) to a 2007 land-deal case against him.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 29 April, five days after the charge was added, Bam withdrew and joined BJP. Madhya Pradesh Congress president Jitu Patwari alleged BJP forced it by adding the charge and threatening more cases.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "The Madhya Pradesh High Court granted Bam and his father anticipatory bail in the attempt-to-murder case in May 2024.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "On 9 April 2025 the High Court stayed trial proceedings. In November 2025 it dismissed Bam's revision, upheld the charge framing and cited 'grave suspicion'. It did not find political motive.",
+          "sources": [
+            "s7",
+            "s8"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "BJP called Surat a historic moment, said it was the party's safest seat, and said Congress's match-fixing charge reflected frustration. The district officer's stated ground was the proposers' denial of their signatures.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "In two seats voters never got a contest. In Surat the Congress nominee and his stand-in were rejected on proposers' affidavits. In Indore the nominee quit and joined BJP five days after a court added a charge, which the High Court later upheld. No probe into the withdrawals appears in the sources.",
+      "timeline": [
+        {
+          "date": "2024-04-21",
+          "kind": "event",
+          "text": "Surat officer rejects Congress's Kumbhani and substitute Padsala.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-04-22",
+          "kind": "event",
+          "text": "Eight candidates withdraw; Dalal declared elected unopposed.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-04-23",
+          "kind": "event",
+          "text": "Bam files Congress nomination in Indore.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-04-24",
+          "kind": "probe",
+          "text": "Court orders attempt-to-murder charge added to 2007 case.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-04-29",
+          "kind": "switch",
+          "text": "Bam withdraws and joins BJP.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-05",
+          "kind": "relief",
+          "text": "High Court grants Bam and father anticipatory bail.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-mukesh-dalal",
+        "p-nilesh-kumbhani",
+        "p-akshay-kanti-bam",
+        "p-jairam-ramesh",
+        "p-jitu-patwari",
+        "party-bjp",
+        "party-inc",
+        "i-eci"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "BJP Surat Lok Sabha candidate elected unopposed as Congress nominee is disqualified, others withdraw",
+          "outlet": "Scroll",
+          "date": "2024-04-22",
+          "url": "https://scroll.in/latest/1066930/scroll_in",
+          "type": "news",
+          "supports": "Rejection of Kumbhani and Padsala on proposers' affidavits, eight withdrawals, Dalal's certificate, Congress match-fixing charge.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "BJP's Surat pick Mukesh Dalal elected unopposed after 8 nominations withdrawn, 2 rejected",
+          "outlet": "ThePrint",
+          "date": "2024-04-22",
+          "url": "https://theprint.in/politics/bjps-surat-pick-mukesh-dalal-elected-unopposed-to-lok-sabha-after-8-nominations-withdrawn-2-rejected/2051712",
+          "type": "news",
+          "supports": "Names of withdrawn candidates, signature-verification ground, BJP and Congress reactions.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Days after attempt to murder charge added to 17-year-old case, Indore Congress candidate backed out",
+          "outlet": "Scroll",
+          "date": "2024-04-30",
+          "url": "https://scroll.in/article/1067240/days-after-attempt-to-murder-charge-added-to-17-year-old-case-indore-congress-candidate-backed-out",
+          "type": "news",
+          "supports": "Dates of nomination, court order adding Section 307, withdrawal and BJP entry; Patwari's allegation.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Cong's Indore candidate withdrew nomination after threats, claims Patwari",
+          "outlet": "Outlook",
+          "date": "2024-04-30",
+          "url": "https://www.outlookindia.com/elections/congs-indore-candidate-withdrew-nomination-after-threats-and-torture-claims-patwari-slams-bjp",
+          "type": "news",
+          "supports": "Patwari's allegation of threats. Seen in search results only.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "MP Congress turncoat Akshay Bam, his father granted anticipatory bail in attempted murder case",
+          "outlet": "The Tribune",
+          "date": "2024-05-29",
+          "url": "https://www.tribuneindia.com/news/madhya-pradesh/mp-congress-turncoat-akshay-bam-his-father-granted-anticipatory-bail-in-attempted-murder-case-625966",
+          "type": "news",
+          "supports": "High Court anticipatory bail to Bam and his father. Seen in search results only.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "HC jolt to turncoat Akshay Bam, his father: revision dismissed, attempt-to-murder charges upheld",
+          "outlet": "Free Press Journal",
+          "date": "2025-11-01",
+          "url": "https://www.freepressjournal.in/amp/indore/indore-news-high-court-jolt-to-turncoat-akshay-bam-his-father",
+          "type": "news",
+          "supports": "Indore Bench dismissed Bam's criminal revision (reserved 31 Oct 2025) and upheld the 2007 attempt-to-murder charge framing; 'grave suspicion' language.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Madhya Pradesh HC stays trial court's proceedings against BJP leader Akshay Bam, father in 2007 attempt to murder case",
+          "outlet": "LiveLaw",
+          "date": "2025-04-09",
+          "url": "https://www.livelaw.in/amp/high-court/madhya-pradesh-high-court/madhya-pradesh-high-court-akshay-kantilal-bam-bjp-attemt-to-murder-trial-stayed-288919",
+          "type": "news",
+          "supports": "Single judge stayed trial proceedings in the Section 307 case until the next hearing on 2 May 2025.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "chandigarh-mayor-poll-ballots-defaced-supreme-court",
+          "why": "Another contest tilted before voters spoke"
+        }
+      ],
+      "tags": [
+        "surat",
+        "indore",
+        "unopposed",
+        "nomination-rejected",
+        "defection",
+        "lok-sabha-2024"
+      ]
+    },
+    {
+      "id": "lavasa-dissent-modi-shah-clean-chits-2019",
+      "chapter": "rigging-referee",
+      "headline": "Lavasa dissented on Modi-Shah clean chits. Tax department later targeted his family.",
+      "dek": "In May 2019 the Election Commission cleared Narendra Modi and Amit Shah in poll-code complaints. Commissioner Ashok Lavasa dissented, the commission kept dissent out of its orders, and later in 2019 the Income Tax Department sent notices to his wife, son and sister.",
+      "dateStart": "2019-05",
+      "dateEnd": "2020-08",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "buried",
+      "outcomeText": "Clean chits stand; dissent kept out of orders; Lavasa left for ADB in 2020.",
+      "whatHappened": [
+        {
+          "text": "In early May 2019 the commission cleared Modi and Shah in poll-code complaints by majority. Reports differ on the count: ThePrint said Lavasa dissented on four clearances, Scroll on five.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Lavasa wrote to Chief Election Commissioner Sunil Arora on 4 May saying his minority decisions went unrecorded. He stopped attending poll-code meetings. Arora reportedly replied that only quasi-judicial proceedings record minority views.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 21 May 2019 the commission decided that dissent notes would stay in its files and not appear in its orders, because poll-code cases are not quasi-judicial, officials said.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "In June 2019 the commission refused an RTI request for Lavasa's dissent notes on Modi's speeches, citing a clause that exempts information which could endanger a person's life or safety.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Later in 2019 the Income Tax Department sent notices to Lavasa's wife, son and sister. Its report, shared with the Revenue Department in November 2019, alleged unaccounted cash for a Gurugram house and nearly Rs 5 lakh in deposits after demonetisation.",
+          "sources": [
+            "s8",
+            "s5"
+          ]
+        },
+        {
+          "text": "In August 2020 Lavasa resigned to become a vice president at the Asian Development Bank. He was next in line to be Chief Election Commissioner in 2021.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "On 29 May 2019 CEC Sunil Arora said the clean chits were given on appreciation of facts, and that Lavasa could have raised his concerns after the elections.",
+          "sources": [
+            "s6",
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The commission said its majority decided the complaints, that poll-code cases are not quasi-judicial, and that dissent would stay in records but not orders. CEC Sunil Arora said the clean chits were given on merit. The Income Tax Department's notices alleged unaccounted cash. No official in these reports links the notices to Lavasa's dissent.",
+        "sources": [
+          "s2",
+          "s3",
+          "s5",
+          "s6",
+          "s7"
+        ]
+      },
+      "verdict": "The commission cleared the Prime Minister and the Home Minister by majority, left the dissenting member's opinion out of its orders, and refused to release it. Later in 2019 his family received tax department notices. The reports do not link the two, and no official has said so.",
+      "timeline": [
+        {
+          "date": "2019-05-04",
+          "kind": "statement",
+          "text": "Lavasa writes to Arora that his minority decisions go unrecorded.",
+          "source": "s2"
+        },
+        {
+          "date": "2019-05-18",
+          "kind": "report",
+          "text": "Reports say Lavasa has stopped attending poll-code meetings.",
+          "source": "s2"
+        },
+        {
+          "date": "2019-05-21",
+          "kind": "denial",
+          "text": "Commission rules dissent will not be part of its orders.",
+          "source": "s3"
+        },
+        {
+          "date": "2019-06",
+          "kind": "denial",
+          "text": "Commission refuses RTI plea for Lavasa's dissent notes.",
+          "source": "s4"
+        },
+        {
+          "date": "2019-11",
+          "kind": "probe",
+          "text": "Tax report on Lavasa's wife, son and sister goes to Revenue Department.",
+          "source": "s8"
+        },
+        {
+          "date": "2020-08-18",
+          "kind": "event",
+          "text": "Lavasa resigns to join the Asian Development Bank.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-ashok-lavasa",
+        "p-sunil-arora",
+        "p-narendra-modi",
+        "p-amit-shah",
+        "i-eci",
+        "i-income-tax"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Campaign controversies split Election Commission as EC Lavasa dissents on Modi clean chits",
+          "outlet": "ThePrint",
+          "date": "2019-05-04",
+          "url": "https://theprint.in/india/campaign-controversies-split-election-commission-as-ec-lavasa-dissents-on-modi-clean-chits/231290",
+          "type": "news",
+          "supports": "Five Modi decisions and one Shah decision cleared by majority; Lavasa dissented on four; Supreme Court had pushed EC to act.",
+          "checked": false
+        },
+        {
+          "id": "s2",
+          "title": "Ashok Lavasa says he won't attend EC poll code meetings since dissent is not being noted",
+          "outlet": "Scroll",
+          "date": "2019-05-18",
+          "url": "https://scroll.in/latest/923910/scroll_in",
+          "type": "news",
+          "supports": "Lavasa's letters of 4, 10 and 14 May, his dissent on five clearances, Arora's reported reply.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Dissenting views in poll code violation cases won't be made public, says Election Commission",
+          "outlet": "Scroll",
+          "date": "2019-05-21",
+          "url": "https://scroll.in/latest/924260/scroll_in",
+          "type": "news",
+          "supports": "Commission's 21 May 2019 decision and reasoning that poll-code cases are not quasi-judicial.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "EC refuses to disclose Ashok Lavasa's dissent note, cites danger to life of individual",
+          "outlet": "ThePrint",
+          "date": "2019-06",
+          "url": "https://theprint.in/india/ec-refuses-to-disclose-ashok-lavasas-dissent-note-cites-danger-to-life-of-individual/253986/",
+          "type": "news",
+          "supports": "RTI request for dissent notes on five Modi speeches refused under Section 8(1)(g).",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Ashok Lavasa resigns as Election Commissioner to join Asian Development Bank",
+          "outlet": "Scroll",
+          "date": "2020-08-18",
+          "url": "https://scroll.in/latest/970709/ashok-lavasa-resigns-as-election-commissioner-to-join-asian-development-bank-say-reports",
+          "type": "news",
+          "supports": "September 2019 tax notices to wife, son, sister; allegations; resignation to join ADB; next in line for CEC.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "EC Rift: CEC Says Ashok Lavasa Could've Spoken out After Elections",
+          "outlet": "The Quint",
+          "date": "2019-05-29",
+          "url": "https://www.thequint.com/news/india/ec-rift-cec-says-ashok-lavasa-couldve-spoken-out-after-elections",
+          "type": "news",
+          "supports": "CEC's view that Lavasa could have raised the dissent after the elections.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s7",
+          "title": "CEC rejects charges of 'bias', says clean chit to Modi, Shah given based on 'appreciation of facts'",
+          "outlet": "Business Standard (PTI)",
+          "date": "2019-05-29",
+          "url": "https://business-standard.com/amp/article/pti-stories/cec-rejects-charges-of-bias-says-clean-chit-to-modi-shah-given-based-on-appreciation-of-facts-119052901184_1.html",
+          "type": "news",
+          "supports": "CEC Sunil Arora's on-record reply: clean chits given on appreciation of facts; dissent raised mid-poll.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "EC Ashok Lavasa's family paid unaccounted cash to get house built, claims tax department",
+          "outlet": "Scroll",
+          "date": "2019-11-01",
+          "url": "https://scroll.in/latest/952203/scroll_in",
+          "type": "news",
+          "supports": "Income Tax department's allegations naming wife, son and sister; family's statements of 9 and 25 September 2019; report shared with Revenue in November 2019. Department's claims, not findings.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shri_Ashok_Lavasa_taking_charge_as_the_New_Election_Commissioner_of_India,_in_New_Delhi_on_January_23,_2018.jpg?width=640",
+          "caption": "Ashok Lavasa taking charge as Election Commissioner on 23 January 2018.",
+          "credit": "Wikimedia Commons / Election Commission of India / GODL-India",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Shri_Ashok_Lavasa_taking_charge_as_the_New_Election_Commissioner_of_India,_in_New_Delhi_on_January_23,_2018.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-ashok-lavasa",
+          "why": "The dissenting commissioner"
+        },
+        {
+          "to": "banswara-speech-ec-notice-to-nadda-2024",
+          "why": "Five years later, another Modi speech complaint"
+        }
+      ],
+      "tags": [
+        "election-commission",
+        "model-code",
+        "dissent",
+        "lavasa",
+        "2019"
+      ]
+    },
+    {
+      "id": "arun-goel-appointed-in-one-day-then-resigned",
+      "chapter": "rigging-referee",
+      "headline": "Arun Goel became Election Commissioner in one day, with a case pending.",
+      "dek": "On 18 November 2022, a day after a Constitution Bench began hearing how election commissioners should be chosen, the government shortlisted, approved and notified Arun Goel. He resigned in March 2024, before his term ended.",
+      "dateStart": "2022-11-18",
+      "dateEnd": "2024-03-14",
+      "where": "National",
+      "evidence": "court",
+      "outcome": "partial-action",
+      "outcomeText": "Court criticised haste, did not set aside appointment. Goel resigned March 2024.",
+      "whatHappened": [
+        {
+          "text": "The Election Commissioner post had been vacant since 15 May 2022. The Constitution Bench began hearing petitions on a fairer selection method on 17 November 2022 and listed the matter for 22 November.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 18 November 2022 the Law Minister proposed four names, the Prime Minister recommended Goel, his voluntary retirement was accepted with the three-month notice waived, and his appointment was notified. The court recorded all of it happened in one day.",
+          "sources": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "The court said it was a little mystified how Goel applied for voluntary retirement without knowing of the proposal. The other three names on the panel had retired by 2020, and he was the youngest of the four.",
+          "sources": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "Attorney General R. Venkataramani told the court all due process was followed. Justice K.M. Joseph asked how Goel was chosen ahead of three others.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "The March 2023 judgment said its remarks were not an assessment of Goel, who has excellent academic qualifications. It said a short tenure invites placating those in power and defeats the six-year term Parliament set.",
+          "sources": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "text": "Goel resigned on 9 March 2024, days before the Lok Sabha schedule. On 16 March the CEC, Rajiv Kumar, said Goel had resigned for personal reasons.",
+          "sources": [
+            "s5",
+            "s7"
+          ]
+        },
+        {
+          "text": "On 14 March 2024 the Prime Minister, Home Minister and Opposition leader picked two replacements. Adhir Ranjan Chowdhury got over 200 names on 13 March, a six-name shortlist on 14 March. The court voiced concern, refused a stay.",
+          "sources": [
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Attorney General Venkataramani said the process was followed and that doubting every appointment would harm the institution. The Union told the Supreme Court in 2024 the selection meeting was fixed before the stay applications were listed.",
+        "sources": [
+          "s3",
+          "s6"
+        ]
+      },
+      "verdict": "The vacancy sat empty for six months, then was filled in one day, the day after a court began hearing how it should be filled. The Supreme Court said it was 'a little mystified' by the speed but did not set the appointment aside. Goel resigned about 16 months later, and the CEC said it was for personal reasons.",
+      "timeline": [
+        {
+          "date": "2022-11-17",
+          "kind": "probe",
+          "text": "Constitution Bench begins hearing; matter posted to 22 November.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-11-18",
+          "kind": "contract",
+          "text": "Goel shortlisted, retired, recommended and notified in one day.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-11-24",
+          "kind": "statement",
+          "text": "Bench asks 'Why this urgency?'; AG defends the process.",
+          "source": "s3"
+        },
+        {
+          "date": "2023-03-02",
+          "kind": "verdict",
+          "text": "Judgment records the one-day process and questions it.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-03-09",
+          "kind": "event",
+          "text": "Goel resigns as Election Commissioner.",
+          "source": "s5"
+        },
+        {
+          "date": "2024-03-14",
+          "kind": "event",
+          "text": "Panel picks Gyanesh Kumar and Sukhbir Singh Sandhu on a same-day shortlist.",
+          "source": "s6"
+        },
+        {
+          "date": "2024-03-22",
+          "kind": "verdict",
+          "text": "Supreme Court voices concern, refuses stay.",
+          "source": "s6"
+        }
+      ],
+      "people": [
+        "p-arun-goel",
+        "p-rajiv-kumar",
+        "p-gyanesh-kumar",
+        "p-adhir-ranjan-chowdhury",
+        "p-amit-shah",
+        "p-narendra-modi",
+        "i-eci",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Anoop Baranwal v. Union of India, Constitution Bench judgment, 2 March 2023 (part AA, paras 187 to 195)",
+          "outlet": "Supreme Court of India",
+          "date": "2023-03-02",
+          "url": "https://api.sci.gov.in/supremecourt/2015/1458/1458_2015_3_1501_42634_Judgement_02-Mar-2023.pdf",
+          "type": "court",
+          "supports": "Vacancy since 15 May 2022; all steps on 18 November 2022; four-name panel; mystified remark; effect of short tenure; no assessment of Goel.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Supreme Court questions lightning speed with which Centre appointed Goel as EC",
+          "outlet": "The Tribune",
+          "date": "2022-11-24",
+          "url": "https://www.tribuneindia.com/news/nation/supreme-court-questions-lightning-speed-with-which-centre-appointed-goel-as-ec-454359",
+          "type": "news",
+          "supports": "AG's detailed defence, four names, Goel youngest, voluntary retirement on 18 November, took charge 21 November.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "EC should have 6 years tenure: Supreme Court",
+          "outlet": "LiveLaw",
+          "date": "2023-03-03",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-arun-goelelection-commissioner-election-commission-of-india-222957",
+          "type": "news",
+          "supports": "Judgment's remarks on Goel's appointment speed, short tenure and the court's refusal to judge his suitability.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Election Commissioner Arun Goel resigns ahead of Lok Sabha election",
+          "outlet": "The Tribune",
+          "date": "2024-03-10",
+          "url": "https://www.tribuneindia.com/news/india/election-commissioner-arun-goel-resigns-ahead-of-lok-sabha-election-598901",
+          "type": "news",
+          "supports": "Resignation on 9 March 2024 accepted; reason not known; only CEC Rajiv Kumar left; term was to run to December 2027.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Dr. Jaya Thakur v. Union of India, 2024 INSC 246 (order of 22 March 2024)",
+          "outlet": "Supreme Court of India",
+          "date": "2024-03-22",
+          "url": "https://api.sci.gov.in/supremecourt/2024/146/146_2024_2_1501_51762_Judgement_22-Mar-2024.pdf",
+          "type": "court",
+          "supports": "14 March 2024 appointments, Union's account of timing, Chowdhury's 200-name list and six-name shortlist, court's concern, stay refused.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Goel quit over personal reasons, says CEC",
+          "outlet": "The Tribune",
+          "date": "2024-03-16",
+          "url": "https://www.tribuneindia.com/news/punjab/goel-quit-over-personal-reasons-says-cec-601234/amp",
+          "type": "news",
+          "supports": "CEC Rajiv Kumar's statement that Goel 'has resigned for personal reasons'.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2015/1458/1458_2015_3_1501_42634_Judgement_02-Mar-2023.pdf",
+          "caption": "Constitution Bench judgment of 2 March 2023. Part AA, paras 187 to 195, deals with Goel's appointment.",
+          "credit": "Supreme Court of India"
+        },
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2024/146/146_2024_2_1501_51762_Judgement_22-Mar-2024.pdf",
+          "caption": "Order of 22 March 2024 refusing a stay on the 2023 Act and voicing concern over the March 2024 selections.",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "cec-appointment-act-2023-chief-justice-removed-from-panel",
+          "why": "The law that followed the Baranwal judgment"
+        }
+      ],
+      "tags": [
+        "election-commissioner",
+        "arun-goel",
+        "appointment",
+        "constitution-bench",
+        "2022"
+      ]
+    },
+    {
+      "id": "cec-appointment-act-2023-chief-justice-removed-from-panel",
+      "chapter": "rigging-referee",
+      "headline": "Parliament removed the Chief Justice from the Election Commission selection panel",
+      "dek": "In March 2023 the Supreme Court told the government to pick election commissioners with the Prime Minister, Opposition leader and Chief Justice until Parliament made a law. The 2023 law, in force from 2 January 2024, put a Cabinet minister in the Chief Justice's seat. The challenge was still undecided in September 2026.",
+      "dateStart": "2023-03",
+      "dateEnd": "2026-09",
+      "where": "National",
+      "evidence": "court",
+      "outcome": "pending",
+      "outcomeText": "Challenge undecided; Supreme Court bench split on referral in September 2026.",
+      "whatHappened": [
+        {
+          "text": "On 2 March 2023 a Constitution Bench set up a Selection Committee for election commissioners as a stop-gap, to last until Parliament legislated under Article 324(2). The Supreme Court later described it as a pro-tem measure.",
+          "sources": [
+            "s4",
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The Bill of 10 August 2023 had a committee of the Prime Minister, a Union Cabinet minister and the Opposition leader. It tied commissioners' pay to the Cabinet Secretary's, not a judge's. A Cabinet Secretary-led panel suggests five names.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "The Act took effect on 2 January 2024. On 1 February 2024 the Union formed the Selection Committee of the Prime Minister, Home Minister and Opposition leader, and a Search Committee chaired by the Minister of State for Law.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The Supreme Court's 22 March 2024 order records that it refused a stay on 5 February 2024. It said courts are cautious about staying laws, that a stay near the Lok Sabha polls would cause chaos, and that its remarks were tentative.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "In the same March 2024 order the court voiced concern at how the two new commissioners were chosen, and said Section 6 appears to need five names per vacancy, so ten for two posts. Six had been shortlisted.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The challenge is still pending. In September 2026 a two-judge bench split on whether to refer it to a larger bench. Justices Dipankar Datta and Satish Chandra Sharma sat on it; the papers went to the Chief Justice.",
+          "sources": [
+            "s2",
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Union told the Supreme Court that the Act was enacted as Article 324(2) contemplates. The court itself noted its 2023 panel was a pro-tem measure for a legislative vacuum, and that courts show restraint before suspending laws made by Parliament.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "The Supreme Court asked for a panel with the Chief Justice on it. Parliament replaced him with a Cabinet minister, giving the government two of three seats on the selection committee. Three years on, no court has ruled whether that is allowed.",
+      "timeline": [
+        {
+          "date": "2023-03-02",
+          "kind": "verdict",
+          "text": "Constitution Bench orders PM, Opposition leader, CJI panel until a law exists.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-08-10",
+          "kind": "law",
+          "text": "Bill introduced in Rajya Sabha with a Cabinet minister replacing the CJI.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-01-02",
+          "kind": "law",
+          "text": "The 2023 Act takes effect.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-02-05",
+          "kind": "denial",
+          "text": "Supreme Court refuses to stay the Act, per its March order.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-03-22",
+          "kind": "verdict",
+          "text": "Order voices concern over the selection procedure.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-09-23",
+          "kind": "verdict",
+          "text": "Bench splits on referral; papers go to CJI for a Constitution Bench.",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "p-narendra-modi",
+        "p-amit-shah",
+        "p-adhir-ranjan-chowdhury",
+        "i-eci",
+        "i-supreme-court",
+        "i-parliament"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Dr. Jaya Thakur v. Union of India, 2024 INSC 246 (order of 22 March 2024)",
+          "outlet": "Supreme Court of India",
+          "date": "2024-03-22",
+          "url": "https://api.sci.gov.in/supremecourt/2024/146/146_2024_2_1501_51762_Judgement_22-Mar-2024.pdf",
+          "type": "court",
+          "supports": "Section 7(1) challenge; Act in force 2 January 2024; committee members; Union's reply; reasons for refusing stay; concern over selection procedure.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Challenges to the Appointment of Election Commissioners Act, 2023",
+          "outlet": "Supreme Court Observer",
+          "date": "2026-09-23",
+          "url": "https://www.scobserver.in/cases/jaya-thakur-v-union-of-india-challenges-to-the-appointments-of-election-commissioners-act-2023-eci/",
+          "type": "news",
+          "supports": "Case timeline: January and March 2024 stay refusals, 2026 hearings, 23 September 2026 split and Constitution Bench direction.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Legislative brief: The Chief Election Commissioner and Other Election Commissioners Bill, 2023",
+          "outlet": "PRS Legislative Research",
+          "date": "2023-08-10",
+          "url": "https://prsindia.org/billtrack/prs-products/prs-legislative-brief-4256",
+          "type": "govt",
+          "supports": "Bill's committee, Search Committee, Cabinet Secretary pay parity, introduction on 10 August 2023.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Anoop Baranwal v. Union of India, Constitution Bench judgment, 2 March 2023",
+          "outlet": "Supreme Court of India",
+          "date": "2023-03-02",
+          "url": "https://api.sci.gov.in/supremecourt/2015/1458/1458_2015_3_1501_42634_Judgement_02-Mar-2023.pdf",
+          "type": "court",
+          "supports": "The Constitution Bench judgment that created the interim panel with the Chief Justice.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "'ECI must also be seen to act independently': Supreme Court Judges Split On Referring Election Commissioners' Law To Larger Bench",
+          "outlet": "The Leaflet",
+          "date": "2026-09-23",
+          "url": "https://theleaflet.in/governance-and-policy/elections/eci-must-also-be-seen-to-act-independently-supreme-court-judges-split-on-referring-election-commissioners-law-to-larger-bench",
+          "type": "news",
+          "supports": "Names the two judges on the bench and says the CJI decides on a Constitution Bench.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2015/1458/1458_2015_3_1501_42634_Judgement_02-Mar-2023.pdf",
+          "caption": "Anoop Baranwal judgment, 2 March 2023: the panel with the Chief Justice until Parliament legislates.",
+          "credit": "Supreme Court of India"
+        },
+        {
+          "type": "document",
+          "url": "https://prsindia.org/billtrack/prs-products/prs-legislative-brief-4256",
+          "caption": "PRS legislative brief on the 2023 Bill: committee, search panel, pay and removal terms.",
+          "credit": "PRS Legislative Research"
+        }
+      ],
+      "links": [
+        {
+          "to": "arun-goel-appointed-in-one-day-then-resigned",
+          "why": "The appointment that triggered the Baranwal remarks"
+        },
+        {
+          "to": "i-supreme-court",
+          "why": "Undecided challenge before the Court"
+        }
+      ],
+      "tags": [
+        "election-commission",
+        "cec-act-2023",
+        "selection-panel",
+        "article-324",
+        "constitution-bench"
+      ]
+    },
+    {
+      "id": "banswara-speech-ec-notice-to-nadda-2024",
+      "chapter": "rigging-referee",
+      "headline": "EC ruled Modi's speech broke the model code, without naming him.",
+      "dek": "On 21 April 2024 Narendra Modi said at Banswara that Congress would hand people's wealth to \"infiltrators\" and \"those who have more children\". On 25 April the commission wrote to BJP president J.P. Nadda, not to Modi. On 22 May it ruled the speech violated the model code, without naming him.",
+      "dateStart": "2024-04-21",
+      "dateEnd": "2024-05-22",
+      "where": "Rajasthan; National",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "EC ruled on 22 May 2024 the speech breached the model code; no penalty reported.",
+      "whatHappened": [
+        {
+          "text": "On 21 April 2024 Modi spoke at Banswara, Rajasthan. Reports quoted him saying Congress planned to give people's wealth to \"infiltrators\" and \"those who have more children\". Congress, CPI and CPI(ML) complained that it broke the model code.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 23 April the commission declined to comment on the speech when asked.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 25 April the commission sent Nadda a notice, reply due 29 April. It said it was the first time it had acted on a model-code complaint against a Prime Minister. It also wrote to Congress president Mallikarjun Kharge.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Nadda took two one-week extensions and replied on 13 May. He said Modi's speeches were based on facts and asked the commission to act against the complainants for denigrating Hinduism.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The Wire reported on 15 May that sending the notice to the party president, not directly to Modi, departed from general practice in poll-code cases.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 22 May 2024 the commission wrote to Nadda that the Banswara speech violated the model code. It called his defence \"not tenable\" and \"a generic assertion\", and told him to direct all star campaigners to avoid divisive speech.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "The same day the commission wrote to Congress president Kharge about Rahul Gandhi's speeches, also without naming him. Reports describe directions, not penalties, to both parties.",
+          "sources": [
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Nadda told the commission Modi was conveying Congress's real intentions, that voters need to hear the opposition's motives, and that the complainants were denigrating Hinduism.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "A complaint against the Prime Minister's own words went to his party chief, who defended the speech and asked for action against the complainants. On 22 May the commission found a model-code violation without naming Modi, rejected Nadda's defence as not tenable, and gave a direction rather than a penalty.",
+      "timeline": [
+        {
+          "date": "2024-04-21",
+          "kind": "statement",
+          "text": "Modi's Banswara speech refers to \"infiltrators\" and \"those who have more children\".",
+          "source": "s2"
+        },
+        {
+          "date": "2024-04-23",
+          "kind": "denial",
+          "text": "Election Commission declines to comment on the speech.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-04-25",
+          "kind": "probe",
+          "text": "Commission sends notice to BJP president Nadda.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-05-13",
+          "kind": "statement",
+          "text": "Nadda replies, defends Modi, seeks action against complainants.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-05-22",
+          "kind": "verdict",
+          "text": "EC rules Banswara speech breached model code, without naming Modi.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-narendra-modi",
+        "p-jp-nadda",
+        "i-eci",
+        "party-bjp",
+        "party-inc"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "JP Nadda responds to EC notice, defends Modi's hate speeches",
+          "outlet": "The Wire",
+          "date": "2024-05-15",
+          "url": "https://m.thewire.in/article/politics/jp-nadda-responds-to-ec-notice-defends-modis-hate-speeches",
+          "type": "news",
+          "supports": "Complaint, Nadda's 13 May reply and extensions, notice sent to Nadda not Modi, no final decision reported.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Election Commission sends notice to Congress, BJP over hate speech",
+          "outlet": "Onmanorama",
+          "date": "2024-04-25",
+          "url": "https://www.onmanorama.com/news/india/2024/04/25/election-commission-sends-notice-to-congress-bjp-over-hate-speech.html",
+          "type": "news",
+          "supports": "21 April speech, 25 April notices, first cognisance of a complaint against a PM, notice to Kharge.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Election Commission declines to comment on PM Modi's Rajasthan poll speech",
+          "outlet": "Business Standard",
+          "date": "2024-04-23",
+          "url": "https://www.business-standard.com/elections/lok-sabha-election/election-commission-declines-to-comment-on-pm-modi-s-rajasthan-poll-speech-124042300223_1.html",
+          "type": "news",
+          "supports": "Headline shows the commission declined to comment on the speech. Page not opened, headline seen in search results.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Without Naming Modi, EC Tells BJP 'Star Campaigners' to Stay Away from Divisive Speeches",
+          "outlet": "The Wire",
+          "date": "2024-05-22",
+          "url": "https://m.thewire.in/article/government/without-naming-modi-ec-tells-bjp-star-campaigners-to-stay-away-from-divisive-speeches/amp",
+          "type": "news",
+          "supports": "EC's 22 May 2024 letter to Nadda: speech violated model code, defence 'not tenable', star-campaigner direction; parallel letter to Kharge on Rahul Gandhi's speeches.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "lavasa-dissent-modi-shah-clean-chits-2019",
+          "why": "The 2019 pattern of clearing Modi speeches"
+        }
+      ],
+      "tags": [
+        "banswara",
+        "hate-speech",
+        "model-code",
+        "lok-sabha-2024",
+        "election-commission"
+      ]
+    },
+    {
+      "id": "form-17c-turnout-data-and-vvpat-ruling-2024",
+      "chapter": "rigging-referee",
+      "headline": "Commission said it need not post booth-wise counts. Court declined interim order.",
+      "dek": "In 2024 the Association for Democratic Reforms asked the Supreme Court to make the commission publish Form 17C, the booth-wise record of votes polled. The commission said it had no duty to and could share it only with candidates. On 24 May the court declined an interim order.",
+      "dateStart": "2024-04",
+      "dateEnd": "2024-05",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Court declined interim order; commission released absolute vote numbers for five phases.",
+      "whatHappened": [
+        {
+          "text": "On 26 April 2024 the Supreme Court rejected a 100% VVPAT slip count. Petitioners told it they did not allege malice or EVMs set to favour anyone. It ordered 45-day sealing of symbol loading units and 5% chip checks.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "It gave provisional turnout for the 19 and 26 April phases, then final figures on 30 April. ADR said final figures ran 5 to 6% higher. The commission said 1 to 2% and called the first numbers tentative.",
+          "sources": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "text": "ADR asked for upload of scanned Form 17C Part I within 48 hours of each phase. The commission said it had no legal duty to publish it, could give it only to candidates or agents, and called the plea mala fide.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 24 May 2024 a vacation bench of Justices Dipankar Datta and S.C. Sharma declined interim relief. It said a hands-off approach was needed during polling, and relisted the plea after vacation.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 25 May 2024 the commission released absolute vote numbers for the first five phases, constituency by constituency. ADR said Form 17C booth-wise data was not part of that release.",
+          "sources": [
+            "s1"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The commission said turnout data on its app was provisional and non-statutory, Form 17C excludes postal ballots and could confuse voters, and Form 17C is given to candidates' agents at the booth. It said the 1 to 2% gap was normal and ADR relied on a press note.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "The commission released constituency-wise absolute vote numbers for five phases on 25 May, a day after the court declined interim relief. ADR's account does not say booth-wise Form 17C was published. The court never decided whether the commission must publish it, and the sources found give no later outcome. Petitioners disclaimed any claim of machine tampering in the VVPAT case.",
+      "timeline": [
+        {
+          "date": "2024-04-26",
+          "kind": "verdict",
+          "text": "Supreme Court rejects 100% VVPAT count, orders 45-day SLU sealing.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-04-30",
+          "kind": "report",
+          "text": "Final turnout figures for phases 1 and 2 released.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-05-24",
+          "kind": "verdict",
+          "text": "Vacation bench declines interim order on Form 17C.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-05-25",
+          "kind": "report",
+          "text": "Commission releases absolute vote numbers for first five phases.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "i-eci",
+        "i-supreme-court",
+        "i-adr"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "What is the Form 17C petition in the Supreme Court all about",
+          "outlet": "ADR",
+          "date": "2024-05-29",
+          "url": "https://www.adrindia.org/content/what-form-17c-petition-supreme-court-all-about",
+          "type": "news",
+          "supports": "ADR's prayer, turnout figure revisions, ECI's position and numbers, 24 May order, 25 May release. Petitioner's own account.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Hands-off approach needed amid polls: SC on plea seeking voter turnout data from each booth",
+          "outlet": "Scroll",
+          "date": "2024-05-24",
+          "url": "https://scroll.in/latest/1068303/scroll_in",
+          "type": "news",
+          "supports": "Bench, 24 May order, ECI's affidavit arguments, relisting after vacation.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Association for Democratic Reforms v. Election Commission of India, 2024 INSC 341 (26 April 2024)",
+          "outlet": "Supreme Court of India",
+          "date": "2024-04-26",
+          "url": "https://api.sci.gov.in/supremecourt/2023/10857/10857_2023_2_1501_52646_Judgement_26-Apr-2024.pdf",
+          "type": "court",
+          "supports": "Petitioners disclaimed malice; 100% count rejected; 26 Rule 49MA complaints, no mismatch; para 76 directions on SLU sealing and 5% chip checks.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "What is the Form 17C petition in the Supreme Court all about?",
+          "outlet": "Supreme Court Observer",
+          "date": "2024-05-01",
+          "url": "https://www.scobserver.in/journal/what-is-the-form-17c-petition-in-the-supreme-court-all-about/",
+          "type": "news",
+          "supports": "ECI's 'mala fide' affidavit wording, the 'one to two percent' ECI figure for the turnout gap, and the 25 May release quote.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2023/10857/10857_2023_2_1501_52646_Judgement_26-Apr-2024.pdf",
+          "caption": "VVPAT judgment of 26 April 2024. Para 76 sets the 45-day sealing and 5% microcontroller verification.",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "maharashtra-voter-roll-growth-between-polls-2024",
+          "why": "Same Form 17C argument used in the EC's Maharashtra reply"
+        }
+      ],
+      "tags": [
+        "form-17c",
+        "turnout-data",
+        "vvpat",
+        "adr",
+        "lok-sabha-2024"
+      ]
+    },
+    {
+      "id": "poll-footage-rule-93-change-and-45-day-destruction",
+      "chapter": "rigging-referee",
+      "headline": "Court ordered one petitioner's poll papers. Rules tightened 11 days later.",
+      "dek": "On 9 December 2024 the Punjab and Haryana High Court ordered the commission to give one petitioner polling-station videos and Form 17C. On 20 December the government amended Rule 93(2)(a). In May 2025 the commission cut footage storage to 45 days.",
+      "dateStart": "2024-12-09",
+      "dateEnd": "2026-02",
+      "where": "National; Haryana; Delhi",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Supreme Court challenge unresolved in latest sources; Delhi footage reported destroyed.",
+      "whatHappened": [
+        {
+          "text": "On 9 December 2024 the Punjab and Haryana High Court told the commission to give advocate Mehmood Pracha videography, CCTV footage and Form 17C for a Haryana polling station within six weeks. The commission argued he was not a candidate.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 20 December 2024 the Law Ministry, in consultation with the commission, added \"as specified in these rules\" to Rule 93(2)(a). Only papers named in the rules stay open to the public. An official called the court order the trigger.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Jairam Ramesh challenged the change in the Supreme Court. On 17 April 2025 a bench of CJI Sanjiv Khanna and Justice Sanjay Kumar gave the Union and the EC more time. LiveLaw reported two weeks, Tribune three.",
+          "sources": [
+            "s4",
+            "s6"
+          ]
+        },
+        {
+          "text": "On 30 May 2025 the commission told state officers to keep polling videos and photos for 45 days and destroy them if no election petition is filed. Earlier rules said three months to a year. It cited social media misuse.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "In November 2025 the commission told the Delhi High Court the 2024 Lok Sabha CCTV footage for Delhi had been destroyed under the 30 May guidelines. The court gave no interim relief because Pracha had not challenged the circular.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "A September 2026 RTI reply said no record of CCTV or video requests over five years was available, The Wire reported on 13 October 2026. The commission had cited heavy demand for restricting access.",
+          "sources": [
+            "s7"
+          ]
+        },
+        {
+          "text": "The Supreme Court directed in January 2025 that polling-station videos be preserved securely, The Wire reported.",
+          "sources": [
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "A commission official said it got many requests, including under RTI, for random documents and booth CCTV, and had planned to regulate access. The 45-day letter says footage is not required by law, is an internal tool, and was being misused to spread malicious narratives. Footage is kept if an election petition is filed.",
+        "sources": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      },
+      "verdict": "A court ordered one petitioner's papers, and 11 days later the public-access rule was rewritten, though an official said the plan predated the order. Storage was then cut to 45 days, and the commission says the 2024 Delhi footage is gone.",
+      "timeline": [
+        {
+          "date": "2024-12-09",
+          "kind": "verdict",
+          "text": "High Court orders footage and Form 17C given to Pracha.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-12-20",
+          "kind": "law",
+          "text": "Rule 93(2)(a) amended to limit public inspection.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-04-17",
+          "kind": "event",
+          "text": "Supreme Court gives Union and EC more time on Ramesh's challenge.",
+          "source": "s4"
+        },
+        {
+          "date": "2025-05-30",
+          "kind": "law",
+          "text": "Commission orders footage destroyed after 45 days.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-11-13",
+          "kind": "denial",
+          "text": "Commission tells Delhi High Court 2024 Delhi footage destroyed.",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "p-mehmood-pracha",
+        "p-jairam-ramesh",
+        "i-eci",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Centre changes election conduct rules days after HC tells EC to provide poll documents to petitioner",
+          "outlet": "Scroll",
+          "date": "2024-12-21",
+          "url": "https://scroll.in/latest/1077066/centre-changes-election-conduct-rules-days-after-hc-tells-ec-to-provide-poll-documents-to-petitioner",
+          "type": "news",
+          "supports": "9 December HC order, 20 December amendment with old and new text, official rationale, reactions.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Citing misuse, EC cuts storage time of polling videos, photos to 45 days",
+          "outlet": "Scroll",
+          "date": "2025-06-20",
+          "url": "https://scroll.in/latest/1083683/scroll_in",
+          "type": "news",
+          "supports": "30 May 2025 letter: 45-day retention, reasons given, earlier three-to-twelve-month rule.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "CCTV footage of 2024 LS polls in Delhi destroyed: ECI; Congress alleges vote theft cover-up",
+          "outlet": "National Herald",
+          "date": "2025-11-13",
+          "url": "https://www.nationalheraldindia.com/politics/cctv-footage-of-2024-ls-polls-in-delhi-destroyed-eci-congress-alleges-vote-theft-cover-up",
+          "type": "news",
+          "supports": "ECI statement to Delhi High Court, Justice Mini Pushkarna's order, next hearing 13 February 2026.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Supreme Court gives time to Union, ECI for response on challenge to Conduct of Election Rules",
+          "outlet": "LiveLaw",
+          "date": "2025-04-17",
+          "url": "https://www.livelaw.in/amp/top-stories/supreme-court-gives-time-to-union-eci-for-response-on-challenge-to-conduct-of-election-rules-289682",
+          "type": "news",
+          "supports": "Jairam Ramesh v. Union of India, W.P.(C) 18/2025; 17 April 2025 hearing; two weeks to reply.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Election rules tweaking: SC gives 3 more weeks to EC to respond to Jairam Ramesh's PIL",
+          "outlet": "The Tribune",
+          "date": "2025-04-17",
+          "url": "https://www.tribuneindia.com/news/india/election-rules-tweaking-sc-gives-3-more-weeks-to-ec-to-respond-to-jairam-rameshs-pil",
+          "type": "news",
+          "supports": "17 April 2025 hearing: Supreme Court gave the Union and EC three more weeks; matter posted for hearing in July.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "ECI Restricts Electoral CCTV Access Citing 'Overwhelming Demand', But Admits Zero Records In RTI",
+          "outlet": "The Wire",
+          "date": "2026-10-13",
+          "url": "https://m.thewire.in/article/politics/eci-restricts-electoral-cctv-access-citing-overwhelming-demand-but-admits-zero-records-in-rti/amp",
+          "type": "news",
+          "supports": "ECI's Sept 2026 RTI reply (to Kanhaiya Kumar): no record of CCTV request numbers over five years; January 2025 SC direction to preserve polling-station videos.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "rti"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "mahadevapura-voter-roll-allegation-and-ec-reply-2025",
+          "why": "EC told Rahul footage is kept only 45 days"
+        }
+      ],
+      "tags": [
+        "cctv",
+        "rule-93",
+        "form-17c",
+        "footage-destroyed",
+        "transparency",
+        "pracha"
+      ]
+    },
+    {
+      "id": "bihar-sir-2025-65-lakh-names-supreme-court",
+      "chapter": "rigging-referee",
+      "headline": "Bihar's SIR cut 65 lakh names in draft. Supreme Court upheld it.",
+      "dek": "The Election Commission ordered a Special Intensive Revision (SIR) of Bihar's voter list on 24 June 2025, months before the state election. The August draft left out about 65 lakh names. The Supreme Court ordered the list of deletions published, then upheld the exercise on 27 May 2026.",
+      "dateStart": "2025-06-24",
+      "dateEnd": "2026-05-27",
+      "where": "Bihar",
+      "evidence": "court",
+      "outcome": "partial-action",
+      "outcomeText": "SIR upheld 27 May 2026; doubtful-citizenship deletions go to a competent authority.",
+      "whatHappened": [
+        {
+          "text": "On 24 June 2025 the commission announced the SIR in Bihar before the November election. Electors not on the 2003 roll had to submit forms and documents. Its list of 11 accepted documents excluded Aadhaar and the voter ID card.",
+          "sources": [
+            "s1",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "The 1 August 2025 draft roll left out 65.6 lakh names. The commission said 22 lakh were dead, 36 lakh had moved permanently or could not be traced, and 7 lakh were duplicates.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 14 August 2025 the Supreme Court ordered the commission to publish a district-wise list of the roughly 65 lakh deleted names with a reason for each. It allowed Aadhaar and voter ID with claims.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The final roll of 30 September 2025 had 7.42 crore electors, down from 7.89 crore. After scrutiny, 21.53 lakh were added back and 3.66 lakh more deleted. At least 47 lakh voters were excluded.",
+          "sources": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 27 May 2026 the Supreme Court, in a judgment by CJI Surya Kant, held the SIR lawful under Section 21(3) of the RP Act and Article 324 and proportionate. The commission may make a limited enquiry into citizenship, but it cannot treat the result as final.",
+          "sources": [
+            "s5",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "The court said Aadhaar had been added as an accepted document by its 8 September 2025 order. It told the commission to refer, within 4 weeks, names deleted from the 2003 roll as non-citizens to the competent authority, and to restore anyone found to be a citizen.",
+          "sources": [
+            "s5",
+            "s3"
+          ]
+        },
+        {
+          "text": "Newslaundry sampled 200 booths in 58 constituencies and interviewed 17 booth officers. It reported 324 to 641 deletions per booth, with officers deciding deaths and moves from their own knowledge. A sample, not an audit.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "Newslaundry's booth data from 90,712 booths found 41 of the 64 seats with over 30,000 deletions were NDA-held. It said the data cannot show whom the deletions hit politically.",
+          "sources": [
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The commission said the SIR is an electoral verification exercise and not a citizenship determination, defended its 11-document list, and attributed the draft deletions to deaths, permanent migration and duplicate entries. The Supreme Court agreed it has the power to run an SIR.",
+        "sources": [
+          "s1",
+          "s2",
+          "s3",
+          "s5"
+        ]
+      },
+      "verdict": "Tens of lakhs of names came off a roll months before an election, and it took a Supreme Court order to make the commission publish who was removed and why. The court upheld the exercise and left the citizenship cases to a limited enquiry and judicial review.",
+      "timeline": [
+        {
+          "date": "2025-06-24",
+          "kind": "law",
+          "text": "Commission orders SIR in Bihar.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-08-01",
+          "kind": "report",
+          "text": "Draft roll excludes 65.6 lakh names.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-08-14",
+          "kind": "verdict",
+          "text": "Supreme Court orders publication of deleted names with reasons.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-09-30",
+          "kind": "report",
+          "text": "Final roll published; at least 47 lakh excluded.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-05-27",
+          "kind": "verdict",
+          "text": "Supreme Court upholds the SIR and orders referral of citizenship cases.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-gyanesh-kumar",
+        "i-eci",
+        "i-supreme-court",
+        "i-adr",
+        "party-rjd",
+        "party-inc"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Democracy prevails: Opposition on SC direction to publish list of deleted voters in Bihar rolls",
+          "outlet": "Scroll",
+          "date": "2025-08-15",
+          "url": "https://scroll.in/latest/1085570/scroll_in",
+          "type": "news",
+          "supports": "14 August 2025 order, 65 lakh figure and EC's breakdown, 11 documents excluding Aadhaar and EPIC.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "SC upholds special intensive revision of voter rolls, says exercise advances free and fair polls",
+          "outlet": "Scroll",
+          "date": "2026-05-27",
+          "url": "https://scroll.in/latest/1093140/scroll_in",
+          "type": "news",
+          "supports": "27 May 2026 verdict, bench, at least 47 lakh excluded, referral within four weeks, SIR in 13 states and West Bengal figures.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Supreme Court backs Bihar SIR exercise, upholds ECI's powers to purify electoral rolls",
+          "outlet": "Supreme Court Observer",
+          "date": "2026-05-27",
+          "url": "https://www.scobserver.in/reports/supreme-court-backs-bihar-sir-exercise-upholds-ecis-powers-to-purify-electoral-rolls/",
+          "type": "news",
+          "supports": "Holdings, directions on deleted names, Aadhaar added as a document, petitioners' arguments.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Must know: whose votes may be counted, Supreme Court upholds SIR in Bihar",
+          "outlet": "The Leaflet",
+          "date": "2026-05-27",
+          "url": "https://theleaflet.in/leaflet-reports/must-know-whose-votes-may-be-counted-supreme-court-upholds-the-validity-of-special-intensive-revision-of-electoral-rolls-in-bihar",
+          "type": "news",
+          "supports": "Draft excluded nearly 65 lakh; 21.53 lakh added and 3.66 lakh deleted after scrutiny; final roll 7.42 crore from 7.89 crore.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Association for Democratic Reforms v. Election Commission of India, 2026 INSC 564 (judgment of 27 May 2026, W.P.(C) 674, 676, 719, 855 of 2025 and others)",
+          "outlet": "Supreme Court of India",
+          "date": "2026-05-27",
+          "url": "https://api.sci.gov.in/supremecourt/2025/35785/35785_2025_1_1501_71617_Judgement_27-May-2026.pdf",
+          "type": "court",
+          "supports": "CJI Surya Kant's judgment: SIR lawful under Section 21(3) RP Act and Article 324, proportionate; limited citizenship enquiry; referral to competent authority within 4 weeks; Aadhaar added by order of 8 September 2025.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "How booth-level officers in Bihar are deleting voters arbitrarily",
+          "outlet": "Newslaundry",
+          "date": "2025-09-13",
+          "url": "https://www.newslaundry.com/2025/09/13/how-booth-level-officers-in-bihar-are-deleting-voters-arbitrarily",
+          "type": "news",
+          "supports": "Sample of 200 booths and 17 BLO interviews: deletions per booth and BLOs deciding deaths and moves from their own knowledge.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s7",
+          "title": "When Bihar deleted 65 lakh voters, NDA seats saw heaviest cuts",
+          "outlet": "Newslaundry",
+          "date": "2025-09-05",
+          "url": "https://www.newslaundry.com/amp/story/2025%2F09%2F05%2Fwhen-bihar-deleted-65-lakh-voters-nda-seats-saw-heaviest-cuts",
+          "type": "news",
+          "supports": "Booth-level data from 90,712 booths: 64 of 243 seats had over 30,000 deletions, 41 NDA-held. Says data cannot show voters' affiliation.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Chief_Election_Commissioner_of_India,_Sh._Gyanesh_Kumar.jpg?width=640",
+          "caption": "Chief Election Commissioner Gyanesh Kumar, who headed the commission during the Bihar SIR.",
+          "credit": "Wikimedia Commons / Prime Minister's Office / GODL-India",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Chief_Election_Commissioner_of_India,_Sh._Gyanesh_Kumar.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "mahadevapura-voter-roll-allegation-and-ec-reply-2025",
+          "why": "Same month: Rahul Gandhi's roll allegations"
+        },
+        {
+          "to": "p-gyanesh-kumar",
+          "why": "CEC during the SIR"
+        }
+      ],
+      "tags": [
+        "bihar",
+        "sir",
+        "voter-list",
+        "deletions",
+        "supreme-court",
+        "2025"
+      ]
+    },
+    {
+      "id": "mahadevapura-voter-roll-allegation-and-ec-reply-2025",
+      "chapter": "rigging-referee",
+      "headline": "Rahul Gandhi alleged 1 lakh fake voter entries in one Bengaluru segment.",
+      "dek": "On 7 August 2025 Rahul Gandhi said 1,00,250 votes were stolen in Karnataka's Mahadevapura segment, which Congress lost by over 1,14,000 votes in 2024. The Election Commission called the claims misleading and asked him to sign a sworn declaration. These are allegations, not findings.",
+      "dateStart": "2025-08-07",
+      "dateEnd": "2025-08-25",
+      "where": "Karnataka",
+      "evidence": "allegation",
+      "outcome": "pending",
+      "outcomeText": "Police complaint case filed Nov 2025 against unidentified officials; no ECI finding.",
+      "whatHappened": [
+        {
+          "text": "On 7 August 2025 Rahul Gandhi said Congress lost Mahadevapura by over 1,14,000 votes and that 1,00,250 votes were stolen: 11,965 duplicates, 40,009 fake or invalid addresses, 10,452 bulk addresses, 4,132 invalid photos and 33,692 Form 6 misuses.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "He said finding this took Congress over six months because the rolls are not machine-readable. He demanded machine-readable rolls and booth CCTV footage.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The commission called the claims misleading and asked him to sign a declaration under the Registration of Electors Rules, 1960, submitted to the Karnataka chief electoral officer, so proceedings could start.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "ThePrint visited House no. 35, which Gandhi said had 80 voters. A booth-level officer said 80 are registered but far fewer live there, and 17 people were traced to the address. Names of movers are marked shifted, not deleted.",
+          "sources": [
+            "s2",
+            "s7"
+          ]
+        },
+        {
+          "text": "On 17 August 2025 the Chief Election Commissioner told Gandhi to file an affidavit within seven days or apologise. On 25 August, with no declaration filed, an EC official said state electoral officers would take no further action.",
+          "sources": [
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "text": "On 24 November 2025 Whitefield police registered a case on a complaint by Congress block leader Y. Vinoda, against unidentified officials. Police said they were verifying the documents.",
+          "sources": [
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The commission said the claims were misleading and unsworn, and that reviewing CCTV from about a lakh booths would take about a lakh days. Footage is kept only if an election petition is filed within 45 days. Congress filed few appeals during the 2024 roll revision, the commission said. The BJP said the registrations belonged to rented-chawl residents and house helps.",
+        "sources": [
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5"
+        ]
+      },
+      "verdict": "Congress put specific numbers on the table, and the Election Commission called them misleading and demanded a sworn declaration. No declaration followed, and no official audit of the 1,00,250 count appears in the sources. A police case was registered in November 2025 against unidentified officials.",
+      "timeline": [
+        {
+          "date": "2025-08-07",
+          "kind": "statement",
+          "text": "Gandhi presents Mahadevapura roll analysis; EC asks for a declaration.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-08-08",
+          "kind": "report",
+          "text": "Officials visit House 35; most of the 80 listed voters not found.",
+          "source": "s8"
+        },
+        {
+          "date": "2025-08-17",
+          "kind": "denial",
+          "text": "CEC tells Gandhi to submit affidavit or apologise.",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "p-rahul-gandhi",
+        "p-gyanesh-kumar",
+        "i-eci",
+        "party-inc",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Elections choreographed, huge criminal fraud by Election Commission: Rahul Gandhi",
+          "outlet": "The Wire",
+          "date": "2025-08-07",
+          "url": "https://m.thewire.in/article/politics/elections-choreographed-huge-criminal-fraud-by-election-commission-rahul-gandhi/amp",
+          "type": "news",
+          "supports": "Gandhi's 7 August presentation, five categories and numbers, demands, and the commission's initial response.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Rahul's 80 voters in one home charge: what ThePrint found at House no. 35 in Mahadevapura",
+          "outlet": "ThePrint",
+          "date": "2025-08-09",
+          "url": "https://theprint.in/politics/rahuls-80-voters-in-one-home-charge-what-theprint-found-at-house-no-35-in-mahadevapura/2717544/",
+          "type": "news",
+          "supports": "Booth officer's account of 80 registered and 17 traced voters; BJP's Amit Malviya's explanation.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Submit affidavit or apologise to the nation: CEC Gyanesh Kumar to Rahul Gandhi",
+          "outlet": "The Economic Times",
+          "date": "2025-08-17",
+          "url": "https://economictimes.indiatimes.com/news/india/submit-affidavit-or-apologise-to-the-nation-cec-gyanesh-kumar-to-rahul-gandhi-over-his-voter-theft-allegations/articleshow/123345589.cms",
+          "type": "news",
+          "supports": "CEC's demand for an affidavit or an apology. Page could not be opened; seen in a Wikipedia reference list.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Sign declaration or apologise: EC shreds Rahul Gandhi's questions",
+          "outlet": "Hindustan Times",
+          "date": "2025-08-08",
+          "url": "https://www.hindustantimes.com/india-news/sign-declaration-or-apologise-ec-shreds-rahul-gandhis-5-questions-congress-bengaluru-rally-101754660845133.html",
+          "type": "news",
+          "supports": "EC's answers on declaration, CCTV for about a lakh booths, 45-day retention. Page could not be opened.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "EC's deadline ends, no affidavit from Rahul on vote chori",
+          "outlet": "The Times of India",
+          "date": "2025-08-25",
+          "url": "https://timesofindia.indiatimes.com/india/ecs-deadline-ends-no-affidavit-from-rahul-on-vote-chori/articleshow/123489670.cms",
+          "type": "news",
+          "supports": "After the seven-day deadline for Gandhi's affidavit, no signed declaration was filed; an EC official said the claims stood invalid and the CEOs would take no further action.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "FIR over 'bogus voters' in Mahadevapura; police probe electoral fraud",
+          "outlet": "Deccan Herald",
+          "date": "2025-11-24",
+          "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Ffir-over-bogus-voters-in-mahadevapura-police-probe-electoral-fraud-3808001",
+          "type": "news",
+          "supports": "Whitefield police case on a Congress complaint against unidentified officials; police verifying the documents.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Ground Report: Verifying electoral roll allegations in Bengaluru's Munnireddy Layout",
+          "outlet": "The News Minute",
+          "date": "2025-08-09",
+          "url": "https://www.thenewsminute.com/karnataka/tnm-ground-report-residents-unaware-of-80-voters-in-10-sq-ft-bengaluru-room-2",
+          "type": "news",
+          "supports": "Ground visit to Room 35: a recent migrant worker lives there, residents did not know the listed voters, room is 10-15 sq ft.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s8",
+          "title": "Mahadevapura Voter Fraud Claims: EC Officials Find No Residents at Listed Addresses",
+          "outlet": "Deccan Herald",
+          "date": "2025-08-08",
+          "url": "https://www.deccanherald.com/amp/story/india%2Fkarnataka%2Fbengaluru%2Fec-officials-find-no-one-from-80-registered-voters-in-one-room-mahadevpura-house-bengaluru-voter-list-rahul-gandhi-3672948",
+          "type": "news",
+          "supports": "Officials' informal check of House 35 on 8 Aug 2025: listed voters not found, landlord denied renting to them. Informal inquiry only.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rahul_Gandhi_(Portrait).png?width=640",
+          "caption": "Rahul Gandhi, Leader of the Opposition in the Lok Sabha.",
+          "credit": "Wikimedia Commons / Prime Minister's Office / GODL-India",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Rahul_Gandhi_(Portrait).png"
+        }
+      ],
+      "links": [
+        {
+          "to": "aland-voter-deletion-attempt-chargesheet-ex-bjp-mla",
+          "why": "Second Karnataka roll case Gandhi cited"
+        },
+        {
+          "to": "poll-footage-rule-93-change-and-45-day-destruction",
+          "why": "Why CCTV from 2024 may no longer exist"
+        }
+      ],
+      "tags": [
+        "vote-chori",
+        "mahadevapura",
+        "karnataka",
+        "voter-roll",
+        "rahul-gandhi",
+        "2025"
+      ]
+    },
+    {
+      "id": "aland-voter-deletion-attempt-chargesheet-ex-bjp-mla",
+      "chapter": "rigging-referee",
+      "headline": "Aland: police allege bid to delete 5,994 voters. Ex-BJP MLA chargesheeted.",
+      "dek": "Before Karnataka's 2023 election, 6,018 forms sought deletion of voters in Aland. A police team under the Karnataka government chargesheeted ex-BJP MLA Subhash Guttedar and six others in December 2025. They deny it. The Election Commission says it cooperated.",
+      "dateStart": "2023-02",
+      "dateEnd": "2025-12",
+      "where": "Karnataka",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Anticipatory bail granted 31 October; no court finding; accused deny charges.",
+      "whatHappened": [
+        {
+          "text": "In the 2023 Aland election Congress's B.R. Patil beat BJP's Subhash Guttedar. The returning officer filed a police complaint after Patil raised alarm in February 2023. It said 5,994 of 6,018 deletion forms were forged.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "In early 2025 the Karnataka CID wrote at least four times to the state election office for IP addresses, ports, OTP details and a certificate. The office forwarded the requests to the commission on 4 February and 14 March.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The commission said no one can delete a vote online and none happens without a hearing. It admitted unsuccessful attempts in 2023 and an FIR. Congress's Priyank Kharge and B.R. Patil said it was twisting facts.",
+          "sources": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "Karnataka formed a Special Investigation Team (SIT). By 23 October 2025 it was reported to allege Rs 80 was paid per deleted name, Rs 4.8 lakh for 6,018 names. Guttedar denied any role.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 13 December 2025 the SIT filed a chargesheet in Bengaluru against seven people, including Guttedar and his son Harshanand. It alleges OTPs were supplied by Bapi Adya of West Bengal.",
+          "sources": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "text": "The special court for elected representatives in Bengaluru granted Guttedar and his son anticipatory bail on 31 October, The News Minute reported. The accused deny the charges.",
+          "sources": [
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The commission said no member of the public can delete votes online, no deletion occurs without a hearing, and the Karnataka chief electoral officer gave all details to the Kalaburagi police. Guttedar's side says the case is false. The SIT was set up by Karnataka's Congress government.",
+        "sources": [
+          "s1",
+          "s3",
+          "s4"
+        ]
+      },
+      "verdict": "A police team alleges an organised effort to erase 5,994 voters in one constituency and names a former BJP MLA. No court has found anyone guilty, and the accused deny the charges. The commission says it cooperated, though CID requests were still being forwarded to it in March 2025.",
+      "timeline": [
+        {
+          "date": "2023-02",
+          "kind": "probe",
+          "text": "Patil's complaints lead to a returning-officer FIR over deletion forms.",
+          "source": "s3"
+        },
+        {
+          "date": "2025-01-16",
+          "kind": "probe",
+          "text": "CID writes first of four letters seeking IP and OTP data.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-03-14",
+          "kind": "event",
+          "text": "State election office again asks the commission about CID requests.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-10-23",
+          "kind": "report",
+          "text": "SIT reportedly alleges Rs 80 per deleted name.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-12-13",
+          "kind": "chargesheet",
+          "text": "SIT files 22,000-page chargesheet naming ex-BJP MLA Guttedar.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-subhash-guttedar",
+        "p-br-patil",
+        "p-priyank-kharge",
+        "p-rahul-gandhi",
+        "i-eci",
+        "party-bjp",
+        "party-inc"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Aland voter fraud: what Karnataka CID asked EC but did not receive",
+          "outlet": "The Wire",
+          "date": "2025-09-19",
+          "url": "https://m.thewire.in/article/government/aland-voter-fraud-what-karnataka-cid-asked-ec-but-did-not-receive",
+          "type": "news",
+          "supports": "CID's requests, at least four letters in January and February 2025, CEO's forwarding on 4 February and 14 March, EC's X post.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Rs 80 per deletion: Aland SIT probe backs Congress vote theft charge",
+          "outlet": "The Wire",
+          "date": "2025-10-23",
+          "url": "https://m.thewire.in/article/government/rs-80-per-deletion-aland-sit-probe-backs-congress-vote-theft-charge",
+          "type": "news",
+          "supports": "SIT allegations of Rs 80 per deletion, 6,018 and 5,994 figures, 2023 result and margin, Guttedar's denial. Police claims, not findings.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Congress leaders accuse ECI of twisting facts in Aland voter fraud row",
+          "outlet": "The News Minute",
+          "date": "2025-09-19",
+          "url": "https://www.thenewsminute.com/amp/story/karnataka/cong-leaders-priyank-kharge-br-patil-accuse-eci-of-twisting-facts-in-aland-voter-fraud-row",
+          "type": "news",
+          "supports": "EC's statement, admission of 2023 attempts and FIR, RO's complaint about 5,994 of 6,018 forms, Congress rebuttal.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "SIT files charge sheet in vote theft case, names ex-BJP MLA, son, 5 others",
+          "outlet": "ThePrint",
+          "date": "2025-12-13",
+          "url": "https://theprint.in/india/sit-files-charge-sheet-in-vote-theft-case-names-ex-bjp-mla-son-5-others/2804920",
+          "type": "news",
+          "supports": "Chargesheet of 13 December 2025, seven accused, 5,994 voters, OTP bypass allegation, Harshanand Guttedar's denial. Allegations only.",
+          "checked": false
+        },
+        {
+          "id": "s5",
+          "title": "4 Accused In Aland Voter Fraud Case Succeeded In Getting Wrongful Deletion Of 5994 Voter Names Using ECI Portal, Says SIT Charge Sheet",
+          "outlet": "Deccan Chronicle",
+          "date": "2025-12-13",
+          "url": "https://www.deccanchronicle.com/southern-states/karnataka/4-accused-in-aland-voter-fraud-case-succeeded-in-getting-wrongful-deletion-of-5994-voter-names-using-eci-portal-says-sit-charge-sheet-1924065",
+          "type": "news",
+          "supports": "Chargesheet quotes: 5,994 omissions from 6,018 applications, 9 Dec 2022 to 20 Feb 2023, OTPs supplied by accused Bipa Adya.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s6",
+          "title": "Aland vote fraud: Ex BJP MLA and son prime accused in chargesheet",
+          "outlet": "The News Minute",
+          "date": "2025-12-13",
+          "url": "https://www.thenewsminute.com/karnataka/aland-vote-fraud-ex-bjp-mla-and-son-prime-accused-in-chargesheet",
+          "type": "news",
+          "supports": "Anticipatory bail for Guttedar and son on 31 October from the special court in Bengaluru; Rs 80 per application.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "mahadevapura-voter-roll-allegation-and-ec-reply-2025",
+          "why": "Part of Gandhi's 2025 roll-fraud campaign"
+        }
+      ],
+      "tags": [
+        "aland",
+        "karnataka",
+        "voter-deletion",
+        "chargesheet",
+        "sit",
+        "2025"
+      ]
+    },
+    {
+      "id": "maharashtra-voter-roll-growth-between-polls-2024",
+      "chapter": "rigging-referee",
+      "headline": "EC's own data: Maharashtra net-added 40.81 lakh voters between two polls.",
+      "dek": "Between the April-May 2024 Lok Sabha polls and the 20 November assembly poll, the Election Commission's own figures, as reported by Scroll and Free Press Journal, show 48.81 lakh electors added and 8 lakh deleted. Congress says the roll grew too much. The commission says there were no arbitrary additions or deletions.",
+      "dateStart": "2024-11",
+      "dateEnd": "2025-02",
+      "where": "Maharashtra",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "EC rejected the claims; promised a written reply in Feb 2025; no audit found.",
+      "whatHappened": [
+        {
+          "text": "In a 29 November 2024 letter Congress said about 47 lakh voters were added between July and November and 76 lakh votes were cast in the last hour. The ruling alliance went on to win 230 of 288 seats.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 24 December 2024 the commission gave figures between the Lok Sabha and assembly polls: 48,81,620 added, 8,00,391 deleted, net 40,81,229. Of those added, 8,72,094 were aged 18 to 19 and 17,74,514 were 20 to 29.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The commission said only six constituencies, not 50, had additions over 50,000, and no bulk deletions occurred. It called treating the 5 pm turnout as final a misconception and said Form 17C copies go to candidates' agents at the booth.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 7 February 2025 Rahul Gandhi said about 39 lakh were added in roughly five months, against 32 lakh in the five years before the Lok Sabha polls. The commission said it would reply in writing with full facts.",
+          "sources": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "text": "The Wire's analysis of the same EC data found uneven growth: Dombivali 13.8 per cent, Kalyan 10.3 per cent, Thane 6.9 per cent.",
+          "sources": [
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The commission said there were no arbitrary additions or deletions, an average of 2,779 electors per constituency were deleted for death, shifting and duplicates with party representatives present, and altering turnout was impossible because Form 17C goes to candidates' agents.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "The commission's own figures show a net addition of 40.81 lakh voters between the two polls. Congress says that growth is too large. The commission says the additions were not arbitrary, and Congress disputes that.",
+      "timeline": [
+        {
+          "date": "2024-11-23",
+          "kind": "event",
+          "text": "Assembly results declared; ruling Mahayuti alliance wins.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-11-29",
+          "kind": "statement",
+          "text": "Congress writes to EC alleging roll and turnout irregularities.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-12-24",
+          "kind": "report",
+          "text": "EC gives figures: 40.81 lakh net added; rejects claims.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-02-07",
+          "kind": "statement",
+          "text": "Rahul Gandhi repeats claim; EC promises written reply.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-rahul-gandhi",
+        "p-rajiv-kumar",
+        "i-eci",
+        "party-inc",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "EC rejects Congress allegations of arbitrary addition, deletion of voters in Maharashtra",
+          "outlet": "Scroll",
+          "date": "2024-12-24",
+          "url": "https://scroll.in/latest/1077180/scroll_in",
+          "type": "news",
+          "supports": "Congress letter of 29 November, EC's reply of 24 December: six constituencies, deletions average, 5 pm turnout, Form 17C.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Maharashtra Assembly Elections 2024: EC dismisses Congress allegations of arbitrary voter additions",
+          "outlet": "Free Press Journal",
+          "date": "2024-12-25",
+          "url": "https://www.freepressjournal.in/mumbai/maharashtra-assembly-elections-2024-ec-dismisses-congress-allegations-of-arbitrary-voter-additions-in-polls",
+          "type": "news",
+          "supports": "EC figures: 48,81,620 added, 8,00,391 deleted, net 40,81,229, age-group breakdown, period between the two polls.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "EC must explain how Maharashtra has more registered voters than adult population: Rahul Gandhi",
+          "outlet": "Scroll",
+          "date": "2025-02-07",
+          "url": "https://scroll.in/latest/1078892/scroll_in",
+          "type": "news",
+          "supports": "Gandhi's 7 February claims: 39 lakh vs 32 lakh, Kamthi, demand for rolls; EC to respond in writing.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "More voters than entire voting population of state: Rahul Gandhi alleges discrepancy in Maharashtra polls, EC responds",
+          "outlet": "Free Press Journal",
+          "date": "2025-02-07",
+          "url": "https://www.freepressjournal.in/amp/india/more-voters-than-entire-voting-population-of-state-rahul-gandhi-alleges-discrepancy-in-maharashtra-polls-ec-responds",
+          "type": "news",
+          "supports": "Gandhi's claims and the commission's one-line reply promising a written response.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "#CheckForYourself: Anatomy of the 40-Lakh Voter Surge in Maharashtra",
+          "outlet": "The Wire",
+          "date": "2025-08-24",
+          "url": "https://m.thewire.in/article/government/checkforyourself-anatomy-of-the-40-lakh-voter-surge-in-maharashtra",
+          "type": "news",
+          "supports": "District and constituency breakdown of the EC's own roll data: Dombivali 13.8%, Kalyan 10.3%, Thane 6.9%; young first-time voters among additions.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "form-17c-turnout-data-and-vvpat-ruling-2024",
+          "why": "EC again relies on Form 17C being with agents"
+        },
+        {
+          "to": "mahadevapura-voter-roll-allegation-and-ec-reply-2025",
+          "why": "Same allegation line, later in 2025"
+        }
+      ],
+      "tags": [
+        "maharashtra",
+        "voter-roll",
+        "assembly-2024",
+        "electors",
+        "turnout"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "p-anil-masih",
+      "name": "Anil Masih",
+      "type": "person",
+      "role": "Presiding officer of the January 2024 Chandigarh mayor election; nominated municipal councillor."
+    },
+    {
+      "id": "p-kuldeep-kumar",
+      "name": "Kuldeep Kumar",
+      "type": "person",
+      "party": "party-aap",
+      "role": "AAP councillor and joint AAP-Congress candidate declared Chandigarh mayor by the Supreme Court."
+    },
+    {
+      "id": "p-manoj-sonkar",
+      "name": "Manoj Kumar Sonkar",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP candidate declared Chandigarh mayor on 30 January 2024; resigned 20 February 2024."
+    },
+    {
+      "id": "p-mukesh-dalal",
+      "name": "Mukesh Dalal",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP candidate elected unopposed from Surat in April 2024."
+    },
+    {
+      "id": "p-nilesh-kumbhani",
+      "name": "Nilesh Kumbhani",
+      "type": "person",
+      "party": "party-inc",
+      "role": "Congress candidate in Surat whose nomination was rejected in April 2024."
+    },
+    {
+      "id": "p-akshay-kanti-bam",
+      "name": "Akshay Kanti Bam",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Congress candidate in Indore who withdrew and joined BJP on 29 April 2024."
+    },
+    {
+      "id": "p-jairam-ramesh",
+      "name": "Jairam Ramesh",
+      "type": "person",
+      "party": "party-inc",
+      "role": "Congress general secretary (communications); called Surat match-fixing and challenged the Rule 93 change."
+    },
+    {
+      "id": "p-jitu-patwari",
+      "name": "Jitu Patwari",
+      "type": "person",
+      "party": "party-inc",
+      "role": "Madhya Pradesh Congress president in 2024."
+    },
+    {
+      "id": "p-ashok-lavasa",
+      "name": "Ashok Lavasa",
+      "type": "person",
+      "role": "Election Commissioner 2018 to 2020; dissented on poll-code clearances for Modi and Shah in 2019.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Shri_Ashok_Lavasa_taking_charge_as_the_New_Election_Commissioner_of_India,_in_New_Delhi_on_January_23,_2018.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Election Commission of India / GODL-India"
+    },
+    {
+      "id": "p-sunil-arora",
+      "name": "Sunil Arora",
+      "type": "person",
+      "role": "Chief Election Commissioner during the 2019 Lok Sabha election."
+    },
+    {
+      "id": "p-arun-goel",
+      "name": "Arun Goel",
+      "type": "person",
+      "role": "Retired IAS officer appointed Election Commissioner on 18 November 2022; resigned 9 March 2024."
+    },
+    {
+      "id": "p-rajiv-kumar",
+      "name": "Rajiv Kumar",
+      "type": "person",
+      "role": "Chief Election Commissioner from May 2022 to February 2025, including the 2024 elections."
+    },
+    {
+      "id": "p-gyanesh-kumar",
+      "name": "Gyanesh Kumar",
+      "type": "person",
+      "role": "Election Commissioner from 14 March 2024; Chief Election Commissioner during the 2025 Bihar SIR.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Chief_Election_Commissioner_of_India,_Sh._Gyanesh_Kumar.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Prime Minister's Office / GODL-India"
+    },
+    {
+      "id": "p-adhir-ranjan-chowdhury",
+      "name": "Adhir Ranjan Chowdhury",
+      "type": "person",
+      "party": "party-inc",
+      "role": "Congress leader in the Lok Sabha; sat on the March 2024 panel that picked two election commissioners."
+    },
+    {
+      "id": "p-jp-nadda",
+      "name": "J.P. Nadda",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP president in 2024; received the Election Commission's notice over Modi's Banswara speech."
+    },
+    {
+      "id": "p-mehmood-pracha",
+      "name": "Mehmood Pracha",
+      "type": "person",
+      "role": "Advocate whose petitions led to the Haryana footage order and the Delhi footage case."
+    },
+    {
+      "id": "p-subhash-guttedar",
+      "name": "Subhash Guttedar",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Former BJP MLA from Aland, named first accused in the December 2025 Aland chargesheet; denies it."
+    },
+    {
+      "id": "p-br-patil",
+      "name": "B.R. Patil",
+      "type": "person",
+      "party": "party-inc",
+      "role": "Congress MLA from Aland, elected in 2023; filed the early complaints about deletion forms."
+    },
+    {
+      "id": "p-priyank-kharge",
+      "name": "Priyank Kharge",
+      "type": "person",
+      "party": "party-inc",
+      "role": "Karnataka Congress minister who disputed the Election Commission's account of the Aland case."
+    },
+    {
+      "id": "i-adr",
+      "name": "Association for Democratic Reforms",
+      "type": "institution",
+      "role": "Election-reform NGO; petitioner in the VVPAT, Form 17C and Bihar SIR cases."
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "Arun Goel was later made India's ambassador to Croatia (a post-resignation reward).",
+      "whatWasFound": "Wikipedia says he was named ambassador to Croatia in 2024, citing The Hindu and ANI from 7 September 2024. I could not open either page (blocked), and the appointment date differs between the two. Not used in any case.",
+      "sources": [
+        "https://www.thehindu.com/news/national/arun-goel-appointed-indias-next-ambassador-to-croatia/article68617501.ece"
+      ]
+    },
+    {
+      "claim": "Why Arun Goel resigned in March 2024.",
+      "whatWasFound": "The Tribune said it was not immediately known. Other outlets reported personal reasons, but I could not open them. No official reason is documented in the sources I read.",
+      "sources": [
+        "https://www.tribuneindia.com/news/india/election-commissioner-arun-goel-resigns-ahead-of-lok-sabha-election-598901"
+      ]
+    },
+    {
+      "claim": "The Income Tax notices to Ashok Lavasa's family were retaliation for his dissent.",
+      "whatWasFound": "The sequence is documented: dissent in May 2019, notices in September 2019. No source I read shows an official link, and Lavasa's family denied wrongdoing in other coverage I could not open. The case states the sequence only.",
+      "sources": [
+        "https://scroll.in/latest/970709/ashok-lavasa-resigns-as-election-commissioner-to-join-asian-development-bank-say-reports"
+      ]
+    },
+    {
+      "claim": "Congress's promised court challenge to the rejection of Nilesh Kumbhani's Surat nomination.",
+      "whatWasFound": "Congress said it would go to the High Court. I found no report that a petition was filed or decided. I also did not verify the proposers' affidavits independently or any later whereabouts of Kumbhani.",
+      "sources": [
+        "https://scroll.in/latest/1066930/scroll_in"
+      ]
+    },
+    {
+      "claim": "Indore 2024 result, NOTA campaign and any action on the Bam attempted-murder case after he joined BJP.",
+      "whatWasFound": "Not checked. Only the withdrawal, the 24 April court order adding Section 307, and the High Court's anticipatory bail were sourced.",
+      "sources": [
+        "https://scroll.in/article/1067240/days-after-attempt-to-murder-charge-added-to-17-year-old-case-indore-congress-candidate-backed-out"
+      ]
+    },
+    {
+      "claim": "Whether the Election Commission ever issued a final decision on the Banswara speech complaint.",
+      "whatWasFound": "The Wire (15 May 2024) reported no final decision. I found nothing later and could not search beyond that.",
+      "sources": [
+        "https://m.thewire.in/article/politics/jp-nadda-responds-to-ec-notice-defends-modis-hate-speeches"
+      ]
+    },
+    {
+      "claim": "Whether all of Anil Masih's Section 340 process was completed or any prosecution launched.",
+      "whatWasFound": "The Supreme Court ordered a show-cause notice returnable 15 March 2024. The only later report I found (The Tribune, 3 October 2026) says no penal action was reported and the municipal corporation said the decision was pending with a higher authority.",
+      "sources": [
+        "https://www.tribuneindia.com/news/chandigarh/audit-flags-delay-in-action-against-masih-over-ballot-paper-tampering-in-2024-chandigarh-mayoral-poll/"
+      ]
+    },
+    {
+      "claim": "A five-judge Constitution Bench was constituted on 5 December 2026 for the challenge to the 2023 Act.",
+      "whatWasFound": "The Supreme Court Observer case page carries one entry for this but is internally inconsistent about its own update date. Only the 23 September 2026 split and the direction to the CJI is used.",
+      "sources": [
+        "https://www.scobserver.in/cases/jaya-thakur-v-union-of-india-challenges-to-the-appointments-of-election-commissioners-act-2023-eci/"
+      ]
+    },
+    {
+      "claim": "Gyanesh Kumar was appointed Chief Election Commissioner in February 2025 over the Opposition leader's dissent.",
+      "whatWasFound": "Not sourced from a page I could open. Not used.",
+      "sources": []
+    },
+    {
+      "claim": "Parliament passed the 2023 Act on 12 December (Rajya Sabha) and 21 December (Lok Sabha); assent on 28 December.",
+      "whatWasFound": "Wikipedia gives 28 December for assent while the Supreme Court Observer page gives 29 December. The Supreme Court order confirms only that the Act took effect on 2 January 2024, which is what the case uses.",
+      "sources": [
+        "https://api.sci.gov.in/supremecourt/2024/146/146_2024_2_1501_51762_Judgement_22-Mar-2024.pdf"
+      ]
+    },
+    {
+      "claim": "Karnataka CID sent 18 letters to the Election Commission over 18 months on Aland.",
+      "whatWasFound": "This is Rahul Gandhi's figure as reported in search results. The Wire's reading of the CID file shows at least four letters to the state election office in January and February 2025 and two forwardings to the commission. The case uses the documented figures.",
+      "sources": [
+        "https://m.thewire.in/article/government/aland-voter-fraud-what-karnataka-cid-asked-ec-but-did-not-receive"
+      ]
+    },
+    {
+      "claim": "Whether the Aland deletions actually succeeded.",
+      "whatWasFound": "The Election Commission calls the 2023 attempts unsuccessful. The Wire and Karnataka Congress leaders say names were lost or targeted. The chargesheet alleges efforts to remove 5,994 voters. I could not resolve how many names were in fact removed from the roll.",
+      "sources": [
+        "https://www.thenewsminute.com/amp/story/karnataka/cong-leaders-priyank-kharge-br-patil-accuse-eci-of-twisting-facts-in-aland-voter-fraud-row"
+      ]
+    },
+    {
+      "claim": "Supreme Court on 14 October 2025 declined to order an SIT probe into Rahul Gandhi's vote chori claims.",
+      "whatWasFound": "Wikipedia cites an Indian Express report that I could not open. Not used.",
+      "sources": [
+        "https://indianexpress.com/article/legal-news/pursue-before-eci-supreme-court-refuses-to-entertain-plea-seeking-sit-probe-into-rahul-gandhis-vote-chori-allegations-10304362/"
+      ]
+    },
+    {
+      "claim": "Status of the Supreme Court challenge to the Rule 93(2)(a) change and the Delhi High Court footage case after February 2026.",
+      "whatWasFound": "Last confirmed: Supreme Court hearing on 17 April 2025 (response time given); Delhi High Court next date 13 February 2026. Nothing later found.",
+      "sources": [
+        "https://www.livelaw.in/amp/top-stories/supreme-court-gives-time-to-union-eci-for-response-on-challenge-to-conduct-of-election-rules-289682"
+      ]
+    },
+    {
+      "claim": "The Election Commission's written reply to Rahul Gandhi's February 2025 Maharashtra adult-population claim (9.70 crore electors vs 9.54 crore).",
+      "whatWasFound": "The commission promised a written reply on 7 February 2025. I did not find the reply. The 9.54 crore figure is Congress's projection from a 2019 population commission report, not a census count.",
+      "sources": [
+        "https://theprint.in/india/ecs-total-voter-enrolment-in-maharashtra-may-be-higher-than-total-adult-population-cong/2437062"
+      ]
+    },
+    {
+      "claim": "EVM hacking or VVPAT manipulation.",
+      "whatWasFound": "No claim of EVM or VVPAT tampering is made anywhere. The only court material used is the 26 April 2024 judgment, in which petitioners disclaimed any allegation of malice and the court directed 45-day sealing and 5% chip verification.",
+      "sources": [
+        "https://api.sci.gov.in/supremecourt/2023/10857/10857_2023_2_1501_52646_Judgement_26-Apr-2024.pdf"
+      ]
+    },
+    {
+      "claim": "A video of the Chandigarh CCTV clip (YouTube).",
+      "whatWasFound": "The clip circulated on X and in news pages. Outlook and The Federal embeds were X posts, and AAP's press-conference videos were not found on YouTube in pages I could open. No video entry added.",
+      "sources": [
+        "https://www.outlookindia.com/national/chandigarh-mayor-polls-presiding-officer-anil-masih-new-video-cctv-ballot-tampering-aap-bjp"
+      ]
+    },
+    {
+      "claim": "Election Commission letters and notices (25 April 2024 Banswara notice, 24 December 2024 Maharashtra reply, 9 December 2024 High Court order, 20 December 2024 rule notification) as primary records",
+      "whatWasFound": "eci.gov.in loads as an app and the documents could not be read or linked; the High Court order and the 24 May 2024 Supreme Court order on Form 17C were not found on Indian Kanoon or sci.gov.in. Those cases now rest on news reports and are badged 'investigation'."
+    },
+    {
+      "claim": "Congress's 8 January 2025 claim: assembly roll of 9.70 crore electors against an adult population of 9.54 crore, from a 2019 population projection.",
+      "whatWasFound": "ThePrint page blocks automated fetch and has no Wayback copy; the 8 Jan date and the 2019 source could not be confirmed. Removed from the case."
+    },
+    {
+      "claim": "Bam told ThePrint he faced no pressure and left because Congress gave him no support.",
+      "whatWasFound": "ThePrint page is blocked to automated fetch and has no Wayback copy. Removed from the case; the claim is only Bam's own account."
+    },
+    {
+      "claim": "The EC's 25 April 2024 notice and 22 May 2024 letter to Nadda (and the Kharge letter).",
+      "whatWasFound": "Letters not located online. The 22 May ruling rests on The Wire's report of the letter's wording, cited as s4. No EC follow-up after May 2024 found in two searches (English and Hindi)."
+    },
+    {
+      "claim": "The 2023 Act was passed in December 2023, and the January 2024 stay refusal date.",
+      "whatWasFound": "Commencement (2 January 2024) is confirmed by the 22 March 2024 order. The passage date was not confirmed from a fetched source; the stay refusal is dated 5 February 2024 by the order. Case text uses those dates."
+    },
+    {
+      "claim": "Aland 2023 margin of 10,348 votes (Wire).",
+      "whatWasFound": "The vote totals the Wire gives differ by about 68 votes from that margin; the Election Commission figure was not found. Margin removed from the case."
+    },
+    {
+      "claim": "SIT searched Guttedar's premises; Harshanand says they were framed; the portal 'OTP bypass site' wording.",
+      "whatWasFound": "Not confirmed in the sources checked. Removed from the case."
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "surat-indore-2024-candidates-vanish-before-polling",
+      "lead": "Akshay Bam joined BJP after a Section 307 charge was added to a 2007 case, then got anticipatory bail: fits the washing-machine pattern (washing-machine)."
+    },
+    {
+      "from": "lavasa-dissent-modi-shah-clean-chits-2019",
+      "lead": "Income Tax notices to a dissenting commissioner's family in September 2019: agency-raj angle (agency-raj, Income Tax)."
+    },
+    {
+      "from": "chandigarh-mayor-poll-ballots-defaced-supreme-court",
+      "lead": "AAP councillors who defected to BJP after the 2024 poll and the January 2025 mayor election were not checked here (power-grab, deals)."
+    },
+    {
+      "from": "aland-voter-deletion-attempt-chargesheet-ex-bjp-mla",
+      "lead": "Aland chargesheet is by a Congress-run state's police against an ex-BJP MLA; compare with other state-police cases (state-scams)."
+    },
+    {
+      "from": "form-17c-turnout-data-and-vvpat-ruling-2024",
+      "lead": "Electoral bond disclosure fights ran in the same Supreme Court term (bonds-design)."
+    },
+    {
+      "from": "poll-footage-rule-93-change-and-45-day-destruction",
+      "lead": "Rule change followed an adverse High Court order within 11 days; compare with other rule or law changes made after court losses (power-grab, cover-up)."
+    }
+  ]
+}

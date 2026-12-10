@@ -1,0 +1,3017 @@
+{
+ "agent": "r13-cag-loot",
+ "generatedAt": "2026-12-07",
+ "cases": [
+  {
+   "id": "rail-safety-fund-foot-massagers-cag-2022",
+   "chapter": "public-loot",
+   "headline": "Safety fund booked foot massagers. Railways short-paid Rs 15,775 crore.",
+   "dek": "CAG's December 2022 audit of derailments found items like crockery, furniture, foot massagers and winter jackets booked to the Rs 1 lakh crore Rashtriya Rail Sanraksha Kosh, while Railways paid in far less of its own share than promised.",
+   "dateStart": "2017",
+   "dateEnd": "2023-06",
+   "where": "National",
+   "money": {
+    "crore": 15775,
+    "label": "Rs 15,775 crore shortfall in Railways' own Rs 20,000 crore share, 2017-18 to 2020-21 (CAG)"
+   },
+   "evidence": "audit",
+   "outcome": "ignored",
+   "outcomeText": "Ministry reply awaited in 2022. Railways paid 21 per cent of planned share by 2025.",
+   "whatHappened": [
+    {
+     "text": "Budget 2017-18 created the Rashtriya Rail Sanraksha Kosh (RRSK), a safety fund of Rs 1 lakh crore over five years: Rs 20,000 crore a year, of which Rs 5,000 crore was to come from Railways' own earnings.",
+     "sources": [
+      "s1",
+      "s2"
+     ]
+    },
+    {
+     "text": "CAG found Railways paid in only Rs 4,225 crore of its Rs 20,000 crore share over 2017-18 to 2020-21. That is a shortfall of Rs 15,775 crore, or 78.88 per cent.",
+     "sources": [
+      "s2"
+     ]
+    },
+    {
+     "text": "In vouchers from four sampled months, CAG found Rs 48.21 crore of incorrect bookings to the fund: furniture, crockery, kitchen appliances, hired vehicles, garden development, a foot massager and a winter jacket.",
+     "sources": [
+      "s2"
+     ]
+    },
+    {
+     "text": "Non-priority spending from the fund rose from 2.76 per cent (Rs 463 crore) in 2017-18 to 6.36 per cent (Rs 1,004 crore) in 2019-20. Track renewal funding fell from Rs 9,607.65 crore to Rs 7,417 crore.",
+     "sources": [
+      "s2",
+      "s3"
+     ]
+    },
+    {
+     "text": "CAG linked 289 of 1,129 studied derailments (26 per cent) to track renewal. The report was tabled on 21 December 2022.",
+     "sources": [
+      "s1",
+      "s2"
+     ]
+    },
+    {
+     "text": "On 2 June 2023 a three-train collision at Bahanaga Bazar, Odisha, killed 296 people, according to Rediff. On 2 September 2023 the CBI charged three signal staff with culpable homicide, saying they used the wrong circuit diagram.",
+     "sources": [
+      "s3",
+      "s4"
+     ]
+    },
+    {
+     "text": "Congress president Mallikarjun Kharge wrote to the Prime Minister on 5 June 2023, citing a 79 per cent cut in the fund. CAG's separate 78.88 per cent figure is the shortfall in Railways' own share.",
+     "sources": [
+      "s3",
+      "s2"
+     ]
+    },
+    {
+     "text": "In October 2024 the Orissa High Court granted conditional bail to three accused, finding the crash was caused by composite negligence by railway authorities and that no conclusive evidence showed they were completely responsible.",
+     "sources": [
+      "s7"
+     ]
+    },
+    {
+     "text": "CAG Report No. 30 of 2026 says Railways contributed Rs 5,324.62 crore of the envisaged Rs 25,000 crore (21.30 per cent) in five years. Rs 3,397.60 crore of fund money went to non-priority works in 2022-23 to 2024-25.",
+     "sources": [
+      "s5"
+     ]
+    }
+   ],
+   "officialLine": {
+    "text": "The Railways said publicly in June 2023 that the spending followed Ministry of Finance guidelines and fell under the safety mandate, as Swarajya reported. The report says the ministry's reply was still awaited in July 2022.",
+    "sources": [
+     "s6",
+     "s2"
+    ]
+   },
+   "verdict": "Rs 48.21 crore of vouchers in four sampled months were booked to a safety fund for items such as crockery and a foot massager. Railways paid in Rs 4,225 crore of its Rs 20,000 crore share, a 78.88 per cent shortfall, and CAG said the spending had defeated the fund's primary objective.",
+   "timeline": [
+    {
+     "date": "2017-02",
+     "kind": "law",
+     "text": "Budget announces Rs 1 lakh crore Rashtriya Rail Sanraksha Kosh.",
+     "source": "s2"
+    },
+    {
+     "date": "2017-07",
+     "kind": "law",
+     "text": "Finance Ministry issues mandatory guidelines for RRSK spending.",
+     "source": "s2"
+    },
+    {
+     "date": "2022-06",
+     "kind": "event",
+     "text": "Exit conference between CAG and Railway Board on audit findings.",
+     "source": "s2"
+    },
+    {
+     "date": "2022-12-21",
+     "kind": "report",
+     "text": "CAG Report 22 of 2022 on derailments tabled in Parliament.",
+     "source": "s1"
+    },
+    {
+     "date": "2023-06-02",
+     "kind": "event",
+     "text": "Balasore triple-train collision, Odisha, kills 296.",
+     "source": "s4"
+    },
+    {
+     "date": "2023-06-05",
+     "kind": "statement",
+     "text": "Kharge writes to PM citing 79% cut in RRSK funding.",
+     "source": "s3"
+    },
+    {
+     "date": "2023-09-02",
+     "kind": "chargesheet",
+     "text": "CBI charges three railway officials with culpable homicide.",
+     "source": "s4"
+    }
+   ],
+   "people": [
+    "i-cag",
+    "i-cbi",
+    "i-parliament",
+    "p-ashwini-vaishnaw",
+    "p-mallikarjun-kharge",
+    "p-narendra-modi"
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "Performance Audit on Derailment in Indian Railways, Report No. 22 of 2022 (report page)",
+     "outlet": "CAG",
+     "date": "2022-12-21",
+     "url": "https://cag.gov.in/rly/new-delhi-ii/en/audit-report/details/117808",
+     "type": "cag",
+     "supports": "Report No. 22 of 2022 on derailments in Indian Railways was tabled on 21 December 2022.",
+     "checked": true
+    },
+    {
+     "id": "s2",
+     "title": "Report No. 22 of 2022: Performance Audit on Derailments in Indian Railways (full PDF)",
+     "outlet": "CAG",
+     "date": "2022-12-21",
+     "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2022/Report-No.-22-of-2022_Railway_English_DSC-063a2dda55f3ce6.38649271.pdf",
+     "type": "cag",
+     "supports": "RRSK shortfall Rs 15,775 crore, Rs 48.21 crore misbooked in four sampled months, non-priority spend, track renewal decline, derailment counts (paras 4.2 to 4.6).",
+     "checked": true
+    },
+    {
+     "id": "s3",
+     "title": "Union govt's rail safety fund misused to buy furniture, develop gardens: Report",
+     "outlet": "The News Minute",
+     "date": "2023-06-11",
+     "url": "https://www.thenewsminute.com/article/union-govt-s-rail-safety-fund-misused-buy-furniture-develop-gardens-report-178348",
+     "type": "news",
+     "supports": "Reports the CAG findings after Balasore, Kharge's 5 June letter citing a 79 per cent RRSK cut, and Kavach coverage of 1,455 km.",
+     "checked": true
+    },
+    {
+     "id": "s4",
+     "title": "Odisha train accident: CBI charges 3 railway officials with culpable homicide",
+     "outlet": "Rediff",
+     "date": "2023-09-02",
+     "url": "https://m.rediff.com/news/report/odisha-train-accident-cbi-charges-3-railway-officials-with-culpable-homicide/20230902.htm",
+     "type": "news",
+     "supports": "CBI chargesheet of 2 September 2023 against three signal staff over wrong circuit diagram use at Bahanaga Bazar.",
+     "checked": true
+    },
+    {
+     "id": "s5",
+     "title": "CAG Report No. 30 of 2026, Railway Finances (RRSK compliance audit, year ended 31 March 2025)",
+     "outlet": "CAG",
+     "date": "2026",
+     "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2026/30-of-2026-Rly-06a7d8681c320a7.42334900.pdf",
+     "type": "cag",
+     "supports": "Railways contributed Rs 5,324.62 crore of envisaged Rs 25,000 crore (21.30%) in the first five years; Rs 3,397.60 crore of RRSK funds on non-priority works 2022-23 to 2024-25.",
+     "checked": true
+    },
+    {
+     "id": "s6",
+     "title": "Railways Defends Safety Fund Expenditure On Crockery, Furniture And Foot Massagers At Running Rooms",
+     "outlet": "Swarajya",
+     "date": "2023-06-11",
+     "url": "https://swarajyamag.com/infrastructure/railways-defends-safety-fund-expenditure-on-crockery-furniture-and-foot-massagers-at-running-rooms-says-part-of-safety-mandate",
+     "type": "news",
+     "supports": "Railways reply: spending followed Ministry of Finance guidelines and running-room items are part of the safety mandate.",
+     "checked": false,
+     "spotlight": true,
+     "spotlightKind": "small-outlet"
+    },
+    {
+     "id": "s7",
+     "title": "Composite negligence by railway authorities led to 2023 Balasore train accident: Orissa HC",
+     "outlet": "Scroll",
+     "date": "2024-10-30",
+     "url": "https://scroll.in/latest/1075113/composite-negligence-by-railway-authorities-led-to-2023-balasore-train-accident-orissa-hc",
+     "type": "news",
+     "supports": "Orissa High Court bail order (Oct 2024) for three accused: found composite negligence by railway authorities caused the crash; no conclusive evidence they alone were responsible. Seen in search summary.",
+     "checked": false
+    }
+   ],
+   "media": [
+    {
+     "type": "document",
+     "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2022/Report-No.-22-of-2022_Railway_English_DSC-063a2dda55f3ce6.38649271.pdf",
+     "caption": "CAG Report 22 of 2022. Chapter 4 covers the safety fund shortfall and the Table 4.6.1 list of wrongly booked items.",
+     "credit": "CAG"
+    }
+   ],
+   "links": [
+    {
+     "to": "i-cag",
+     "why": "Audit body that found the misbooking"
+    },
+    {
+     "to": "cag-reports-fewer-tabled-auditors-transferred",
+     "why": "Same audit office, later transfers and fewer reports"
+    }
+   ],
+   "tags": [
+    "CAG",
+    "railways",
+    "safety",
+    "Balasore",
+    "RRSK"
+   ],
+   "badge": {
+    "current": "audit",
+    "earned": true,
+    "note": "CAG Report 22 of 2022 is the audit itself. CAG Report 30 of 2026 is cited for the later figures. The Orissa High Court bail order is cited via a news report."
+   }
+  },
+  {
+   "id": "dwarka-expressway-rs-250-crore-per-km-cag",
+   "chapter": "public-loot",
+   "headline": "CAG: Dwarka Expressway Rs 250 crore/km, against Rs 18 crore normative cost",
+   "dek": "CAG's August 2023 audit said the 29.06 km Dwarka Expressway got a sanctioned civil cost of Rs 7,287.29 crore, and that neither the CCEA nor MoRTH assessed it. The road ministry disputes the Rs 18.20 crore comparison, saying it ignores the road's type.",
+   "dateStart": "2018",
+   "dateEnd": "2023-12",
+   "where": "Delhi, Haryana",
+   "money": {
+    "crore": 7287.29,
+    "label": "Rs 7,287.29 crore sanctioned civil cost for 29.06 km (CAG)"
+   },
+   "evidence": "audit",
+   "outcome": "buried",
+   "outcomeText": "Ministry disputed the comparison. No accountability step found in sources checked.",
+   "whatHappened": [
+    {
+     "text": "NHAI's board approved the Dwarka Expressway at a civil cost of Rs 7,287.29 crore. CAG says the project was not on the Cabinet-approved list and neither MoRTH nor the CCEA assessed it.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "CAG's Report 19 of 2023 put the cost at Rs 250.77 crore per km, against Rs 18.20 crore per km approved by the CCEA for 'National Corridors Efficiency Improvement'. The road is 8 elevated lanes plus 6 at grade.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "Haryana gave NHAI 90 metres of right of way free. A 14-lane at-grade highway needs 70 to 75 metres. CAG found no reasons on record for the elevated section, and said MoRTH did not counter that point.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "CAG derived a toll of Rs 290 per car for a single trip, against Rs 60 at Kherki Daula, to recover the cost. Buying out the Kherki Daula toll concession, about Rs 500 crore, adds to the cost.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "MoRTH's rebuttal: Rs 18.20 crore is a programme average (Rs 91,000 crore for 5,000 km). Packages were tendered at Rs 206.4 crore per km and awarded at about Rs 182 crore, about 12 per cent less.",
+     "sources": [
+      "s1",
+      "s6"
+     ]
+    },
+    {
+     "text": "The ministry added that for projects with large bridges, viaducts and tunnels the Bharatmala average is Rs 152 crore per km, and that civil cost depends on design, terrain and geography.",
+     "sources": [
+      "s5"
+     ]
+    }
+   ],
+   "officialLine": {
+    "text": "The road ministry says Rs 18.20 crore was a normative, programme-level cost used to design Bharatmala for Cabinet approval, and that comparing it to a single expressway with viaducts, a 4-level interchange and an 8-lane tunnel is misleading. It says awarded prices came in about 12 per cent below estimates.",
+    "sources": [
+     "s5",
+     "s6"
+    ]
+   },
+   "verdict": "The ministry says the Rs 250 versus Rs 18 comparison is not like for like. Even against the ministry's own Rs 152 crore average for bridge-heavy projects, Rs 250 crore per km is higher. The audit's other findings stand on the record: no Cabinet review, a 14-lane at-grade option inside land NHAI already held, and no ministry reply on that option.",
+   "timeline": [
+    {
+     "date": "2017-10-24",
+     "kind": "law",
+     "text": "CCEA approves Bharatmala Phase-I at Rs 5,35,000 crore.",
+     "source": "s1"
+    },
+    {
+     "date": "2018",
+     "kind": "contract",
+     "text": "NHAI board approves Dwarka Expressway, Rs 7,287.29 crore civil cost.",
+     "source": "s1"
+    },
+    {
+     "date": "2022-04",
+     "kind": "denial",
+     "text": "MoRTH gives its reply to CAG draft observations.",
+     "source": "s1"
+    },
+    {
+     "date": "2023-08-10",
+     "kind": "report",
+     "text": "CAG Report 19 of 2023 tabled in Parliament.",
+     "source": "s1"
+    },
+    {
+     "date": "2023-08-14",
+     "kind": "denial",
+     "text": "MoRTH issues clarification calling comparison a misrepresentation.",
+     "source": "s5"
+    }
+   ],
+   "people": [
+    "i-cag",
+    "i-parliament",
+    "p-nitin-gadkari",
+    "s-bharatmala"
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "Report No. 19 of 2023: Performance Audit of Implementation of Phase-I of Bharatmala Pariyojana (full PDF)",
+     "outlet": "CAG",
+     "date": "2023-08-10",
+     "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-19,-2023,-Union-Government-068b1756bd99986.27522696.pdf",
+     "type": "cag",
+     "supports": "Para 3.5.2.2: Rs 250.77 crore per km, 90 m right of way, 14-lane at-grade option, toll finding; and the NHAI-board-only approval.",
+     "checked": true
+    },
+    {
+     "id": "s2",
+     "title": "Report No. 19 of 2023 (CAG report page)",
+     "outlet": "CAG",
+     "date": "2023-08-10",
+     "url": "https://cag.gov.in/en/audit-report/details/119177",
+     "type": "cag",
+     "supports": "Official CAG page for Report 19 of 2023 on Bharatmala Phase-I: tabled 10 August 2023, sent to government 26 July 2023.",
+     "checked": true
+    },
+    {
+     "id": "s3",
+     "title": "Oppn cries scam, govt says erroneous: what's in CAG report on Rs 250 cr/km Dwarka Expressway",
+     "outlet": "ThePrint",
+     "date": "2023-08-16",
+     "url": "https://theprint.in/india/oppn-cries-scam-govt-says-erroneous-whats-in-cag-report-on-rs-250-cr-km-dwarka-expressway/1718639",
+     "type": "news",
+     "supports": "Lays out CAG finding, the ministry's Rs 91,000 crore for 5,000 km explanation, tender and award rates, and AAP and Congress reaction.",
+     "checked": false
+    },
+    {
+     "id": "s5",
+     "title": "Road Transport and Highways Ministry issues clarification on high capital cost for Dwarka Expressway",
+     "outlet": "Akashvani News (Prasar Bharati)",
+     "date": "2023-08-14",
+     "url": "https://www.newsonair.gov.in/road-transport-and-highways-ministry-issues-clarification-on-high-capital-cost-for-dwarka-expressway",
+     "type": "govt",
+     "supports": "Ministry clarification of 14 August 2023: Rs 18.2 crore was a normative cost; structure-heavy Bharatmala projects average Rs 152 crore per km.",
+     "checked": true
+    },
+    {
+     "id": "s6",
+     "title": "Overall outlay provided, civil cost varies on nature of project: MoRTH responds to CAG report on Dwarka Expressway",
+     "outlet": "Swarajya",
+     "date": "2023-08-15",
+     "url": "https://swarajyamag.com/infrastructure/overall-outlay-provided-civil-cost-varies-on-nature-of-project-morth-responds-to-cag-report-on-dwarka-expressway",
+     "type": "news",
+     "supports": "Ministry's figures: approved civil cost Rs 206.39 crore/km for four packages, awarded Rs 181.94 crore/km; says CAG's Rs 250 crore/km exceeds the Rs 152 crore bridge average.",
+     "checked": true,
+     "spotlight": true,
+     "spotlightKind": "small-outlet"
+    }
+   ],
+   "media": [
+    {
+     "type": "document",
+     "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-19,-2023,-Union-Government-068b1756bd99986.27522696.pdf",
+     "caption": "CAG Report 19 of 2023. Dwarka Expressway is at para 3.5.2.2, with MoRTH's April 2022 reply and CAG's counter.",
+     "credit": "CAG"
+    }
+   ],
+   "links": [
+    {
+     "to": "bharatmala-phase1-cost-overruns-escrow-cag",
+     "why": "Same CAG report"
+    },
+    {
+     "to": "cag-reports-fewer-tabled-auditors-transferred",
+     "why": "Auditor of this report was transferred later"
+    }
+   ],
+   "tags": [
+    "CAG",
+    "Bharatmala",
+    "NHAI",
+    "Dwarka Expressway",
+    "cost overrun"
+   ]
+  },
+  {
+   "id": "bharatmala-phase1-cost-overruns-escrow-cag",
+   "chapter": "public-loot",
+   "headline": "Bharatmala: 76% of roads awarded, 158% of the money already sanctioned",
+   "dek": "CAG's August 2023 audit of Bharatmala Phase-I found Rs 8,46,588 crore sanctioned for 26,316 km against a Cabinet outlay of Rs 5,35,000 crore for 34,800 km, plus Rs 3,598.52 crore diverted from toll escrow accounts.",
+   "dateStart": "2017-10",
+   "dateEnd": "2023-08",
+   "where": "National",
+   "money": {
+    "crore": 311588,
+    "label": "Rs 3,11,588 crore sanctioned above the Cabinet's Rs 5,35,000 crore outlay, by March 2023 (CAG)"
+   },
+   "evidence": "audit",
+   "outcome": "ignored",
+   "outcomeText": "No penalty or probe found in sources checked. CAG urged fixing responsibility.",
+   "whatHappened": [
+    {
+     "text": "On 24 October 2017 the Cabinet Committee on Economic Affairs (CCEA) approved Bharatmala Phase-I: 34,800 km of highways at Rs 5,35,000 crore, or Rs 15.37 crore per km.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "By 31 March 2023, 26,316 km (75.62 per cent) had been awarded at a sanctioned Rs 8,46,588 crore, or Rs 32.17 crore per km. That is 158.24 per cent of the whole approved outlay.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "Sanctioned civil cost was 129.22 per cent of the approved level and pre-construction cost 449.32 per cent. CAG said the CCEA estimates were not accurate, as NHAI's own board had feared in November 2017.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "Of the 70,950 km NHAI target pool, 34,972 km (49.29 per cent) was already developed or awarded before Bharatmala was approved. CAG called this an exaggeration of the target.",
+     "sources": [
+      "s1",
+      "s2"
+     ]
+    },
+    {
+     "text": "Weak NHAI monitoring let concessionaires divert Rs 3,598.52 crore from escrow accounts. About Rs 3,359 crore went into mutual funds on the Hapur Bypass to Moradabad toll road. MoRTH admitted the diversion in April 2022.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "CAG also found Rs 99.16 crore in excess price adjustment, and tenders that picked ineligible bidders, some on falsified documents. It asked MoRTH to fix responsibility on officials.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "The Delhi-Vadodara Expressway (about Rs 32,839 crore) and Dwarka Expressway were approved by the NHAI Board, outside the CCEA list. Neither was assessed by MoRTH or the CCEA.",
+     "sources": [
+      "s1"
+     ]
+    }
+   ],
+   "officialLine": {
+    "text": "MoRTH told CAG it would streamline project-wise accounting. CAG itself records that awarding speed rose from 6.50 km a day in 2018-19 to 15.17 km a day in 2021-22 and that 13,499 km had been completed by March 2023, including during COVID. MoRTH has not been found disputing the 158.24 per cent figure in the sources checked.",
+    "sources": [
+     "s1",
+     "s3"
+    ]
+   },
+   "verdict": "The Cabinet approved a plan for 34,800 km. With 76 per cent of the length awarded, sanctioned money was already 58 per cent over that outlay. CAG says the estimates were not accurate and that some tenders picked ineligible bidders.",
+   "timeline": [
+    {
+     "date": "2017-10-24",
+     "kind": "law",
+     "text": "CCEA approves Bharatmala Phase-I, 34,800 km, Rs 5,35,000 crore.",
+     "source": "s1"
+    },
+    {
+     "date": "2017-11-16",
+     "kind": "contract",
+     "text": "NHAI board approves Bharatmala projects, 16 November 2017.",
+     "source": "s1"
+    },
+    {
+     "date": "2022-04",
+     "kind": "denial",
+     "text": "MoRTH admits escrow diversion to mutual funds in reply to CAG.",
+     "source": "s1"
+    },
+    {
+     "date": "2023-03-31",
+     "kind": "event",
+     "text": "26,316 km awarded, Rs 8,46,588 crore sanctioned.",
+     "source": "s1"
+    },
+    {
+     "date": "2023-08-10",
+     "kind": "report",
+     "text": "CAG Report 19 of 2023 tabled in Parliament.",
+     "source": "s2"
+    }
+   ],
+   "people": [
+    "i-cag",
+    "i-parliament",
+    "p-nitin-gadkari",
+    "s-bharatmala"
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "Report No. 19 of 2023: Implementation of Phase-I of Bharatmala Pariyojana (full PDF)",
+     "outlet": "CAG",
+     "date": "2023-08-10",
+     "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-19,-2023,-Union-Government-068b1756bd99986.27522696.pdf",
+     "type": "cag",
+     "supports": "Sanctioned versus approved cost, 49.29 per cent pre-existing length, Rs 3,598.52 crore escrow diversion, Rs 99.16 crore excess price adjustment, tendering findings.",
+     "checked": true
+    },
+    {
+     "id": "s2",
+     "title": "Report No. 19 of 2023 (CAG report page: tabled 10 August 2023)",
+     "outlet": "CAG",
+     "date": "2023-08-10",
+     "url": "https://cag.gov.in/en/audit-report/details/119177",
+     "type": "cag",
+     "supports": "Official CAG listing: Bharatmala Phase-I performance audit, tabled 10 August 2023, sent to government 26 July 2023.",
+     "checked": true
+    },
+    {
+     "id": "s3",
+     "title": "CAG Report Summary: Implementation of Phase-I of Bharatmala Pariyojana",
+     "outlet": "PRS Legislative Research",
+     "date": "2023-08-10",
+     "url": "https://prsindia.org/policy/report-summaries/implementation-of-phase-1-of-bharatmala-pariyojana",
+     "type": "news",
+     "supports": "Independent summary: 76 per cent awarded versus 158 per cent funds sanctioned, 35 of 50 sampled tenders skipped appraisal, ministry says it will streamline accounts.",
+     "checked": true,
+     "spotlight": true,
+     "spotlightKind": "academic"
+    }
+   ],
+   "media": [
+    {
+     "type": "document",
+     "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-19,-2023,-Union-Government-068b1756bd99986.27522696.pdf",
+     "caption": "CAG Report 19 of 2023, Bharatmala Phase-I. Executive summary on page iii gives the Rs 8,46,588 crore figure.",
+     "credit": "CAG"
+    }
+   ],
+   "links": [
+    {
+     "to": "dwarka-expressway-rs-250-crore-per-km-cag",
+     "why": "Most extreme project in the same audit"
+    },
+    {
+     "to": "s-bharatmala",
+     "why": "The scheme audited"
+    }
+   ],
+   "tags": [
+    "CAG",
+    "Bharatmala",
+    "NHAI",
+    "escrow",
+    "tendering"
+   ]
+  },
+  {
+   "id": "ayushman-bharat-pmjay-cag-dummy-numbers-dead-patients",
+   "chapter": "public-loot",
+   "headline": "CAG: 7.5 lakh Ayushman Bharat beneficiaries registered on invalid number 9999999999",
+   "dek": "CAG's August 2023 audit of the Ayushman Bharat health insurance scheme (PMJAY) found weak registration checks, and hospitals paid Rs 6.97 crore for treating 3,446 patients already recorded as dead.",
+   "dateStart": "2018-09",
+   "dateEnd": "2023-08",
+   "where": "National",
+   "money": {
+    "crore": 6.97,
+    "label": "Rs 6.97 crore paid on 3,903 claims for 3,446 patients already marked dead (CAG)"
+   },
+   "evidence": "audit",
+   "outcome": "partial-action",
+   "outcomeText": "NHA agreed on the phone-number issue; defended back-dated post-death claims. BIS 2.0 still being deployed.",
+   "whatHappened": [
+    {
+     "text": "CAG audited PMJAY from September 2018 to March 2021. Its Report 11 of 2023 says 7.87 crore households were registered by November 2022, 73 per cent of the 10.74 crore target.",
+     "sources": [
+      "s1",
+      "s2"
+     ]
+    },
+    {
+     "text": "7,49,820 beneficiaries were linked to the single mobile number 9999999999, another 1,39,300 to 8888888888 and 96,046 to 9000000000.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "Of 11.38 crore approved registrations, 3.67 crore (32.25 per cent) were approved with no match confidence score and 1.69 crore (14.84 per cent) with a score of zero. Approvals and rejections ignored the score.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "In its payment system, 88,760 patients were shown as having died during treatment, yet 2,14,923 claims showed as paid for fresh treatment of those patients. In 3,903 of them, Rs 6.97 crore was paid to hospitals for 3,446 patients.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "In six states and Union Territories, households that should have been excluded were registered and used the scheme. Spending on them ranged from Rs 0.12 lakh in Chandigarh to Rs 22.44 crore in Tamil Nadu.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "CAG called the scheme 'ambitious and well-intentioned' with a strong positive impact on poor households, but said implementation needs improvement.",
+     "sources": [
+      "s1"
+     ]
+    }
+   ],
+   "officialLine": {
+    "text": "The National Health Authority (NHA) told CAG in August 2022 that its new registration system, BIS 2.0, limits how many families can share a mobile number. On post-death claims it said back-dated admission is allowed for operational reasons, and pre-authorisation can be raised within three days at private hospitals and five at public ones. CAG called that reply 'not tenable'.",
+    "sources": [
+     "s1"
+    ]
+   },
+   "verdict": "A scheme meant to protect the poor from medical bills linked 7.5 lakh beneficiaries to one invalid phone number and paid claims for patients shown as dead. CAG calls the scheme well-intentioned with a strong positive impact, but says implementation needs improvement.",
+   "timeline": [
+    {
+     "date": "2018-09-23",
+     "kind": "event",
+     "text": "Ayushman Bharat PM-JAY launched.",
+     "source": "s1"
+    },
+    {
+     "date": "2020-07",
+     "kind": "report",
+     "text": "CAG desk audit tells NHA that dead patients can be re-admitted in system.",
+     "source": "s1"
+    },
+    {
+     "date": "2022-08",
+     "kind": "denial",
+     "text": "NHA replies to CAG findings, promising BIS 2.0.",
+     "source": "s1"
+    },
+    {
+     "date": "2023-08-08",
+     "kind": "report",
+     "text": "CAG Report 11 of 2023 on PMJAY dated 8 August 2023.",
+     "source": "s2"
+    }
+   ],
+   "people": [
+    "i-cag",
+    "s-ayushman-bharat"
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "Report No. 11 of 2023: Performance Audit of Ayushman Bharat PM-JAY (full PDF)",
+     "outlet": "CAG",
+     "date": "2023-08-08",
+     "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-11-of-2023_PA-on-PMJAY_English-PDF-A-064d22bab2b83b5.38721048.pdf",
+     "type": "cag",
+     "supports": "Dummy mobile numbers (Table 3.6), match score finding, 3,903 post-death claims worth Rs 6.97 crore (para 5.8), NHA replies. Tabling day not stated in the file.",
+     "checked": true
+    },
+    {
+     "id": "s2",
+     "title": "CAG audit report listing: Report No. 11 of 2023 (Ayushman Bharat PM-JAY)",
+     "outlet": "CAG",
+     "date": "2023-08-08",
+     "url": "https://cag.gov.in/cen/new-delhi-iv/hi/audit-report/details/119075",
+     "type": "cag",
+     "supports": "CAG listing dated 8 August 2023: confirms Report No. 11 of 2023 and its title on Ayushman Bharat PM-JAY.",
+     "checked": true
+    }
+   ],
+   "media": [
+    {
+     "type": "document",
+     "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-11-of-2023_PA-on-PMJAY_English-PDF-A-064d22bab2b83b5.38721048.pdf",
+     "caption": "CAG Report 11 of 2023 on Ayushman Bharat PM-JAY. Table 3.6 lists the dummy mobile numbers.",
+     "credit": "CAG"
+    }
+   ],
+   "links": [
+    {
+     "to": "s-ayushman-bharat",
+     "why": "The scheme audited"
+    },
+    {
+     "to": "cag-reports-fewer-tabled-auditors-transferred",
+     "why": "Auditors on this report were later transferred"
+    }
+   ],
+   "tags": [
+    "CAG",
+    "Ayushman Bharat",
+    "PMJAY",
+    "health",
+    "National Health Authority"
+   ]
+  },
+  {
+   "id": "swadesh-darshan-cag-ayodhya-undue-benefit-contractors",
+   "chapter": "public-loot",
+   "headline": "Swadesh Darshan: Rs 19.73 crore undue benefit to contractors, Ayodhya included",
+   "dek": "CAG's August 2023 audit of the tourism circuits scheme found undue benefits to contractors in six projects, including an Ayodhya contractor whose performance guarantee was cut from Rs 3.11 crore to Rs 1.86 crore with no reason recorded.",
+   "dateStart": "2014-12",
+   "dateEnd": "2023-08",
+   "where": "National, Uttar Pradesh",
+   "money": {
+    "crore": 19.73,
+    "label": "Rs 19.73 crore undue benefit to contractors in six projects (CAG)"
+   },
+   "evidence": "audit",
+   "outcome": "partial-action",
+   "outcomeText": "UP agreed to recover excess payment at Guptar Ghat. No wider action found.",
+   "whatHappened": [
+    {
+     "text": "The tourism ministry launched Swadesh Darshan in January 2015 with an Rs 500 crore outlay despite objections from the Planning Commission and Finance Ministry. It sanctioned 76 projects worth Rs 5,455.69 crore.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "CAG said the scheme started without a feasibility study. Sanctions of Rs 4,000 crore by 2016-17 came without Cabinet approval, which CAG said was needed above Rs 1,000 crore. The Cabinet approved continuation only in February 2019.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "In the Ayodhya project (sanctioned Rs 127.21 crore, Rs 115.46 crore released), the contractor on a Rs 62.17 crore work had to give a 5 per cent guarantee of Rs 3.11 crore.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "At renewal in September 2021 it gave Rs 1.86 crore, with no reason on record.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "At Guptar Ghat, Ayodhya, work was split into 14 equal lots without comparative rate analysis. CAG said Rs 19.13 lakh was not saved. Rs 19.57 lakh was irregularly paid to one contractor whose GST registration had been cancelled.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "Guptar Ghat rates included steel (MS) clamps paid for but never fixed. CAG found Rs 57.73 lakh excess paid. The UP Tourism Department accepted this at the July 2022 exit conference and told the executing agency to recover.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "Across the scheme, 10 of 13 sampled states did not return Rs 50.06 crore of interest earned on scheme funds. CAG also noted Rs 51.56 crore of wasteful, excess or inadmissible spending.",
+     "sources": [
+      "s1"
+     ]
+    }
+   ],
+   "officialLine": {
+    "text": "The audit records the tourism ministry's explanations for several findings and the UP Tourism Department's acceptance of the Guptar Ghat overpayment. For Ayodhya, CAG notes 97 per cent physical progress by the audit date.",
+    "sources": [
+     "s1"
+    ]
+   },
+   "verdict": "The sums are small next to the headlines, but the pattern is plain: guarantees reduced without reasons, bids not compared, payments for work not done. CAG recommended recovery. The sources checked show recovery ordered only for the clamp overpayment.",
+   "timeline": [
+    {
+     "date": "2015-01",
+     "kind": "law",
+     "text": "Swadesh Darshan launched with Rs 500 crore initial outlay.",
+     "source": "s1"
+    },
+    {
+     "date": "2017-09",
+     "kind": "contract",
+     "text": "Ayodhya project sanctioned at Rs 127.21 crore.",
+     "source": "s1"
+    },
+    {
+     "date": "2021-09",
+     "kind": "contract",
+     "text": "Ayodhya contractor allowed Rs 1.86 crore guarantee instead of Rs 3.11 crore.",
+     "source": "s1"
+    },
+    {
+     "date": "2022-07",
+     "kind": "event",
+     "text": "Exit conference: UP accepts Guptar Ghat overpayment finding.",
+     "source": "s1"
+    },
+    {
+     "date": "2023-08-09",
+     "kind": "report",
+     "text": "CAG Report 17 of 2023 tabled in Parliament.",
+     "source": "s2"
+    }
+   ],
+   "people": [
+    "i-cag",
+    "i-parliament"
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "Report No. 17 of 2023: Performance Audit on Swadesh Darshan Scheme (full PDF)",
+     "outlet": "CAG",
+     "date": "2023-08-09",
+     "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-17,-2023,-Union-Government-068b175c1770a89.18136712.pdf",
+     "type": "cag",
+     "supports": "Para 3.7 undue benefits Rs 19.73 crore, Ayodhya findings, Rs 50.06 crore interest not remitted, no feasibility study, Cabinet approval gap.",
+     "checked": true
+    },
+    {
+     "id": "s2",
+     "title": "Report No. 17 of 2023 (CAG report page)",
+     "outlet": "CAG",
+     "date": "2023-08-09",
+     "url": "https://cag.gov.in/en/audit-report/details/119135",
+     "type": "cag",
+     "supports": "Official CAG page: Swadesh Darshan performance audit tabled 9 August 2023.",
+     "checked": true
+    }
+   ],
+   "media": [
+    {
+     "type": "document",
+     "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-17,-2023,-Union-Government-068b175c1770a89.18136712.pdf",
+     "caption": "CAG Report 17 of 2023. Para 3.7 lists the six projects with undue benefit; Ayodhya is first.",
+     "credit": "CAG"
+    }
+   ],
+   "links": [
+    {
+     "to": "i-cag",
+     "why": "Audit body"
+    }
+   ],
+   "tags": [
+    "CAG",
+    "Swadesh Darshan",
+    "Ayodhya",
+    "tourism",
+    "contractors"
+   ]
+  },
+  {
+   "id": "udan-cag-403-of-774-routes-never-started",
+   "chapter": "public-loot",
+   "headline": "UDAN: 403 of 774 subsidised flight routes never started, CAG found",
+   "dek": "CAG's August 2023 audit of the regional flights scheme found 52 per cent of awarded routes never began, only 54 routes survived after subsidy ended, and Rs 1,089 crore was spent on airports where flights never started or were stopped.",
+   "dateStart": "2016-10",
+   "dateEnd": "2023-08",
+   "where": "National",
+   "money": {
+    "crore": 1089,
+    "label": "Rs 1,089 crore spent on airports where UDAN flights never began or were discontinued (CAG)"
+   },
+   "evidence": "audit",
+   "outcome": "partial-action",
+   "outcomeText": "Scheme extended to 2036 in March 2026. No official accountability step found in sources checked.",
+   "whatHappened": [
+    {
+     "text": "The civil aviation ministry launched UDAN in October 2016 to make regional flights affordable, using Viability Gap Funding (VGF) paid to airlines from a levy on domestic flights, plus Rs 4,500 crore for airports.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "Up to the third bidding round, 774 routes were awarded. 403 (52 per cent) never began. Of 371 that began, 112 (30 per cent) completed the three-year subsidy period.",
+     "sources": [
+      "s1",
+      "s2"
+     ]
+    },
+    {
+     "text": "Only 54 routes, 7 per cent of those awarded and connecting 17 airports, kept flying after the three years, as of March 2023. Of the 112 that completed the subsidy period, 58 were discontinued after the concession ended.",
+     "sources": [
+      "s1",
+      "s2",
+      "s4"
+     ]
+    },
+    {
+     "text": "Of 116 airports, heliports and water aerodromes where money was spent, flights started at 71. Operations did not begin or were discontinued at 83 even after Rs 1,089 crore was spent.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "CAG found VGF claims were accepted on airlines' self-certification, leading to excess VGF and fare-cap violations. The fund trust never submitted its accounts for CAG audit, and no independent audit of airlines was done after 2017-18.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "In March 2026 the Union Cabinet approved a 10-year extension of UDAN to 2036, with Rs 28,840 crore.",
+     "sources": [
+      "s3"
+     ]
+    },
+    {
+     "text": "Factly, reviewing the audit, reports only 34 of 83 heliport routes commenced, and 14 were discontinued.",
+     "sources": [
+      "s5"
+     ]
+    },
+    {
+     "text": "A March 2026 Gujarat Samachar report says half of Gujarat's UDAN routes have shut, while the Centre plans expansion.",
+     "sources": [
+      "s6"
+     ]
+    }
+   ],
+   "officialLine": {
+    "text": "The ministry replied to CAG in October 2022 and January 2023. It said the self-certification of VGF claims was adopted with approval and 'seemed reasonable', and that aviation was recovering from COVID-19. CAG's press note says the scheme aims at connectivity that does not depend on subsidy in perpetuity.",
+    "sources": [
+     "s4",
+     "s1"
+    ]
+   },
+   "verdict": "More than half the routes the government awarded never flew, and only 7 per cent were still flying after the subsidy ended. Rs 1,089 crore went into airports where flights never started or were stopped, and subsidy claims were accepted on the airlines' own word.",
+   "timeline": [
+    {
+     "date": "2016-10",
+     "kind": "law",
+     "text": "UDAN launched by the Ministry of Civil Aviation.",
+     "source": "s1"
+    },
+    {
+     "date": "2017-03",
+     "kind": "law",
+     "text": "CCEA sanctions budgetary support for RCS airports.",
+     "source": "s1"
+    },
+    {
+     "date": "2023-07-26",
+     "kind": "report",
+     "text": "CAG report sent to government.",
+     "source": "s2"
+    },
+    {
+     "date": "2023-08-10",
+     "kind": "report",
+     "text": "CAG Report 22 of 2023 on UDAN tabled in Parliament.",
+     "source": "s2"
+    }
+   ],
+   "people": [
+    "i-cag",
+    "i-parliament"
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "CAG press release: Audit Report on Regional Connectivity Scheme UDAN presented",
+     "outlet": "CAG",
+     "date": "2023-08-10",
+     "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/PressRelease/PR-PR-PRESS-RELEASE-ON-AUDIT-REPORT-NO-22-ENGLISH-064d5b80dd60133-78089914-064e83d7deadeb5-12374333.pdf",
+     "type": "cag",
+     "supports": "774 routes, 403 never started, 112 completed three years, 54 sustained, Rs 1,089 crore on airports without operations, VGF self-certification.",
+     "checked": true
+    },
+    {
+     "id": "s2",
+     "title": "Report No. 22 of 2023: Compliance Audit on Regional Connectivity Scheme UDAN (report page)",
+     "outlet": "CAG",
+     "date": "2023-08-10",
+     "url": "https://cag.gov.in/en/audit-report/details/119178",
+     "type": "cag",
+     "supports": "Official CAG page: tabled 10 August 2023, sent to government 26 July 2023; links the full PDF.",
+     "checked": true
+    },
+    {
+     "id": "s3",
+     "title": "Cabinet extends UDAN scheme to 2036 with Rs 28,840 crore outlay",
+     "outlet": "Free Press Journal",
+     "date": "2026-03-25",
+     "url": "https://www.freepressjournal.in/india/cabinet-extends-udan-scheme-to-2036-with-28840-crore-outlay-amid-50-route-closure-rate",
+     "type": "news",
+     "supports": "Union Cabinet approved a 10-year UDAN extension to 2036 with Rs 28,840 crore; same report notes almost half of routes have shut.",
+     "checked": true
+    },
+    {
+     "id": "s4",
+     "title": "CAG Report No. 22 of 2023: Compliance Audit on Regional Connectivity Scheme UDAN (full PDF)",
+     "outlet": "CAG",
+     "date": "2023-08-10",
+     "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.22-English-064d5dc4be9bf67.48739275.pdf",
+     "type": "cag",
+     "supports": "Full report: MoCA replies (Oct 2022, Jan 2023); 58 of 112 completed routes discontinued after concession; 54 sustained (7%); self-certification reasoning.",
+     "checked": true
+    },
+    {
+     "id": "s5",
+     "title": "Review: CAG Highlights Certain Gaps in the implementation of the RCS-UDAN Scheme",
+     "outlet": "Factly",
+     "date": "2023-08-22",
+     "url": "https://factly.in/review-cag-highlights-certain-gaps-in-the-implementation-of-the-rcs-udan-scheme",
+     "type": "news",
+     "supports": "Independent explainer of the audit: heliports, 34 of 83 routes commenced, 14 discontinued.",
+     "checked": false,
+     "spotlight": true,
+     "spotlightKind": "small-outlet"
+    },
+    {
+     "id": "s6",
+     "title": "UDAN scheme falters in Gujarat as half of routes shut, yet Centre plans expansion",
+     "outlet": "Gujarat Samachar (English edition)",
+     "date": "2026-03-31",
+     "url": "https://english.gujaratsamachar.com/news/gujarat/udan-scheme-falters-in-gujarat-as-half-of-routes-shut-yet-centre-plans-expansion-99338732657.html",
+     "type": "news",
+     "supports": "State-level view: about half of Gujarat UDAN routes shut in 2026 reporting, while the Centre plans expansion.",
+     "checked": false,
+     "spotlight": true,
+     "spotlightKind": "regional-language"
+    }
+   ],
+   "media": [
+    {
+     "type": "document",
+     "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/PressRelease/PR-PR-PRESS-RELEASE-ON-AUDIT-REPORT-NO-22-ENGLISH-064d5b80dd60133-78089914-064e83d7deadeb5-12374333.pdf",
+     "caption": "CAG's own two-page press note on the UDAN audit, with the 403, 112 and 54 route counts.",
+     "credit": "CAG"
+    }
+   ],
+   "links": [
+    {
+     "to": "i-cag",
+     "why": "Audit body"
+    }
+   ],
+   "tags": [
+    "CAG",
+    "UDAN",
+    "aviation",
+    "subsidy",
+    "airports"
+   ]
+  },
+  {
+   "id": "cag-reports-fewer-tabled-auditors-transferred",
+   "chapter": "public-loot",
+   "headline": "CAG reports tabled: 40 a year, then 22. Three auditors moved.",
+   "dek": "Reports on the Union government tabled in Parliament averaged about 40 a year in 2014-18 and 22 a year in 2019-23, with 18 in 2023. In September 2023, weeks after audits on Bharatmala and Ayushman Bharat, three senior CAG officers were transferred.",
+   "dateStart": "2014",
+   "dateEnd": "2025-12",
+   "where": "National",
+   "evidence": "investigation",
+   "outcome": "ignored",
+   "outcomeText": "CAG denies any link. No inquiry found. Union report numbers fell from 2018 to 2024 and recovered to 40 in 2025, per CAG's own library.",
+   "whatHappened": [
+    {
+     "text": "An RTI reply to The New Indian Express, reported by ThePrint, showed 55 Union CAG reports tabled in 2015 and 14 in 2020.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "The Hindu's December 2023 analysis, reported by Scroll, found about 40 reports a year in 2014-18, about 22 a year in 2019-23, and only 18 in 2023. The latest public defence report dated to 2017.",
+     "sources": [
+      "s2"
+     ]
+    },
+    {
+     "text": "CAG's own report library tells the same story. It numbers Union reports in one series a year: the highest numbers were 37 to 55 a year in 2014-2017, then 17 to 35 a year from 2018 to 2024. The count rose to 40 in 2025.",
+     "sources": [
+      "s6"
+     ]
+    },
+    {
+     "text": "Twelve CAG reports were tabled in August 2023, including Bharatmala Phase-I, the Dwarka Expressway finding, Ayushman Bharat PM-JAY, UDAN and the Ayodhya project under Swadesh Darshan.",
+     "sources": [
+      "s3",
+      "s4"
+     ]
+    },
+    {
+     "text": "On 11 October 2023 The Wire reported that three CAG officers were transferred in September: Atoorva Sinha (Bharatmala audit), Dattaprasad Suryakant Shirsat (Ayushman Bharat audit) and Ashok Sinha, who initiated it.",
+     "sources": [
+      "s3",
+      "s4"
+     ]
+    },
+    {
+     "text": "Congress MP Jairam Ramesh demanded the orders be cancelled and said the government 'operates mafia style under a cloak of silence and intimidation'. That is his allegation. No evidence of a link was published.",
+     "sources": [
+      "s4"
+     ]
+    },
+    {
+     "text": "On 13 October 2023 CAG called linking the transfers to the reports 'highly presumptuous' and 'completely incorrect'. It cited 173 audit reports in 2022-23, 165 in 2021-22 and 123 the year before.",
+     "sources": [
+      "s5"
+     ]
+    }
+   ],
+   "officialLine": {
+    "text": "CAG says transfers and postings are administrative, that both the Dwarka Expressway and Ayushman Bharat reports were approved by the CAG, presented to the President, tabled and made public, and that it produced 173 reports in 2022-23, 165 in 2021-22 and 123 the year before.",
+    "sources": [
+     "s5"
+    ]
+   },
+   "verdict": "Union reports tabled fell from 55 in 2015 to 14 in 2020 (RTI reply), and averaged 22 a year from 2019 to 2023 (The Hindu analysis). Three senior auditors were transferred in September 2023. No proof has been produced that the transfers were punishment, and CAG denies any link.",
+   "timeline": [
+    {
+     "date": "2015",
+     "kind": "report",
+     "text": "Peak year: 55 CAG reports on the Union tabled.",
+     "source": "s1"
+    },
+    {
+     "date": "2020",
+     "kind": "report",
+     "text": "Only 14 CAG reports on the Union tabled.",
+     "source": "s1"
+    },
+    {
+     "date": "2023-08",
+     "kind": "report",
+     "text": "Twelve CAG reports tabled including Bharatmala and PM-JAY.",
+     "source": "s3"
+    },
+    {
+     "date": "2023-09-12",
+     "kind": "event",
+     "text": "CAG transfer orders for three officers, per The Wire.",
+     "source": "s4"
+    },
+    {
+     "date": "2023-10-11",
+     "kind": "statement",
+     "text": "Jairam Ramesh calls for transfers to be cancelled.",
+     "source": "s4"
+    },
+    {
+     "date": "2023-10-13",
+     "kind": "denial",
+     "text": "CAG says transfers are routine and link is incorrect.",
+     "source": "s5"
+    },
+    {
+     "date": "2023-12",
+     "kind": "report",
+     "text": "The Hindu data: only 18 Union reports tabled in 2023.",
+     "source": "s2"
+    },
+    {
+     "date": "2024",
+     "kind": "report",
+     "text": "CAG issues 17 Union reports, the lowest count since at least 2010.",
+     "source": "s6"
+    },
+    {
+     "date": "2025",
+     "kind": "report",
+     "text": "Union report count recovers to 40.",
+     "source": "s6"
+    }
+   ],
+   "people": [
+    "i-cag",
+    "i-parliament",
+    "p-jairam-ramesh"
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "55 reports in 2015, 14 in 2020: CAG output has fallen over last few years",
+     "outlet": "ThePrint",
+     "date": "2021-03-08",
+     "url": "https://theprint.in/india/governance/55-reports-in-2015-14-in-2020-cag-output-has-fallen-over-last-few-years/617900",
+     "type": "news",
+     "supports": "Year-by-year count of CAG reports on central ministries from 2011 to 2020, from an RTI reply to The New Indian Express.",
+     "checked": false
+    },
+    {
+     "id": "s2",
+     "title": "Only 18 CAG reports on Centre tabled in Parliament in 2023",
+     "outlet": "Scroll",
+     "date": "2023-12-22",
+     "url": "https://scroll.in/latest/1060938/scroll_in",
+     "type": "news",
+     "supports": "Reports The Hindu's analysis: 40 a year in 2014-18, 22 a year in 2019-23, 18 in 2023. Exact publication date inferred from search result.",
+     "checked": true
+    },
+    {
+     "id": "s3",
+     "title": "CAG transfers officers in charge of reports that flagged graft in govt projects",
+     "outlet": "The News Minute",
+     "date": "2023-10-11",
+     "url": "https://www.thenewsminute.com/news/cag-transfers-officers-in-charge-of-reports-that-flagged-graft-in-govt-projects",
+     "type": "news",
+     "supports": "Names the three officers and their audits, notes 12 reports tabled in August 2023. Relies on The Wire.",
+     "checked": true
+    },
+    {
+     "id": "s4",
+     "title": "CAG transfers auditors who flagged irregularities in central schemes",
+     "outlet": "Scroll",
+     "date": "2023-10-11",
+     "url": "https://scroll.in/latest/1057421/scroll_in",
+     "type": "news",
+     "supports": "Transfer orders dated 12 September; Jairam Ramesh's demand to cancel them; the audits involved.",
+     "checked": true
+    },
+    {
+     "id": "s5",
+     "title": "CAG denies auditors shifted over critical reports on govt schemes",
+     "outlet": "The Tribune",
+     "date": "2023-10-14",
+     "url": "https://www.tribuneindia.com/news/india/cag-denies-auditors-shifted-over-critical-reports-on-govt-schemes-553074/amp",
+     "type": "news",
+     "supports": "CAG's 13 October 2023 statement: transfers administrative, link 'completely incorrect', report counts for 2020-21 to 2022-23.",
+     "checked": true
+    },
+    {
+     "id": "s6",
+     "title": "Audit reports library, Union government, filtered by year of report",
+     "outlet": "Comptroller and Auditor General of India",
+     "date": "2026-12-10",
+     "url": "https://cag.gov.in/en/audit-report?gt=50",
+     "type": "cag",
+     "supports": "CAG numbers Union reports in one series per year. Highest report numbers listed, counted 10 Dec 2026: 2014: 37, 2015: 55, 2016: 42, 2017: 45, 2018: 23, 2019: 21, 2020: 18, 2021: 24, 2022: 35, 2023: 25, 2024: 17, 2025: 40.",
+     "checked": true
+    }
+   ],
+   "media": [],
+   "links": [
+    {
+     "to": "bharatmala-phase1-cost-overruns-escrow-cag",
+     "why": "Audit whose supervising officer was transferred"
+    },
+    {
+     "to": "ayushman-bharat-pmjay-cag-dummy-numbers-dead-patients",
+     "why": "Audit whose officers were transferred"
+    },
+    {
+     "to": "dwarka-expressway-rs-250-crore-per-km-cag",
+     "why": "Finding inside the Bharatmala audit"
+    }
+   ],
+   "tags": [
+    "CAG",
+    "Parliament",
+    "audit",
+    "transfers",
+    "accountability"
+   ],
+   "badge": {
+    "current": "investigation",
+    "earned": false,
+    "note": "Press reporting of the transfers (The Wire, Scroll, The News Minute) and of an RTI reply. No CAG transfer order, tabling table or RTI document was opened."
+   }
+  },
+  {
+   "id": "beti-bachao-beti-padhao-79-percent-funds-media",
+   "chapter": "public-loot",
+   "headline": "BJP MP's panel: 78.91% of funds given to states went on media",
+   "dek": "In December 2021 a parliamentary committee led by BJP MP Heena Gavit found that of Rs 446.72 crore released to states in 2016-19 for Beti Bachao Beti Padhao, 78.91 per cent was spent on media advocacy. States had spent just a quarter of the money they were given.",
+   "dateStart": "2015",
+   "dateEnd": "2022-02",
+   "where": "National",
+   "money": {
+    "crore": 401.04,
+    "label": "Rs 401.04 crore on media campaigns out of Rs 683.05 crore spent, 2014-15 to 2020-21 (Rajya Sabha reply)"
+   },
+   "evidence": "investigation",
+   "outcome": "partial-action",
+   "outcomeText": "Media spend fell after 2018-19. No overhaul of the scheme found.",
+   "whatHappened": [
+    {
+     "text": "Beti Bachao Beti Padhao (BBBP), launched in 2015, was meant to correct India's falling child sex ratio and promote girls' education.",
+     "sources": [
+      "s2"
+     ]
+    },
+    {
+     "text": "Heena Gavit's Committee on Empowerment of Women tabled its report in Lok Sabha in December 2021. Of Rs 446.72 crore released to states in 2016-19, it found 78.91 per cent went only to media advocacy.",
+     "sources": [
+      "s1",
+      "s3"
+     ]
+    },
+    {
+     "text": "From Rs 848 crore allocated, the ministry released Rs 622.48 crore to states. States spent only Rs 156.46 crore of it (25.13 per cent).",
+     "sources": [
+      "s1",
+      "s3"
+     ]
+    },
+    {
+     "text": "The committee said it was dismayed and that the ministry kept releasing money while earlier funds sat unspent.",
+     "sources": [
+      "s1",
+      "s3"
+     ]
+    },
+    {
+     "text": "The ministry had no breakdown of how states spent on education, health and other measures. The committee told the government to reconsider ad spending and focus on education and health.",
+     "sources": [
+      "s1",
+      "s3"
+     ]
+    },
+    {
+     "text": "In February 2022 a Rajya Sabha answer to TMC MP Derek O'Brien gave a different measure: Rs 401.04 crore of Rs 683.05 crore (about 58 per cent) spent in 2014-15 to 2020-21 went on media campaigns.",
+     "sources": [
+      "s2"
+     ]
+    },
+    {
+     "text": "In August 2022 PTI reported the same panel again urged the government to reconsider ad spending and focus on education and health.",
+     "sources": [
+      "s5"
+     ]
+    }
+   ],
+   "officialLine": {
+    "text": "The government told the Rajya Sabha that the scheme's guidelines earmark money for outreach and awareness, including through media. It said the focus has shifted to behaviour-change communication, social media, webinars and the MyGov platform, and that central media spending fell in 2019-20 and 2020-21.",
+    "sources": [
+     "s2"
+    ]
+   },
+   "verdict": "According to a committee chaired by the ruling party's own MP, 78.91 per cent of money released to states in 2016-19 went on media advocacy. The government's own reply puts media at about 58 per cent of total spending in 2014-21, on a different base.",
+   "timeline": [
+    {
+     "date": "2015",
+     "kind": "law",
+     "text": "Beti Bachao Beti Padhao launched.",
+     "source": "s2"
+    },
+    {
+     "date": "2021-12-09",
+     "kind": "report",
+     "text": "Gavit committee report tabled in Lok Sabha.",
+     "source": "s1"
+    },
+    {
+     "date": "2021-12-10",
+     "kind": "report",
+     "text": "Scroll and Newslaundry report 78.91% media advocacy finding.",
+     "source": "s1"
+    },
+    {
+     "date": "2022-02-03",
+     "kind": "statement",
+     "text": "Rajya Sabha reply: Rs 401.04 crore of Rs 683.05 crore on media.",
+     "source": "s2"
+    }
+   ],
+   "people": [
+    "p-heena-gavit",
+    "p-narendra-modi",
+    "i-parliament"
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "Beti Bachao, Beti Padhao: 78.91% funds given to states spent on advertising, finds report",
+     "outlet": "Scroll",
+     "date": "2021-12-10",
+     "url": "https://scroll.in/latest/1012484",
+     "type": "news",
+     "supports": "Committee on Empowerment of Women findings: Rs 446.72 crore released 2016-19, 78.91 per cent on media advocacy, Rs 156.46 crore spent by states.",
+     "checked": true
+    },
+    {
+     "id": "s2",
+     "title": "58% of funds for Beti Bachao Beti Padhao allocated in 7 yrs went towards ads",
+     "outlet": "The News Minute",
+     "date": "2022-02-03",
+     "url": "https://www.thenewsminute.com/amp/story/news/58-funds-beti-bachao-beti-padhao-allocated-7-yrs-went-towards-ads-160569",
+     "type": "news",
+     "supports": "Rajya Sabha answer: Rs 401.04 crore of Rs 683.05 crore on media, government's explanation, and the committee report figures.",
+     "checked": true
+    },
+    {
+     "id": "s3",
+     "title": "Nearly 80% of Beti Bachao funds spent on media, house panel expresses dismay",
+     "outlet": "Newslaundry",
+     "date": "2021-12-10",
+     "url": "https://www.newslaundry.com/2021/12/13/2021/12/10/nearly-80-of-beti-bachao-funds-spent-on-media-house-panel-expresses-dismay",
+     "type": "news",
+     "supports": "Committee chaired by BJP MP Heena Gavit; says it was dismayed by under-utilisation and recommended balancing media with education and health.",
+     "checked": true
+    },
+    {
+     "id": "s5",
+     "title": "Reconsider spending on ads under 'Beti Bachao' scheme, focus on education, health: Parliament panel to govt",
+     "outlet": "Careers360 (PTI copy)",
+     "date": "2022-08-05",
+     "url": "https://news.careers360.com/reconsider-spending-on-ads-under-beti-bachao-scheme-focus-on-education-health-parliament-panel-govt",
+     "type": "news",
+     "supports": "PTI, 5 August 2022: panel says more than 78% of Rs 446.72 crore released in 2016-19 went to media advocacy and urges reconsidering ad spend.",
+     "checked": false
+    }
+   ],
+   "media": [],
+   "links": [
+    {
+     "to": "govt-ad-spend-rs-6491-crore-since-2014",
+     "why": "Publicity spending pattern across schemes"
+    }
+   ],
+   "tags": [
+    "Beti Bachao Beti Padhao",
+    "publicity",
+    "parliamentary committee",
+    "women and child development"
+   ],
+   "badge": {
+    "current": "official-data",
+    "earned": false,
+    "note": "Not earned yet. The committee report (eparlib link failed) and the Rajya Sabha answer were not opened; figures come from Scroll, Newslaundry and The News Minute reports of them."
+   }
+  },
+  {
+   "id": "namami-gange-cag-idle-funds-untreated-sewage",
+   "chapter": "public-loot",
+   "headline": "Namami Gange: Rs 2,134 crore sat idle. Audits keep finding untreated sewage.",
+   "dek": "CAG's 2017 audit found Rs 2,133.76 crore unspent with the Clean Ganga mission, and a Rs 198 crore donation fund never used. A CAG audit of Uttarakhand, dated July 2025 and reported in April 2026, found 12 of 37 inspected sewage plants discharging untreated sewage.",
+   "dateStart": "2014",
+   "dateEnd": "2026-04",
+   "where": "National, Uttarakhand",
+   "money": {
+    "crore": 2133.76,
+    "label": "Rs 2,133.76 crore unspent with the National Mission for Clean Ganga on 31 March 2017 (CAG)"
+   },
+   "evidence": "audit",
+   "outcome": "pending",
+   "outcomeText": "Mission continues. A 2025 CAG audit of Uttarakhand, reported in 2026, found untreated sewage.",
+   "whatHappened": [
+    {
+     "text": "Namami Gange was announced in the 2014 budget and approved in May 2015. CAG Report 39 of 2017 reviewed 2014-15 to 2016-17 and found only 8 to 63 per cent of revised funds were spent each year.",
+     "sources": [
+      "s1",
+      "s2"
+     ]
+    },
+    {
+     "text": "Unspent money with the National Mission for Clean Ganga (NMCG) was Rs 352.72 crore, Rs 1,419.79 crore and Rs 2,133.76 crore at the end of March 2015, 2016 and 2017. Counting states and agencies, Rs 2,615.17 crore in 2017.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "The Clean Ganga Fund, set up for donations, held Rs 198.14 crore by March 2017 and had spent none. Its trustees met once, in May 2015, and it was never audited. PSUs gave 85.95 per cent of it.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "Of 46 sewage treatment and diversion projects worth Rs 5,111 crore reviewed, 26 worth Rs 2,710 crore were delayed by slow work and land problems.",
+     "sources": [
+      "s2"
+     ]
+    },
+    {
+     "text": "A CAG audit of Uttarakhand, Report No. 2 of 2025 dated July 2025, covered 2018-23. Joint inspections of 37 Namami Gange plants found 12 (32 per cent) discharging untreated sewage.",
+     "sources": [
+      "s3"
+     ]
+    },
+    {
+     "text": "Between August and November 2023 only 3 of 39 plants met standards, Down To Earth reported. Uttarakhand received Rs 985.98 crore and spent Rs 873.17 crore, per CAG.",
+     "sources": [
+      "s3"
+     ]
+    }
+   ],
+   "officialLine": {
+    "text": "NMCG told CAG in August 2017 that it became an authority only by December 2016 and that sanctions and spending had picked up since. It said unspent balances were used in later years. CAG called the second reply 'not tenable'. No government reply to the 2026 audit was found in the report opened.",
+    "sources": [
+     "s1",
+     "s3"
+    ]
+   },
+   "verdict": "The first audit found the money was not being spent. The second, nine years later, found plants built but not connected and untreated water still entering the river. CAG's own words in 2017 were that the idle funds showed slackness.",
+   "timeline": [
+    {
+     "date": "2014-09",
+     "kind": "law",
+     "text": "Cabinet approves Clean Ganga Fund.",
+     "source": "s1"
+    },
+    {
+     "date": "2017-03-31",
+     "kind": "event",
+     "text": "Rs 2,133.76 crore unspent with NMCG at year end.",
+     "source": "s1"
+    },
+    {
+     "date": "2017-12-19",
+     "kind": "report",
+     "text": "CAG submits Report 39 of 2017 on Namami Gange.",
+     "source": "s2"
+    },
+    {
+     "date": "2026-04-19",
+     "kind": "report",
+     "text": "Down To Earth reports CAG Uttarakhand audit on sewage plants.",
+     "source": "s3"
+    }
+   ],
+   "people": [
+    "i-cag",
+    "i-parliament",
+    "p-narendra-modi"
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "Report No. 39 of 2017, Chapter 2: Financial Management (Namami Gange performance audit)",
+     "outlet": "CAG",
+     "date": "2017-12-19",
+     "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2017/Chapter_2_Financial_Management_of_Report_No.39_of_2017_-_Performance_Audit_on_Ministry_of_Water_Resources,_River_Development_&_Ganga_Rejuvenation_Union_Government.pdf",
+     "type": "cag",
+     "supports": "Table 2.1 utilisation 8 to 63 per cent, unspent Rs 352.72, 1,419.79 and 2,133.76 crore, Clean Ganga Fund idle, NMCG replies.",
+     "checked": true
+    },
+    {
+     "id": "s2",
+     "title": "Audit of Namami Gange (CAG report summary)",
+     "outlet": "PRS Legislative Research",
+     "date": "2017-12-19",
+     "url": "https://prsindia.org/policy/report-summaries/audit-namami-gange",
+     "type": "news",
+     "supports": "Summary of Report 39 of 2017: 26 of 46 sewage projects delayed, Rs 2,134 crore unutilised, submitted 19 December 2017.",
+     "checked": true
+    },
+    {
+     "id": "s3",
+     "title": "Nearly a third of STPs discharge untreated sewage into Ganga in Uttarakhand despite Rs 1,000 crore spend: CAG report",
+     "outlet": "Down To Earth",
+     "date": "2026-04-19",
+     "url": "https://www.downtoearth.org.in/water/nearly-a-third-of-stps-discharge-untreated-sewage-into-ganga-in-uttarakhand-despite-rs-1000-crore-spend-cag-report",
+     "type": "news",
+     "supports": "Findings of the CAG Uttarakhand audit 2018-2023 on 44 sewage plants, symbolic plants, compliance failures and spending.",
+     "checked": true
+    }
+   ],
+   "media": [
+    {
+     "type": "document",
+     "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2017/Chapter_2_Financial_Management_of_Report_No.39_of_2017_-_Performance_Audit_on_Ministry_of_Water_Resources,_River_Development_&_Ganga_Rejuvenation_Union_Government.pdf",
+     "caption": "CAG Report 39 of 2017, chapter on financial management. Table 2.1 shows funds released against expenditure.",
+     "credit": "CAG"
+    }
+   ],
+   "links": [
+    {
+     "to": "i-cag",
+     "why": "Auditor of the programme"
+    }
+   ],
+   "tags": [
+    "CAG",
+    "Namami Gange",
+    "Ganga",
+    "sewage",
+    "unspent funds"
+   ]
+  },
+  {
+   "id": "pmfby-crop-insurance-premium-vs-claims",
+   "chapter": "public-loot",
+   "headline": "Crop insurance: Rs 1.27 lakh crore premium, Rs 87,320 crore claims, 2016-20",
+   "dek": "Figures reported from a Parliament committee show insurers collected Rs 1,26,521 crore under the Fasal Bima Yojana and paid Rs 87,320 crore in claims up to 14 December 2020. The government says the gap is not profit. A Kisan Sabha analysis of 2023-25 data calls it profit.",
+   "dateStart": "2016-04",
+   "dateEnd": "2025",
+   "where": "National",
+   "money": {
+    "crore": 39201,
+    "label": "Rs 39,201 crore gap between premium and claims, April 2016 to December 2020 (not equal to insurer profit)"
+   },
+   "evidence": "investigation",
+   "outcome": "pending",
+   "outcomeText": "Department said no provision for a profit-sharing CSR fund. Scheme continues on same model.",
+   "whatHappened": [
+    {
+     "text": "The Pradhan Mantri Fasal Bima Yojana (PMFBY) charges farmers 1.5 per cent in kharif and 2 per cent in rabi. Governments pay the rest of the premium to insurers.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "From April 2016 to 14 December 2020 insurers received about Rs 1,26,521 crore in premium and paid Rs 87,320 crore in claims. Farmers paid Rs 19,913 crore of that premium. Claims of Rs 5,724 crore were still unpaid.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "Bharti AXA collected Rs 1,575 crore and paid Rs 439 crore in three years. Reliance General collected Rs 6,150 crore and paid Rs 2,581 crore in four years. Three public insurers paid out more than they collected.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "The Parliamentary Standing Committee on Agriculture asked the ministry to make profitable insurers spend on local CSR. The agriculture department replied that the scheme has no such provision. Four states opted out for kharif 2020.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "For 2023 to 2025, Kisan Sabha's Balbir Singh Thakan compiled PMFBY portal data: premium Rs 82,015.52 crore, claims Rs 34,799 crore. He called it a scheme 'to loot the farmers'. That is his analysis.",
+     "sources": [
+      "s2"
+     ]
+    }
+   ],
+   "officialLine": {
+    "text": "The agriculture department told the committee that profit estimates are misleading: in years of severe crop loss, claims exceed premium, so the premium-minus-claims gap is not profit. It said the scheme has no provision for a profit-sharing CSR fund.",
+    "sources": [
+     "s1"
+    ]
+   },
+   "verdict": "Governments pay most of the premium. Company-level results differ widely in the committee data, and the department refused a profit-sharing CSR fund, saying the scheme has no such provision. The government says the premium-minus-claims gap is not profit.",
+   "timeline": [
+    {
+     "date": "2016-04",
+     "kind": "law",
+     "text": "PMFBY begins with private and public insurers.",
+     "source": "s1"
+    },
+    {
+     "date": "2020",
+     "kind": "event",
+     "text": "Four states opt out for kharif season.",
+     "source": "s1"
+    },
+    {
+     "date": "2020-12-14",
+     "kind": "report",
+     "text": "Premium and claims totals measured to this date.",
+     "source": "s1"
+    },
+    {
+     "date": "2021-08-13",
+     "kind": "report",
+     "text": "Down To Earth reports committee data and department reply.",
+     "source": "s1"
+    }
+   ],
+   "people": [
+    "i-parliament",
+    "p-narendra-modi"
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "Private insurance companies benefitted the most from PM Fasal Bima Yojana: Report",
+     "outlet": "Down To Earth",
+     "date": "2021-08-13",
+     "url": "https://www.downtoearth.org.in/news/governance/private-insurance-companies-benefitted-the-most-from-pm-fasal-bima-yojana-report-78445",
+     "type": "news",
+     "supports": "Premium Rs 1,26,521 crore versus claims Rs 87,320 crore to December 2020, insurer-wise figures, committee ask and department reply.",
+     "checked": true
+    },
+    {
+     "id": "s2",
+     "title": "Insurers post Rs 2,096 cr profit under crop insurance scheme",
+     "outlet": "The Tribune",
+     "date": "2025",
+     "url": "https://www.tribuneindia.com/news/haryana/insurers-post-rs-2096-cr-profit-under-crop-insurance-scheme/",
+     "type": "news",
+     "supports": "Kisan Sabha analysis of PMFBY portal data for 2023-2025: Rs 82,015.52 crore premium, Rs 34,799 crore claims. No government reply included.",
+     "checked": true
+    },
+    {
+     "id": "s3",
+     "title": "Lok Sabha Standing Committee on Agriculture, 29th Report: PMFBY - An Evaluation (17th LS)",
+     "outlet": "Lok Sabha (eparlib.sansad.in)",
+     "date": "2021-08-05",
+     "url": "https://eparlib.sansad.in/bitstream/123456789/810423/1/17_Agriculture_29.pdf",
+     "type": "parliament",
+     "supports": "Committee report on PMFBY, adopted 5 August 2021 per search. Not opened: connection timed out twice. Figures checked via Down To Earth.",
+     "checked": false
+    }
+   ],
+   "media": [],
+   "links": [
+    {
+     "to": "i-parliament",
+     "why": "Committee and Lok Sabha replies on the scheme"
+    }
+   ],
+   "tags": [
+    "PMFBY",
+    "crop insurance",
+    "insurers",
+    "farmers",
+    "agriculture"
+   ],
+   "badge": {
+    "current": "investigation",
+    "earned": false,
+    "note": "Press reporting (Down To Earth) of official committee data. The Lok Sabha committee report was not opened (timeouts), so it is cited but not read."
+   }
+  },
+  {
+   "id": "jal-jeevan-mission-cost-escalation-irregularities",
+   "chapter": "public-loot",
+   "headline": "Jal Jeevan Mission: 17,000 complaints, Rs 129 crore penalties, 9% recovered",
+   "dek": "The tap water mission launched in 2019 now has a revised 2019-28 outlay of Rs 8.69 lakh crore, after the Expenditure Finance Committee proposed cuts. The Finance Ministry questioned the cost per tap, and the Jal Shakti ministry told Parliament it received over 17,000 complaints of irregularities and poor work.",
+   "dateStart": "2019",
+   "dateEnd": "2026-02",
+   "where": "National",
+   "money": {
+    "crore": 869000,
+    "label": "Revised 2019-28 outlay of Rs 8.69 lakh crore, up from a Rs 3.06 lakh crore launch outlay covering the original period"
+   },
+   "evidence": "official-data",
+   "outcome": "partial-action",
+   "outcomeText": "Inquiries, FIRs and suspensions reported. Mission extended to 2028. Penalty recovery low.",
+   "whatHappened": [
+    {
+     "text": "The Jal Jeevan Mission was launched in 2019 with a launch outlay of Rs 3.06 lakh crore. Only 75 per cent of rural households have tap water access so far.",
+     "sources": [
+      "s2",
+      "s3"
+     ]
+    },
+    {
+     "text": "In February 2025 the ministry asked for Rs 9.10 lakh crore to extend the mission to December 2028. The Expenditure Finance Committee cut extra central aid 46 per cent and the total to Rs 8.69 lakh crore.",
+     "sources": [
+      "s1",
+      "s3"
+     ]
+    },
+    {
+     "text": "National Herald reported that Finance Ministry departments asked Jal Shakti to justify a rise in cost per household tap from Rs 30,000 to Rs 1,37,500. Jal Shakti attributed the increased costs to inflation, Covid and the Ukraine war.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "PRS reports a different average: at most Rs 47,000 per household in 2020, above Rs 50,000 from 2023-24. A June 2022 amendment allowed tender premiums when bids exceeded estimates.",
+     "sources": [
+      "s2"
+     ]
+    },
+    {
+     "text": "The ministry told Parliament it had over 17,000 complaints, including media reports, of financial irregularities and poor work. PRS counted six states imposing Rs 129 crore in penalties by December 2025, with Rs 12 crore (9 per cent) recovered.",
+     "sources": [
+      "s4",
+      "s2"
+     ]
+    },
+    {
+     "text": "In September 2026 a Madhya Pradesh Economic Offences Wing probe found a contractor was paid Rs 3.85 crore for substandard mission work, in collusion with three Public Health Engineering officials. The contractor and officials were booked.",
+     "sources": [
+      "s5"
+     ]
+    },
+    {
+     "text": "In 2025-26 the revised estimate was Rs 17,000 crore, 75 per cent below budget. The ministry told Rajya Sabha on 2 February 2026 that no money was allocated to states for 2025-26.",
+     "sources": [
+      "s2"
+     ]
+    }
+   ],
+   "officialLine": {
+    "text": "The Jal Shakti ministry says costs rose because of inflation, price volatility, Covid and the Ukraine war. It says it is acting on complaints with inquiries, FIRs and suspensions, and that officers visited 140 districts by July 2025. It says central grants await Cabinet approval of the extension.",
+    "sources": [
+     "s1",
+     "s2"
+    ]
+   },
+   "verdict": "A flagship mission's cost per tap was questioned by the Finance Ministry itself, and its own complaint data show thousands of irregularity and quality complaints with little money recovered. A Madhya Pradesh probe has since booked a contractor and officials.",
+   "timeline": [
+    {
+     "date": "2019",
+     "kind": "law",
+     "text": "Jal Jeevan Mission launched.",
+     "source": "s3"
+    },
+    {
+     "date": "2022-06",
+     "kind": "law",
+     "text": "Guidelines amended to allow tender premiums above estimates.",
+     "source": "s2"
+    },
+    {
+     "date": "2025-02",
+     "kind": "statement",
+     "text": "Ministry seeks Rs 9.10 lakh crore for extension to 2028.",
+     "source": "s1"
+    },
+    {
+     "date": "2025-04",
+     "kind": "statement",
+     "text": "EFC recommends 46 per cent cut in additional central aid.",
+     "source": "s3"
+    },
+    {
+     "date": "2026-02-02",
+     "kind": "statement",
+     "text": "Ministry tells Rajya Sabha no 2025-26 funds were allocated to states.",
+     "source": "s2"
+    },
+    {
+     "date": "2026-09-25",
+     "kind": "probe",
+     "text": "Madhya Pradesh probe books contractor and officials for substandard work.",
+     "source": "s5"
+    }
+   ],
+   "people": [
+    "i-parliament",
+    "i-finance-ministry",
+    "p-narendra-modi"
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "Rs 1,37,500 per household tap in Jal Jeevan Mission? Finance ministry wonders",
+     "outlet": "National Herald",
+     "date": "2025-04-22",
+     "url": "https://www.nationalheraldindia.com/national/justify-increase-in-cost-of-installing-household-tap-connection-under-jjm-finance-ministry-asks-jal-shakti-ministry",
+     "type": "news",
+     "supports": "Finance Ministry queries on cost per tap, Jal Shakti reply, EFC cut and revised Rs 8.69 lakh crore outlay.",
+     "checked": true
+    },
+    {
+     "id": "s2",
+     "title": "Demand for Grants 2026-27 Analysis: Jal Shakti",
+     "outlet": "PRS Legislative Research",
+     "date": "2026-03",
+     "url": "https://prsindia.org/budgets/parliament/demand-for-grants-2026-27-analysis-jal-shakti",
+     "type": "news",
+     "supports": "Launch outlay Rs 3.06 lakh crore, 17,000 complaints, Rs 129 crore penalties, 2025-26 spending collapse, cost-per-household estimates.",
+     "checked": true
+    },
+    {
+     "id": "s3",
+     "title": "Govt slashes Jal Jeevan Mission budget by 46%: here's why",
+     "outlet": "Outlook Business",
+     "date": "2025-04-21",
+     "url": "https://www.outlookbusiness.com/planet/industry/jal-jeevan-mission-budget-shortfall",
+     "type": "news",
+     "supports": "EFC recommendation, Rs 1.51 lakh crore versus Rs 2.79 lakh crore sought, 75 per cent target met, concern about inflated state contracts.",
+     "checked": true
+    },
+    {
+     "id": "s4",
+     "title": "Rajya Sabha written reply on Jal Jeevan Mission complaints, 1 December 2025 (as reported by Millennium Post)",
+     "outlet": "Millennium Post",
+     "date": "2025-12-01",
+     "url": "https://www.millenniumpost.in/nation/more-than-17k-complaints-received-under-jal-jeevan-mission-centre-637885",
+     "type": "parliament",
+     "supports": "17,036 complaints from 32 states and UTs, from various sources including media reports. Reply of 1 December 2025; official PDF not located.",
+     "checked": true
+    },
+    {
+     "id": "s5",
+     "title": "Probe finds alleged corruption in Jal Jeevan Mission work in Madhya Pradesh, contractor, govt officials booked",
+     "outlet": "The Wire",
+     "date": "2026-09-25",
+     "url": "https://m.thewire.in/article/government/probe-finds-alleged-corruption-in-jal-jeevan-mission-work-done-in-madhya-pradesh",
+     "type": "news",
+     "supports": "EOW probe: Rs 3.85 crore paid to a contractor for substandard JJM work in Mauganj, with three PHE officials; contractor and officials booked. Citing Indian Express.",
+     "checked": false,
+     "spotlight": true,
+     "spotlightKind": "small-outlet"
+    }
+   ],
+   "media": [],
+   "links": [
+    {
+     "to": "i-finance-ministry",
+     "why": "Questioned the cost per tap"
+    }
+   ],
+   "tags": [
+    "Jal Jeevan Mission",
+    "tap water",
+    "cost escalation",
+    "Jal Shakti"
+   ],
+   "badge": {
+    "current": "official-data",
+    "earned": true,
+    "note": "The data are Parliament replies, reported through PRS and the Millennium Post. The reply PDFs were not located, so the figures were checked through those reports. No court or audit finding exists."
+   }
+  },
+  {
+   "id": "pm-kisan-ineligible-farmers-rs-2992-crore",
+   "chapter": "public-loot",
+   "headline": "PM-Kisan: Rs 2,992 crore to 42 lakh+ ineligible, Rs 416 crore recovered",
+   "dek": "In July 2021 the agriculture minister told Lok Sabha that more than 42 lakh ineligible beneficiaries were paid Rs 2,992.75 crore. By March 2025 the government reported recovering Rs 416 crore.",
+   "dateStart": "2019",
+   "dateEnd": "2025-03",
+   "where": "National",
+   "money": {
+    "crore": 2992.75,
+    "label": "Rs 2,992.75 crore paid to more than 42 lakh ineligible farmers by July 2021 (Lok Sabha reply)"
+   },
+   "evidence": "official-data",
+   "outcome": "partial-action",
+   "outcomeText": "Recovery under way in states. Reported recoveries are a fraction of the 2021 amount due.",
+   "whatHappened": [
+    {
+     "text": "PM-Kisan pays cash to eligible farm families. Excluded groups include families with an income tax payer, pensioners above Rs 10,000 a month, constitutional post holders and serving or retired government employees.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "On 20 July 2021 Agriculture Minister Narendra Singh Tomar told Lok Sabha that Rs 2,992.75 crore had been paid to more than 42 lakh ineligible beneficiaries up to 15 July and had to be recovered.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "State amounts due: Assam Rs 554.01 crore (8.35 lakh farmers), Punjab Rs 437.9 crore (5.6 lakh), Maharashtra Rs 357.9 crore (4.45 lakh), Tamil Nadu Rs 340.56 crore (7.22 lakh), Uttar Pradesh Rs 258.64 crore (2.65 lakh).",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "In March 2025 Business Today reported that the government had recovered Rs 416 crore from ineligible beneficiaries. In a Rajya Sabha written reply reported on 9 December 2024, the government said it had recovered Rs 335 crore.",
+     "sources": [
+      "s2",
+      "s4"
+     ]
+    },
+    {
+     "text": "The later replies do not restate the total due, so the 2021 and 2025 figures are not a clean percentage. The reported recoveries equal about 14 per cent of the 2021 amount due.",
+     "sources": [
+      "s1",
+      "s2"
+     ]
+    }
+   ],
+   "officialLine": {
+    "text": "Later replies say recovery from income tax payers, higher-income groups and government employees has been started by state governments, and that checks are run against the income tax database.",
+    "sources": [
+     "s4"
+    ]
+   },
+   "verdict": "Thousands of crores of taxpayer money reached people the scheme itself excludes. The government's own replies show a small share recovered years later, and the sources checked do not say how the checks failed or who was responsible.",
+   "timeline": [
+    {
+     "date": "2021-07-15",
+     "kind": "event",
+     "text": "Cut-off date for the Rs 2,992.75 crore figure.",
+     "source": "s1"
+    },
+    {
+     "date": "2021-07-20",
+     "kind": "statement",
+     "text": "Lok Sabha told Rs 2,992.75 crore paid to 42.16 lakh ineligible.",
+     "source": "s1"
+    },
+    {
+     "date": "2024-12-09",
+     "kind": "statement",
+     "text": "Rajya Sabha reply, reported 9 December, puts recoveries at Rs 335 crore.",
+     "source": "s4"
+    },
+    {
+     "date": "2025-03-22",
+     "kind": "statement",
+     "text": "Rs 416 crore recovered, reported by Business Today.",
+     "source": "s2"
+    }
+   ],
+   "people": [
+    "p-narendra-singh-tomar",
+    "i-parliament",
+    "p-narendra-modi"
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "PM-Kisan scheme: Centre to recover Rs 2,992 crore from 42 lakh ineligible farmers",
+     "outlet": "Scroll",
+     "date": "2021-07-21",
+     "url": "https://scroll.in/latest/1000718/pm-kisan-scheme-centre-to-recover-rs-2992-crore-from-42-lakh-ineligible-farmers",
+     "type": "news",
+     "supports": "Lok Sabha reply of 20 July 2021: Rs 2,992.75 crore, 42.16 lakh ineligible, state-wise amounts, excluded categories.",
+     "checked": true
+    },
+    {
+     "id": "s2",
+     "title": "PM-KISAN scheme: Govt retrieves Rs 416 cr from ineligible beneficiaries",
+     "outlet": "Business Today",
+     "date": "2025-03-22",
+     "url": "https://www.businesstoday.in/amp/personal-finance/news/story/pm-kisan-scheme-govt-retrieves-rs-416-cr-from-ineligible-beneficiaries-check-who-can-claim-funds-468891-2025-03-22",
+     "type": "news",
+     "supports": "Government has recovered Rs 416 crore from ineligible beneficiaries. Article gives no state breakdown.",
+     "checked": true
+    },
+    {
+     "id": "s4",
+     "title": "A Total of ₹335 Crore Recovered from Ineligible Beneficiaries of PM-Kisan",
+     "outlet": "Global Agriculture (India Region)",
+     "date": "2024-12-09",
+     "url": "https://www.global-agriculture.com/india-region/a-total-of-₹335-crore-recovered-from-ineligible-beneficiaries-of-pm-kisan/",
+     "type": "parliament",
+     "supports": "Quotes a Rajya Sabha written reply by MoS Ram Nath Thakur, reported 9 Dec 2024: Rs 335 crore recovered from ineligible beneficiaries; Income Tax Department used to identify them.",
+     "checked": true
+    }
+   ],
+   "media": [],
+   "links": [
+    {
+     "to": "i-parliament",
+     "why": "Lok Sabha replies are the source"
+    }
+   ],
+   "tags": [
+    "PM-Kisan",
+    "farmers",
+    "ineligible beneficiaries",
+    "recovery",
+    "Lok Sabha"
+   ],
+   "badge": {
+    "current": "official-data",
+    "earned": true,
+    "note": "A Rajya Sabha written reply (late 2024) is cited through Global Agriculture, which quotes it; the reply PDF was not opened. The 2021 Lok Sabha answer is reported by Scroll; its PDF was not located."
+   }
+  },
+  {
+   "id": "swachh-bharat-odf-claim-vs-cag-nfhs",
+   "chapter": "public-loot",
+   "headline": "Gujarat declared ODF. CAG found 29% of sampled homes had no toilet.",
+   "dek": "A 2018 CAG audit of 120 Gujarat villages found nearly 30 per cent of households without toilets, though the state had been declared open-defecation free. India was declared ODF on 2 October 2019, but the official NFHS-5 survey later found rural gaps, including under 80 per cent toilet access in Bihar, Gujarat, Karnataka and Maharashtra.",
+   "dateStart": "2017-10",
+   "dateEnd": "2021",
+   "where": "National, Gujarat, Bihar",
+   "evidence": "audit",
+   "outcome": "ignored",
+   "outcomeText": "Gujarat's ODF status disputed by CAG. No follow-up action found in sources checked.",
+   "whatHappened": [
+    {
+     "text": "Gujarat declared all its districts open-defecation free (ODF) by 2 October 2017. In February 2018 the Centre declared Gujarat ODF along with 10 other states.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "A CAG report tabled in the Gujarat assembly in September 2018 covered 120 gram panchayats and 54,008 households. 15,728 households (29.12 per cent) had no toilet. CAG said the ODF claim did not appear to be correct.",
+     "sources": [
+      "s1",
+      "s2",
+      "s5"
+     ]
+    },
+    {
+     "text": "CAG said the declaration relied on a 2012 baseline survey that was never updated. In 41 of the 120 panchayats, mission toilets were unusable because of faulty or missing water connections.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "On 2 October 2019 the Prime Minister announced that 699 districts and 5,99,963 villages had declared themselves ODF. The Centre said rural sanitation coverage rose from 39 to 100 per cent in five years.",
+     "sources": [
+      "s3"
+     ]
+    },
+    {
+     "text": "NFHS-5 (2019-20) found only Kerala, Manipur, Mizoram, Nagaland and Sikkim at full rural toilet access among 18 states and UTs with reports.",
+     "sources": [
+      "s3"
+     ]
+    },
+    {
+     "text": "In Bihar, Gujarat, Karnataka and Maharashtra, NFHS-5 found rural toilet access under 80 per cent.",
+     "sources": [
+      "s3"
+     ]
+    }
+   ],
+   "officialLine": {
+    "text": "Gujarat's Swachh Bharat Mission (Gramin) office replied that 2,529 of the 17,423 defunct toilets in Kaprada, Valsad were newly built and in use by March 2018. The state said more toilets came through CSR funding.",
+    "sources": [
+     "s4"
+    ]
+   },
+   "verdict": "Millions of toilets were built, and nobody denies that. But Gujarat's ODF declaration relied on a 2012 baseline that was never updated, and the CAG found the claim did not appear to be correct. The national 100 per cent figure comes from the mission portal, which differs from NFHS-5 survey data.",
+   "timeline": [
+    {
+     "date": "2017-10-02",
+     "kind": "statement",
+     "text": "Gujarat declares all districts ODF.",
+     "source": "s1"
+    },
+    {
+     "date": "2018-02",
+     "kind": "statement",
+     "text": "Centre declares Gujarat and 10 other states ODF.",
+     "source": "s1"
+    },
+    {
+     "date": "2018-09",
+     "kind": "report",
+     "text": "CAG report on Gujarat tabled: 29 per cent homes had no toilet.",
+     "source": "s1"
+    },
+    {
+     "date": "2019-10-02",
+     "kind": "statement",
+     "text": "PM announces India's villages ODF.",
+     "source": "s3"
+    },
+    {
+     "date": "2021-07-21",
+     "kind": "report",
+     "text": "ISignal reports NFHS-5 rural toilet gaps against portal data.",
+     "source": "s3"
+    }
+   ],
+   "people": [
+    "i-cag",
+    "p-narendra-modi"
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "Gujarat open defecation free? But CAG flushes Modi govt's claim down the toilet",
+     "outlet": "ThePrint",
+     "date": "2018-09-21",
+     "url": "https://theprint.in/governance/gujarat-open-defecation-free-but-cag-flushes-modi-govts-claim-down-the-toilet/122483",
+     "type": "news",
+     "supports": "CAG Gujarat findings: 54,008 households, 15,728 without toilets, 41 panchayats with unusable toilets, 2012 baseline, state reply and CAG rejection.",
+     "checked": true
+    },
+    {
+     "id": "s2",
+     "title": "ODF status: claims vs. reality of the Swachh Bharat Mission",
+     "outlet": "Observer Research Foundation",
+     "date": "2018-10-06",
+     "url": "https://www.orfonline.org/expert-speak/odf-status-claims-vs-reality-swachh-bharat-mission",
+     "type": "news",
+     "supports": "Independent summary of the CAG Gujarat findings and the ODF dashboard counts as of 26 September 2018.",
+     "checked": true
+    },
+    {
+     "id": "s3",
+     "title": "Access to toilets and sanitation under Swachh Bharat Abhiyan: data and surveys",
+     "outlet": "IndiaSpend",
+     "date": "2021",
+     "url": "https://www.isignal.in/data-gaps/access-to-toilets-sanitation-swachh-bharat-abhiyan-data-surveys-762488",
+     "type": "news",
+     "supports": "2 October 2019 ODF announcement, NFHS-5 rural toilet access by state, Bihar 57 per cent versus 100 per cent portal claim, drinking water department response. Exact publication date not shown.",
+     "checked": true
+    },
+    {
+     "id": "s4",
+     "title": "Gujarat and Uttarakhand are not ODF states as declared: CAG report",
+     "outlet": "The Logical Indian",
+     "date": "2018-09",
+     "url": "https://thelogicalindian.com/gujarat-uttarakhand-not-odf-cag/",
+     "type": "news",
+     "supports": "Reports the SBM-Gramin reply: 2,529 of 17,423 defunct toilets in Kaprada, Valsad were newly built and in use by March 2018; state cites CSR-funded toilets.",
+     "checked": true,
+     "spotlight": true,
+     "spotlightKind": "small-outlet"
+    },
+    {
+     "id": "s5",
+     "title": "CAG Gujarat report on the Swachh Bharat Mission, 2018 (calm.cag.gov.in PDF)",
+     "outlet": "CAG",
+     "date": "2018-09",
+     "url": "https://calm.cag.gov.in/storage/media/kKpEzym3Lwik074gyWoOFi96AC4TYOUYUQ1Vw4ce.pdf",
+     "type": "cag",
+     "supports": "CAG Gujarat findings on 120 gram panchayats and 54,008 households. Not read: download timed out. Figures checked via ThePrint and ORF.",
+     "checked": false,
+     "archiveUrl": "http://web.archive.org/web/20250404060211/https://www.calm.cag.gov.in/storage/media/kKpEzym3Lwik074gyWoOFi96AC4TYOUYUQ1Vw4ce.pdf"
+    }
+   ],
+   "media": [],
+   "links": [
+    {
+     "to": "i-cag",
+     "why": "Auditor that disputed Gujarat's ODF status"
+    }
+   ],
+   "tags": [
+    "Swachh Bharat",
+    "open defecation",
+    "CAG",
+    "NFHS-5",
+    "sanitation"
+   ],
+   "badge": {
+    "current": "audit",
+    "earned": true,
+    "note": "The Gujarat finding is a CAG audit, reported by ThePrint and ORF. The CAG PDF itself timed out and was not read. NFHS-5 state data come from IndiaSpend (ISignal)."
+   }
+  },
+  {
+   "id": "vvip-boeing-777-air-india-one-rs-8400-crore",
+   "chapter": "public-loot",
+   "headline": "Two VVIP Boeing 777s: about Rs 8,400 crore, officials estimated",
+   "dek": "Two custom Boeing 777 jets for the Prime Minister, President and Vice-President were estimated at about Rs 8,400 crore to buy and fit with missile defence, officials told PTI. The first landed in Delhi on 1 October 2020.",
+   "dateStart": "2018",
+   "dateEnd": "2020-10",
+   "where": "National",
+   "money": {
+    "crore": 8400,
+    "label": "Officials' estimate of about Rs 8,400 crore to buy and retrofit two aircraft (PTI)"
+   },
+   "evidence": "investigation",
+   "outcome": "ignored",
+   "outcomeText": "Aircraft in service. No official total found; budget and Rs 4,632 crore payment reported.",
+   "whatHappened": [
+    {
+     "text": "The two Boeing 777-300ER jets came from Air India's 2006 order of 68 aircraft. They replaced a Boeing 747 about 25 years old that had carried the President, Vice-President and Prime Minister.",
+     "sources": [
+      "s2"
+     ]
+    },
+    {
+     "text": "Business Today reported the missile defence was expected to cost about $190 million, \"as per some reports\".",
+     "sources": [
+      "s2"
+     ]
+    },
+    {
+     "text": "Budget lines reported by Business Today add up to Rs 5,552.08 crore: Rs 810.23 crore in the 2020-21 budget and Rs 4,741.85 crore over 2018-19 and 2019-20.",
+     "sources": [
+      "s2"
+     ]
+    },
+    {
+     "text": "The first jet landed in Delhi on 1 October 2020 after more than two years of retrofit in the United States. Officials told PTI the total cost of buying and retrofitting both planes was about Rs 8,400 crore.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "The Hindu reported the government paid Air India Rs 4,632 crore for the planes.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "The delivery had been planned for July 2020 and was delayed twice by the coronavirus pandemic.",
+     "sources": [
+      "s1"
+     ]
+    }
+   ],
+   "officialLine": {
+    "text": "The sources checked carry no government statement on the total cost. Business Today reports Air India declined to share the cost.",
+    "sources": [
+     "s2"
+    ]
+   },
+   "verdict": "The jets are real and the budget lines reported by Business Today are official, but the Rs 8,400 crore total is an officials' estimate relayed by PTI. The Hindu reported a Rs 4,632 crore payment to Air India, and no audit or government statement of the final cost was found.",
+   "timeline": [
+    {
+     "date": "2020-02-01",
+     "kind": "report",
+     "text": "Budget gives Rs 810.23 crore for the two aircraft.",
+     "source": "s2"
+    },
+    {
+     "date": "2020-10-01",
+     "kind": "event",
+     "text": "First VVIP Boeing 777 lands in Delhi.",
+     "source": "s1"
+    }
+   ],
+   "people": [
+    "p-narendra-modi",
+    "i-pmo"
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "Plane worth over Rs 8,000 crore for exclusive use of VVIPs lands in Delhi",
+     "outlet": "Scroll",
+     "date": "2020-10-02",
+     "url": "https://scroll.in/latest/974703/scroll_in",
+     "type": "news",
+     "supports": "First jet landed 1 October 2020; total about Rs 8,400 crore per PTI; Rs 4,632 crore paid to Air India per The Hindu; delays; features.",
+     "checked": true
+    },
+    {
+     "id": "s2",
+     "title": "New Boeing wide-body planes for Modi, Kovind, Naidu likely to cost Rs 8,458 crore",
+     "outlet": "Business Today",
+     "date": "2020-02-03",
+     "url": "https://www.businesstoday.in/industry/aviation/story/new-boeing-wide-body-planes-for-modi-kovind-naidu-likely-to-cost-rs-8458-crore-249308-2020-02-03",
+     "type": "news",
+     "supports": "Cost components, budget allocations Rs 810.23 crore and Rs 4,741.85 crore, Air India declined to share cost. Rs 8,458 crore is the author's estimate.",
+     "checked": true
+    }
+   ],
+   "media": [],
+   "links": [
+    {
+     "to": "central-vista-lockdown-approval-rs-13169-crore",
+     "why": "Another big VVIP spend of the COVID years"
+    }
+   ],
+   "tags": [
+    "VVIP aircraft",
+    "Air India One",
+    "Boeing 777",
+    "defence spending",
+    "PM"
+   ],
+   "badge": {
+    "current": "investigation",
+    "earned": false,
+    "note": "Press reports only. The budget lines are as reported by Business Today. No audit, court or Parliament answer giving the total was read; the 2018 Lok Sabha reply could not be opened."
+   }
+  },
+  {
+   "id": "central-vista-lockdown-approval-rs-13169-crore",
+   "chapter": "public-loot",
+   "headline": "Central Vista approved in lockdown: Rs 13,169 crore sanctioned, SC split 2-1",
+   "dek": "The Central Vista plan was estimated at Rs 20,000 crore in a June 2020 Scroll article, cleared by a committee during the April 2020 lockdown, and upheld 2-1 by the Supreme Court in January 2021. The sanctioned cost was Rs 12,762.49 crore, raised to Rs 13,169.61 crore in February 2026.",
+   "dateStart": "2019-09",
+   "dateEnd": "2026-02",
+   "where": "Delhi",
+   "money": {
+    "crore": 13169.61,
+    "label": "Rs 13,169.61 crore revised sanctioned cost, up from Rs 12,762.49 crore (Lok Sabha, February 2026)"
+   },
+   "evidence": "official-data",
+   "outcome": "pending",
+   "outcomeText": "Common Central Secretariat buildings still under construction or tendering, per February 2026 reply.",
+   "whatHappened": [
+    {
+     "text": "In September 2019 the Centre announced redevelopment of the 3 km Central Vista, with a new Parliament, government offices and prime ministerial residences.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "Scroll put the cost at Rs 20,000 crore in June 2020, about 1 per cent of the Covid relief package.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "The Central Vista Committee approved the new Parliament building on 23 April 2020, during the lockdown. Advocate Rohan Deshpande wrote in Scroll that non-government members could not attend and that the changes conflicted with heritage rules.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "On 5 January 2021 the Supreme Court upheld the redevelopment 2-1 in Rajeev Suri v Delhi Development Authority. Justice Sanjiv Khanna agreed on the bidding and consultancy award but dissented on land use, heritage permission and the environmental clearance order.",
+     "sources": [
+      "s2",
+      "s3"
+     ]
+    },
+    {
+     "text": "In March 2022 Rajya Sabha was told Rs 418.70 crore was spent on the avenue. Asked about a 25 per cent cost jump, the minister said 'No'. A December 2021 Lok Sabha reply put the estimate at Rs 608 crore.",
+     "sources": [
+      "s4"
+     ]
+    },
+    {
+     "text": "A February 2025 Lok Sabha reply, as Aaj Tak reported in Hindi, blamed higher GST, steel, cement and labour costs for the rise.",
+     "sources": [
+      "s7"
+     ]
+    },
+    {
+     "text": "On 12 February 2026 the minister told Lok Sabha the sanctioned cost rose from Rs 12,762.49 crore to Rs 13,169.61 crore because of price escalation during implementation.",
+     "sources": [
+      "s6",
+      "s5"
+     ]
+    }
+   ],
+   "officialLine": {
+    "text": "The government told Parliament the cost rise is due to price escalation during implementation, and in March 2022 denied reports of a 25 per cent jump. The Supreme Court majority upheld the approvals and the project.",
+    "sources": [
+     "s4",
+     "s5",
+     "s2"
+    ]
+   },
+   "verdict": "A project estimated at Rs 20,000 crore in a 2020 press report was cleared during a lockdown and upheld 2-1 by a split court. The government's own replies put the sanctioned cost at Rs 13,169.61 crore.",
+   "timeline": [
+    {
+     "date": "2019-09",
+     "kind": "statement",
+     "text": "Centre announces Central Vista redevelopment.",
+     "source": "s1"
+    },
+    {
+     "date": "2020-04-23",
+     "kind": "contract",
+     "text": "Central Vista Committee approves new Parliament building.",
+     "source": "s1"
+    },
+    {
+     "date": "2021-01-05",
+     "kind": "verdict",
+     "text": "Supreme Court upholds project 2-1.",
+     "source": "s2"
+    },
+    {
+     "date": "2022-03-14",
+     "kind": "statement",
+     "text": "Rajya Sabha told Rs 418.70 crore spent on Avenue.",
+     "source": "s4"
+    },
+    {
+     "date": "2026-02-12",
+     "kind": "statement",
+     "text": "Lok Sabha told sanctioned cost now Rs 13,169.61 crore.",
+     "source": "s5"
+    }
+   ],
+   "people": [
+    "p-narendra-modi",
+    "i-parliament",
+    "i-supreme-court"
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "Centre's Rs 20,000 crore Central Vista redevelopment plan may sit at odds with Delhi heritage rules",
+     "outlet": "Scroll",
+     "date": "2020-06-11",
+     "url": "https://scroll.in/article/964355/centres-rs-20000-crore-central-vista-redevelopment-plan-may-sit-at-odds-with-delhi-heritage-rules",
+     "type": "news",
+     "supports": "Rs 20,000 crore estimate, components, 23 April 2020 committee approval and the author's heritage-rule argument. Written by an advocate.",
+     "checked": true
+    },
+    {
+     "id": "s2",
+     "title": "Central Vista: why Justice Sanjiv Khanna dissented from the majority judgment",
+     "outlet": "Bar & Bench",
+     "date": "2021-01-05",
+     "url": "https://www.barandbench.com/news/litigation/central-vista-why-justice-sanjiv-khanna-dissented-from-the-majority-judgment",
+     "type": "news",
+     "supports": "Supreme Court upheld the Central Vista redevelopment on 5 January 2021 with Justice Sanjiv Khanna dissenting.",
+     "checked": true
+    },
+    {
+     "id": "s3",
+     "title": "Rajeev Suri v. Delhi Development Authority, judgment of 5 January 2021",
+     "outlet": "Supreme Court of India",
+     "date": "2021-01-05",
+     "url": "https://api.sci.gov.in/supremecourt/2020/8430/8430_2020_34_1501_25340_Judgement_05-Jan-2021.pdf",
+     "type": "court",
+     "supports": "The judgment: majority upheld the approvals and project; Khanna J dissented on land use, heritage permission and EC order, setting aside and remitting.",
+     "checked": true
+    },
+    {
+     "id": "s4",
+     "title": "Rs 418.70 crore spent so far on redevelopment of Central Vista Avenue, Rajya Sabha told",
+     "outlet": "The Tribune",
+     "date": "2022-03-14",
+     "url": "https://www.tribuneindia.com/news/nation/rs-418-70-crore-spent-so-far-on-redevelopment-of-central-vista-avenue-rajya-sabha-told-377763",
+     "type": "news",
+     "supports": "Rajya Sabha reply of 14 March 2022: Rs 418.70 crore spent, Rs 608 crore estimate, answer 'No' to a 25 per cent cost jump.",
+     "checked": true
+    },
+    {
+     "id": "s5",
+     "title": "Central Vista redevelopment advances, cost rises to Rs 13,169 crore, government tells Parliament",
+     "outlet": "Millennium Post",
+     "date": "2026-02-13",
+     "url": "https://www.millenniumpost.in/nation/central-vista-redevelopment-advances-cost-rises-to-rs-13169-crore-government-tells-parliament-648148",
+     "type": "news",
+     "supports": "Lok Sabha reply of 12 February 2026: sanctioned cost Rs 12,762.49 crore to Rs 13,169.61 crore, completed and pending components.",
+     "checked": true
+    },
+    {
+     "id": "s6",
+     "title": "Lok Sabha unstarred question 2107 reply, 12 February 2026",
+     "outlet": "Lok Sabha (eparlib.sansad.in)",
+     "date": "2026-02-12",
+     "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU2107_es0lAy.pdf?source=pqals",
+     "type": "parliament",
+     "supports": "Revised sanctioned cost Rs 13,169.61 crore from Rs 12,762.49 crore, due to price escalation. PDF not opened (timeout); figures checked via Millennium Post.",
+     "checked": false
+    },
+    {
+     "id": "s7",
+     "title": "स्टील, सीमेंट और GST दर बढ़ने से नए संसद भवन के निर्माण की लागत में हुई बढ़ोतरी",
+     "outlet": "Aaj Tak",
+     "date": "2025-02-06",
+     "url": "https://www.aajtak.in/india/news/story/cost-of-construction-of-new-parliament-building-has-increased-due-to-increase-in-steel-cement-and-gst-rates-government-said-ntc-dskc-2160592-2025-02-06",
+     "type": "news",
+     "supports": "Reports a February 2025 Lok Sabha reply: GST rise, steel and cement prices, and design changes raised construction costs.",
+     "checked": false,
+     "spotlight": true,
+     "spotlightKind": "regional-language"
+    }
+   ],
+   "media": [
+    {
+     "type": "document",
+     "url": "https://api.sci.gov.in/supremecourt/2020/8430/8430_2020_34_1501_25340_Judgement_05-Jan-2021.pdf",
+     "caption": "Supreme Court judgment of 5 January 2021 upholding the Central Vista redevelopment by a 2-1 majority.",
+     "credit": "Supreme Court of India"
+    },
+    {
+     "type": "document",
+     "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU2107_es0lAy.pdf?source=pqals",
+     "caption": "Lok Sabha written reply of 12 February 2026 giving the revised Central Vista sanctioned cost.",
+     "credit": "Lok Sabha Secretariat"
+    }
+   ],
+   "links": [
+    {
+     "to": "vvip-boeing-777-air-india-one-rs-8400-crore",
+     "why": "Other VVIP spend of the same years"
+    }
+   ],
+   "tags": [
+    "Central Vista",
+    "Parliament",
+    "COVID",
+    "Supreme Court",
+    "Lok Sabha"
+   ],
+   "badge": {
+    "current": "official-data",
+    "earned": true,
+    "note": "A Lok Sabha written reply exists (unstarred Q2107, 12 Feb 2026). The sansad PDF timed out twice, so its figures were checked through the Millennium Post report that quotes it."
+   }
+  },
+  {
+   "id": "govt-ad-spend-rs-6491-crore-since-2014",
+   "chapter": "public-loot",
+   "headline": "Modi government: Rs 6,491 crore on print and TV ads by 2022",
+   "dek": "A December 2022 Lok Sabha reply put central advertising spend since 2014 at Rs 6,491 crore. A 2026 reply gives a lower total of Rs 5,987.46 crore for a longer period. The two figures are not reconciled in the sources checked.",
+   "dateStart": "2014",
+   "dateEnd": "2026-03",
+   "where": "National",
+   "money": {
+    "crore": 6491,
+    "label": "Rs 6,491 crore on print and TV ads, 2014 to 7 December 2022 (Lok Sabha reply)"
+   },
+   "evidence": "investigation",
+   "outcome": "ignored",
+   "outcomeText": "Spend rose again to Rs 656.6 crore in 2023-24. No limit or independent review found.",
+   "whatHappened": [
+    {
+     "text": "On 13 December 2022 Information and Broadcasting Minister Anurag Thakur told Lok Sabha, in reply to MP M. Selvaraj, that the government spent about Rs 6,491 crore on advertising from 2014 to 7 December 2022.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "Print took Rs 3,230 crore of the 2014 to 2022 total.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "Print spending peaked at Rs 636.09 crore in 2017-18 and TV at Rs 609.15 crore in 2016-17. The 2026 reply shows total spending rising again in 2023-24.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "Finance, Information and Broadcasting, and Health were the top spenders at Rs 1,092 crore, Rs 1,035 crore and Rs 840 crore.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "Newslaundry cited an RTI-based BBC report that the UPA government spent Rs 3,582 crore over its 10 years, and noted the Modi government spent nearly double in eight years. The sources do not confirm both figures cover the same scope.",
+     "sources": [
+      "s1"
+     ]
+    },
+    {
+     "text": "On 2 November 2022 Modi said his government's focus is on changing lives, not on promoting his photo. Newslaundry's 2026 report paraphrases him as saying ad money could have been used to burnish his image.",
+     "sources": [
+      "s1",
+      "s2"
+     ]
+    },
+    {
+     "text": "A 2026 Lok Sabha reply by Minister of State L Murugan gave Rs 5,987.46 crore for 2014-15 to 2024-25, about Rs 1.5 crore a day. Inventiva reported that spending rose to Rs 656.6 crore in 2023-24.",
+     "sources": [
+      "s2",
+      "s4"
+     ]
+    },
+    {
+     "text": "Rajya Sabha data for 2024-25, reported by Indian Television, show print advertising cut by more than 40 per cent and audio-visual media at 77.2 per cent of spend.",
+     "sources": [
+      "s3"
+     ]
+    }
+   ],
+   "officialLine": {
+    "text": "Modi said on 2 November 2022 that the government spent crores on the national capital region without using advertising for publicity. The government has not been found explaining the gap between the 2022 and 2026 totals.",
+    "sources": [
+     "s1",
+     "s2"
+    ]
+   },
+   "verdict": "Thousands of crores went to publicity. The two official totals do not match each other, and the sources checked do not show how much of the spend featured the PM's image.",
+   "timeline": [
+    {
+     "date": "2017-18",
+     "kind": "report",
+     "text": "Print ad spend peaks at Rs 636.09 crore.",
+     "source": "s1"
+    },
+    {
+     "date": "2022-11-02",
+     "kind": "statement",
+     "text": "Modi says government focus is changing lives, not his photo.",
+     "source": "s1"
+    },
+    {
+     "date": "2022-12-13",
+     "kind": "statement",
+     "text": "Lok Sabha told Rs 6,491 crore spent on ads since 2014.",
+     "source": "s1"
+    },
+    {
+     "date": "2026-03-31",
+     "kind": "report",
+     "text": "Newslaundry reports 2026 reply totalling Rs 5,987.46 crore.",
+     "source": "s2"
+    }
+   ],
+   "people": [
+    "p-narendra-modi",
+    "p-anurag-thakur",
+    "i-parliament"
+   ],
+   "sources": [
+    {
+     "id": "s1",
+     "title": "Modi government spent Rs 6,491 crore on advertising since 2014",
+     "outlet": "Newslaundry",
+     "date": "2022-12-14",
+     "url": "https://www.newslaundry.com/2022/12/14/modi-government-spent-rs-6491-crore-on-advertising-since-2014",
+     "type": "news",
+     "supports": "Lok Sabha reply of 13 December 2022: Rs 6,491 crore, print and TV split, yearly figures, top ministries, Modi's 2 November 2022 remark.",
+     "checked": true
+    },
+    {
+     "id": "s2",
+     "title": "Follow the money: Inside Modi govt's Rs 1.5 crore-a-day ad spend",
+     "outlet": "Newslaundry",
+     "date": "2026-03-31",
+     "url": "https://www.newslaundry.com/2026/03/31/follow-the-money-inside-modi-govts-rs-15-crore-a-day-ad-spend",
+     "type": "news",
+     "supports": "Lok Sabha reply by L Murugan: Rs 5,987.46 crore for 2014-15 to 2024-25 and year-wise lows. Original reply not opened.",
+     "checked": true
+    },
+    {
+     "id": "s3",
+     "title": "I&B ministry drives nearly 40 per cent of Rs 526 cr government ad outlay",
+     "outlet": "Indian Television Dot Com",
+     "date": "2026-02-11",
+     "url": "https://indiantelevision.com/regulators/ib-ministry-drives-nearly-40-per-cent-of-rs-526-cr-government-ad-outlay/",
+     "type": "news",
+     "supports": "Rajya Sabha ministry-wise data for FY25: print cut by more than 40%; audio-visual 77.2% of spend.",
+     "checked": false,
+     "spotlight": true,
+     "spotlightKind": "small-outlet"
+    },
+    {
+     "id": "s4",
+     "title": "₹1.5 Crore Taxpayer's Money Per Day: That's What The Modi Government Spent On Advertising!",
+     "outlet": "Inventiva",
+     "date": "2026-04-10",
+     "url": "https://www.inventiva.co.in/stories/%e2%82%b91-5-crore-taxpayers-money-per-day-thats-what-the-modi-government-spent-on-advertising/",
+     "type": "news",
+     "supports": "Reports the 2026 Lok Sabha breakdown: Rs 656.6 crore in 2023-24 and Rs 654.9 crore in 2024-25.",
+     "checked": false,
+     "spotlight": true,
+     "spotlightKind": "small-outlet"
+    }
+   ],
+   "media": [],
+   "links": [
+    {
+     "to": "beti-bachao-beti-padhao-79-percent-funds-media",
+     "why": "Scheme where most money went to publicity"
+    }
+   ],
+   "tags": [
+    "advertising",
+    "publicity",
+    "Lok Sabha",
+    "government spending",
+    "media"
+   ],
+   "badge": {
+    "current": "investigation",
+    "earned": false,
+    "note": "Press reporting (Newslaundry, Inventiva, Indian Television) of Lok Sabha replies. The replies themselves were not reached on sansad.in."
+   }
+  }
+ ],
+ "entities": [
+  {
+   "id": "i-cag",
+   "name": "Comptroller and Auditor General of India (CAG)",
+   "type": "institution",
+   "role": "Constitutional auditor of central and state government accounts. Reports are tabled in Parliament."
+  },
+  {
+   "id": "i-cbi",
+   "name": "Central Bureau of Investigation",
+   "type": "agency",
+   "role": "India's main federal criminal investigation agency."
+  },
+  {
+   "id": "i-parliament",
+   "name": "Parliament of India",
+   "type": "institution",
+   "role": "Lok Sabha and Rajya Sabha. CAG reports are tabled here and examined by the Public Accounts Committee."
+  },
+  {
+   "id": "p-narendra-modi",
+   "name": "Narendra Modi",
+   "type": "person",
+   "party": "party-bjp",
+   "role": "Prime Minister of India since May 2014.",
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Official_Photograph_of_Prime_Minister_Narendra_Modi_Portrait.png?width=640",
+   "photoCredit": "Wikimedia Commons / Prime Minister's Office / GODL-India"
+  },
+  {
+   "id": "p-nitin-gadkari",
+   "name": "Nitin Gadkari",
+   "type": "person",
+   "party": "party-bjp",
+   "role": "Union Minister for Road Transport and Highways since 2014.",
+   "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Shri_Nitin_Gadkari_on_March_3,_2023.jpg?width=640",
+   "photoCredit": "Wikimedia Commons / Ministry of Road Transport and Highways / GODL-India"
+  },
+  {
+   "id": "p-ashwini-vaishnaw",
+   "name": "Ashwini Vaishnaw",
+   "type": "person",
+   "party": "party-bjp",
+   "role": "Union Railway Minister since July 2021."
+  },
+  {
+   "id": "p-mallikarjun-kharge",
+   "name": "Mallikarjun Kharge",
+   "type": "person",
+   "party": "party-inc",
+   "role": "Congress president since October 2022 and Leader of Opposition in the Rajya Sabha."
+  },
+  {
+   "id": "s-bharatmala",
+   "name": "Bharatmala Pariyojana",
+   "type": "scheme",
+   "role": "Central highway-building programme approved by the Cabinet in October 2017."
+  },
+  {
+   "id": "s-ayushman-bharat",
+   "name": "Ayushman Bharat PM-JAY",
+   "type": "scheme",
+   "role": "Central health insurance scheme giving Rs 5 lakh a year cover per family, launched September 2018."
+  },
+  {
+   "id": "p-jairam-ramesh",
+   "name": "Jairam Ramesh",
+   "type": "person",
+   "party": "party-inc",
+   "role": "Congress general secretary (communications) and Rajya Sabha MP."
+  },
+  {
+   "id": "p-heena-gavit",
+   "name": "Heena Gavit",
+   "type": "person",
+   "party": "party-bjp",
+   "role": "BJP Lok Sabha MP from Maharashtra who chaired the Committee on Empowerment of Women in 2021."
+  },
+  {
+   "id": "p-narendra-singh-tomar",
+   "name": "Narendra Singh Tomar",
+   "type": "person",
+   "party": "party-bjp",
+   "role": "Union Agriculture Minister from 2019 to 2024."
+  },
+  {
+   "id": "p-anurag-thakur",
+   "name": "Anurag Thakur",
+   "type": "person",
+   "party": "party-bjp",
+   "role": "Union Information and Broadcasting Minister from July 2021 to June 2024."
+  },
+  {
+   "id": "i-supreme-court",
+   "name": "Supreme Court of India",
+   "type": "institution",
+   "role": "India's top court."
+  },
+  {
+   "id": "i-pmo",
+   "name": "Prime Minister's Office",
+   "type": "institution",
+   "role": "Office that supports the Prime Minister."
+  },
+  {
+   "id": "i-finance-ministry",
+   "name": "Ministry of Finance",
+   "type": "institution",
+   "role": "Central ministry that controls the budget and approves large schemes through the Expenditure Finance Committee."
+  }
+ ],
+ "unverified": [
+  {
+   "claim": "Railways said the foot massagers were for crew rest rooms and justified the RRSK bookings",
+   "whatWasFound": "A search summary mentioned this defence, but no Railway Board statement or opened article carried it. The CAG text lists foot massager and winter jacket only inside a catch-all category with no separate amount. Whether any bookings were reversed is also unknown.",
+   "sources": [
+    "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2022/Report-No.-22-of-2022_Railway_English_DSC-063a2dda55f3ce6.38649271.pdf"
+   ]
+  },
+  {
+   "claim": "The Commissioner of Railway Safety report on the Balasore crash and the CBI cause of the crash",
+   "whatWasFound": "Only the CBI chargesheet (wrong circuit diagram at level crossing gate wiring, culpable homicide charge) was confirmed through Rediff. The CRS report itself was not opened. The CAG derailment audit and the Balasore collision are different failure types and the case does not claim the massager spending caused the crash.",
+   "sources": [
+    "https://m.rediff.com/news/report/odisha-train-accident-cbi-charges-3-railway-officials-with-culpable-homicide/20230902.htm"
+   ]
+  },
+  {
+   "claim": "Dwarka Expressway: Rajya Sabha answer of 6 December 2023, and a Public Accounts Committee review under K.C. Venugopal in 2025-26 (from the earlier draft)",
+   "whatWasFound": "The Rajya Sabha PDF redirected and could not be opened. No source for the PAC claim was found. Both left out of the case."
+  },
+  {
+   "claim": "CAG Report No. 7 of 2023 found Rs 132.05 crore in excess toll fees at southern plants (earlier draft)",
+   "whatWasFound": "Not checked against the report. Left out."
+  },
+  {
+   "claim": "IA&AD staff fell from 48,253 (2013-14) to 41,675 (2021-22) and its budget share fell from 0.19% to 0.13% (earlier draft, attributed to The Hindu)",
+   "whatWasFound": "The Hindu blocked fetching. Scroll confirmed only the report counts (40 a year to 22 a year, 18 in 2023). Staffing figures left out. The cause of the decline is not established by any source opened."
+  },
+  {
+   "claim": "CAG report counts for 2024 to 2026",
+   "whatWasFound": "Not checked. The case stops at 2023."
+  },
+  {
+   "claim": "Ayushman Bharat: NHA and PIB \"Myths vs Facts\" said mobile numbers were never used for verification; around 2 crore erroneous SECC entries (earlier draft)",
+   "whatWasFound": "No PIB page was opened. In the CAG report NHA agreed with the mobile-number finding and said BIS 2.0 would stop random numbers. The CAG error table shows 22.78 lakh blank names and 1.47 crore blank dates of birth, not a single 2 crore figure, so that figure was left out.",
+   "sources": [
+    "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-11-of-2023_PA-on-PMJAY_English-PDF-A-064d22bab2b83b5.38721048.pdf"
+   ]
+  },
+  {
+   "claim": "Swadesh Darshan 2.0 was designed by adopting CAG Report 17 recommendations (earlier draft)",
+   "whatWasFound": "No ministry or PIB source opened. Left out."
+  },
+  {
+   "claim": "UDAN: Union Cabinet approved Modified UDAN on 25 March 2026 with Rs 28,840 crore, and the ministry cited 13 million passengers (earlier draft)",
+   "whatWasFound": "Neither claim was confirmed. The ministry replies inside the full CAG report were not read because the PDF exceeds the fetch limit."
+  },
+  {
+   "claim": "Smart Cities Mission outcomes",
+   "whatWasFound": "The Standing Committee on Housing and Urban Affairs (February 2024, via PRS) said it was perplexed about ground progress and found about 400 projects unlikely to finish by December 2023. A Free Press Journal headline reports 7,741 completed projects worth Rs 1,55,386 crore, but completion figures conflict across sources and the Rs 48,000 crore central outlay was not confirmed. No separate case written.",
+   "sources": [
+    "https://prsindia.org/policy/report-summaries/smart-cities-mission-an-evaluation"
+   ]
+  },
+  {
+   "claim": "Ujjwala scheme audit findings",
+   "whatWasFound": "Not researched in this pass because of the search budget. No case written."
+  },
+  {
+   "claim": "PMFBY: Lok Sabha answer of 4 February 2025 giving premium collected and claims paid",
+   "whatWasFound": "The sansad.in file could not be reached. PIB blocked. Only the 2016-2020 figures (via Down To Earth) and a Kisan Sabha analysis of 2023-25 portal data were usable. Insurer profit is not the same as premium minus claims, as the department says."
+  },
+  {
+   "claim": "Jal Jeevan Mission: Indian Express report that states approved inflated contracts, and a CAG audit of the mission",
+   "whatWasFound": "Indian Express blocks fetching. Outlook Business repeats it without detail. No CAG performance audit of the mission was found. Cost-per-tap figures conflict: National Herald says Rs 30,000 to Rs 1,37,500, PRS says at most Rs 47,000 in 2020 and over Rs 50,000 from 2023-24. Both are shown with attribution."
+  },
+  {
+   "claim": "Namami Gange 2026 CAG Uttarakhand audit report text",
+   "whatWasFound": "Only Down To Earth reporting (19 April 2026) was opened, not the CAG report. The 2017 findings come from the CAG chapter itself."
+  },
+  {
+   "claim": "PM-Kisan: Lok Sabha replies of December 2024 (Rs 335 crore) and March 2025 (Rs 416 crore) recovered",
+   "whatWasFound": "PIB blocked fetching. Business Today does not name the minister or the date of the reply. The amount due in 2025 is not restated anywhere found, so no recovery percentage is stated as official."
+  },
+  {
+   "claim": "NSO 76th round (2018) on rural toilet access, and the share of PM Swachh Bharat claims it contradicts",
+   "whatWasFound": "The Wire page returned only a headline. No NSO figures used. A national-level CAG audit of the ODF claim was not found; the CAG evidence is Gujarat 2018 only."
+  },
+  {
+   "claim": "Central Vista: Rs 971 crore estimate for the new Parliament building (Rajya Sabha reply, 2021), essential-service status in the COVID second wave, Delhi High Court and DDMA orders",
+   "whatWasFound": "Seen only in search snippets or Wikipedia. Not used. The Rs 20,000 crore and Rs 13,169.61 crore figures may cover different scopes and are shown separately."
+  },
+  {
+   "claim": "Government advertising spend aimed at the PM's image, and a single reconciled total",
+   "whatWasFound": "The 13 December 2022 reply gave Rs 6,491 crore (print plus TV) to 7 December 2022. A 2026 reply, reported by Newslaundry, gave Rs 5,987.46 crore for 2014-15 to 2024-25. The sources do not reconcile these. No source opened measures how much spend featured the PM personally."
+  },
+  {
+   "claim": "VVIP aircraft total cost of Rs 8,400 crore",
+   "whatWasFound": "Only a PTI figure repeated by Scroll and a Business Today author estimate (Rs 8,458 crore). Budget lines are official but no final government total or CAG audit found."
+  },
+  {
+   "claim": "Beti Bachao: 78.91% media spend, Rs 446.72 crore (committee report)",
+   "whatWasFound": "Fifth Report of the Committee on Empowerment of Women (17th LS), eparlib.nic.in, located via search and figures match press. Not opened; added as checked: false.",
+   "sources": [
+    "https://eparlib.nic.in/bitstream/123456789/835432/1/17_Empowerment_of_Women_5.pdf"
+   ]
+  },
+  {
+   "claim": "Swachh Bharat Gujarat: 29.12% households without toilets (CAG 2018)",
+   "whatWasFound": "A CAG Gujarat local bodies report (Report No 5 of 2018) was found on cag.gov.in, but the search did not confirm it contains this finding. Badge downgraded to investigation until the chapter is read.",
+   "sources": [
+    "https://cag.gov.in/uploads/download_audit_report/2017/Chapter_2_Panchayats_Rural_Housing_and_Rural_Development_Department_of_Report_No_5_of_2018_-_Local_Bodies_Governm.pdf"
+   ]
+  },
+  {
+   "claim": "Govt ad spend Rs 6,491 crore (13 Dec 2022 Lok Sabha reply) and Rs 5,987.46 crore (2026 reply)",
+   "whatWasFound": "Neither the Lok Sabha/PIB record nor a sum confirming Rs 6,491 crore was found. The two totals are not reconciled. Badge downgraded."
+  },
+  {
+   "claim": "CAG transfers linked to reports (Sept 2023)",
+   "whatWasFound": "Transfers and CAG denial confirmed by news reports only; no inquiry or link found."
+  },
+  {
+   "claim": "Lok Sabha reply of 2018 (Jayant Sinha): cabin reconfiguration for both jets estimated at $132 million, down from $180 million.",
+   "whatWasFound": "Parliament PDF not readable (eparlib DNS failure, sansad timeout). Search summaries gave conflicting readings. Removed from the case.",
+   "sources": [
+    "s2"
+   ]
+  },
+  {
+   "claim": "Print Rs 3,230 crore and TV Rs 3,260.79 crore (2014 to 2022 totals by medium).",
+   "whatWasFound": "Print figure confirmed in Newslaundry report of the reply. The TV figure was not in the fetched text. TV figure removed.",
+   "sources": [
+    "s1"
+   ]
+  },
+  {
+   "claim": "Government places no advertisements with foreign media (Thakur reply).",
+   "whatWasFound": "Only the question on foreign-media ads was in the fetched text. Not stated in the case.",
+   "sources": [
+    "s1"
+   ]
+  },
+  {
+   "claim": "Modi's photo 'could have shined' quote and 'Dhanyavaad Modi' posters from UP, Uttarakhand and Haryana.",
+   "whatWasFound": "Quote not in fetched Hindi text; posters not confirmed. Quote marks removed and paraphrase attributed to the 2026 report.",
+   "sources": [
+    "s1",
+    "s2"
+   ]
+  }
+ ],
+ "crossLeads": [
+  {
+   "from": "govt-ad-spend-rs-6491-crore-since-2014",
+   "lead": "Ad money to media houses and BOC/DAVP empanelment belongs with r20 muzzled; the 2022 and 2026 Lok Sabha replies give outlet-level and year-wise data."
+  },
+  {
+   "from": "rail-safety-fund-foot-massagers-cag-2022",
+   "lead": "Balasore (June 2023) CRS findings, Kavach rollout and railway vacancies could be a collapse or cover-up case."
+  },
+  {
+   "from": "cag-reports-fewer-tabled-auditors-transferred",
+   "lead": "Shrinking CAG output and officer transfers also fit r21 hidden-data. Defence audit reports missing since 2017."
+  },
+  {
+   "from": "namami-gange-cag-idle-funds-untreated-sewage",
+   "lead": "CAG Uttarakhand audit reports Rs 42.73 crore of Joshimath sewer schemes with no household connections. Relevant to r25 Char Dham and Joshimath."
+  },
+  {
+   "from": "swadesh-darshan-cag-ayodhya-undue-benefit-contractors",
+   "lead": "Ayodhya development spending links to r14 collapse (Ram Path cave-in) and Ayodhya land deals."
+  },
+  {
+   "from": "central-vista-lockdown-approval-rs-13169-crore",
+   "lead": "New Parliament roof leak belongs to r14 collapse. Committee approval during lockdown and the 2-1 Supreme Court split could go to r18 power-grab."
+  },
+  {
+   "from": "bharatmala-phase1-cost-overruns-escrow-cag",
+   "lead": "Contractors on Dwarka and Delhi-Vadodara packages could be matched against electoral bond buyers (r06)."
+  },
+  {
+   "from": "beti-bachao-beti-padhao-79-percent-funds-media",
+   "lead": "PM publicity theme links to r26 top-two. State ad blitz for Modi events in other BJP states fits r16."
+  }
+ ]
+}

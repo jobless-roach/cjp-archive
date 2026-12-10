@@ -1,0 +1,739 @@
+[
+  {
+    "id": "ed-raids-upa-vs-modi",
+    "chapter": "agency-raj",
+    "caseId": "ed-searches-46-to-2600-a-year",
+    "kicker": "ED, ten years vs ten years",
+    "title": "86 times more ED raids. 25 times more arrests and attachments.",
+    "explain": "The Enforcement Directorate (ED) is the central agency that investigates money laundering. It compares raids, arrests and property attachments in the ten years before Modi (2004 to 2014) with the ten years after (2014 to 2024). Data run to 17 April 2024, in nominal rupees. The 25-fold rise is the source's figure for arrests and attachments together; the arrests row alone is 26-fold (29 to 755).",
+    "type": "pairs",
+    "beforeLabel": "2004 to 2014 (UPA)",
+    "afterLabel": "2014 to 2024 (Modi)",
+    "unit": "",
+    "rows": [
+      {
+        "label": "Raids (searches)",
+        "before": 84,
+        "after": 7264
+      },
+      {
+        "label": "Arrests",
+        "before": 29,
+        "after": 755
+      },
+      {
+        "label": "Property attached (Rs crore)",
+        "before": 5086,
+        "after": 121618
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "Scroll / PTI analysis of official ED data",
+        "title": "ED raids rose 86-fold under Modi government",
+        "date": "2024-04-17",
+        "url": "https://scroll.in/latest/1066770/scroll_in",
+        "type": "news"
+      }
+    ]
+  },
+  {
+    "id": "pmla-cases-vs-convictions",
+    "chapter": "agency-raj",
+    "caseId": "pmla-8391-cases-55-convictions",
+    "kicker": "Money-laundering cases, 2014 to 2024",
+    "title": "5,297 cases registered. 40 convictions.",
+    "explain": "Every money-laundering case the ED registered from 2014 to 2024, and the convictions in the same period, as at 6 August 2024. From the Home Ministry's reply to the Lok Sabha, which also lists 3 acquittals. Convictions are a yearly count and are not linked to these cases, so this is not a conviction rate.",
+    "type": "meter",
+    "unit": "cases",
+    "total": {
+      "label": "Cases registered",
+      "value": 5297
+    },
+    "part": {
+      "label": "Convictions",
+      "value": 40
+    },
+    "sources": [
+      {
+        "outlet": "Lok Sabha",
+        "title": "Unstarred Question 2376: year-wise PMLA cases, convictions, acquittals",
+        "date": "2024-08-06",
+        "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU2376_DGpAbo.pdf?source=pqals",
+        "type": "parliament"
+      }
+    ]
+  },
+  {
+    "id": "ed-politicians-cases-convictions",
+    "chapter": "agency-raj",
+    "caseId": "ed-politicians-95-percent-opposition",
+    "kicker": "ED cases against politicians, 2015 to 2025",
+    "title": "193 cases against politicians. 2 convictions.",
+    "explain": "Cases the ED registered against politicians, including serving and former MPs, MLAs and MLCs, and people affiliated with political parties, from April 2015 to February 2025. Told to the Rajya Sabha on 18 March 2025: 2 convictions and no acquittals. The ministry said it keeps no state-wise breakdown.",
+    "type": "meter",
+    "unit": "cases",
+    "total": {
+      "label": "Cases against politicians",
+      "value": 193
+    },
+    "part": {
+      "label": "Convictions",
+      "value": 2
+    },
+    "sources": [
+      {
+        "outlet": "Rajya Sabha reply, via ThePrint / PTI",
+        "title": "ED filed 193 cases against serving, ex-politicians, secured 2 convictions",
+        "date": "2025-03-19",
+        "url": "https://theprint.in/india/ed-filed-193-cases-against-serving-ex-politicians-secured-2-convictions-govt-in-parl/2554956/",
+        "type": "parliament"
+      }
+    ]
+  },
+  {
+    "id": "ed-politicians-opposition-share",
+    "chapter": "agency-raj",
+    "caseId": "ed-politicians-95-percent-opposition",
+    "kicker": "Who the ED goes after",
+    "title": "Of 121 top politicians the ED probed after 2014, 115 were from the opposition.",
+    "explain": "The Indian Express counted every prominent politician the ED raided, questioned, arrested or booked from 2014 to September 2022, and checked which side they were on. This is a newspaper count, not an official ED figure, and it has not been updated since September 2022.",
+    "type": "split",
+    "unit": "politicians",
+    "parts": [
+      {
+        "label": "Opposition",
+        "value": 115,
+        "highlight": true
+      },
+      {
+        "label": "Not opposition (6)",
+        "value": 6
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "The Indian Express analysis, reported by Article 14",
+        "title": "Crossing all limits: court criticism of ED grows",
+        "date": "2025-09",
+        "url": "https://tribe.article-14.com/post/-crossing-all-limits-court-criticism-of-ed-grows-as-supreme-court-reconsiders-sweeping-powers-it-granted-68d363275995e",
+        "type": "investigation"
+      }
+    ]
+  },
+  {
+    "id": "cbi-opposition-share-upa-vs-nda",
+    "chapter": "agency-raj",
+    "kicker": "CBI targets, before and after 2014",
+    "title": "Under UPA, 60% of politicians the CBI went after were opposition. Under Modi, at least 95%.",
+    "explain": "The Indian Express counted the politicians facing CBI action under each government and sorted them by party side. The count was reported in September 2022, so the Modi figure covers 2014 to 2022 only.",
+    "type": "bars",
+    "unit": "%",
+    "rows": [
+      {
+        "label": "UPA, 2004 to 2014 (43 of 72)",
+        "value": 60
+      },
+      {
+        "label": "Modi, 2014 to 2022 (118 of at least 124)",
+        "value": 95,
+        "highlight": true
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "The Quint, reporting The Indian Express analysis",
+        "title": "CBI, ED investigations: BJP leaders under agencies' scanner",
+        "date": "2022-09-22",
+        "url": "https://www.thequint.com/amp/story/news/politics/cbi-ed-investigation-bjp-leaders-under-agencies-scanner",
+        "type": "news"
+      }
+    ]
+  },
+  {
+    "id": "bonds-by-party-2018-2024",
+    "chapter": "bonds-money",
+    "caseId": "bjp-half-of-bond-money-pre-2019-buyers-unnamed",
+    "kicker": "Electoral bonds, March 2018 to January 2024",
+    "title": "BJP cashed Rs 8,252 crore of secret bonds. Half of all bond money.",
+    "explain": "Electoral bonds let donors give parties money without the public knowing who gave it. These are the totals each party cashed from March 2018 to January 2024, from SBI data released on Supreme Court orders, as analysed by Newslaundry. Official ECI data for April 2019 to January 2024 show Rs 5,594 crore redeemed by BJP. The Rs 8,252 crore total also includes March 2018 to April 2019, which has not been checked against ECI data.",
+    "type": "bars",
+    "unit": "crore",
+    "rows": [
+      {
+        "label": "BJP",
+        "value": 8252,
+        "highlight": true
+      },
+      {
+        "label": "Congress",
+        "value": 1952
+      },
+      {
+        "label": "TMC",
+        "value": 1705
+      },
+      {
+        "label": "BRS",
+        "value": 1408
+      },
+      {
+        "label": "BJD",
+        "value": 1020
+      },
+      {
+        "label": "DMK",
+        "value": 677
+      },
+      {
+        "label": "All other parties",
+        "value": 1478,
+        "note": "Rs 16,492 crore total minus the six parties above"
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "Newslaundry, using SBI data",
+        "title": "Home Minister Amit Shah cited wrong data to underplay BJP's share of electoral bonds",
+        "date": "2024-03-16",
+        "url": "https://www.newslaundry.com/2024/03/16/2024/03/16/home-minister-amit-shah-cited-wrong-data-to-underplay-bjps-share-of-electoral-bonds",
+        "type": "investigation"
+      }
+    ]
+  },
+  {
+    "id": "trusts-after-bonds-2024-25",
+    "chapter": "bonds-money",
+    "caseId": "trusts-replace-bonds-bjp-rs-3157-crore-2024-25",
+    "kicker": "After the Supreme Court struck down bonds",
+    "title": "Electoral trusts gave BJP 82.5% of their Rs 3,826 crore in 2024-25.",
+    "explain": "Electoral trusts collect money from companies and individuals and pass it to parties. They existed before bonds. In 2024-25, the first full financial year after the Supreme Court struck down bonds in February 2024, trusts handed out Rs 3,826 crore. ADR reports the flows only; it does not say trusts replaced bonds.",
+    "type": "split",
+    "unit": "crore",
+    "parts": [
+      {
+        "label": "BJP",
+        "value": 3157.65,
+        "highlight": true
+      },
+      {
+        "label": "Congress",
+        "value": 298.7
+      },
+      {
+        "label": "TMC",
+        "value": 102
+      },
+      {
+        "label": "19 other parties",
+        "value": 267.9
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "ADR analysis of ECI contribution reports",
+        "title": "Analysis of contribution reports of electoral trusts, FY 2024-25",
+        "date": "2026-02-13",
+        "url": "https://adrindia.org/content/Analysis_of_Contribution_reports_of_Electoral_trusts_FY_2024-25",
+        "type": "govt"
+      },
+      {
+        "outlet": "Scroll",
+        "title": "Trusts gave BJP Rs 3,157 crore",
+        "date": "2026-02-14",
+        "url": "https://scroll.in/latest/1090736/scroll_in",
+        "type": "news"
+      }
+    ]
+  },
+  {
+    "id": "bjp-income-by-year",
+    "chapter": "bonds-money",
+    "caseId": "bjp-income-rs-6769-crore-2024-25-adr",
+    "kicker": "BJP's own filings to the Election Commission",
+    "title": "BJP's declared income nearly tripled in two years: Rs 6,769 crore.",
+    "explain": "What the BJP itself reported as its yearly income, as compiled by the Association for Democratic Reforms (ADR) from filings with the Election Commission.",
+    "type": "bars",
+    "unit": "crore",
+    "rows": [
+      {
+        "label": "2022-23",
+        "value": 2361
+      },
+      {
+        "label": "2023-24",
+        "value": 4340
+      },
+      {
+        "label": "2024-25",
+        "value": 6769,
+        "highlight": true,
+        "note": "85% of the income of all six national parties"
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "ADR",
+        "title": "National parties' income FY 2024-25",
+        "date": "2026-03-08",
+        "url": "https://adrindia.org/content/national-parties-income-bjp-congress-adr-report",
+        "type": "govt"
+      },
+      {
+        "outlet": "ADR",
+        "title": "BJP tops income list of national parties for FY 2023-24",
+        "date": "2025-02-17",
+        "url": "https://adrindia.org/content/bjp-tops-income-list-of-national-parties-for-fy-2023-24-with-rs-4340-47-cr-adr",
+        "type": "govt"
+      },
+      {
+        "outlet": "Scroll, reporting ADR",
+        "title": "BJP income 2022-23",
+        "date": "2024-02-29",
+        "url": "https://scroll.in/latest/1064471/scroll_in",
+        "type": "news"
+      }
+    ]
+  },
+  {
+    "id": "income-bjp-vs-congress-2024-25",
+    "chapter": "bonds-money",
+    "caseId": "bjp-income-rs-6769-crore-2024-25-adr",
+    "kicker": "2024-25, declared income",
+    "title": "BJP declared seven times the Congress's income.",
+    "explain": "Yearly income each party declared to the Election Commission for 2024-25, as compiled by ADR.",
+    "type": "bars",
+    "unit": "crore",
+    "rows": [
+      {
+        "label": "BJP",
+        "value": 6769,
+        "highlight": true
+      },
+      {
+        "label": "Congress",
+        "value": 918
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "ADR",
+        "title": "National parties' income FY 2024-25",
+        "date": "2026-03-08",
+        "url": "https://adrindia.org/content/national-parties-income-bjp-congress-adr-report",
+        "type": "govt"
+      }
+    ]
+  },
+  {
+    "id": "ls-2024-spend",
+    "chapter": "bonds-money",
+    "caseId": "bjp-income-rs-6769-crore-2024-25-adr",
+    "kicker": "2024 Lok Sabha election",
+    "title": "BJP told the Election Commission it spent Rs 1,738 crore on the Lok Sabha polls.",
+    "explain": "Each party's expenditure statement to the Election Commission. The BJP figure covers the 2024 Lok Sabha polls. The Congress figure covers the Lok Sabha polls and four Assembly polls (Andhra Pradesh, Odisha, Arunachal Pradesh, Sikkim), so the bars are not like for like. The BJP report was submitted on 22 January 2025, after the 90-day deadline.",
+    "type": "bars",
+    "unit": "crore",
+    "rows": [
+      {
+        "label": "BJP",
+        "value": 1738,
+        "highlight": true
+      },
+      {
+        "label": "Congress (Lok Sabha and four Assembly polls)",
+        "value": 585
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "Scroll",
+        "title": "Rs 1,737.68 crore spent on 2024 Lok Sabha elections, BJP tells EC",
+        "date": "2025-01-31",
+        "url": "https://scroll.in/latest/1078621/rs-1737-68-crore-spent-on-2024-lok-sabha-elections-bjp-tells-ec",
+        "type": "news"
+      }
+    ]
+  },
+  {
+    "id": "pm-cares-hoard",
+    "chapter": "bonds-money",
+    "caseId": "pm-cares-rs-8452-crore-not-public-authority",
+    "kicker": "PM CARES, 2024-25",
+    "title": "PM CARES held Rs 8,452 crore and spent Rs 88 lakh in 2024-25.",
+    "explain": "The PM CARES Fund was set up in March 2020 for pandemic relief. The government says it is not a public authority and so sits outside the RTI Act. The article says the fund is run from the PMO and calls the government's position contested. Its 2024-25 accounts show Rs 8,452 crore held, 93% of it in fixed deposits, and Rs 88 lakh spent.",
+    "type": "meter",
+    "unit": "crore",
+    "total": {
+      "label": "Closing balance (Rs crore)",
+      "value": 8452
+    },
+    "part": {
+      "label": "Spent in the year (Rs crore)",
+      "value": 0.88
+    },
+    "sources": [
+      {
+        "outlet": "Newslaundry / The News Minute, from PM CARES audited accounts",
+        "title": "PM CARES spent just Rs 88 lakh of its Rs 8,452 crore in 2024-25",
+        "date": "2026-08-18",
+        "url": "https://www.newslaundry.com/2026/08/19/2026/08/18/pm-cares-spent-just-rs-88-lakh-of-its-rs-8452-crore-in-2024-25-put-93-in-fd",
+        "type": "investigation"
+      }
+    ]
+  },
+  {
+    "id": "rsf-press-freedom-score",
+    "chapter": "muzzled",
+    "caseId": "rsf-press-freedom-rank-india-2014-2026",
+    "kicker": "World Press Freedom Index, Reporters Without Borders",
+    "title": "On RSF's current method, India's press freedom score fell from 41.0 in 2022 to 32.0 in 2026.",
+    "explain": "Score out of 100; higher is freer. RSF changed its method in 2022 and advises care when comparing the 2022 rankings with earlier years. On the old method India ranked 140th in 2014 and 142nd in 2021.",
+    "type": "line",
+    "unit": "score",
+    "yLabel": "score out of 100",
+    "points": [
+      {
+        "x": 2022,
+        "y": 41
+      },
+      {
+        "x": 2023,
+        "y": 36.62
+      },
+      {
+        "x": 2024,
+        "y": 31.28
+      },
+      {
+        "x": 2025,
+        "y": 32.96
+      },
+      {
+        "x": 2026,
+        "y": 31.96
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "Reporters Without Borders",
+        "title": "World Press Freedom Index 2022, India",
+        "url": "https://rsf.org/en/index?year=2022",
+        "type": "international"
+      },
+      {
+        "outlet": "Reporters Without Borders",
+        "title": "India country profile",
+        "date": "2026-04-30",
+        "url": "https://rsf.org/en/country/india",
+        "type": "international"
+      },
+      {
+        "outlet": "Reporters Without Borders",
+        "title": "RSF's 2022 World Press Freedom Index: a new era of polarisation",
+        "url": "https://rsf.org/en/rsf-s-2022-world-press-freedom-index-new-era-polarisation",
+        "type": "international"
+      }
+    ]
+  },
+  {
+    "id": "freedom-house-india-score",
+    "chapter": "muzzled",
+    "kicker": "Freedom House, Freedom in the World",
+    "title": "Freedom House cut India's score from 78 to 62 out of 100 and downgraded it to Partly Free.",
+    "explain": "Political rights plus civil liberties, by the year each report covers. The 2015 and 2016 points are left out because they could not be checked. Freedom House has changed its methodology over the years, and this was not checked year by year. The downgrade is in the report covering 2020. The 2025 point is from the report published in 2026.",
+    "type": "line",
+    "unit": "score",
+    "yLabel": "score out of 100",
+    "points": [
+      {
+        "x": 2014,
+        "y": 78
+      },
+      {
+        "x": 2017,
+        "y": 77
+      },
+      {
+        "x": 2018,
+        "y": 75
+      },
+      {
+        "x": 2019,
+        "y": 71
+      },
+      {
+        "x": 2020,
+        "y": 67,
+        "note": "Downgraded to Partly Free"
+      },
+      {
+        "x": 2021,
+        "y": 66
+      },
+      {
+        "x": 2022,
+        "y": 66
+      },
+      {
+        "x": 2023,
+        "y": 66
+      },
+      {
+        "x": 2024,
+        "y": 63
+      },
+      {
+        "x": 2025,
+        "y": 62
+      }
+    ],
+    "marks": [
+      {
+        "x": 2020,
+        "label": "Partly Free"
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "Freedom House",
+        "title": "Freedom in the World 2015: India (covers 2014)",
+        "date": "2015-01-28",
+        "url": "https://www.ecoi.net/en/document/296800",
+        "type": "international"
+      },
+      {
+        "outlet": "Freedom House",
+        "title": "Freedom in the World 2021: India (covers 2020)",
+        "url": "https://freedomhouse.org/country/india/freedom-world/2021",
+        "type": "international"
+      },
+      {
+        "outlet": "Freedom House",
+        "title": "Freedom in the World 2026: India (covers 2025)",
+        "url": "https://freedomhouse.org/country/india/freedom-world/2026",
+        "type": "international"
+      }
+    ]
+  },
+  {
+    "id": "demonetisation-notes-returned",
+    "chapter": "policy-harm",
+    "caseId": "demonetisation-99-percent-notes-returned",
+    "kicker": "Demonetisation, 8 November 2016",
+    "title": "RBI says 99.3% of banned notes came back by March 2018.",
+    "explain": "The Rs 500 and Rs 1,000 notes were banned on 8 November 2016. It was expected that a significant amount would not return to banks. The RBI's 2017-18 annual report counted 99.3% as returned, but said the returned notes still needed a final round of checks. Returns alone do not show how much black money was held in other forms.",
+    "type": "meter",
+    "unit": "lakh crore",
+    "total": {
+      "label": "Banned notes in circulation (Rs lakh crore)",
+      "value": 15.41
+    },
+    "part": {
+      "label": "Never returned (Rs lakh crore)",
+      "value": 0.107
+    },
+    "sources": [
+      {
+        "outlet": "RBI annual report 2017-18, via The Quint",
+        "title": "99.3% of demonetised notes returned: RBI",
+        "date": "2018-08-29",
+        "url": "https://www.thequint.com/news/india/demonetisation-money-returns-rbi-report",
+        "type": "news"
+      }
+    ]
+  },
+  {
+    "id": "cash-in-circulation",
+    "chapter": "policy-harm",
+    "caseId": "demonetisation-99-percent-notes-returned",
+    "kicker": "The 'less cash' promise",
+    "title": "Cash in circulation rose from Rs 14.48 lakh crore in FY15 to Rs 37.20 lakh crore in FY25.",
+    "explain": "Notes and coins in circulation at 31 March, in Rs lakh crore. Most points are not yet checked against RBI annual reports. FY25 is from Business Today, citing RBI weekly data for late March 2025. Part of the rise is a bigger economy; the next chart measures cash against GDP.",
+    "type": "line",
+    "unit": "lakh crore",
+    "yLabel": "Rs lakh crore",
+    "points": [
+      {
+        "x": "2013-14",
+        "y": 13
+      },
+      {
+        "x": "2014-15",
+        "y": 14.48
+      },
+      {
+        "x": "2015-16",
+        "y": 16.63
+      },
+      {
+        "x": "2016-17",
+        "y": 13.35
+      },
+      {
+        "x": "2017-18",
+        "y": 18.29
+      },
+      {
+        "x": "2018-19",
+        "y": 21.37
+      },
+      {
+        "x": "2019-20",
+        "y": 24.47
+      },
+      {
+        "x": "2020-21",
+        "y": 28.54
+      },
+      {
+        "x": "2021-22",
+        "y": 31.34
+      },
+      {
+        "x": "2022-23",
+        "y": 33.78
+      },
+      {
+        "x": "2023-24",
+        "y": 35.11
+      },
+      {
+        "x": "2024-25",
+        "y": 37.2
+      }
+    ],
+    "marks": [
+      {
+        "x": "2016-17",
+        "label": "Note ban"
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "RBI Annual Report 2017-18",
+        "title": "Chapter VIII, Currency Management",
+        "date": "2018-08-29",
+        "url": "https://rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1235",
+        "type": "govt"
+      },
+      {
+        "outlet": "RBI Annual Report 2023-24",
+        "title": "Chapter VIII, Currency Management",
+        "date": "2024-05-30",
+        "url": "https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1408",
+        "type": "govt"
+      },
+      {
+        "outlet": "Business Today",
+        "title": "Currency in circulation hits Rs 37.2 lakh crore in FY25",
+        "date": "2025-05-19",
+        "url": "https://www.businesstoday.in/amp/magazine/deep-dive/story/cash-in-vogue-currency-in-circulation-hits-rs-372-lakh-crore-in-fy25-vs-rs-145-lakh-crore-in-fy15-476790-2025-05-19",
+        "type": "news"
+      }
+    ]
+  },
+  {
+    "id": "cash-to-gdp",
+    "chapter": "policy-harm",
+    "caseId": "demonetisation-99-percent-notes-returned",
+    "kicker": "The fair test",
+    "title": "Cash held by the public as a share of GDP, 2010-11 to 2025-26.",
+    "explain": "From the RBI Handbook of Statistics, but not yet checked against the Handbook. Business Today reports 11.24% of GDP for FY25, against 10.48% here for 2024-25, so treat these values as provisional until reconciled with the Handbook.",
+    "type": "line",
+    "unit": "% of GDP",
+    "yLabel": "% of GDP",
+    "points": [
+      {
+        "x": "2010-11",
+        "y": 11.14
+      },
+      {
+        "x": "2011-12",
+        "y": 11.09
+      },
+      {
+        "x": "2012-13",
+        "y": 10.92
+      },
+      {
+        "x": "2013-14",
+        "y": 10.64
+      },
+      {
+        "x": "2014-15",
+        "y": 10.57
+      },
+      {
+        "x": "2015-16",
+        "y": 10.71
+      },
+      {
+        "x": "2016-17",
+        "y": 8.98
+      },
+      {
+        "x": "2017-18",
+        "y": 9.04
+      },
+      {
+        "x": "2018-19",
+        "y": 10.07
+      },
+      {
+        "x": "2019-20",
+        "y": 10.63
+      },
+      {
+        "x": "2020-21",
+        "y": 13.19
+      },
+      {
+        "x": "2021-22",
+        "y": 12.21
+      },
+      {
+        "x": "2022-23",
+        "y": 11.61
+      },
+      {
+        "x": "2023-24",
+        "y": 10.89
+      },
+      {
+        "x": "2024-25",
+        "y": 10.48
+      },
+      {
+        "x": "2025-26",
+        "y": 9.77
+      }
+    ],
+    "marks": [
+      {
+        "x": "2016-17",
+        "label": "Note ban"
+      },
+      {
+        "x": "2020-21",
+        "label": "Covid"
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "RBI Handbook of Statistics",
+        "title": "Table 226: Select Monetary Ratios",
+        "date": "2021-09-15",
+        "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=20631",
+        "type": "govt"
+      },
+      {
+        "outlet": "RBI Handbook of Statistics",
+        "title": "Table 234: Select Monetary Ratios",
+        "date": "2026-07-31",
+        "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=24059",
+        "type": "govt"
+      }
+    ]
+  }
+]

@@ -1,0 +1,2877 @@
+{
+  "agent": "r11-fled-banks",
+  "generatedAt": "2026-12-07",
+  "cases": [
+    {
+      "id": "mallya-lookout-circular-diluted-then-london",
+      "chapter": "fled",
+      "headline": "CBI softened Mallya's lookout from 'detain' to 'inform'. He left in 2016.",
+      "dek": "A CBI lookout circular dated 16 October 2015 had the box ticked to prevent Mallya leaving India. On 24 November 2015, the night he landed in Delhi, a second circular only asked to be told. He was in London by March 2016 and is still there.",
+      "dateStart": "2015-10",
+      "dateEnd": "2026-09",
+      "where": "National",
+      "money": {
+        "crore": 9000,
+        "label": "About Rs 9,000 crore Kingfisher loan default (Business Today, 2026)"
+      },
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Declared fugitive 2019. UK approved extradition, yet he was in London in September 2026.",
+      "whatHappened": [
+        {
+          "text": "On 16 October 2015 the CBI issued a lookout circular on Vijay Mallya with the box ticked to prevent him leaving India. A 2018 report gave 12 October as the date, citing CBI sources.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 24 November 2015, the night Mallya landed in Delhi, a second circular was sent. It only asked immigration to inform the CBI of his arrival and departure. The CBI later called the change an error of judgment.",
+          "sources": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "Mallya left for London on 2 March 2016, after at least four trips abroad. Security agency sources told Deccan Chronicle the CBI was informed each time he travelled.",
+          "sources": [
+            "s1",
+            "s12"
+          ]
+        },
+        {
+          "text": "On 12 September 2018, outside a London court, Mallya said he met Finance Minister Arun Jaitley before leaving India. Jaitley called the claim factually false.",
+          "sources": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "text": "In January 2021 the Central Information Commission directed the CBI to cite the rules behind two 2015 lookout circulars, after an RTI petition.",
+          "sources": [
+            "s13"
+          ]
+        },
+        {
+          "text": "Mallya was declared a fugitive economic offender in January 2019. In February 2026 the Centre told the Bombay High Court his UK extradition was near conclusion. In September 2026 he said he was barred from leaving the UK.",
+          "sources": [
+            "s6",
+            "s8",
+            "s7"
+          ]
+        },
+        {
+          "text": "In December 2024 the Finance Minister told Parliament that public sector banks had recovered Rs 14,131.6 crore from the sale of Mallya's assets. Mallya says his tribunal debt was Rs 6,203 crore.",
+          "sources": [
+            "s10",
+            "s11"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The CBI said detention was not required at that stage, that it lacked grounds to detain and arrest him, and that Mallya had cooperated. It denied that any officer weakened the circular to help him leave. Jaitley called Mallya's claim factually false. The Finance Minister told Parliament that public sector banks recovered Rs 14,131.6 crore. Mallya disputes the figure.",
+        "sources": [
+          "s1",
+          "s3",
+          "s5",
+          "s10",
+          "s11"
+        ]
+      },
+      "verdict": "The first circular said to prevent Mallya leaving. The second asked only to be told of his movements, and the CBI called that an error of judgment. He left in March 2016 and was still in London in September 2026.",
+      "timeline": [
+        {
+          "date": "2015-10-16",
+          "kind": "probe",
+          "text": "CBI issues first lookout circular: prevent Mallya from leaving India",
+          "source": "s1"
+        },
+        {
+          "date": "2015-11-24",
+          "kind": "event",
+          "text": "Second circular only asks to inform CBI of his movements",
+          "source": "s1"
+        },
+        {
+          "date": "2016-03-02",
+          "kind": "event",
+          "text": "Mallya leaves for London after at least four trips abroad",
+          "source": "s12"
+        },
+        {
+          "date": "2018-09-12",
+          "kind": "statement",
+          "text": "Mallya says he met Jaitley before leaving. Jaitley calls it false.",
+          "source": "s4"
+        },
+        {
+          "date": "2019-01",
+          "kind": "event",
+          "text": "Mallya declared a fugitive economic offender",
+          "source": "s6"
+        },
+        {
+          "date": "2025-12-01",
+          "kind": "report",
+          "text": "Lok Sabha told Mallya is among 15 declared fugitive economic offenders",
+          "source": "s9"
+        },
+        {
+          "date": "2026-02-12",
+          "kind": "statement",
+          "text": "Centre tells Bombay High Court UK extradition is near conclusion",
+          "source": "s8"
+        },
+        {
+          "date": "2026-09-09",
+          "kind": "statement",
+          "text": "Mallya says he cannot leave the UK and blames India",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "p-vijay-mallya",
+        "p-arun-jaitley",
+        "i-cbi",
+        "c-kingfisher-airlines",
+        "i-sbi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Detaining Mallya not required, inform of arrival discreetly, CBI told police in 2015: Indian Express",
+          "outlet": "Scroll.in (reporting The Indian Express)",
+          "date": "2018-09-18",
+          "url": "https://scroll.in/latest/894790/cbi-told-police-in-2015-to-discreetly-inform-them-about-mallyas-arrival-departure-indian-express",
+          "type": "news",
+          "supports": "First circular of 16 Oct 2015 said prevent from leaving. Second, issued 24 Nov 2015, only asked to inform. CBI said detention not required.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Vijay Mallya lulled CBI into believing he wasn't a flight risk",
+          "outlet": "ThePrint",
+          "date": "2016-03-13",
+          "url": "https://theprint.in/governance/vijay-mallya-lulled-cbi-into-believing-he-wasnt-a-flight-risk/117639",
+          "type": "news",
+          "supports": "ThePrint 2016 on the October 2015 notice and Mallya's trips. Page not opened on re-check; only the notice date is relied on, through other sources.",
+          "checked": false
+        },
+        {
+          "id": "s3",
+          "title": "CBI says changing look-out circular against Vijay Mallya an error of judgment",
+          "outlet": "Business Today",
+          "date": "2016-03-13",
+          "url": "https://www.businesstoday.in/current/economy-politics/cbi-says-changing-look-out-circular-against-vijay-mallya-an-error-of-judgment/story/282366.html",
+          "type": "news",
+          "supports": "CBI described the change in the circular as an error of judgment, per the headline and search summary.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Met finance minister before I left India, says Vijay Mallya outside UK court",
+          "outlet": "Business Today",
+          "date": "2018-09-12",
+          "url": "https://www.businesstoday.in/current/economy-politics/met-finance-minister-before-i-left-india-says-vijay-mallya-outside-uk-court/story/282305.html",
+          "type": "news",
+          "supports": "On 12 Sept 2018 Mallya told reporters outside Westminster court he met the finance minister before leaving India.",
+          "checked": false
+        },
+        {
+          "id": "s5",
+          "title": "Mallya's statement about meeting me is factually false: Arun Jaitley",
+          "outlet": "Business Standard",
+          "date": "2018-09-12",
+          "url": "https://www.business-standard.com/article/current-affairs/mallya-s-statement-about-meeting-me-is-factually-false-arun-jaitley-118091201053_1.html",
+          "type": "news",
+          "supports": "Jaitley called Mallya's claim of a meeting before he left factually false, as the headline states.",
+          "checked": false
+        },
+        {
+          "id": "s6",
+          "title": "Time to move on: Bombay High Court to Vijay Mallya, SBI as Rs 15,000 crore recovery takes centre stage",
+          "outlet": "Business Today",
+          "date": "2026-08-14",
+          "url": "https://www.businesstoday.in/india/story/time-to-move-on-bombay-high-court-to-vijay-mallya-sbi-as-rs15000-crore-recovery-takes-centre-stage-549138-2026-08-14",
+          "type": "news",
+          "supports": "FIR July 2015, Mallya left March 2016, FEO January 2019. UK courts approved extradition but return delayed. Criminal case continues.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Legally prohibited from leaving UK: Vijay Mallya says Indian govt grossly unjust to him",
+          "outlet": "Business Today",
+          "date": "2026-09-09",
+          "url": "https://www.businesstoday.in/latest/corporate/story/legally-prohibited-from-leaving-uk-vijay-mallya-says-indian-govt-grossly-unjust-to-him-554132-2026-09-09",
+          "type": "news",
+          "supports": "In Sept 2026 Mallya was still in the UK, said he cannot leave, faces ED and CBI charges over Kingfisher loans of about Rs 9,000 crore.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Extradition at final stage, Centre tells Bombay HC in Vijay Mallya case",
+          "outlet": "Republic World",
+          "date": "2026-02-12",
+          "url": "https://www.republicworld.com/business/extradition-at-final-stage-centre-tells-bombay-hc-in-vijay-mallya-case",
+          "type": "news",
+          "supports": "Solicitor General said UK extradition is near conclusion. High Court gave Mallya a final chance to return.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "15 declared offenders under FEO Act caused Rs 26,645 crore loss, Union minister tells Lok Sabha",
+          "outlet": "ThePrint",
+          "date": "2025-12-01",
+          "url": "https://theprint.in/india/15-declared-offenders-under-feo-act-caused-rs-26645-crore-loss-union-minister-tells-lok-sabha/2795967",
+          "type": "news",
+          "supports": "Lok Sabha reply of 1 Dec 2025 lists Mallya among 15 fugitive economic offenders. No policy to stop such offenders leaving.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "Rs 14,131.6 crore recovered from Vijay Mallya's asset sales: FM Sitharaman",
+          "outlet": "Business Standard",
+          "date": "2024-12-18",
+          "url": "https://www.business-standard.com/amp/india-news/vijay-mallya-assets-recovered-nirmala-sitharaman-ed-124121800573_1.html",
+          "type": "news",
+          "supports": "Finance Minister said Rs 14,131.6 crore was recovered from Mallya's assets, per the headline.",
+          "checked": true
+        },
+        {
+          "id": "s11",
+          "title": "Should I become a cockroach: Mallya's viral post revives a Rs 14,131 crore question courts have not settled",
+          "outlet": "Business Today",
+          "date": "2026-09-10",
+          "url": "https://www.businesstoday.in/latest/trends/photo/should-i-become-a-cockroach-mallyas-viral-post-revives-a-rs14131-crore-question-courts-have-not-settled-554581-2026-09-10",
+          "type": "news",
+          "supports": "Business Today: Mallya says Rs 14,131.6 crore recovered is against a Rs 6,203 crore DRT debt. Bombay HC asked the ED to clarify whether the settlement is complete (Aug 2026).",
+          "checked": true
+        },
+        {
+          "id": "s12",
+          "title": "Mallya went abroad 4 times before Mar 2 departure since Look Out Circular",
+          "outlet": "Deccan Chronicle",
+          "date": "2016-03-10",
+          "url": "https://www.deccanchronicle.com/nation/current-affairs/100316/mallya-went-abroad-4-times-before-mar-2-departure-since-look.html",
+          "type": "news",
+          "supports": "Security agency sources: at least four trips abroad before 2 March 2016. The CBI was informed each time Mallya travelled.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s13",
+          "title": "Information Commission directs CBI to cite rules for look out circulars issued to Mallya in 2015",
+          "outlet": "Outlook India",
+          "date": "2021-01-17",
+          "url": "https://www.outlookindia.com/national/india-news-cic-directs-cbi-to-cite-regulations-under-which-look-out-circulars-were-issued-to-mallya-in-2015-news-370850",
+          "type": "news",
+          "supports": "Central Information Commission order, after an RTI petition: CBI asked to cite the rules for two 2015 lookout circulars on Mallya.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "rti"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Vijaymallya.jpg?width=640",
+          "caption": "Vijay Mallya at the World Economic Forum India summit, 2008.",
+          "credit": "Wikimedia Commons / World Economic Forum / CC BY-SA 2.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Vijaymallya.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-arun-jaitley",
+          "why": "Finance minister Mallya says he met before leaving"
+        },
+        {
+          "to": "fugitive-economic-offenders-lok-sabha-15-names",
+          "why": "Mallya is on the government's list of 15"
+        }
+      ],
+      "tags": [
+        "Vijay Mallya",
+        "lookout circular",
+        "Kingfisher",
+        "CBI",
+        "fugitive economic offender",
+        "extradition"
+      ],
+      "unverified": [
+        {
+          "claim": "Mallya flew to London on 1 Dec 2015, questioned 11 Dec, left 23 Dec, back 2 Feb 2016",
+          "whatWasFound": "Only in ThePrint 2016, which could not be opened on re-check. A search summary gave a 7 Dec return that conflicts. Removed."
+        },
+        {
+          "claim": "Mallya went to London without telling the CBI",
+          "whatWasFound": "Contradicted by Deccan Chronicle (10 March 2016): CBI was informed of each trip. Removed."
+        },
+        {
+          "claim": "The circular was 'softened to a phone call'",
+          "whatWasFound": "Not in any fetched text. The second circular asked to inform the CBI of movements. Removed."
+        },
+        {
+          "claim": "Mallya says the recovery is double what he owed",
+          "whatWasFound": "Rs 14,131.6 crore against Rs 6,203 crore is about 2.3 times. The page says only that Mallya disputes the figure."
+        },
+        {
+          "claim": "Bombay HC asked SBI and the ED to respond in August 2026",
+          "whatWasFound": "Business Today says the court asked the ED to clarify the settlement. No SBI reference found. Page uses the ED wording."
+        },
+        {
+          "claim": "Jaitley never gave Mallya an appointment",
+          "whatWasFound": "Not in any text opened. Removed."
+        },
+        {
+          "claim": "The October 2015 circular asked airports to stop Mallya",
+          "whatWasFound": "Deccan Chronicle 2016 describes it as asking airports to inform the CBI. The page uses the box-ticked wording from the Indian Express account."
+        }
+      ]
+    },
+    {
+      "id": "nirav-modi-pnb-fraud-pmo-complaint-davos-photo",
+      "chapter": "fled",
+      "headline": "PMO's 2016 complaint named Mehul Choksi. Nirav Modi left in 2018.",
+      "dek": "Whistleblower Hari Prasad complained to the PMO in July 2016 about Mehul Choksi's Gitanjali Gems. The CBI says Nirav Modi and Choksi left India on 1 January 2018. Modi was photographed with the Prime Minister at Davos that month.",
+      "dateStart": "2016-07",
+      "dateEnd": "2026-07",
+      "where": "National",
+      "money": {
+        "crore": 11400,
+        "label": "Rs 11,400 crore PNB fraud, the figure in The Quint's 2018 report"
+      },
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Held in London since March 2019. Extradition pending; MEA says it follows legal process.",
+      "whatHappened": [
+        {
+          "text": "In July 2016 whistleblower Hari Prasad complained to the PMO about Gitanjali Gems and Mehul Choksi, Nirav Modi's uncle. The PMO escalated it to the Registrar of Companies, which closed it.",
+          "sources": [
+            "s1",
+            "s8"
+          ]
+        },
+        {
+          "text": "The CBI says Nirav Modi and his uncle Mehul Choksi left India on 1 January 2018.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "In January 2018 Nirav Modi appeared in a group photo with Prime Minister Narendra Modi at the World Economic Forum in Davos. PNB filed a complaint against him and his company on 29 January.",
+          "sources": [
+            "s2",
+            "s1"
+          ]
+        },
+        {
+          "text": "On 16 February 2018 the ministry suspended the passports of Nirav Modi and Choksi for four weeks. Sources said the passports were then revoked. Nirav Modi has been held in London since March 2019.",
+          "sources": [
+            "s9",
+            "s5"
+          ]
+        },
+        {
+          "text": "In March 2026 the UK High Court refused to reopen his extradition challenge. The European Court of Human Rights reportedly rejected his final plea. On 14 July 2026 the MEA said he will be extradited once proceedings end.",
+          "sources": [
+            "s10",
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The External Affairs Ministry called the Davos photo impromptu, with no agenda and no meeting. BJP's Ravi Shankar Prasad said the fraud began under the UPA government. The MEA says he will be extradited once legal proceedings end.",
+        "sources": [
+          "s2",
+          "s3",
+          "s5"
+        ]
+      },
+      "verdict": "The 2016 PMO complaint named Mehul Choksi and Gitanjali Gems. The Registrar of Companies closed it. The CBI says Nirav Modi and Choksi left India on 1 January 2018.",
+      "timeline": [
+        {
+          "date": "2016-07",
+          "kind": "probe",
+          "text": "Hari Prasad complains to PMO about Gitanjali Gems and Choksi",
+          "source": "s1"
+        },
+        {
+          "date": "2018-01-01",
+          "kind": "event",
+          "text": "CBI says Nirav Modi and Mehul Choksi leave India",
+          "source": "s1"
+        },
+        {
+          "date": "2018-01",
+          "kind": "event",
+          "text": "Nirav Modi in group photo with PM at Davos",
+          "source": "s2"
+        },
+        {
+          "date": "2018-01-29",
+          "kind": "probe",
+          "text": "PNB files complaint against Nirav Modi and his company",
+          "source": "s1"
+        },
+        {
+          "date": "2018-02-16",
+          "kind": "denial",
+          "text": "MEA calls Davos photo impromptu: no agenda, no meeting",
+          "source": "s2"
+        },
+        {
+          "date": "2018-02-16",
+          "kind": "event",
+          "text": "Government suspends Nirav Modi and Choksi passports for four weeks",
+          "source": "s9"
+        },
+        {
+          "date": "2019-03",
+          "kind": "arrest",
+          "text": "Nirav Modi held in London",
+          "source": "s5"
+        },
+        {
+          "date": "2026-03-25",
+          "kind": "verdict",
+          "text": "UK High Court refuses to reopen extradition challenge",
+          "source": "s10"
+        },
+        {
+          "date": "2026-07-14",
+          "kind": "statement",
+          "text": "MEA: he will be extradited once proceedings end",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-nirav-modi",
+        "p-mehul-choksi",
+        "p-hari-prasad",
+        "p-narendra-modi",
+        "i-pmo",
+        "i-cbi",
+        "c-punjab-national-bank"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Nirav Modi case: CBI, SEBI and PMO were apprised of the scam in 2016",
+          "outlet": "The Quint",
+          "date": "2018-02-16",
+          "url": "https://www.thequint.com/news/india/nirav-modi-case-agency-sleuths-were-apprised-of-the-scam-in-2016-pnb",
+          "type": "news",
+          "supports": "The Quint: Hari Prasad's 2016 complaint to the PMO named Mehul Choksi and Gitanjali Gems. PMO escalated it to the ROC. CBI says Modi and Choksi left on 1 Jan 2018. PNB complaint 29 Jan 2018.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "It was impromptu, says MEA of Davos photo featuring Nirav Modi",
+          "outlet": "The Quint",
+          "date": "2018-02-16",
+          "url": "https://www.thequint.com/news/hot-news/it-was-impromptu-says-mea-of-davos-photo-featuring-nirav-modi",
+          "type": "news",
+          "supports": "The Quint (IANS): MEA said the Davos photo was impromptu, with no agenda or meeting. Photo taken in January 2018.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "BJP claims PNB scam began under UPA, CBI FIR says it happened in 2017",
+          "outlet": "ThePrint",
+          "date": "2018-02-16",
+          "url": "https://theprint.in/2018/02/16/bjp-claims-pnb-scam-began-under-upa-govt-cbi-fir-says-it-happened-in-2017",
+          "type": "news",
+          "supports": "ThePrint: BJP said the PNB scam began under UPA. Page blocked to this check; not used for any other line.",
+          "checked": false
+        },
+        {
+          "id": "s4",
+          "title": "Nirav Modi extradition: ECHR rejects final plea, UK starts transfer process",
+          "outlet": "Business Today",
+          "date": "2026-07-06",
+          "url": "https://www.businesstoday.in/india/story/nirav-modi-extradition-echr-rejects-final-plea-uk-starts-transfer-process-541227-2026-07-06",
+          "type": "news",
+          "supports": "Business Today: March 2026 High Court refusal; ECHR rejection reported citing diplomatic sources; held at HMP Wandsworth since March 2019.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Nirav Modi's extradition to proceed after ongoing legal process ends: MEA",
+          "outlet": "Deccan Chronicle",
+          "date": "2026-07-14",
+          "url": "https://www.deccanchronicle.com/amp/business/nirav-modis-extradition-to-proceed-after-legal-process-ends-mea-1970907",
+          "type": "news",
+          "supports": "Deccan Chronicle: MEA spokesperson said on 14 July 2026 that Modi will be extradited once proceedings finish. Held in UK since March 2019.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "15 declared offenders under FEO Act caused Rs 26,645 crore loss, Union minister tells Lok Sabha",
+          "outlet": "ThePrint",
+          "date": "2025-12-01",
+          "url": "https://theprint.in/india/15-declared-offenders-under-feo-act-caused-rs-26645-crore-loss-union-minister-tells-lok-sabha/2795967",
+          "type": "news",
+          "supports": "Nirav Modi is among 15 fugitive economic offenders named in Lok Sabha on 1 Dec 2025.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Whistleblower Informed PMO Of The PNB Scam In 2016, Yet No Action Was Taken",
+          "outlet": "The Logical Indian",
+          "date": "2018-02-15",
+          "url": "https://thelogicalindian.com/histleblower-informed-pmo-of-pnb-scam-in-2016-no-action-taken/",
+          "type": "news",
+          "supports": "Hari Prasad's 2016 letter to the PMO named Mehul C Choksi, chairman of Gitanjali Gems, not Nirav Modi. The letter was passed to the Registrar of Companies.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s9",
+          "title": "Passports of Nirav Modi, Mehul Choksi revoked",
+          "outlet": "Business Standard (IANS)",
+          "date": "2018-02-24",
+          "url": "https://www.business-standard.com/amp/article/news-ians/passports-of-nirav-modi-mehul-choksi-revoked-118022400852_1.html",
+          "type": "govt",
+          "supports": "Ministry statement suspending both passports for four weeks on 16 Feb 2018. Sources said on 24 Feb that the passports were revoked.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "Nirav Deepak Modi v Government of India [2026] EWHC 716 (Admin)",
+          "outlet": "vLex (UK High Court judgment)",
+          "date": "2026-03-25",
+          "url": "https://vlex.co.uk/vid/nirav-deepak-modi-v-1115518160",
+          "type": "court",
+          "supports": "UK High Court judgment handed down 25 March 2026 on Modi's application to reopen his extradition appeal. Refused.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "mehul-choksi-antigua-clearance-red-notice-belgium",
+          "why": "His uncle and co-accused in the same PNB fraud"
+        },
+        {
+          "to": "fugitive-economic-offenders-lok-sabha-15-names",
+          "why": "Listed among the 15 declared fugitives"
+        }
+      ],
+      "tags": [
+        "Nirav Modi",
+        "PNB fraud",
+        "PMO",
+        "Davos",
+        "extradition",
+        "whistleblower"
+      ],
+      "unverified": [
+        {
+          "claim": "Fraud became public on 14 February 2018",
+          "whatWasFound": "Not in any text opened for this page. Removed."
+        },
+        {
+          "claim": "Davos photo taken on 23 January 2018",
+          "whatWasFound": "IANS says only 'last month' (January). Date not confirmed. Page says January 2018."
+        },
+        {
+          "claim": "Nishal Modi left India on 1 January 2018",
+          "whatWasFound": "Not in any fetched text. Removed."
+        },
+        {
+          "claim": "Combined Rs 13,000 crore PNB fraud with Choksi (ThePrint)",
+          "whatWasFound": "No fetched source gives it. Quint: Rs 11,400 crore. BS/Congress: Rs 11,500 crore. Removed."
+        },
+        {
+          "claim": "Modi was not part of the official delegation at Davos",
+          "whatWasFound": "Not in any fetched text. Removed."
+        },
+        {
+          "claim": "CBI FIR refers only to eight LoUs issued after 2017 (ThePrint)",
+          "whatWasFound": "ThePrint page blocked on re-check (Cloudflare). Not used on the page."
+        },
+        {
+          "claim": "ECHR rejected final plea (July 2026)",
+          "whatWasFound": "Single report (Business Today, citing diplomatic sources). No ECHR order found. Stated as reported."
+        },
+        {
+          "claim": "Passports revoked on 23 Feb 2018 (Parliament answer)",
+          "whatWasFound": "Search snippet only (rsdebate PQ 245). Not opened. Page says sources reported revocation."
+        }
+      ]
+    },
+    {
+      "id": "mehul-choksi-antigua-clearance-red-notice-belgium",
+      "chapter": "fled",
+      "headline": "Antigua says India cleared Choksi for citizenship. Interpol removed his notice.",
+      "dek": "Mehul Choksi applied for Antigua citizenship in May 2017, and Antigua says India cleared him. Belgium arrested him in April 2025, and he is fighting extradition.",
+      "dateStart": "2016-07",
+      "dateEnd": "2026-09",
+      "where": "National",
+      "money": {
+        "crore": 13000,
+        "label": "Rs 13,000 crore PNB fraud total, as reported by Scroll in 2023"
+      },
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Belgium's top court rejected his appeal in December 2025. No ministerial decision by September 2026.",
+      "whatHappened": [
+        {
+          "text": "In July 2016 Hari Prasad complained to the PMO about Choksi's Gitanjali Gems. The PMO sent it to the Registrar of Companies, which closed it.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Choksi applied for Antigua citizenship in May 2017. Antigua said Indian clearance was part of its checks. The MEA said the Mumbai passport office issued the clearance on 16 March 2017.",
+          "sources": [
+            "s2",
+            "s3",
+            "s10"
+          ]
+        },
+        {
+          "text": "Mumbai Police said the clearance was made on 14 March 2017 and ordered an inquiry. They also said a 2015 passport was issued without a police verification report.",
+          "sources": [
+            "s10"
+          ]
+        },
+        {
+          "text": "Choksi left India in January 2018, a few weeks before the fraud came to light. The CBI says Interpol's commission removed his Red Notice in November 2022. The removal was reported in March 2023.",
+          "sources": [
+            "s11",
+            "s12",
+            "s5"
+          ]
+        },
+        {
+          "text": "Belgian police arrested him in Antwerp in April 2025. The Court of Cassation rejected his appeal on 9 December 2025, leaving the Antwerp court's extradition order standing.",
+          "sources": [
+            "s6",
+            "s7"
+          ]
+        },
+        {
+          "text": "On 9 September 2026 The Wire reported that Belgium's justice minister had not decided. Choksi has more appeals open. He says he was kidnapped from Antigua in 2021. No court ruling on that claim was found.",
+          "sources": [
+            "s8"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The MEA said the Mumbai passport office issued the certificate on 16 March 2017, on a clear police verification available on his passport. The CBI said it would seek restoration of the Red Notice. India's response to the kidnapping claim was not found in the sources checked.",
+        "sources": [
+          "s10",
+          "s12"
+        ]
+      },
+      "verdict": "Antigua says Indian police clearance backed Choksi's citizenship, and Mumbai Police ordered an inquiry into it. He was arrested in Belgium in April 2025 and is still fighting extradition.",
+      "timeline": [
+        {
+          "date": "2016-07",
+          "kind": "probe",
+          "text": "Hari Prasad's PMO complaint on Gitanjali Gems and Choksi",
+          "source": "s1"
+        },
+        {
+          "date": "2017-03-16",
+          "kind": "relief",
+          "text": "Mumbai passport office issues clearance, MEA says",
+          "source": "s10"
+        },
+        {
+          "date": "2018-01",
+          "kind": "event",
+          "text": "Choksi leaves India a few weeks before the fraud surfaces",
+          "source": "s11"
+        },
+        {
+          "date": "2022-11",
+          "kind": "relief",
+          "text": "Interpol's commission removes Choksi's Red Notice, CBI says",
+          "source": "s12"
+        },
+        {
+          "date": "2023-03-20",
+          "kind": "statement",
+          "text": "Red Notice removal reported; CBI seeks its restoration",
+          "source": "s5"
+        },
+        {
+          "date": "2025-04",
+          "kind": "arrest",
+          "text": "Choksi arrested in Antwerp on India's extradition request",
+          "source": "s6"
+        },
+        {
+          "date": "2025-12-09",
+          "kind": "verdict",
+          "text": "Belgium's Court of Cassation rejects his appeal",
+          "source": "s7"
+        },
+        {
+          "date": "2026-09-09",
+          "kind": "report",
+          "text": "Belgian justice minister yet to decide on extradition",
+          "source": "s8"
+        }
+      ],
+      "people": [
+        "p-mehul-choksi",
+        "p-nirav-modi",
+        "p-hari-prasad",
+        "i-cbi",
+        "i-pmo"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Nirav Modi case: CBI, SEBI and PMO were apprised of the scam in 2016",
+          "outlet": "The Quint",
+          "date": "2018-02-16",
+          "url": "https://www.thequint.com/news/india/nirav-modi-case-agency-sleuths-were-apprised-of-the-scam-in-2016-pnb",
+          "type": "news",
+          "supports": "Hari Prasad's July 2016 PMO complaint on Choksi's Gitanjali Gems. PMO forwarded it to Registrar of Companies, which closed it.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Choksi's citizenship after India's certificate: Antigua",
+          "outlet": "Business Standard",
+          "date": "2018-08-03",
+          "url": "https://www.business-standard.com/article/news-ians/choksi-citizenship-after-india-s-certificate-antigua-118080300312_1.html",
+          "type": "news",
+          "supports": "Antigua said Choksi's citizenship followed Indian clearance. Application in May 2017 with a police certificate. Reported by Business Standard (IANS), 3 Aug 2018.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "India cleared Choksi's citizenship, says Antigua",
+          "outlet": "Deccan Chronicle",
+          "date": "2018-08-04",
+          "url": "https://www.pressreader.com/india/deccan-chronicle/20180804/281668255791208",
+          "type": "news",
+          "supports": "Deccan Chronicle (PressReader): Antigua said the application came in May 2017 with a police certificate. Not opened.",
+          "checked": false
+        },
+        {
+          "id": "s4",
+          "title": "Mehul Choksi",
+          "outlet": "Wikipedia (used only to locate sources)",
+          "date": "2026-09-01",
+          "url": "https://en.wikipedia.org/wiki/Mehul_Choksi",
+          "type": "news",
+          "supports": "Antigua citizenship 2017, left India January 2018, detained in Dominica May 2021, arrested Antwerp April 2025.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Interpol drops notice against PNB scam accused Mehul Choksi",
+          "outlet": "Scroll.in",
+          "date": "2023-03-21",
+          "url": "https://scroll.in/latest/1045983/interpol-drops-notice-against-pnb-scam-accused-mehul-choksi",
+          "type": "news",
+          "supports": "Scroll: Interpol withdrew the Red Corner Notice on Choksi, reported 21 March 2023. CBI did not comment. Scroll put the PNB fraud at Rs 13,000 crore.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "India has moved extradition request for Mehul Choksi, confirms Belgium",
+          "outlet": "Business Standard",
+          "date": "2025-04-14",
+          "url": "https://business-standard.com/india-news/indian-has-moved-extradition-request-for-mehul-choksi-confirms-belgium-125041400477_1.html",
+          "type": "news",
+          "supports": "Belgium confirmed in April 2025 that India made an extradition request and Choksi was in custody.",
+          "checked": false
+        },
+        {
+          "id": "s7",
+          "title": "Mehul Choksi's appeal against extradition rejected by Belgium's Supreme Court",
+          "outlet": "ThePrint",
+          "date": "2025-12-09",
+          "url": "https://theprint.in/india/mehul-choksis-appeal-against-extradition-rejected-by-belgiums-supreme-court/2802219",
+          "type": "news",
+          "supports": "Court of Cassation rejected Choksi's appeal on 9 Dec 2025. The Antwerp Court of Appeal decision stands.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Interpol Red Notice against Mehul Choksi: CBI to pursue remedies",
+          "outlet": "Press Information Bureau",
+          "date": "2023-03-21",
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1909137",
+          "type": "govt",
+          "supports": "PIB release said CBI would pursue remedies for restoration of the Red Notice and the extradition request stays independent, per search summary.",
+          "checked": false
+        },
+        {
+          "id": "s8",
+          "title": "Belgium says it only updated Modi on Choksi extradition during PM De Wever's visit",
+          "outlet": "The Wire",
+          "date": "2026-09-09",
+          "url": "https://m.thewire.in/article/diplomacy/belgium-says-it-only-updated-modi-on-choksi-extradition-during-pm-de-wevers-visit",
+          "type": "news",
+          "supports": "The Wire, 9 Sept 2026: Belgian justice minister had not ruled on extradition. Two more appeal levels and an ECHR option remain.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "Mumbai Police gave Mehul Choksi 'clear report', inquiry ordered",
+          "outlet": "Scroll.in",
+          "date": "2018-08-05",
+          "url": "https://scroll.in/latest/889268/scroll_in",
+          "type": "news",
+          "supports": "MEA: passport office issued the certificate on 16 March 2017. Mumbai Police: clearance 14 March 2017, inquiry ordered, 2015 passport issued without police verification report.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s11",
+          "title": "Choksi fled India for Antigua in January 2018, weeks before the fraud came to light",
+          "outlet": "Scroll.in",
+          "date": "2025-06",
+          "url": "https://scroll.in/latest/1083598/scroll_in",
+          "type": "news",
+          "supports": "Says Choksi fled India for Antigua and Barbuda in January 2018, a few weeks before the fraud came to light.",
+          "checked": true
+        },
+        {
+          "id": "s12",
+          "title": "Restore Red Notice against Choksi, CBI tells Interpol body",
+          "outlet": "Deccan Chronicle",
+          "date": "2023-03-21",
+          "url": "https://www.deccanchronicle.com/nation/current-affairs/210323/restore-red-notice-against-choksi-cbi-to-interpol-body.html",
+          "type": "news",
+          "supports": "CBI said the Interpol commission removed the Red Notice in November 2022, and CBI seeks restoration.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "nirav-modi-pnb-fraud-pmo-complaint-davos-photo",
+          "why": "Nephew and co-accused in the same PNB fraud"
+        },
+        {
+          "to": "fugitive-economic-offenders-lok-sabha-15-names",
+          "why": "Fugitive count and recovery figures from Parliament"
+        }
+      ],
+      "tags": [
+        "Mehul Choksi",
+        "Gitanjali Gems",
+        "Antigua citizenship",
+        "Interpol",
+        "Belgium",
+        "extradition"
+      ],
+      "unverified": [
+        {
+          "claim": "Interpol dropped its Red Notice in 2023",
+          "whatWasFound": "CBI says the removal was in November 2022. Reported in March 2023. The page gives both dates."
+        },
+        {
+          "claim": "Clearance dated 14 March 2017 vs 16 March 2017 (police vs MEA)",
+          "whatWasFound": "Both dates are reported. The page gives both, with sources. Malabar Hill station's 10 March date was not used."
+        },
+        {
+          "claim": "India denies Choksi's kidnapping claim",
+          "whatWasFound": "The Indian response was not in any fetched text. Removed; the page says it was not found."
+        },
+        {
+          "claim": "Dominica PM called the kidnapping allegations 'total nonsense' (Outlook, 2 July 2021)",
+          "whatWasFound": "Outlook page not opened in this check. Not used."
+        },
+        {
+          "claim": "Clearance was issued before any case existed",
+          "whatWasFound": "The site's gloss, not in the MEA text. Removed."
+        },
+        {
+          "claim": "Rs 13,000 crore combined for Choksi and Nirav Modi",
+          "whatWasFound": "Rs 13,000 crore is the PNB fraud total in Scroll and Deccan Chronicle reports. Not a sum for either person. Relabelled."
+        }
+      ]
+    },
+    {
+      "id": "sandesara-sterling-biotech-supreme-court-settlement",
+      "chapter": "fled",
+      "headline": "Supreme Court quashed two Sandesara accused's cases after Rs 5,100 crore deposit.",
+      "dek": "The Sterling Group was accused of a Rs 5,383 crore bank fraud. In November 2025 the Supreme Court said cases against petitioners Hemant S. Hathi and Chetan Jayantilal would stand quashed once they deposited Rs 5,100 crore by 17 December 2025.",
+      "dateStart": "2018",
+      "dateEnd": "2026-04",
+      "where": "National",
+      "money": {
+        "crore": 5100,
+        "label": "Rs 5,100 crore deposit, against an FIR amount of Rs 5,383 crore"
+      },
+      "evidence": "court",
+      "outcome": "buried",
+      "outcomeText": "Criminal cases quashed on Rs 5,100 crore deposit. Court closed matter in April 2026.",
+      "whatHappened": [
+        {
+          "text": "The CBI's FIR alleged a Rs 5,383 crore bank fraud by the Sterling Group. On 1 December 2025 the Lok Sabha listed Nitin, Chetan and Dipti Sandesara as declared fugitive economic offenders.",
+          "sources": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "Handwritten Sandesara diaries mentioned payments to one 'RA', suspected to be Rakesh Asthana, a Gujarat-cadre IPS officer. It was later clarified that RA stood for 'running account'. The CBI cleared Asthana.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "In November 2025 the Supreme Court said the cases would stand quashed once the petitioners deposited Rs 5,100 crore by 17 December 2025. It said continuing them would serve no useful purpose.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The Court noted a Rs 6,761 crore one-time settlement and Rs 1,192 crore realised through liquidation of assets. It said the order was limited to its facts and is not a precedent.",
+          "sources": [
+            "s1",
+            "s8"
+          ]
+        },
+        {
+          "text": "In April 2026 the Supreme Court closed the matter, recording about Rs 9,800 crore in total recovery, ANI reported. It quashed related CBI and ED proceedings. On 2 April it told SEBI to close its case or face action.",
+          "sources": [
+            "s8",
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Supreme Court said the deal was meant to protect public money, and that continuing the criminal proceedings would serve no useful purpose. It said the directions applied to the peculiar facts of the case and are not a precedent.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "A Rs 5,100 crore deposit ended criminal cases against two petitioners, and the court said the order sets no precedent. The Sandesaras were still on the Lok Sabha fugitive list in December 2025.",
+      "timeline": [
+        {
+          "date": "2021-02-09",
+          "kind": "relief",
+          "text": "CBI clears Rakesh Asthana of all charges in Sterling bribery case",
+          "source": "s5"
+        },
+        {
+          "date": "2025-11",
+          "kind": "verdict",
+          "text": "Supreme Court says cases quashed once Rs 5,100 crore is deposited",
+          "source": "s1"
+        },
+        {
+          "date": "2025-12-01",
+          "kind": "report",
+          "text": "Lok Sabha lists Nitin, Chetan and Dipti Sandesara as fugitives",
+          "source": "s3"
+        },
+        {
+          "date": "2025-12-17",
+          "kind": "event",
+          "text": "Court-set deadline for the Rs 5,100 crore deposit",
+          "source": "s1"
+        },
+        {
+          "date": "2026-04-02",
+          "kind": "verdict",
+          "text": "Supreme Court tells SEBI to close Sterling case or face action",
+          "source": "s6"
+        },
+        {
+          "date": "2026-04-15",
+          "kind": "verdict",
+          "text": "Supreme Court closes matter after about Rs 9,800 crore recovery",
+          "source": "s8"
+        }
+      ],
+      "people": [
+        "p-nitin-sandesara",
+        "p-chetan-sandesara",
+        "p-rakesh-asthana",
+        "c-sterling-biotech",
+        "i-supreme-court",
+        "i-cbi",
+        "i-ed",
+        "i-sebi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Sandesara/Sterling Group loan fraud: Supreme Court quashes criminal cases after accused agree to pay Rs 5,100 crore to banks",
+          "outlet": "LiveLaw",
+          "date": "2025-11-25",
+          "url": "https://www.livelaw.in/amp/top-stories/sandesarasterling-group-loan-fraud-supreme-court-quashes-criminal-cases-after-accused-agree-to-pay-rs-5100-crore-to-banks-311087",
+          "type": "court",
+          "supports": "LiveLaw report of the Nov 2025 order: petitioners Hathi and Chetan Jayantilal, Rs 5,100 crore deposit by 17 Dec 2025, Rs 5,383 crore FIR amount, not a precedent.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "15 declared offenders under FEO Act caused Rs 26,645 crore loss, Union minister tells Lok Sabha",
+          "outlet": "ThePrint",
+          "date": "2025-12-01",
+          "url": "https://theprint.in/india/15-declared-offenders-under-feo-act-caused-rs-26645-crore-loss-union-minister-tells-lok-sabha/2795967",
+          "type": "news",
+          "supports": "ThePrint report of the 1 Dec 2025 Lok Sabha reply: Nitin, Chetan and Dipti Sandesara among 15 declared fugitive economic offenders.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "ED files 5th chargesheet in Sandesara fraud, but no mention of CBI No. 2 Asthana so far",
+          "outlet": "ThePrint",
+          "date": "2018-10-24",
+          "url": "https://theprint.in/governance/ed-files-5th-chargesheet-in-sandesara-fraud-but-no-mention-of-cbi-no-2-asthana-so-far/139217",
+          "type": "news",
+          "supports": "ThePrint 2018 report on the ED chargesheet. Blocked and no Wayback copy; not relied on for any line.",
+          "checked": false
+        },
+        {
+          "id": "s5",
+          "title": "CBI clears Rakesh Asthana of all charges in Sterling Biotech bribery case",
+          "outlet": "BNB Legal News",
+          "date": "2021-02-09",
+          "url": "https://bnblegal.com/news/cbi-clears-rakesh-asthana-of-all-charges-in-sterling-biotech-bribery-case/",
+          "type": "news",
+          "supports": "BNB Legal: CBI clean chit to Rakesh Asthana. Diary 'RA' entries, later explained as running account. Asthana was suspected, not proven.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Supreme Court asks SEBI to close case against Sandesaras or face action",
+          "outlet": "Business Standard",
+          "date": "2026-04-02",
+          "url": "https://www.business-standard.com/india-news/supreme-court-asks-sebi-to-close-case-against-sandesaras-or-face-action-126040200852_1.html",
+          "type": "news",
+          "supports": "Business Standard: Supreme Court told SEBI to close proceedings against Sterling Biotech and its promoters or face action (2 Apr 2026).",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Two Indian brothers wanted at home are living big in Nigeria",
+          "outlet": "BusinessDay (Nigeria), reprinting Bloomberg",
+          "date": "",
+          "url": "https://businessday.ng/business-economy/article/two-indian-brothers-wanted-at-home-are-living-big-in-nigeria/",
+          "type": "international",
+          "supports": "Reports that companies founded by the Sandesara brothers operate in Nigeria's oil sector. The page date was not shown.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "foreign-filing"
+        },
+        {
+          "id": "s8",
+          "title": "Supreme Court brings Sterling Biotech case to a close after Rs 9,800 crore recovery",
+          "outlet": "Lokmat Times (ANI copy)",
+          "date": "2026-04-15",
+          "url": "https://www.lokmattimes.com/national/supreme-court-brings-sterling-biotech-case-to-a-close-after-rs-9800-crore-recovery/amp/",
+          "type": "news",
+          "supports": "ANI copy: Supreme Court closed the matter after about Rs 9,800 crore total recovery. Rs 1,192 crore realised through liquidation. Quashed CBI and ED proceedings.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.livelaw.in/amp/top-stories/sandesarasterling-group-loan-fraud-supreme-court-quashes-criminal-cases-after-accused-agree-to-pay-rs-5100-crore-to-banks-311087",
+          "caption": "LiveLaw report on the Supreme Court order of 19 November 2025 quashing Sterling cases on Rs 5,100 crore deposit.",
+          "credit": "LiveLaw"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-rakesh-asthana",
+          "why": "CBI officer named in the Sterling diary, cleared by CBI"
+        },
+        {
+          "to": "fugitive-economic-offenders-lok-sabha-15-names",
+          "why": "Sandesaras are on the declared fugitive list"
+        }
+      ],
+      "tags": [
+        "Sandesara",
+        "Sterling Biotech",
+        "Supreme Court",
+        "one-time settlement",
+        "Rakesh Asthana",
+        "Nigeria"
+      ],
+      "unverified": [
+        {
+          "claim": "Sandesara brothers fled to Nigeria in 2017",
+          "whatWasFound": "Only in Wikipedia and search summaries. No fetched text gives the year. Removed. Case start year on the card is 2018, also not confirmed in text."
+        },
+        {
+          "claim": "Income Tax seized a Sterling diary with 'RA' initials in 2011",
+          "whatWasFound": "Not in any text opened. Removed."
+        },
+        {
+          "claim": "Asthana told the cabinet secretary in 2018 that RA meant running account",
+          "whatWasFound": "Not in any text opened (ThePrint 2018 blocked, no Wayback). Removed."
+        },
+        {
+          "claim": "ED filed its chargesheet on 24 Oct 2018",
+          "whatWasFound": "ThePrint 2018 headline seen in search; page blocked and no Wayback copy. Date not confirmed. Removed."
+        },
+        {
+          "claim": "Money deposited in December 2025",
+          "whatWasFound": "Family statement reported in search summary only. Court did not give the date. Removed."
+        },
+        {
+          "claim": "FEO declaration quashed and ED proceedings closed",
+          "whatWasFound": "Not in the April 2026 reports opened. ANI reports quashing of CBI and ED proceedings only."
+        }
+      ]
+    },
+    {
+      "id": "lalit-modi-sushma-swaraj-vasundhara-raje-2015",
+      "chapter": "fled",
+      "headline": "Swaraj admitted helping Lalit Modi's UK papers. Raje's backing is alleged.",
+      "dek": "In June 2015 Sushma Swaraj admitted helping Lalit Modi, the former IPL chief in the UK, get travel documents. Congress released papers it says carry Vasundhara Raje's backing of his UK immigration bid, which she disputes. Neither resigned.",
+      "dateStart": "2015-06",
+      "dateEnd": "2015-08",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "Neither resigned. BJP backed both; no court or agency finding.",
+      "whatHappened": [
+        {
+          "text": "In June 2015 Sushma Swaraj admitted she helped Lalit Modi get UK travel documents, for his wife's cancer treatment.",
+          "sources": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "text": "Lalit Modi said Raje had backed his UK immigration application in writing. Congress released an affidavit it says carries her signature. Raje said she would not resign and was not aware of the papers.",
+          "sources": [
+            "s2",
+            "s3",
+            "s6"
+          ]
+        },
+        {
+          "text": "Millennium Post reported that Dushyant Singh, Raje's son, received Rs 11.63 crore from Lalit Modi. The reports differ on the company and the date.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 6 August 2015 Swaraj told the Lok Sabha she never asked British authorities for documents, that she helped his sick wife, and that she would accept punishment if wrong. Opposition parties walked out.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Swaraj said she acted on humanitarian grounds for Modi's wife and never asked the British government for documents. The UK said the documents were issued under its rules. Raje said she was not aware of the papers. The BJP stood behind both leaders.",
+        "sources": [
+          "s5",
+          "s3",
+          "s6",
+          "s7"
+        ]
+      },
+      "verdict": "Swaraj admitted helping Lalit Modi with travel papers. Congress says Raje backed his immigration bid, and Raje disputes it. Both kept their jobs.",
+      "timeline": [
+        {
+          "date": "2015-06-14",
+          "kind": "statement",
+          "text": "Swaraj admits helping Lalit Modi with UK travel papers",
+          "source": "s1"
+        },
+        {
+          "date": "2015-06-17",
+          "kind": "report",
+          "text": "Lalit Modi says Raje backed his UK immigration application",
+          "source": "s2"
+        },
+        {
+          "date": "2015-06-19",
+          "kind": "statement",
+          "text": "BJP backs Raje and Swaraj, rejects resignation demands",
+          "source": "s7"
+        },
+        {
+          "date": "2015-06-24",
+          "kind": "report",
+          "text": "Congress releases signed Raje affidavit",
+          "source": "s3"
+        },
+        {
+          "date": "2015-08-06",
+          "kind": "statement",
+          "text": "Swaraj tells Lok Sabha she did no favour to Lalit Modi",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-lalit-modi",
+        "p-sushma-swaraj",
+        "p-vasundhara-raje",
+        "p-dushyant-singh",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Sushma Swaraj admits to role in expediting Lalit Modi's travel documents",
+          "outlet": "Business Standard",
+          "date": "2015-06-14",
+          "url": "https://www.business-standard.com/article/news-ani/sushma-swaraj-admits-to-role-in-expediting-lalit-modi-s-travel-documents-update-115061400360_1.html",
+          "type": "news",
+          "supports": "Swaraj admitted helping Lalit Modi get travel documents to Portugal for his wife's cancer treatment, per search summary.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Lalit Modi confirms Vasundhara Raje backed his UK immigration application",
+          "outlet": "The Wire",
+          "date": "2015-06-17",
+          "url": "https://thewire.in/politics/lalit-modi-confirms-vasundhara-raje-backed-his-uk-immigration-application",
+          "type": "news",
+          "supports": "The Wire: headline only ('Lalit Modi confirms Raje backed his UK immigration application'). Article body not retrievable.",
+          "checked": false
+        },
+        {
+          "id": "s3",
+          "title": "Congress releases another Raje document",
+          "outlet": "Deccan Herald",
+          "date": "2015-06-20",
+          "url": "https://www.deccanherald.com/india/cong-releases-another-raje-document-2135728",
+          "type": "news",
+          "supports": "Deccan Herald: Congress released a signed Raje affidavit on 24 June and another document on 25 June 2015. BJP asked her to explain.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Lalit favour to Raje son leaves BJP red-faced",
+          "outlet": "Millennium Post",
+          "date": "2015-06-24",
+          "url": "https://www.millenniumpost.in/lalit-favour-to-raje-son-leaves-bjp-red-faced-94868",
+          "type": "news",
+          "supports": "Millennium Post: Dushyant Singh received Rs 11.63 crore from Lalit Modi. Amounts and the company differ across reports.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "I only helped Lalit Modi's wife, not him: Sushma Swaraj in Lok Sabha",
+          "outlet": "The Quint",
+          "date": "2015-08-06",
+          "url": "https://thequint.com/news/hot-news/i-only-helped-lalit-modis-wife-not-him-sushma-swaraj-in-ls",
+          "type": "news",
+          "supports": "Swaraj's statement on 6 Aug 2015: never asked UK for documents, helped his wife, would accept punishment. Opposition walked out.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "ललित मोदी विवाद पर बीजेपी को CM वसुंधरा की दो टूक, कहा- नहीं दूंगी इस्तीफा",
+          "outlet": "Aaj Tak",
+          "date": "2015-06-25",
+          "url": "https://www.aajtak.in/india/rajasthan/story/vasundhara-raje-clear-message-to-bjp-refuses-to-step-down-says-sont-know-if-pages-are-genuine-303143-2015-06-25",
+          "type": "news",
+          "supports": "Hindi report: Raje told the BJP she will not resign, and said she did not know whether the pages were genuine.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        },
+        {
+          "id": "s7",
+          "title": "After Sushma, BJP strongly backs Vasundhara: roundup",
+          "outlet": "Business Standard (IANS)",
+          "date": "2015-06-19",
+          "url": "https://www.business-standard.com/amp/article/news-ians/after-sushma-bjp-strongly-backs-vasundhara-roundup-115061901276_1.html",
+          "type": "news",
+          "supports": "BJP decided to back Swaraj and Raje and rejected demands for their resignation.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Lalit Modi put in Rs 11.63 crore in Vasundhara Raje's son's company",
+          "outlet": "TEN News",
+          "date": "",
+          "url": "https://tennews.in/lalit-modi-put-in-rs-11-63-crore-in-vasundhararaje-sons-company/",
+          "type": "news",
+          "supports": "\"A total of Rs 11.63 crore was transferred by Modi to Dushyant's firm through loan and share purchase.\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sushma_Swaraj_in_2014.jpg?width=640",
+          "caption": "Sushma Swaraj, External Affairs Minister, in 2014.",
+          "credit": "Wikimedia Commons / Foreign and Commonwealth Office / CC BY 2.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sushma_Swaraj_in_2014.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-sushma-swaraj",
+          "why": "Admitted helping Lalit Modi with UK travel papers"
+        },
+        {
+          "to": "p-vasundhara-raje",
+          "why": "Named on papers backing his UK immigration"
+        }
+      ],
+      "tags": [
+        "Lalit Modi",
+        "Sushma Swaraj",
+        "Vasundhara Raje",
+        "UK",
+        "Lalitgate",
+        "IPL"
+      ],
+      "unverified": [
+        {
+          "claim": "Raje stayed publicly silent",
+          "whatWasFound": "Aaj Tak (25 June 2015) reports she told the party she would not resign. Removed."
+        },
+        {
+          "claim": "Lalit Modi's firm put Rs 11.63 crore into Niyant Heritage Hotels in 2008",
+          "whatWasFound": "Millennium Post says Dushyant received the money. Niyant stake figures come from Congress's claim (BS/ANI, 26 June 2015). The 2008 date is not in any fetched text. Removed."
+        },
+        {
+          "claim": "The BJP called Dushyant's dealings above board",
+          "whatWasFound": "Not in any fetched text. Removed."
+        },
+        {
+          "claim": "Raje's name appears on papers supporting the immigration bid",
+          "whatWasFound": "Congress's claim; Raje disputes it. Reworded as a claim."
+        }
+      ]
+    },
+    {
+      "id": "abg-shipyard-22842-crore-fir-three-years-after-complaint",
+      "chapter": "fled",
+      "headline": "ABG Shipyard: Rs 22,842 crore alleged fraud. FIR came 27 months later.",
+      "dek": "State Bank of India first complained to the CBI about the Surat shipbuilder in November 2019. The CBI registered an FIR on 7 February 2022. Chairman Rishi Agarwal was arrested in September 2022.",
+      "dateStart": "2019-11",
+      "dateEnd": "2022-09",
+      "where": "Gujarat",
+      "money": {
+        "crore": 22842,
+        "label": "Rs 22,842 crore alleged fraud on 28 banks"
+      },
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Chairman arrested Sept 2022, chargesheeted Nov 2022. No recovery figure found.",
+      "whatHappened": [
+        {
+          "text": "SBI first complained to the CBI on 8 November 2019. SBI filed a fresh complaint in August 2020.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The CBI registered the FIR on 7 February 2022, naming ABG and its executives. SBI's exposure was Rs 2,468.51 crore. On 16 February 2022 the CBI issued lookout notices against the chairman and eight others.",
+          "sources": [
+            "s2",
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "text": "Congress questioned why it took five years after ABG's liquidation proceedings to lodge an FIR. Congress also said it had warned of a scam on 15 February 2018, which Business Today reported.",
+          "sources": [
+            "s4",
+            "s8"
+          ]
+        },
+        {
+          "text": "The CBI arrested chairman Rishi Agarwal on 21 September 2022. On 20 November 2022 it chargesheeted ABG and 24 others.",
+          "sources": [
+            "s3",
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "SBI said it followed the process: a forensic audit, a lenders' meeting, an initial complaint to the CBI, then a second complaint after more information. It said there was no delay on its side. No court finding on the delay was found.",
+        "sources": [
+          "s5"
+        ]
+      },
+      "verdict": "SBI complained in November 2019 and the FIR came in February 2022. Congress alleges it warned of the fraud in 2018. No court has ruled on the delay.",
+      "timeline": [
+        {
+          "date": "2019-11-08",
+          "kind": "probe",
+          "text": "SBI first complains to CBI",
+          "source": "s2"
+        },
+        {
+          "date": "2020-08",
+          "kind": "probe",
+          "text": "SBI files fresh complaint",
+          "source": "s2"
+        },
+        {
+          "date": "2022-02-07",
+          "kind": "probe",
+          "text": "CBI registers FIR on SBI's complaint over Rs 22,842 crore",
+          "source": "s2"
+        },
+        {
+          "date": "2022-02-16",
+          "kind": "probe",
+          "text": "CBI issues lookout notices against chairman and eight others",
+          "source": "s7"
+        },
+        {
+          "date": "2022-09-21",
+          "kind": "arrest",
+          "text": "CBI arrests chairman Rishi Agarwal",
+          "source": "s3"
+        },
+        {
+          "date": "2022-11-20",
+          "kind": "chargesheet",
+          "text": "CBI chargesheets ABG Shipyard and 24 others",
+          "source": "s6"
+        }
+      ],
+      "people": [
+        "p-rishi-agarwal",
+        "c-abg-shipyard",
+        "i-sbi",
+        "i-cbi",
+        "i-ed"
+      ],
+      "sources": [
+        {
+          "id": "s2",
+          "title": "CBI books ABG Shipyard directors in Rs 22,842 crore loan fraud",
+          "outlet": "Deccan Herald",
+          "date": "2022-02-12",
+          "url": "https://www.deccanherald.com/india/cbi-books-abg-shipyard-directors-in-rs-22842-crore-loan-fraud-1080784.html",
+          "type": "news",
+          "supports": "Deccan Herald: CBI FIR of 7 Feb 2022 on SBI's complaint. SBI first complained 8 Nov 2019. 28 banks, Rs 22,842 crore. SBI exposure Rs 2,468.51 crore.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "CBI arrests CMD of ABG Shipyard in Rs 22,842 crore bank fraud case",
+          "outlet": "ThePrint",
+          "date": "2022-09-21",
+          "url": "https://theprint.in/india/cbi-arrests-cmd-of-abg-shipyard-in-rs-22842-crore-bank-fraud-case/1137733/",
+          "type": "news",
+          "supports": "ThePrint: CBI arrested the ABG chairman on 21 Sept 2022. Rs 22,842 crore alleged, 28 banks, SBI exposure Rs 2,468.51 crore.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Congress questions Modi government over ABG Shipyard bank fraud case",
+          "outlet": "Business Standard",
+          "date": "2022-02-13",
+          "url": "https://www.business-standard.com/article/companies/congress-questions-modi-government-over-abg-shipyard-bank-fraud-case-122021300455_1.html",
+          "type": "news",
+          "supports": "Business Standard (PTI): Congress asked why it took five years after liquidation proceedings to lodge an FIR. Surjewala's remarks.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "ABG Shipyard fraud: SBI says no delay in filing of case",
+          "outlet": "TradeBrains (PTI copy)",
+          "date": "2022-02-13",
+          "url": "https://tradebrains.in/features/biz-sbi-abgshipyard/",
+          "type": "news",
+          "supports": "PTI copy: SBI says it has been diligently following the case and files an initial complaint once fraud is declared. Small outlet.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s6",
+          "title": "CBI files chargesheet in Rs 22,000 crore ABG Shipyard loan fraud case",
+          "outlet": "Business Standard",
+          "date": "2022-11-20",
+          "url": "https://www.business-standard.com/article/companies/cbi-files-chargesheet-in-rs-22-000-crore-abg-shipyard-loan-fraud-case-122112000043_1.html",
+          "type": "news",
+          "supports": "Reports the CBI chargesheet against ABG Shipyard and 24 others, filed 20 Nov 2022.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "CBI issues look out notices against ABG Shipyard chairman, 8 others",
+          "outlet": "The Tribune",
+          "date": "2022-02-16",
+          "url": "https://www.tribuneindia.com/news/nation/cbi-issues-look-out-notices-against-abg-shipyard-chairman-8-others-370146",
+          "type": "news",
+          "supports": "CBI lookout notices against Rishi Agarwal and eight others, February 2022 (PTI copy).",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "ABG Shipyard fraud: No delay in filing of case, says SBI",
+          "outlet": "Business Today",
+          "date": "2022-02-13",
+          "url": "https://www.businesstoday.in/industry/banks/story/abg-shipyard-fraud-no-delay-in-filing-of-case-says-sbi-322465-2022-02-13",
+          "type": "news",
+          "supports": "Carries Congress's claim that it warned of an ABG scam on 15 Feb 2018 and asked why no FIR followed. An allegation.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "fugitive-economic-offenders-lok-sabha-15-names",
+          "why": "Compare with the fugitive-offender totals in Parliament"
+        }
+      ],
+      "tags": [
+        "ABG Shipyard",
+        "Rishi Agarwal",
+        "SBI",
+        "CBI",
+        "Surat",
+        "bank fraud"
+      ],
+      "unverified": [
+        {
+          "claim": "Standard Chartered filed an EOW complaint in October 2016 over a Rs 200 crore loan",
+          "whatWasFound": "Only in Wikipedia (HTTP 429 on retry) and an uncited VCCircle report. Removed."
+        },
+        {
+          "claim": "EY forensic audit found the fraud in January 2019",
+          "whatWasFound": "Not in any text opened. Deccan Herald mentions a forensic audit with no date. Removed."
+        },
+        {
+          "claim": "CBI asked SBI to check for insider involvement, later ruled out",
+          "whatWasFound": "Not in any text opened. Removed."
+        },
+        {
+          "claim": "ED started a money-laundering case on the day of the FIR",
+          "whatWasFound": "Not in any text opened. ED attachment of Rs 2,747.69 crore was Sept 2022 per search summary. Removed."
+        },
+        {
+          "claim": "Most of the money is not recovered; company in liquidation; proceedings ongoing",
+          "whatWasFound": "No recovery figure found. A Wikipedia summary (not read) makes the liquidation and trial claims. No 2025-26 trial update found."
+        },
+        {
+          "claim": "Congress said SBI wrote to the CBI in November 2018 seeking an FIR",
+          "whatWasFound": "Conflicts with the Business Today report (warning on 15 Feb 2018) and the Nov 2019 complaint. Not used on the page."
+        }
+      ]
+    },
+    {
+      "id": "dhfl-34615-crore-fraud-bjp-donations",
+      "chapter": "fled",
+      "headline": "DHFL: Rs 34,615 crore alleged fraud. Cobrapost: Rs 19.5 crore to BJP.",
+      "dek": "Cobrapost alleged in January 2019 that DHFL's promoters siphoned over Rs 31,000 crore, and that three Wadhawan-linked firms gave the BJP about Rs 19.5 crore. In June 2022 the CBI booked DHFL and the Wadhawans over Rs 34,615 crore in alleged bank losses.",
+      "dateStart": "2019-01",
+      "dateEnd": "2022-06",
+      "where": "Maharashtra",
+      "money": {
+        "crore": 34615,
+        "label": "Rs 34,615 crore alleged loss to 17 banks (CBI FIR, June 2022)"
+      },
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "CBI chargesheeted the Wadhawans. Supreme Court granted bail, Dec 2025. BJP reply not found.",
+      "whatHappened": [
+        {
+          "text": "On 29 January 2019 Cobrapost alleged DHFL's promoters siphoned over Rs 31,000 crore via shell firms. It alleged RKW Developers (Rs 10 crore), Darshan Developers (Rs 7.5 crore) and Skill Realtors (Rs 2 crore) gave the BJP Rs 19.5 crore.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "DHFL called the story a mischievous misadventure. It said it had repaid over Rs 17,000 crore in the last three months and denied wrongdoing.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The Piramal Group completed its takeover of DHFL in September 2021 for Rs 34,250 crore.",
+          "sources": [
+            "s7"
+          ]
+        },
+        {
+          "text": "On 22 June 2022 the CBI booked DHFL and the Wadhawans on a Union Bank complaint. It alleged a Rs 34,615 crore loss to 17 banks. Rs 42,871 crore of loans were sanctioned, a significant part siphoned.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Three days later Congress said DHFL-linked firms gave the BJP over Rs 27.5 crore. No immediate BJP comment was reported.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "The CBI chargesheeted Kapil Wadhawan and 74 others on 15 October 2022.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "The Quint, citing The Wire, reported that RKW Developers gave Rs 10 crore to the BJP in 2014-15. The ED had probed RKW over dealings with Iqbal Mirchi.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "On 16 December 2025 the Supreme Court granted bail to Kapil and Dheeraj Wadhawan in the DHFL bank fraud case.",
+          "sources": [
+            "s8"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "DHFL called Cobrapost's story malicious and said all loans were disbursed in the normal course of business. It said it had repaid over Rs 17,000 crore. No report found shows the BJP answering the donation allegation.",
+        "sources": [
+          "s1",
+          "s4"
+        ]
+      },
+      "verdict": "Cobrapost alleged public money went out and donations came in. The CBI alleges the promoters defrauded 17 banks of Rs 34,615 crore. No report found shows the BJP explaining the donations.",
+      "timeline": [
+        {
+          "date": "2019-01-29",
+          "kind": "report",
+          "text": "Cobrapost alleges Rs 31,000 crore siphoned and Rs 19.5 crore to BJP",
+          "source": "s1"
+        },
+        {
+          "date": "2021-09",
+          "kind": "event",
+          "text": "Piramal completes DHFL takeover for Rs 34,250 crore",
+          "source": "s7"
+        },
+        {
+          "date": "2022-06-22",
+          "kind": "probe",
+          "text": "CBI books DHFL and Wadhawans over alleged Rs 34,615 crore loss",
+          "source": "s3"
+        },
+        {
+          "date": "2022-06-25",
+          "kind": "statement",
+          "text": "Congress alleges over Rs 27.5 crore from DHFL-linked firms to BJP",
+          "source": "s4"
+        },
+        {
+          "date": "2022-10-15",
+          "kind": "chargesheet",
+          "text": "CBI chargesheets Kapil Wadhawan and 74 others",
+          "source": "s5"
+        },
+        {
+          "date": "2025-12-16",
+          "kind": "relief",
+          "text": "Supreme Court grants bail to Kapil and Dheeraj Wadhawan",
+          "source": "s8"
+        }
+      ],
+      "people": [
+        "p-kapil-wadhawan",
+        "c-dhfl",
+        "party-bjp",
+        "i-cbi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Cobrapost expose finds DHFL promoters siphoned over Rs 31,000 crore of public money",
+          "outlet": "Newslaundry",
+          "date": "2019-01-29",
+          "url": "https://www.newslaundry.com/2019/01/29/cobrapost-expose-finds-dhfl-promoters-siphoned-over-rs31000-crore-of-public-money",
+          "type": "investigation",
+          "supports": "Cobrapost allegations, donation breakdown from BJP's declarations (RKW 10, Darshan 7.5, Skill 2 crore) and DHFL's rebuttal.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "CBI books DHFL's Kapil Wadhawan, Dheeraj Wadhawan for allegedly defrauding banks of Rs 34,615 crore",
+          "outlet": "Scroll.in",
+          "date": "2022-06-22",
+          "url": "https://scroll.in/latest/1026715/scroll_in",
+          "type": "news",
+          "supports": "CBI FIR of June 2022: Rs 34,615 crore, 17 banks led by Union Bank, loans of Rs 42,871 crore, books falsified, KPMG audit.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Congress accuses BJP of receiving multi-crore donations from scam-hit DHFL",
+          "outlet": "ThePrint",
+          "date": "2022-06-25",
+          "url": "https://theprint.in/india/congress-accuses-bjp-of-receiving-multi-crore-donations-from-scam-hit-dhfl/1012133",
+          "type": "news",
+          "supports": "Congress's Supriya Shrinate alleged over Rs 27.5 crore from three Wadhawan-linked firms. No immediate BJP comment.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "CBI files charge sheet against DHFL's ex-CMD Kapil Wadhawan, 74 others",
+          "outlet": "Deccan Herald",
+          "date": "2022-10-15",
+          "url": "https://www.deccanherald.com/india/cbi-files-charge-sheet-against-dhfls-ex-cmd-kapil-wadhawan-74-others-1153910.html",
+          "type": "news",
+          "supports": "Deccan Herald: CBI chargesheet against Kapil Wadhawan and 74 others, filed on 15 October 2022.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Report: Company that had links with terror accused donated to BJP",
+          "outlet": "The Quint (republishing The Wire)",
+          "date": "2019-11-22",
+          "url": "https://www.thequint.com/news/politics/bjp-took-donations-from-company-with-links-with-terror-accused",
+          "type": "news",
+          "supports": "Says RKW Developers gave Rs 10 crore to the BJP in 2014-15, and that the ED had probed RKW over dealings with Iqbal Mirchi.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        },
+        {
+          "id": "s7",
+          "title": "Piramal Group acquires DHFL for total consideration of Rs 34,250 crore",
+          "outlet": "Business Standard",
+          "date": "2021-09-29",
+          "url": "https://www.business-standard.com/amp/article/companies/piramal-group-acquires-dhfl-for-total-consideration-of-rs-34-250-cr-121092900395_1.html",
+          "type": "news",
+          "supports": "Piramal completed the acquisition of DHFL by paying the Rs 34,250 crore consideration.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Supreme Court grants bail to Wadhawan brothers in DHFL bank fraud case",
+          "outlet": "LiveLaw",
+          "date": "2025-12-16",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-grants-bail-kapil-wadhawan-dheeraj-wadhawan-dhfl-bank-fraud-case-513514",
+          "type": "news",
+          "supports": "Reports the Supreme Court bail order of 16 December 2025 for Kapil and Dheeraj Wadhawan in the DHFL bank fraud case.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "yes-bank-collapse-rana-kapoor-dhfl-rescue-at1",
+          "why": "Yes Bank's Rs 3,700 crore DHFL exposure and the Kapoor bribe case"
+        }
+      ],
+      "tags": [
+        "DHFL",
+        "Wadhawan",
+        "Cobrapost",
+        "BJP donations",
+        "CBI",
+        "Union Bank"
+      ]
+    },
+    {
+      "id": "yes-bank-collapse-rana-kapoor-dhfl-rescue-at1",
+      "chapter": "fled",
+      "headline": "Yes Bank collapse: CBI says Kapoor's family got Rs 600 crore",
+      "dek": "RBI froze Yes Bank on 5 March 2020 and capped withdrawals at Rs 50,000. The government rescued it with SBI and other banks. The CBI alleges founder Rana Kapoor's family got Rs 600 crore from the DHFL promoters. In October 2026 the Supreme Court upheld the quashing of the Rs 8,415 crore bond write-off.",
+      "dateStart": "2017",
+      "dateEnd": "2026-10",
+      "where": "Maharashtra",
+      "money": {
+        "crore": 8415,
+        "label": "Rs 8,415 crore AT1 bonds written off in 2020 rescue, quashed; upheld Oct 2026"
+      },
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Kapoor chargesheeted in 2020. Supreme Court upheld quashing of AT1 write-off in October 2026.",
+      "whatHappened": [
+        {
+          "text": "The CBI says Yes Bank lent Rs 3,700 crore to DHFL in 2017-18 without security. It alleges the Wadhawans paid Rs 600 crore, routed as a loan to DoIT Urban Ventures owned by Rana Kapoor's daughters.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 5 March 2020 RBI superseded the Yes Bank board and imposed a moratorium, capping withdrawals at Rs 50,000. RBI cited failure to raise funds and under-reported bad loans.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The Cabinet approved a reconstruction scheme on 13 March 2020. Seven investors, including SBI, put in about Rs 12,000 crore.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The CBI filed its chargesheet against Kapoor, his daughter Roshni and the Wadhawans on 25 June 2020.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The 2020 rescue wrote off Rs 8,415 crore of AT1 bonds. The Bombay High Court quashed the write-off in January 2023. On 15 October 2026 the Supreme Court dismissed appeals against that ruling.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Scroll reported in April 2022 that the ED said Kapoor and the Wadhawans siphoned off Rs 5,050 crore.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "RBI cited Yes Bank's failure to raise new funds and its under-reported bad loans. No defence by Rana Kapoor was found in the sources checked for this page.",
+        "sources": [
+          "s2"
+        ]
+      },
+      "verdict": "Yes Bank put Rs 3,700 crore into DHFL. The CBI alleges Kapoor's family got Rs 600 crore from DHFL's promoters through a daughters' firm. The Supreme Court has upheld the quashing of the bond write-off.",
+      "timeline": [
+        {
+          "date": "2017",
+          "kind": "probe",
+          "text": "CBI says Yes Bank lent Rs 3,700 crore to DHFL in 2017-18",
+          "source": "s1"
+        },
+        {
+          "date": "2020-03-05",
+          "kind": "event",
+          "text": "RBI supersedes board, caps withdrawals at Rs 50,000",
+          "source": "s2"
+        },
+        {
+          "date": "2020-03-08",
+          "kind": "event",
+          "text": "Rana Kapoor arrested by the Enforcement Directorate on fraud charges.",
+          "source": "s20"
+        },
+        {
+          "date": "2020-03-13",
+          "kind": "law",
+          "text": "Cabinet approves Yes Bank reconstruction scheme",
+          "source": "s2"
+        },
+        {
+          "date": "2020-06-25",
+          "kind": "chargesheet",
+          "text": "CBI chargesheets Rana Kapoor and the Wadhawans",
+          "source": "s1"
+        },
+        {
+          "date": "2023-01",
+          "kind": "verdict",
+          "text": "Bombay High Court quashes Rs 8,415 crore AT1 write-off",
+          "source": "s4"
+        },
+        {
+          "date": "2026-10-15",
+          "kind": "verdict",
+          "text": "Supreme Court upholds quashing of Rs 8,415 crore AT1 write-off",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-rana-kapoor",
+        "p-kapil-wadhawan",
+        "c-yes-bank",
+        "c-dhfl",
+        "i-rbi",
+        "i-sbi",
+        "i-cbi",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Yes Bank case: CBI files chargesheet, Rana Kapoor, Wadhawans named",
+          "outlet": "The Quint",
+          "date": "2020-06-26",
+          "url": "https://www.thequint.com/news/business/yes-bank-case-cbi-files-chargesheet-rana-kapoor-wadhawans-named",
+          "type": "news",
+          "supports": "Quint report of the 25 June 2020 CBI chargesheet. Rs 3,700 crore DHFL debentures and an alleged Rs 600 crore kickback via DoIT Urban Ventures.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Yes Bank",
+          "outlet": "Wikipedia (used only to locate sources)",
+          "date": "2026-10-30",
+          "url": "https://en.wikipedia.org/wiki/Yes_Bank",
+          "type": "news",
+          "supports": "Used only to locate facts: 5 March 2020 moratorium, RBI reasons, 13 March 2020 scheme, seven investors. Not a primary source.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Supreme Court upholds quashing of Yes Bank's Rs 8,415 crore AT1 bond write-off",
+          "outlet": "Bar and Bench",
+          "date": "2026-10-15",
+          "url": "https://www.barandbench.com/news/litigation/supreme-court-upholds-quashing-of-yes-banks-8415-crore-at1-bond-write-off",
+          "type": "news",
+          "supports": "Supreme Court dismissed appeals against the Bombay High Court's January 2023 judgment that quashed the Rs 8,415 crore AT1 write-off.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Yes Bank-DHFL case: ED says Rana Kapoor, Wadhawans siphoned off funds worth Rs 5,050 crore",
+          "outlet": "Scroll.in",
+          "date": "2022-04-23",
+          "url": "https://scroll.in/latest/1022493/scroll_in",
+          "type": "news",
+          "supports": "Headline reports an ED finding that Kapoor and the Wadhawans siphoned off Rs 5,050 crore. Body text not read.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s20",
+          "title": "Rana Kapoor",
+          "outlet": "Wikipedia",
+          "date": "",
+          "url": "https://en.wikipedia.org/wiki/Rana_Kapoor",
+          "type": "news",
+          "supports": "\"Kapoor was arrested on 8 March 2020 by India's Enforcement Directorate over accusations of fraud\"",
+          "checked": true
+        },
+        {
+          "id": "s21",
+          "title": "Supreme Court Upholds Bombay HC Verdict Quashing Yes Bank AT1 Bond Write-Off Worth Rs 8,415 Crore",
+          "outlet": "LawChakra",
+          "date": "",
+          "url": "https://lawchakra.in/supreme-court/yes-bank-at1-write-off/",
+          "type": "court",
+          "supports": "\"upheld the Bombay High Court judgment that set aside the March 2020 write-off\"",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "dhfl-34615-crore-fraud-bjp-donations",
+          "why": "The same Wadhawan promoters, charged in both cases"
+        }
+      ],
+      "tags": [
+        "Yes Bank",
+        "Rana Kapoor",
+        "DHFL",
+        "RBI",
+        "AT1 bonds",
+        "SBI rescue"
+      ],
+      "unverified": [
+        {
+          "claim": "Yes Bank funds went into DHFL debentures between April and June 2018",
+          "whatWasFound": "CBI and Quint dates say 2017-18. The April-June 2018 window was not in any text opened. Removed."
+        },
+        {
+          "claim": "Full operations resumed on 18 March 2020",
+          "whatWasFound": "Not in any text opened. Removed."
+        },
+        {
+          "claim": "Rana Kapoor denies the charges",
+          "whatWasFound": "Not in any text opened. The page says no defence was found."
+        },
+        {
+          "claim": "RBI, the Centre and Yes Bank defended the AT1 write-down up to the Supreme Court",
+          "whatWasFound": "Search summary only. Removed."
+        },
+        {
+          "claim": "Yes Bank and RBI filed review petitions against the 15 Oct 2026 judgment (Nov 2026)",
+          "whatWasFound": "Moneylife page blocked; search summary only. Not on the page."
+        },
+        {
+          "claim": "Kapoor got bail in some cases (April 2024 bank fraud case; later PMLA bail)",
+          "whatWasFound": "Search summaries only. Not on the page."
+        },
+        {
+          "claim": "Yes Bank moratorium date (5 March 2020) and RBI reasons",
+          "whatWasFound": "Rest on Wikipedia. The RBI press release (prid 49518) was fetched but did not show the notice text."
+        }
+      ]
+    },
+    {
+      "id": "bank-write-offs-16-lakh-crore-since-2014-recovery",
+      "chapter": "fled",
+      "headline": "Banks wrote off Rs 16.6 lakh crore since 2014. 16% recovered.",
+      "dek": "Parliament was told banks wrote off Rs 16.35 lakh crore of loans between 2014-15 and 2023-24, more than half of it owed by large industry. RBI data given under RTI show Rs 2.69 lakh crore recovered out of Rs 16.61 lakh crore written off to September 2024.",
+      "dateStart": "2014-04",
+      "dateEnd": "2025-12",
+      "where": "National",
+      "money": {
+        "crore": 1661310,
+        "label": "Rs 16.61 lakh crore written off, April 2014 to September 2024 (RBI data via RTI)"
+      },
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "About 16% recovered by September 2024 per RBI. Government says recovery continues.",
+      "whatHappened": [
+        {
+          "text": "Lok Sabha reply of 17 March 2025, reported by PTI, gave banks' write-offs in Rs crore: 2014-15 58,786; 2015-16 70,413; 2016-17 1,08,373; 2017-18 1,61,328; 2018-19 2,36,265, the highest year.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Same reply, Rs crore: 2019-20 2,34,170; 2020-21 2,04,272; 2021-22 1,75,178; 2022-23 2,16,324; 2023-24 1,70,270. Ten-year total Rs 16,35,379 crore, of which large industries Rs 9,26,947 crore.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "An earlier Lok Sabha reply, reported in December 2023, put public sector bank write-offs since 2014-15 at Rs 10.42 lakh crore, with Rs 1.61 lakh crore recovered, 15.45%.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "RBI data given under RTI: Rs 16,61,310 crore written off between 1 April 2014 and 30 September 2024. Rs 2,69,795 crore recovered, about 16%. Public sector banks wrote off Rs 12,08,621 crore.",
+          "sources": [
+            "s3",
+            "s8"
+          ]
+        },
+        {
+          "text": "On 8 December 2025 the Lok Sabha was told public sector banks wrote off Rs 6,15,647 crore over five years plus the current year to 30 September 2025. Recovery was said to continue through courts and tribunals.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "A Parliament reply reported by the Free Press Journal put large-industry write-offs at Rs 20,485 crore in FY26, down from Rs 1,48,753 crore in 2018-19.",
+          "sources": [
+            "s7"
+          ]
+        },
+        {
+          "text": "RBI provisional data put public sector banks' recovery rate on written-off loans at 46.64% as of 31 March 2025, up from 32.60% a year earlier. This is a different measure from the RTI figure of 16% since 2014.",
+          "sources": [
+            "s20"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Finance Ministry says write-offs do not result in waiver of borrowers' liabilities. Recovery continues through Debt Recovery Tribunals, the SARFAESI Act and civil suits. Fully provisioned bad loans are removed from balance sheets after four years under RBI rules.",
+        "sources": [
+          "s2",
+          "s4",
+          "s5"
+        ]
+      },
+      "verdict": "Write-offs peaked at Rs 2.36 lakh crore in 2018-19 and then fell. RBI data under RTI show about 16% recovered by September 2024, and write-offs are not waivers.",
+      "timeline": [
+        {
+          "date": "2014-04",
+          "kind": "event",
+          "text": "Start of the period covered by RBI's write-off data",
+          "source": "s3"
+        },
+        {
+          "date": "2018-19",
+          "kind": "report",
+          "text": "Write-offs peak at Rs 2,36,265 crore in one year",
+          "source": "s1"
+        },
+        {
+          "date": "2023-12-13",
+          "kind": "report",
+          "text": "Government says public banks recovered 15.45% of Rs 10.42 lakh crore written off",
+          "source": "s4"
+        },
+        {
+          "date": "2025-03-17",
+          "kind": "report",
+          "text": "Lok Sabha told Rs 16.35 lakh crore written off in ten years",
+          "source": "s2"
+        },
+        {
+          "date": "2025-01-25",
+          "kind": "report",
+          "text": "RTI: Rs 2.69 lakh crore recovered of Rs 16.61 lakh crore",
+          "source": "s3"
+        },
+        {
+          "date": "2025-12-08",
+          "kind": "report",
+          "text": "Lok Sabha told public banks wrote off Rs 6.16 lakh crore in five years plus",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "i-rbi",
+        "i-finance-ministry",
+        "p-nirmala-sitharaman",
+        "p-pankaj-chaudhary",
+        "i-parliament"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Indian banks write off Rs 16.35 lakh crore in bad loans over a decade",
+          "outlet": "Angel One (reproducing the Lok Sabha table)",
+          "date": "2025-03-18",
+          "url": "https://www.angelone.in/blog/indian-banks-write-off-16-35-lakh-crore-in-bad-loans-over-a-decade",
+          "type": "news",
+          "supports": "Year-wise write-offs 2014-15 to 2023-24, total and large industries, from government data presented in Parliament.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "This is how much Indian banks wrote off bad loans in last 10 years",
+          "outlet": "Telangana Today (PTI)",
+          "date": "2025-03-17",
+          "url": "https://telanganatoday.com/this-is-how-much-indian-banks-wrote-off-bad-loans-in-last-10-years",
+          "type": "news",
+          "supports": "Sitharaman's Lok Sabha reply: Rs 16.35 lakh crore in ten years, lowest 58,786 in 2014-15, highest 2,36,265 in 2018-19, and write-offs are not waivers.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Out of Rs 16,61,310 crore of written-off loans, banks recovered only Rs 2.69 lakh crore",
+          "outlet": "Trak.in",
+          "date": "2025-01-25",
+          "url": "https://trak.in/stories/out-of-rs-1661310-of-written-off-loans-banks-recovered-only-rs-2-69-lakh-crore-since-april-2024/",
+          "type": "news",
+          "supports": "RBI data via RTI by Praful Sarda: Rs 16,61,310 crore written off, Rs 2,69,795 crore recovered, April 2014 to September 2024.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "PSBs have not recovered even Rs 1 vs Rs 5 written off in last nine years: Finance Ministry in Lok Sabha",
+          "outlet": "Taxscan",
+          "date": "2023-12-13",
+          "url": "https://www.taxscan.in/psbs-have-not-recovered-even-%e2%82%b91-vs-%e2%82%b95-written-off-in-last-nine-years-finance-ministry-clarifies-in-lok-sabha/352843/",
+          "type": "news",
+          "supports": "Rs 10.42 lakh crore written off since 2014-15, Rs 1.61 lakh crore recovered, 15.45%. Ministry lists recovery routes.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "PSBs write off Rs 6.15 lakh crore in last 5.5 years, recovery efforts continue: Finance Ministry",
+          "outlet": "Free Press Journal",
+          "date": "2025-12-08",
+          "url": "https://www.freepressjournal.in/amp/business/psbs-write-off-615-lakh-crore-in-last-55-years-recovery-efforts-continue-finance-ministry",
+          "type": "news",
+          "supports": "Pankaj Chaudhary's Lok Sabha reply of 8 Dec 2025: PSBs wrote off Rs 6,15,647 crore. Recovery through DRTs, SARFAESI, NCLT.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Banks write-off Rs 9.95 lakh crore; annual amount falls to Rs 20,485 crore",
+          "outlet": "Free Press Journal",
+          "date": "2026-08-10",
+          "url": "https://www.freepressjournal.in/business/banks-write-off-995-lakh-crore-annual-amount-falls-to-20485-crore",
+          "type": "news",
+          "supports": "Reports a 10 Aug 2026 Parliament reply: large-industry write-offs fell to Rs 20,485 crore in FY26 from a 2018-19 peak of Rs 1,48,753 crore. Per search summary.",
+          "checked": false
+        },
+        {
+          "id": "s8",
+          "title": "Indian banks recover only 16% of Rs 16.6 lakh crore written off since 2014: RTI report",
+          "outlet": "Madhyamam Online",
+          "date": "2025-01-25",
+          "url": "https://madhyamamonline.com/india/indian-banks-recover-16-of-rs-166-lakh-crore-written-off-since-2014-1373400",
+          "type": "news",
+          "supports": "Regional-language report of the RTI reply: Rs 16,61,310 crore written off to 30 Sept 2024, Rs 2,69,795 crore recovered.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        },
+        {
+          "id": "s20",
+          "title": "Loans Write-Offs and Recovery by Public Sector Banks, Check Data",
+          "outlet": "HelloBanker",
+          "date": "",
+          "url": "https://hellobanker.in/loans-write-offs-and-recovery-by-public-sector-banks-check-data",
+          "type": "news",
+          "supports": "\"31.03.2025* | 2.58 | 0.95 | 46.64\"",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "rbi-june-2023-compromise-settlement-wilful-defaulters",
+          "why": "RBI rule that lets banks settle with wilful defaulters"
+        },
+        {
+          "to": "fugitive-economic-offenders-lok-sabha-15-names",
+          "why": "Recovery figures for declared fugitives"
+        }
+      ],
+      "tags": [
+        "write-off",
+        "NPA",
+        "RBI",
+        "Lok Sabha",
+        "public sector banks",
+        "recovery rate"
+      ],
+      "unverified": [
+        {
+          "claim": "Recovery routes include settlements and the insolvency tribunal (Finance Ministry)",
+          "whatWasFound": "Not in the fetched text; the reply lists DRTs, SARFAESI and civil suits. Removed from the page."
+        },
+        {
+          "claim": "'One rupee in six has come back'",
+          "whatWasFound": "Mixed an RTI total with a Parliament PSB figure (15.45%). Removed."
+        },
+        {
+          "claim": "Lok Sabha AU1707 (2023-24 write-off, Rs 1,70,270 crore) read directly",
+          "whatWasFound": "PDF timed out and failed. Figures come from the Angel One and Taxscan reproductions. Badge downgraded to investigation until the reply is read."
+        }
+      ]
+    },
+    {
+      "id": "rbi-june-2023-compromise-settlement-wilful-defaulters",
+      "chapter": "fled",
+      "headline": "RBI's June 2023 circular lets banks settle with wilful defaulters",
+      "dek": "On 8 June 2023 RBI issued a framework letting banks settle or technically write off accounts tagged wilful default or fraud. Each deal needs the bank board's approval.",
+      "dateStart": "2023-06",
+      "where": "National",
+      "evidence": "official-data",
+      "outcome": "ignored",
+      "outcomeText": "Not withdrawn. Reportedly folded into RBI's Nov 2025 stressed-assets rules.",
+      "whatHappened": [
+        {
+          "text": "On 8 June 2023 RBI issued the Framework for Compromise Settlements and Technical Write-offs. It lets lenders settle or technically write off accounts tagged wilful defaulter or fraud.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Settlement proposals for fraud or wilful default accounts need approval of the lender's board in every case.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 20 June 2023 RBI's FAQ said the circular added no new permission. Banks could already settle under a May 2007 letter to the Indian Banks' Association.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Bank unions AIBOC and AIBEA asked RBI to withdraw the decision. They represent over 600,000 employees.",
+          "sources": [
+            "s7"
+          ]
+        },
+        {
+          "text": "Moneylife argued the circular reversed a 2019 rule that kept fraud and wilful default borrowers out of restructuring. The Wire asked why RBI was backing wilful defaulters.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "In November 2025 the Supreme Court quashed proceedings against Hemant S. Hathi and Chetan Jayantilal, Sandesara group accused, after they agreed to deposit Rs 5,100 crore with banks. The bench said it will not operate as a precedent.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "RBI said the framework is not a new regulation. Compromise settlement has existed for over 15 years, under a May 2007 letter to the Indian Banks' Association.",
+        "sources": [
+          "s2"
+        ]
+      },
+      "verdict": "The rulebook lets a lender settle with a borrower it has itself branded a wilful defaulter. Each deal needs only its bank board's approval.",
+      "timeline": [
+        {
+          "date": "2023-06-08",
+          "kind": "law",
+          "text": "RBI issues compromise settlement and technical write-off framework",
+          "source": "s1"
+        },
+        {
+          "date": "2023-06-20",
+          "kind": "statement",
+          "text": "RBI FAQ says banks could already settle since 2007",
+          "source": "s2"
+        },
+        {
+          "date": "2025-11",
+          "kind": "verdict",
+          "text": "Supreme Court quashes Sandesara group cases after Rs 5,100 crore deposit",
+          "source": "s5"
+        },
+        {
+          "date": "2025-11-28",
+          "kind": "law",
+          "text": "RBI issues stressed-assets directions; reportedly folds in settlement rules",
+          "source": "s6"
+        }
+      ],
+      "people": [
+        "i-rbi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Framework for Compromise Settlements and Technical Write-offs",
+          "outlet": "Reserve Bank of India",
+          "date": "2023-06-08",
+          "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12513&Mode=0",
+          "type": "govt",
+          "supports": "RBI notification page for the framework on compromise settlements and technical write-offs. The page showed no circular text.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "RBI compromise settlement FAQ, as reported by Business Standard",
+          "outlet": "Business Standard",
+          "date": "2023-06-20",
+          "url": "https://www.business-standard.com/amp/economy/news/settlement-with-wilful-defaulters-to-help-banks-recover-without-much-delay-123062000641_1.html",
+          "type": "news",
+          "supports": "Reports the RBI FAQ: the circular adds no new permission, settlements allowed since a May 2007 IBA letter, board approval needed for fraud and wilful default cases.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "How an innocuous RBI circular allows defaulters to retain companies after massive loan write-offs by lenders",
+          "outlet": "Moneylife",
+          "date": "2023-06-20",
+          "url": "https://www.moneylife.in/article/how-an-innocuous-rbi-circular-allows-defaulters-to-retain-companies-after-massive-loan-write-offs-by-lenders/71890.html",
+          "type": "news",
+          "supports": "Argues the circular reverses a 2019 rule barring fraud and wilful default borrowers from restructuring. Page not opened.",
+          "checked": false,
+          "archiveUrl": "http://web.archive.org/web/20231207144647/https://www.moneylife.in/article/how-an-innocuous-rbi-circular-allows-defaulters-to-retain-companies-after-massive-loan-write-offs-by-lenders/71890.html"
+        },
+        {
+          "id": "s4",
+          "title": "Why is the RBI supporting wilful defaulters at the cost of middle class depositors?",
+          "outlet": "The Wire",
+          "date": "2023-06-20",
+          "url": "https://thewire.in/banking/why-is-the-rbi-supporting-wilful-defaulters-at-the-cost-of-middle-class-depositors",
+          "type": "news",
+          "supports": "Commentary critical of the RBI framework. Used only to show the criticism existed.",
+          "checked": false
+        },
+        {
+          "id": "s5",
+          "title": "Sandesara/Sterling Group loan fraud: Supreme Court quashes criminal cases after accused agree to pay Rs 5,100 crore to banks",
+          "outlet": "LiveLaw",
+          "date": "2025-11-25",
+          "url": "https://www.livelaw.in/amp/top-stories/sandesarasterling-group-loan-fraud-supreme-court-quashes-criminal-cases-after-accused-agree-to-pay-rs-5100-crore-to-banks-311087",
+          "type": "court",
+          "supports": "LiveLaw report of the Supreme Court order quashing proceedings against Hathi and Chetan Jayantilal after a Rs 5,100 crore deposit.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Commercial Banks - Resolution of Stressed Assets Directions, 2025 (master direction page)",
+          "outlet": "Reserve Bank of India",
+          "date": "2025-11-28",
+          "url": "https://rbi.org.in/ScriptS/BS_ViewMasDirections.aspx?id=13145",
+          "type": "govt",
+          "supports": "Master direction page opened. It showed no compromise-settlement text, so the claim that these rules were folded in is unconfirmed.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Bank unions AIBOC, AIBEA oppose RBI's compromise settlement decision",
+          "outlet": "Moneylife",
+          "date": "2023-06-21",
+          "url": "https://www.moneylife.in/article/bank-unions-aiboc-aibea-oppose-rbis-decision-to-allow-compromise-settlement-for-wilful-defaulters/71082.html",
+          "type": "news",
+          "supports": "Bank unions AIBOC and AIBEA, representing over 600,000 employees, called for RBI to withdraw the decision. Read via Wayback.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12513&Mode=0",
+          "caption": "RBI circular RBI/2023-24/40 of 8 June 2023: Framework for Compromise Settlements and Technical Write-offs.",
+          "credit": "Reserve Bank of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "sandesara-sterling-biotech-supreme-court-settlement",
+          "why": "A fugitive's cases closed through a bank settlement"
+        },
+        {
+          "to": "bank-write-offs-16-lakh-crore-since-2014-recovery",
+          "why": "Write-off and recovery figures"
+        }
+      ],
+      "tags": [
+        "RBI",
+        "wilful defaulter",
+        "compromise settlement",
+        "technical write-off",
+        "fraud accounts"
+      ],
+      "unverified": [
+        {
+          "claim": "Cooling period of 12 months before fresh lending to a settled borrower",
+          "whatWasFound": "Appears only in a search summary. The circular text could not be read (RBI PDF behind a bot check). Removed from the page."
+        },
+        {
+          "claim": "Circular text: settlement does not waive claims; penalties from 2015 and 2016 rules remain",
+          "whatWasFound": "Not in any text opened. Removed from the page, including the official line."
+        },
+        {
+          "claim": "Circular text says criminal proceedings continue",
+          "whatWasFound": "Not in fetched text; only a search summary. Removed from the dek."
+        }
+      ]
+    },
+    {
+      "id": "fugitive-economic-offenders-lok-sabha-15-names",
+      "chapter": "fled",
+      "headline": "15 fugitives owe banks Rs 58,000 crore. Rs 19,187 crore recovered.",
+      "dek": "The government told the Lok Sabha on 1 December 2025 that 15 declared fugitives caused Rs 26,645 crore principal loss, as of 31 October 2025. It said no plan to stop others leaving is being drafted.",
+      "dateStart": "2020-09",
+      "dateEnd": "2025-12",
+      "where": "National",
+      "money": {
+        "crore": 58082,
+        "label": "About Rs 58,000 crore owed by the 15: Rs 26,645 crore principal plus Rs 31,437 crore interest"
+      },
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Rs 19,187 crore recovered per 2025 reply, disputed. Extraditions still pending.",
+      "whatHappened": [
+        {
+          "text": "On 14 September 2020 Minister of State for Finance Anurag Thakur told the Lok Sabha that 38 economic offenders left India between 1 January 2015 and 12 December 2019, per CBI data.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "For those 38, Interpol Red Notices were sought for 20, extradition requests sent for 14, and Fugitive Economic Offenders Act applications filed against 11.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 1 December 2025 Pankaj Chaudhary, answering Congress MP Murari Lal Meena, said 15 people were declared fugitive economic offenders as of 31 October 2025. Nine were linked to frauds on public sector banks.",
+          "sources": [
+            "s2",
+            "s6"
+          ]
+        },
+        {
+          "text": "The 15 caused a principal loss of Rs 26,645 crore, with Rs 31,437 crore interest accrued. Rs 19,187 crore was recovered. The list includes Mallya, Nirav Modi and the three Sandesaras.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Asked if a policy was being framed to stop such offenders leaving through legal bans or watchlists, the minister said no such policy is currently being drafted. Mallya disputed the reply's recovery figures for him.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "Only two of the 15 have settled with banks under one-time settlements, both linked to the Sandesara group, Aaj Tak reported.",
+          "sources": [
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The government says Rs 19,187 crore has been recovered from the 15, and that extradition efforts continue. The MEA says Nirav Modi will be extradited once UK proceedings end, and the Centre told the Bombay High Court Mallya's extradition is near conclusion.",
+        "sources": [
+          "s2",
+          "s4",
+          "s5"
+        ]
+      },
+      "verdict": "Fifteen declared fugitives owe Rs 58,082 crore, and Rs 19,187 crore of it is recovered, about a third. Mallya disputes the figures for him, and the government says no plan to stop the next one is being drafted.",
+      "timeline": [
+        {
+          "date": "2020-09-14",
+          "kind": "report",
+          "text": "Lok Sabha told 38 offenders fled in 2015 to 2019",
+          "source": "s1"
+        },
+        {
+          "date": "2025-10-31",
+          "kind": "report",
+          "text": "Cut-off date for the 15 fugitive economic offenders count",
+          "source": "s2"
+        },
+        {
+          "date": "2025-12-01",
+          "kind": "report",
+          "text": "Lok Sabha told Rs 19,187 crore recovered, no plan to stop flight",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "p-vijay-mallya",
+        "p-nirav-modi",
+        "p-nitin-sandesara",
+        "p-chetan-sandesara",
+        "p-pankaj-chaudhary",
+        "i-parliament",
+        "i-finance-ministry"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "38 economic offenders fled India in last 5 years",
+          "outlet": "Business Today",
+          "date": "2020-09-15",
+          "url": "https://www.businesstoday.in/latest/economy-politics/story/38-economic-offenders-fled-india-in-last-5-years-273052-2020-09-15",
+          "type": "news",
+          "supports": "Anurag Thakur's Lok Sabha reply: 38 fled 2015 to Dec 2019, Red Notices for 20, extradition requests 14, FEO applications 11.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "15 declared offenders under FEO Act caused Rs 26,645 crore loss, Union minister tells Lok Sabha",
+          "outlet": "ThePrint",
+          "date": "2025-12-01",
+          "url": "https://theprint.in/india/15-declared-offenders-under-feo-act-caused-rs-26645-crore-loss-union-minister-tells-lok-sabha/2795967",
+          "type": "news",
+          "supports": "Lok Sabha reply of 1 Dec 2025: 15 FEOs, losses, interest, Rs 19,187 crore recovered, no policy being drafted to stop flight.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Vijay Mallya questions minister's statement on recoveries from him",
+          "outlet": "Deccan Herald",
+          "date": "2025-12-02",
+          "url": "https://www.deccanherald.com/amp/story/india%2Fvijay-mallya-questions-ministers-statement-on-recoveries-from-him-3816968",
+          "type": "news",
+          "supports": "Mallya disputed the recovery figures given for him in the Lok Sabha reply. Page not opened.",
+          "checked": false
+        },
+        {
+          "id": "s4",
+          "title": "Nirav Modi's extradition to proceed after ongoing legal process ends: MEA",
+          "outlet": "Deccan Chronicle",
+          "date": "2026-07-14",
+          "url": "https://www.deccanchronicle.com/amp/business/nirav-modis-extradition-to-proceed-after-legal-process-ends-mea-1970907",
+          "type": "news",
+          "supports": "MEA on 14 July 2026: Nirav Modi will be extradited once legal proceedings end.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Extradition at final stage, Centre tells Bombay HC in Vijay Mallya case",
+          "outlet": "Republic World",
+          "date": "2026-02-12",
+          "url": "https://www.republicworld.com/business/extradition-at-final-stage-centre-tells-bombay-hc-in-vijay-mallya-case",
+          "type": "news",
+          "supports": "Solicitor General said Mallya's UK extradition is near conclusion; recovery proceedings carried out.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Unstarred question 181, Lok Sabha, answered 1 December 2025",
+          "outlet": "Lok Sabha",
+          "date": "2025-12-01",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/186/AU181_QVj4lw.pdf?source=pqals",
+          "type": "parliament",
+          "supports": "Official reply on the 15 declared fugitive economic offenders. The PDF timed out and was not read; figures come from press reports.",
+          "checked": false
+        },
+        {
+          "id": "s7",
+          "title": "अब तक 15 भगोड़े आर्थिक अपराधी घोषित, बैंकों को 26,645 करोड़ रुपये की लगाई चपत, सिर्फ 2 ने किया सेटलमेंट",
+          "outlet": "Aaj Tak",
+          "date": "2025-12-02",
+          "url": "https://www.aajtak.in/india/news/story/fugitive-economic-offenders-loss-to-banks-govt-tells-lok-sabha-ntc-dskc-2401133-2025-12-02",
+          "type": "news",
+          "supports": "Hindi report: two fugitives did one-time settlements with banks, both Sandesara-linked. Its recovery sentence conflicts with other reports, so not cited for it.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        },
+        {
+          "id": "s20",
+          "title": "India's Top Fugitive Economic Offenders Cause Billions in Bank Losses",
+          "outlet": "Devdiscourse",
+          "date": "",
+          "url": "https://www.devdiscourse.com/article/headlines/3715958-indias-top-fugitive-economic-offenders-cause-billions-in-bank-losses",
+          "type": "news",
+          "supports": "\"only Rs 1,630 crore has been settled or recovered, accompanied by discount concessions totaling Rs 3,542 crore.\"",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "mallya-lookout-circular-diluted-then-london",
+          "why": "Largest name on the list"
+        },
+        {
+          "to": "nirav-modi-pnb-fraud-pmo-complaint-davos-photo",
+          "why": "Second large name on the list"
+        },
+        {
+          "to": "sandesara-sterling-biotech-supreme-court-settlement",
+          "why": "Three Sandesaras on the list"
+        },
+        {
+          "to": "bank-write-offs-16-lakh-crore-since-2014-recovery",
+          "why": "Wider write-off and recovery picture"
+        }
+      ],
+      "tags": [
+        "fugitive economic offenders",
+        "Lok Sabha",
+        "recovery",
+        "extradition",
+        "Interpol"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "p-vijay-mallya",
+      "name": "Vijay Mallya",
+      "type": "person",
+      "role": "Liquor baron and Kingfisher Airlines owner. Left India March 2016, declared fugitive economic offender in 2019.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Vijaymallya.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / World Economic Forum / CC BY-SA 2.0"
+    },
+    {
+      "id": "p-nirav-modi",
+      "name": "Nirav Modi",
+      "type": "person",
+      "role": "Diamond jeweller accused in the Punjab National Bank fraud. Left India 1 January 2018, held in London since March 2019."
+    },
+    {
+      "id": "p-mehul-choksi",
+      "name": "Mehul Choksi",
+      "type": "person",
+      "role": "Gitanjali Gems owner and Nirav Modi's uncle, accused in the PNB fraud. Arrested in Belgium April 2025."
+    },
+    {
+      "id": "p-hari-prasad",
+      "name": "Hari Prasad",
+      "type": "person",
+      "role": "Bengaluru businessman and Gitanjali franchisee who warned CBI, ED, SEBI and the PMO in 2016."
+    },
+    {
+      "id": "c-kingfisher-airlines",
+      "name": "Kingfisher Airlines",
+      "type": "company",
+      "role": "Vijay Mallya's airline, collapsed in 2012 owing banks led by SBI."
+    },
+    {
+      "id": "c-punjab-national-bank",
+      "name": "Punjab National Bank",
+      "type": "company",
+      "role": "State-owned bank defrauded through fake guarantees for Nirav Modi and Choksi firms."
+    },
+    {
+      "id": "p-nitin-sandesara",
+      "name": "Nitin Sandesara",
+      "type": "person",
+      "role": "Sterling Biotech promoter. Fled to Nigeria in 2017, declared a fugitive economic offender."
+    },
+    {
+      "id": "p-chetan-sandesara",
+      "name": "Chetan Sandesara",
+      "type": "person",
+      "role": "Sterling Biotech promoter and Nitin's brother. Fled to Nigeria in 2017, declared a fugitive economic offender."
+    },
+    {
+      "id": "c-sterling-biotech",
+      "name": "Sterling Biotech",
+      "type": "company",
+      "role": "Vadodara pharma group whose promoters, the Sandesaras, defaulted on bank loans."
+    },
+    {
+      "id": "p-rakesh-asthana",
+      "name": "Rakesh Asthana",
+      "type": "person",
+      "role": "Gujarat-cadre IPS officer, CBI special director in 2018, later Delhi Police Commissioner.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/BSF_DG_Rakesh_Asthana.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / The Week / CC BY-SA 4.0"
+    },
+    {
+      "id": "p-lalit-modi",
+      "name": "Lalit Modi",
+      "type": "person",
+      "role": "Former IPL chief, living in the UK."
+    },
+    {
+      "id": "p-sushma-swaraj",
+      "name": "Sushma Swaraj",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP leader, External Affairs Minister 2014 to 2019, died in 2019.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sushma_Swaraj_in_2014.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Foreign and Commonwealth Office / CC BY 2.0"
+    },
+    {
+      "id": "p-vasundhara-raje",
+      "name": "Vasundhara Raje",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP leader, Rajasthan chief minister 2013 to 2018.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rajasthan_CM_Vasundhara_Raje_(cropped).JPG?width=640",
+      "photoCredit": "Wikimedia Commons / !dea4u / CC BY-SA 4.0"
+    },
+    {
+      "id": "p-dushyant-singh",
+      "name": "Dushyant Singh",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP MP from Jhalawar-Baran and Vasundhara Raje's son."
+    },
+    {
+      "id": "p-rishi-agarwal",
+      "name": "Rishi Agarwal",
+      "type": "person",
+      "role": "Founder and chairman of ABG Shipyard, arrested by CBI in September 2022."
+    },
+    {
+      "id": "c-abg-shipyard",
+      "name": "ABG Shipyard",
+      "type": "company",
+      "role": "Surat shipbuilder accused of defrauding 28 banks of Rs 22,842 crore."
+    },
+    {
+      "id": "p-kapil-wadhawan",
+      "name": "Kapil Wadhawan",
+      "type": "person",
+      "role": "Former DHFL chairman and managing director, accused with brother Dheeraj of a Rs 34,615 crore bank fraud."
+    },
+    {
+      "id": "c-dhfl",
+      "name": "DHFL (Dewan Housing Finance)",
+      "type": "company",
+      "role": "Mortgage lender that went into insolvency in 2019, bought by Piramal in 2021."
+    },
+    {
+      "id": "p-rana-kapoor",
+      "name": "Rana Kapoor",
+      "type": "person",
+      "role": "Yes Bank co-founder and former CEO, chargesheeted by CBI in 2020.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rana_Kapoor,_CEO_of_Yes_bank,_at_the_World_Economic_Forum_on_India_2012.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / World Economic Forum / CC BY-SA 2.0"
+    },
+    {
+      "id": "c-yes-bank",
+      "name": "Yes Bank",
+      "type": "company",
+      "role": "Private bank frozen by RBI on 5 March 2020 and rescued by SBI-led investors."
+    },
+    {
+      "id": "p-pankaj-chaudhary",
+      "name": "Pankaj Chaudhary",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP MP and Union Minister of State for Finance, answers most Lok Sabha bank questions.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Pankaj_Chaudhary.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / SocialPrem / CC0"
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "Nirav Modi has a pending UK asylum claim.",
+      "whatWasFound": "The 28 July 2026 page says a confidential asylum application was filed and prolonged the process, but it does not state that the claim is pending now, and other reports say it was rejected.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Which Belgian court gave the 'conditional advice' in April 2026 on Choksi.",
+      "whatWasFound": "The opened Court of Cassation report from December 2025 does not mention an April 2026 conditional advice or any justice minister decision, so the question stays unresolved.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "The Supreme Court allowed the Sandesara settlement in 2024.",
+      "whatWasFound": "The Supreme Court's settlement order in the Sandesara case was dated 18 November 2025, not 2024.",
+      "sources": [
+        "https://www.livelaw.in/amp/top-stories/sandesarasterling-group-loan-fraud-supreme-court-quashes-criminal-cases-after-accused-agree-to-pay-rs-5100-crore-to-banks-311087"
+      ],
+      "status": "false"
+    },
+    {
+      "claim": "Rakesh Asthana took Rs 3.5 to 4 crore in bribes from the Sandesaras via the Sterling diary.",
+      "whatWasFound": "The bribe figure is only an allegation by Bhushan and Verma; the ThePrint page could not be opened (security check), and no opened source confirms a bribe.",
+      "sources": [
+        "https://theprint.in/governance/ed-files-5th-chargesheet-in-sandesara-fraud-but-no-mention-of-cbi-no-2-asthana-so-far/139217"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Whether the Sandesara brothers have returned to India after the settlement.",
+      "whatWasFound": "No opened or searched report says the brothers returned or that the FEO tag was removed; the opened November 2025 report covers only the settlement.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "DHFL's donations to the BJP bought favours or protection.",
+      "whatWasFound": "Cobrapost alleged the donations in 2019, but no document found links them to any decision, so the claim that they bought favours is unsupported.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Raje signed an affidavit for Lalit Modi's UK immigration.",
+      "whatWasFound": "The opened Deccan Herald report describes Lalit Modi's affidavit naming Raje as a witness and does not say she signed one; sources conflict on this.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "15,930 wilful defaulters owe Rs 2.85 lakh crore (Moneylife, reporting a government reply).",
+      "whatWasFound": "The Moneylife article returned 403 when opened, and no other opened source confirms the count, date or minister.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "A single 'latest total' of write-offs since 2014 in a 2026 Parliament reply.",
+      "whatWasFound": "No 2026 Parliament reply with a since-2014 total was found; the opened Wire page showed only the March 2025 headline of Rs 16.35 lakh crore over 10 years.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "The Lok Sabha answer on how many fled and how much was recovered, with extradition counts.",
+      "whatWasFound": "The opened reports give the 15 fugitives, the loss and the recovery figures but no extradition counts, so the extradition part is not confirmed.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Bank write-offs: Lok Sabha unstarred question 1707 (March 2025) figures",
+      "whatWasFound": "The Lok Sabha PDF could not be opened (connection refused), so the search snippet is the only support for the 1,70,270 crore figure.",
+      "sources": [
+        "https://eparlib.sansad.in/bitstream/123456789/3011922/1/AU1707_r4xYR8.pdf"
+      ],
+      "status": "dropped"
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "sandesara-sterling-biotech-supreme-court-settlement",
+      "lead": "Rakesh Asthana, named in Sterling diary, later became Delhi Police Commissioner (r05 agency-others covers Asthana and the 2018 CBI feud)"
+    },
+    {
+      "from": "dhfl-34615-crore-fraud-bjp-donations",
+      "lead": "Check ECI contribution reports for RKW Developers, Darshan Developers, Skill Realtors and Wadhawan Global Capital donations to BJP (bonds-money chapter)"
+    },
+    {
+      "from": "abg-shipyard-22842-crore-fir-three-years-after-complaint",
+      "lead": "ABG is Gujarat-based; check whether ABG-linked entities appear in ECI donor data or electoral bond data (r06/r07)"
+    },
+    {
+      "from": "bank-write-offs-16-lakh-crore-since-2014-recovery",
+      "lead": "Large-industry write-offs (Rs 9.27 lakh crore) and named borrowers: check whether any large write-off borrowers are electoral bond donors (bonds-money, r06)"
+    },
+    {
+      "from": "mallya-lookout-circular-diluted-then-london",
+      "lead": "Congress and Rahul Gandhi's 2018 claim that the PM's office approved the circular change is allegation only; CBI Joint Director AK Sharma was named in reports"
+    }
+  ]
+}

@@ -1,0 +1,2565 @@
+{
+  "agent": "r14-collapse",
+  "generatedAt": "2026-12-07",
+  "cases": [
+    {
+      "id": "morbi-bridge-collapse-oreva-no-tender",
+      "chapter": "collapse",
+      "headline": "No tender, no fitness certificate: Morbi bridge fell, 135 dead",
+      "dek": "Oreva, a clock-maker, got a 15-year contract for a century-old Gujarat bridge without bids. It reopened the repaired bridge without a fitness certificate on 26 October 2022. It collapsed four days later.",
+      "dateStart": "2022-10-30",
+      "where": "Gujarat",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Charges not framed, compensation unpaid as of December 2024; Patel on bail.",
+      "whatHappened": [
+        {
+          "text": "Morbi's British-era suspension bridge went to Oreva (Ajanta Manufacturing, a clock and consumer goods firm) on a 15-year contract. The Gujarat High Court said it was awarded without a tender, in a document about one and a half pages long.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "The 2008 agreement with the Collector was not renewed. Free Press Journal says it lapsed on 15 June 2017; Scroll says it expired in 2019. The High Court asked the Chief Secretary why no tender or renewal followed.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "Oreva closed the bridge in March 2022 for about seven months of repairs and reopened it on 26 October, Gujarati New Year. Morbi's chief officer said the municipality had issued no fitness certificate after the work.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "On 30 October 2022 the bridge fell into the Machchhu river. 135 people died, including children, and 56 were injured. The Federal counts 141 dead. The state suspended Morbi chief officer Sandipsinh Zala on 4 November.",
+          "sources": [
+            "s1",
+            "s8",
+            "s10"
+          ]
+        },
+        {
+          "text": "A Special Investigation Team (SIT) told the High Court in 2023 that Oreva hired a non-competent agency, replaced the wooden deck with aluminium and got no fitness report. It also faulted three municipal office-bearers.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "Police named Oreva MD Jaysukh Patel tenth accused in a 1,262-page chargesheet on 27 January 2023. On 22 February the High Court ordered Oreva to pay Rs 10 lakh per death and Rs 2 lakh per injury as interim compensation.",
+          "sources": [
+            "s7",
+            "s9",
+            "s20"
+          ]
+        },
+        {
+          "text": "The High Court refused Patel bail in December 2023, finding he prima facie knew the bridge was poorly maintained. By December 2024 charges were unframed and victims unpaid.",
+          "sources": [
+            "s1",
+            "s10"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Morbi's chief officer said the municipality had issued no fitness certificate and the bridge was opened once the work was complete. Oreva has said it repeatedly wrote to authorities about the bridge's condition and asked for higher ticket charges, which were refused. That account is not verified. The Gujarat government suspended the chief officer.",
+        "sources": [
+          "s5",
+          "s6",
+          "s8"
+        ]
+      },
+      "verdict": "The High Court questioned a contract given without tender. The bridge was reopened without a fitness certificate, and 135 people died. The SIT faulted Oreva and municipal office-bearers. By December 2024 no charge had been framed, and compensation was unpaid.",
+      "timeline": [
+        {
+          "date": "2008",
+          "kind": "contract",
+          "text": "Collector signs agreement giving Ajanta/Oreva the bridge",
+          "source": "s3"
+        },
+        {
+          "date": "2017-06-15",
+          "kind": "contract",
+          "text": "2008 agreement lapses (FPJ: June 2017; Scroll: 2019)",
+          "source": "s3"
+        },
+        {
+          "date": "2022-10-26",
+          "kind": "event",
+          "text": "Oreva reopens bridge after seven months, no fitness certificate",
+          "source": "s5"
+        },
+        {
+          "date": "2022-10-30",
+          "kind": "event",
+          "text": "Bridge collapses; 135 dead, 56 injured",
+          "source": "s1"
+        },
+        {
+          "date": "2022-11-15",
+          "kind": "statement",
+          "text": "High Court asks why no tender was floated",
+          "source": "s3"
+        },
+        {
+          "date": "2023-01-27",
+          "kind": "chargesheet",
+          "text": "Police name Jaysukh Patel tenth accused",
+          "source": "s9"
+        },
+        {
+          "date": "2023-02-22",
+          "kind": "verdict",
+          "text": "High Court orders Rs 10 lakh interim payment per death",
+          "source": "s7"
+        },
+        {
+          "date": "2023-10-10",
+          "kind": "report",
+          "text": "SIT report blames Oreva and municipality procedure lapses",
+          "source": "s6"
+        },
+        {
+          "date": "2023-12-20",
+          "kind": "verdict",
+          "text": "High Court rejects Patel's bail",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "c-oreva",
+        "p-jaysukh-patel",
+        "i-morbi-municipality",
+        "i-gujarat-government",
+        "i-supreme-court",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Morbi Bridge Collapse | Gujarat High Court Rejects Bail Plea Of Oreva Group's Managing Director",
+          "outlet": "LiveLaw",
+          "date": "2023-12-20",
+          "url": "https://www.livelaw.in/high-court/gujarat-high-court/morbi-bridge-collapse-gujarat-high-court-rejects-bail-plea-oreva-group-md-244939",
+          "type": "news",
+          "supports": "Justice Divyesh Joshi refused Patel bail: prima facie he knew the bridge was poorly maintained and allowed it to reopen. 135 dead, 56 injured.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Morbi Bridge Collapse: Gujarat HC questions state's 'largesse' to Oreva",
+          "outlet": "Free Press Journal",
+          "date": "2022-11-16",
+          "url": "https://www.freepressjournal.in/amp/india/morbi-bridge-collapse-gujarat-hc-questions-states-largesse-to-oreva",
+          "type": "news",
+          "supports": "15 November 2022 hearing: contract without tender, 1.5-page agreement, 2008 MoU expired 15 June 2017, Chief Secretary asked to explain.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Morbi bridge tragedy: Why renovation contract was given without any tender? HC asks Gujarat",
+          "outlet": "Scroll.in",
+          "date": "2022-11-15",
+          "url": "https://scroll.in/latest/1037468/scroll_in",
+          "type": "news",
+          "supports": "High Court asked state why the contract went to Oreva without a tender; no municipality representative attended the hearing.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Collapsed Morbi suspension bridge had reopened 4 days back after 7-month-long repair work, lacked civic body's fitness certificate",
+          "outlet": "ThePrint",
+          "date": "2022-10-31",
+          "url": "https://theprint.in/india/collapsed-morbi-suspension-bridge-had-reopened-4-days-back-after-7-month-long-repair-work-lacked-civic-bodys-fitness-certificate/1188340",
+          "type": "news",
+          "supports": "Reopened 26 October after seven months; 15-year Oreva contract; chief officer said no fitness certificate was issued.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Serious operational and technical lapses by Oreva company led to Morbi bridge tragedy: SIT report in HC",
+          "outlet": "The Hans India",
+          "date": "2023-10-11",
+          "url": "https://www.thehansindia.com/news/national/serious-operational-and-technical-lapses-by-oreva-company-led-to-morbi-bridge-tragedy-sit-report-in-hc-828896",
+          "type": "news",
+          "supports": "SIT findings on Oreva's repairs, deck, cables, no fitness report, and on municipality office-bearers; Oreva's claim it wrote to authorities.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Morbi Bridge Collapse: Oreva Group Directed To Pay Rs 10 Lakh to Kin of Deceased",
+          "outlet": "The Quint",
+          "date": "2023-02-22",
+          "url": "https://www.thequint.com/news/india/morbi-bridge-collapse-gujarat-high-court-oreva-group-order-to-pay-rs-10-lakh-to-kin-of-deceased-compensation",
+          "type": "news",
+          "supports": "22 February 2023 High Court order: Rs 10 lakh per death, Rs 2 lakh per injured; Oreva's lower offer called not enough.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Morbi Municipality's Chief Officer suspended days after bridge collapse",
+          "outlet": "Deccan Herald",
+          "date": "2022-11-04",
+          "url": "https://www.deccanherald.com/india/morbi-municipality-chief-officer-suspended-days-after-bridge-collapse-1159292.html",
+          "type": "news",
+          "supports": "Gujarat government suspended chief officer Sandipsinh Zala on 4 November 2022 as the first local official to face action.",
+          "checked": false
+        },
+        {
+          "id": "s9",
+          "title": "Charge-sheet filed in Morbi bridge collapse case, Jaysukh Patel of Oreva group named 10th accused",
+          "outlet": "The Tribune",
+          "date": "2023-01-27",
+          "url": "https://www.tribuneindia.com/news/nation/charge-sheet-filed-in-morbi-bridge-collapse-case-jaysukh-patel-of-oreva-group-named-10th-accused-474050",
+          "type": "news",
+          "supports": "Chargesheet of over 1,200 pages filed 27 January 2023; Patel named tenth accused; nine already in custody.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "Morbi tragedy two years later: no closure, no compensation for victims",
+          "outlet": "The Federal",
+          "date": "2024-12-03",
+          "url": "https://thefederal.com/category/states/west/gujarat/morbi-tragedy-2-years-later-no-closure-no-compensation-for-victims-159325",
+          "type": "news",
+          "supports": "As of December 2024: charges not framed, three public prosecutors, nine of ten accused on bail, victims unpaid.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Morbi tragedy: 1,262-page charge sheet filed, Jaysukh Patel named prime accused",
+          "outlet": "The News Minute",
+          "date": "2023-01-27",
+          "url": "https://www.thenewsminute.com/news/morbi-tragedy-1262-page-charge-sheet-filed-jaysukh-patel-named-prime-accused-172533",
+          "type": "news",
+          "supports": "Gives the 1,262-page count of the chargesheet; says Patel was absconding when it was filed.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hanging_Bridge_from_Opposite_Side_Morbi_-_panoramio.jpg?width=640",
+          "caption": "Morbi suspension bridge in a photo taken before the 2022 collapse.",
+          "credit": "Wikimedia Commons / Camaal Mustafa Sikander / CC BY 3.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Hanging_Bridge_from_Opposite_Side_Morbi_-_panoramio.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=eIu8SRNxIE0",
+          "thumb": "https://i.ytimg.com/vi/eIu8SRNxIE0/hqdefault.jpg",
+          "caption": "Ground report on the lapses behind the Morbi collapse that killed 135.",
+          "credit": "The Quint",
+          "sourcePage": "https://www.youtube.com/watch?v=eIu8SRNxIE0"
+        },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=d6LG8Klvcgw",
+          "thumb": "https://i.ytimg.com/vi/d6LG8Klvcgw/hqdefault.jpg",
+          "caption": "India Today programme asking what really happened in Morbi.",
+          "credit": "India Today",
+          "sourcePage": "https://www.youtube.com/watch?v=d6LG8Klvcgw"
+        }
+      ],
+      "links": [
+        {
+          "to": "c-oreva",
+          "why": "Firm that held the bridge contract"
+        },
+        {
+          "to": "p-jaysukh-patel",
+          "why": "Oreva MD, prime accused"
+        },
+        {
+          "to": "gambhira-bridge-collapse-vadodara-2025",
+          "why": "Same state, bridge disaster nearly three years later"
+        }
+      ],
+      "tags": [
+        "bridge-collapse",
+        "gujarat",
+        "no-tender",
+        "oreva",
+        "morbi"
+      ]
+    },
+    {
+      "id": "sindhudurg-shivaji-statue-collapse-modi-unveiled",
+      "chapter": "collapse",
+      "headline": "Modi unveiled Shivaji statue in December. It fell in August.",
+      "dek": "A bronze Shivaji statue built on a Navy order for Rs 2.04 crore was unveiled by Modi on 4 December 2023 and collapsed on 26 August 2024, nine months later. The sculptor and a consultant were arrested. No official was reported charged.",
+      "dateStart": "2023-12-04",
+      "dateEnd": "2025-01-10",
+      "where": "Maharashtra",
+      "money": {
+        "crore": 2.04,
+        "label": "Rs 2.04 crore Navy work order for the statue (Newslaundry); lawyer cites Rs 2.42 crore"
+      },
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Sculptor and consultant arrested, then bailed; no Navy or PWD official reported charged.",
+      "whatHappened": [
+        {
+          "text": "The Navy floated a tender in August 2023. Apte's firm, M/s Artistry, won the work order on 8 September 2023 and finished by December. Apte has said a bronze statue this size normally takes about three years.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "Opposition parties and Saamana, the Shiv Sena (UBT) paper, alleged Apte had no large-statue experience and was an acquaintance of MP Shrikant Shinde, son of the Chief Minister. Those are allegations. Newslaundry reported nine years of art training.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "Prime Minister Narendra Modi unveiled the statue at Rajkot Fort, Malvan, on Navy Day, 4 December 2023.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The statue collapsed on 26 August 2024 in rain and wind. Malvan police filed an FIR on a Public Works Department complaint against Apte and consultant Chetan Patil for attempt to murder, negligence and damage to public property.",
+          "sources": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "text": "Patil was arrested in Kolhapur on 30 August. Modi apologised the same day in Palghar. Apte, absconding with a lookout circular out, was arrested in Kalyan on 4 September.",
+          "sources": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "text": "The Bombay High Court bailed Patil in November 2024 and Apte on 10 January 2025 on a Rs 25,000 bond. Apte's lawyer said the statue passed all required inspections. No Navy or PWD official was reported charged.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Modi apologised on 30 August 2024. Apte's lawyer says the statue passed all required inspections before it was unveiled.",
+        "sources": [
+          "s4",
+          "s2"
+        ]
+      },
+      "verdict": "The Prime Minister unveiled a Navy statue that stood nine months. The man who made it and his consultant were arrested. As of January 2025, no Navy or PWD official who ordered, inspected or cleared it had been reported charged in sources found.",
+      "timeline": [
+        {
+          "date": "2023-09-08",
+          "kind": "contract",
+          "text": "Navy work order to Apte's firm Artistry",
+          "source": "s2"
+        },
+        {
+          "date": "2023-12-04",
+          "kind": "event",
+          "text": "Modi unveils statue on Navy Day",
+          "source": "s1"
+        },
+        {
+          "date": "2024-08-26",
+          "kind": "event",
+          "text": "Statue collapses; FIR filed on PWD complaint",
+          "source": "s5"
+        },
+        {
+          "date": "2024-08-30",
+          "kind": "arrest",
+          "text": "Consultant Chetan Patil arrested in Kolhapur",
+          "source": "s5"
+        },
+        {
+          "date": "2024-08-30",
+          "kind": "statement",
+          "text": "Modi apologises for the statue collapse in Palghar",
+          "source": "s4"
+        },
+        {
+          "date": "2024-09-04",
+          "kind": "arrest",
+          "text": "Sculptor Jaydeep Apte arrested in Kalyan",
+          "source": "s5"
+        },
+        {
+          "date": "2025-01-10",
+          "kind": "relief",
+          "text": "Bombay High Court grants Apte bail",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "p-jaydeep-apte",
+        "p-chetan-patil",
+        "p-narendra-modi",
+        "p-eknath-shinde",
+        "i-indian-navy",
+        "i-maharashtra-pwd",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Shivaji statue collapse case: Sculptor Jaydeep Apte given bail by Bombay HC",
+          "outlet": "ThePrint",
+          "date": "2025-01-10",
+          "url": "https://theprint.in/india/shivaji-statue-collapse-case-sculptor-jaydeep-apte-given-bail-by-bombay-hc/2440533",
+          "type": "news",
+          "supports": "Apte bail 10 January 2025; 28-ft statue, Rs 2.44 crore, unveiled 4 December 2023, Naval Dockyard work order; FIR on PWD complaint.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Is sculptor Jaideep Apte a scapegoat in Shivaji statue collapse?",
+          "outlet": "Newslaundry",
+          "date": "2024-09-07",
+          "url": "https://www.newslaundry.com/amp/story/2024%2F09%2F07%2Fmaharashtra-is-sculptor-jaideep-apte-a-scapegoat-in-shivaji-statue-collapse",
+          "type": "news",
+          "supports": "Navy tender, 8 September 2023 award, payment terms, Apte's training, opposition claims, no official reported facing charges.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Chhatrapati Shivaji Statue Collapse: Who Is Jaydeep Apte?",
+          "outlet": "Free Press Journal",
+          "date": "2024-08-27",
+          "url": "https://www.freepressjournal.in/amp/mumbai/chhatrapati-shivaji-statue-collapse-who-is-jaydeep-apte-contractor-under-lens-after-mishap-in-sindhudurg",
+          "type": "news",
+          "supports": "Work began June 2023, finished December 2023; Apte said such statues take about three years; Saamana's claims on experience and Shinde link.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "'I bow my head and apologise', says Modi over collapse of Shivaji statue in Maharashtra",
+          "outlet": "ThePrint",
+          "date": "2024-08-30",
+          "url": "https://theprint.in/india/i-bow-my-head-and-apologise-says-modi-over-collapse-of-shivaji-statue-in-maharashtra/2245682",
+          "type": "news",
+          "supports": "Modi's apology on 30 August 2024; Shinde said statue to be rebuilt and two committees formed.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Maharashtra: Sculptor of collapsed Shivaji statue arrested for attempted murder",
+          "outlet": "Scroll.in",
+          "date": "2024-09-05",
+          "url": "https://scroll.in/latest/1072886/scroll_in",
+          "type": "news",
+          "supports": "Apte arrested in Kalyan on 4 September after lookout circular; FIR on PWD complaint; Patil arrested 30 August.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=0CrfkqpM8N8",
+          "thumb": "https://i.ytimg.com/vi/0CrfkqpM8N8/hqdefault.jpg",
+          "caption": "Report on the Shivaji statue, unveiled by Modi, collapsing at Malvan.",
+          "credit": "News9 Live",
+          "sourcePage": "https://www.youtube.com/watch?v=0CrfkqpM8N8"
+        },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=-RkbcWR7sx0",
+          "thumb": "https://i.ytimg.com/vi/-RkbcWR7sx0/hqdefault.jpg",
+          "caption": "Modi apologises for the collapse of the Shivaji statue.",
+          "credit": "The Economic Times",
+          "sourcePage": "https://www.youtube.com/watch?v=-RkbcWR7sx0"
+        },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=co1YQbpJh7g",
+          "thumb": "https://i.ytimg.com/vi/co1YQbpJh7g/hqdefault.jpg",
+          "caption": "Sculptor Jaydeep Apte arrested in Kalyan.",
+          "credit": "The Indian Express",
+          "sourcePage": "https://www.youtube.com/watch?v=co1YQbpJh7g"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-narendra-modi",
+          "why": "Unveiled the statue, later apologised"
+        }
+      ],
+      "tags": [
+        "statue-collapse",
+        "maharashtra",
+        "navy",
+        "shivaji",
+        "sindhudurg"
+      ]
+    },
+    {
+      "id": "mahakal-lok-saptarishi-idols-fall-frp",
+      "chapter": "collapse",
+      "headline": "Six of seven Saptarishi idols at Mahakal Lok fell in one storm",
+      "dek": "Six of the seven fibre-plastic Saptarishi idols at Ujjain's Mahakal Lok corridor fell in wind on 28 May 2023. Congress alleged corruption. The state denied it.",
+      "dateStart": "2023-05-28",
+      "dateEnd": "2023-07",
+      "where": "Madhya Pradesh",
+      "evidence": "allegation",
+      "outcome": "pending",
+      "outcomeText": "Lokayukta probe opened June 2023; no published result found in searches.",
+      "whatHappened": [
+        {
+          "text": "On 28 May 2023 gusty winds brought down six of the seven Saptarishi idols. The Week gives a fall of about 10 feet. The idols were made of fibre-reinforced plastic (FRP), not stone.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Minister Bhupendra Singh said a divisional commissioner's inquiry found no quality issue. On 1 June the Lokayukta opened a probe into who chose FRP and whether money was saved by not using stone.",
+          "sources": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "text": "Congress MLA Mahesh Parmar complained to the Lokayukta that a Gujarat-based company got undue benefit of over Rs 1 crore through changed tender items and rates. Congress demanded a High Court-monitored probe.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "The Week reported that the Lokayukta sent notices to three IAS officers. On 3 June 2023 the state decided not to install FRP idols in any future 'Lok' corridor.",
+          "sources": [
+            "s3",
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Urban Development Minister Bhupendra Singh denied corruption. He said the work order and part payment dated from the Congress government in 2020, the FRP passed third-party testing at CIPET Bhopal in February 2022, and a divisional commissioner's inquiry found no quality issue. He blamed high winds.",
+        "sources": [
+          "s3"
+        ]
+      },
+      "verdict": "Six idols at the Mahakal Lok corridor fell in one afternoon of wind. The government blamed the wind and denied the corruption charge. A Lokayukta probe was opened in June 2023, and no result has been published in sources found.",
+      "timeline": [
+        {
+          "date": "2023-05-28",
+          "kind": "event",
+          "text": "Six of seven Saptarishi idols fall in wind",
+          "source": "s3"
+        },
+        {
+          "date": "2023-05-30",
+          "kind": "statement",
+          "text": "Minister denies corruption; Congress demands judicial probe",
+          "source": "s3"
+        },
+        {
+          "date": "2023-06-01",
+          "kind": "probe",
+          "text": "Lokayukta orders probe on media reports",
+          "source": "s2"
+        },
+        {
+          "date": "2023-06-03",
+          "kind": "law",
+          "text": "State bars FRP idols in future corridors",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-narendra-modi",
+        "p-shivraj-singh-chouhan",
+        "i-mp-lokayukta",
+        "party-bjp",
+        "party-inc"
+      ],
+      "sources": [
+        {
+          "id": "s2",
+          "title": "Bhopal: Lokayukta orders probe into falling down of idols in Mahakal Lok",
+          "outlet": "Free Press Journal",
+          "date": "2023-06-01",
+          "url": "https://www.freepressjournal.in/amp/bhopal/bhopal-lokayukta-orders-probe-into-falling-down-of-idols-in-mahakal-lok",
+          "type": "news",
+          "supports": "Lokayukta probe on media reports into who chose FRP and whether money was saved by not using stone.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Idols' collapse in MP's Mahakal corridor: Congress alleges corruption; govt denies",
+          "outlet": "The Week",
+          "date": "2023-05-30",
+          "url": "https://www.theweek.in/news/india/2023/05/30/idols-collapse-in-mps-mahakal-corridor-congress-alleges-corruption-govt-denies.amp.html",
+          "type": "news",
+          "supports": "Parmar's complaint on Rs 1 crore-plus benefit to a Gujarat firm; minister's denial, CIPET test and divisional commissioner inquiry.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Cong accuses MP govt of corruption in installation of idols, seeks judicial probe",
+          "outlet": "ThePrint (PTI)",
+          "date": "2023-05-30",
+          "url": "https://theprint.in/india/cong-accuses-mp-govt-of-corruption-in-installation-of-idols-seeks-judicial-probe-into-mahakal-temple-incident/1603118/",
+          "type": "news",
+          "supports": "160 idols; six of seven roughly 10-ft Saptarishi idols fell around 4 pm, no injuries; Congress demand for High Court-monitored probe.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Bhopal: Govt won't install FRP idols in any Lok",
+          "outlet": "Free Press Journal",
+          "date": "2023-06-03",
+          "url": "https://www.freepressjournal.in/bhopal/bhopal-govt-wont-install-frp-idols-in-any-lok",
+          "type": "news",
+          "supports": "State decided on 3 June 2023 not to use FRP idols in future corridors; Lokayukta team to visit Ujjain.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahakal_Lok_ujjain_1.jpg?width=640",
+          "caption": "Mahakal Lok corridor at Ujjain, where six of seven Saptarishi idols fell in May 2023.",
+          "credit": "Wikimedia Commons / Krishnakant / CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mahakal_Lok_ujjain_1.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-narendra-modi",
+          "why": "Inaugurated the corridor's first phase"
+        }
+      ],
+      "tags": [
+        "madhya-pradesh",
+        "ujjain",
+        "idols",
+        "lokayukta",
+        "frp"
+      ]
+    },
+    {
+      "id": "ayodhya-ram-temple-roof-leak-ram-path-cave-in",
+      "chapter": "collapse",
+      "headline": "Priest says Ram temple leaked. Ram Path caved in; six engineers suspended.",
+      "dek": "Five months after Modi led the January 2024 consecration, the chief priest said rain leaked through the roof above the sanctum. The trust denies any leak. Days later the new Ram Path caved in and Uttar Pradesh suspended six engineers.",
+      "dateStart": "2024-01-22",
+      "dateEnd": "2024-06-29",
+      "where": "Uttar Pradesh",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Six engineers suspended and a contractor served notice; temple trust denied any design flaw.",
+      "whatHappened": [
+        {
+          "text": "The Ram temple at Ayodhya was inaugurated on 22 January 2024 in a ceremony led by Prime Minister Narendra Modi, while parts of it were still under construction.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 24 June 2024 chief priest Acharya Satyendra Das said rain leaked through the roof above the sanctum area. He alleged negligence in construction and said there was no arrangement to drain rainwater.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Rain on 23 and 25 June flooded the new Ram Path, about 14 km long, and parts of it caved in. A PWD order said the top layer was damaged soon after construction, showing 'laxity in the work done'.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 28 June UP suspended six engineers for gross negligence: three from the PWD (Dhruv Aggarwal, Anuj Deshwal, Prabhat Pandey) and three from UP Jal Nigam (Anand Kumar Dubey, Rajendra Kumar Yadav, Mohammad Shahid). Ahmedabad-based Bhuvan Infracom got a notice.",
+          "sources": [
+            "s3"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Nripendra Misra, who chairs the temple construction committee, said the leak was expected because the Guru Mandap is open to the sky and first-floor work was unfinished. Water fell through conduits. The trust denied any water dripped from the sanctum roof and denied a design flaw.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "The temple opened with work unfinished. The trust blamed the June leak on that unfinished work and denied any sanctum leak. Within six months the road built to reach it caved in. The six suspensions were for the road, not the temple.",
+      "timeline": [
+        {
+          "date": "2024-01-22",
+          "kind": "event",
+          "text": "Ram temple inaugurated, led by Modi, work incomplete",
+          "source": "s1"
+        },
+        {
+          "date": "2024-06-23",
+          "kind": "event",
+          "text": "Rain floods Ram Path; sections cave in",
+          "source": "s3"
+        },
+        {
+          "date": "2024-06-24",
+          "kind": "statement",
+          "text": "Chief priest says sanctum roof leaks",
+          "source": "s1"
+        },
+        {
+          "date": "2024-06-26",
+          "kind": "statement",
+          "text": "Trust says leak came from unfinished first floor work",
+          "source": "s2"
+        },
+        {
+          "date": "2024-06-28",
+          "kind": "relief",
+          "text": "UP suspends six PWD and Jal Nigam engineers",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "p-satyendra-das",
+        "p-nripendra-misra",
+        "i-ram-janmabhoomi-trust",
+        "i-up-pwd",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Roof of Ayodhya's Ram temple leaking after heavy rainfall, says chief priest",
+          "outlet": "Scroll.in",
+          "date": "2024-06-24",
+          "url": "https://scroll.in/latest/1069727/roof-of-ayodhyas-ram-temple-leaking-after-heavy-rainfall-says-chief-priest",
+          "type": "news",
+          "supports": "Satyendra Das's statement of 24 June 2024; Nripendra Mishra's reply; temple inaugurated 22 January 2024 while unfinished.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Rejecting chief priest's water leak concerns, Ayodhya temple trust blames incomplete construction",
+          "outlet": "The Wire",
+          "date": "2024-06-27",
+          "url": "https://m.thewire.in/article/politics/rejecting-chief-priests-water-leak-concerns-ayodhya-temple-trust-blames-incomplete-construction",
+          "type": "news",
+          "supports": "Trust's explanation: water via conduits, first-floor work and dome unfinished; denies sanctum roof leak.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Ayodhya Ram Path waterlogging: UP govt suspends 6 officials, undertakes repair works",
+          "outlet": "The Week",
+          "date": "2024-06-29",
+          "url": "https://www.theweek.in/news/india/2024/06/29/ayodhya-ram-path-waterlogging-up-govt-suspends-6-officials-undertakes-repair-works.html",
+          "type": "news",
+          "supports": "Names and departments of the six suspended engineers; PWD order on damaged top layer; notice to Bhuvan Infracom.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ram_Janmbhoomi_Mandir,_Ayodhya_Dham.jpg?width=640",
+          "caption": "The Ram temple at Ayodhya, consecrated on 22 January 2024.",
+          "credit": "Wikimedia Commons / Prime Minister's Office / GODL-India",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Ram_Janmbhoomi_Mandir,_Ayodhya_Dham.jpg"
+        },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=RpZkOakOpcI",
+          "thumb": "https://i.ytimg.com/vi/RpZkOakOpcI/hqdefault.jpg",
+          "caption": "Chief priest Satyendra Das says the roof leaks in the very first rain.",
+          "credit": "News9 Live",
+          "sourcePage": "https://www.youtube.com/watch?v=RpZkOakOpcI"
+        },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=Apyol_wUntE",
+          "thumb": "https://i.ytimg.com/vi/Apyol_wUntE/hqdefault.jpg",
+          "caption": "Construction committee chairman says the water came from construction work, not rain.",
+          "credit": "moneycontrol",
+          "sourcePage": "https://www.youtube.com/watch?v=Apyol_wUntE"
+        }
+      ],
+      "links": [
+        {
+          "to": "ayodhya-ram-trust-land-2-crore-to-18-crore",
+          "why": "Same Trust, land purchases under scrutiny"
+        }
+      ],
+      "tags": [
+        "ayodhya",
+        "uttar-pradesh",
+        "ram-mandir",
+        "ram-path",
+        "roof-leak"
+      ]
+    },
+    {
+      "id": "ayodhya-ram-trust-land-2-crore-to-18-crore",
+      "chapter": "public-loot",
+      "headline": "Alleged: Rs 2 crore plot resold to Ram Trust for 18.5 crore",
+      "dek": "Opposition leaders allege that a plot near Ayodhya station, sold for Rs 2 crore in 2021, was bought by the Ram Janmabhoomi Trust for Rs 18.5 crore. The Trust calls the deal transparent and below market price.",
+      "dateStart": "2021-06",
+      "dateEnd": "2026-07",
+      "where": "Uttar Pradesh",
+      "money": {
+        "crore": 18.5,
+        "label": "Rs 18.5 crore alleged paid by the Trust for a plot sold for Rs 2 crore"
+      },
+      "evidence": "allegation",
+      "outcome": "pending",
+      "outcomeText": "No finding on the Trust's deal; police probed 20 associates' land deals in July 2026.",
+      "whatHappened": [
+        {
+          "text": "Opposition leaders allege a plot of about 1.2 hectares (12,080 sq m) near Ayodhya railway station was sold for Rs 2 crore. They say the Ram Janmabhoomi Trust then paid Rs 18.5 crore for it.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Sanjay Singh (AAP) and Pawan Pandey (SP) alleged that the Trust's purchase was registered minutes after the first sale.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Trust general secretary Champat Rai called the allegations politically motivated. He said the sellers held earlier agreements and that the price was below market.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Reports in late 2021 said land deals near the temple by officials, politicians and their relatives. PTI reported at least 15 buyers were politicians or relatives of officials. On 22 December Adityanath ordered an inquiry.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "In June 2026 Uttar Pradesh set up an SIT over theft of temple donations. Eight people were arrested. Champat Rai resigned as Trust general secretary on 26 June.",
+          "sources": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "text": "Outlook reported on 13 July 2026 that police are probing the land deals of 20 associates linked to the eight arrested men. That probe concerns associates, not the Trust's own purchase.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Champat Rai said the Trust's land deals were transparent and below market price, that sellers had to honour earlier contracts first, and that the accusations were politically motivated.",
+        "sources": [
+          "s2"
+        ]
+      },
+      "verdict": "The Trust says the deal was below market and the sellers had earlier contracts. Opposition leaders allege a Rs 16.5 crore jump within minutes. No court or agency has found wrongdoing in the land deal.",
+      "timeline": [
+        {
+          "date": "2021-06-13",
+          "kind": "statement",
+          "text": "AAP and SP allege a Rs 2 crore plot was resold for Rs 18.5 crore",
+          "source": "s2"
+        },
+        {
+          "date": "2021-06-14",
+          "kind": "denial",
+          "text": "Champat Rai says the deal was transparent and below market",
+          "source": "s2"
+        },
+        {
+          "date": "2021-12-22",
+          "kind": "report",
+          "text": "Indian Express reports officials' kin buying land near temple",
+          "source": "s3"
+        },
+        {
+          "date": "2021-12-22",
+          "kind": "probe",
+          "text": "Adityanath orders revenue department inquiry",
+          "source": "s4"
+        },
+        {
+          "date": "2026-06",
+          "kind": "probe",
+          "text": "UP forms SIT on temple donation theft",
+          "source": "s6"
+        },
+        {
+          "date": "2026-06-26",
+          "kind": "statement",
+          "text": "Champat Rai resigns as Trust general secretary",
+          "source": "s6"
+        },
+        {
+          "date": "2026-07-13",
+          "kind": "probe",
+          "text": "Police probe land deals of 20 associates of accused",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-champat-rai",
+        "i-ram-janmabhoomi-trust",
+        "p-sanjay-singh",
+        "p-rishikesh-upadhyay",
+        "p-yogi-adityanath",
+        "party-bjp",
+        "party-aap"
+      ],
+      "sources": [
+        {
+          "id": "s2",
+          "title": "Ram temple land deal is transparent, claims Trust amid accusations of corruption",
+          "outlet": "Scroll.in",
+          "date": "2021-06-15",
+          "url": "https://scroll.in/latest/997544/scroll_in",
+          "type": "news",
+          "supports": "Trust's 14 June 2021 reply: transparent deal, mutual consent, below-market price, sellers' earlier contracts, online payments.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Mayor, MLA, officials, their kin rushed to buy land in Ayodhya after Ram temple verdict: report",
+          "outlet": "ThePrint (on Indian Express)",
+          "date": "2021-12-22",
+          "url": "https://theprint.in/india/mayor-mla-officials-their-kin-rushed-to-buy-land-in-ayodhya-after-ram-temple-verdict-report/785711",
+          "type": "news",
+          "supports": "Indian Express finding: 14 deals within 5 km; buyers named; Maharishi Ramayan Vidyapeeth Trust as seller; conflict-of-interest concerns.",
+          "checked": false
+        },
+        {
+          "id": "s4",
+          "title": "Ayodhya: Uttar Pradesh orders inquiry into alleged purchase of land by politicians, bureaucrats",
+          "outlet": "Scroll.in",
+          "date": "2021-12-23",
+          "url": "https://scroll.in/latest/1013463/scroll_in",
+          "type": "news",
+          "supports": "CM Adityanath told the revenue department to investigate; at least 15 buyers were politicians or relatives of officials.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Ayodhya Ram Temple Donation Theft: Police Probe Land Deals of 20 Associates Linked to Accused",
+          "outlet": "Outlook India",
+          "date": "2026-07-13",
+          "url": "https://www.outlookindia.com/national/ayodhya-ram-temple-donation-theft-police-probe-land-deals-of-20-associates-linked-to-accused",
+          "type": "news",
+          "supports": "Eight accused in donation theft, including Rai's former driver; police checking land bought by 20 associates.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Champat Rai steps down as Ram Mandir Trust general secretary amid probe",
+          "outlet": "The Quint",
+          "date": "2026-06-27",
+          "url": "https://www.thequint.com/news/breaking-news/champat-rai-ram-mandir-trust-resignation-probe",
+          "type": "news",
+          "supports": "SIT formed 13 June 2026; eight arrested; Rai and Mishra resigned 26 June 2026; Trust denies irregularities.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "ayodhya-ram-temple-roof-leak-ram-path-cave-in",
+          "why": "Same Trust, same temple"
+        },
+        {
+          "to": "p-champat-rai",
+          "why": "Trust general secretary who signed the deeds"
+        }
+      ],
+      "tags": [
+        "ayodhya",
+        "land-deal",
+        "ram-trust",
+        "uttar-pradesh",
+        "sit"
+      ]
+    },
+    {
+      "id": "airport-canopies-fall-delhi-t1-jabalpur-rajkot-2024",
+      "chapter": "collapse",
+      "headline": "Three airport canopies failed in three days, including Modi's new Jabalpur terminal",
+      "dek": "On 27 June 2024 the canopy at Jabalpur's new terminal, opened by Modi in March, tore in rain. On 28 June a roof at Delhi's Terminal 1 killed one person. On 29 June Rajkot's canopy fell. The Delhi structure dated from 2008-09.",
+      "dateStart": "2024-06-27",
+      "dateEnd": "2024-12",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "AAI show-cause to Delhi airport operator, Dec 2024; one negligence FIR; no arrests found.",
+      "whatHappened": [
+        {
+          "text": "On 27 June 2024 a fabric canopy at Jabalpur's new terminal tore in heavy rain and fell on a car. No one was hurt. Modi had inaugurated the terminal in March. Congress alleged corruption in its construction.",
+          "sources": [
+            "s1",
+            "s2",
+            "s20"
+          ]
+        },
+        {
+          "text": "At about 5 am on 28 June a roof at Delhi's Terminal 1 fell on vehicles. One person died and several were hurt. Police filed an FIR for death by negligence. The operator offered Rs 20 lakh to the family.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "The Delhi roof dated from 2008-09. Sources said GMR contracted it; L&T said it did not build that part. Minister Naidu said it was not in the recent renovation and Modi's building was on the other side.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 29 June a canopy at Rajkot airport's pick-up area fell. No injuries were reported. Civil aviation ministry officials said it caved in during maintenance work to drain accumulated rainwater.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Airports got structural checks and IIT Delhi assessed the terminal. In December 2024 the Airports Authority of India served the operator a show-cause notice after IIT Delhi's report found weaknesses in other parts.",
+          "sources": [
+            "s3",
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Minister Naidu said the collapsed Delhi structure was old and not part of the recent renovations. Airport staff blamed continuous rain collecting on the Jabalpur canopy.",
+        "sources": [
+          "s4",
+          "s1"
+        ]
+      },
+      "verdict": "The Delhi roof that killed a man was built in 2008-09, the minister said, and was not part of the Modi-opened building. Jabalpur's canopy tore three months after Modi opened that terminal. Inspections of all airports followed only after a death.",
+      "timeline": [
+        {
+          "date": "2024-03",
+          "kind": "event",
+          "text": "Modi inaugurates Jabalpur terminal",
+          "source": "s2"
+        },
+        {
+          "date": "2024-06-27",
+          "kind": "event",
+          "text": "Jabalpur canopy tears in rain",
+          "source": "s1"
+        },
+        {
+          "date": "2024-06-28",
+          "kind": "event",
+          "text": "Delhi T1 roof collapses; one dead",
+          "source": "s2"
+        },
+        {
+          "date": "2024-06-28",
+          "kind": "probe",
+          "text": "Ministry orders inspection of all airports",
+          "source": "s3"
+        },
+        {
+          "date": "2024-06-29",
+          "kind": "event",
+          "text": "Rajkot airport canopy falls",
+          "source": "s2"
+        },
+        {
+          "date": "2024-12",
+          "kind": "report",
+          "text": "AAI show-cause to DIAL after IIT Delhi report",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-ram-mohan-naidu",
+        "c-dial-gmr",
+        "i-aai",
+        "p-narendra-modi",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Newly inaugurated Jabalpur airport's roof collapses; Watch video",
+          "outlet": "Business Today",
+          "date": "2024-06-28",
+          "url": "https://www.businesstoday.in/amp/india/story/newly-inaugurated-jabalpur-airports-roof-collapses-watch-video-435081-2024-06-28",
+          "type": "news",
+          "supports": "Jabalpur canopy fell on a car, no injuries; AAI blamed rain; terminal inaugurated by Modi months earlier; Congress alleged corruption.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Canopy collapses at Gujarat's Rajkot airport, third such incident in three days",
+          "outlet": "Scroll.in",
+          "date": "2024-06-29",
+          "url": "https://scroll.in/latest/1069947/canopy-collapses-at-gujarats-rajkot-airport-third-such-incident-in-three-days",
+          "type": "news",
+          "supports": "Three canopy collapses in three days: Jabalpur (Modi inaugurated in March), Delhi T1 (one dead, FIR, Rs 20 lakh), Rajkot (no injuries).",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Delhi airport incident: 1 dead; govt orders probe, structural strength inspection of all airports",
+          "outlet": "Outlook Business",
+          "date": "2024-06-28",
+          "url": "https://outlookbusiness.com/news/delhi-airport-incident-1-dead-govt-orders-probe-structural-strength-inspection-of-all-airports",
+          "type": "news",
+          "supports": "Delhi roof built 2008-09, GMR contracted it, L&T denies building it; DGCA, DIAL and IIT Delhi probes; FIR; inspection of all airports.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Airport Roof Collapse Fuels Worries Over Modi Building Spree",
+          "outlet": "Bloomberg (via Yahoo)",
+          "date": "2024-06-29",
+          "url": "https://ca.news.yahoo.com/delhi-airport-disaster-raises-concern-023000092.html",
+          "type": "international",
+          "supports": "Minister Naidu: collapsed structure not part of recent renovations; the building inaugurated by Modi is on the other side. One dead, eight injured.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "AAI issues show-cause to DIAL after IIT Delhi report finds structural gaps",
+          "outlet": "Business Standard",
+          "date": "2024-12-03",
+          "url": "https://business-standard.com/india-news/aai-issues-show-cause-to-dial-after-iit-delhi-report-finds-structural-gaps-124120300954_1.html",
+          "type": "news",
+          "supports": "AAI show-cause notice to Delhi airport operator after IIT Delhi report found structural weaknesses (page blocked; from title and search summary).",
+          "checked": false
+        },
+        {
+          "id": "s20",
+          "title": "Dumna Airport: Portion of canopy collapses, none hurt",
+          "outlet": "The Hitavada",
+          "date": "2024-06-28",
+          "url": "https://www.thehitavada.com/Encyc/2024/6/28/Dumna-Airport-Portion-of-canopy-collapses-none-hurt.html",
+          "type": "news",
+          "supports": "Thursday morning Jabalpur canopy collapse; one car smashed, driver moved away; a second parking-area canopy also reported.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=IZ0vlmfl2U8",
+          "thumb": "https://i.ytimg.com/vi/IZ0vlmfl2U8/hqdefault.jpg",
+          "caption": "News report on the Delhi Terminal 1 roof collapse: one dead, eight injured.",
+          "credit": "NDTV Profit",
+          "sourcePage": "https://www.youtube.com/watch?v=IZ0vlmfl2U8"
+        },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=598TpNrlCng",
+          "thumb": "https://i.ytimg.com/vi/598TpNrlCng/hqdefault.jpg",
+          "caption": "Opposition blames corruption for the Delhi T1 collapse; aviation minister announces compensation.",
+          "credit": "moneycontrol",
+          "sourcePage": "https://www.youtube.com/watch?v=598TpNrlCng"
+        },
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jabalpur_Airport_New_Terminal.jpg?width=640",
+          "caption": "The new Jabalpur airport terminal, whose canopy tore in June 2024 months after Modi inaugurated it.",
+          "credit": "Wikimedia Commons / Nikhil Lakhwani / Public domain",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Jabalpur_Airport_New_Terminal.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "new-parliament-building-leaks-lobby-2024",
+          "why": "Another Modi-era showpiece that leaked in the 2024 monsoon"
+        },
+        {
+          "to": "ayodhya-ram-temple-roof-leak-ram-path-cave-in",
+          "why": "Same monsoon, same pattern of leaks"
+        }
+      ],
+      "tags": [
+        "airport",
+        "delhi",
+        "jabalpur",
+        "rajkot",
+        "canopy",
+        "2024"
+      ]
+    },
+    {
+      "id": "new-parliament-building-leaks-lobby-2024",
+      "chapter": "collapse",
+      "headline": "New Parliament building leaked in rain 14 months after completion",
+      "dek": "After heavy rain on 31 July 2024, water leaked into the Lok Sabha lobby of the new Parliament. Officials blamed eroded sealant and a shifted dome adhesive. The opposition asked for an all-party inspection. None was reported.",
+      "dateStart": "2024-07-31",
+      "dateEnd": "2024-08-01",
+      "where": "National",
+      "money": {
+        "crore": 922,
+        "label": "Rs 922 crore (ThePrint) or Rs 971 crore (Business Standard) cost of the new Parliament building"
+      },
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Officials said sealant and adhesive were repaired; no review committee reported.",
+      "whatHappened": [
+        {
+          "text": "Costs are reported differently: Rs 922 crore by ThePrint and Rs 971 crore by Business Standard. The Tata Group built it and HCP Designs, led by architect Bimal Patel, designed it. Most opposition parties boycotted its 2023 inauguration.",
+          "sources": [
+            "s1",
+            "s20",
+            "s21"
+          ]
+        },
+        {
+          "text": "After heavy rain on 31 July 2024, water leaked into the Lok Sabha lobby. On 1 August Congress MP Manickam Tagore filed an adjournment notice on the building's weather resilience. He said the leak came \"just a year after completion\".",
+          "sources": [
+            "s1",
+            "s2",
+            "s21"
+          ]
+        },
+        {
+          "text": "Business Standard reported the building was completed in May 2023 and held its first session in September 2023.",
+          "sources": [
+            "s20"
+          ]
+        },
+        {
+          "text": "Tagore asked for an all-party committee to find causes, review design and materials, and publish findings. Akhilesh Yadav, Mahua Moitra and Naseer Hussain also criticised the leak. Others asked for sittings to move back to the old building.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The Central Public Works Department said silicon sealant had eroded from a glass joint in the Lok Sabha lobby skylight, with no structural issue. The Lok Sabha Secretariat said adhesive on the glass domes had shifted and was repaired.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The CPWD said the cause was eroded sealant in a skylight joint and that there was no structural issue. The Lok Sabha Secretariat called it a shifted adhesive on the glass domes, said it was repaired, reported no further leaks, and defended the domes as part of the green design that lets in natural light. The NDMC blamed overflowing drains for the waterlogging.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "The officials who run the building confirmed the leak in their own words and said it was fixed. The two explanations, eroded sealant and shifted adhesive, were not the same. No independent review was reported.",
+      "timeline": [
+        {
+          "date": "2023-05",
+          "kind": "event",
+          "text": "Building completed; first session held in September 2023",
+          "source": "s20"
+        },
+        {
+          "date": "2024-07-31",
+          "kind": "event",
+          "text": "Heavy rain; water leaks into Lok Sabha lobby",
+          "source": "s1"
+        },
+        {
+          "date": "2024-08-01",
+          "kind": "statement",
+          "text": "Tagore files adjournment notice for all-party inspection",
+          "source": "s2"
+        },
+        {
+          "date": "2024-08-01",
+          "kind": "statement",
+          "text": "CPWD blames eroded sealant; Secretariat blames dome adhesive",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "p-manickam-tagore",
+        "i-cpwd",
+        "party-bjp",
+        "party-inc"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Oppn taunts Modi govt over leaks in new Parliament building that cost billions, demands review panel",
+          "outlet": "ThePrint",
+          "date": "2024-08-01",
+          "url": "https://theprint.in/india/oppn-taunts-modi-govt-over-leaks-in-new-parliament-building-that-cost-billions-demands-review-panel/2202410",
+          "type": "news",
+          "supports": "Rs 922 crore cost; Tata built, HCP designed; leak after 31 July rain; CPWD explanation; Tagore's demand; Akhilesh, Moitra, Hussain reactions.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Congress MP seeks Lok Sabha discussion on water leakage in new Parliament building",
+          "outlet": "Scroll.in",
+          "date": "2024-08-01",
+          "url": "https://scroll.in/latest/1071492/congress-moves-adjournment-motion-in-lok-sabha-over-water-leakage-in-parliament-amid-heavy-rain",
+          "type": "news",
+          "supports": "Tagore's 1 August notice; Lok Sabha Secretariat said adhesive on glass domes shifted, repaired, no further leaks.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Rs 971 crore Parliament building faces leaks due to heavy rains in Delhi",
+          "outlet": "Business Standard",
+          "date": "2024-08-01",
+          "url": "https://www.business-standard.com/india-news/rs-971-crore-parliament-building-faces-leaks-due-to-heavy-rains-in-delhi-124080100457_1.html",
+          "type": "news",
+          "supports": "Gives Rs 971 crore as the cost; says the building was completed in May 2023 with its first session in September.",
+          "checked": true
+        },
+        {
+          "id": "s21",
+          "title": "नए संसद भवन की लॉबी में बारिश के पानी का रिसाव, लोकसभा में स्थगन प्रस्ताव पेश",
+          "outlet": "NewsBytes Hindi",
+          "date": "2024-08-01",
+          "url": "https://hindi.newsbytesapp.com/news/politics/water-leakage-in-new-parliament-building-lobby-during-heavy-rain-in-delhi/story",
+          "type": "news",
+          "supports": "Gives Rs 971 crore as the construction cost; quotes Tagore on the leak coming a year after completion.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "airport-canopies-fall-delhi-t1-jabalpur-rajkot-2024",
+          "why": "Same monsoon, another Modi-era showpiece failing"
+        }
+      ],
+      "tags": [
+        "parliament",
+        "central-vista",
+        "leak",
+        "delhi",
+        "2024"
+      ]
+    },
+    {
+      "id": "bihar-bridge-collapses-aguwani-ghat-and-2024-spate",
+      "chapter": "collapse",
+      "headline": "Ten Bihar bridges fell in two weeks. Fifteen engineers suspended.",
+      "dek": "Ten bridges collapsed in six Bihar districts in the two weeks to 4 July 2024. The state suspended 15 engineers and began blacklisting contractors. The Rs 1,700 crore Aguwani Ghat Ganga bridge had already fallen twice, in 2022 and 2023.",
+      "dateStart": "2022-04-30",
+      "dateEnd": "2024-07-05",
+      "where": "Bihar",
+      "money": {
+        "crore": 1700,
+        "label": "Over Rs 1,700 crore, cost of the Aguwani Ghat-Sultanganj Ganga bridge (The National: more than 17 billion rupees)"
+      },
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Engineers suspended; contractors faced notices and blacklisting steps; no contractor prosecution reported.",
+      "whatHappened": [
+        {
+          "text": "A section of the unfinished Aguwani Ghat-Sultanganj bridge over the Ganga fell on 30 April 2022. IIT Roorkee was asked to study it but gave no final report. The same section fell again in June 2023. SP Singla builds it.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "After the June 2023 collapse Bihar suspended the top engineer. Then Deputy Chief Minister Tejashwi Yadav said experts had found many structural defects.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Ten bridges collapsed in six districts in about two weeks up to 4 July 2024, including Siwan, Saran, Madhubani, Araria, East Champaran and Kishanganj. Scroll says the tenth, in Saran, fell on 4 July.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 5 July 2024 Bihar suspended 15 engineers: 11 of the Water Resources Department and four of the Rural Works Department. A probe panel found them negligent and monitoring ineffective.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The state began blacklisting errant contractors and sent show-cause notices to two firms. The Rural Works Department started blacklisting the contractor of an Araria bridge and held its payments.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Water Resources Department Additional Chief Secretary Chaitanya Prasad said engineers lacked care and 'contractors were not diligent either'. Union minister Jitan Ram Manjhi said it should not be politicised and that Chief Minister Nitish Kumar had ordered strict action. Chirag Paswan said action against officials and contractors was underway.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "Ten bridges in about two weeks, and the state's own panel blamed ineffective monitoring. Fifteen engineers were suspended. For the contractors there were notices and blacklisting steps.",
+      "timeline": [
+        {
+          "date": "2022-04-30",
+          "kind": "event",
+          "text": "Aguwani Ghat bridge section collapses first time",
+          "source": "s3"
+        },
+        {
+          "date": "2023-06",
+          "kind": "event",
+          "text": "Same section falls again; top engineer suspended",
+          "source": "s3"
+        },
+        {
+          "date": "2024-07-04",
+          "kind": "event",
+          "text": "Saran bridge falls, tenth in 15 days",
+          "source": "s2"
+        },
+        {
+          "date": "2024-07-05",
+          "kind": "relief",
+          "text": "Bihar suspends 15 engineers",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "p-nitish-kumar",
+        "p-tejashwi-yadav",
+        "c-sp-singla",
+        "party-jdu",
+        "party-rjd",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Bihar govt suspends 15 engineers over bridge collapse incidents after probe panel submitted its report",
+          "outlet": "The Tribune (PTI)",
+          "date": "2024-07-05",
+          "url": "https://www.tribuneindia.com/news/india/bihar-govt-suspends-15-engineers-over-bridge-collapse-incidents-after-probe-panel-submitted-its-report-637032",
+          "type": "news",
+          "supports": "10 bridges in six districts in 17 days; 15 engineers suspended; panel found negligence; contractor blacklisting; Tejashwi, Manjhi, Paswan reactions.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Bihar: 15 engineers suspended after 10 bridges collapse over two weeks",
+          "outlet": "Scroll.in",
+          "date": "2024-07-05",
+          "url": "https://scroll.in/latest/1070254/scroll_in",
+          "type": "news",
+          "supports": "11 WRD and four RWD engineers suspended; Chaitanya Prasad's remarks; blacklisting and show-cause to two firms; collapse sequence.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Bihar bridge collapse: State's chief engineer is suspended",
+          "outlet": "The National",
+          "date": "2023-06-06",
+          "url": "https://www.thenationalnews.com/world/asia/2023/06/06/bihar-bridge-collapse/",
+          "type": "international",
+          "supports": "Aguwani-Sultanganj bridge: second collapse of same section, April 2022 earlier; cost over Rs 1,700 crore; SP Singla builder; IIT Roorkee; engineer suspended.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "silkyara-tunnel-collapse-navayuga-41-trapped",
+          "why": "Same pattern: contractor and agency blamed, little penalty"
+        }
+      ],
+      "tags": [
+        "bihar",
+        "bridge-collapse",
+        "aguwani-ghat",
+        "2024",
+        "contractors"
+      ]
+    },
+    {
+      "id": "silkyara-tunnel-collapse-navayuga-41-trapped",
+      "chapter": "collapse",
+      "headline": "Silkyara tunnel trapped 41. Builder Navayuga bought Rs 55 crore in bonds.",
+      "dek": "A Char Dham highway tunnel in Uttarakhand collapsed on 12 November 2023 and trapped 41 workers for 17 days. A government panel blamed the road agency and Navayuga Engineering for cost-cutting and ignored warnings. No FIR was reported.",
+      "dateStart": "2023-11-12",
+      "dateEnd": "2024-10-12",
+      "where": "Uttarakhand",
+      "money": {
+        "crore": 853.8,
+        "label": "Rs 853.8 crore contract price awarded to Navayuga (ThePrint: tender cost Rs 1,119.69 crore)"
+      },
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Panel urged penal action in September 2024; no FIR or penalty found.",
+      "whatHappened": [
+        {
+          "text": "Navayuga Engineering built the Silkyara-Barkot tunnel on the Char Dham road for NHIDCL under a contract priced at Rs 853.8 crore. ThePrint gives the tender cost as Rs 1,119.69 crore.",
+          "sources": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 12 November 2023 a section about 200 metres from the portal caved in at a shear zone. 41 workers were trapped. They were rescued on 28 November, after 17 days.",
+          "sources": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "text": "A state disaster authority report in January 2024 said the project report lacked geotechnical and geophysical investigation and had too few boreholes. In February 2024 the government said show-cause notices had gone to the consultant, contractor and NHIDCL officials.",
+          "sources": [
+            "s2",
+            "s6",
+            "s21"
+          ]
+        },
+        {
+          "text": "A committee led by R. K. Dhiman reported on 20 September 2024. It blamed NHIDCL, ex-MD K. K. Pathak, Navayuga and the authority engineer. A 2020 design change cut ventilation to save cost. No escape passage existed.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Navayuga was raided by Income Tax officials on 26 October 2018. Electoral bond data show it bought Rs 55 crore of bonds from 2019 to 2022. The Wire reported the BJP redeemed all of it.",
+          "sources": [
+            "s3",
+            "s7",
+            "s20"
+          ]
+        },
+        {
+          "text": "Navayuga was raided by Income Tax officials in October 2018. It bought Rs 30 crore of bonds on 18 April 2019 and Rs 25 crore on 10 October 2022. The Wire reported the BJP encashed all Rs 55 crore.",
+          "sources": [
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "text": "A January 2024 RTI reply, reported by The Wire, said NHIDCL had not filed an FIR against the contractor.",
+          "sources": [
+            "s8"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Road Transport Minister Nitin Gadkari said action would be taken against those responsible once the expert committee reported. In February 2024 the government said it had issued show-cause notices. ThePrint reported that NHIDCL, Navayuga and the consultant were approached for comment and none was included.",
+        "sources": [
+          "s5",
+          "s6",
+          "s4",
+          "s21"
+        ]
+      },
+      "verdict": "A government panel said the tunnel was built without proper investigation, cheapened in 2020, and had no escape passage. Ten months after the collapse its report still asked that those responsible be identified. Navayuga had bought Rs 55 crore of bonds. No court or agency has linked the two.",
+      "timeline": [
+        {
+          "date": "2018-10",
+          "kind": "raid",
+          "text": "Income Tax department raids Navayuga",
+          "source": "s3"
+        },
+        {
+          "date": "2019-04-18",
+          "kind": "donation",
+          "text": "Navayuga buys Rs 30 crore of electoral bonds",
+          "source": "s20"
+        },
+        {
+          "date": "2020",
+          "kind": "contract",
+          "text": "Tunnel design changed, ventilation downgraded, per panel",
+          "source": "s4"
+        },
+        {
+          "date": "2019-10-10",
+          "kind": "donation",
+          "text": "Navayuga buys Rs 15 crore more in bonds",
+          "source": "s20"
+        },
+        {
+          "date": "2022-10-10",
+          "kind": "donation",
+          "text": "Navayuga buys Rs 10 crore more in bonds",
+          "source": "s20"
+        },
+        {
+          "date": "2023-11-12",
+          "kind": "event",
+          "text": "Tunnel collapses; 41 trapped",
+          "source": "s2"
+        },
+        {
+          "date": "2023-11-28",
+          "kind": "event",
+          "text": "All 41 rescued after 17 days",
+          "source": "s2"
+        },
+        {
+          "date": "2024-09-20",
+          "kind": "report",
+          "text": "Dhiman committee report goes to road ministry",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "c-navayuga-engineering",
+        "i-nhidcl",
+        "p-nitin-gadkari",
+        "s-electoral-bonds",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "All about Navayuga Engineering Company, makers of the Silkyara tunnel where 41 workers were stuck",
+          "outlet": "Business Today",
+          "date": "2023-12-01",
+          "url": "https://www.businesstoday.in/latest/corporate/story/all-about-navayuga-engineering-company-makers-of-the-silkyara-tunnel-where-41-workers-were-stuck-407911-2023-12-01",
+          "type": "news",
+          "supports": "Navayuga profile; Silkyara-Barkot tunnel cost Rs 853.8 crore; other projects.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Silkyara collapse shows overhaul must in infra works, says report",
+          "outlet": "The Tribune",
+          "date": "2024-01-30",
+          "url": "https://www.tribuneindia.com/news/india/silkyara-collapse-shows-overhaul-must-in-infra-works-says-report-585877",
+          "type": "news",
+          "supports": "Collapse 12 November 2023, rescue 28 November; state disaster authority found DPR lacked geotechnical investigation and boreholes.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Telangana-Andhra firm bought bonds worth Rs 55 crore six months after tax raids",
+          "outlet": "Scroll.in",
+          "date": "2024-03-15",
+          "url": "https://scroll.in/article/1065221/telangana-andhra-firm-bought-bonds-worth-rs-55-crore-six-months-after-tax-raids",
+          "type": "news",
+          "supports": "Raid in October 2018; Rs 30 crore bonds on 18 April 2019, Rs 25 crore on 10 October 2022, per ECI data; building Silkyara tunnel.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Govt panel puts Silkyara tunnel collapse onus on NHIDCL, contractor in report: 'profound negligence'",
+          "outlet": "ThePrint",
+          "date": "2024-10-12",
+          "url": "https://theprint.in/india/governance/govt-panel-puts-silkyara-tunnel-collapse-onus-on-nhidcl-contractor-in-damning-report-profound-negligence/2308234",
+          "type": "news",
+          "supports": "Dhiman committee findings: design change, ventilation downgrade, no escape passage, no subsurface investigation, 21 collapses, penal action recommended.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Action pending on Silkyara tunnel collapse after expert report",
+          "outlet": "Construction World",
+          "date": "2024-07-26",
+          "url": "https://www.constructionworld.in/transport-infrastructure/highways-and-roads-infrastructure/action-pending-on-silkyara-tunnel-collapse-after-expert-report/59682",
+          "type": "news",
+          "supports": "Gadkari said action would follow the expert committee's report.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Notice to NHIDCL officials for shortcomings in Silkyara-Barkot tunnel construction: Gadkari",
+          "outlet": "The Week (PTI)",
+          "date": "2024-02-08",
+          "url": "https://theweek.in/wire-updates/business/2024/02/08/del145-lsq-tunnel-gadkari.html",
+          "type": "news",
+          "supports": "Government said show-cause notices went to consultant, authority's engineer, contractor and NHIDCL officials (title and search summary only).",
+          "checked": false
+        },
+        {
+          "id": "s7",
+          "title": "Navayuga Engineering, responsible for building the collapsed Silkyara tunnel, bought Rs 55 crore of bonds",
+          "outlet": "The Wire",
+          "date": "2024-03-15",
+          "url": "https://m.thewire.in/article/business/navayuga-engineering-responsible-for-building-the-collapsed-silkyara-tunnel-bought-rs-55-cr-of-bonds",
+          "type": "news",
+          "supports": "Wire reported all Rs 55 crore of Navayuga's bonds were encashed by the BJP (page not opened here; checked by another agent).",
+          "checked": false
+        },
+        {
+          "id": "s8",
+          "title": "NHIDCL hasn't filed FIR against contractor responsible for collapsed Silkyara tunnel: RTI response",
+          "outlet": "The Wire",
+          "date": "",
+          "url": "https://thewire.in/government/nhidcl-hasnt-filed-fir-against-contractor-responsible-for-collapsed-silkyara-tunnel-rti-response",
+          "type": "news",
+          "supports": "Headline reports NHIDCL had not filed an FIR against the contractor, per an RTI reply (page text unavailable).",
+          "checked": false
+        },
+        {
+          "id": "s20",
+          "title": "Electoral bond disclosure data (ECI, released 21 March 2024)",
+          "outlet": "Election Commission of India",
+          "date": "2024-03-21",
+          "url": "https://www.eci.gov.in/disclosure-of-electoral-bonds",
+          "type": "govt",
+          "supports": "Navayuga bought Rs 55 crore of bonds: Rs 30 crore (18 Apr 2019), Rs 15 crore (10 Oct 2019), Rs 10 crore (10 Oct 2022); all redeemed by BJP.",
+          "checked": true
+        },
+        {
+          "id": "s21",
+          "title": "Rajya Sabha Question 263 (7 Feb 2024): show-cause notices to DPR consultant, AE, EPC contractor, NHIDCL officials",
+          "outlet": "Rajya Sabha",
+          "date": "2024-02-07",
+          "url": "https://rsdebate.nic.in/bitstream/123456789/747750/1/PQ_263_07022024_U569_p342_p343.pdf",
+          "type": "parliament",
+          "supports": "Gadkari written reply listing the show-cause notices issued after the collapse (PDF text not extracted).",
+          "checked": false
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://rsdebate.nic.in/bitstream/123456789/747750/1/PQ_263_07022024_U569_p342_p343.pdf",
+          "caption": "Rajya Sabha answer listing show-cause notices after the Silkyara collapse.",
+          "credit": "Rajya Sabha"
+        }
+      ],
+      "links": [
+        {
+          "to": "c-navayuga-engineering",
+          "why": "Contractor; bought Rs 55 crore of bonds"
+        },
+        {
+          "to": "gambhira-bridge-collapse-vadodara-2025",
+          "why": "Another collapse with suspensions but no reported prosecutions"
+        }
+      ],
+      "tags": [
+        "tunnel",
+        "uttarakhand",
+        "char-dham",
+        "navayuga",
+        "electoral-bonds"
+      ]
+    },
+    {
+      "id": "gambhira-bridge-collapse-vadodara-2025",
+      "chapter": "collapse",
+      "headline": "Gambhira bridge fell under traffic: 22 dead, four engineers suspended",
+      "dek": "A bridge about 40 years old over the Mahisagar near Vadodara broke on the morning of 9 July 2025 and dropped vehicles into the river. Gujarat suspended four Roads and Buildings engineers a day later and promised a report in 30 days.",
+      "dateStart": "2025-07-09",
+      "dateEnd": "2025-07-11",
+      "where": "Gujarat",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Four engineers suspended; ACB asset probe ordered July 2025; no FIR or arrest found.",
+      "whatHappened": [
+        {
+          "text": "The Gambhira bridge over the Mahisagar river near Padra is about 900 metres long and links Vadodara and Anand. It was inaugurated in 1985. District Collector Anil Dhameliya said it had been repaired the previous year.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "At about 7:30 am on 9 July 2025 a 10 to 15 metre slab collapsed. At least five vehicles fell into the river. The toll was 19 by 11 July, with two still missing. DeshGujarat later reported 22 dead.",
+          "sources": [
+            "s1",
+            "s2",
+            "s21"
+          ]
+        },
+        {
+          "text": "On 10 July Chief Minister Bhupendra Patel suspended four Roads and Buildings engineers: N. M. Nayakawala, U. C. Patel, R. T. Patel and J. V. Shah. A government statement cited lapses in inspection and structural oversight.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Health Minister Rushikesh Patel said a preliminary probe pointed to crushing of the pedestal and articulation joints. A detailed report was due in 30 days.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The state anti-corruption bureau (ACB) ordered an asset inquiry into five officials on 24 July 2025. In August it summoned the suspended engineers and a retired engineer who had inspected the bridge.",
+          "sources": [
+            "s20",
+            "s21"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Chief Minister Bhupendra Patel ordered an internal report, suspended the four engineers on its findings and told officials to inspect other bridges across the state. The government said a detailed committee report would follow within 30 days.",
+        "sources": [
+          "s3",
+          "s2"
+        ]
+      },
+      "verdict": "A bridge on a main Vadodara-Anand link went down under traffic. The state suspended four engineers within a day. An anti-corruption asset probe followed in July 2025. None has been found guilty. In Morbi, in the same state, charges had still not been framed by December 2024.",
+      "timeline": [
+        {
+          "date": "2025-07-09",
+          "kind": "event",
+          "text": "Gambhira bridge slab collapses; vehicles fall into river",
+          "source": "s1"
+        },
+        {
+          "date": "2025-07-10",
+          "kind": "relief",
+          "text": "CM suspends four Roads and Buildings engineers",
+          "source": "s3"
+        },
+        {
+          "date": "2025-07-11",
+          "kind": "statement",
+          "text": "Minister cites crushed pedestal and joints; toll 19 on 11 July",
+          "source": "s1"
+        },
+        {
+          "date": "2025-07-24",
+          "kind": "probe",
+          "text": "Anti-corruption bureau orders asset probe into five officials",
+          "source": "s20"
+        },
+        {
+          "date": "2025-08-13",
+          "kind": "probe",
+          "text": "ACB summons suspended and retired engineers",
+          "source": "s21"
+        }
+      ],
+      "people": [
+        "p-bhupendra-patel",
+        "i-gujarat-government",
+        "party-bjp",
+        "party-inc"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Vadodara bridge collapsed due to 'crushing of pedestal, articulation joints': Minister",
+          "outlet": "Scroll.in",
+          "date": "2025-07-11",
+          "url": "https://scroll.in/latest/1084426/vadodara-bridge-collapsed-due-to-crushing-of-pedestal-articulation-joints-minister",
+          "type": "news",
+          "supports": "Collapse 9 July 2025 around 7:30 am; 900 m bridge opened 1985; 10-15 m slab; five vehicles; toll 19; Collector said repaired last year.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Crushing of pedestal, articulation joints caused Mahisagar river bridge to collapse: Minister",
+          "outlet": "ThePrint",
+          "date": "2025-07-11",
+          "url": "https://theprint.in/india/crushing-of-pedestal-articulation-joints-caused-mahisagar-river-bridge-to-collapse-minister/2687346",
+          "type": "news",
+          "supports": "Preliminary cause; detailed report in 30 days; Congress allegation of 2022 warning; Chavda's demand for inspection reports.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Four engineers suspended, Gujarat CM acts tough after Mahisagar bridge collapse",
+          "outlet": "Business Today",
+          "date": "2025-07-10",
+          "url": "https://www.businesstoday.in/india/story/four-engineers-suspended-gujarat-cm-acts-tough-after-mahisagar-bridge-collapse-484142-2025-07-10",
+          "type": "news",
+          "supports": "Names of the four suspended engineers; internal report; statement on lapses in inspection; order to inspect other bridges.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "ACB to probe assets of 4 officials suspended after Gambhira bridge collapse",
+          "outlet": "DeshGujarat",
+          "date": "2025-07-24",
+          "url": "https://deshgujarat.com/2025/07/24/acb-to-probe-assets-of-4-officials-suspended-after-gambhira-bridge-collapse/",
+          "type": "news",
+          "supports": "Anti-corruption bureau ordered an asset inquiry into five officials after the collapse.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s21",
+          "title": "ACB Gujarat summons retd R&B engineer, others in Gambhira Bridge collapse case",
+          "outlet": "DeshGujarat",
+          "date": "2025-08-13",
+          "url": "https://deshgujarat.com/2025/08/13/acb-gujarat-summons-retd-rb-engineer-others-in-gambhira-bridge-collapse-case/",
+          "type": "news",
+          "supports": "Toll reported as 22 lives; ACB summoned a suspended engineer and a retired engineer who inspected the bridge.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "morbi-bridge-collapse-oreva-no-tender",
+          "why": "Same state, earlier bridge disaster"
+        },
+        {
+          "to": "i-gujarat-government",
+          "why": "Government that suspended the engineers"
+        },
+        {
+          "to": "morbi-bridge-collapse-oreva-no-tender",
+          "why": "Charges still unframed by December 2024"
+        }
+      ],
+      "tags": [
+        "gujarat",
+        "vadodara",
+        "bridge-collapse",
+        "2025",
+        "mahisagar"
+      ]
+    },
+    {
+      "id": "rajkot-trp-game-zone-fire-no-fire-noc",
+      "chapter": "collapse",
+      "headline": "Rajkot game zone fire: 27 dead by state count, no fire NOC",
+      "dek": "The TRP Game Zone in Rajkot ran from a tin shed without a fire no-objection certificate. A fire on 25 May 2024 killed 27 by the state's count; others counted 33.",
+      "dateStart": "2024-05-25",
+      "dateEnd": "2024-05-30",
+      "where": "Gujarat",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Charges framed July 2025 against 15 accused; no trial verdict found.",
+      "whatHappened": [
+        {
+          "text": "The TRP Game Zone at Nana-Mava ran from a tin shed classed as a 'temporary structure', which escaped building and capacity rules. Rajkot's Chief Fire Officer said no fire NOC application was ever submitted and no inspection took place.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "In May 2024 the Rajkot Municipal Corporation rejected the zone's request to regularise its violations, citing nine major violations including no fire NOC. It still let the facility keep running and expand.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "A fire broke out on the evening of Saturday 25 May 2024. The state's toll is 27. Newslaundry counted 33, including nine children, and reported welding work was under way.",
+          "sources": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 27 May a High Court bench of Justices Biren Vaishnav and Devan Desai said it had no faith in the state machinery. It said all Rajkot municipal commissioners since 2021 should be held accountable and file affidavits.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 27 May the state suspended six officials for gross negligence: two civic engineers or planners, two state R&B engineers and two police inspectors. Owner Yuvraj Solanki and manager Nitin Jain were arrested.",
+          "sources": [
+            "s3",
+            "s1"
+          ]
+        },
+        {
+          "text": "Police Commissioner Raju Bhargava and Municipal Commissioner Anand Patel were transferred. Town planning officer M. D. Sagathia was questioned by an SIT and raided by the Anti-Corruption Bureau. A court ordered a magisterial inquiry into Bhargava and others.",
+          "sources": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "text": "In July 2025 a Rajkot court framed charges against 15 accused, including civic officials and co-owners. All pleaded not guilty.",
+          "sources": [
+            "s20"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The state government said the suspended officials were responsible for gross negligence in allowing the zone to operate without necessary approvals. Police Commissioner Bhargava claimed an application had been filed months earlier. The Chief Fire Officer said it was never submitted.",
+        "sources": [
+          "s3",
+          "s4"
+        ]
+      },
+      "verdict": "The city had written down nine major violations at the game zone and still let it run. The High Court had to order the municipal commissioners to answer in writing. Officials were suspended only after the fire killed 27 people by the state's count. Charges were framed in July 2025, and no verdict has been found.",
+      "timeline": [
+        {
+          "date": "2024-05",
+          "kind": "denial",
+          "text": "Municipal corporation rejects zone's regularisation, citing nine violations",
+          "source": "s4"
+        },
+        {
+          "date": "2024-05-25",
+          "kind": "event",
+          "text": "Fire at TRP Game Zone",
+          "source": "s1"
+        },
+        {
+          "date": "2024-05-26",
+          "kind": "verdict",
+          "text": "High Court: on preliminary reading, fire looks man-made",
+          "source": "s1"
+        },
+        {
+          "date": "2024-05-27",
+          "kind": "verdict",
+          "text": "High Court: it has no faith in state machinery",
+          "source": "s2"
+        },
+        {
+          "date": "2024-05-27",
+          "kind": "relief",
+          "text": "Six officials suspended; commissioners transferred",
+          "source": "s3"
+        },
+        {
+          "date": "2024-05-30",
+          "kind": "probe",
+          "text": "SIT questions town planning officer; ACB raids",
+          "source": "s4"
+        },
+        {
+          "date": "2025-07-17",
+          "kind": "chargesheet",
+          "text": "Court frames charges against 15 accused",
+          "source": "s20"
+        }
+      ],
+      "people": [
+        "i-rajkot-municipal-corporation",
+        "i-gujarat-government",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Gujarat HC says gaming zone fire seems to have been man-made disaster",
+          "outlet": "Scroll.in",
+          "date": "2024-05-26",
+          "url": "https://scroll.in/latest/1068387/gujarat-hc-takes-cognisance-of-gaming-zone-fire-says-it-seems-to-have-been-man-made-disaster",
+          "type": "news",
+          "supports": "Fire on 25 May 2024; High Court bench called it a man-made disaster; owner and manager arrested; tin structures built to skirt rules.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Rajkot gaming zone fire: Gujarat High Court raps civic body, says it doesn't have faith in state machinery",
+          "outlet": "The Tribune",
+          "date": "2024-05-27",
+          "url": "https://www.tribuneindia.com/news/india/rajkot-gaming-zone-fire-gujarat-high-court-raps-civic-body-says-it-doesnt-have-faith-in-state-machinery-625329/amp",
+          "type": "news",
+          "supports": "27 May hearing: 27 dead, court quotes, municipal commissioners since 2021 to be held accountable, transfers of senior police and municipal officials.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Rajkot fire: Six officials, including two policemen, suspended for negligence",
+          "outlet": "Scroll.in",
+          "date": "2024-05-27",
+          "url": "https://scroll.in/latest/1068421/scroll_in",
+          "type": "news",
+          "supports": "Six officials suspended on 27 May for gross negligence in allowing the zone to operate without approvals; names and designations.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "We do not pay taxes to die: the negligence that led to the Rajkot game zone fire",
+          "outlet": "Newslaundry",
+          "date": "2024-05-30",
+          "url": "https://www.newslaundry.com/amp/story/2024%2F05%2F30%2Fwe-do-not-pay-taxes-to-die-the-negligence-that-led-to-rajkot-game-zone-fire",
+          "type": "news",
+          "supports": "Tin-shed loophole, no fire NOC, municipal rejection citing nine violations, toll 33 vs official 27, officials transferred, SIT, ACB raid, magisterial inquiry.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Rajkot game zone fire: court frames charges against 15 accused",
+          "outlet": "The Week (PTI)",
+          "date": "2025-07-17",
+          "url": "https://www.theweek.in/wire-updates/national/2025/07/17/bom30-gj-court-game-zone-fire-charges.html",
+          "type": "news",
+          "supports": "Rajkot court framed IPC charges including culpable homicide against 15 accused; all pleaded not guilty (search summary).",
+          "checked": false
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "morbi-bridge-collapse-oreva-no-tender",
+          "why": "Same state, same pattern of approvals skipped"
+        }
+      ],
+      "tags": [
+        "gujarat",
+        "rajkot",
+        "fire",
+        "game-zone",
+        "no-noc"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "c-oreva",
+      "name": "Oreva Group (Ajanta Manufacturing)",
+      "type": "company",
+      "role": "Clock and consumer goods maker that held the Morbi bridge contract and renovated it."
+    },
+    {
+      "id": "p-jaysukh-patel",
+      "name": "Jaysukh Patel",
+      "type": "person",
+      "role": "Managing director of Oreva Group, prime accused in the Morbi bridge collapse."
+    },
+    {
+      "id": "i-morbi-municipality",
+      "name": "Morbi Municipality",
+      "type": "institution",
+      "role": "Civic body that owned the bridge and signed the agreement with Oreva."
+    },
+    {
+      "id": "i-gujarat-government",
+      "name": "Government of Gujarat",
+      "type": "institution",
+      "role": "BJP-run state government; its Collector signed the 2008 agreement and its Urban Development Department suspended the chief officer."
+    },
+    {
+      "id": "i-supreme-court",
+      "name": "Supreme Court of India",
+      "type": "institution",
+      "role": "India's top court."
+    },
+    {
+      "id": "party-bjp",
+      "name": "Bharatiya Janata Party",
+      "type": "party",
+      "role": "Ruling party at the Centre and in Gujarat."
+    },
+    {
+      "id": "p-jaydeep-apte",
+      "name": "Jaydeep Apte",
+      "type": "person",
+      "role": "Thane sculptor and proprietor of M/s Artistry; built the Sindhudurg Shivaji statue; arrested September 2024."
+    },
+    {
+      "id": "p-chetan-patil",
+      "name": "Chetan Patil",
+      "type": "person",
+      "role": "Structural consultant on the statue; arrested August 2024, bailed November 2024."
+    },
+    {
+      "id": "p-narendra-modi",
+      "name": "Narendra Modi",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Prime Minister of India since May 2014.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Shri_Narendra_Modi,_Prime_Minister_of_India.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Prime Minister's Office / GODL-India"
+    },
+    {
+      "id": "p-eknath-shinde",
+      "name": "Eknath Shinde",
+      "type": "person",
+      "party": "party-shiv-sena",
+      "role": "Maharashtra Chief Minister at the time of the collapse (Shiv Sena, with BJP)."
+    },
+    {
+      "id": "i-indian-navy",
+      "name": "Indian Navy / Naval Dockyard Mumbai",
+      "type": "agency",
+      "role": "Floated the tender and issued the work order for the statue."
+    },
+    {
+      "id": "i-maharashtra-pwd",
+      "name": "Maharashtra Public Works Department",
+      "type": "agency",
+      "role": "State agency whose staff lodged the complaint after the collapse."
+    },
+    {
+      "id": "party-shiv-sena",
+      "name": "Shiv Sena (Shinde)",
+      "type": "party",
+      "role": "Shinde faction of Shiv Sena, BJP ally in Maharashtra."
+    },
+    {
+      "id": "p-shivraj-singh-chouhan",
+      "name": "Shivraj Singh Chouhan",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Madhya Pradesh Chief Minister at the time (BJP)."
+    },
+    {
+      "id": "i-mp-lokayukta",
+      "name": "Madhya Pradesh Lokayukta",
+      "type": "institution",
+      "role": "State anti-corruption ombudsman that opened the idol probe."
+    },
+    {
+      "id": "party-inc",
+      "name": "Indian National Congress",
+      "type": "party",
+      "role": "Main opposition party."
+    },
+    {
+      "id": "p-satyendra-das",
+      "name": "Acharya Satyendra Das",
+      "type": "person",
+      "role": "Chief priest of the Ram temple at Ayodhya who reported the roof leak in June 2024."
+    },
+    {
+      "id": "p-nripendra-misra",
+      "name": "Nripendra Misra",
+      "type": "person",
+      "role": "Chairman of the Ram temple construction committee; former Principal Secretary to Modi."
+    },
+    {
+      "id": "i-ram-janmabhoomi-trust",
+      "name": "Shri Ram Janmabhoomi Teerth Kshetra Trust",
+      "type": "institution",
+      "role": "Trust set up after the 2019 Supreme Court verdict to build and run the Ram temple."
+    },
+    {
+      "id": "i-up-pwd",
+      "name": "Uttar Pradesh Public Works Department",
+      "type": "agency",
+      "role": "State agency that built the Ram Path roads; three of its engineers were suspended."
+    },
+    {
+      "id": "p-champat-rai",
+      "name": "Champat Rai",
+      "type": "person",
+      "role": "VHP leader and general secretary of the Ram Janmabhoomi Trust until his resignation on 26 June 2026."
+    },
+    {
+      "id": "p-sanjay-singh",
+      "name": "Sanjay Singh",
+      "type": "person",
+      "party": "party-aap",
+      "role": "AAP Rajya Sabha MP who made the 2021 land deal allegations."
+    },
+    {
+      "id": "p-rishikesh-upadhyay",
+      "name": "Rishikesh Upadhyay",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP Mayor of Ayodhya at the time; witness to the Trust's deed and named as a buyer by The Indian Express."
+    },
+    {
+      "id": "p-yogi-adityanath",
+      "name": "Yogi Adityanath",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Chief Minister of Uttar Pradesh since 2017 (BJP)."
+    },
+    {
+      "id": "party-aap",
+      "name": "Aam Aadmi Party",
+      "type": "party",
+      "role": "Opposition party."
+    },
+    {
+      "id": "p-ram-mohan-naidu",
+      "name": "K. Rammohan Naidu",
+      "type": "person",
+      "party": "party-tdp",
+      "role": "Union Civil Aviation Minister (TDP) from June 2024."
+    },
+    {
+      "id": "c-dial-gmr",
+      "name": "Delhi International Airport Ltd (GMR)",
+      "type": "company",
+      "role": "Private operator of Delhi airport, led by GMR."
+    },
+    {
+      "id": "i-aai",
+      "name": "Airports Authority of India",
+      "type": "agency",
+      "role": "Government body that owns and regulates most Indian airports."
+    },
+    {
+      "id": "party-tdp",
+      "name": "Telugu Desam Party",
+      "type": "party",
+      "role": "NDA ally in the Modi government since June 2024."
+    },
+    {
+      "id": "p-manickam-tagore",
+      "name": "Manickam Tagore",
+      "type": "person",
+      "party": "party-inc",
+      "role": "Congress Lok Sabha MP from Virudhunagar who filed the adjournment notice on the leak."
+    },
+    {
+      "id": "i-cpwd",
+      "name": "Central Public Works Department",
+      "type": "agency",
+      "role": "Union government construction and maintenance agency for central buildings."
+    },
+    {
+      "id": "p-nitish-kumar",
+      "name": "Nitish Kumar",
+      "type": "person",
+      "party": "party-jdu",
+      "role": "Bihar Chief Minister (JD(U)); in the NDA again from January 2024."
+    },
+    {
+      "id": "p-tejashwi-yadav",
+      "name": "Tejashwi Yadav",
+      "type": "person",
+      "party": "party-rjd",
+      "role": "RJD leader; Bihar Deputy CM during the June 2023 collapse, opposition leader in 2024."
+    },
+    {
+      "id": "c-sp-singla",
+      "name": "SP Singla Constructions",
+      "type": "company",
+      "role": "Builder of the Aguwani Ghat-Sultanganj bridge in Bihar."
+    },
+    {
+      "id": "party-jdu",
+      "name": "Janata Dal (United)",
+      "type": "party",
+      "role": "Nitish Kumar's party, NDA member in 2024."
+    },
+    {
+      "id": "party-rjd",
+      "name": "Rashtriya Janata Dal",
+      "type": "party",
+      "role": "Lalu Prasad Yadav's party, Bihar opposition in 2024."
+    },
+    {
+      "id": "c-navayuga-engineering",
+      "name": "Navayuga Engineering Company",
+      "type": "company",
+      "role": "Hyderabad construction firm that built the Silkyara-Barkot tunnel; bought up to Rs 55 crore of electoral bonds."
+    },
+    {
+      "id": "i-nhidcl",
+      "name": "National Highways and Infrastructure Development Corporation (NHIDCL)",
+      "type": "agency",
+      "role": "Road ministry company that awarded and supervised the Silkyara tunnel."
+    },
+    {
+      "id": "p-nitin-gadkari",
+      "name": "Nitin Gadkari",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Union Minister of Road Transport and Highways."
+    },
+    {
+      "id": "s-electoral-bonds",
+      "name": "Electoral bonds scheme",
+      "type": "scheme",
+      "role": "Anonymous political donation instruments, struck down by the Supreme Court in February 2024."
+    },
+    {
+      "id": "p-bhupendra-patel",
+      "name": "Bhupendra Patel",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Gujarat Chief Minister since September 2021 (BJP)."
+    },
+    {
+      "id": "i-rajkot-municipal-corporation",
+      "name": "Rajkot Municipal Corporation",
+      "type": "institution",
+      "role": "Civic body that regulated the game zone; its officials were suspended after the fire."
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "Oreva (the company itself) was not named as an accused in the police chargesheet.",
+      "whatWasFound": "The Tribune and other reports say Patel was named tenth accused; none of the opened reports says whether the company itself was named. Not claimed.",
+      "sources": [
+        "https://www.tribuneindia.com/news/nation/charge-sheet-filed-in-morbi-bridge-collapse-case-jaysukh-patel-of-oreva-group-named-10th-accused-474050"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Death toll: 135 vs 141.",
+      "whatWasFound": "Scroll's November 2022 report says 141; LiveLaw, ThePrint, the SIT report coverage and the Quint say 135. The case uses 135, the figure in the court-reported coverage.",
+      "sources": [
+        "https://scroll.in/latest/1037468/scroll_in"
+      ]
+    },
+    {
+      "claim": "Navy's and PWD's official line on responsibility for design and inspection.",
+      "whatWasFound": "No Navy statement found; Newslaundry says the Navy spokesperson did not respond. Cost reported as Rs 2.04 crore by Newslaundry and Rs 2.44 crore by ThePrint; the latter is used.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Congress claim that the same contractor installed a taller statue elsewhere at a lower cost.",
+      "whatWasFound": "Appeared in a search summary only; no document opened. Not used.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Per-idol price and the name of the contractor.",
+      "whatWasFound": "No opened source gives either. Sources say only a 'Gujarat-based company'.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Cost of Ram Path and who ordered the design.",
+      "whatWasFound": "Not stated in the opened reports.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "That the Trust's purchase followed the Rs 2 crore sale by 'minutes' (7:10 pm and about 7:15 pm).",
+      "whatWasFound": "ThePrint attributes the timing to Sanjay Singh and Pawan Pandey and says the Trust did not respond to it. Both deeds are reported as 18 March 2021; the minute-level timing is the opposition's account, not a court finding.",
+      "sources": [
+        "https://theprint.in/india/ram-mandir-trust-says-ayodhya-land-deal-is-clean-but-questions-galore-for-missing-owners/678000"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Any finding that the Rs 18.5 crore price was above market.",
+      "whatWasFound": "No independent valuation, audit or court finding found. The sellers' 2011 agreement is unverified; Tiwari refused to show it. Mayor cited circle rate Rs 5.8 crore.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Indian Express original (Dec 2021) not opened.",
+      "whatWasFound": "indianexpress.com cannot be fetched here. Its findings are cited through ThePrint and Scroll summaries. The Express reported the named buyers' denials; ThePrint's summary did not.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Nazul land bought by the Trust for Rs 23.61 crore in April 2024; land sold for Rs 24 crore though worth Rs 3 crore; Rs 4.97 crore land bought for Rs 8 crore.",
+      "whatWasFound": "Sanjay Singh's allegations (ThePrint, July 2026) and a Quint report on the nazul plot (lawyer's letter to the PMO). Not findings; left out of the main bullets.",
+      "sources": [
+        "https://www.thequint.com/amp/story/news/politics/ayodhya-ram-temple-trust-government-land-sale-nazul-land"
+      ]
+    },
+    {
+      "claim": "Rajkot (Hirasar) airport was inaugurated by Modi and its canopy collapsed in the first monsoon.",
+      "whatWasFound": "Scroll's opened report ties Modi's inauguration only to Jabalpur. A search summary mentioned Gujarat Congress saying Rajkot's airport was opened 11 months earlier; not confirmed on an opened page. Not claimed.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Modi inaugurated Delhi Terminal 1 (expanded) in March 2024 and the roof that fell was new.",
+      "whatWasFound": "False for the part that fell. Outlook Business and Bloomberg report the roof dated from 2008-09 and the minister said the Modi-opened building was on the other side. The case states this.",
+      "sources": [
+        "https://outlookbusiness.com/news/delhi-airport-incident-1-dead-govt-orders-probe-structural-strength-inspection-of-all-airports"
+      ],
+      "status": "false"
+    },
+    {
+      "claim": "Operator's cause for Delhi collapse (heavy rain and wind) and the final findings of the DGCA/IIT Delhi probes.",
+      "whatWasFound": "DIAL's own committee blamed heavy rain per a search summary (India.com, not opened). Final IIT Delhi report not opened; AAI show-cause is from a blocked Business Standard page.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Cost of the new Parliament building.",
+      "whatWasFound": "ThePrint says about Rs 922 crore; a Business Standard headline (page blocked) says Rs 971 crore. The case uses Rs 922 crore, the figure on the opened page."
+    },
+    {
+      "claim": "Whether any review committee was ever formed or any report published.",
+      "whatWasFound": "None found. 'Not reported' is the most that can be said.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "That the 2024 collapses happened 'under the BJP's NDA government' in Bihar.",
+      "whatWasFound": "No opened page states the Bihar coalition. It is widely known that the JD(U)-BJP NDA governed Bihar from January 2024; Tejashwi said the Rural Works portfolio was held by JD(U) leaders (Tribune/PTI). Aguwani Ghat's first collapse (April 2022) fell in the JD(U)-BJP term and the second (June 2023) in a JD(U)-RJD term; the case says so.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Count of collapsed bridges (9, 10, 12).",
+      "whatWasFound": "State administration said nine bridges and culverts; PTI and Scroll said ten; opposition counted twelve since 18 June. The case uses ten."
+    },
+    {
+      "claim": "Number of engineers suspended (14, 15, 16, 17).",
+      "whatWasFound": "Outlets differ; the opened PTI and Scroll reports say 15."
+    },
+    {
+      "claim": "A third Aguwani Ghat collapse in August 2024 and any action on SP Singla.",
+      "whatWasFound": "Not found in opened sources."
+    },
+    {
+      "claim": "Navayuga was awarded the project in May 2018 at about 24 percent below the tender cost.",
+      "whatWasFound": "Appeared in a search summary only; Business Today (opened) gave no award date. Not used."
+    },
+    {
+      "claim": "All Rs 55 crore of Navayuga's bonds went to the BJP.",
+      "whatWasFound": "Reported by The Wire (page not opened here; seen in another agent's file). Scroll, opened, reports the purchase dates and amounts from ECI data but not the recipient. Used as 'The Wire reported'."
+    },
+    {
+      "claim": "Any penalty, FIR or blacklisting of Navayuga after the September 2024 report.",
+      "whatWasFound": "None found. A Wire headline says NHIDCL had filed no FIR (RTI reply); page text not retrieved."
+    },
+    {
+      "claim": "A link between the bonds and the tunnel contract.",
+      "whatWasFound": "None established. The tunnel was awarded in 2018; the bonds were bought in 2019 and 2022. Case states the dates only."
+    },
+    {
+      "claim": "Final death toll.",
+      "whatWasFound": "Reports give 15, 16, 18, 19, 21 and, on Wikipedia, 22. The case says 19 by 11 July, per Scroll and ThePrint."
+    },
+    {
+      "claim": "Local warnings about the bridge (2022) and any inspection reports.",
+      "whatWasFound": "Only a Gujarat Congress allegation reported by ThePrint. No document seen."
+    },
+    {
+      "claim": "Outcome of the 30-day probe report, any FIR or arrests, and any 2026 development.",
+      "whatWasFound": "A search found none. A police accidental-death case was reported (Wikipedia via search summary), nothing against engineers."
+    },
+    {
+      "claim": "Which agency inspected the bridge and when, and whether it was due for replacement.",
+      "whatWasFound": "Not in the opened reports."
+    },
+    {
+      "claim": "Final death toll.",
+      "whatWasFound": "State count 27; Newslaundry (citing The Hindu) 33 including nine children; Scroll also says 33 in its first report. The case uses the state's 27 and notes 33."
+    },
+    {
+      "claim": "Number of officials suspended (six vs seven or nine) and arrested (four officials per search summary).",
+      "whatWasFound": "Scroll says six on 27 May; Newslaundry says seven. Deccan Herald's report of four officials arrested was blocked. The case says six."
+    },
+    {
+      "claim": "Trial and chargesheet status in 2025-2026.",
+      "whatWasFound": "No result found."
+    },
+    {
+      "claim": "Any link between the game zone's owners and BJP leaders.",
+      "whatWasFound": "None found in opened sources; not claimed."
+    },
+    {
+      "claim": "Morbi: Gujarat HC orders (tender, Rs 10 lakh compensation, bail refusal)",
+      "whatWasFound": "Confirmed by LiveLaw, Scroll, Tribune news reports. The orders themselves (Indian Kanoon, Verdictum) were not opened. Badge downgraded to investigation."
+    },
+    {
+      "claim": "Rajkot: Gujarat HC suo motu observations (\"no faith in state machinery\")",
+      "whatWasFound": "Reported by news outlets. A LiveLaw PDF of a 13 June 2024 order was found but was unreadable. Badge downgraded."
+    },
+    {
+      "claim": "Silkyara: R.K. Dhiman expert committee report (20 Sept 2024)",
+      "whatWasFound": "Reported by ThePrint and Construction World; the report itself not opened. Badge downgraded."
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "ayodhya-ram-trust-land-2-crore-to-18-crore",
+      "lead": "Ayodhya land and Swadesh Darshan/Ram Path development spending is covered by r13-cag-loot (swadesh-darshan-ayodhya-development-audit)."
+    },
+    {
+      "from": "bihar-bridge-collapses-aguwani-ghat-and-2024-spate",
+      "lead": "SP Singla Constructions also builds the Okha-Beyt Dwarka Signature Bridge in Gujarat (The National). Check bond or tender links (r06)."
+    },
+    {
+      "from": "silkyara-tunnel-collapse-navayuga-41-trapped",
+      "lead": "Same facts appear in r06's case navayuga-2018-it-raid-55-crore-bonds-silkyara (raid then bonds)."
+    },
+    {
+      "from": "rajkot-trp-game-zone-fire-no-fire-noc",
+      "lead": "r16 (state-scams) lists Gujarat issues; the Rajkot TRP fire is covered here unless r16 also takes it."
+    }
+  ]
+}

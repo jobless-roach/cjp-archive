@@ -1,0 +1,2372 @@
+{
+  "agent": "r04-agency-delhi",
+  "generatedAt": "2026-12-07",
+  "cases": [
+    {
+      "id": "ed-politicians-95-percent-opposition",
+      "chapter": "agency-raj",
+      "headline": "Indian Express tally: 115 of 121 ED-probed politicians were opposition",
+      "dek": "An Indian Express tally to September 2022 found 115 of 121 prominent politicians probed by the ED were from opposition parties. Reuters counted nearly 150 opposition politicians by March 2024. The government keeps no party-wise data.",
+      "dateStart": "2014",
+      "dateEnd": "2025-12",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "No party-wise government data exists; the tallies are press counts.",
+      "whatHappened": [
+        {
+          "text": "The Indian Express counted 121 prominent politicians probed by the ED since 2014. At least 115 (about 95%) were opposition. Article 14 reports this tally from the paper's September 2022 analysis.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "It also counted CBI probes. Under Modi it found at least 124 leaders facing CBI action, 118 of them opposition. Under the UPA it counted 72, of whom 43 (about 60%) were opposition. The Quint reported this.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "In March 2024 Reuters counted nearly 150 opposition politicians summoned, questioned, raided or arrested by the ED since 2014.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "In 2025 the Finance Ministry told the Rajya Sabha the ED registered 193 cases against current and former MPs, MLAs, MLCs and party functionaries. It keeps no state-wise data.",
+          "sources": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "text": "Outlook reported in December 2025 that the ministry keeps no breakdown of these cases by party, ruling or opposition. The only party-wise counts therefore come from newspapers.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "In February 2026 a Delhi court discharged Kejriwal, Sisodia and Kavitha in the CBI liquor case. The court found no overarching conspiracy.",
+          "sources": [
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The government's position, as reported, is that the ED does not act on party lines. The Finance Ministry says it keeps no party-wise or state-wise breakdown of these cases.",
+        "sources": [
+          "s4",
+          "s5"
+        ]
+      },
+      "verdict": "The only party-wise counts are press tallies: the Indian Express put opposition at about 95% of those probed. The government keeps no party-wise record.",
+      "timeline": [
+        {
+          "date": "2022-09",
+          "kind": "report",
+          "text": "Indian Express tally: 115 of 121 ED-probed politicians are opposition.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-09-22",
+          "kind": "report",
+          "text": "Quint reports CBI tally: 118 of 124 leaders under NDA were opposition.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-03-22",
+          "kind": "report",
+          "text": "Reuters counts nearly 150 opposition politicians probed by the ED.",
+          "source": "s3"
+        },
+        {
+          "date": "2025-12-01",
+          "kind": "report",
+          "text": "Outlook: Finance Ministry keeps no party breakdown of ED cases.",
+          "source": "s5"
+        },
+        {
+          "date": "2026-02-27",
+          "kind": "relief",
+          "text": "Delhi court discharges Kejriwal, Sisodia and Kavitha in CBI case.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "p-pankaj-chaudhary",
+        "p-rahul-navin",
+        "i-ed",
+        "i-cbi",
+        "i-finance-ministry",
+        "party-bjp",
+        "party-inc",
+        "party-tmc"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "'Crossing all limits': court criticism of ED grows as Supreme Court reconsiders sweeping powers",
+          "outlet": "Article 14",
+          "date": "2025-09",
+          "url": "https://tribe.article-14.com/post/-crossing-all-limits-court-criticism-of-ed-grows-as-supreme-court-reconsiders-sweeping-powers-it-granted-68d363275995e",
+          "type": "investigation",
+          "supports": "Reports the Indian Express September 2022 tally: 121 politicians probed by ED since 2014, at least 115 from opposition.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "CBI, ED investigations: a look at BJP leaders under central agencies' scanner",
+          "outlet": "The Quint",
+          "date": "2022-09-22",
+          "url": "https://www.thequint.com/amp/story/news/politics/cbi-ed-investigation-bjp-leaders-under-agencies-scanner",
+          "type": "news",
+          "supports": "Reports Indian Express CBI figures: 124 leaders under NDA, 118 opposition; UPA 72 leaders, 43 opposition.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Modi's opponents face raids and arrests before India's election (Reuters, via Dawn)",
+          "outlet": "Reuters",
+          "date": "2024-03-22",
+          "url": "https://www.dawn.com/news/1823159",
+          "type": "international",
+          "supports": "Reuters data: nearly 150 opposition politicians summoned, questioned, raided or arrested by ED since 2014; four from BJP.",
+          "checked": true,
+          "archiveUrl": "https://web.archive.org/web/20251206205330/https://www.dawn.com/news/1823159"
+        },
+        {
+          "id": "s4",
+          "title": "ED filed 193 cases against serving, ex-politicians; secured 2 convictions: Govt in Parl",
+          "outlet": "ThePrint / PTI",
+          "date": "2025-03-19",
+          "url": "https://theprint.in/india/ed-filed-193-cases-against-serving-ex-politicians-secured-2-convictions-govt-in-parl/2554956/",
+          "type": "news",
+          "supports": "ThePrint/PTI report of the Rajya Sabha reply of 18 March 2025: 193 cases against current and former MPs, MLAs, MLCs and functionaries; no state-wise data; ED does not distinguish by affiliation. The reply itself was not found.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Fresh questions over ED's political targeting: 193 cases, just two convictions",
+          "outlet": "Outlook",
+          "date": "2025-12-01",
+          "url": "https://www.outlookindia.com/national/fresh-questions-over-eds-political-targeting-193-cases-just-two-convictions",
+          "type": "news",
+          "supports": "Says the Finance Ministry keeps no breakdown by party, state or ruling versus opposition.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s6",
+          "title": "98% of ED cases involving politicians filed against opposition leaders: Saket Gokhale",
+          "outlet": "ThePrint / PTI",
+          "date": "2025-05-03",
+          "url": "https://theprint.in/india/98-ed-cases-involving-politicians-filed-against-opposition-leaders-tmcs-saket-gokhale/2613697",
+          "type": "news",
+          "supports": "Reports ED Director Navin's May 2025 remarks: 5,113 investigations 2014 to 2024; law largely ineffective before 2014.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "All accused including Arvind Kejriwal and Manish Sisodia discharged in liquor policy case",
+          "outlet": "Newslaundry",
+          "date": "2026-02-27",
+          "url": "https://www.newslaundry.com/amp/story/2026%2F02%2F27%2Ftried-on-tv-cleared-in-court-cbis-liquor-policy-case-against-kejriwal-22-others-ends-in-acquittal",
+          "type": "news",
+          "supports": "Delhi court discharged Kejriwal, Sisodia, Kavitha and others in the CBI liquor policy case, 27 Feb 2026.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "pmla-8391-cases-55-convictions",
+          "why": "What happens to those cases in court"
+        },
+        {
+          "to": "ed-searches-46-to-2600-a-year",
+          "why": "How fast ED raids grew"
+        },
+        {
+          "to": "i-ed",
+          "why": "The agency"
+        }
+      ],
+      "tags": [
+        "ED",
+        "CBI",
+        "opposition",
+        "statistics",
+        "Indian Express",
+        "Reuters"
+      ],
+      "fairnessNotes": "The tallies are press counts of who was investigated, raided, questioned or arrested, not convictions or findings. Several cases against opposition figures ended in discharge or acquittal, for example Kejriwal, Sisodia and Kavitha in Feb 2026. The site should state the government position that the ED does not act on party lines, and that the tallies are not an official breakdown."
+    },
+    {
+      "id": "pmla-8391-cases-55-convictions",
+      "chapter": "agency-raj",
+      "headline": "ED has 8,391 cases. Courts convicted in 55 of 58 decided.",
+      "dek": "The Finance Ministry told the Rajya Sabha on 3 February 2026 that the ED had recorded 8,391 money-laundering cases and that special courts had ruled on the merits in 58. It reports a 94.82% conviction rate on those 58.",
+      "dateStart": "2015",
+      "dateEnd": "2026-08",
+      "where": "National",
+      "evidence": "official-data",
+      "outcome": "pending",
+      "outcomeText": "Merits verdicts cover 58 of 8,391 recorded cases; 1,278 closed.",
+      "whatHappened": [
+        {
+          "text": "On 3 February 2026 Minister of State for Finance Pankaj Chaudhary told the Rajya Sabha the ED had recorded 8,391 money-laundering cases (ECIRs) as of 31 December 2025. Prosecution complaints had been filed in 1,960 of them.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Special courts had ruled on the merits in 58 cases. Accused were convicted in 55 cases (123 people). The government calls this a 94.82% conviction rate.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The same reply lists 1,278 closures where no offence was made out: 1,185 up to July 2019 and 93 closure reports since. It also lists 43 convictions since 2020-21, against 5,158 cases recorded in those years.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "December 2025, Lok Sabha: the ED recorded 6,444 cases since 2014-15 and filed 2,416 prosecution complaints naming 16,404 people or entities. Of 56 merit judgments to 30 November 2025, 53 ended in conviction (94.64%).",
+          "sources": [
+            "s8",
+            "s4"
+          ]
+        },
+        {
+          "text": "August 2026, reported by Business Today: the ED registered 4,622 cases in the five years to 2025-26 and secured 43 convictions.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The government counts convictions against trials decided on merits: 55 of 58, or 94.82%, in the February 2026 reply. A conviction in a given year can come from an older case, so 43 convictions against 5,158 recent cases is not a like-for-like rate.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "The 94.82% figure is a score on 58 cases decided on merits, out of 8,391 recorded. The same reply records 1,278 closures because no offence was made out.",
+      "timeline": [
+        {
+          "date": "2019-07",
+          "kind": "report",
+          "text": "Reply records 1,185 closure reports filed up to July 2019.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-08-06",
+          "kind": "report",
+          "text": "Lok Sabha told 5,297 PMLA cases, 40 convictions and 3 acquittals, 2014 to 2024.",
+          "source": "s7"
+        },
+        {
+          "date": "2025-12-08",
+          "kind": "report",
+          "text": "Lok Sabha told 6,444 cases since 2014, 53 convictions in 56 merit judgments.",
+          "source": "s8"
+        },
+        {
+          "date": "2026-02-03",
+          "kind": "report",
+          "text": "Rajya Sabha told 8,391 cases recorded, 55 convictions in 58 merit judgments.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-08-05",
+          "kind": "report",
+          "text": "Reply reported: 4,622 cases in five years, 43 convictions.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-pankaj-chaudhary",
+        "p-rahul-navin",
+        "i-ed",
+        "i-finance-ministry",
+        "i-parliament"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Rajya Sabha Unstarred Question 412: Cases registered by Enforcement Directorate",
+          "outlet": "Rajya Sabha",
+          "date": "2026-02-03",
+          "url": "https://sansad.in/getFile/annex/270/AU412_Jc0wMc.pdf?source=pqars",
+          "type": "parliament",
+          "supports": "Rajya Sabha unstarred question 412, 3 February 2026: 8,391 ECIRs, 1,960 prosecution complaints, 58 merit judgments, 55 convictions (123 accused), 93 closure reports since 2019, 1,185 closed before, 43 convictions since 2020-21.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "ED filed closure reports in 49 PMLA cases over last 10 years: Govt",
+          "outlet": "ThePrint / PTI",
+          "date": "2025-07-29",
+          "url": "https://theprint.in/india/ed-filed-closure-reports-in-49-pmla-cases-over-last-10-years-govt/2706185",
+          "type": "news",
+          "supports": "Rajya Sabha reply: 5,892 cases from 2015 to June 2025, 8 conviction orders against 15 people, 49 closure reports.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "ED secured convictions in 4.6% cases in last 5 years, 28% went to trial, Rajya Sabha told",
+          "outlet": "ThePrint",
+          "date": "2024-12-11",
+          "url": "https://theprint.in/india/ed-secured-convictions-in-4-6-cases-in-last-5-years-28-went-to-trial-rajya-sabha-told/2397994",
+          "type": "news",
+          "supports": "Rajya Sabha reply: 911 prosecution complaints January 2019 to October 2024; convictions in 42 cases (4.6%).",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "ED initiated 6,444 cases since 2014, secured convictions in 53 out of 56 on merits: Govt to Parliament",
+          "outlet": "Bar & Bench",
+          "date": "2025-12-08",
+          "url": "https://www.barandbench.com/amp/story/news/law-policy/ed-initiated-6444-cases-since-2014-secured-convictions-in-53-out-of-56-on-merits-government-to-parliament",
+          "type": "news",
+          "supports": "Lok Sabha reply: 6,444 cases since 2014, 2,416 prosecution complaints, 56 merit judgments, 53 convictions, 11,106 searches.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "ED registers 4,622 PMLA cases in five years; secures convictions in 43",
+          "outlet": "Business Today",
+          "date": "2026-08-05",
+          "url": "https://www.businesstoday.in/latest/economy/story/ed-registers-4622-pmla-cases-in-five-years-secures-convictions-in-43-547292-2026-08-05",
+          "type": "news",
+          "supports": "Rajya Sabha reply: 4,622 cases FY22 to FY26, 43 convictions, 104 accused, 2,444 prosecution complaints, 1,243 arrests.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "98% of ED cases involving politicians filed against opposition leaders: Saket Gokhale",
+          "outlet": "ThePrint / PTI",
+          "date": "2025-05-03",
+          "url": "https://theprint.in/india/98-ed-cases-involving-politicians-filed-against-opposition-leaders-tmcs-saket-gokhale/2613697",
+          "type": "news",
+          "supports": "Reports ED Director's 93.6% conviction claim on decided cases and his explanation for slow adjudication.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Lok Sabha Unstarred Question 2376: Cases under PMLA and UAPA",
+          "outlet": "Lok Sabha",
+          "date": "2024-08-06",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU2376_DGpAbo.pdf?source=pqals",
+          "type": "parliament",
+          "supports": "Lok Sabha unstarred question 2376, 6 August 2024: year-wise PMLA cases registered (5,297 for 2014 to 2024), acquittals (3) and convictions (40).",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Lok Sabha Unstarred Question 1310: Cases filed by ED and Income Tax Department (answered 8 December 2025)",
+          "outlet": "Lok Sabha (copy hosted by Bar & Bench)",
+          "date": "2025-12-08",
+          "url": "https://images.assettype.com/barandbench/2025-12-08/lopn902v/ED_and_ITD_.pdf",
+          "type": "parliament",
+          "supports": "MoS Finance Pankaj Chaudhary: ED recorded 6,444 ECIRs since 2014-15; ED searches by year (46 in 2014-15, 2,600 in 2023-24, 2,267 to November 2025, 11,106 total); 2,416 prosecution complaints; 56 merit judgments, 53 convictions.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://sansad.in/getFile/annex/270/AU412_Jc0wMc.pdf?source=pqars",
+          "caption": "Rajya Sabha reply of 3 February 2026: 8,391 ED cases recorded, 58 decided on merits, 55 convictions, 93 closure reports.",
+          "credit": "Ministry of Finance / Rajya Sabha"
+        },
+        {
+          "type": "document",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU2376_DGpAbo.pdf?source=pqals",
+          "caption": "Lok Sabha reply of 6 August 2024: year-wise PMLA cases registered, acquittals and convictions, 2014 to 2024.",
+          "credit": "Ministry of Home Affairs / Lok Sabha"
+        }
+      ],
+      "links": [
+        {
+          "to": "ed-politicians-95-percent-opposition",
+          "why": "Who the ED goes after"
+        },
+        {
+          "to": "ed-searches-46-to-2600-a-year",
+          "why": "Searches versus verdicts"
+        },
+        {
+          "to": "p-pankaj-chaudhary",
+          "why": "Minister who gave the replies"
+        }
+      ],
+      "tags": [
+        "PMLA",
+        "ED",
+        "conviction rate",
+        "Parliament",
+        "statistics"
+      ]
+    },
+    {
+      "id": "ed-searches-46-to-2600-a-year",
+      "chapter": "agency-raj",
+      "headline": "ED made 11,106 searches since 2014-15, government tells Lok Sabha",
+      "dek": "The government told the Lok Sabha in December 2025 that the ED made 11,106 searches since 2014-15. A PTI analysis of official data counted 7,264 raids in 2014 to 2024, against 84 in 2004 to 2014.",
+      "dateStart": "2014",
+      "dateEnd": "2025-12",
+      "where": "National",
+      "money": {
+        "crore": 121618,
+        "label": "Rs 1,21,618 crore of assets attached 2014 to 2024 (PTI)"
+      },
+      "evidence": "official-data",
+      "outcome": "pending",
+      "outcomeText": "Searches keep rising; PMLA convictions stay in the dozens.",
+      "whatHappened": [
+        {
+          "text": "Lok Sabha reply of 8 December 2025: the ED made 11,106 searches from 2014-15 to November 2025, including 2,267 in the first eight months of 2025-26.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "A PTI analysis of official data (April 2024) found 7,264 ED raids in 2014 to 2024, against 84 in 2004 to 2014. It also found 755 arrests against 29.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Lok Sabha reply of 6 August 2024: PMLA cases registered ran at 146 to 195 a year from 2015 to 2019, then 188 in 2020, 708 in 2021 and 1,166 in 2022.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Of the 5,297 PMLA cases registered from 2014 to 2024, the same reply shows 40 convictions and 3 acquittals.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Reuters reported in March 2024 that Modi said the ED had registered 4,700 cases since 2014, against 1,800 by the previous government.",
+          "sources": [
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The government presents these search and case totals as its own official figures in its Lok Sabha replies.",
+        "sources": [
+          "s6"
+        ]
+      },
+      "verdict": "The reply counts 11,106 searches since 2014-15, and PTI counts 7,264 raids in 2014 to 2024 against 84 before. Courts recorded 40 PMLA convictions in the decade to 2024.",
+      "timeline": [
+        {
+          "date": "2020",
+          "kind": "report",
+          "text": "PMLA cases registered: 146 in 2019, 188 in 2020.",
+          "source": "s3"
+        },
+        {
+          "date": "2022",
+          "kind": "report",
+          "text": "1,166 PMLA cases registered in 2022, the peak year in the reply.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-04-17",
+          "kind": "report",
+          "text": "PTI analysis: 7,264 raids in 2014 to 2024, against 84 in 2004 to 2014.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-12-08",
+          "kind": "report",
+          "text": "Lok Sabha told ED made 11,106 searches since 2014-15.",
+          "source": "s6"
+        }
+      ],
+      "people": [
+        "p-rahul-navin",
+        "p-narendra-modi",
+        "i-ed",
+        "i-parliament"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "ED initiated 6,444 cases since 2014, secured convictions in 53 out of 56 on merits: Govt to Parliament",
+          "outlet": "Bar & Bench",
+          "date": "2025-12-08",
+          "url": "https://www.barandbench.com/amp/story/news/law-policy/ed-initiated-6444-cases-since-2014-secured-convictions-in-53-out-of-56-on-merits-government-to-parliament",
+          "type": "news",
+          "supports": "Bar & Bench report of the 8 December 2025 Lok Sabha reply on 11,106 ED searches and 6,444 cases.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "ED searches increased by 86 times under Modi government compared to UPA decade: report",
+          "outlet": "Scroll / PTI",
+          "date": "2024-04-17",
+          "url": "https://scroll.in/latest/1066770/scroll_in",
+          "type": "news",
+          "supports": "PTI analysis of official data: 7,264 raids against 84; 755 arrests against 29; Rs 1,21,618 crore attached against Rs 5,086 crore.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Lok Sabha Unstarred Question 2376: Cases under PMLA and UAPA",
+          "outlet": "Lok Sabha",
+          "date": "2024-08-06",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU2376_DGpAbo.pdf?source=pqals",
+          "type": "parliament",
+          "supports": "Year-wise PMLA registrations 2014 to 2024 (5,297), with 40 convictions and 3 acquittals.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Modi's opponents face raids and arrests before India's election (Reuters, via Dawn)",
+          "outlet": "Reuters",
+          "date": "2024-03-22",
+          "url": "https://www.dawn.com/news/1823159",
+          "type": "international",
+          "supports": "Reuters attributes to Modi the claim that ED registered 4,700 cases since 2014 against 1,800 earlier; not verified by Reuters.",
+          "checked": true,
+          "archiveUrl": "https://web.archive.org/web/20251206205330/https://www.dawn.com/news/1823159"
+        },
+        {
+          "id": "s5",
+          "title": "98% of ED cases involving politicians filed against opposition leaders: Saket Gokhale",
+          "outlet": "ThePrint / PTI",
+          "date": "2025-05-03",
+          "url": "https://theprint.in/india/98-ed-cases-involving-politicians-filed-against-opposition-leaders-tmcs-saket-gokhale/2613697",
+          "type": "news",
+          "supports": "Reports ED Director Navin's ED Day remarks: law largely ineffective before 2014; 5,113 investigations 2014 to 2024.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Lok Sabha Unstarred Question 1310: Cases filed by ED and Income Tax Department (answered 8 December 2025)",
+          "outlet": "Lok Sabha (copy hosted by Bar & Bench)",
+          "date": "2025-12-08",
+          "url": "https://images.assettype.com/barandbench/2025-12-08/lopn902v/ED_and_ITD_.pdf",
+          "type": "parliament",
+          "supports": "MoS Finance Pankaj Chaudhary: ED recorded 6,444 ECIRs since 2014-15; ED searches by year (46 in 2014-15, 2,600 in 2023-24, 2,267 to November 2025, 11,106 total); 2,416 prosecution complaints; 56 merit judgments, 53 convictions.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/182/AU2376_DGpAbo.pdf?source=pqals",
+          "caption": "Lok Sabha reply of 6 August 2024: year-wise PMLA cases registered, acquittals and convictions, 2014 to 2024.",
+          "credit": "Ministry of Home Affairs / Lok Sabha"
+        }
+      ],
+      "links": [
+        {
+          "to": "pmla-8391-cases-55-convictions",
+          "why": "How few cases end in a verdict"
+        },
+        {
+          "to": "ed-politicians-95-percent-opposition",
+          "why": "Who was searched"
+        }
+      ],
+      "tags": [
+        "ED",
+        "searches",
+        "raids",
+        "PMLA",
+        "statistics"
+      ],
+      "fairnessNotes": "The search totals are the government own figures, and the PTI comparison is a press analysis of official data, not an official comparison, with the Modi-decade framing being PTI own. The year-wise search pairs (46 and 2,600) were not confirmed in the reply text and are not used. Convictions are a separate measure from searches; the site should say so."
+    },
+    {
+      "id": "delhi-excise-case-23-discharged-2026",
+      "chapter": "agency-raj",
+      "headline": "Delhi excise case: court discharges all 23, finds no prima facie case",
+      "dek": "On 27 February 2026 a Delhi court discharged Arvind Kejriwal, Manish Sisodia and 21 others in the CBI excise policy case. ThePrint reports the CBI challenged the order in the High Court the same day. The latest report found (17 August 2026) has the revision still before the High Court.",
+      "dateStart": "2022-08",
+      "where": "Delhi",
+      "money": {
+        "crore": 338,
+        "label": "Rs 338 crore of extra wholesaler profit alleged by prosecutors as the bribe pool"
+      },
+      "evidence": "court",
+      "outcome": "pending",
+      "outcomeText": "CBI revision before Delhi HC; arguments fixed for 5 October 2026.",
+      "whatHappened": [
+        {
+          "text": "The CBI registered an FIR on 17 August 2022 over the 2021-22 excise policy, on a Home Ministry director complaint. Chargesheets named 23 accused, including Kejriwal, Sisodia and Kavitha.",
+          "sources": [
+            "s12",
+            "s2"
+          ]
+        },
+        {
+          "text": "Prosecutors told the Supreme Court in 2023 that the policy raised wholesaler margins from 5% to 12%, giving them Rs 338 crore of extra profit in ten months, which they called bribe money.",
+          "sources": [
+            "s9"
+          ]
+        },
+        {
+          "text": "On 27 February 2026 Special Judge Jitendra Singh discharged all 23. The order says the material does not disclose even a prima facie case, much less grave suspicion, and that the case rests on surmises, conjectures and inferential leaps.",
+          "sources": [
+            "s12",
+            "s1"
+          ]
+        },
+        {
+          "text": "The order says approver statements must be corroborated by material. It also voices concern over prosecuting a constitutional office holder on thin material.",
+          "sources": [
+            "s12"
+          ]
+        },
+        {
+          "text": "The order discusses the CBI repeatedly recording approver Dinesh Arora statements after his pardon. The order text read here has no departmental-inquiry recommendation.",
+          "sources": [
+            "s12"
+          ]
+        },
+        {
+          "text": "On 9 March 2026 the Delhi High Court issued notice on the CBI challenge and asked the trial court to defer ED proceedings.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "The matter was listed for arguments on 5 October 2026. No ruling was found in reports up to mid-August 2026. Sisodia spent about 17 months in custody before bail in August 2024.",
+          "sources": [
+            "s11",
+            "s7",
+            "s8"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "BJP spokesperson Sudhanshu Trivedi called the discharge a 'technical matter'. The CBI has challenged the discharge in the Delhi High Court, which has issued notice and has not ruled.",
+        "sources": [
+          "s3",
+          "s6"
+        ]
+      },
+      "verdict": "A court has said the CBI case rests on surmises and conjecture. Sisodia spent about 17 months in jail before bail. As of the latest report found (August 2026), the CBI revision and the ED parallel case are undecided.",
+      "timeline": [
+        {
+          "date": "2022-08-17",
+          "kind": "probe",
+          "text": "CBI registers excise policy FIR on a Home Ministry director's complaint.",
+          "source": "s12"
+        },
+        {
+          "date": "2023-10-30",
+          "kind": "statement",
+          "text": "Prosecution tells Supreme Court trial will end in six to eight months.",
+          "source": "s9"
+        },
+        {
+          "date": "2024-08-09",
+          "kind": "relief",
+          "text": "Supreme Court grants Sisodia bail after about 17 months in custody.",
+          "source": "s8"
+        },
+        {
+          "date": "2026-02-27",
+          "kind": "verdict",
+          "text": "Rouse Avenue court discharges all 23 accused.",
+          "source": "s12"
+        },
+        {
+          "date": "2026-02-27",
+          "kind": "statement",
+          "text": "BJP's Sudhanshu Trivedi calls discharge a 'technical matter'.",
+          "source": "s3"
+        },
+        {
+          "date": "2026-02-27",
+          "kind": "statement",
+          "text": "Kejriwal alleges Modi and Shah planned the biggest political conspiracy against AAP.",
+          "source": "s3"
+        },
+        {
+          "date": "2026-03-09",
+          "kind": "event",
+          "text": "High Court issues notice on CBI challenge, asks trial court to defer ED case.",
+          "source": "s5"
+        },
+        {
+          "date": "2026-08-17",
+          "kind": "event",
+          "text": "Justice Manoj Jain hears CBI revision; arguments set for 5 October.",
+          "source": "s11"
+        }
+      ],
+      "people": [
+        "p-arvind-kejriwal",
+        "p-manish-sisodia",
+        "p-k-kavitha",
+        "p-sarath-chandra-reddy",
+        "p-sudhanshu-trivedi",
+        "p-narendra-modi",
+        "p-amit-shah",
+        "i-cbi",
+        "i-ed",
+        "party-aap",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "All accused including Arvind Kejriwal, Manish Sisodia discharged in liquor policy case; Delhi court raps CBI",
+          "outlet": "LiveLaw",
+          "date": "2026-02-27",
+          "url": "https://www.livelaw.in/news-updates/arvind-kejriwal-discharged-liquor-policy-manish-sisodia-cbi-524848",
+          "type": "news",
+          "supports": "Reports the discharge of all 23 by Special Judge Jitendra Singh, the gaps in the chargesheet and the finding on Kejriwal and Sisodia.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Tried on TV, cleared in court: CBI's liquor policy case ends in discharge",
+          "outlet": "Newslaundry",
+          "date": "2026-02-27",
+          "url": "https://www.newslaundry.com/amp/story/2026%2F02%2F27%2Ftried-on-tv-cleared-in-court-cbis-liquor-policy-case-against-kejriwal-22-others-ends-in-acquittal",
+          "type": "news",
+          "supports": "Newslaundry report: no overarching conspiracy, reliance on conjecture and approvers, the 23 accused and the Lieutenant Governor's complaint.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Kejriwal, Sisodia and 21 others cleared in liquor policy case",
+          "outlet": "Scroll",
+          "date": "2026-02-27",
+          "url": "https://scroll.in/latest/1091043/scroll_in",
+          "type": "news",
+          "supports": "Reports Kejriwal's and Sisodia's reactions and BJP spokesperson Sudhanshu Trivedi's 'technical matter' remark.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "CBI moves Delhi HC, challenges special court order discharging Kejriwal and Sisodia",
+          "outlet": "ThePrint",
+          "date": "2026-02-27",
+          "url": "https://theprint.in/india/cbi-moves-delhi-hc-challenges-special-court-order-discharging-kejriwal-and-sisodia/2865743",
+          "type": "news",
+          "supports": "Reports the CBI's challenge and the trial court's criticism of using approver statements to fill gaps.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "How Delhi HC dealt with CBI challenge to trial court order discharging Kejriwal, Sisodia",
+          "outlet": "ThePrint",
+          "date": "2026-03-09",
+          "url": "https://theprint.in/judiciary/how-delhi-hc-dealt-with-cbi-challenge-to-trial-court-order-discharging-kejriwal-sisodia/2873786",
+          "type": "news",
+          "supports": "Reports the 9 March 2026 High Court order: notice, stay on remarks against the CBI officer, ED case to be deferred.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Liquor policy: Delhi HC issues notice on CBI plea against discharge, ED case to be deferred",
+          "outlet": "LiveLaw",
+          "date": "2026-03-09",
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/liquor-policy-cbi-plea-notice-arvind-kejriwal-manish-sisodia-ed-case-525640",
+          "type": "news",
+          "supports": "Reports the High Court's direction to defer the ED case and the Solicitor General's argument for the CBI.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Kejriwal, Sisodia get last chance to reply to CBI's plea against discharge",
+          "outlet": "LiveLaw",
+          "date": "2026-07-16",
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/arvind-kejriwal-manish-sisodia-last-chance-reply-to-cbis-plea-against-discharge-excise-policy-541551",
+          "type": "news",
+          "supports": "Reports Justice Manoj Jain's July 2026 order, transfer from Justice Sharma, and the August hearing dates.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Delhi excise case collapses: Kejriwal, Sisodia walk free",
+          "outlet": "Gulf News",
+          "date": "2026-02-27",
+          "url": "https://gulfnews.com/world/asia/india/delhi-excise-case-collapses-kejriwal-sisodia-walk-free-1.500457173",
+          "type": "news",
+          "supports": "Reports the discharge and that Sisodia spent about 17 months in custody until August 2024 bail.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Manish Sisodia v. Directorate of Enforcement, 2023 INSC 956",
+          "outlet": "Supreme Court of India",
+          "date": "2023-10-30",
+          "url": "https://api.sci.gov.in/supremecourt/2023/26668/26668_2023_3_1501_47839_Judgement_30-Oct-2023.pdf",
+          "type": "court",
+          "supports": "Records the prosecution case of Rs 338 crore extra wholesaler profit and the prosecution's six-to-eight-month trial assurance.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "Dismiss CBI's challenge to discharge in excise case: Kejriwal, Sisodia to Delhi HC",
+          "outlet": "ThePrint / PTI",
+          "date": "2026-08-13",
+          "url": "https://theprint.in/india/dismiss-cbis-challenge-to-discharge-in-excise-case-kejriwal-sisodia-to-delhi-hc/3013626/",
+          "type": "news",
+          "supports": "Reports the CBI's 'mini-trial' ground and the accused's reply that it was filed within four hours.",
+          "checked": true
+        },
+        {
+          "id": "s11",
+          "title": "LawChakra: Delhi HC fixes October hearing on CBI plea against Kejriwal, Sisodia discharge",
+          "outlet": "LawChakra",
+          "date": "2026-08-17",
+          "url": "https://lawchakra.in/high-court/excise-policy-case-delhi-hc-fixes-october-hearing-on-cbi-plea-against-kejriwal-sisodia-discharge/",
+          "type": "news",
+          "supports": "Reports Justice Manoj Jain fixing arguments for the week of 5 October 2026 and giving four weeks for replies.",
+          "checked": true
+        },
+        {
+          "id": "s12",
+          "title": "CBI v Kuldeep Singh and others (CBI Case 56/2022), Order on Charge, Special Judge Jitendra Singh, 27 February 2026",
+          "outlet": "Special Judge (PC Act) CBI-23, Rouse Avenue Courts (copy hosted by LiveLaw)",
+          "date": "2026-02-27",
+          "url": "https://www.livelaw.in/pdf_upload/2026/08/13/cbi-693630.pdf",
+          "type": "court",
+          "supports": "549-page order discharging A-1 to A-23: no prima facie case, much less grave suspicion (para 1085); case rests on surmises and conjectures (para 1090); approver re-recorded repeatedly (paras 1089-1101); \"South Group\" label criticised (para 1114).",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Pre-meditated probe: Delhi court orders action against CBI officer who investigated excise policy case",
+          "outlet": "Bar & Bench",
+          "date": "2026-02-27",
+          "url": "https://www.barandbench.com/news/pre-meditated-probe-delhi-court-orders-action-against-cbi-officer-who-investigated-excise-policy-case",
+          "type": "news",
+          "supports": "\"Department proceedings against the erring CBI officer is necessary to fix accountability\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.livelaw.in/pdf_upload/2026/08/13/cbi-693630.pdf",
+          "caption": "Order on charge of 27 February 2026 discharging all 23 accused in the CBI excise policy case.",
+          "credit": "Special Judge (PC Act) CBI-23, Rouse Avenue Courts, via LiveLaw",
+          "sourcePage": "https://www.livelaw.in/news-updates/arvind-kejriwal-discharged-liquor-policy-manish-sisodia-cbi-524848"
+        },
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2023/26668/26668_2023_3_1501_47839_Judgement_30-Oct-2023.pdf",
+          "caption": "Supreme Court judgment of 30 October 2023 refusing Sisodia bail after prosecution said trial would end in six to eight months.",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "sisodia-17-months-jail-trial-promise",
+          "why": "Jail before any trial"
+        },
+        {
+          "to": "kejriwal-bail-20-june-cbi-arrest-26-june",
+          "why": "Arrest and caged parrot remark"
+        },
+        {
+          "to": "kavitha-sc-bail-cannot-pick-and-choose",
+          "why": "Approver statements questioned"
+        },
+        {
+          "to": "magunta-approver-father-tdp-ticket",
+          "why": "Approver whose statements were attacked"
+        }
+      ],
+      "tags": [
+        "Delhi excise policy",
+        "CBI",
+        "discharge",
+        "Kejriwal",
+        "Sisodia",
+        "2026"
+      ]
+    },
+    {
+      "id": "sisodia-17-months-jail-trial-promise",
+      "chapter": "agency-raj",
+      "headline": "Prosecutors promised a 6-8 month trial. Sisodia waited 17 months in jail.",
+      "dek": "The CBI arrested Delhi deputy chief minister Manish Sisodia on 26 February 2023. In October 2023 prosecutors told the Supreme Court the trial would end within eight months. He got bail in August 2024 with the trial not started.",
+      "dateStart": "2023-02-26",
+      "dateEnd": "2024-08-09",
+      "where": "Delhi",
+      "money": {
+        "crore": 338,
+        "label": "Rs 338 crore extra wholesaler profit alleged by ED and CBI"
+      },
+      "evidence": "court",
+      "outcome": "partial-action",
+      "outcomeText": "Bail Aug 2024 after 17 months; CBI case discharged Feb 2026; CBI revision pending.",
+      "whatHappened": [
+        {
+          "text": "The CBI arrested Sisodia on 26 February 2023 and the ED on 9 March 2023, in the excise policy case.",
+          "sources": [
+            "s1",
+            "s6"
+          ]
+        },
+        {
+          "text": "On 30 October 2023 the Supreme Court (Justice Sanjiv Khanna) refused bail. It recorded the prosecution's statement that the trial would conclude within six to eight months, and allowed a fresh plea if the trial crawled.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 9 August 2024 Justices BR Gavai and KV Viswanathan granted bail in both cases after about 17 months. They noted 493 witnesses still to be examined.",
+          "sources": [
+            "s6",
+            "s1"
+          ]
+        },
+        {
+          "text": "The court said bail is not to be withheld as punishment.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "In July 2023 the ED provisionally attached Rs 52.24 crore of assets of Sisodia and others, per Scroll.",
+          "sources": [
+            "s7"
+          ]
+        },
+        {
+          "text": "The CBI challenged the discharge in the Delhi High Court, which issued notice on 9 March 2026.",
+          "sources": [
+            "s4",
+            "s8",
+            "s9"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Prosecutors argued Sisodia's own applications caused the delay. They told the court in 2023 that the policy raised wholesaler margins from 5% to 12%, giving distributors Rs 338 crore of extra profit in ten months, which the ED treated as proceeds of crime. The Supreme Court in October 2023 refused bail, but left disputed facts open.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "Prosecutors said eight months. The Supreme Court found 493 witnesses still waiting after about 17 months. The CBI case against Sisodia was discharged in February 2026.",
+      "timeline": [
+        {
+          "date": "2023-02-26",
+          "kind": "arrest",
+          "text": "CBI arrests Sisodia in the excise policy case.",
+          "source": "s6"
+        },
+        {
+          "date": "2023-03-09",
+          "kind": "arrest",
+          "text": "ED arrests Sisodia in the money-laundering case.",
+          "source": "s6"
+        },
+        {
+          "date": "2023-07-07",
+          "kind": "event",
+          "text": "ED provisionally attaches Rs 52.24 crore of Sisodia and others assets.",
+          "source": "s7"
+        },
+        {
+          "date": "2023-10-30",
+          "kind": "verdict",
+          "text": "Supreme Court refuses bail; records prosecution's six-to-eight-month trial promise.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-08-09",
+          "kind": "relief",
+          "text": "Supreme Court grants bail, citing speedy trial and 493 pending witnesses.",
+          "source": "s6"
+        },
+        {
+          "date": "2026-02-27",
+          "kind": "relief",
+          "text": "Court discharges Sisodia and all accused in CBI excise case.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-manish-sisodia",
+        "i-supreme-court",
+        "i-ed",
+        "i-cbi",
+        "party-aap"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Manish Sisodia deprived of his right to speedy trial, the Supreme Court holds, grants bail",
+          "outlet": "Supreme Court Observer",
+          "date": "2024-08-09",
+          "url": "https://www.scobserver.in/journal/manish-sisodia-deprived-of-his-right-to-speedy-trial-the-supreme-court-holds-grants-bail/amp/",
+          "type": "news",
+          "supports": "Reports arrest dates, the 17 months, 493 witnesses, 69,000 pages, rejection of the delay argument and bail terms.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Manish Sisodia v. Directorate of Enforcement, 2023 INSC 956",
+          "outlet": "Supreme Court of India",
+          "date": "2023-10-30",
+          "url": "https://api.sci.gov.in/supremecourt/2023/26668/26668_2023_3_1501_47839_Judgement_30-Oct-2023.pdf",
+          "type": "court",
+          "supports": "Judgment refusing bail; records prosecution's six-to-eight-month assurance and the Rs 338 crore prosecution case.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Delhi excise policy: ED attaches Rs 115 cr worth assets of its 2 approvers",
+          "outlet": "ThePrint / PTI",
+          "date": "2024-06-03",
+          "url": "https://theprint.in/india/delhi-excise-policy-ed-attaches-rs-115-cr-worth-assets-of-its-2-approvers/2114535",
+          "type": "news",
+          "supports": "Says earlier attachment orders covered Sisodia's assets of over Rs 52 crore.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "All accused including Arvind Kejriwal, Manish Sisodia discharged in liquor policy case",
+          "outlet": "LiveLaw",
+          "date": "2026-02-27",
+          "url": "https://www.livelaw.in/news-updates/arvind-kejriwal-discharged-liquor-policy-manish-sisodia-cbi-524848",
+          "type": "news",
+          "supports": "Reports the discharge and the finding of no evidence against Sisodia and no recovery.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Supreme Court grants bail to Manish Sisodia in ED and CBI cases",
+          "outlet": "Bar & Bench",
+          "date": "2024-08-09",
+          "url": "https://www.barandbench.com/news/manish-sisodia-granted-bail-supreme-court-ed-cbi-cases",
+          "type": "news",
+          "supports": "Short report that the Supreme Court granted bail on 9 August 2024, finding prolonged delay violated the speedy-trial right.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Manish Sisodia v Directorate of Enforcement, Supreme Court judgment of 9 August 2024 (2024 INSC 595)",
+          "outlet": "Supreme Court of India (Indian Kanoon)",
+          "date": "2024-08-09",
+          "url": "https://indiankanoon.org/doc/132771982/",
+          "type": "court",
+          "supports": "Gavai and Viswanathan JJ: bail granted in the ED and CBI cases; about 17 months in custody; 493 witnesses (224 ED, 269 CBI) and about 69,000 pages; speedy trial right violated; bail is the rule.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Enforcement Directorate attaches Rs 52.24 crore of assets in Delhi excise case",
+          "outlet": "Scroll / PTI",
+          "date": "2023-07-07",
+          "url": "https://scroll.in/latest/1052253/scroll_in",
+          "type": "news",
+          "supports": "ED attached assets worth Rs 52.24 crore belonging to Sisodia and others, announced 7 July 2023.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Delhi HC issues notice on CBI challenge to discharge of Kejriwal, Sisodia; asks trial court to defer ED proceedings",
+          "outlet": "LiveLaw",
+          "date": "2026-03-09",
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/liquor-policy-cbi-plea-notice-arvind-kejriwal-manish-sisodia-ed-case-525640",
+          "type": "news",
+          "supports": "Delhi High Court issued notice on the CBI challenge to the discharge and asked the trial court to defer ED proceedings, 9 March 2026.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Kejriwal, Sisodia and 21 others discharged in liquor policy case (Scroll)",
+          "outlet": "Scroll",
+          "date": "2026-02-27",
+          "url": "https://scroll.in/latest/1091043/scroll_in",
+          "type": "news",
+          "supports": "Delhi court discharged the 23 accused in the CBI case; reports no overarching conspiracy finding.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://indiankanoon.org/doc/132771982/",
+          "caption": "Supreme Court judgment of 9 August 2024 granting Sisodia bail after about 17 months, citing 493 witnesses.",
+          "credit": "Supreme Court of India via Indian Kanoon",
+          "sourcePage": "https://indiankanoon.org/doc/132771982/"
+        },
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2023/26668/26668_2023_3_1501_47839_Judgement_30-Oct-2023.pdf",
+          "caption": "Supreme Court judgment of 30 October 2023 refusing Sisodia bail after prosecution said trial would end in six to eight months.",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "delhi-excise-case-23-discharged-2026",
+          "why": "How the case ended in 2026"
+        },
+        {
+          "to": "kejriwal-bail-20-june-cbi-arrest-26-june",
+          "why": "Same case, Kejriwal's jail"
+        }
+      ],
+      "tags": [
+        "Sisodia",
+        "bail",
+        "speedy trial",
+        "Supreme Court",
+        "Delhi excise policy"
+      ]
+    },
+    {
+      "id": "kejriwal-bail-20-june-cbi-arrest-26-june",
+      "chapter": "agency-raj",
+      "headline": "Court gave Kejriwal bail 20 June. CBI arrested him 26 June.",
+      "dek": "The ED arrested sitting Delhi chief minister Arvind Kejriwal on 21 March 2024. After a trial court granted bail on 20 June, the CBI arrested him in custody on 26 June. Justice Bhuyan wrote that the CBI should be an \"uncaged parrot\".",
+      "dateStart": "2024-03-21",
+      "dateEnd": "2024-09-13",
+      "where": "Delhi",
+      "evidence": "court",
+      "outcome": "pending",
+      "outcomeText": "Bailed Sept 2024; CBI case discharged Feb 2026; CBI challenge pending in High Court.",
+      "whatHappened": [
+        {
+          "text": "The ED arrested Kejriwal on 21 March 2024 in the excise money-laundering case. The News Minute said it came hours after electoral bond data was released.",
+          "sources": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 20 June a special judge granted regular bail in the ED case. The High Court stayed it on 21 June. On 26 June the CBI arrested him in custody.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 13 September 2024 Justices Surya Kant and Ujjal Bhuyan granted bail in the CBI case. Justice Kant held the arrest legal.",
+          "sources": [
+            "s6",
+            "s2"
+          ]
+        },
+        {
+          "text": "Justice Bhuyan noted the CBI did not arrest him for over 22 months, and said the arrest was perhaps only to frustrate his ED bail.",
+          "sources": [
+            "s6",
+            "s2"
+          ]
+        },
+        {
+          "text": "Justice Bhuyan recalled the caged parrot remark and wrote the CBI should be uncaged.",
+          "sources": [
+            "s6",
+            "s1"
+          ]
+        },
+        {
+          "text": "On 27 February 2026 a Delhi court discharged him in the CBI case, finding no overarching conspiracy, per Scroll.",
+          "sources": [
+            "s4",
+            "s7"
+          ]
+        },
+        {
+          "text": "Kejriwal said Modi and Shah \"together planned the biggest political conspiracy\" to finish AAP.",
+          "sources": [
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The ED alleged kickbacks passed through Vijay Nair from a 'South Group' to AAP leaders. Justice Surya Kant held the CBI arrest legal. After the discharge BJP spokesperson Sudhanshu Trivedi called it a 'technical matter'.",
+        "sources": [
+          "s5",
+          "s1",
+          "s4"
+        ]
+      },
+      "verdict": "A trial court gave Kejriwal bail and the CBI arrested him six days later. One Supreme Court judge wrote that the arrest was perhaps only meant to frustrate that bail. The CBI case was discharged in February 2026.",
+      "timeline": [
+        {
+          "date": "2024-03-21",
+          "kind": "arrest",
+          "text": "ED arrests Kejriwal, a sitting chief minister.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-06-20",
+          "kind": "relief",
+          "text": "Special judge grants Kejriwal regular bail in ED case.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-06-21",
+          "kind": "event",
+          "text": "Delhi High Court stays the bail order.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-06-26",
+          "kind": "arrest",
+          "text": "CBI formally arrests Kejriwal while he is in custody.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-09-13",
+          "kind": "verdict",
+          "text": "Supreme Court grants bail; Bhuyan says CBI should be an uncaged parrot.",
+          "source": "s6"
+        },
+        {
+          "date": "2026-02-27",
+          "kind": "relief",
+          "text": "Court discharges Kejriwal in CBI case; no overarching conspiracy found.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-arvind-kejriwal",
+        "p-narendra-modi",
+        "p-amit-shah",
+        "p-sudhanshu-trivedi",
+        "i-ed",
+        "i-cbi",
+        "i-supreme-court",
+        "party-aap"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Supreme Court grants Arvind Kejriwal bail in CBI case; Justice Bhuyan on CBI arrest",
+          "outlet": "LiveLaw",
+          "date": "2024-09-13",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-delhi-liquor-policy-case-arvind-kejriwal-cbi-arrest-bail-granted-justice-bhuyan-269489",
+          "type": "news",
+          "supports": "Reports the 13 September 2024 split judgment, the 22-month gap, the 'caged parrot' remark and the June 2024 bail and arrest dates.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Kejriwal to walk out of jail: what SC said in granting bail, how excise case unfolded in courts",
+          "outlet": "ThePrint",
+          "date": "2024-09-13",
+          "url": "https://theprint.in/judiciary/kejriwal-to-walk-out-of-jail-what-sc-said-in-granting-bail-how-excise-case-unfolded-in-courts/2266310",
+          "type": "news",
+          "supports": "Gives the timeline from the 21 March 2024 ED arrest to bail, both judges' views and the bail conditions.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "In Delhi liquor policy case, approver's firm paid Rs 30 crore to the BJP after ED arrest",
+          "outlet": "The News Minute",
+          "date": "2024-03-22",
+          "url": "https://www.thenewsminute.com/telangana/delhi-liquor-policy-case-aurobindo-pharma-bought-bjp-electoral-bonds-days-after-arrest",
+          "type": "news",
+          "supports": "Timeline noting ED arrested Kejriwal on 21 March 2024, hours after electoral bond data was released.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Kejriwal, Sisodia and 21 others cleared in liquor policy case",
+          "outlet": "Scroll",
+          "date": "2026-02-27",
+          "url": "https://scroll.in/latest/1091043/scroll_in",
+          "type": "news",
+          "supports": "Reports Kejriwal's statement on Modi and Shah, Sudhanshu Trivedi's reaction and the discharge.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Accused-turned-approver's father gets Lok Sabha ticket from BJP ally",
+          "outlet": "Scroll",
+          "date": "2024-03-29",
+          "url": "https://scroll.in/latest/1065986/scroll_in",
+          "type": "news",
+          "supports": "Gives the ED allegation of at least Rs 100 crore in kickbacks to AAP leaders through Vijay Nair.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Arvind Kejriwal v Central Bureau of Investigation, SLP (Crl) 11023/2024, Supreme Court judgment of 13 September 2024",
+          "outlet": "Supreme Court of India (Indian Kanoon)",
+          "date": "2024-09-13",
+          "url": "https://indiankanoon.org/doc/160897662/",
+          "type": "court",
+          "supports": "Surya Kant J held the CBI arrest legal and granted bail; Bhuyan J: CBI did not arrest for over 22 months from 17 August 2022 to 26 June 2024, the arrest was perhaps only to frustrate ED bail; CBI should be an uncaged parrot.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Delhi HC issues notice on CBI challenge to discharge of Kejriwal, Sisodia; asks trial court to defer ED proceedings",
+          "outlet": "LiveLaw",
+          "date": "2026-03-09",
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/liquor-policy-cbi-plea-notice-arvind-kejriwal-manish-sisodia-ed-case-525640",
+          "type": "news",
+          "supports": "Delhi High Court issued notice on the CBI challenge to the discharge and asked the trial court to defer ED proceedings, 9 March 2026.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://indiankanoon.org/doc/160897662/",
+          "caption": "Supreme Court judgment of 13 September 2024 granting Kejriwal bail in the CBI case.",
+          "credit": "Supreme Court of India via Indian Kanoon",
+          "sourcePage": "https://indiankanoon.org/doc/160897662/"
+        }
+      ],
+      "links": [
+        {
+          "to": "delhi-excise-case-23-discharged-2026",
+          "why": "The case Kejriwal was jailed in, later discharged"
+        },
+        {
+          "to": "sisodia-17-months-jail-trial-promise",
+          "why": "Sisodia's jail in the same case"
+        },
+        {
+          "to": "p-arvind-kejriwal",
+          "why": "Former Delhi chief minister"
+        }
+      ],
+      "tags": [
+        "Kejriwal",
+        "caged parrot",
+        "CBI",
+        "ED",
+        "bail",
+        "Supreme Court"
+      ],
+      "fairnessNotes": "Discharged 27 Feb 2026 with the Rouse Avenue court finding no overarching conspiracy or criminal intent (Scroll). The CBI has challenged the discharge in the High Court, which has not ruled. Justice Kant upheld the arrest; the page should say so."
+    },
+    {
+      "id": "sanjay-singh-ed-no-objection-bail",
+      "chapter": "agency-raj",
+      "headline": "Six months jailed, then ED tells Supreme Court: no objection to bail.",
+      "dek": "AAP Rajya Sabha MP Sanjay Singh was held in the ED excise money-laundering case. On 2 April 2024 the ED lawyer told the Supreme Court it had no objection to bail. LiveLaw reported the bench also noted no money had been recovered.",
+      "dateStart": "2023-10-04",
+      "dateEnd": "2024-04-02",
+      "where": "Delhi",
+      "evidence": "court",
+      "outcome": "partial-action",
+      "outcomeText": "Bailed 2 April 2024 after the ED declined to oppose; no ruling on merits.",
+      "whatHappened": [
+        {
+          "text": "The ED arrested Sanjay Singh in the excise policy money-laundering case.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 2 April 2024 a Supreme Court bench of Justices Sanjiv Khanna, Dipankar Datta and PB Varale heard his bail plea.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The ED's Additional Solicitor General said the agency had no objection to bail, before arguments began. LiveLaw reported SV Raju called the facts peculiar while saying the ED had an arguable case.",
+          "sources": [
+            "s3",
+            "s1"
+          ]
+        },
+        {
+          "text": "LiveLaw reported the bench observed that no money had been recovered from Singh and that approver Dinesh Arora had not at first implicated him, naming him only in a later statement.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The order says the concession would not be treated as a precedent and that nothing was expressed on merits. It set aside the High Court judgment and directed release on terms fixed by the trial court.",
+          "sources": [
+            "s3"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The ED said it was not opposing bail on the peculiar facts and without going into merits, while maintaining it had an arguable case. It asked that the concession not be cited as a precedent, and the court agreed.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "The ED agreed not to oppose bail for an AAP MP in the excise case. LiveLaw reported the bench noting no money had been recovered. The ED asked that nobody treat the concession as a precedent.",
+      "timeline": [
+        {
+          "date": "2024-04-02",
+          "kind": "statement",
+          "text": "ED tells Supreme Court it has no objection to bail.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-04-02",
+          "kind": "statement",
+          "text": "Bench notes no money recovered, per LiveLaw headline.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-04-02",
+          "kind": "relief",
+          "text": "Supreme Court sets aside High Court order and grants bail; no precedent.",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "p-sanjay-singh",
+        "p-dinesh-arora",
+        "i-ed",
+        "i-supreme-court",
+        "party-aap"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Supreme Court grants bail to AAP MP Sanjay Singh in PMLA case after ED's concession",
+          "outlet": "LiveLaw",
+          "date": "2024-04-02",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-grants-bail-to-sanjay-singh-in-pmla-case-after-eds-concession-254013",
+          "type": "news",
+          "supports": "Reports the bench, arrest date, ED's no-objection, no recovery of money, approver Arora's later statement and the non-precedent clause.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Supreme Court grants bail to K Kavitha in liquor policy case, questions fairness of CBI/ED investigation",
+          "outlet": "LiveLaw",
+          "date": "2024-08-27",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-grants-bail-to-k-kavitha-in-liquor-policy-case-questions-fairness-of-cbied-investigation-267758",
+          "type": "news",
+          "supports": "LiveLaw report on the 27 August 2024 Kavitha bail hearing: Gavai J orally said agencies cannot pick and choose accused; Viswanathan J said approvers need corroboration.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Sanjay Singh v Union of India / Directorate of Enforcement, SLP (Crl) 2558/2024, Supreme Court order of 2 April 2024",
+          "outlet": "Supreme Court of India (Indian Kanoon)",
+          "date": "2024-04-02",
+          "url": "https://indiankanoon.org/doc/188542273/",
+          "type": "court",
+          "supports": "Khanna, Datta and Varale JJ: ED has no objection to bail; appeal allowed; High Court judgment set aside; terms to be fixed by trial court; no comment on merits; concession not a precedent.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "'No Money Has Been Recovered, There Is No Trace': Supreme Court To ED On Case Against AAP MP Sanjay Singh",
+          "outlet": "LiveLaw",
+          "date": "2024-04-02",
+          "url": "https://www.livelaw.in/amp/top-stories/supreme-court-aap-mp-sanjay-singh-bail-delhi-liquor-policy-ed-concession-254047",
+          "type": "news",
+          "supports": "\"No money has been recovered, the trace of money is not there because it was long back.\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://indiankanoon.org/doc/188542273/",
+          "caption": "Supreme Court order of 2 April 2024 releasing Sanjay Singh on bail after the ED said it had no objection.",
+          "credit": "Supreme Court of India via Indian Kanoon",
+          "sourcePage": "https://indiankanoon.org/doc/188542273/"
+        }
+      ],
+      "links": [
+        {
+          "to": "kavitha-sc-bail-cannot-pick-and-choose",
+          "why": "Court on approver statements"
+        },
+        {
+          "to": "delhi-excise-case-23-discharged-2026",
+          "why": "Parent case"
+        }
+      ],
+      "tags": [
+        "Sanjay Singh",
+        "ED",
+        "bail",
+        "approver",
+        "Dinesh Arora"
+      ],
+      "fairnessNotes": "The order is a bail concession on peculiar facts, with no finding on guilt or innocence. The ED said it maintained an arguable case, which the page should state alongside the no-money observation."
+    },
+    {
+      "id": "kavitha-sc-bail-cannot-pick-and-choose",
+      "chapter": "agency-raj",
+      "headline": "Judge orally told ED, CBI they cannot pick and choose accused",
+      "dek": "The ED arrested BRS leader K Kavitha in the excise case. On 27 August 2024 the Supreme Court granted bail on grounds of delay. Press reports say Justice Gavai remarked orally that agencies cannot pick and choose accused.",
+      "dateStart": "2024-03-15",
+      "dateEnd": "2026-02-27",
+      "where": "Delhi, Telangana",
+      "evidence": "court",
+      "outcome": "partial-action",
+      "outcomeText": "Bail Aug 2024; discharged in CBI case Feb 2026; CBI challenge reported pending.",
+      "whatHappened": [
+        {
+          "text": "The ED arrested K Kavitha, a BRS leader, in the Delhi excise case. The Supreme Court judgment records her custody in both the ED and CBI cases.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 27 August 2024 Justices BR Gavai and KV Viswanathan granted bail in the ED and CBI cases. The judgment cites about 493 witnesses and roughly 50,000 pages of documents.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Press reports say the judges made oral remarks: agencies cannot pick and choose accused, and approvers need corroboration. Neither remark is in the written judgment.",
+          "sources": [
+            "s5",
+            "s1"
+          ]
+        },
+        {
+          "text": "On 27 February 2026 a Delhi court discharged all 23 accused in the CBI case, Kavitha included.",
+          "sources": [
+            "s3"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Kavitha's side argued the investigation was complete and custody was not needed. The Supreme Court said the charge-sheet had been filed in the CBI case and the ED complaint filed, so custody was not necessary for investigation.",
+        "sources": [
+          "s4"
+        ]
+      },
+      "verdict": "Press reports say a Supreme Court judge orally told the agencies they cannot pick and choose accused. The written judgment does not contain that remark. Kavitha got bail on delay, and the CBI case against her was discharged in February 2026.",
+      "timeline": [
+        {
+          "date": "2022",
+          "kind": "probe",
+          "text": "CBI registers excise policy FIR over Delhi liquor policy.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-08-27",
+          "kind": "relief",
+          "text": "Supreme Court grants bail on delay grounds; oral remarks reported.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-02-27",
+          "kind": "relief",
+          "text": "Court discharges Kavitha among 23 accused in CBI case.",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "p-k-kavitha",
+        "p-raghav-magunta",
+        "p-sarath-chandra-reddy",
+        "p-magunta-sreenivasulu-reddy",
+        "i-ed",
+        "i-cbi",
+        "i-supreme-court",
+        "party-brs"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Supreme Court grants bail to K Kavitha in liquor policy case, questions fairness of CBI/ED investigation",
+          "outlet": "LiveLaw",
+          "date": "2024-08-27",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-grants-bail-to-k-kavitha-in-liquor-policy-case-questions-fairness-of-cbied-investigation-267758",
+          "type": "news",
+          "supports": "Reports bench, arrest date, custody, 493 witnesses, 'cannot pick and choose' remark and the need to corroborate approver statements.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Delhi excise policy: ED attaches Rs 115 cr worth assets of its 2 approvers",
+          "outlet": "ThePrint / PTI",
+          "date": "2024-06-03",
+          "url": "https://theprint.in/india/delhi-excise-policy-ed-attaches-rs-115-cr-worth-assets-of-its-2-approvers/2114535",
+          "type": "news",
+          "supports": "Reports the 10 May 2024 ED chargesheet against Kavitha, the 'South Group' allegation and her denial.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Tried on TV, cleared in court: CBI's liquor policy case ends in discharge",
+          "outlet": "Newslaundry",
+          "date": "2026-02-27",
+          "url": "https://www.newslaundry.com/amp/story/2026%2F02%2F27%2Ftried-on-tv-cleared-in-court-cbis-liquor-policy-case-against-kejriwal-22-others-ends-in-acquittal",
+          "type": "news",
+          "supports": "Reports all 23 accused, Kavitha included, were discharged on 27 February 2026.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Kalvakuntla Kavitha v Directorate of Enforcement, Supreme Court judgment of 27 August 2024 (2024 INSC 632)",
+          "outlet": "Supreme Court of India (Indian Kanoon)",
+          "date": "2024-08-27",
+          "url": "https://indiankanoon.org/doc/80422306/",
+          "type": "court",
+          "supports": "Gavai and Viswanathan JJ: bail granted in the ED and CBI cases on delay; about 493 witnesses and 50,000 pages. The written judgment does not contain the pick-and-choose remark, which LiveLaw reports as oral.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Can't pick and choose accused: Supreme Court on CBI, ED probe in Delhi Excise Policy case",
+          "outlet": "Bar & Bench",
+          "date": "2024-08-27",
+          "url": "https://www.barandbench.com/news/cant-pick-choose-accused-supreme-court-cbi-ed-probe-delhi-excise-policy-case",
+          "type": "news",
+          "supports": "Reports Supreme Court bail to Kavitha on 27 Aug 2024 and the judges oral remarks on picking accused and approvers.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "'You Pick & Choose Anyone As Accused?' : Supreme Court Questions Fairness Of ED/CBI Probe In Delhi Liquor Policy Case",
+          "outlet": "LiveLaw",
+          "date": "2024-08-27",
+          "url": "https://www.livelaw.in/amp/top-stories/you-pick-choose-anyone-as-accused-supreme-court-questions-fairness-of-edcbi-probe-in-delhi-liquor-policy-case-267782",
+          "type": "news",
+          "supports": "\"You cannot pick and choose any accused.\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://indiankanoon.org/doc/80422306/",
+          "caption": "Supreme Court judgment of 27 August 2024 granting K Kavitha bail in the excise policy cases.",
+          "credit": "Supreme Court of India via Indian Kanoon",
+          "sourcePage": "https://indiankanoon.org/doc/80422306/"
+        },
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kalvakuntla-Kavitha-picture.jpg?width=640",
+          "caption": "K Kavitha, BRS leader arrested by the ED in March 2024 in the Delhi excise case.",
+          "credit": "Wikimedia Commons / Gskumar999 / CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kalvakuntla-Kavitha-picture.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "magunta-approver-father-tdp-ticket",
+          "why": "The approver whose father was cited"
+        },
+        {
+          "to": "sanjay-singh-ed-no-objection-bail",
+          "why": "Another approver-based arrest"
+        },
+        {
+          "to": "delhi-excise-case-23-discharged-2026",
+          "why": "How the CBI case ended"
+        }
+      ],
+      "tags": [
+        "Kavitha",
+        "BRS",
+        "approver",
+        "Supreme Court",
+        "bail"
+      ]
+    },
+    {
+      "id": "aurobindo-director-arrested-bonds-approver",
+      "chapter": "agency-raj",
+      "headline": "Aurobindo director arrested. Five days later, Rs 5 crore in bonds.",
+      "dek": "The ED arrested Aurobindo Pharma director P Sarath Chandra Reddy on 10 November 2022. Five days later the company bought Rs 5 crore of electoral bonds, which the BJP encashed. Reddy turned approver in June 2023.",
+      "dateStart": "2022-11-10",
+      "dateEnd": "2023-11-08",
+      "where": "Delhi, Telangana",
+      "money": {
+        "crore": 34.5,
+        "label": "Rs 34.5 crore of Aurobindo Pharma's Rs 52 crore in bonds went to BJP"
+      },
+      "evidence": "investigation",
+      "outcome": "rewarded",
+      "outcomeText": "Approver pardoned; company gave BJP Rs 30 crore in bonds after arrest.",
+      "whatHappened": [
+        {
+          "text": "The ED arrested Aurobindo director P Sarath Chandra Reddy on 10 November 2022 in the excise case. On 15 November the company bought Rs 5 crore of bonds. The BJP encashed them on 21 November 2022.",
+          "sources": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "text": "Aurobindo Pharma bought electoral bonds worth Rs 52 crore, per ECI data. Of that, Rs 34.5 crore went to the BJP. Before the arrest it gave Rs 15 crore to BRS and Rs 2.5 crore to TDP.",
+          "sources": [
+            "s1",
+            "s4",
+            "s6"
+          ]
+        },
+        {
+          "text": "Reddy turned approver in the Delhi excise case in June 2023.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 6 November 2023 the Pharma Department approved Aurobindo under a Penicillin G incentive scheme. Two days later, on 8 November, the company bought Rs 25 crore of bonds.",
+          "sources": [
+            "s4",
+            "s1"
+          ]
+        },
+        {
+          "text": "In June 2024 the ED disclosed it had attached over Rs 115 crore of assets of the two approvers, Reddy and Raghav Magunta.",
+          "sources": [
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The bond purchases were made under the legal electoral bond scheme. No response from Aurobindo was found in the sources checked.",
+        "sources": [
+          "s6",
+          "s4"
+        ]
+      },
+      "verdict": "A director arrested by the ED became an approver. His company bought Rs 30 crore in bonds: Rs 5 crore five days after his arrest, and Rs 25 crore two days after a government approval. No court or agency record reviewed here ties the donations to the arrest or the approval.",
+      "timeline": [
+        {
+          "date": "2022-11-10",
+          "kind": "arrest",
+          "text": "ED arrests Aurobindo director Sarath Chandra Reddy.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-11-15",
+          "kind": "donation",
+          "text": "Aurobindo buys Rs 5 crore of electoral bonds.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-11-21",
+          "kind": "donation",
+          "text": "BJP encashes the Rs 5 crore of Aurobindo bonds.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-06",
+          "kind": "relief",
+          "text": "Reddy turns approver in the Delhi excise case.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-11-06",
+          "kind": "contract",
+          "text": "Pharma Department approves Aurobindo under Penicillin G incentive scheme.",
+          "source": "s4"
+        },
+        {
+          "date": "2023-11-08",
+          "kind": "donation",
+          "text": "Aurobindo buys Rs 25 crore of bonds, two days after approval.",
+          "source": "s4"
+        },
+        {
+          "date": "2024-06-03",
+          "kind": "event",
+          "text": "ED discloses attachment of over Rs 115 crore of approvers' assets.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "p-sarath-chandra-reddy",
+        "c-aurobindo-pharma",
+        "s-electoral-bonds",
+        "party-bjp",
+        "party-brs",
+        "party-tdp",
+        "i-ed"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "The curious link between a Hyderabad firm's electoral bonds to BJP and the Delhi liquor policy case",
+          "outlet": "Scroll",
+          "date": "2024-03-21",
+          "url": "https://scroll.in/article/1065604/the-curious-link-between-a-hyderabad-firms-electoral-bonds-to-bjp-and-the-delhi-liquor-policy-case",
+          "type": "investigation",
+          "supports": "Gives the 10 November 2022 arrest, Rs 5 crore of bonds on 15 November, BJP encashment, approver date and the Rs 52 crore total.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "In Delhi liquor policy case, approver's firm paid Rs 30 crore to the BJP after ED arrest",
+          "outlet": "The News Minute",
+          "date": "2024-03-22",
+          "url": "https://www.thenewsminute.com/telangana/delhi-liquor-policy-case-aurobindo-pharma-bought-bjp-electoral-bonds-days-after-arrest",
+          "type": "news",
+          "supports": "Confirms bond dates, approver date of 1 June 2023, and the split among BJP, BRS and TDP.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Curious case of Aurobindo Pharma's electoral bond purchases, promoter's arrest in Delhi liquor scam",
+          "outlet": "ThePrint",
+          "date": "2024-03-22",
+          "url": "https://theprint.in/economy/curious-case-of-aurobindo-pharmas-electoral-bond-purchases-promoters-arrest-in-delhi-liquor-scam/2001944",
+          "type": "news",
+          "supports": "Reports arrest on 10 November 2022, five bonds five days later, the ED source's no-link remark and no company response.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Within 48 hours of subsidy from govt, Aurobindo Pharma gifted electoral bonds to BJP",
+          "outlet": "The Reporters' Collective",
+          "date": "2024-04-12",
+          "url": "https://www.reporters-collective.in/trc/within-48-hours-of-subsidy-from-govt-aurobindo-pharma-gifted-electoral-bonds-to-bjp",
+          "type": "investigation",
+          "supports": "Documents the 6 November 2023 incentive approval, the 8 November Rs 25 crore bonds and the party-wise totals.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        },
+        {
+          "id": "s5",
+          "title": "Delhi excise policy: ED attaches Rs 115 cr worth assets of its 2 approvers",
+          "outlet": "ThePrint / PTI",
+          "date": "2024-06-03",
+          "url": "https://theprint.in/india/delhi-excise-policy-ed-attaches-rs-115-cr-worth-assets-of-its-2-approvers/2114535",
+          "type": "news",
+          "supports": "Reports attachment of Rs 115 crore of assets of approvers Reddy and Raghav Magunta.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Disclosure of Electoral Bonds: SBI purchase and redemption lists (submitted 21 March 2024)",
+          "outlet": "Election Commission of India",
+          "date": "2024-03-21",
+          "url": "https://www.eci.gov.in/disclosure-of-electoral-bonds",
+          "type": "govt",
+          "supports": "SBI lists: Aurobindo Pharma bought Rs 52 crore (BJP 34.5, BRS 15, TDP 2.5): Rs 5 crore on 15 November 2022 (BJP redeemed 21 November), Rs 25 crore on 8 November 2023 (BJP redeemed 17 November). Subsidiary Eugia Pharma bought Rs 15 crore on 8 November 2023, all redeemed by BJP.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Delhi excise policy case: ED attaches Rs 115-crore worth assets of 2 approvers",
+          "outlet": "Deccan Herald / PTI",
+          "date": "2024-06-03",
+          "url": "https://www.deccanherald.com/india/delhi/delhi-excise-policy-case-ed-attaches-rs-115-crore-worth-assets-of-2-approvers-3050178",
+          "type": "news",
+          "supports": "ED attached assets worth over Rs 115 crore of two approvers, Magunta and Reddy, reported 3 June 2024.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "magunta-approver-father-tdp-ticket",
+          "why": "Second approver in the same case"
+        },
+        {
+          "to": "c-aurobindo-pharma",
+          "why": "The company"
+        },
+        {
+          "to": "s-electoral-bonds",
+          "why": "The scheme used"
+        }
+      ],
+      "tags": [
+        "Aurobindo",
+        "electoral bonds",
+        "approver",
+        "Sarath Reddy",
+        "PLI"
+      ],
+      "badge": {
+        "current": "investigation",
+        "earned": true,
+        "note": "Investigation badge: ECI bond records (official data read via the bonds tool) and Scroll and Reporters Collective reporting; ED allegation recorded. No court finding."
+      }
+    },
+    {
+      "id": "magunta-approver-father-tdp-ticket",
+      "chapter": "agency-raj",
+      "headline": "Magunta's son turned approver. Father switched to TDP, got ticket, won Ongole.",
+      "dek": "The ED arrested Raghav Magunta, and he turned approver in October 2023. His father Magunta Sreenivasulu Reddy moved from YSRCP to the TDP in February 2024, got its Ongole ticket in March and won in June.",
+      "dateStart": "2023-02",
+      "dateEnd": "2024-06-04",
+      "where": "Andhra Pradesh, Delhi",
+      "evidence": "investigation",
+      "outcome": "rewarded",
+      "outcomeText": "Son pardoned as approver; father won Ongole seat for TDP in 2024.",
+      "whatHappened": [
+        {
+          "text": "The ED arrested Raghav Magunta, son of Ongole MP Magunta Sreenivasulu Reddy, in the Delhi excise case.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "In October 2023 Raghav was granted pardon as an approver in the ED case and got bail. On 29 February 2024 a Delhi court also let him turn approver in the CBI case.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 28 February 2024 father and son moved from YSRCP to the TDP. On 29 March 2024 the TDP, then allied with the BJP, gave Sreenivasulu Reddy its Ongole Lok Sabha ticket.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The October 2023 judgment records Sisodia's arguments: Raghav's statement of 27 July 2023 contradicted his earlier one of 16 September 2022, and the father's statement was extracted under threat of arrest.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "In June 2024 the ED attached over Rs 115 crore of assets of the two approvers, Raghav Magunta and Sarath Reddy. On 4 June 2024 Sreenivasulu Reddy won Ongole for the TDP.",
+          "sources": [
+            "s6",
+            "s2"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "No statement from the TDP, the ED or the Magunta family on the ticket was found in the sources checked.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "The son became the ED approver and was bailed. The father changed party to a BJP ally, got a ticket and became an MP. The Delhi court that discharged the case in February 2026 found no overarching conspiracy or criminal intent.",
+      "timeline": [
+        {
+          "date": "2023-10-03",
+          "kind": "relief",
+          "text": "Raghav Magunta turns approver in ED case; bail follows.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-02-28",
+          "kind": "switch",
+          "text": "Magunta father and son move from YSRCP to TDP.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-02-29",
+          "kind": "relief",
+          "text": "Delhi court lets Raghav turn approver in CBI case.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-03-29",
+          "kind": "switch",
+          "text": "TDP, allied with BJP, gives Sreenivasulu Reddy the Ongole ticket.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-06-04",
+          "kind": "event",
+          "text": "Sreenivasulu Reddy wins Ongole for the TDP.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-02-27",
+          "kind": "relief",
+          "text": "Court discharges all 23 accused in CBI excise case.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "p-magunta-sreenivasulu-reddy",
+        "p-raghav-magunta",
+        "p-arvind-kejriwal",
+        "i-ed",
+        "i-cbi",
+        "party-tdp",
+        "party-ysrcp",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Delhi liquor policy case: accused-turned-approver's father gets Lok Sabha ticket from BJP ally",
+          "outlet": "Scroll",
+          "date": "2024-03-29",
+          "url": "https://scroll.in/latest/1065986/scroll_in",
+          "type": "news",
+          "supports": "Reports approver dates, the 28 February 2024 TDP move, the 29 March ticket and Kejriwal's claim of duress.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Andhra LS results: Magunta Sreenivasulu, named in Delhi excise policy case, wins from Ongole",
+          "outlet": "The News Minute",
+          "date": "2024-06-04",
+          "url": "https://thenewsminute.com/amp/story/andhra-pradesh/andhra-ls-results-magunta-sreenivasulu-named-in-delhi-excise-policy-case-wins-from-ongole",
+          "type": "news",
+          "supports": "Reports the TDP win in Ongole, that the ED named father and son, and Raghav's arrest and approver status.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Manish Sisodia v. Directorate of Enforcement, 2023 INSC 956",
+          "outlet": "Supreme Court of India",
+          "date": "2023-10-30",
+          "url": "https://api.sci.gov.in/supremecourt/2023/26668/26668_2023_3_1501_47839_Judgement_30-Oct-2023.pdf",
+          "type": "court",
+          "supports": "Records Sisodia's arguments on the Magunta statements; the court left disputed facts open.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Delhi excise policy: ED attaches Rs 115 cr worth assets of its 2 approvers",
+          "outlet": "ThePrint / PTI",
+          "date": "2024-06-03",
+          "url": "https://theprint.in/india/delhi-excise-policy-ed-attaches-rs-115-cr-worth-assets-of-its-2-approvers/2114535",
+          "type": "news",
+          "supports": "Reports attachment of approvers' assets and that both approvers are on bail.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Supreme Court grants bail to K Kavitha in liquor policy case, questions fairness of CBI/ED investigation",
+          "outlet": "LiveLaw",
+          "date": "2024-08-27",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-grants-bail-to-k-kavitha-in-liquor-policy-case-questions-fairness-of-cbied-investigation-267758",
+          "type": "news",
+          "supports": "Reports the ASG citing Sreenivasulu Reddy's Section 164 statement as independent evidence.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Delhi excise policy case: ED attaches Rs 115-crore worth assets of 2 approvers",
+          "outlet": "Deccan Herald / PTI",
+          "date": "2024-06-03",
+          "url": "https://www.deccanherald.com/india/delhi/delhi-excise-policy-case-ed-attaches-rs-115-crore-worth-assets-of-2-approvers-3050178",
+          "type": "news",
+          "supports": "ED attached assets worth over Rs 115 crore of two approvers, Magunta and Reddy, reported 3 June 2024.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Tried on TV, cleared in court: CBI liquor policy case against Kejriwal, 22 others ends in discharge",
+          "outlet": "Newslaundry",
+          "date": "2026-02-27",
+          "url": "https://www.newslaundry.com/amp/story/2026%2F02%2F27%2Ftried-on-tv-cleared-in-court-cbis-liquor-policy-case-against-kejriwal-22-others-ends-in-acquittal",
+          "type": "news",
+          "supports": "All 23 accused discharged in CBI case; judge said there was no overarching conspiracy or criminal intent.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Delhi excise policy scam: Approver's father, Magunta Srinivasulu Reddy, gets ticket from BJP ally TDP",
+          "outlet": "Business Today",
+          "date": "2024-03-30",
+          "url": "https://www.businesstoday.in/amp/latest/politics/story/delhi-excise-policy-scam-approvers-father-magunta-srinivasulu-reddy-gets-ticket-from-bjp-ally-tdp-423509-2024-03-30",
+          "type": "news",
+          "supports": "\"Srinivasulu has got a ticket from Ongole.\"",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "aurobindo-director-arrested-bonds-approver",
+          "why": "The other approver"
+        },
+        {
+          "to": "kavitha-sc-bail-cannot-pick-and-choose",
+          "why": "Court on approvers"
+        },
+        {
+          "to": "p-magunta-sreenivasulu-reddy",
+          "why": "The MP"
+        }
+      ],
+      "tags": [
+        "Magunta",
+        "approver",
+        "TDP",
+        "YSRCP",
+        "Ongole",
+        "NDA"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "p-arvind-kejriwal",
+      "name": "Arvind Kejriwal",
+      "type": "person",
+      "role": "AAP national convener; Delhi chief minister until September 2024; arrested in the excise case.",
+      "party": "party-aap",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Arvind_Kejriwal_2022_Official_Portrait.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Vice President's Secretariat / GODL-India"
+    },
+    {
+      "id": "p-manish-sisodia",
+      "name": "Manish Sisodia",
+      "type": "person",
+      "role": "Former Delhi deputy chief minister of AAP; jailed 17 months in the excise case.",
+      "party": "party-aap",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Manish_Sisodia_2020.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Banswalhemant / CC BY-SA 4.0"
+    },
+    {
+      "id": "p-sanjay-singh",
+      "name": "Sanjay Singh",
+      "type": "person",
+      "role": "AAP Rajya Sabha MP arrested by the ED in October 2023.",
+      "party": "party-aap"
+    },
+    {
+      "id": "p-k-kavitha",
+      "name": "K Kavitha",
+      "type": "person",
+      "role": "BRS leader and MLC, daughter of K Chandrashekar Rao; arrested in March 2024.",
+      "party": "party-brs",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Kalvakuntla-Kavitha-picture.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Gskumar999 / CC BY-SA 4.0"
+    },
+    {
+      "id": "p-sarath-chandra-reddy",
+      "name": "P Sarath Chandra Reddy",
+      "type": "person",
+      "role": "Aurobindo Pharma director arrested by the ED in November 2022; later an approver."
+    },
+    {
+      "id": "p-magunta-sreenivasulu-reddy",
+      "name": "Magunta Sreenivasulu Reddy",
+      "type": "person",
+      "role": "Ongole MP; moved from YSRCP to TDP in February 2024 and won the seat.",
+      "party": "party-tdp",
+      "partyHistory": [
+        {
+          "party": "party-ysrcp",
+          "from": "2019",
+          "to": "2024-02-28"
+        },
+        {
+          "party": "party-tdp",
+          "from": "2024-02-28"
+        }
+      ]
+    },
+    {
+      "id": "p-raghav-magunta",
+      "name": "Raghav Magunta",
+      "type": "person",
+      "role": "Businessman, son of Magunta Sreenivasulu Reddy; approver in the excise case.",
+      "party": "party-tdp",
+      "partyHistory": [
+        {
+          "party": "party-ysrcp",
+          "from": "2019",
+          "to": "2024-02-28"
+        },
+        {
+          "party": "party-tdp",
+          "from": "2024-02-28"
+        }
+      ]
+    },
+    {
+      "id": "p-dinesh-arora",
+      "name": "Dinesh Arora",
+      "type": "person",
+      "role": "Delhi businessman and approver in the excise policy case."
+    },
+    {
+      "id": "p-sudhanshu-trivedi",
+      "name": "Sudhanshu Trivedi",
+      "type": "person",
+      "role": "BJP Rajya Sabha MP and national spokesperson.",
+      "party": "party-bjp"
+    },
+    {
+      "id": "p-pankaj-chaudhary",
+      "name": "Pankaj Chaudhary",
+      "type": "person",
+      "role": "Union Minister of State for Finance who gave the ED replies in Parliament.",
+      "party": "party-bjp"
+    },
+    {
+      "id": "p-rahul-navin",
+      "name": "Rahul Navin",
+      "type": "person",
+      "role": "Director of the Enforcement Directorate."
+    },
+    {
+      "id": "p-narendra-modi",
+      "name": "Narendra Modi",
+      "type": "person",
+      "role": "Prime Minister of India since May 2014.",
+      "party": "party-bjp"
+    },
+    {
+      "id": "p-amit-shah",
+      "name": "Amit Shah",
+      "type": "person",
+      "role": "Union Home Minister; oversees the CBI and Delhi Police.",
+      "party": "party-bjp"
+    },
+    {
+      "id": "party-bjp",
+      "name": "Bharatiya Janata Party",
+      "type": "party",
+      "role": "Ruling party at the centre since 2014."
+    },
+    {
+      "id": "party-aap",
+      "name": "Aam Aadmi Party",
+      "type": "party",
+      "role": "Ran the Delhi government 2015 to 2025; its leaders were jailed in the excise case."
+    },
+    {
+      "id": "party-brs",
+      "name": "Bharat Rashtra Samithi",
+      "type": "party",
+      "role": "Telangana party led by K Chandrashekar Rao; formerly TRS."
+    },
+    {
+      "id": "party-tdp",
+      "name": "Telugu Desam Party",
+      "type": "party",
+      "role": "Andhra Pradesh party led by N Chandrababu Naidu; allied with the BJP in 2024."
+    },
+    {
+      "id": "party-ysrcp",
+      "name": "YSR Congress Party",
+      "type": "party",
+      "role": "Andhra Pradesh party led by YS Jagan Mohan Reddy."
+    },
+    {
+      "id": "party-inc",
+      "name": "Indian National Congress",
+      "type": "party",
+      "role": "Main national opposition party."
+    },
+    {
+      "id": "party-tmc",
+      "name": "Trinamool Congress",
+      "type": "party",
+      "role": "West Bengal ruling party led by Mamata Banerjee."
+    },
+    {
+      "id": "i-ed",
+      "name": "Enforcement Directorate",
+      "type": "agency",
+      "role": "Central agency that enforces the money-laundering law (PMLA) under the Finance Ministry."
+    },
+    {
+      "id": "i-cbi",
+      "name": "Central Bureau of Investigation",
+      "type": "agency",
+      "role": "Central police agency that investigates corruption cases."
+    },
+    {
+      "id": "i-supreme-court",
+      "name": "Supreme Court of India",
+      "type": "institution",
+      "role": "India's apex court."
+    },
+    {
+      "id": "i-parliament",
+      "name": "Parliament of India",
+      "type": "institution",
+      "role": "Lok Sabha and Rajya Sabha; source of the written replies used here."
+    },
+    {
+      "id": "i-finance-ministry",
+      "name": "Ministry of Finance",
+      "type": "institution",
+      "role": "Ministry that oversees the ED."
+    },
+    {
+      "id": "c-aurobindo-pharma",
+      "name": "Aurobindo Pharma",
+      "type": "company",
+      "role": "Hyderabad drugmaker; bought Rs 52 crore of electoral bonds, Rs 34.5 crore for the BJP."
+    },
+    {
+      "id": "s-electoral-bonds",
+      "name": "Electoral bonds",
+      "type": "scheme",
+      "role": "Anonymous political donation scheme struck down by the Supreme Court in February 2024."
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "Kejriwal was arrested on 21 March 2024 after the Lok Sabha election dates were announced.",
+      "whatWasFound": "The opened pages confirm the schedule was announced on 16 March 2024 with the model code in force, but none states the 21 March arrest date or links it to the code of conduct.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Satyendar Jain's role in the Delhi excise policy case, and his bail.",
+      "whatWasFound": "No court report or news article on Jain's bail was opened. His 31 May 2022 ED arrest is a separate case (a 2017 CBI matter) per Wikipedia. Wikipedia's excise-case page lists him among the discharged, which I could not confirm. Not included as a case.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Satyendar_Jain"
+      ]
+    },
+    {
+      "claim": "Outcome of the Delhi High Court hearing on the CBI's revision after 5 October 2026, and the ED case status.",
+      "whatWasFound": "Latest report found is LawChakra of 17 August 2026: arguments set from 5 October. No later report found. The High Court had asked the trial court to defer the ED case after 9 March 2026."
+    },
+    {
+      "claim": "Himanta Biswa Sarma's April 2024 legal notice to the Indian Express over the 25-leader list.",
+      "whatWasFound": "Prag News page from the draft was not opened. Not used; belongs to the Assam washing-machine research."
+    },
+    {
+      "claim": "BJP leaders' 2022 statements on the excise case (Anurag Thakur 'bewdi sarkar', Amit Malviya sting video, 5 September 2022).",
+      "whatWasFound": "Appear only as headlines in a Wikipedia reference list. The Business Standard page returned 403. Only Sudhanshu Trivedi's February 2026 remark was verified."
+    },
+    {
+      "claim": "Sarath Reddy's arrest date.",
+      "whatWasFound": "Scroll and ThePrint say 10 November 2022; The News Minute's timeline says 11 November. I used 10 November. The bond purchase date of 15 November is consistent across sources."
+    },
+    {
+      "claim": "YouTube clips of Kejriwal, BJP leaders or news reports for 'in their own words'.",
+      "whatWasFound": "No NDTV video or clip with the claimed title or ID was found; the opened report covers 2022 BJP sting videos, which do not match the claim.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Draft claim that the 8,391 ECIRs figure is cumulative since 2005.",
+      "whatWasFound": "Opened reports confirm only that PMLA was implemented from 1 July 2005; nothing confirms the 8,391 total runs from 2005. The site already states it as recorded as of 31 December 2025.",
+      "sources": [],
+      "status": "dropped"
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "aurobindo-director-arrested-bonds-approver",
+      "lead": "Aurobindo bonds against Penicillin G incentive approval and pharma firms' bonds: R06 bonds-pairs."
+    },
+    {
+      "from": "magunta-approver-father-tdp-ticket",
+      "lead": "TDP rejoining NDA in 2024 and the ticket to an approver's father: R03 deals."
+    },
+    {
+      "from": "kavitha-sc-bail-cannot-pick-and-choose",
+      "lead": "BRS and the BJP in Telangana after Kavitha's bail: R03 deals."
+    },
+    {
+      "from": "ed-politicians-95-percent-opposition",
+      "lead": "Indian Express 'crossed over to BJP, 23 got reprieve' analysis: R01/R02 washing-machine cases."
+    },
+    {
+      "from": "ed-politicians-95-percent-opposition",
+      "lead": "Article 14: Supreme Court review of the 2022 Vijay Madanlal Choudhary ruling on ED powers was pending as of September 2025: R05."
+    },
+    {
+      "from": "delhi-excise-case-23-discharged-2026",
+      "lead": "Delhi HC pulled up five TV channels for misreporting the probe (per Newslaundry; channels not named): R19 godi-lies."
+    },
+    {
+      "from": "delhi-excise-case-23-discharged-2026",
+      "lead": "Justice Swarana Kanta Sharma started contempt proceedings against AAP leaders and recused (per LiveLaw, July 2026): follow up."
+    }
+  ]
+}

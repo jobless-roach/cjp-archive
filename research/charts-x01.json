@@ -1,0 +1,707 @@
+[
+  {
+    "id": "bank-writeoffs-by-year",
+    "chapter": "fled",
+    "caseId": "bank-write-offs-16-lakh-crore-since-2014-recovery",
+    "kicker": "Bank loans written off, every year since 2014-15",
+    "title": "Yearly write-offs: Rs 58,786 crore in 2014-15, Rs 2.36 lakh crore in 2018-19.",
+    "explain": "Scheduled commercial banks' yearly write-offs, from the finance minister's Lok Sabha reply of March 2025. The ten years add up to Rs 16,35,379 crore. The year shown is the start of the financial year (2014 means 2014-15). The government says a write-off is not a waiver and recovery continues.",
+    "type": "line",
+    "unit": "Rs crore",
+    "points": [
+      {
+        "x": 2014,
+        "y": 58786
+      },
+      {
+        "x": 2015,
+        "y": 70413
+      },
+      {
+        "x": 2016,
+        "y": 108373
+      },
+      {
+        "x": 2017,
+        "y": 161328
+      },
+      {
+        "x": 2018,
+        "y": 236265
+      },
+      {
+        "x": 2019,
+        "y": 234170
+      },
+      {
+        "x": 2020,
+        "y": 204272
+      },
+      {
+        "x": 2021,
+        "y": 175178
+      },
+      {
+        "x": 2022,
+        "y": 216324
+      },
+      {
+        "x": 2023,
+        "y": 170270
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "Angel One, reproducing the Lok Sabha reply table",
+        "title": "Indian banks write off Rs 16.35 lakh crore in bad loans over a decade",
+        "date": "2025-03-18",
+        "url": "https://www.angelone.in/blog/indian-banks-write-off-16-35-lakh-crore-in-bad-loans-over-a-decade",
+        "type": "parliament"
+      },
+      {
+        "outlet": "Telangana Today (PTI)",
+        "title": "This is how much Indian banks wrote off bad loans in last 10 years",
+        "date": "2025-03-17",
+        "url": "https://telanganatoday.com/this-is-how-much-indian-banks-wrote-off-bad-loans-in-last-10-years",
+        "type": "news"
+      }
+    ]
+  },
+  {
+    "id": "fugitives-dues-vs-recovered",
+    "chapter": "fled",
+    "caseId": "fugitive-economic-offenders-lok-sabha-15-names",
+    "kicker": "15 declared fugitive economic offenders",
+    "title": "15 declared fugitives owe banks Rs 58,082 crore. Rs 19,187 crore recovered by Oct 2025.",
+    "explain": "The government told the Lok Sabha on 1 December 2025 that the 15 caused Rs 26,645 crore in principal losses, with Rs 31,437 crore interest accrued up to 31 October 2025 (we added the two: Rs 58,082 crore). Rs 19,187 crore was recovered by 31 October 2025. Vijay Mallya disputed the recovery figure given for him.",
+    "type": "meter",
+    "unit": "crore",
+    "total": {
+      "label": "Owed to banks: principal plus interest (Rs crore)",
+      "value": 58082
+    },
+    "part": {
+      "label": "Recovered (Rs crore)",
+      "value": 19187
+    },
+    "sources": [
+      {
+        "outlet": "ThePrint, reporting the Lok Sabha reply",
+        "title": "15 declared offenders under FEO Act caused Rs 26,645 crore loss, Union minister tells Lok Sabha",
+        "date": "2025-12-01",
+        "url": "https://theprint.in/india/15-declared-offenders-under-feo-act-caused-rs-26645-crore-loss-union-minister-tells-lok-sabha/2795967",
+        "type": "parliament"
+      }
+    ]
+  },
+  {
+    "id": "bharatmala-approved-vs-sanctioned",
+    "chapter": "public-loot",
+    "caseId": "bharatmala-phase1-cost-overruns-escrow-cag",
+    "kicker": "Bharatmala Phase-I, CAG audit of August 2023",
+    "title": "Bharatmala: 76% of approved road awarded, at 171% of approved cost per km.",
+    "explain": "The Cabinet approved 34,800 km of highways for Rs 5,35,000 crore in October 2017. By March 2023 the government had awarded 26,316 km and sanctioned Rs 8,46,588 crore, the Comptroller and Auditor General (CAG) found. The money bar compares different road lengths. Per km, sanctioned civil cost was 171% of the approved average (Rs 23.89 against Rs 13.98 crore, CAG Table 4.5).",
+    "type": "pairs",
+    "beforeLabel": "Cabinet approved, Oct 2017",
+    "afterLabel": "Awarded or sanctioned, Mar 2023",
+    "unit": "",
+    "rows": [
+      {
+        "label": "Money (Rs crore)",
+        "before": 535000,
+        "after": 846588
+      },
+      {
+        "label": "Road length (km)",
+        "before": 34800,
+        "after": 26316
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "CAG",
+        "title": "Report No. 19 of 2023: Implementation of Phase-I of Bharatmala Pariyojana",
+        "date": "2023-08-10",
+        "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-19,-2023,-Union-Government-068b1756bd99986.27522696.pdf",
+        "type": "cag"
+      },
+      {
+        "outlet": "PRS Legislative Research",
+        "title": "CAG Report Summary: Implementation of Phase-I of Bharatmala Pariyojana",
+        "date": "2023-08-10",
+        "url": "https://prsindia.org/policy/report-summaries/implementation-of-phase-1-of-bharatmala-pariyojana",
+        "type": "factcheck"
+      }
+    ]
+  },
+  {
+    "id": "dwarka-expressway-cost-per-km",
+    "chapter": "public-loot",
+    "caseId": "dwarka-expressway-rs-250-crore-per-km-cag",
+    "kicker": "Dwarka Expressway, 29 km, Haryana and Delhi",
+    "title": "Dwarka Expressway: Rs 250.77 crore per km, against Rs 18.20 crore approved.",
+    "explain": "CAG compared the road's cost with the Cabinet-approved figure. The road ministry said the Rs 18.20 crore figure was considered as a normative cost, and that bridge-heavy Bharatmala roads average Rs 152 crore per km.",
+    "type": "bars",
+    "unit": "Rs crore per km",
+    "rows": [
+      {
+        "label": "Cabinet-approved normative cost",
+        "value": 18.2
+      },
+      {
+        "label": "Ministry: bridge-heavy roads",
+        "value": 152,
+        "note": "Road ministry's own comparison"
+      },
+      {
+        "label": "Dwarka Expressway (CAG)",
+        "value": 250.77,
+        "highlight": true
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "CAG",
+        "title": "Report No. 19 of 2023, Bharatmala Phase-I (para 3.5.2.2)",
+        "date": "2023-08-10",
+        "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-19,-2023,-Union-Government-068b1756bd99986.27522696.pdf",
+        "type": "cag"
+      },
+      {
+        "outlet": "Akashvani News (Prasar Bharati)",
+        "title": "Road Transport and Highways Ministry issues clarification on high capital cost for Dwarka Expressway",
+        "date": "2023-08-14",
+        "url": "https://www.newsonair.gov.in/road-transport-and-highways-ministry-issues-clarification-on-high-capital-cost-for-dwarka-expressway",
+        "type": "govt"
+      }
+    ]
+  },
+  {
+    "id": "rail-safety-fund-railways-share",
+    "chapter": "public-loot",
+    "caseId": "rail-safety-fund-foot-massagers-cag-2022",
+    "kicker": "Rashtriya Rail Sanraksha Kosh, 2017-18 to 2020-21",
+    "title": "Railways' share of its safety fund: Rs 20,000 crore due, Rs 4,225 crore paid.",
+    "explain": "The 2017 Budget set up a Rs 1 lakh crore rail safety fund. Railways was to put in Rs 5,000 crore a year from its own earnings. CAG's December 2022 audit found it paid in Rs 4,225 crore over four years, a shortfall of Rs 15,775 crore.",
+    "type": "meter",
+    "unit": "crore",
+    "total": {
+      "label": "Railways' own share due, four years (Rs crore)",
+      "value": 20000
+    },
+    "part": {
+      "label": "Actually paid in (Rs crore)",
+      "value": 4225
+    },
+    "sources": [
+      {
+        "outlet": "CAG",
+        "title": "Report No. 22 of 2022: Performance Audit on Derailments in Indian Railways",
+        "date": "2022-12-21",
+        "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2022/Report-No.-22-of-2022_Railway_English_DSC-063a2dda55f3ce6.38649271.pdf",
+        "type": "cag"
+      },
+      {
+        "outlet": "The News Minute",
+        "title": "Union govt's rail safety fund misused to buy furniture, develop gardens: Report",
+        "date": "2023-06-11",
+        "url": "https://www.thenewsminute.com/article/union-govt-s-rail-safety-fund-misused-buy-furniture-develop-gardens-report-178348",
+        "type": "news"
+      }
+    ]
+  },
+  {
+    "id": "beti-bachao-media-spend",
+    "chapter": "public-loot",
+    "caseId": "beti-bachao-beti-padhao-79-percent-funds-media",
+    "kicker": "Beti Bachao Beti Padhao, 2014-15 to 2020-21",
+    "title": "Beti Bachao: Rs 401.04 crore of Rs 683.05 crore spent went on media campaigns.",
+    "explain": "A Rajya Sabha answer in February 2022 gave the scheme's spending and how much went on media campaigns. A parliamentary committee chaired by BJP MP Heena Gavit found that 78.91% of the Rs 446.72 crore released to states in 2016-19 went on media advocacy. The committee report was tabled in December 2021.",
+    "type": "meter",
+    "unit": "crore",
+    "total": {
+      "label": "Total spent (Rs crore)",
+      "value": 683.05
+    },
+    "part": {
+      "label": "Spent on media campaigns (Rs crore)",
+      "value": 401.04
+    },
+    "sources": [
+      {
+        "outlet": "The News Minute, reporting the Rajya Sabha answer",
+        "title": "58% of funds for Beti Bachao Beti Padhao allocated in 7 yrs went towards ads",
+        "date": "2022-02-03",
+        "url": "https://www.thenewsminute.com/amp/story/news/58-funds-beti-bachao-beti-padhao-allocated-7-yrs-went-towards-ads-160569",
+        "type": "parliament"
+      },
+      {
+        "outlet": "Scroll, reporting the parliamentary committee",
+        "title": "Beti Bachao, Beti Padhao: 78.91% funds given to states spent on advertising, finds report",
+        "date": "2021-12-10",
+        "url": "https://scroll.in/latest/1012484",
+        "type": "news"
+      }
+    ]
+  },
+  {
+    "id": "udan-routes-fate",
+    "chapter": "public-loot",
+    "caseId": "udan-cag-403-of-774-routes-never-started",
+    "kicker": "UDAN cheap regional flights, CAG audit of August 2023",
+    "title": "Of 774 subsidised routes, 403 never began. 54 were still flying in March 2023.",
+    "explain": "CAG counted the routes awarded up to the third bidding round and what became of them. Never-began data run to March 2021; the 54 still flying are as of March 2023. CAG gave 774 awarded, 403 never started, 371 started, 112 finished the three-year subsidy and 54 kept flying. The middle two slices are our subtraction (371 minus 112, and 112 minus 54).",
+    "type": "split",
+    "unit": "routes",
+    "parts": [
+      {
+        "label": "Never began",
+        "value": 403,
+        "highlight": true
+      },
+      {
+        "label": "Began, did not finish 3 years",
+        "value": 259
+      },
+      {
+        "label": "Finished 3 years, then stopped",
+        "value": 58
+      },
+      {
+        "label": "Still flying (March 2023)",
+        "value": 54
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "CAG",
+        "title": "Press release: Audit Report on Regional Connectivity Scheme UDAN presented",
+        "date": "2023-08-10",
+        "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/PressRelease/PR-PR-PRESS-RELEASE-ON-AUDIT-REPORT-NO-22-ENGLISH-064d5b80dd60133-78089914-064e83d7deadeb5-12374333.pdf",
+        "type": "cag"
+      }
+    ]
+  },
+  {
+    "id": "covid-official-vs-registry-vs-who",
+    "chapter": "cover-up",
+    "caseId": "covid-toll-official-vs-who-vs-civil-registry",
+    "kicker": "Covid deaths in India, 2020 and 2021",
+    "title": "Official Covid toll to 2021: 4.81 lakh. Registry shows 37.4 lakh excess deaths.",
+    "explain": "The official Covid count to the end of 2021; the WHO's excess-death estimate for 2020-21, which India called statistically unsound; and Scroll's calculation of excess deaths from the government's Civil Registration System: 183 lakh in 2020-21 against 145 lakh in 2018-19. Excess deaths are all causes, not Covid only. A second government survey, the Sample Registration System, gives about 19 lakh. Scroll reported the official toll to date as 5.33 lakh in May 2025.",
+    "type": "bars",
+    "unit": "lakh deaths",
+    "rows": [
+      {
+        "label": "Official Covid toll, to end-2021",
+        "value": 4.81
+      },
+      {
+        "label": "Excess deaths in govt registry (all causes)",
+        "value": 37.4,
+        "highlight": true,
+        "note": "Scroll's calculation, 2020-21 vs 2018-19"
+      },
+      {
+        "label": "WHO excess-death estimate, 2020-21",
+        "value": 47,
+        "note": "India called the method unsound"
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "The Quint",
+        "title": "India most pandemic-related deaths 4.7 million: WHO",
+        "date": "2022-05-06",
+        "url": "https://www.thequint.com/coronavirus/india-most-pandemic-related-deaths-47-million-who",
+        "type": "news"
+      },
+      {
+        "outlet": "Scroll",
+        "title": "India recorded 37.4 lakh excess deaths in 2020-21, CRS data shows",
+        "date": "2025-05-15",
+        "url": "https://scroll.in/article/1082347/scroll_in",
+        "type": "news"
+      },
+      {
+        "outlet": "Business Today",
+        "title": "India strongly objects to WHO's Covid-19 excess mortality data",
+        "date": "2022-05-05",
+        "url": "https://www.businesstoday.in/coronavirus/story/india-strongly-objects-to-whos-covid-19-excess-mortality-data-332494-2022-05-05",
+        "type": "news"
+      }
+    ]
+  },
+  {
+    "id": "gujarat-death-certificates-vs-covid",
+    "chapter": "cover-up",
+    "caseId": "gujarat-death-certificates-vs-covid-count-divya-bhaskar",
+    "kicker": "Gujarat, 1 March to 10 May 2021",
+    "title": "In 71 days Gujarat issued 1.23 lakh death certificates. Official Covid deaths: 4,218.",
+    "explain": "Figures from Gujarat's own records as reported by the daily Divya Bhaskar in May 2021. The Covid figure covers 1 March to 10 May 2021 only. Numbers are rounded as reported.",
+    "type": "bars",
+    "unit": "",
+    "rows": [
+      {
+        "label": "Death certificates, 2021",
+        "value": 123000,
+        "highlight": true,
+        "note": "About 1.23 lakh"
+      },
+      {
+        "label": "Death certificates, same days 2020",
+        "value": 58000,
+        "note": "About 58,000"
+      },
+      {
+        "label": "Official Covid deaths, 1 Mar to 10 May 2021",
+        "value": 4218
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "Newslaundry",
+        "title": "1.23 lakh death certificates issued in 71 days: Gujarat daily has an eye-opening front-page story",
+        "date": "2021-05-14",
+        "url": "https://www.newslaundry.com/2021/05/14/123-lakh-death-certificates-issued-in-71-days-gujarat-daily-has-an-eye-opening-front-page-story",
+        "type": "news"
+      },
+      {
+        "outlet": "Scroll",
+        "title": "Gujarat is undercounting Covid-19 deaths, shows Divya Bhaskar report",
+        "date": "2021-05",
+        "url": "https://scroll.in/latest/994906/scroll_in",
+        "type": "news"
+      }
+    ]
+  },
+  {
+    "id": "sisodia-trial-promise-vs-jail",
+    "chapter": "agency-raj",
+    "caseId": "sisodia-17-months-jail-trial-promise",
+    "kicker": "Manish Sisodia, Delhi excise case",
+    "title": "Trial promised in 8 months. Sisodia jailed 17 months. Discharged Feb 2026.",
+    "explain": "In October 2023 the Supreme Court recorded prosecutors' statement that the trial would end in six to eight months. In August 2024 it granted bail after about 17 months, noting 493 witnesses and 69,000 pages. On 27 February 2026 the Rouse Avenue court discharged Sisodia and the other accused in the CBI excise case. The CBI has challenged the discharge in the Delhi High Court. The separate ED money-laundering case is not covered here.",
+    "type": "bars",
+    "unit": "months",
+    "rows": [
+      {
+        "label": "Trial length prosecutors promised",
+        "value": 8,
+        "note": "Upper end of 6 to 8 months"
+      },
+      {
+        "label": "Months in custody before bail",
+        "value": 17,
+        "highlight": true
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "Supreme Court of India",
+        "title": "Manish Sisodia v. Directorate of Enforcement, 2023 INSC 956",
+        "date": "2023-10-30",
+        "url": "https://api.sci.gov.in/supremecourt/2023/26668/26668_2023_3_1501_47839_Judgement_30-Oct-2023.pdf",
+        "type": "court"
+      },
+      {
+        "outlet": "Supreme Court Observer",
+        "title": "Manish Sisodia deprived of his right to speedy trial, the Supreme Court holds, grants bail",
+        "date": "2024-08-09",
+        "url": "https://www.scobserver.in/journal/manish-sisodia-deprived-of-his-right-to-speedy-trial-the-supreme-court-holds-grants-bail/amp/",
+        "type": "news"
+      },
+      {
+        "outlet": "All India Radio (Akashvani)",
+        "title": "Court has dismissed all charges and discharged all accused",
+        "date": "2026-02-27",
+        "url": "https://newsonair.gov.in/court-has-dismissed-all-charges-and-discharged-all-accused-former-delhi-cm-arvind-kejriwal/",
+        "type": "news"
+      }
+    ]
+  },
+  {
+    "id": "probed-firms-bonds-bjp-share",
+    "chapter": "bonds-money",
+    "caseId": "raid-then-bond-36-firms-4392-crore",
+    "kicker": "Electoral bond buyers facing ED, CBI or tax action",
+    "title": "Probed firms bought Rs 4,392 crore of bonds. BJP encashed Rs 1,666 crore.",
+    "explain": "Newslaundry found 36 firms among the around 400 companies in ECI data (April 2019 to January 2024) that bought bonds and faced ED, CBI or income tax action. Their purchases coincided with the action, not always after it. Modi's claim, as cited by Newslaundry, was that only 26 of about 3,000 buyers were under investigation.",
+    "type": "meter",
+    "unit": "crore",
+    "total": {
+      "label": "Bonds bought by the 36 firms (Rs crore)",
+      "value": 4392
+    },
+    "part": {
+      "label": "Encashed by BJP (Rs crore)",
+      "value": 1666
+    },
+    "sources": [
+      {
+        "outlet": "Newslaundry",
+        "title": "Agency action, BJP's share: here's why Modi's claims on electoral bonds don't add up",
+        "date": "2024-04-20",
+        "url": "https://www.newslaundry.com/2024/04/20/agency-action-bjps-share-heres-why-modis-claims-on-electoral-bonds-dont-add-up",
+        "type": "investigation"
+      }
+    ]
+  },
+  {
+    "id": "cag-reports-filed-per-year",
+    "chapter": "public-loot",
+    "caseId": "cag-reports-fewer-tabled-auditors-transferred",
+    "kicker": "CAG audit reports on the Union government, by year",
+    "title": "Union audit reports: 37 to 55 a year in 2014-2017, then 17 to 35 a year from 2018 to 2024.",
+    "explain": "CAG numbers its reports on the Union government in one series each year (Report No. 1 of 2023, No. 2 of 2023, and so on). Each bar is the highest number in CAG's own report library for that year, counted on 10 December 2026. These are reports issued in the year; some reach Parliament the next year. The count fell in 2018, two years before Covid, and recovered to 40 in 2025.",
+    "type": "bars",
+    "unit": "reports",
+    "rows": [
+      {
+        "label": "2010",
+        "value": 38
+      },
+      {
+        "label": "2011",
+        "value": 33
+      },
+      {
+        "label": "2012",
+        "value": 23
+      },
+      {
+        "label": "2013",
+        "value": 32
+      },
+      {
+        "label": "2014",
+        "value": 37
+      },
+      {
+        "label": "2015",
+        "value": 55
+      },
+      {
+        "label": "2016",
+        "value": 42
+      },
+      {
+        "label": "2017",
+        "value": 45
+      },
+      {
+        "label": "2018",
+        "value": 23,
+        "highlight": true
+      },
+      {
+        "label": "2019",
+        "value": 21,
+        "highlight": true
+      },
+      {
+        "label": "2020",
+        "value": 18,
+        "highlight": true
+      },
+      {
+        "label": "2021",
+        "value": 24,
+        "highlight": true
+      },
+      {
+        "label": "2022",
+        "value": 35,
+        "highlight": true
+      },
+      {
+        "label": "2023",
+        "value": 25,
+        "highlight": true
+      },
+      {
+        "label": "2024",
+        "value": 17,
+        "highlight": true
+      },
+      {
+        "label": "2025",
+        "value": 40
+      },
+      {
+        "label": "2026 so far",
+        "value": 32,
+        "note": "Year not over. Report No. 32 of 2026 is the highest listed so far."
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "Comptroller and Auditor General of India",
+        "title": "Audit report library, filtered to Union government, by year of report (counted 10 Dec 2026)",
+        "date": "2026-12-10",
+        "url": "https://cag.gov.in/en/audit-report?gt=50",
+        "type": "cag"
+      },
+      {
+        "outlet": "ThePrint, from an RTI reply to The New Indian Express",
+        "title": "55 reports in 2015, 14 in 2020: CAG output has fallen over last few years",
+        "date": "2021-03-08",
+        "url": "https://theprint.in/india/governance/55-reports-in-2015-14-in-2020-cag-output-has-fallen-over-last-few-years/617900",
+        "type": "news"
+      },
+      {
+        "outlet": "Scroll, citing The Hindu",
+        "title": "Only 18 CAG reports on the Centre tabled in Parliament in 2023",
+        "date": "2023-12-21",
+        "url": "https://scroll.in/latest/1060938/scroll_in",
+        "type": "investigation"
+      }
+    ]
+  },
+  {
+    "id": "gst-cess-collected-vs-transferred",
+    "chapter": "policy-harm",
+    "caseId": "cag-gst-compensation-cess-retained-47272-crore",
+    "kicker": "GST compensation cess, 2018-19",
+    "title": "GST cess: Rs 95,081 crore collected, Rs 54,275 crore transferred to the fund.",
+    "explain": "The cess was meant to compensate states for revenue lost to GST. CAG's report of September 2020 said the Centre kept Rs 47,272 crore of the cess across 2017-18 and 2018-19 (two years, not the 2018-19 gap shown), against the cess law. The Finance Ministry said the amounts would be transferred in a later year.",
+    "type": "meter",
+    "unit": "crore",
+    "total": {
+      "label": "Cess collected in 2018-19 (Rs crore)",
+      "value": 95081
+    },
+    "part": {
+      "label": "Transferred to the compensation fund (Rs crore)",
+      "value": 54275
+    },
+    "sources": [
+      {
+        "outlet": "Scroll, reporting the CAG report",
+        "title": "Centre violated GST Compensation Cess Act, used funds allocated for states elsewhere: CAG report",
+        "date": "2020-09-25",
+        "url": "https://scroll.in/latest/974042/scroll_in",
+        "type": "news"
+      }
+    ]
+  },
+  {
+    "id": "exam-leaks-candidates-hit",
+    "chapter": "state-scams",
+    "caseId": "paper-leaks-41-in-15-states-pattern",
+    "kicker": "Big exams hit by paper leaks",
+    "title": "Candidates in leak-hit exams: 48 lakh in UP, 23 lakh in NEET.",
+    "explain": "Candidates in two big exams hit by paper leaks. UP's constable exam (February 2024, about 48 lakh sat) was cancelled. NEET-UG 2024 (over 23 lakh) was not. On 23 July 2024 the Supreme Court said the leak seemed to be localised, to Patna and Hazaribagh, and ruled out a re-exam. The court said the probe could show otherwise.",
+    "type": "bars",
+    "unit": "lakh candidates",
+    "rows": [
+      {
+        "label": "UP Police constable, Feb 2024",
+        "value": 48,
+        "highlight": true,
+        "note": "About 48 lakh; cancelled"
+      },
+      {
+        "label": "NEET-UG, May 2024",
+        "value": 23,
+        "note": "Over 23 lakh"
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "Scroll",
+        "title": "Uttar Pradesh cancels constable exam as candidates protest against question paper leak",
+        "date": "2024-02-24",
+        "url": "https://scroll.in/latest/1064246/scroll_in",
+        "type": "news"
+      },
+      {
+        "outlet": "Scroll",
+        "title": "SC rules out re-examination of 2024 NEET-UG, says not enough evidence to show widespread paper leak",
+        "date": "2024-07-23",
+        "url": "https://scroll.in/latest/1071099/sc-rules-out-re-examination-of-2024-neet-ug-says-not-enough-evidence-to-show-widespread-paper-leak",
+        "type": "news"
+      }
+    ]
+  },
+  {
+    "id": "boom-media-misreporting-2023",
+    "chapter": "godi-media",
+    "caseId": "boom-2023-media-misreporting-audit-pentagon-blast",
+    "kicker": "BOOM's 2023 audit of Indian news outlets",
+    "title": "BOOM fact-checked News18 and its regional sites 21 times in 2023.",
+    "explain": "The fact-checker BOOM published 77 checks of false or misleading reports by Indian news outlets and wire agencies in 2023. These are the six outlets it checked most. The News18 count includes its regional-language outlets. The counts are BOOM's own, so they show what BOOM chose to check.",
+    "type": "bars",
+    "unit": "fact-checks",
+    "rows": [
+      {
+        "label": "News18 group (incl. regional sites)",
+        "value": 21,
+        "highlight": true
+      },
+      {
+        "label": "Times Now",
+        "value": 18
+      },
+      {
+        "label": "Zee News",
+        "value": 14
+      },
+      {
+        "label": "ABP News",
+        "value": 13
+      },
+      {
+        "label": "Hindustan Times",
+        "value": 11
+      },
+      {
+        "label": "India Today",
+        "value": 10
+      }
+    ],
+    "sources": [
+      {
+        "outlet": "BOOM",
+        "title": "Media misreporting 2023: BOOM fact-check annual review",
+        "date": "2024-01-02",
+        "url": "https://www.boomlive.in/fact-check/media-misreporting-2023-boom-fact-check-24001",
+        "type": "factcheck"
+      }
+    ]
+  },
+  {
+    "id": "gujarat-odf-cag-no-toilet",
+    "chapter": "public-loot",
+    "caseId": "swachh-bharat-odf-claim-vs-cag-nfhs",
+    "kicker": "Swachh Bharat, CAG audit of 120 Gujarat villages",
+    "title": "Gujarat was declared open-defecation free. CAG found 15,728 of 54,008 homes had no toilet.",
+    "explain": "CAG audited 120 gram panchayats in Gujarat and looked at 54,008 households. The state declared all districts open-defecation free by 2 October 2017, according to ORF. CAG found 15,728 households (29.12%) had no toilet.",
+    "type": "meter",
+    "unit": "households",
+    "total": {
+      "label": "Households audited",
+      "value": 54008
+    },
+    "part": {
+      "label": "Had no toilet (29.12%)",
+      "value": 15728
+    },
+    "sources": [
+      {
+        "outlet": "ThePrint, reporting the CAG report",
+        "title": "Gujarat open defecation free? But CAG flushes Modi govt's claim down the toilet",
+        "date": "2018-09-21",
+        "url": "https://theprint.in/governance/gujarat-open-defecation-free-but-cag-flushes-modi-govts-claim-down-the-toilet/122483",
+        "type": "news"
+      },
+      {
+        "outlet": "Observer Research Foundation",
+        "title": "ODF status: claims vs. reality of the Swachh Bharat Mission",
+        "date": "2018-10-06",
+        "url": "https://www.orfonline.org/expert-speak/odf-status-claims-vs-reality-swachh-bharat-mission",
+        "type": "news"
+      }
+    ]
+  }
+]

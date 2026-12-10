@@ -1,0 +1,2719 @@
+{
+  "agent": "r05-agency-others",
+  "generatedAt": "2026-12-07",
+  "cases": [
+    {
+      "id": "hemant-soren-ed-arrest-bail-charges",
+      "chapter": "agency-raj",
+      "headline": "Arrested as CM, bailed after 5 months, charged in 2026: Hemant Soren",
+      "dek": "The ED arrested Jharkhand's sitting chief minister on 31 January 2024. The High Court called its case vague. A trial court later found enough to frame charges.",
+      "dateStart": "2024-01-31",
+      "dateEnd": "2026-09-30",
+      "where": "Jharkhand",
+      "evidence": "court",
+      "outcome": "pending",
+      "outcomeText": "Bail upheld by Supreme Court in 2024. PMLA charges framed 30 September 2026; trial pending.",
+      "whatHappened": [
+        {
+          "text": "On 31 January 2024 the ED arrested Hemant Soren, hours after he resigned as Jharkhand chief minister. The arrest came in a land money-laundering case. His party accused the BJP-led Centre of conspiring to topple the state government.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 28 June 2024 the Jharkhand High Court gave him bail. Justice Rongon Mukhopadhyay found that none of the registers or revenue records showed his direct involvement. Bar and Bench's headline called the ED's claim vague.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "On 29 July 2024 the Supreme Court (Justices BR Gavai and KV Viswanathan) dismissed the ED's appeal. It called the High Court order well-reasoned and said the remarks concerned bail only and would not bind the trial.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 25 February 2026 the Supreme Court stayed a separate ED complaint accusing Soren of disobeying PMLA summons. Reports differ on whether the stay reaches beyond that complaint.",
+          "sources": [
+            "s20"
+          ]
+        },
+        {
+          "text": "On 8 June 2026 the Ranchi PMLA special court rejected Soren’s discharge plea. It said the material disclosed more than a mere suspicion and a prima facie case, citing the disputed land and evidence of possession.",
+          "sources": [
+            "s5",
+            "s21"
+          ]
+        },
+        {
+          "text": "On 30 September 2026 the special court framed charges under Section 3 of the PMLA over the 8.86 acres at Bargain. The High Court had refused to stay the framing earlier that day. Hearings resume from November.",
+          "sources": [
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The ED says the land, a 7.16-acre parcel, was sold illegally as Army land and is proceeds of crime. Soren called the ED's insistence on a statement by 31 January politically motivated. His counsel argued the land-restoration proceedings were genuine and no record tied him to the plot.",
+        "sources": [
+          "s1",
+          "s4",
+          "s5"
+        ]
+      },
+      "verdict": "A sitting chief minister spent five months in jail before the High Court granted bail. At that bail stage the court said no record showed his direct involvement. A trial court later found a prima facie case, so guilt is still undecided.",
+      "timeline": [
+        {
+          "date": "2024-01-31",
+          "kind": "arrest",
+          "text": "ED arrests Soren after he resigns as chief minister.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-04",
+          "kind": "chargesheet",
+          "text": "ED files prosecution complaint; Ranchi PMLA court takes cognisance.",
+          "source": "s7"
+        },
+        {
+          "date": "2024-06-28",
+          "kind": "relief",
+          "text": "Jharkhand High Court grants bail, finds no direct link in land records.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-07-29",
+          "kind": "verdict",
+          "text": "Supreme Court dismisses ED appeal against bail.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-02-25",
+          "kind": "relief",
+          "text": "Supreme Court stays ED's separate complaint over alleged summons violation.",
+          "source": "s20"
+        },
+        {
+          "date": "2026-06-08",
+          "kind": "verdict",
+          "text": "PMLA court rejects Soren’s discharge plea, finds a prima facie case.",
+          "source": "s21"
+        },
+        {
+          "date": "2026-09-30",
+          "kind": "verdict",
+          "text": "PMLA court frames money laundering charges.",
+          "source": "s6"
+        }
+      ],
+      "people": [
+        "p-hemant-soren",
+        "party-jmm",
+        "i-ed",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Hemant Soren arrested, quits as Jharkhand CM after ED interrogation",
+          "outlet": "Scroll.in",
+          "date": "2024-01-31",
+          "url": "https://scroll.in/latest/1063029/scroll_in",
+          "type": "news",
+          "supports": "Arrest on 31 January 2024, resignation the same evening, ED's land allegation, Soren's claim of political motive.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "No prima facie case against Hemant Soren, ED claim vague: Jharkhand High Court",
+          "outlet": "Bar & Bench",
+          "date": "2024-06-28",
+          "url": "https://www.barandbench.com/news/no-prima-facie-case-against-hemant-soren-ed-claim-vague-jharkhand-high-court",
+          "type": "news",
+          "supports": "High Court granted bail, found no revenue record showing Soren's direct involvement.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Why has the Jharkhand HC granted Hemant Soren bail?",
+          "outlet": "The Leaflet",
+          "date": "2024-06-29",
+          "url": "https://theleaflet.in/criminal-justice/why-has-the-jharkhand-hc-granted-hemant-soren-bail",
+          "type": "news",
+          "supports": "Detailed reasons: records, Bhanu Pratap's statements, possession evidence, ED's 'ambiguous' claim.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Supreme Court rejects ED's appeal against bail granted to Hemant Soren in land scam case",
+          "outlet": "Scroll.in",
+          "date": "2024-07-29",
+          "url": "https://scroll.in/latest/1071356/scroll_in",
+          "type": "news",
+          "supports": "Supreme Court called the High Court order well-reasoned; observations limited to bail; ED's argument on witness statements.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "PMLA Court Rejects Jharkhand CM Hemant Soren's Discharge Plea In Money Laundering Case",
+          "outlet": "LiveLaw",
+          "date": "2026-06-09",
+          "url": "https://www.livelaw.in/news-updates/pmla-court-rejects-jharkhand-cm-hemant-sorens-discharge-plea-in-money-laundering-case-537239",
+          "type": "court",
+          "supports": "Special Judge Yogesh Kumar found a prima facie case; material more than mere suspicion.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Special PMLA court frames charges against Hemant Soren in 8.86 acre land case",
+          "outlet": "All India Radio (News on AIR)",
+          "date": "2026-09-30",
+          "url": "https://newsonair.gov.in/special-pmla-court-frames-charges-against-hemant-soren-in-8-86-acre-land-case/",
+          "type": "news",
+          "supports": "Charges framed under Section 3 PMLA on 30 September 2026; High Court refused to stay framing.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Jharkhand: PMLA court takes cognisance of ED's prosecution complaint against jailed former CM Hemant Soren",
+          "outlet": "Organiser (PTI)",
+          "date": "2024-04-04",
+          "url": "https://organiser.org/2024/04/04/230894/bharat/jharkhand-pmla-court-takes-cognisance-of-eds-prosecution-complaint-against-jailed-former-cm-hemant-soren/amp/",
+          "type": "news",
+          "supports": "PMLA court took cognisance of ED's prosecution complaint in April 2024.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Supreme Court Stays Criminal Proceedings Against Jharkhand CM Hemant Soren Over Skipping ED Summons",
+          "outlet": "LiveLaw",
+          "date": "2026-02-25",
+          "url": "https://www.livelaw.in/amp/top-stories/supreme-court-stays-criminal-proceedings-against-jharkhand-cm-hemant-soren-over-skipping-ed-summons-524525",
+          "type": "news",
+          "supports": "Supreme Court stayed a separate ED criminal complaint against Soren for alleged wilful disobedience of PMLA summons. Reports differ on scope.",
+          "checked": false
+        },
+        {
+          "id": "s21",
+          "title": "Hemant Soren v. Directorate of Enforcement: order rejecting discharge, Misc. Criminal Application 2447/2025",
+          "outlet": "Special Judge (PMLA), Ranchi",
+          "date": "2026-06-08",
+          "url": "https://www.livelaw.in/pdf_upload/2026/06/10/order--679095.pdf",
+          "type": "court",
+          "supports": "Order dated 8 June 2026: the court found the material discloses more than a mere suspicion and a prima facie case against Soren (A-2), and rejected his discharge petition.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hemant_Soren_2024.jpg?width=640",
+          "caption": "Hemant Soren, Jharkhand chief minister, arrested by the ED on 31 January 2024.",
+          "credit": "Wikimedia Commons / Prime Minister's Office, India / GODL-India",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Hemant_Soren_2024.jpg"
+        },
+        {
+          "type": "document",
+          "url": "https://www.livelaw.in/pdf_upload/2026/06/10/order--679095.pdf",
+          "caption": "Special PMLA court, Ranchi: order of 8 June 2026 rejecting Hemant Soren’s discharge plea.",
+          "credit": "Special Judge (PMLA), Ranchi, via LiveLaw"
+        }
+      ],
+      "links": [
+        {
+          "to": "i-ed",
+          "why": "Arresting agency"
+        },
+        {
+          "to": "p-hemant-soren",
+          "why": "Accused, JMM leader"
+        }
+      ],
+      "tags": [
+        "ED",
+        "PMLA",
+        "Jharkhand",
+        "bail",
+        "opposition CM arrested"
+      ]
+    },
+    {
+      "id": "lalu-land-for-jobs-cbi-case-2022-2026",
+      "chapter": "agency-raj",
+      "headline": "Lalu land-for-jobs case: FIR in 2022, 41 charged in February 2026",
+      "dek": "The CBI says Lalu Prasad's family took land from job seekers in return for railway jobs. A Delhi court found an overarching conspiracy and framed charges after a 2022 FIR.",
+      "dateStart": "2022-05",
+      "dateEnd": "2026-02-16",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Charges framed against 41 on 16 Feb 2026; 52 discharged. Trial start not confirmed.",
+      "whatHappened": [
+        {
+          "text": "In May 2022 the CBI registered a case and searched 16 locations in Delhi, Patna and Gopalganj. It alleged that land was taken from job aspirants for railway jobs during Lalu Prasad's time as railway minister.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The CBI alleges that Bihar residents got railway Group-D posts from 2008 to 2009 without proper hiring. Their families then gave prime land to the Yadav family in return.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The CBI filed its chargesheet on 10 October 2022. In all 103 people were named, and five have died.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "On 9 January 2026 Special Judge Vishal Gogne ordered charges. He wrote of an overarching conspiracy to use public employment to get property for the family and rejected the discharge pleas.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 16 February 2026 charges were formally framed against 41 accused including Lalu Prasad and Rabri Devi. Fifty-two were discharged. Both pleaded not guilty and claimed trial.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Lalu Prasad and Rabri Devi deny the charges and said they will face trial. The RJD mocked the 2022 FIR, calling the CBI a parrot.",
+        "sources": [
+          "s1",
+          "s3",
+          "s4"
+        ]
+      },
+      "verdict": "A judge found a prima facie overarching conspiracy and framed charges against 41 people. The court has not found guilt. The CBI took about five months from FIR to chargesheet in 2022.",
+      "timeline": [
+        {
+          "date": "2022-05-20",
+          "kind": "raid",
+          "text": "CBI searches 16 locations after registering land-for-jobs FIR.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-10",
+          "kind": "chargesheet",
+          "text": "CBI files chargesheet in the land-for-jobs case.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-01-09",
+          "kind": "verdict",
+          "text": "Special judge frames charges; 52 others discharged, family's plea rejected.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-02-16",
+          "kind": "verdict",
+          "text": "Charges formally framed against 41; Lalu and Rabri plead not guilty.",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "p-lalu-prasad-yadav",
+        "party-rjd",
+        "i-cbi",
+        "p-rabri-devi",
+        "p-tejashwi-yadav"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "CBI registers fresh case against Lalu Prasad Yadav over graft charges, searches multiple places",
+          "outlet": "ThePrint (PTI)",
+          "date": "2022-05-20",
+          "url": "https://theprint.in/india/cbi-registers-fresh-case-against-lalu-prasad-yadav-over-graft-charges-searches-multiple-places/963487",
+          "type": "news",
+          "supports": "May 2022 FIR under IPC 120-B and PC Act, 16 locations searched, RJD parrot jibe.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Land-for-jobs scam: Delhi court orders charges against Lalu Prasad Yadav and family",
+          "outlet": "LiveLaw",
+          "date": "2026-01-09",
+          "url": "https://www.livelaw.in/news-updates/delhi-court-land-for-jobs-scam-lalu-prasad-yadav-charges-framed-518274",
+          "type": "court",
+          "supports": "Judge Gogne found overarching conspiracy; 52 discharged, 41 charged; chargesheet 10 October 2022; CBI allegations.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Land-for-jobs scam: Delhi court formally frames charges against Lalu Prasad, wife",
+          "outlet": "ThePrint (PTI)",
+          "date": "2026-02-16",
+          "url": "https://theprint.in/india/land-for-jobs-scam-delhi-court-formally-frames-charges-against-lalu-prasad-wife/2856166",
+          "type": "news",
+          "supports": "Formal framing on 16 February 2026, 346-page order, not guilty pleas, 103 named and five dead.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Charges framed against Lalu Yadav and his wife in land-for-jobs scam in Delhi court",
+          "outlet": "All India Radio (News on AIR)",
+          "date": "2026-02-16",
+          "url": "https://www.newsonair.gov.in/charges-framed-against-lalu-yadav-and-his-wife-in-land-for-jobs-scam-in-delhi-court",
+          "type": "news",
+          "supports": "Charges framed against 41 accused, 52 discharged, Lalu and Rabri claimed trial.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lalu_Prasad_Yadav.jpg?width=640",
+          "caption": "Lalu Prasad Yadav, railway minister 2004 to 2009, now charged in two CBI cases.",
+          "credit": "Wikimedia Commons / Rogfig / CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Lalu_Prasad_Yadav.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "lalu-irctc-hotels-case-2017-2026",
+          "why": "Companion CBI case against the same family"
+        },
+        {
+          "to": "i-cbi",
+          "why": "Investigating agency"
+        }
+      ],
+      "tags": [
+        "CBI",
+        "Lalu",
+        "railways",
+        "jobs for land",
+        "RJD"
+      ]
+    },
+    {
+      "id": "lalu-irctc-hotels-case-2017-2026",
+      "chapter": "agency-raj",
+      "headline": "Lalu IRCTC hotels case: raids in 2017, charges upheld November 2026",
+      "dek": "The CBI says railway hotel leases in Ranchi and Puri went to Sujata Hotels in return for prime Patna land. Delhi courts have framed corruption and money laundering charges against Lalu, Rabri Devi and Tejashwi Yadav.",
+      "dateStart": "2017-07",
+      "dateEnd": "2026-12-04",
+      "where": "National",
+      "evidence": "court",
+      "outcome": "pending",
+      "outcomeText": "Corruption charges upheld 26 Nov 2026. PMLA charge reading deferred to 21 Dec.",
+      "whatHappened": [
+        {
+          "text": "In July 2017 the CBI registered a case and raided Lalu's family over the 2006 award of maintenance of two IRCTC hotels, in Ranchi and Puri, to Sujata Hotels. It alleged prime Patna land was given in return.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The CBI chargesheeted Lalu, Rabri Devi, Tejashwi Yadav and others in April 2018. The Patna land was held by Delight Marketing, whose shares later passed to Rabri Devi and Tejashwi, the CBI says.",
+          "sources": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "On 13 October 2025 Special Judge Vishal Gogne framed corruption, conspiracy and cheating charges, finding enough material against all 14 accused. Lalu said he would face trial.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 5 January 2026 Justice Swarana Kanta Sharma refused to stay the trial at this stage and asked the CBI for a reply. The next hearing was set for 14 January.",
+          "sources": [
+            "s20"
+          ]
+        },
+        {
+          "text": "On 10 September 2026 the same judge directed money laundering charges against nine of 16 persons, including Lalu, Rabri Devi and Tejashwi, and discharged seven.",
+          "sources": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "text": "On 5 October 2026 Justice Sachin Datta stayed the PMLA charge order against Sujata Hotel Pvt Ltd only. The stay does not cover the other accused, and ED was given four weeks to respond.",
+          "sources": [
+            "s21"
+          ]
+        },
+        {
+          "text": "On 26 November 2026 the Delhi High Court (Justice Swarana Kanta Sharma) dismissed the family's revision petitions. It found prima facie material of tender manipulation and land transfer, and said grave suspicion of a conspiracy warranted trial.",
+          "sources": [
+            "s7",
+            "s8"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Lalu, Rabri Devi and Tejashwi deny the charges and have called the cases political vendetta. The CBI and ED say the hotel tender was manipulated for land and that the land was routed through Delight Marketing.",
+        "sources": [
+          "s3",
+          "s4",
+          "s7"
+        ]
+      },
+      "verdict": "Both the trial court and the Delhi High Court found enough in the record to proceed at the charge stage. That is a prima facie finding, not a finding of guilt. The trial court rejected the family's political-vendetta defence. The money laundering charges are still unread nine years after the 2017 raids.",
+      "timeline": [
+        {
+          "date": "2017-07",
+          "kind": "raid",
+          "text": "CBI registers IRCTC hotels case and raids Lalu family.",
+          "source": "s2"
+        },
+        {
+          "date": "2018-04",
+          "kind": "chargesheet",
+          "text": "CBI chargesheets Lalu, Rabri Devi, Tejashwi and companies.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-10-13",
+          "kind": "verdict",
+          "text": "Court frames corruption and conspiracy charges against 14 accused.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-09-10",
+          "kind": "verdict",
+          "text": "Court directs PMLA charges against nine, discharges seven.",
+          "source": "s5"
+        },
+        {
+          "date": "2026-11-26",
+          "kind": "verdict",
+          "text": "Delhi High Court upholds the corruption charges.",
+          "source": "s7"
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "event",
+          "text": "Trial court defers reading of PMLA charges to 21 December.",
+          "source": "s6"
+        },
+        {
+          "date": "2026-10-05",
+          "kind": "relief",
+          "text": "Delhi HC stays PMLA charge order against Sujata Hotel only.",
+          "source": "s21"
+        }
+      ],
+      "people": [
+        "p-lalu-prasad-yadav",
+        "party-rjd",
+        "i-cbi",
+        "i-ed",
+        "p-rabri-devi",
+        "p-tejashwi-yadav"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "CBI raids Lalu Prasad Yadav and family, FIR alleges scam in hotel tender case in 2006",
+          "outlet": "Scroll.in",
+          "date": "2017-07-07",
+          "url": "https://scroll.in/article/842982/cbi-raids-lalu-prasad-yadav-and-family-fir-alleges-scam-in-hotel-tender-case-in-2006",
+          "type": "news",
+          "supports": "July 2017 CBI FIR and raids over Ranchi and Puri IRCTC hotels and Patna land.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "CBI raids Lalu Yadav over corruption charges",
+          "outlet": "Business Standard (PTI)",
+          "date": "2017-07-07",
+          "url": "https://www.business-standard.com/article/pti-stories/cbi-raids-lalu-yadav-over-corruption-charges-117070700297_1.html",
+          "type": "news",
+          "supports": "CBI raids on 7 July 2017 at 12 locations.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "CBI files charge sheet against Lalu, Rabri, Tejashwi in IRCTC case",
+          "outlet": "Business Standard (PTI)",
+          "date": "2018-04-16",
+          "url": "https://www.business-standard.com/article/pti-stories/cbi-files-charge-sheet-against-lalu-rabri-tejashwi-in-irctc-case-118041601178_1.html",
+          "type": "news",
+          "supports": "CBI chargesheet against two companies and 12 people in April 2018.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "IRCTC hotel corruption case: court orders charges be framed against Lalu, Rabri, Tejashwi",
+          "outlet": "ThePrint (PTI)",
+          "date": "2025-10-13",
+          "url": "https://theprint.in/india/irctc-hotel-corruption-case-court-orders-charges-be-framed-against-lalu-rabri-tejashwi/2762898",
+          "type": "news",
+          "supports": "13 October 2025 order; sufficient ground against all 14 accused; Sujata Hotels got the contract.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Lalu Prasad, Rabri Devi, Tejashwi Yadav: money laundering charges in IRCTC scam",
+          "outlet": "LiveLaw",
+          "date": "2026-09-10",
+          "url": "https://www.livelaw.in/news-updates/lalu-prasad-rabri-devi-tejashwi-yadav-money-laundering-irctc-scam-charges-549558",
+          "type": "court",
+          "supports": "Court found strong suspicion of abuse of office and proceeds of crime; nine charged, seven discharged.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "IRCTC money laundering case against Lalu: charge framing deferred",
+          "outlet": "LawChakra",
+          "date": "2026-12-04",
+          "url": "https://lawchakra.in/other-courts/irctc-money-laundering-lalu/",
+          "type": "news",
+          "supports": "10 September PMLA order, 4 December deferral, next date 21 December, High Court hearing 16 December.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "IRCTC hotel scam: Delhi HC upholds framing of corruption charges against Lalu Prasad family",
+          "outlet": "The Hans India",
+          "date": "2026-11-26",
+          "url": "https://www.thehansindia.com/news/cities/new-delhi/irctc-hotel-scam-delhi-hc-upholds-framing-of-corruption-charges-against-lalu-prasad-family-1145959",
+          "type": "news",
+          "supports": "Justice Swarana Kanta Sharma dismissed revision petitions on 26 November 2026, upholding October 2025 charge order.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Weekly legal developments in India, 30 Nov to 6 Dec 2026",
+          "outlet": "SCC Online",
+          "date": "2026-12-07",
+          "url": "https://www.scconline.com/blog/post/2026/12/07/weekly-legal-developments-india-30-nov-6-dec-2026/",
+          "type": "court",
+          "supports": "Lalu Prasad Yadav v. CBI decided 26 November 2026: prima facie material, grave suspicion of conspiracy.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "आईआरसीटीसी घोटाला मामला: दिल्ली हाईकोर्ट ने लालू प्रसाद यादव की याचिका पर सीबीआई से जवाब मांगा, ट्रायल पर रोक से इनकार",
+          "outlet": "Law Trend (Hindi)",
+          "date": "2026-01-05",
+          "url": "https://lawtrend.in/irctc-ghotala-delhi-high-court-lalu-prasad-yadav-cbi-jawab-maanga/",
+          "type": "news",
+          "supports": "On 5 Jan 2026 the Delhi HC refused to stay trial at this stage and asked the CBI for a reply.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        },
+        {
+          "id": "s21",
+          "title": "Delhi HC stays trial court order framing charges against Sujata Hotel in IRCTC-linked money laundering case",
+          "outlet": "News on WebIndia123 (PTI copy)",
+          "date": "2026-10-05",
+          "url": "https://news.webindia123.com/news/Articles/India/20261005/4507278.html",
+          "type": "news",
+          "supports": "Justice Sachin Datta stayed the PMLA charge order against Sujata Hotel only, and gave ED four weeks.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lalu_Prasad_Yadav.jpg?width=640",
+          "caption": "Lalu Prasad Yadav, whose family faces corruption and money laundering charges over IRCTC hotels.",
+          "credit": "Wikimedia Commons / Rogfig / CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Lalu_Prasad_Yadav.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "lalu-land-for-jobs-cbi-case-2022-2026",
+          "why": "Companion CBI case against the same family"
+        }
+      ],
+      "tags": [
+        "CBI",
+        "ED",
+        "IRCTC",
+        "Lalu",
+        "railway hotels"
+      ]
+    },
+    {
+      "id": "rahul-gandhi-surat-conviction-disqualification-2023",
+      "chapter": "agency-raj",
+      "headline": "Rahul Gandhi: maximum 2-year sentence, seat lost next day, stayed by SC",
+      "dek": "Six weeks after his Adani speech was struck from Parliament's record, a Surat court gave Rahul Gandhi the maximum two years in a defamation case. He was disqualified within a day. The Supreme Court stayed it, noting the trial judge gave no reason for the maximum.",
+      "dateStart": "2023-02-07",
+      "dateEnd": "2023-08-07",
+      "where": "National",
+      "evidence": "court",
+      "outcome": "partial-action",
+      "outcomeText": "Supreme Court stayed the conviction on 4 August 2023; Lok Sabha membership restored 7 August.",
+      "whatHappened": [
+        {
+          "text": "On 7 February 2023 Rahul Gandhi questioned Narendra Modi about Gautam Adani in the Lok Sabha. His allegations about Adani were expunged from the record. BJP MP Nishikant Dubey gave a privilege notice against him.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 7 February 2023 Rahul Gandhi questioned Narendra Modi about Gautam Adani in the Lok Sabha. His Adani allegations were expunged. Dubey's privilege notice followed on 8 February.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 24 March 2023 the Lok Sabha secretariat disqualified him as MP for Wayanad, citing Section 8(3) of the Representation of the People Act, which applies at two years or more.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "On 4 August 2023 the Supreme Court stayed the conviction. It held the trial court gave no reason for the maximum sentence beyond an old admonition, and that one day less would not have triggered disqualification.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "The Court also said the remarks were not in good taste and that public figures must show restraint. His Lok Sabha membership was restored on 7 August 2023.",
+          "sources": [
+            "s5",
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Lok Sabha secretariat cited Section 8(3) of the Representation of the People Act in disqualifying him. The complainant, Purnesh Modi, filed the defamation case. The Supreme Court itself said the remarks were not in good taste.",
+        "sources": [
+          "s2",
+          "s5"
+        ]
+      },
+      "verdict": "Section 8(3) disqualifies an MP given two years or more. The trial judge chose exactly two years, the maximum for defamation, and the Supreme Court found no reason for it on record. The seat went in under a day, about six weeks after his Adani speech was expunged.",
+      "timeline": [
+        {
+          "date": "2023-02-07",
+          "kind": "cover-up",
+          "text": "Rahul's Adani remarks in Lok Sabha expunged from the record.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-03-23",
+          "kind": "verdict",
+          "text": "Surat court convicts Rahul Gandhi, gives two-year sentence.",
+          "source": "s2"
+        },
+        {
+          "date": "2023-03-24",
+          "kind": "law",
+          "text": "Lok Sabha secretariat disqualifies him as Wayanad MP.",
+          "source": "s3"
+        },
+        {
+          "date": "2023-08-04",
+          "kind": "relief",
+          "text": "Supreme Court stays conviction; no reason given for maximum term.",
+          "source": "s4"
+        },
+        {
+          "date": "2023-08-07",
+          "kind": "relief",
+          "text": "Lok Sabha restores his membership.",
+          "source": "s6"
+        }
+      ],
+      "people": [
+        "p-rahul-gandhi",
+        "p-narendra-modi",
+        "p-gautam-adani",
+        "party-inc",
+        "i-parliament",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Remarks on PM Modi, Adani expunged; privilege notice against Rahul Gandhi",
+          "outlet": "The Tribune",
+          "date": "2023-02-08",
+          "url": "https://www.tribuneindia.com/news/nation/remarks-on-pm-modi-adani-expunged-privilege-notice-against-rahul-gandhi-477883",
+          "type": "news",
+          "supports": "Rahul's Adani allegations expunged from Lok Sabha records; Dubey's privilege notice; four Adani questions among the expunged material.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Rahul Gandhi disqualified as Lok Sabha MP a day after conviction in defamation case",
+          "outlet": "Scroll.in",
+          "date": "2023-03-24",
+          "url": "https://scroll.in/latest/1046204/rahul-gandhi-disqualified-as-lok-sabha-mp-a-day-after-conviction-in-defamation-case",
+          "type": "news",
+          "supports": "Two-year sentence on 23 March, bail, 30 days to appeal, disqualification notice on 24 March under Section 8(3).",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Rahul Gandhi disqualified as Lok Sabha MP",
+          "outlet": "ThePrint",
+          "date": "2023-03-24",
+          "url": "https://theprint.in/politics/rahul-gandhi-disqualified-as-lok-sabha-mp/1469325",
+          "type": "news",
+          "supports": "Disqualified from the date of conviction; he was the Wayanad MP; remark made April 2019 in Kolar.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Rahul Gandhi v Purnesh Modi: Supreme Court stays conviction (4 August 2023)",
+          "outlet": "SCC Online",
+          "date": "2023-08-04",
+          "url": "https://www.scconline.com/blog/wp-json/wp/v2/posts/298555",
+          "type": "court",
+          "supports": "Bench of Gavai, Narasimha, Sanjay Kumar: trial court gave no reason for maximum sentence; one day less avoids Section 8(3).",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "SC stays Congress leader Rahul Gandhi's conviction in criminal defamation case",
+          "outlet": "All India Radio (News on AIR)",
+          "date": "2023-08-04",
+          "url": "https://www.newsonair.gov.in/sc-stays-congress-leader-rahul-gandhis-conviction-in-criminal-defamation-case",
+          "type": "news",
+          "supports": "Stay pending appeal; wide ramifications; Court said remarks not in good taste and public figures should show restraint.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Rahul Gandhi's Lok Sabha membership restored after Supreme Court relief",
+          "outlet": "India Today",
+          "date": "2023-08-07",
+          "url": "https://www.indiatoday.in/india/story/rahul-gandhi-mp-status-restored-supreme-court-judgment-defamation-case-parliament-2417274-2023-08-07",
+          "type": "news",
+          "supports": "Lok Sabha secretariat notification restoring his membership on 7 August 2023.",
+          "checked": false
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rahul_Gandhi_portrait_(cropped).jpg?width=640",
+          "caption": "Rahul Gandhi, convicted in Surat on 23 March 2023 and disqualified a day later.",
+          "credit": "Wikimedia Commons / Rahul Gandhi (YouTube channel) / CC BY 3.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Rahul_Gandhi_portrait_(cropped).jpg"
+        },
+        {
+          "type": "document",
+          "url": "https://www.livelaw.in/pdf_upload/598-rahul-gandhi-v-purnesh-ishwarbhai-modi-4-aug-2023-484848.pdf",
+          "caption": "Supreme Court order of 4 August 2023 staying Rahul Gandhi's conviction, with its finding on the maximum sentence.",
+          "credit": "Supreme Court of India (via LiveLaw)"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-rahul-gandhi",
+          "why": "Convicted and disqualified"
+        },
+        {
+          "to": "i-supreme-court",
+          "why": "Stayed the conviction"
+        }
+      ],
+      "tags": [
+        "Rahul Gandhi",
+        "defamation",
+        "disqualification",
+        "Adani",
+        "Lok Sabha"
+      ]
+    },
+    {
+      "id": "mahua-moitra-cash-for-query-expulsion",
+      "chapter": "agency-raj",
+      "headline": "Mahua Moitra expelled after Ethics panel found login-sharing and gifts",
+      "dek": "BJP MP Nishikant Dubey complained that Mahua Moitra took gifts for questions on Adani. The Lok Sabha expelled her on 8 December 2023, the day the report was tabled. The CBI and Lokpal case against her is stuck in the courts.",
+      "dateStart": "2023-10",
+      "dateEnd": "2026-09",
+      "where": "National, West Bengal",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Expelled Dec 2023, re-elected 2024. Lokpal sanction for CBI chargesheet in Supreme Court.",
+      "whatHappened": [
+        {
+          "text": "In mid-October 2023 BJP MP Nishikant Dubey, relying on lawyer Jai Anant Dehadrai, Moitra's former partner, alleged she took gifts from businessman Darshan Hiranandani for questions on the Adani Group. Hiranandani's affidavit made the same claim.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The Ethics Committee, headed by BJP MP Vinod Sonkar, found she shared her Lok Sabha login and that 40 of her 61 questions concerned Hiranandani's businesses. She admits sharing the login and denies taking cash or gifts.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 8 December 2023 the Lok Sabha expelled her by voice vote. The Ethics report was tabled at noon with discussion set for 2 pm. The Speaker refused to let her speak. The opposition walked out.",
+          "sources": [
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "text": "The CBI registered an FIR against her and Hiranandani on 21 March 2024. In June 2024 she won Krishnanagar again.",
+          "sources": [
+            "s6",
+            "s7"
+          ]
+        },
+        {
+          "text": "On 12 November 2025 the Lokpal sanctioned a CBI chargesheet. On 19 December 2025 the Delhi High Court set that aside, saying the Lokpal misread the Act. On 13 March 2026 the Supreme Court stayed part of that order.",
+          "sources": [
+            "s6",
+            "s8",
+            "s9"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "BJP MPs and the Ethics Committee said she broke House rules by sharing her portal login and took gifts for favours. Moitra denies taking cash or gifts. Opposition MPs argued she was denied cross-examination of her accusers.",
+        "sources": [
+          "s2",
+          "s4",
+          "s8"
+        ]
+      },
+      "verdict": "Moitra admits sharing her login, and the committee found most of her questions concerned one businessman, so the allegation has substance. But the House expelled her the day the report was tabled, after a complaint about her Adani questions, and no court has found she took anything.",
+      "timeline": [
+        {
+          "date": "2023-10-15",
+          "kind": "probe",
+          "text": "Dubey files complaint citing Dehadrai's submissions.",
+          "source": "s4"
+        },
+        {
+          "date": "2023-12-08",
+          "kind": "law",
+          "text": "Lok Sabha expels Moitra by voice vote.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-03-21",
+          "kind": "probe",
+          "text": "CBI registers FIR against Moitra and Hiranandani.",
+          "source": "s6"
+        },
+        {
+          "date": "2024-06-04",
+          "kind": "event",
+          "text": "Results declared; Moitra retains Krishnanagar seat.",
+          "source": "s7"
+        },
+        {
+          "date": "2025-11-12",
+          "kind": "probe",
+          "text": "Lokpal sanctions CBI chargesheet against Moitra.",
+          "source": "s6"
+        },
+        {
+          "date": "2025-12-19",
+          "kind": "verdict",
+          "text": "Delhi High Court sets aside Lokpal sanction.",
+          "source": "s8"
+        },
+        {
+          "date": "2026-03-13",
+          "kind": "verdict",
+          "text": "Supreme Court stays part of the High Court order.",
+          "source": "s9"
+        },
+        {
+          "date": "2026-09-01",
+          "kind": "event",
+          "text": "Supreme Court defers hearing on Lokpal's pleas, adjourns.",
+          "source": "s20"
+        }
+      ],
+      "people": [
+        "p-mahua-moitra",
+        "party-tmc",
+        "p-gautam-adani",
+        "i-lokpal",
+        "i-cbi",
+        "i-parliament"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Lok Sabha expels Mahua Moitra as opposition calls it a fixed match",
+          "outlet": "Newslaundry",
+          "date": "2023-12-08",
+          "url": "https://newslaundry.com/amp/story/2023%2F12%2F08%2Flok-sabha-expels-mahua-moitra-as-opposition-calls-it-fixed-match",
+          "type": "news",
+          "supports": "Hiranandani's affidavit linked her Adani questions to the complaint; committee report 6 to 4; TMC called it vendetta.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "TMC's Mahua Moitra expelled from Lok Sabha over cash-for-query case",
+          "outlet": "ThePrint",
+          "date": "2023-12-08",
+          "url": "https://theprint.in/india/tmcs-mahua-moitra-expelled-from-lok-sabha-over-cash-for-query-case-oppn-says-travesty-of-justice/1877781",
+          "type": "news",
+          "supports": "Expulsion by voice vote, 30 minutes of debate, Speaker refused to let her speak, Dubey's allegation on Adani questions.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Mahua Moitra expelled from Lok Sabha due to allegations in cash-for-query case",
+          "outlet": "Scroll.in",
+          "date": "2023-12-08",
+          "url": "https://scroll.in/latest/1060291/scroll_in",
+          "type": "news",
+          "supports": "Ethics panel found credential sharing and gifts; Moitra's objections; the report cited gifts, not documented cash.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Trinamool MP Moitra expelled from LS in cash-for-query case",
+          "outlet": "The Tribune",
+          "date": "2023-12-08",
+          "url": "https://www.tribuneindia.com/news/india/trinamool-mp-moitra-expelled-from-ls-in-cash-for-query-case-570150/amp",
+          "type": "news",
+          "supports": "40 of 61 questions concerned Hiranandani's businesses; login admitted shared; complaint dated 15 October; her kangaroo-court response.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Mahua Moitra: ethics panel and expulsion",
+          "outlet": "The Tribune",
+          "date": "2023-12-08",
+          "url": "https://www.tribuneindia.com/news/india/pralhad-joshi-moves-motion-in-lok-sabha-for-discussion-on-panel-report-seeking-expulsion-of-mahua-moitra-570023",
+          "type": "news",
+          "supports": "Pralhad Joshi moved the motion to discuss the ethics panel report seeking expulsion.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "CBI gets Lokpal nod to file chargesheet against Moitra in cash-for-query case",
+          "outlet": "The Tribune",
+          "date": "2025-11-17",
+          "url": "https://www.tribuneindia.com/news/india/cbi-gets-lokpal-nod-to-file-chargesheet-against-moitra-in-cash-for-query-case",
+          "type": "news",
+          "supports": "CBI FIR of 21 March 2024 on a Lokpal reference; Lokpal sanction on 12 November 2025.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Krishnanagar result, Lok Sabha 2024",
+          "outlet": "Election Commission of India",
+          "date": "2024-06-04",
+          "url": "https://results.eci.gov.in/PcResultGenJune2024/candidateswise-S2512.htm",
+          "type": "govt",
+          "supports": "Moitra (AITC) won Krishnanagar by 56,705 votes over BJP's Amrita Roy.",
+          "checked": false,
+          "archiveUrl": "http://web.archive.org/web/20251106191203/https://results.eci.gov.in/PcResultGenJune2024/candidateswise-S2512.htm"
+        },
+        {
+          "id": "s8",
+          "title": "Mahua Moitra gets HC relief in cash-for-query case as Lokpal sanction set aside",
+          "outlet": "Scroll.in",
+          "date": "2025-12-19",
+          "url": "https://scroll.in/latest/1089432/scroll_in",
+          "type": "news",
+          "supports": "Delhi High Court set aside Lokpal sanction on 19 December 2025; Lokpal misread the Act; she admits sharing login, denies gifts.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Cash-for-query case: SC stays HC order on sanction for CBI to file chargesheet",
+          "outlet": "Scroll.in",
+          "date": "2026-03-13",
+          "url": "https://scroll.in/latest/1091367/scroll_in",
+          "type": "news",
+          "supports": "CJI Surya Kant's bench stayed part of the High Court order on 13 March 2026 and issued notices.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "SC defers hearing on Lokpal's plea in cash-for-query scam against TMC MP Mahua Moitra",
+          "outlet": "Deccan Herald (PTI)",
+          "date": "2026-09-01",
+          "url": "https://www.deccanherald.com/india/sc-defers-hearing-on-lokpals-plea-in-cash-for-query-scam-against-tmc-mp-mahua-moitra-4131254",
+          "type": "news",
+          "supports": "Supreme Court deferred hearing on two Lokpal pleas and adjourned; Union government given one more chance to file.",
+          "checked": true
+        },
+        {
+          "id": "s21",
+          "title": "Ethics panel report on Moitra's expulsion tabled in Lok Sabha",
+          "outlet": "Deccan Herald",
+          "date": "2023-12-08",
+          "url": "https://www.deccanherald.com/amp/story/india%2Fethics-panel-report-on-moitras-expulsion-tabled-in-lok-sabha-2802648",
+          "type": "news",
+          "supports": "\"Ethics Committee Chairman Vinod Kumar Sonkar tabled the panel's first report when the House re-convened\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahua_Moitra.jpg?width=640",
+          "caption": "Mahua Moitra, expelled from the Lok Sabha on 8 December 2023 and re-elected in 2024.",
+          "credit": "Wikimedia Commons / Coflift / CC0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mahua_Moitra.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-mahua-moitra",
+          "why": "Expelled MP"
+        },
+        {
+          "to": "i-lokpal",
+          "why": "Sanctioned CBI chargesheet"
+        }
+      ],
+      "tags": [
+        "Mahua Moitra",
+        "Adani",
+        "Lokpal",
+        "CBI",
+        "expulsion",
+        "Ethics Committee"
+      ]
+    },
+    {
+      "id": "national-herald-ed-case-gandhis-cognisance-refused",
+      "chapter": "agency-raj",
+      "headline": "National Herald: court rules ED complaint not maintainable; ED challenge pending",
+      "dek": "The ED questioned Rahul Gandhi over several sittings and Sonia Gandhi on two days in 2022, then filed a prosecution complaint in April 2025. A Delhi court held the complaint not maintainable in December 2025. The ED is challenging that order in the High Court.",
+      "dateStart": "2012",
+      "dateEnd": "2026-09",
+      "where": "National",
+      "money": {
+        "crore": 2000,
+        "label": "Rs 2,000 crore of Associated Journals assets the ED says passed to Young Indian for Rs 50 lakh"
+      },
+      "evidence": "court",
+      "outcome": "pending",
+      "outcomeText": "Complaint held not maintainable Dec 2025. ED's challenge pending; next listing 9 October 2026.",
+      "whatHappened": [
+        {
+          "text": "In 2012 Subramanian Swamy filed a private complaint in Patiala House court. He alleged the Gandhis used Young Indian to take over the debt of National Herald's publisher, Associated Journals Limited (AJL).",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "In 2022 the ED questioned Rahul Gandhi over several sittings in June and Sonia Gandhi on 21 and 26 July. Congress held nationwide protests, and Rahul Gandhi was detained at Vijay Chowk on 26 July 2022.",
+          "sources": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "In April 2025 the ED filed a prosecution complaint against Sonia and Rahul Gandhi. It alleges AJL assets worth about Rs 2,000 crore went to Young Indian for Rs 50 lakh.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 3 October 2025 the ED complained to Delhi Police. The Economic Offences Wing registered an FIR dated 3 October, made public on 30 November 2025. It names the Gandhis, Suman Dubey, Sam Pitroda and others for cheating and criminal breach of trust.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 16 December 2025 Special Judge Vishal Gogne refused cognisance. The ED complaint rested on a private complaint, not an FIR, so it was not maintainable. He did not rule on merits, citing the new EOW FIR.",
+          "sources": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "text": "The ED appealed to the Delhi High Court in December 2025. On 27 July 2026 Justice Manoj Jain gave the Gandhis three weeks to reply and listed arguments for 10 September 2026.",
+          "sources": [
+            "s4",
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "text": "On 10 September 2026 the Delhi High Court adjourned the ED's revision petition to 9 October 2026, instead of hearing it as listed. No report of the later hearing was found.",
+          "sources": [
+            "s21"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The ED says the Gandhis, who hold 76 percent of Young Indian, acquired AJL's assets cheaply. Congress calls the case political vendetta, and the Gandhis deny wrongdoing. Jairam Ramesh said the Modi-Shah duo was continuing its mischievous politics.",
+        "sources": [
+          "s1",
+          "s4"
+        ]
+      },
+      "verdict": "A private complaint from 2012 has led to ED questioning, a prosecution complaint and a police FIR. A court held the ED complaint not maintainable without deciding the merits, so no court has judged whether the Rs 50 lakh deal was a crime. The ED's challenge is pending, and the court did not clear the Gandhis.",
+      "timeline": [
+        {
+          "date": "2012",
+          "kind": "probe",
+          "text": "Subramanian Swamy files private complaint over Young Indian takeover.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-06",
+          "kind": "probe",
+          "text": "ED questions Rahul Gandhi over several sittings.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-07-26",
+          "kind": "probe",
+          "text": "ED questions Sonia Gandhi; Congress protests, Rahul detained.",
+          "source": "s3"
+        },
+        {
+          "date": "2025-04",
+          "kind": "chargesheet",
+          "text": "ED files prosecution complaint against Sonia and Rahul Gandhi.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-10-03",
+          "kind": "probe",
+          "text": "Delhi Police EOW registers FIR on ED complaint (reported 30 Nov 2025).",
+          "source": "s4"
+        },
+        {
+          "date": "2025-12-16",
+          "kind": "relief",
+          "text": "Court refuses cognisance of ED complaint.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-07-27",
+          "kind": "event",
+          "text": "High Court gives Gandhis three weeks; arguments set for 10 September.",
+          "source": "s6"
+        },
+        {
+          "date": "2026-09-10",
+          "kind": "event",
+          "text": "ED revision petition adjourned to 9 October 2026.",
+          "source": "s21"
+        }
+      ],
+      "people": [
+        "p-rahul-gandhi",
+        "p-sonia-gandhi",
+        "party-inc",
+        "i-ed",
+        "i-delhi-police"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "National Herald case: Sonia, Rahul acquired publisher's assets at low rate, ED claims in chargesheet",
+          "outlet": "ThePrint",
+          "date": "2025-04-09",
+          "url": "https://theprint.in/india/national-herald-case-sonia-rahul-acquired-publishers-assets-at-low-rate-ed-claims-in-charge-sheet/2590874",
+          "type": "news",
+          "supports": "ED complaint of April 2025, accused list, Rs 2,000 crore versus Rs 50 lakh claim, 2012 Swamy complaint, 2022 questioning.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "National Herald case: Delhi court dismisses ED complaint against Rahul, Sonia Gandhi",
+          "outlet": "Scroll.in",
+          "date": "2025-12-16",
+          "url": "https://scroll.in/latest/1089337/national-herald-case-delhi-court-dismisses-ed-complaint-against-rahul-sonia-gandhi",
+          "type": "news",
+          "supports": "Judge Gogne held ED complaint not maintainable as it rested on a private complaint, not an FIR.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "National Herald case: Sonia Gandhi appears before ED for second time",
+          "outlet": "Scroll.in",
+          "date": "2022-07-26",
+          "url": "https://scroll.in/latest/1029085/national-herald-case-sonia-gandhi-appears-before-ed-for-second-time",
+          "type": "news",
+          "supports": "Sonia Gandhi questioned 21 and 26 July 2022; nationwide Congress protests; Rahul Gandhi detained.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "National Herald case: ED moves HC challenging order dismissing complaint against Rahul, Sonia Gandhi",
+          "outlet": "Scroll.in",
+          "date": "2025-12-19",
+          "url": "https://scroll.in/latest/1089457/scroll_in",
+          "type": "news",
+          "supports": "ED appeal grounds; October complaint to Delhi Police; November EOW FIR; Congress vendetta claim.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "National Herald: Delhi HC issues notice to Sonia, Rahul Gandhi on ED appeal",
+          "outlet": "All India Radio (News on AIR)",
+          "date": "2025-12-22",
+          "url": "https://www.newsonair.gov.in/delhi-hc-seeks-response-from-sonia-gandhi-rahul-gandhi-in-national-herald-case",
+          "type": "news",
+          "supports": "Delhi High Court issued notice to the Gandhis on the ED's appeal in December 2025.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "National Herald case: Delhi HC grants three weeks to Sonia Gandhi, Rahul Gandhi to respond to ED plea",
+          "outlet": "All India Radio (News on AIR)",
+          "date": "2026-07-27",
+          "url": "https://newsonair.gov.in/national-herald-case-delhi-hc-grants-three-weeks-to-sonia-gandhi-rahul-gandhi-to-respond-to-ed-plea/",
+          "type": "news",
+          "supports": "Justice Manoj Jain granted three weeks and listed the matter for 10 September.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "National Herald Case: Delhi Court Refuses To Take Cognizance Of ED's Complaint Against Rahul Gandhi, Sonia Gandhi",
+          "outlet": "LiveLaw",
+          "date": "2025-12-16",
+          "url": "https://www.livelaw.in/news-updates/national-herald-case-delhi-court-refuses-to-take-cognizance-of-eds-complaint-against-rahul-gandhi-sonia-gandhi-513435",
+          "type": "court",
+          "supports": "Special Judge Gogne: ED complaint not maintainable; no FIR on a scheduled offence; EOW FIR already lodged.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "ED v. Sonia Gandhi & Ors., CC No. 14/2025, order on cognisance, Rouse Avenue, 16.12.2025 (117 pages)",
+          "outlet": "LiveLaw (court order PDF)",
+          "date": "2025-12-16",
+          "url": "https://www.livelaw.in/pdf_upload/sonia-gandhi-order-16122025-641251.pdf",
+          "type": "court",
+          "supports": "Cognisance declined as not maintainable without an FIR; merits not decided; EOW FIR dated 3 Oct 2025; complaint dismissed.",
+          "checked": true
+        },
+        {
+          "id": "s21",
+          "title": "Delhi HC Defers Hearing on ED Plea Against Sonia, Rahul Gandhi in National Herald Case",
+          "outlet": "NewsGram (IANS)",
+          "date": "2026-09-10",
+          "url": "https://www.newsgram.com/india/2026/09/10/delhi-hc-defers-ed-plea-sonia-rahul-national-herald",
+          "type": "news",
+          "supports": "Confirms the 10 Sept 2026 adjournment to 9 October 2026; the ED challenge is a criminal revision petition.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s22",
+          "title": "National Herald case: ED issues notices to take possession of assets worth Rs 661 crore",
+          "outlet": "Scroll.in",
+          "date": "2025-04-13",
+          "url": "https://scroll.in/latest/1081294/scroll_in",
+          "type": "news",
+          "supports": "\"notices to take possession of properties worth Rs 661 crore that it had attached as part of a money-laundering investigation\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sonia_Gandhi_2014_(cropped).jpg?width=640",
+          "caption": "Sonia Gandhi, named first accused in the ED complaint in the National Herald case.",
+          "credit": "Wikimedia Commons / Ministry of Parliamentary Affairs / GODL-India",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sonia_Gandhi_2014_(cropped).jpg"
+        },
+        {
+          "type": "document",
+          "url": "https://www.livelaw.in/pdf_upload/sonia-gandhi-order-16122025-641251.pdf",
+          "caption": "Rouse Avenue court order of 16 Dec 2025 declining cognisance of the ED complaint",
+          "credit": "Rouse Avenue court, Delhi (order hosted by LiveLaw)"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-rahul-gandhi",
+          "why": "Questioned and chargesheeted"
+        },
+        {
+          "to": "i-ed",
+          "why": "Filed the complaint"
+        }
+      ],
+      "tags": [
+        "National Herald",
+        "ED",
+        "Sonia Gandhi",
+        "Rahul Gandhi",
+        "Young Indian"
+      ]
+    },
+    {
+      "id": "senthil-balaji-ed-jail-bail-trial",
+      "chapter": "agency-raj",
+      "headline": "Senthil Balaji: 15 months in ED jail, then SC cited trial influence",
+      "dek": "The ED arrested the DMK minister in June 2023 over an AIADMK-era jobs-for-cash scam. The Supreme Court granted him bail in 2024, saying PMLA detention cannot run on without trial. The Court later observed prima facie influence on the trial.",
+      "dateStart": "2023-06-14",
+      "dateEnd": "2026-11-24",
+      "where": "Tamil Nadu",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Out on bail since September 2024. Supreme Court deferred trial-court proceedings in November 2026.",
+      "whatHappened": [
+        {
+          "text": "Three Chennai police FIRs allege bribes for transport corporation jobs from 2011 to 2016, when Senthil Balaji was transport minister under the AIADMK. The ED built its money laundering case on them.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The ED arrested him on 14 June 2023, after about 18 hours of questioning, when he was a DMK minister. On 7 August 2023 the Supreme Court dismissed his and his wife's petitions and allowed five days of ED custody.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 26 September 2024 the Supreme Court gave bail after about 15 months. It observed that the trial could not end soon, and that PMLA bail rules cannot hold an accused for long without trial.",
+          "sources": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "He became a minister again days after bail. In April 2025 the Court warned him to choose between office and liberty, and he resigned on 27 April. In October 2025 Justice Bagchi said allegations of influence were prima facie correct.",
+          "sources": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "text": "On 29 July 2025 Justice Surya Kant said Tamil Nadu seemed to delay the trial by naming about 2,000 bribe-givers as accused, calling it a fraud on the system. The High Court had counted 2,202 accused.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "In late November 2026 the Supreme Court asked the trial court to defer proceedings in the cash-for-jobs case to the week of 14 December. The Court's own next hearing is set for 11 December.",
+          "sources": [
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Balaji argued the ED wrongly counted his salaries and agricultural income as proceeds of crime. The Supreme Court rejected the deposit argument. His counsel Kapil Sibal told the Court in November 2026 that charges should not be framed before it hears the matter.",
+        "sources": [
+          "s2",
+          "s1",
+          "s7"
+        ]
+      },
+      "verdict": "The Supreme Court said PMLA cannot be used to jail a man for years without trial, a rebuke to the ED. A judge later observed prima facie influence on the trial, which involves 2,000 accused. The Court has also criticised the accused's side.",
+      "timeline": [
+        {
+          "date": "2023-06-14",
+          "kind": "arrest",
+          "text": "ED arrests Senthil Balaji after 18 hours of questioning.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-08-07",
+          "kind": "verdict",
+          "text": "Supreme Court dismisses habeas petitions, allows five days ED custody.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-09-26",
+          "kind": "relief",
+          "text": "Supreme Court grants bail after about 15 months.",
+          "source": "s3"
+        },
+        {
+          "date": "2025-04-27",
+          "kind": "event",
+          "text": "Balaji resigns as minister after Supreme Court warning.",
+          "source": "s4"
+        },
+        {
+          "date": "2025-07-29",
+          "kind": "verdict",
+          "text": "Supreme Court calls the 2,000-accused tactic a fraud on the system.",
+          "source": "s6"
+        },
+        {
+          "date": "2026-11",
+          "kind": "verdict",
+          "text": "Supreme Court asks trial court to defer cash-for-jobs proceedings.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "p-senthil-balaji",
+        "party-dmk",
+        "party-aiadmk",
+        "i-ed",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "15 months in jail, no end in sight for trial: SC grants TN ex-minister Senthil Balaji bail in PMLA case",
+          "outlet": "ThePrint",
+          "date": "2024-09-26",
+          "url": "https://theprint.in/politics/15-months-in-jail-no-end-in-sight-for-trial-sc-grants-tn-ex-minister-senthil-balaji-bail-in-pmla-case/2285304",
+          "type": "news",
+          "supports": "Arrest on 14 June 2023, three FIRs on 2011 to 2016 transport jobs, bail reasoning, defence argument rejected.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Supreme Court upholds Senthil Balaji's arrest in PMLA case, allows his ED custody for 5 days",
+          "outlet": "The Tribune",
+          "date": "2023-08-07",
+          "url": "https://www.tribuneindia.com/news/nation/supreme-court-upholds-v-senthil-balajis-arrest-in-pmla-case-allows-his-ed-custody-for-5-days-532954/amp",
+          "type": "news",
+          "supports": "Supreme Court allowed ED custody for five days in August 2023.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Can't allow ED to use Section 45 PMLA to jail persons without trial: Supreme Court in Senthil Balaji order",
+          "outlet": "Bar & Bench",
+          "date": "2024-09-26",
+          "url": "https://www.barandbench.com/news/cant-allow-ed-use-section-45-pmla-jail-persons-without-trial-supreme-court-senthil-balaji",
+          "type": "court",
+          "supports": "Bench of Oka and Masih: constitutional courts cannot allow Section 45 PMLA to keep undertrials in custody without trial.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "SC refuses to expunge remarks against Senthil Balaji in cash-for-jobs case",
+          "outlet": "The News Minute",
+          "date": "2025-08-12",
+          "url": "https://www.thenewsminute.com/tamil-nadu/sc-refuses-to-expunge-remarks-against-senthil-balaji-in-cash-for-jobs-case",
+          "type": "news",
+          "supports": "April 2025 warning to choose between ministership and liberty; resignation on 27 April.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "SC refuses to clarify order on Senthilbalaji's ministership, flags influence concerns",
+          "outlet": "DT Next",
+          "date": "2025-10-06",
+          "url": "https://www.dtnext.in/amp/story/news/tamilnadu/sc-refuses-to-clarify-order-on-senthilbalajis-ministership-plea-flags-influence-concerns-848739",
+          "type": "news",
+          "supports": "Justice Kant: he exercised influence in the trial; Justice Bagchi: allegations prima facie correct.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Supreme Court slams Tamil Nadu govt for over-implication in cash-for-jobs case: fraud on system",
+          "outlet": "LiveLaw",
+          "date": "2025-07-29",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-slams-tamil-nadu-govt-for-over-implication-in-cash-for-jobs-case-involving-ex-minister-v-senthil-balaji-fraud-on-system-299163",
+          "type": "court",
+          "supports": "29 July 2025 hearing: about 2,000 accused, 'fraud on the system', High Court counted 2,202 accused.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Cash for jobs case: Supreme Court directs trial court to defer proceedings against ex-TN minister Senthil Balaji",
+          "outlet": "LiveLaw",
+          "date": "2026-11-25",
+          "url": "https://www.livelaw.in/top-stories/cash-for-jobs-case-supreme-court-directs-trial-court-to-defer-proceedings-against-ex-tn-minister-senthil-balaji-559942",
+          "type": "court",
+          "supports": "CJI Surya Kant's bench asked trial court to adjourn to week of 14 December; Supreme Court date 11 December.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Senthil_Balaji_Official_Potrait.png?width=640",
+          "caption": "V Senthil Balaji, jailed by the ED for about 15 months before the Supreme Court gave bail.",
+          "credit": "Wikimedia Commons / Government of Tamil Nadu / Public domain",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Senthil_Balaji_Official_Potrait.png"
+        },
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2024/12721/12721_2024_6_1501_56009_Judgement_26-Sep-2024.pdf",
+          "caption": "Supreme Court judgment of 26 September 2024 granting Senthil Balaji bail and reading speedy trial into PMLA bail.",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "i-ed",
+          "why": "Arresting agency"
+        }
+      ],
+      "tags": [
+        "ED",
+        "PMLA",
+        "Tamil Nadu",
+        "bail",
+        "cash for jobs"
+      ]
+    },
+    {
+      "id": "congress-bank-accounts-frozen-before-2024-polls",
+      "chapter": "agency-raj",
+      "headline": "Congress accounts frozen before 2024 polls; Rs 135 crore collected",
+      "dek": "On 16 February 2024 Congress said the tax department had frozen its accounts over a Rs 210 crore demand. A tribunal let the party use its accounts under a Rs 115 crore lien, and a High Court refused to interfere. Fresh notices of Rs 1,823 crore followed, and the department promised no recovery until after the vote.",
+      "dateStart": "2024-02-16",
+      "dateEnd": "2024-04-01",
+      "where": "National",
+      "money": {
+        "crore": 135,
+        "label": "Rs 135 crore collected from Congress, per Congress's counsel"
+      },
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Rs 135 crore collected per counsel; Rs 3,500 crore recovery paused. Later status unknown.",
+      "whatHappened": [
+        {
+          "text": "On 16 February 2024, a day after the Supreme Court struck down electoral bonds, treasurer Ajay Maken said Congress accounts were frozen over a Rs 210 crore demand for 2018-19. The department's reported reason was a late return.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The tax tribunal (ITAT) allowed Congress to operate its accounts within hours but kept a lien of Rs 115 crore. Maken said that was more than the party's current account balances.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 13 March 2024 the Delhi High Court (Justices Yashwant Varma and Purushaindra Kaurav) found no ground to interfere with the ITAT. It said the party had made no effort to secure the demand.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "In late March 2024 the department served fresh notices of Rs 1,823 crore for 2017-18 to 2020-21, taking the claimed demand to about Rs 3,567 crore.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 1 April 2024 the department told the Supreme Court it would not take coercive steps to recover about Rs 3,500 crore until the Lok Sabha elections ended. Congress counsel said Rs 135 crore had already been collected.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Department sources, quoted by Deccan Herald without names, say the Rs 135 crore was recovered under the Income Tax Act. They say the reassessment rested on material seized in April 2019, and that the tribunal and High Court refused stays. Congress says the late-filing claim is wrong and calls it tax terrorism.",
+        "sources": [
+          "s3",
+          "s5",
+          "s6"
+        ]
+      },
+      "verdict": "The freeze and the Rs 1,823 crore notices came weeks before the 2024 polls. A tribunal let Congress use its accounts under a lien, and the department gave its no-recovery undertaking in the Supreme Court.",
+      "timeline": [
+        {
+          "date": "2024-02-16",
+          "kind": "raid",
+          "text": "Congress says accounts frozen; ITAT lets it operate with Rs 115 crore lien.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-03-13",
+          "kind": "verdict",
+          "text": "Delhi High Court upholds ITAT refusal to stay recovery.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-03-29",
+          "kind": "probe",
+          "text": "Fresh Rs 1,823 crore tax notices served on Congress.",
+          "source": "s4"
+        },
+        {
+          "date": "2024-04-01",
+          "kind": "relief",
+          "text": "Department tells Supreme Court no coercive recovery until polls end.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "party-inc",
+        "i-income-tax",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Congress says Income Tax dept has frozen its accounts",
+          "outlet": "The News Minute",
+          "date": "2024-02-16",
+          "url": "https://www.thenewsminute.com/news/congress-says-income-tax-dept-has-frozen-its-accounts",
+          "type": "news",
+          "supports": "Maken's claim of frozen accounts, Rs 210 crore for 2018-19, timing a day after the electoral bonds ruling, 45-day late filing report.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "IT appellate body lets Congress use bank accounts hours after party announces they were frozen",
+          "outlet": "Scroll.in",
+          "date": "2024-02-16",
+          "url": "https://scroll.in/latest/1063805/congress-says-its-bank-accounts-have-been-frozen-by-the-income-tax-department",
+          "type": "news",
+          "supports": "ITAT order on 16 February; Rs 115 crore lien; Rs 210 crore demand; Congress says it filed on time.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Delhi High Court upholds tribunal order on recovery of income tax dues from Congress",
+          "outlet": "Scroll.in",
+          "date": "2024-03-13",
+          "url": "https://scroll.in/latest/1065137/scroll_in",
+          "type": "court",
+          "supports": "Delhi High Court found no ground to interfere; party made no effort to secure the demand.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Congress gets Rs 1,823 crore tax notice ahead of Lok Sabha polls",
+          "outlet": "Scroll.in",
+          "date": "2024-03-29",
+          "url": "https://scroll.in/latest/1065961/scroll_in",
+          "type": "news",
+          "supports": "Fresh notice of Rs 1,823 crore for assessment years 2017-18 to 2020-21.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Won't recover Rs 3,500 crore dues from Congress until after elections, IT department tells SC",
+          "outlet": "Scroll.in",
+          "date": "2024-04-01",
+          "url": "https://scroll.in/latest/1066060/wont-recover-rs-3500-tax-dues-from-congress-until-after-elections-income-tax-department-tells-sc",
+          "type": "court",
+          "supports": "Supreme Court (Nagarathna, Masih): department's undertaking; Rs 135 crore already collected; total Rs 3,567 crore.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Recovery of Rs 135 cr from Congress made as per provisions of IT Act: sources",
+          "outlet": "Deccan Herald",
+          "date": "2024-04-02",
+          "url": "https://www.deccanherald.com/india/recovery-of-rs-135-cr-from-congress-made-as-per-provisions-of-it-act-2958038",
+          "type": "news",
+          "supports": "Official sources say the Rs 135 crore recovery followed the stay rejection under the Act.",
+          "checked": false
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "party-inc",
+          "why": "Party whose accounts were frozen"
+        },
+        {
+          "to": "i-income-tax",
+          "why": "Department that froze and recovered"
+        }
+      ],
+      "tags": [
+        "Income Tax",
+        "Congress",
+        "elections 2024",
+        "bank accounts",
+        "tax terrorism"
+      ]
+    },
+    {
+      "id": "abhishek-banerjee-ed-cbi-probes-courts",
+      "chapter": "agency-raj",
+      "headline": "Abhishek Banerjee: Supreme Court let ED and CBI probes continue",
+      "dek": "Mamata Banerjee's nephew has fought ED and CBI probes in the coal and school-jobs cases since 2022. The Supreme Court has allowed his questioning, refused to stay the probes and upheld the ED's Delhi summons.",
+      "dateStart": "2022-05",
+      "dateEnd": "2024-09-09",
+      "where": "West Bengal",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Pending. Courts let probes run. ED questioned him for 11 hours in June 2026.",
+      "whatHappened": [
+        {
+          "text": "In May 2022 the Supreme Court said the ED could go to Kolkata and question Abhishek Banerjee and his wife Rujira in the coal case, rather than calling them to Delhi.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 13 April 2023 Calcutta High Court Justice Abhijit Gangopadhyay directed a CBI and ED probe into his alleged role in the school-jobs scam. On 18 May the High Court dismissed his recall plea and imposed Rs 25 lakh costs.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 26 May 2023 a Supreme Court vacation bench (Justices Maheshwari and Narasimha) refused to stay the CBI and ED probes. It stayed the Rs 25 lakh costs.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "On 9 September 2024 the Supreme Court (Justices Trivedi and Sharma) dismissed the couple's appeals against ED summons to Delhi in the coal case. The ED alleges theft of coal from Eastern Coalfields leasehold land.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "A 2025 CBI supplementary chargesheet in the teacher-recruitment case mentions Banerjee, per a June 2026 report. On 15 June 2026 the ED questioned him for over 11 hours in a separate teacher-recruitment money-laundering probe.",
+          "sources": [
+            "s20",
+            "s21"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Banerjee and his wife argued they could be summoned only in Kolkata, where they live and where the alleged offence took place. The ED argued the PMLA prevails over the Criminal Procedure Code on summoning. The Court agreed with the ED.",
+        "sources": [
+          "s4"
+        ]
+      },
+      "verdict": "Courts let both agencies question Banerjee and refused to halt the probes. Four years on, the probes are still pending. A 2025 CBI supplementary chargesheet mentions him, and the ED questioned him for over 11 hours in June 2026. No court has found him guilty.",
+      "timeline": [
+        {
+          "date": "2022-05",
+          "kind": "verdict",
+          "text": "Supreme Court says ED can question the couple in Kolkata.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-04-13",
+          "kind": "probe",
+          "text": "Calcutta High Court directs CBI and ED probe in school-jobs case.",
+          "source": "s2"
+        },
+        {
+          "date": "2023-05-26",
+          "kind": "verdict",
+          "text": "Supreme Court refuses to stay probes; stays Rs 25 lakh costs.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-09-09",
+          "kind": "verdict",
+          "text": "Supreme Court upholds ED summons to Delhi in coal case.",
+          "source": "s4"
+        },
+        {
+          "date": "2025",
+          "kind": "chargesheet",
+          "text": "CBI supplementary chargesheet in teacher-recruitment case mentions him.",
+          "source": "s20"
+        },
+        {
+          "date": "2026-06-15",
+          "kind": "probe",
+          "text": "ED questions Banerjee for over 11 hours in teacher-recruitment probe.",
+          "source": "s21"
+        }
+      ],
+      "people": [
+        "p-abhishek-banerjee",
+        "party-tmc",
+        "i-ed",
+        "i-cbi",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Plea by TMC MP Abhishek Banerjee, wife: ED can go to Kolkata and conduct probe, says Supreme Court",
+          "outlet": "The Tribune",
+          "date": "2022-05-12",
+          "url": "https://www.tribuneindia.com/news/nation/plea-by-tmc-mp-abhishek-banerjee-wife-ed-can-go-to-kolkata-and-conduct-probe-says-supreme-court-394216",
+          "type": "news",
+          "supports": "Supreme Court told the ED it could question the Banerjees in Kolkata in the coal case.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "School jobs for cash scam: SC refuses stay on Calcutta HC's order allowing CBI/ED to quiz Abhishek Banerjee",
+          "outlet": "Organiser",
+          "date": "2023-05-26",
+          "url": "https://organiser.org/2023/05/26/175747/bharat/school-jobs-for-cash-scam-sc-refuses-stay-on-calcutta-hcs-order-allowing-cbi-ed-to-quiz-tmc-leader-abhishek-banerjee/amp/",
+          "type": "news",
+          "supports": "13 April HC probe order, 18 May Rs 25 lakh costs, Supreme Court refusal to stay probe and stay of costs.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "SC won't stay probe against TMC leader",
+          "outlet": "The Tribune",
+          "date": "2023-05-27",
+          "url": "https://www.tribuneindia.com/news/nation/sc-wont-stay-probe-against-tmc-leader-511633",
+          "type": "news",
+          "supports": "Vacation bench of Justices Maheshwari and Narasimha declined to stay ED and CBI probes, stayed Rs 25 lakh costs.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Supreme Court dismisses appeals of TMC MP Abhishek Banerjee, wife against ED summons in coal scam case",
+          "outlet": "LiveLaw",
+          "date": "2024-09-09",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-dismisses-appeals-of-tmc-mp-abhishek-banerjee-wife-against-ed-summons-in-school-jobs-scam-case-268955",
+          "type": "court",
+          "supports": "Justices Trivedi and Sharma dismissed appeals against summons to Delhi; PMLA prevails over CrPC on summoning; coal theft allegation.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "शिक्षक भर्ती घोटाला: ED ने अभिषेक बनर्जी को भेजा समन, 15 जून को होगी पेशी",
+          "outlet": "India.com (India News, Hindi)",
+          "date": "2026-06-03",
+          "url": "https://www.india.com/hindi-news/india-hindi/tmc-mp-abhishek-banerjee-gets-ed-summons-in-teacher-recruitment-scam-questioning-on-15-june-8435268/",
+          "type": "news",
+          "supports": "Reports a 2025 CBI supplementary chargesheet mentions Banerjee, and an ED summons for 15 June 2026.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        },
+        {
+          "id": "s21",
+          "title": "Abhishek Banerjee questioned by ED for over 11 hours",
+          "outlet": "NewsBytes",
+          "date": "2026-06-16",
+          "url": "https://www.newsbytesapp.com/news/politics/abhishek-banerjee-questioned-by-ed-for-11-hours/story",
+          "type": "news",
+          "supports": "ED questioned Banerjee for over 11 hours on 15 June 2026 in the teacher-recruitment money-laundering probe.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s22",
+          "title": "Supreme Court record of proceedings, Abhishek Banerjee and Rujira Banerjee v. ED, Crl.A. 2221-2222/2023 (order of 8 Aug 2024)",
+          "outlet": "Supreme Court of India",
+          "date": "2024-08-08",
+          "url": "https://api.sci.gov.in/supremecourt/2022/8588/8588_2022_14_101_54531_Order_08-Aug-2024.pdf",
+          "type": "court",
+          "supports": "Shows the appeals were heard on 8 Aug 2024 before two judges; does not state the outcome.",
+          "checked": true
+        },
+        {
+          "id": "s23",
+          "title": "West Bengal: Abhijit Gangopadhyay joins BJP two days after resigning as Calcutta High Court judge",
+          "outlet": "Scroll.in",
+          "date": "2024-03-07",
+          "url": "https://scroll.in/latest/1064871/scroll_in",
+          "type": "news",
+          "supports": "\"Former Justice Abhijit Gangopadhyay joined the Bharatiya Janata Party in Kolkata on Thursday, two days after he resigned\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2022/8588/8588_2022_14_101_54531_Order_08-Aug-2024.pdf",
+          "caption": "Supreme Court order of 8 August 2024 in the Banerjee appeals against ED summons",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "i-ed",
+          "why": "Summoning agency"
+        },
+        {
+          "to": "party-tmc",
+          "why": "Banerjee's party"
+        }
+      ],
+      "tags": [
+        "Abhishek Banerjee",
+        "TMC",
+        "ED",
+        "coal scam",
+        "school jobs scam",
+        "West Bengal"
+      ]
+    },
+    {
+      "id": "ed-director-sk-mishra-extensions-illegal",
+      "chapter": "agency-raj",
+      "headline": "Modi government extended ED chief Mishra twice; Supreme Court called it illegal",
+      "dek": "Sanjay Kumar Mishra served as ED director for 4 years and 9 months. In September 2021 the Supreme Court told the government not to extend him again. It extended him in November 2021 and November 2022. On 11 July 2023 the Court held both extensions illegal.",
+      "dateStart": "2018-11-19",
+      "dateEnd": "2023-09-15",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "struck-down",
+      "outcomeText": "Extensions held illegal July 2023; Court upheld the amended law. Stayed to 15 September.",
+      "whatHappened": [
+        {
+          "text": "Mishra took charge of the ED on 19 November 2018 for two years. In November 2020 his term was retrospectively changed to three years.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "In September 2021 the Supreme Court directed that he not be extended further. In November 2021 the government issued ordinances letting ED and CBI chiefs serve up to five years, then extended him in November 2021 and November 2022.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 3 May 2023 the Court (Justices Gavai, Nath and Karol) asked whether there was no other competent person in the ED. The Centre said the petitioners belonged to parties whose leaders faced serious ED charges.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 11 July 2023 the Court held the November 2021 and November 2022 extensions illegal and invalid, but upheld the amended laws and let him stay to 31 July.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 27 July 2023 the Court allowed him to stay till 15 September, citing a FATF review, and said no further extension. He left at midnight on 15 September; Rahul Navin took over.",
+          "sources": [
+            "s1",
+            "s5",
+            "s20"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Centre said the petitions were politically motivated and that continuity was needed for India's FATF review. The Supreme Court upheld the amendments allowing extensions, saying they can be granted in public interest with sufficient safeguards.",
+        "sources": [
+          "s2",
+          "s3",
+          "s5"
+        ]
+      },
+      "verdict": "The Supreme Court had told the government in 2021 not to extend him again. The government changed the law and extended him twice anyway. The Court held both extensions illegal, then let him stay until 15 September 2023, citing national interest and the FATF review. It also upheld the amended law.",
+      "timeline": [
+        {
+          "date": "2018-11-19",
+          "kind": "event",
+          "text": "Mishra appointed ED director for two years.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-09",
+          "kind": "verdict",
+          "text": "Supreme Court directs no further extension for Mishra.",
+          "source": "s2"
+        },
+        {
+          "date": "2021-11-17",
+          "kind": "law",
+          "text": "Centre extends Mishra after ordinances allow five-year tenures.",
+          "source": "s3"
+        },
+        {
+          "date": "2022-11-17",
+          "kind": "law",
+          "text": "Centre extends Mishra for a third time.",
+          "source": "s3"
+        },
+        {
+          "date": "2023-07-11",
+          "kind": "verdict",
+          "text": "Supreme Court holds both extensions illegal.",
+          "source": "s3"
+        },
+        {
+          "date": "2023-07-27",
+          "kind": "verdict",
+          "text": "Court lets him stay till 15 September, citing FATF review.",
+          "source": "s5"
+        },
+        {
+          "date": "2023-09-15",
+          "kind": "event",
+          "text": "Mishra leaves; Rahul Navin made officiating director.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-08-14",
+          "kind": "event",
+          "text": "Centre appoints Rahul Navin as regular ED director for two years.",
+          "source": "s21"
+        }
+      ],
+      "people": [
+        "p-sanjay-kumar-mishra",
+        "i-ed",
+        "i-supreme-court",
+        "i-finance-ministry"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "ED chief Sanjay Mishra steps down after controversial tenure, Rahul Navin named officiating director",
+          "outlet": "ThePrint",
+          "date": "2023-09-15",
+          "url": "https://theprint.in/india/ed-chief-sanjay-mishra-steps-down-after-controversial-tenure-rahul-navin-named-officiating-director/1764190",
+          "type": "news",
+          "supports": "Appointment 19 November 2018; 2020 change to three years; ordinances; extensions; exit on 15 September 2023.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Is there no other competent person? Supreme Court questions repeated extensions to ED chief",
+          "outlet": "Scroll.in",
+          "date": "2023-05-04",
+          "url": "https://scroll.in/latest/1048505/scroll_in",
+          "type": "news",
+          "supports": "May 2023 hearing: Court's questions, Centre's FATF argument, September 2021 no-further-extension direction.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Extensions given to ED chief after 2021 are illegal, rules Supreme Court",
+          "outlet": "Scroll.in",
+          "date": "2023-07-11",
+          "url": "https://scroll.in/latest/1052437/extensions-given-to-ed-chief-after-2021-are-illegal-rules-supreme-court",
+          "type": "court",
+          "supports": "Bench of Gavai, Nath, Karol held 17 November 2021 and 2022 extensions invalid; amendments upheld; stay to 31 July.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "SC verdict on ED chief Sanjay Mishra's tenure",
+          "outlet": "The Quint",
+          "date": "2023-07-11",
+          "url": "https://www.thequint.com/news/law/ed-chief-sanjay-mishra-tenure-supreme-court-verdict",
+          "type": "news",
+          "supports": "Court said the legislature cannot annul a specific mandamus barring further extension.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "SC extends ED director Sanjay Kumar Mishra's tenure till 15th September",
+          "outlet": "All India Radio (News on AIR)",
+          "date": "2023-07-27",
+          "url": "https://www.newsonair.gov.in/sc-extends-ed-director-sanjay-kumar-mishras-tenure-till-15th-september",
+          "type": "news",
+          "supports": "Court extended tenure to 15 September on FATF grounds and said no further extension.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "SC extends ED Director Sanjay Kumar Mishra's tenure till September 15 (PTI, Tribune)",
+          "outlet": "The Tribune (PTI)",
+          "date": "2023-07-27",
+          "url": "https://www.tribuneindia.com/news/nation/supreme-court-extends-ed-director-sanjay-kumar-mishras-tenure-till-september-15-529496",
+          "type": "news",
+          "supports": "PTI report of 27 July 2023: no further extension; Centre sought 15 October.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s21",
+          "title": "Rahul Navin appointed as director of Enforcement Directorate (PTI)",
+          "outlet": "Scroll.in",
+          "date": "2024-08-14",
+          "url": "https://scroll.in/latest/1072057/scroll_in",
+          "type": "news",
+          "supports": "Centre appoints Rahul Navin as regular ED director for two years, per a DoPT statement.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "i-ed",
+          "why": "Agency he headed"
+        },
+        {
+          "to": "i-supreme-court",
+          "why": "Ruled the extensions illegal"
+        }
+      ],
+      "tags": [
+        "ED director",
+        "Supreme Court",
+        "tenure extension",
+        "FATF",
+        "CVC Act"
+      ]
+    },
+    {
+      "id": "cbi-verma-asthana-rafale-complaint-delhi-police",
+      "chapter": "agency-raj",
+      "headline": "CBI chief Verma ousted weeks after Rafale complaint; Asthana got Delhi Police",
+      "dek": "On 4 October 2018 Prashant Bhushan and Arun Shourie asked Alok Verma to probe the Rafale deal. On 23 October the Centre sent him on leave. After the Supreme Court reinstated him, a Modi-led panel removed him two days later. His rival Rakesh Asthana became Delhi Police chief in 2021.",
+      "dateStart": "2017-10-22",
+      "dateEnd": "2021-10-12",
+      "where": "National",
+      "evidence": "court",
+      "outcome": "rewarded",
+      "outcomeText": "Verma removed January 2019. Asthana exonerated March 2020, made Delhi Police chief July 2021.",
+      "whatHappened": [
+        {
+          "text": "On 22 October 2017 Rakesh Asthana was named CBI special director. Alok Verma objected because Asthana was under investigation in the Sterling Biotech case. Prashant Bhushan said Asthana's name appeared in a diary found there.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 4 October 2018 Bhushan and Arun Shourie met Verma and asked for a probe into the Rafale deal. On 15 October Asthana complained to the CVC against Verma. The CBI then registered a bribery FIR naming Asthana, reported on 21 October.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 23 October 2018 the Centre sent both on leave. CVC and personnel orders of that date were later set aside. Rao was named interim chief. The Court also restrained Verma from major policy decisions pending the committee's decision.",
+          "sources": [
+            "s5",
+            "s20"
+          ]
+        },
+        {
+          "text": "On 8 January 2019 the Supreme Court reinstated Verma. On 10 January a committee of Modi, Justice AK Sikri and Mallikarjun Kharge removed him 2 to 1. Kharge dissented.",
+          "sources": [
+            "s3",
+            "s6"
+          ]
+        },
+        {
+          "text": "The CVC report listed 10 allegations against Verma. Six were found unsubstantiated or false. Asian Age reported four as prima facie substantiated on circumstantial evidence.",
+          "sources": [
+            "s7"
+          ]
+        },
+        {
+          "text": "In March 2020 a Delhi court accepted the CBI's exoneration of Asthana, saying there was not enough evidence to summon Asthana and Kumar, and summoned three other accused. On 27 July 2021 he was made Delhi Police Commissioner. The Delhi High Court dismissed a challenge on 12 October 2021.",
+          "sources": [
+            "s8",
+            "s9",
+            "s10"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The government said mutual corruption allegations had vitiated the CBI. The panel said Verma was not functioning with the integrity expected of him. The High Court held Asthana's appointment broke no rule and gave the Centre free choice in appointing Delhi's police chief.",
+        "sources": [
+          "s5",
+          "s7",
+          "s10"
+        ]
+      },
+      "verdict": "The government moved the CBI chief out weeks after a Rafale complaint reached him, then removed him two days after the Supreme Court restored him. The Court set aside the first removal. The CVC report found six of 10 allegations unsubstantiated or false. The officer who accused him later got Delhi Police.",
+      "timeline": [
+        {
+          "date": "2017-10-22",
+          "kind": "contract",
+          "text": "Asthana named CBI special director; Verma objects.",
+          "source": "s2"
+        },
+        {
+          "date": "2018-10-04",
+          "kind": "statement",
+          "text": "Bhushan and Shourie give Verma a Rafale complaint.",
+          "source": "s3"
+        },
+        {
+          "date": "2018-10-15",
+          "kind": "probe",
+          "text": "Asthana files complaint against Verma with the CVC.",
+          "source": "s4"
+        },
+        {
+          "date": "2018-10-23",
+          "kind": "cover-up",
+          "text": "Centre sends Verma and Asthana on leave at night.",
+          "source": "s5"
+        },
+        {
+          "date": "2019-01-08",
+          "kind": "relief",
+          "text": "Supreme Court reinstates Verma.",
+          "source": "s3"
+        },
+        {
+          "date": "2019-01-10",
+          "kind": "law",
+          "text": "Modi-led panel removes Verma by 2 to 1.",
+          "source": "s6"
+        },
+        {
+          "date": "2020-03-07",
+          "kind": "relief",
+          "text": "Delhi court accepts CBI exoneration of Asthana.",
+          "source": "s8"
+        },
+        {
+          "date": "2021-07-27",
+          "kind": "contract",
+          "text": "Asthana appointed Delhi Police Commissioner days before retiring.",
+          "source": "s9"
+        },
+        {
+          "date": "2021-10-12",
+          "kind": "verdict",
+          "text": "Delhi High Court dismisses challenge to his appointment.",
+          "source": "s10"
+        },
+        {
+          "date": "2018-10-21",
+          "kind": "probe",
+          "text": "Bribery FIR naming Asthana reported publicly.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-alok-verma",
+        "p-rakesh-asthana",
+        "p-narendra-modi",
+        "i-cbi",
+        "i-cvc",
+        "i-delhi-police",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "CBI's internal war: Sterling Biotech case haunts Asthana",
+          "outlet": "The Quint",
+          "date": "2018-10-24",
+          "url": "https://www.thequint.com/news/india/cbi-corruption-rakesh-asthana-alok-verma-moin-qureshi",
+          "type": "news",
+          "supports": "In 2017 Verma objected to Asthana's appointment because Asthana was under investigation in the Sterling Biotech case.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Rakesh Asthana named special director of CBI",
+          "outlet": "Scroll.in",
+          "date": "2017-10-23",
+          "url": "https://scroll.in/latest/855033/scroll_in",
+          "type": "news",
+          "supports": "Named special director on 22 October 2017; Bhushan said Asthana's name was in the 2011 diary found at Sterling Biotech.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "India's CBI chief fired 48 hours after being reinstated by court",
+          "outlet": "Al Jazeera",
+          "date": "2019-01-10",
+          "url": "https://www.aljazeera.com/news/2019/1/10/indias-cbi-chief-fired-48-hours-after-being-reinstated-by-court",
+          "type": "international",
+          "supports": "Bhushan and Shourie met Verma on 4 October 2018; Supreme Court reinstated him 8 January; Modi-led panel removed him 10 January.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "CBI names Rakesh Asthana, its second-in-command, in bribery case",
+          "outlet": "Scroll.in",
+          "date": "2018-10-21",
+          "url": "https://scroll.in/latest/899087/scroll_in",
+          "type": "news",
+          "supports": "FIR on a Rs 2 crore bribe complaint dated 15 October 2018; CBI called Asthana's complaint against Verma malicious.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Was necessary to remove top CBI officers after allegations against them vitiated atmosphere: Centre",
+          "outlet": "Scroll.in",
+          "date": "2018-10-24",
+          "url": "https://scroll.in/latest/899436/alok-verma-removed-as-cbi-director-congress-calls-decision-last-nail-into-agencys-independence",
+          "type": "news",
+          "supports": "Late-night order of 23 October 2018, CVC recommendation, Nageswara Rao interim, government's reasons, Congress Rafale allegation.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Kharge dissent note on CBI director Alok Verma ouster",
+          "outlet": "The Quint",
+          "date": "2019-01-10",
+          "url": "https://www.thequint.com/news/india/kharge-dissent-note-on-cbi-director-alok-verma-ouster",
+          "type": "news",
+          "supports": "Committee of Modi, Sikri, Kharge removed Verma on 10 January 2019; Kharge's dissent on the CVC charges.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "No evidence of bribe: here's why Alok Verma was shunted out as CBI chief",
+          "outlet": "The Asian Age",
+          "date": "2019-01-11",
+          "url": "https://www.asianage.com/india/all-india/110119/no-evidence-of-bribe-heres-why-alok-verma-shunted-out-as-cbi-chief.html",
+          "type": "news",
+          "supports": "CVC findings on 10 allegations; no evidence of bribe; panel's integrity statement.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Delhi court accepts CBI's exoneration of Rakesh Asthana in bribery case, says no sufficient evidence",
+          "outlet": "Scroll.in",
+          "date": "2020-03-08",
+          "url": "https://scroll.in/latest/955491/scroll_in",
+          "type": "court",
+          "supports": "Special Judge Sanjeev Aggarwal accepted CBI's exoneration of Asthana and Devender Kumar.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Delhi High Court dismisses plea challenging appointment of Rakesh Asthana as Delhi Police Commissioner",
+          "outlet": "The Tribune",
+          "date": "2021-10-12",
+          "url": "https://www.tribuneindia.com/news/nation/delhi-high-court-dismisses-plea-challenging-appointment-of-rakesh-asthana-as-delhi-police-commissioner-323541/amp",
+          "type": "news",
+          "supports": "Appointed 27 July 2021 with inter-cadre deputation and extension; due to retire 31 July.",
+          "checked": false
+        },
+        {
+          "id": "s10",
+          "title": "Five reasons why Delhi High Court dismissed challenge to appointment of Rakesh Asthana",
+          "outlet": "Bar & Bench",
+          "date": "2021-10-12",
+          "url": "https://www.barandbench.com/news/litigation/five-reasons-why-delhi-high-court-dismissed-challenge-to-appointment-of-rakesh-asthana-as-delhi-police-commissioner",
+          "type": "court",
+          "supports": "12 October 2021 order: no violation of Prakash Singh rules or service rules; four days left before retirement.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Supreme Court judgment, Alok Kumar Verma v. Union of India (WP(C) 1309/2018), 8 Jan 2019",
+          "outlet": "Supreme Court of India",
+          "date": "2019-01-08",
+          "url": "https://api.sci.gov.in/supremecourt//2018/2018__Judgement_08-Jan-2019.pdf",
+          "type": "court",
+          "supports": "Sets aside the CVC and DoPT orders of 23 Oct 2018; the CVC acted on a complaint forwarded 31 Aug 2018.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Shri_Alok_Kumar_Verma_(cropped).jpg?width=640",
+          "caption": "Alok Verma, CBI director, sent on leave on 23 October 2018 and removed on 10 January 2019.",
+          "credit": "Wikimedia Commons / Ministry of Home Affairs / GODL-India",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Shri_Alok_Kumar_Verma_(cropped).jpg"
+        },
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt//2018/2018__Judgement_08-Jan-2019.pdf",
+          "caption": "Supreme Court judgment of 8 Jan 2019 setting aside the 23 Oct 2018 removal orders",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "i-cbi",
+          "why": "Agency whose chief was removed"
+        },
+        {
+          "to": "p-narendra-modi",
+          "why": "Led the panel that removed Verma"
+        }
+      ],
+      "tags": [
+        "CBI",
+        "Alok Verma",
+        "Rakesh Asthana",
+        "Rafale",
+        "CVC",
+        "Delhi Police"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "p-hemant-soren",
+      "name": "Hemant Soren",
+      "type": "person",
+      "party": "party-jmm",
+      "role": "Jharkhand Mukti Morcha leader and Jharkhand chief minister; arrested by ED in January 2024.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Hemant_Soren_2024.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Prime Minister's Office, India / GODL-India"
+    },
+    {
+      "id": "p-rabri-devi",
+      "name": "Rabri Devi",
+      "type": "person",
+      "party": "party-rjd",
+      "role": "Former Bihar chief minister and wife of Lalu Prasad Yadav."
+    },
+    {
+      "id": "p-tejashwi-yadav",
+      "name": "Tejashwi Yadav",
+      "type": "person",
+      "party": "party-rjd",
+      "role": "RJD leader, former Bihar deputy chief minister and Lalu Prasad's son."
+    },
+    {
+      "id": "p-lalu-prasad-yadav",
+      "name": "Lalu Prasad Yadav",
+      "type": "person",
+      "party": "party-rjd",
+      "role": "RJD president and former railway minister (2004 to 2009).",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Lalu_Prasad_Yadav.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Rogfig / CC BY-SA 4.0"
+    },
+    {
+      "id": "party-rjd",
+      "name": "Rashtriya Janata Dal",
+      "type": "party",
+      "role": "Bihar opposition party led by Lalu Prasad Yadav."
+    },
+    {
+      "id": "party-jmm",
+      "name": "Jharkhand Mukti Morcha",
+      "type": "party",
+      "role": "Jharkhand ruling party led by Hemant Soren."
+    },
+    {
+      "id": "i-ed",
+      "name": "Enforcement Directorate",
+      "type": "agency",
+      "role": "Central agency that investigates money laundering under the PMLA."
+    },
+    {
+      "id": "i-cbi",
+      "name": "Central Bureau of Investigation",
+      "type": "agency",
+      "role": "Central police agency for corruption cases."
+    },
+    {
+      "id": "i-supreme-court",
+      "name": "Supreme Court of India",
+      "type": "institution",
+      "role": "India's apex court."
+    },
+    {
+      "id": "p-rahul-gandhi",
+      "name": "Rahul Gandhi",
+      "type": "person",
+      "party": "party-inc",
+      "role": "Congress leader, Leader of Opposition in the Lok Sabha.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Rahul_Gandhi_portrait_(cropped).jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Rahul Gandhi (YouTube channel) / CC BY 3.0"
+    },
+    {
+      "id": "p-narendra-modi",
+      "name": "Narendra Modi",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Prime Minister of India since May 2014."
+    },
+    {
+      "id": "p-gautam-adani",
+      "name": "Gautam Adani",
+      "type": "person",
+      "role": "Founder and chairman of the Adani Group."
+    },
+    {
+      "id": "p-mahua-moitra",
+      "name": "Mahua Moitra",
+      "type": "person",
+      "party": "party-tmc",
+      "role": "Trinamool Congress MP from Krishnanagar, expelled from the Lok Sabha in December 2023.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahua_Moitra.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Coflift / CC0"
+    },
+    {
+      "id": "party-inc",
+      "name": "Indian National Congress",
+      "type": "party",
+      "role": "Main national opposition party."
+    },
+    {
+      "id": "party-tmc",
+      "name": "All India Trinamool Congress",
+      "type": "party",
+      "role": "West Bengal party led by Mamata Banerjee."
+    },
+    {
+      "id": "party-bjp",
+      "name": "Bharatiya Janata Party",
+      "type": "party",
+      "role": "Ruling party at the Centre since 2014."
+    },
+    {
+      "id": "i-parliament",
+      "name": "Parliament of India",
+      "type": "institution",
+      "role": "Lok Sabha and Rajya Sabha."
+    },
+    {
+      "id": "i-lokpal",
+      "name": "Lokpal",
+      "type": "institution",
+      "role": "Anti-corruption ombudsman whose sanction is needed to prosecute MPs."
+    },
+    {
+      "id": "p-sonia-gandhi",
+      "name": "Sonia Gandhi",
+      "type": "person",
+      "party": "party-inc",
+      "role": "Congress parliamentary party chairperson and former party president.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sonia_Gandhi_2014_(cropped).jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Ministry of Parliamentary Affairs / GODL-India"
+    },
+    {
+      "id": "p-senthil-balaji",
+      "name": "V Senthil Balaji",
+      "type": "person",
+      "party": "party-dmk",
+      "role": "Former Tamil Nadu minister, jailed by ED from June 2023 to September 2024.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Senthil_Balaji_Official_Potrait.png?width=640",
+      "photoCredit": "Wikimedia Commons / Government of Tamil Nadu / Public domain"
+    },
+    {
+      "id": "party-dmk",
+      "name": "Dravida Munnetra Kazhagam",
+      "type": "party",
+      "role": "Tamil Nadu party, ruled the state to 2026."
+    },
+    {
+      "id": "party-aiadmk",
+      "name": "AIADMK",
+      "type": "party",
+      "role": "Tamil Nadu party, in power 2011 to 2021."
+    },
+    {
+      "id": "i-income-tax",
+      "name": "Income Tax Department",
+      "type": "agency",
+      "role": "Central tax authority under the Finance Ministry."
+    },
+    {
+      "id": "i-delhi-police",
+      "name": "Delhi Police",
+      "type": "agency",
+      "role": "Police force of the national capital, under the Union Home Ministry."
+    },
+    {
+      "id": "p-abhishek-banerjee",
+      "name": "Abhishek Banerjee",
+      "type": "person",
+      "party": "party-tmc",
+      "role": "TMC general secretary and MP, nephew of Mamata Banerjee."
+    },
+    {
+      "id": "p-sanjay-kumar-mishra",
+      "name": "Sanjay Kumar Mishra",
+      "type": "person",
+      "role": "IRS officer, ED director from November 2018 to September 2023."
+    },
+    {
+      "id": "p-alok-verma",
+      "name": "Alok Verma",
+      "type": "person",
+      "role": "CBI director from February 2017 until his removal in January 2019.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Shri_Alok_Kumar_Verma_(cropped).jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Ministry of Home Affairs / GODL-India"
+    },
+    {
+      "id": "p-rakesh-asthana",
+      "name": "Rakesh Asthana",
+      "type": "person",
+      "role": "Gujarat-cadre IPS officer, CBI special director, later Delhi Police Commissioner.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/BSF_DG_Rakesh_Asthana.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / The Week / CC BY-SA 4.0"
+    },
+    {
+      "id": "i-cvc",
+      "name": "Central Vigilance Commission",
+      "type": "institution",
+      "role": "Central anti-corruption watchdog that supervises the CBI."
+    },
+    {
+      "id": "i-finance-ministry",
+      "name": "Finance Ministry",
+      "type": "institution",
+      "role": "Ministry that oversees the ED and Income Tax Department."
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "Rahul Gandhi's Adani speech was expunged because of the Adani questions and the conviction followed because of the speech.",
+      "whatWasFound": "The opened report confirms the expunction and privilege notice only; no source found links the Surat conviction to the speech.",
+      "sources": [
+        "https://www.tribuneindia.com/news/nation/remarks-on-pm-modi-adani-expunged-privilege-notice-against-rahul-gandhi-477883"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Congress's accounts were frozen on the orders of the government or BJP to hurt it before the 2024 polls.",
+      "whatWasFound": "The opened report gives the party's claim of political motive and the tribunal lien, but no source shows the freeze was ordered to hurt the party.",
+      "sources": [
+        "https://scroll.in/latest/1065137/scroll_in"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "ED questioned Rahul Gandhi for about 50 hours in June 2022.",
+      "whatWasFound": "The opened report gives about 42 hours over four sittings before day five, and outlets differ on the total, so no 50-hour figure is confirmed.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Alok Verma was removed overnight in October 2018 weeks after a Rafale complaint reached him.",
+      "whatWasFound": "Verma was put on forced leave on 24 October 2018, about three weeks after the 4 October Rafale complaint, and formally removed on 10 January 2019 after the Supreme Court reinstated him; the government cited the Asthana feud, not Rafale.",
+      "sources": [
+        "https://www.aljazeera.com/news/2019/1/10/indias-cbi-chief-fired-48-hours-after-being-reinstated-by-court"
+      ],
+      "status": "false"
+    },
+    {
+      "claim": "The Sterling Biotech diary lists Rs 3.8 crore in payments to Asthana.",
+      "whatWasFound": "The opened report gives Bhushan and Yadav reading the diary as about Rs 3.5 crore; the Rs 3.8 crore figure appears only in other reports and was not confirmed on an opened page.",
+      "sources": [
+        "https://scroll.in/latest/855033/scroll_in"
+      ],
+      "status": "dropped"
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "lalu-land-for-jobs-cbi-case-2022-2026",
+      "lead": "r03 covers the 2022 reopening of the Lalu railway case after the RJD-JDU alliance and the CBI raids on RJD leaders before the August 2022 floor test."
+    },
+    {
+      "from": "lalu-irctc-hotels-case-2017-2026",
+      "lead": "r03 covers whether Lalu's trial progress tracked the December 2026 delimitation Bill vote by RJD MPs."
+    },
+    {
+      "from": "mahua-moitra-cash-for-query-expulsion",
+      "lead": "r08 adani-india: the Adani Group questions that Moitra says triggered the complaint; Hindenburg and the Adani probes."
+    },
+    {
+      "from": "mahua-moitra-cash-for-query-expulsion",
+      "lead": "r18 power-grab: Lokpal record of sanctioning cases against opposition MPs versus none against ministers."
+    },
+    {
+      "from": "national-herald-ed-case-gandhis-cognisance-refused",
+      "lead": "r04 agency-delhi: ED statistics showing most politicians probed are opposition; PMLA conviction rate."
+    },
+    {
+      "from": "congress-bank-accounts-frozen-before-2024-polls",
+      "lead": "r07 bonds-design: Supreme Court struck down electoral bonds on 15 February 2024, the day before the freeze."
+    },
+    {
+      "from": "cbi-verma-asthana-rafale-complaint-delhi-police",
+      "lead": "r12 spy-defence: Rafale complaint by Bhushan and Shourie to the CBI, and the Rafale deal itself."
+    },
+    {
+      "from": "cbi-verma-asthana-rafale-complaint-delhi-police",
+      "lead": "The CVC report said Verma kept a suspect out of the IRCTC FIR; the IRCTC case is the Lalu hotels case in lalu-irctc-hotels-case-2017-2026."
+    },
+    {
+      "from": "ed-director-sk-mishra-extensions-illegal",
+      "lead": "r04 agency-delhi: ED statistics during Mishra's tenure; Mahua Moitra was a petitioner against his extensions (see mahua-moitra-cash-for-query-expulsion)."
+    },
+    {
+      "from": "abhishek-banerjee-ed-cbi-probes-courts",
+      "lead": "r02 washing-rest: Suvendu Adhikari and Mukul Roy cases versus the Abhishek Banerjee probes."
+    }
+  ]
+}

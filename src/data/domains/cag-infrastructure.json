@@ -1,0 +1,1375 @@
+{
+  "domain": "cag-infrastructure",
+  "domainLabel": "CAG Audits & Public Infrastructure",
+  "description": "Parliamentary audit records from the Comptroller and Auditor General of India (CAG), Public Accounts Committee (PAC) oversight, and official ministry responses covering national highway cost escalations, escrow and toll compliance, Ayushman Bharat beneficiary data, Swadesh Darshan tourism works in Ayodhya, and the UDAN regional aviation scheme (2018–2026).",
+  "lastUpdated": "2026-12-07",
+  "cases": [
+    {
+      "id": "dwarka-expressway-cost-escalation",
+      "domain": "cag-infrastructure",
+      "title": "Dwarka Expressway (NH-248BB) Cost Escalation",
+      "subtitle": "CAG Report No. 19 of 2023 flagged ₹250.77 Cr/km civil cost against a ₹18.20 Cr/km CCEA baseline; MoRTH cited multi-level elevated & tunnel design",
+      "period": "2016–2026",
+      "locationOrScope": "Delhi – Gurugram, Haryana (NH-248BB, 29.06 km)",
+      "legalStatus": "CAG Audit Tabled",
+      "amountDisputedOrInvolved": "₹250.77 Cr/km actual civil cost vs ₹18.20 Cr/km CCEA normative estimate (CAG Report No. 19 of 2023); ₹5,269 Cr civil award / ₹9.35 Cr per lane-km (MoRTH)",
+      "summary": "In August 2023, the CAG's Performance Audit on Phase-I of Bharatmala Pariyojana (Report No. 19 of 2023) compared the ₹250.77 crore/km civil construction cost of the 29.06 km Dwarka Expressway against the ₹18.20 crore/km normative baseline approved by the Cabinet Committee on Economic Affairs (CCEA) in 2017, questioning the necessity of a 14-lane elevated-plus-grade layout in Haryana where Right of Way was available. The Ministry of Road Transport and Highways (MoRTH) formally rejected the comparison as 'erroneous,' explaining that ₹18.20 crore/km was a program-level normative figure prior to Detailed Project Reports (DPRs) and that the project delivered 563 lane-km across single-pier 8-lane viaducts, a 4-level interchange, and airport tunnels at ~12% below pre-tender estimates.",
+      "primaryFindings": [
+        "CAG Report No. 19 of 2023 (tabled 10 August 2023) observed that the civil construction cost of the 29.06 km Dwarka Expressway rose to ₹250.77 crore/km compared with the ₹18.20 crore/km normative cost approved by the CCEA in 2017—roughly a 13- to 14-fold divergence.",
+        "Audit objected to NHAI planning an 8-lane elevated main carriageway alongside a 6-lane at-grade road (14 lanes total) on the Haryana section despite sufficient Right of Way (RoW) being available for an at-grade alignment, finding insufficient recorded justification for the cost-intensive structure.",
+        "CAG noted that the Cabinet approval mechanism had not been appraised of project-specific structural escalations of this scale prior to execution.",
+        "In October 2023, Scroll and national dailies reported the transfer of IA&AS officer Atoorva Sinha (Principal Director of Audit, Infrastructure), who oversaw the Bharatmala/Dwarka Expressway audit; the CAG office issued a formal statement on 13 October 2023 dismissing any link between routine administrative transfers and audit findings as 'baseless'.",
+        "Parliament's Public Accounts Committee (PAC), chaired by K.C. Venugopal, subsequently took up Bharatmala and Dwarka Expressway execution delays, cost structures, and toll rules during 2025–2026 oversight reviews."
+      ],
+      "officialResponseAndDefense": "MoRTH and Union Minister Nitin Gadkari issued detailed rebuttals on 14 August and 17 August 2023, calling the CAG's cost comparison 'erroneous' and a 'gross misrepresentation of facts.' The Ministry stated that ₹18.20 crore/km was a program-wide normative baseline used only for umbrella cabinet formulation under Bharatmala, and that the Cabinet note itself specified actual costs for complex urban flyovers, tunnels, and elevated corridors would be determined by DPRs. MoRTH stated the project encompasses 563 lane-km awarded through transparent competitive bidding at a civil cost of ₹5,269 crore—translating to ₹9.35 crore per lane-km—including India's first single-pier 8-lane elevated expressway, a 4-level interchange, a 3.8 km 8-lane tunnel, a 6-lane airport tunnel, and 6-lane service roads, with winning bids averaging ₹184 crore/km against pre-tender estimates of ₹206 crore/km (~12% savings). PM Narendra Modi inaugurated the 19 km Haryana section on 11 March 2024.",
+      "whyUnderReportedOrObscured": "Public debate fractured between the headline '14x cost overrun' figure and MoRTH's technical lane-km engineering defense without a harmonized public reconciliation from the PAC. Furthermore, technical DPR annexes and pre-tender valuation breakdowns are not routinely published in full open-data formats alongside cabinet notes.",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "MoRTH press briefings and broadcast business commentary framed Dwarka Expressway as a world-class 'engineering marvel' whose per-lane-km cost (₹9.35 Cr) delivered 12% savings below pre-tender estimates, arguing the CAG compared apples (broad rural widening norms) with oranges (multi-level urban tunnels and viaducts).",
+        "mainstreamOutletsOrStatements": "Akashvani / NewsOnAIR (14 Aug 2023), MoRTH senior officials quoted in The Hindu (17 Aug 2023), Nitin Gadkari statements covered by Business Today (19 Aug 2023), and PM inauguration coverage (11 Mar 2024).",
+        "primaryRecordOrIndependentFinding": "CAG Report No. 19 of 2023 explicitly recorded that NHAI opted for an elevated 8-lane carriageway plus 6-lane at-grade corridor despite sufficient Right of Way being available in Haryana, without recording adequate cost-benefit justification on file, pushing civil costs to ₹250.77 crore/km against the ₹18.20 crore/km CCEA norm.",
+        "independentSourceIds": [
+          "src-dwarka-cag-report",
+          "src-dwarka-cag-pdf",
+          "src-dwarka-toi-video",
+          "src-dwarka-pac-hindu"
+        ],
+        "officialSourceIds": [
+          "src-dwarka-newsonair-morth",
+          "src-dwarka-hindu-rebuttal",
+          "src-dwarka-bt-video",
+          "src-dwarka-inauguration"
+        ],
+        "framingGapSummary": "Official rebuttals focused on engineering complexity and bid savings against pre-tender DPR estimates (₹184 Cr/km vs ₹206 Cr/km), whereas the core CAG objection—why an elevated 8-lane structure was chosen over at-grade construction when RoW existed—remained secondary in mainstream celebratory inauguration coverage."
+      },
+      "timeline": [
+        {
+          "date": "2017-10-24",
+          "title": "CCEA approves Bharatmala Pariyojana Phase-I",
+          "description": "Cabinet Committee on Economic Affairs approves Phase-I of Bharatmala Pariyojana for 34,800 km at a ₹5,35,000 crore outlay, using ₹18.20 Cr/km normative cost for National Corridors Efficiency Improvement.",
+          "sourceId": "src-dwarka-cag-report"
+        },
+        {
+          "date": "2023-08-10",
+          "title": "CAG Report No. 19 of 2023 tabled in Parliament",
+          "description": "CAG tables the performance audit on Bharatmala Phase-I, highlighting ₹250.77 Cr/km civil cost on the Dwarka Expressway against the ₹18.20 Cr/km CCEA baseline.",
+          "sourceId": "src-dwarka-cag-pdf"
+        },
+        {
+          "date": "2023-08-14",
+          "title": "MoRTH issues technical clarification",
+          "description": "Road Transport and Highways Ministry clarifies Dwarka Expressway is an engineering marvel with 8-lane single-pier viaducts, 4-level interchange, and an 8-lane tunnel.",
+          "sourceId": "src-dwarka-newsonair-morth"
+        },
+        {
+          "date": "2023-08-17",
+          "title": "Highways Ministry contests CAG calculation as 'erroneous'",
+          "description": "Senior MoRTH official states ₹18.20 Cr/km was a program-level norm and notes transparent bidding yielded ~12% savings across 563 lane-km (₹9.35 Cr per lane-km).",
+          "sourceId": "src-dwarka-hindu-rebuttal"
+        },
+        {
+          "date": "2023-10-13",
+          "title": "CAG defends routine transfers of IA&AS officials",
+          "description": "Following media reports on transfers of officials who oversaw Bharatmala and PM-JAY audits, CAG issues an official denial calling allegations of impropriety 'baseless'.",
+          "sourceId": "src-dwarka-cag-transfers"
+        },
+        {
+          "date": "2024-03-11",
+          "title": "Haryana section inaugurated by PM Modi",
+          "description": "Prime Minister Narendra Modi inaugurates the 19 km Haryana stretch of the Dwarka Expressway alongside national highway projects.",
+          "sourceId": "src-dwarka-inauguration"
+        },
+        {
+          "date": "2025-03-06",
+          "title": "PAC questions NHAI on Bharatmala delays and costs",
+          "description": "Parliament's Public Accounts Committee chaired by K.C. Venugopal questions NHAI over Bharatmala delays, cost escalations, and infrastructure user charges.",
+          "sourceId": "src-dwarka-pac-hindu"
+        },
+        {
+          "date": "2026-07-15",
+          "title": "MoRTH issues DPR public consultation guidelines post-PAC",
+          "description": "Acting on PAC recommendations, MoRTH issues updated guidelines mandating structured public consultations during the DPR stage of highway projects.",
+          "sourceId": "src-dwarka-pac-guidelines"
+        }
+      ],
+      "entityIds": [
+        "cag",
+        "morth",
+        "nhai",
+        "nitin-gadkari",
+        "dwarka-expressway",
+        "bharatmala-pariyojana",
+        "larsen-and-toubro",
+        "j-kumar-infraprojects",
+        "public-accounts-committee",
+        "k-c-venugopal",
+        "parliament-india",
+        "the-hindu"
+      ],
+      "sources": [
+        {
+          "id": "src-dwarka-cag-report",
+          "title": "Report No. 19 of 2023 – Implementation of Phase-I of Bharatmala Pariyojana",
+          "publisher": "Comptroller and Auditor General of India (CAG)",
+          "date": "2023-08-10",
+          "type": "primary_audit",
+          "url": "https://cag.gov.in/en/audit-report/details/119177",
+          "excerpt": "Performance Audit examining Phase-I of Bharatmala Pariyojana tabled in Parliament on 10 August 2023, flagging civil cost of ₹250.77 Cr/km on Dwarka Expressway vs ₹18.20 Cr/km CCEA baseline."
+        },
+        {
+          "id": "src-dwarka-cag-pdf",
+          "title": "CAG Report No. 19 of 2023 Full Audit Report (English PDF)",
+          "publisher": "Comptroller and Auditor General of India (CAG)",
+          "date": "2023-08-10",
+          "type": "primary_audit",
+          "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-19-of-203--Bharatmala-English-064d5db7bc63c20.06754442.pdf",
+          "excerpt": "Official CAG audit report PDF detailing Bharatmala Phase-I planning, Dwarka Expressway elevated-section justification, DPR quality, and bidding findings."
+        },
+        {
+          "id": "src-dwarka-newsonair-morth",
+          "title": "Road Transport and Highways Ministry issues clarification on high capital cost for Dwarka Expressway",
+          "publisher": "Akashvani News (All India Radio / Prasar Bharati)",
+          "date": "2023-08-14",
+          "type": "official_rebuttal",
+          "url": "https://newsonair.gov.in/road-transport-and-highways-ministry-issues-clarification-on-high-capital-cost-for-dwarka-expressway/",
+          "excerpt": "MoRTH stated Dwarka Expressway is an engineering marvel featuring India's first 8-lane elevated expressway on a single pier, a 4-level interchange, and an 8-lane tunnel."
+        },
+        {
+          "id": "src-dwarka-hindu-rebuttal",
+          "title": "CAG report on Dwarka Expressway 'erroneous', says Highways Ministry official",
+          "publisher": "The Hindu",
+          "date": "2023-08-17",
+          "type": "official_rebuttal",
+          "url": "https://www.thehindu.com/news/national/cag-report-on-dwarka-expressway-erroneous-says-highways-ministry-official/article67201929.ece",
+          "excerpt": "Senior MoRTH official called CAG's finding of a 13-fold cost hike erroneous, stating the project comprises 563 lane-km awarded at ₹9.35 Cr/lane-km via transparent bidding with ~12% savings."
+        },
+        {
+          "id": "src-dwarka-cag-transfers",
+          "title": "CAG terms media reports on transfer of officials 'baseless'",
+          "publisher": "The Hindu",
+          "date": "2023-10-13",
+          "type": "official_rebuttal",
+          "url": "https://www.thehindu.com/news/national/reports-on-the-transfer-of-officials-who-exposed-corruption-are-baseless-cag-office/article67416611.ece",
+          "excerpt": "CAG dismissed reports connecting the transfers of IA&AS officials behind Ayushman Bharat and Dwarka Expressway audits to irregularities, stressing transfers are routine administrative convenience."
+        },
+        {
+          "id": "src-dwarka-inauguration",
+          "title": "PM Modi opens Haryana section of Dwarka Expressway, lays foundation stone for 114 NH projects",
+          "publisher": "The Hindu",
+          "date": "2024-03-11",
+          "type": "investigative_report",
+          "url": "https://www.thehindu.com/news/national/pm-modi-opens-haryana-section-of-dwarka-expressway-lays-foundation-stone-for-114-nh-projects-worth-1-lakh-crore/article67938445.ece",
+          "excerpt": "Prime Minister Narendra Modi inaugurated the 19 km Haryana stretch of the 29 km Dwarka Expressway on 11 March 2024."
+        },
+        {
+          "id": "src-dwarka-pac-hindu",
+          "title": "PAC questions NHAI on delay in Bharatmala project",
+          "publisher": "The Hindu",
+          "date": "2025-03-06",
+          "type": "parliamentary_reply",
+          "url": "https://www.thehindu.com/news/national/pac-questions-nhai-on-delay-in-bharatmala-project/article69299069.ece",
+          "excerpt": "Public Accounts Committee chaired by K.C. Venugopal questioned NHAI on delays, cost overruns, and user fee regulation under Bharatmala Pariyojana."
+        },
+        {
+          "id": "src-dwarka-pac-guidelines",
+          "title": "Roads Ministry issues public consultation guidelines for highway projects after Public Accounts Committee makes recommendations",
+          "publisher": "The Hindu",
+          "date": "2026-07-15",
+          "type": "parliamentary_reply",
+          "url": "https://www.thehindu.com/news/national/roads-ministry-issues-public-consultation-guidelines-for-highway-projects-after-public-accounts-committee-makes-recommendations/article71226727.ece",
+          "excerpt": "MoRTH updated highway RFP guidelines in July 2026 to mandate structured public consultations at the DPR stage following PAC recommendations."
+        },
+        {
+          "id": "src-dwarka-toi-video",
+          "title": "Dwarka Expressway-CAG Controversy: Rs 18 Cr/Km to Rs 250 Cr/Km, CAG flags very high project cost",
+          "publisher": "Times Of India",
+          "date": "2023-08-14",
+          "type": "investigative_report",
+          "url": "https://www.youtube.com/watch?v=R6B8knpOhvY",
+          "excerpt": "News video report summarizing the CAG audit objection on the ₹250.77 crore/km Dwarka Expressway construction figure."
+        },
+        {
+          "id": "src-dwarka-bt-video",
+          "title": "CAG's Assessment Contested by Nitin Gadkari, Claims of 12% Savings on Dwarka Expressway",
+          "publisher": "Business Today",
+          "date": "2023-08-19",
+          "type": "official_rebuttal",
+          "url": "https://www.youtube.com/watch?v=insXKo7CGJk",
+          "excerpt": "Coverage of Union Minister Nitin Gadkari contesting the CAG audit interpretation and citing ~12% tender savings across the multi-layered corridor."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-dwarka-highway-img",
+          "kind": "image",
+          "title": "Dwarka Expressway Corridor Construction",
+          "caption": "View of the Dwarka Expressway (NH-248BB) corridor linking Delhi and Gurugram, whose 29.06 km alignment was audited in CAG Report No. 19 of 2023.",
+          "url": "/media/cag/dwarka-expressway.jpg",
+          "thumbnailUrl": "/media/cag/dwarka-expressway.jpg",
+          "sourceName": "Wikimedia Commons",
+          "date": "2013-07-14",
+          "licenseOrAttribution": "CC BY-SA 3.0 — Photo by Baba Ovian via Wikimedia Commons (File:Dwarka Expressway.jpg)"
+        },
+        {
+          "id": "med-dwarka-cag-pdf",
+          "kind": "document",
+          "title": "CAG Report No. 19 of 2023: Implementation of Phase-I of Bharatmala Pariyojana",
+          "caption": "Official full-text PDF tabled in Parliament on 10 August 2023 containing audit observations on Dwarka Expressway and Bharatmala Phase-I.",
+          "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-19-of-203--Bharatmala-English-064d5db7bc63c20.06754442.pdf",
+          "sourceName": "Comptroller and Auditor General of India (cag.gov.in)",
+          "date": "2023-08-10",
+          "licenseOrAttribution": "Official Public Record — Comptroller and Auditor General of India"
+        },
+        {
+          "id": "med-dwarka-toi-vid",
+          "kind": "video",
+          "title": "Dwarka Expressway–CAG Controversy News Report",
+          "caption": "Times Of India broadcast segment examining the ₹18.20 Cr/km vs ₹250.77 Cr/km CAG audit dispute.",
+          "url": "https://www.youtube.com/watch?v=R6B8knpOhvY",
+          "thumbnailUrl": "https://i.ytimg.com/vi/R6B8knpOhvY/hqdefault.jpg",
+          "sourceName": "Times Of India (YouTube)",
+          "date": "2023-08-14",
+          "licenseOrAttribution": "Embedded / External Broadcast Link — Times Of India YouTube Channel"
+        },
+        {
+          "id": "med-dwarka-bt-vid",
+          "kind": "video",
+          "title": "Nitin Gadkari Contests CAG Assessment on Dwarka Expressway",
+          "caption": "Business Today report covering MoRTH's rebuttal and claims of 12% savings over pre-tender cost estimates.",
+          "url": "https://www.youtube.com/watch?v=insXKo7CGJk",
+          "thumbnailUrl": "https://i.ytimg.com/vi/insXKo7CGJk/hqdefault.jpg",
+          "sourceName": "Business Today (YouTube)",
+          "date": "2023-08-19",
+          "licenseOrAttribution": "Embedded / External Broadcast Link — Business Today YouTube Channel"
+        }
+      ],
+      "tags": [
+        "Dwarka Expressway",
+        "NH-248BB",
+        "Bharatmala",
+        "CAG Report 19 of 2023",
+        "MoRTH",
+        "NHAI",
+        "PAC Oversight",
+        "Cost Escalation"
+      ]
+    },
+    {
+      "id": "bharatmala-phase1-cost-overruns-escrow-tendering",
+      "domain": "cag-infrastructure",
+      "title": "Bharatmala Pariyojana Phase-I Cost Overruns, Escrow & Toll Audits",
+      "subtitle": "CAG Report No. 19 of 2023 documented 158.24% outlay sanction on 75.62% length, ₹3,598.52 Cr escrow diversion, and bidding lapses; Report No. 7 flagged ₹132.05 Cr excess tolling",
+      "period": "2017–2026",
+      "locationOrScope": "Pan-India National Highways (34,800 km Phase-I & Southern India Toll Plazas)",
+      "legalStatus": "CAG Audit Tabled",
+      "amountDisputedOrInvolved": "₹8,46,588 Cr sanctioned for 26,316 km vs ₹5,35,000 Cr CCEA outlay (+58.24% outlay breach); ₹3,598.52 Cr escrow diversion; ₹132.05 Cr excess Southern toll fees (CAG Reports 19 & 7 of 2023)",
+      "summary": "Beyond the Dwarka Expressway, CAG Report No. 19 of 2023 audited the entire Phase-I rollout of Bharatmala Pariyojana and found that while only 75.62% of the CCEA-approved 34,800 km length (26,316 km) had been awarded by March 2023, sanctioned outlays had already surged to ₹8,46,588 crore—158.24% of the ₹5,35,000 crore cabinet envelope—doubling average per-km costs from ₹15.37 crore to ₹32.17 crore. The audit further documented ₹3,598.52 crore in unauthorized diversions from poorly monitored NHAI escrow accounts, missing DPR review cells, unverifiable LiDAR survey records, and award of contracts to technically ineligible bidders; concurrently, CAG Report No. 7 of 2023 flagged ₹132.05 crore in excess user fees collected at Southern India toll plazas. MoRTH attributed escalations to greenfield expressway design upgrades, inflation, and land costs, while subsequent 2025–2026 PAC hearings pushed NHAI toward stricter subcontracting caps and DPR-stage public consultation mandates.",
+      "primaryFindings": [
+        "CCEA approved Bharatmala Phase-I on 24 October 2017 for 34,800 km at ₹5,35,000 crore (₹15.37 Cr/km); by 31 March 2023, sanctioned costs for just 26,316 awarded km (75.62% of target length) reached ₹8,46,588 crore (₹32.17 Cr/km), exceeding the original financial envelope by 58.24% (158.24% committed).",
+        "PRS Legislative Research's summary of Report No. 19 noted that 49% (34,972 km) of NHAI's 70,050 km target pool consisted of pre-existing highways already developed or awarded prior to Bharatmala, and incomplete NHDP stretches with unresolved right-of-way/forest bottlenecks were carried over without prior clearance.",
+        "Weak NHAI oversight of project escrow accounts resulted in concessionaires diverting ₹3,598.52 crore from escrow accounts; additionally, DPR preparation lacked a dedicated review cell, LiDAR usage records were unavailable or unverifiable, and no penal action was recorded against erring DPR consultants.",
+        "The New Indian Express and CAG Report No. 19 documented instances where bidders cleared single-stage two-envelope evaluation despite failing mandatory RFP experience criteria or submitting credentials of separate corporate entities.",
+        "Concurrently tabled CAG Report No. 7 of 2023 (Toll Operation of NHAI in Southern India across 41 sampled plazas) documented ₹132.05 crore in excess user fee burden—including ₹124.18 crore collected during delayed highway upgradations at Nathavalasa, Chalageri, and Hebbalu, ₹7.90 crore from improper revisions at Paranur and Madpam, and ₹22.10 crore unlawfully collected for the pre-1956 Palar Bridge (built 1954) at Paranur.",
+        "A December 2023 data analysis by The Hindu documented that tabled Union CAG reports fell from an average of 40/year (2014–2018) to 22/year (2019–2023) and a low of 18 reports in 2023, alongside declining Indian Audit and Accounts Department (IA&AD) staffing (48,253 in 2013–14 to 41,675 in 2021–22) and shrinking budget share (0.19% to 0.13% of Union expenditure)."
+      ],
+      "officialResponseAndDefense": "MoRTH and NHAI defended the cost trajectory as a consequence of upgrading standard corridors into access-controlled greenfield expressways, wider multi-lane economic corridors, higher land acquisition outlays, and construction inflation beyond static 2017 estimates. On toll operations, NHAI management replies cited concession agreement interpretations and procedural timelines, while subsequently adopting FASTag/ANPR enforcement reforms. Following CAG Report No. 19's 41 recommendations and intense examination by Parliament's Public Accounts Committee (PAC) under K.C. Venugopal in 2025–2026, MoRTH notified new norms requiring prior NHAI registration and approval for subcontracting exceeding 8% of project cost and introduced mandatory DPR-stage public consultation guidelines in July 2026.",
+      "whyUnderReportedOrObscured": "Media headlines concentrated heavily on the single ₹250.77 crore/km Dwarka Expressway figure, leaving programmatic findings in the same CAG report—₹3,598.52 crore in escrow diversions, ineligible tender awards, 49% pre-existing highway overlap, and ₹132.05 crore in Southern toll overcharges—far less visible in prime-time debate.",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "Government infrastructure messaging highlighted record national highway construction speeds and greenfield corridor expansion, portraying cost increases as quality upgrades and land-cost inflation rather than procurement or monitoring failures.",
+        "mainstreamOutletsOrStatements": "PIB Bharatmala release (18 Dec 2017) and MoRTH/NHAI defenses reported in Business Standard (14 Aug 2023) and The Hindu (2025–2026 PAC coverage).",
+        "primaryRecordOrIndependentFinding": "CAG Reports No. 19 and No. 7 of 2023 and PRS Legislative Research documented 158.24% financial commitment before three-quarters physical award, ₹3,598.52 crore escrow diversion, ineligible bid awards, and ₹132.05 crore excess toll extraction from motorists.",
+        "independentSourceIds": [
+          "src-bm-cag-19",
+          "src-bm-prs-summary",
+          "src-bm-prs-pdf",
+          "src-bm-nie-bidders",
+          "src-bm-ie-cost",
+          "src-bm-cag-7-toll",
+          "src-bm-cag-7-pdf",
+          "src-bm-hindu-decline"
+        ],
+        "officialSourceIds": [
+          "src-bm-pib-approval",
+          "src-bm-pac-2025",
+          "src-bm-pac-2026"
+        ],
+        "framingGapSummary": "Official framing emphasized aggregate highway kilometers added and upgraded specifications, whereas primary CAG and PRS records highlighted structural governance gaps in escrow monitoring, DPR accountability, bidder qualification checks, and toll rule compliance."
+      },
+      "timeline": [
+        {
+          "date": "2017-10-24",
+          "title": "CCEA approves Bharatmala Pariyojana Phase-I",
+          "description": "Union Cabinet approves Phase-I covering 34,800 km at an estimated ₹5,35,000 crore outlay (notified in PIB summary on 18 Dec 2017).",
+          "sourceId": "src-bm-pib-approval"
+        },
+        {
+          "date": "2023-08-10",
+          "title": "CAG tables Report No. 19 (Bharatmala) & Report No. 7 (NHAI Tolls)",
+          "description": "CAG tables performance audit of Bharatmala Phase-I (₹8,46,588 Cr sanctioned; ₹3,598.52 Cr escrow diversion) and Southern India toll audit (₹132.05 Cr excess fees).",
+          "sourceId": "src-bm-cag-19"
+        },
+        {
+          "date": "2023-08-10",
+          "title": "PRS Legislative Research publishes Bharatmala CAG summary",
+          "description": "PRS highlights that 49% (34,972 km) of NHAI's 70,050 km target pool comprised pre-existing highways already built or awarded prior to Bharatmala.",
+          "sourceId": "src-bm-prs-summary"
+        },
+        {
+          "date": "2023-08-13",
+          "title": "Reporting exposes ineligible bidders and DPR lapses",
+          "description": "The New Indian Express details CAG findings that contractors lacking mandatory RFP experience cleared bids using alternate corporate entity credentials.",
+          "sourceId": "src-bm-nie-bidders"
+        },
+        {
+          "date": "2023-12-20",
+          "title": "The Hindu documents sharp drop in tabled CAG reports",
+          "description": "Data investigation reveals annual Union CAG reports tabled fell from 40/year (2014–18) to 18 in 2023 alongside shrinking IA&AD staff and budget share.",
+          "sourceId": "src-bm-hindu-decline"
+        },
+        {
+          "date": "2024-11-21",
+          "title": "K. Sanjay Murthy takes office as 15th CAG of India",
+          "description": "Former Higher Education Secretary K. Sanjay Murthy assumes office as Comptroller and Auditor General of India.",
+          "sourceId": "src-bm-cag-19"
+        },
+        {
+          "date": "2025-03-06",
+          "title": "PAC questions NHAI on Bharatmala delays and toll accounting",
+          "description": "PAC headed by K.C. Venugopal examines NHAI on Bharatmala delays, project-wise toll accounts, and perpetual tolling rules.",
+          "sourceId": "src-bm-pac-2025"
+        },
+        {
+          "date": "2026-07-15",
+          "title": "MoRTH adopts DPR public consultation guidelines after PAC review",
+          "description": "Roads Ministry issues formal public consultation guidelines for highway DPRs and caps unregulated subcontracting above 8% without NHAI approval.",
+          "sourceId": "src-bm-pac-2026"
+        }
+      ],
+      "entityIds": [
+        "cag",
+        "morth",
+        "nhai",
+        "bharatmala-pariyojana",
+        "nitin-gadkari",
+        "public-accounts-committee",
+        "k-c-venugopal",
+        "k-sanjay-murthy",
+        "parliament-india",
+        "prs-legislative-research",
+        "the-hindu",
+        "indian-express"
+      ],
+      "sources": [
+        {
+          "id": "src-bm-pib-approval",
+          "title": "Expansion of Highways Network under Bharatmala Pariyojana",
+          "publisher": "Press Information Bureau (Ministry of Road Transport & Highways)",
+          "date": "2017-12-18",
+          "type": "official_rebuttal",
+          "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1513060",
+          "excerpt": "The Cabinet accorded approval to Bharatmala Pariyojana Phase-I on 24 October 2017 for 34,800 km and an outlay of ₹5,35,000 crore across six highway components."
+        },
+        {
+          "id": "src-bm-cag-19",
+          "title": "Report No. 19 of 2023 – Implementation of Phase-I of Bharatmala Pariyojana",
+          "publisher": "Comptroller and Auditor General of India (CAG)",
+          "date": "2023-08-10",
+          "type": "primary_audit",
+          "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-19,-2023,-Union-Government-068b1756bd99986.27522696.pdf",
+          "excerpt": "By March 2023, ₹8,46,588 Cr had been sanctioned for 26,316 km (158.24% of CCEA outlay for 75.62% length), alongside ₹3,598.52 Cr escrow diversion and DPR/bidding deviations."
+        },
+        {
+          "id": "src-bm-prs-summary",
+          "title": "CAG Report Summary: Implementation of Phase-I of Bharatmala Pariyojana",
+          "publisher": "PRS Legislative Research",
+          "date": "2023-08-10",
+          "type": "primary_audit",
+          "url": "https://prsindia.org/policy/report-summaries/implementation-of-phase-1-of-bharatmala-pariyojana",
+          "excerpt": "PRS analysis notes 49% (34,972 km) of NHAI's 70,050 km target length comprised pre-existing highways already developed or awarded before Bharatmala."
+        },
+        {
+          "id": "src-bm-prs-pdf",
+          "title": "PRS Committee Report Summary PDF: Bharatmala Pariyojana Phase-I",
+          "publisher": "PRS Legislative Research",
+          "date": "2023-08-10",
+          "type": "primary_audit",
+          "url": "https://prsindia.org/files/policy/policy_committee_reports/CAG_Summary_Bharatmala_Pariyojana_I.pdf",
+          "excerpt": "Structured policy summary of CAG Report No. 19 of 2023 recommendations on highway targets, legacy NHDP carryover, and financing."
+        },
+        {
+          "id": "src-bm-nie-bidders",
+          "title": "CAG red flags Centre's Bharatmala Pariyojana, says ineligible bidders selected for highways project",
+          "publisher": "The New Indian Express",
+          "date": "2023-08-13",
+          "type": "investigative_report",
+          "url": "https://www.newindianexpress.com/thesundaystandard/2023/Aug/13/cag-red-flags-centres-bharatmala-pariyojana-says-ineligiblebidders-selected-for-highways-project-2604678.html",
+          "excerpt": "Audit flagged selection of contractors failing RFP criteria, weak escrow monitoring causing ₹3,598.52 Cr diversion, and missing LiDAR survey verification."
+        },
+        {
+          "id": "src-bm-ie-cost",
+          "title": "Changes increase NH project cost by Rs 10 cr per km: CAG",
+          "publisher": "The Indian Express",
+          "date": "2023-08-11",
+          "type": "investigative_report",
+          "url": "https://indianexpress.com/article/india/changes-increase-nh-project-cost-by-rs-10-cr-per-km-cag-8886900/",
+          "excerpt": "Report detailing how scope modifications, unverified DPR designs, and project additions pushed national highway outlays far past CCEA estimates."
+        },
+        {
+          "id": "src-bm-cag-7-toll",
+          "title": "Report No. 7 of 2023 – Compliance Audit on Toll Operation of NHAI in Southern India",
+          "publisher": "Comptroller and Auditor General of India (CAG)",
+          "date": "2023-08-10",
+          "type": "primary_audit",
+          "url": "https://cag.gov.in/en/audit-report/details/119179",
+          "excerpt": "Audit of 41 toll plazas across five southern states (April 2017–March 2021) identifying ₹132.05 Cr excess user fee burden from delayed upgradation and pre-1956 bridge tolling."
+        },
+        {
+          "id": "src-bm-cag-7-pdf",
+          "title": "CAG Report No. 7 of 2023 Full Audit Report: NHAI Toll Operations in Southern India (PDF)",
+          "publisher": "Comptroller and Auditor General of India (CAG)",
+          "date": "2023-08-10",
+          "type": "primary_audit",
+          "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Complete-Eng.-Report-No.7-23.03.2023-064d5dd2b833097.85451483.pdf",
+          "excerpt": "Documents ₹124.18 Cr excess fees at Nathavalasa, Chalageri, and Hebbalu, ₹7.90 Cr at Paranur and Madpam, and ₹22.10 Cr tolling on the 1954 Palar Bridge."
+        },
+        {
+          "id": "src-bm-hindu-decline",
+          "title": "Number of CAG audits on Union govt. tabled in Parliament hits a low in 2023",
+          "publisher": "The Hindu",
+          "date": "2023-12-20",
+          "type": "investigative_report",
+          "url": "https://www.thehindu.com/data/data-number-of-cag-audits-on-union-govt-tabled-in-parliament-hits-a-low-in-2023/article67657227.ece",
+          "excerpt": "Union CAG audits tabled fell from 40/year (2014–18) to 22/year (2019–23) and 18 in 2023, while IA&AD staff strength dropped from 48,253 to 41,675."
+        },
+        {
+          "id": "src-bm-pac-2025",
+          "title": "PAC questions NHAI on delay in Bharatmala project",
+          "publisher": "The Hindu",
+          "date": "2025-03-06",
+          "type": "parliamentary_reply",
+          "url": "https://www.thehindu.com/news/national/pac-questions-nhai-on-delay-in-bharatmala-project/article69299069.ece",
+          "excerpt": "PAC questioned NHAI on prolonged Bharatmala delays, toll structures, and absence of project-wise toll revenue accounting."
+        },
+        {
+          "id": "src-bm-pac-2026",
+          "title": "Roads Ministry issues public consultation guidelines for highway projects after Public Accounts Committee makes recommendations",
+          "publisher": "The Hindu",
+          "date": "2026-07-15",
+          "type": "parliamentary_reply",
+          "url": "https://www.thehindu.com/news/national/roads-ministry-issues-public-consultation-guidelines-for-highway-projects-after-public-accounts-committee-makes-recommendations/article71226727.ece",
+          "excerpt": "MoRTH mandated DPR-stage public consultations and tightened subcontracting oversight following PAC scrutiny."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-bm-nhai-hq",
+          "kind": "image",
+          "title": "National Highways Authority of India (NHAI) Headquarters, New Delhi",
+          "caption": "NHAI Headquarters in Dwarka, New Delhi—the executing agency audited in CAG Reports No. 19 and No. 7 of 2023.",
+          "url": "/media/cag/nhai-headquarters.jpg",
+          "thumbnailUrl": "/media/cag/nhai-headquarters.jpg",
+          "sourceName": "Wikimedia Commons",
+          "date": "2015-11-30",
+          "licenseOrAttribution": "CC BY-SA 4.0 — Photo by Trinidade via Wikimedia Commons (File:NHAI Headquarters.jpg)"
+        },
+        {
+          "id": "med-bm-parliament",
+          "kind": "image",
+          "title": "Parliament House (Sansad Bhavan), New Delhi",
+          "caption": "Parliament complex where CAG reports are tabled under Article 151 of the Constitution and examined by the Public Accounts Committee (PAC).",
+          "url": "/media/cag/new-parliament-building.jpg",
+          "thumbnailUrl": "/media/cag/new-parliament-building.jpg",
+          "sourceName": "Wikimedia Commons (Ministry of Parliamentary Affairs)",
+          "date": "2023-05-27",
+          "licenseOrAttribution": "GODL-India — Ministry of Parliamentary Affairs via Wikimedia Commons (File:New Parliament Building, New Delhi.jpg)"
+        },
+        {
+          "id": "med-bm-prs-pdf",
+          "kind": "document",
+          "title": "PRS Legislative Research Summary: CAG Report on Bharatmala Pariyojana Phase-I",
+          "caption": "Independent legislative summary PDF analyzing CAG Report No. 19 of 2023 findings on cost, highway lengths, and NHDP carryovers.",
+          "url": "https://prsindia.org/files/policy/policy_committee_reports/CAG_Summary_Bharatmala_Pariyojana_I.pdf",
+          "sourceName": "PRS Legislative Research",
+          "date": "2023-08-10",
+          "licenseOrAttribution": "Public Policy Analysis Document — PRS Legislative Research (prsindia.org)"
+        },
+        {
+          "id": "med-bm-toll-pdf",
+          "kind": "document",
+          "title": "CAG Report No. 7 of 2023: Compliance Audit on Toll Operation of NHAI in Southern India",
+          "caption": "Official CAG PDF documenting ₹132.05 crore excess toll burden across 41 sampled Southern India toll plazas.",
+          "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Complete-Eng.-Report-No.7-23.03.2023-064d5dd2b833097.85451483.pdf",
+          "sourceName": "Comptroller and Auditor General of India (cag.gov.in)",
+          "date": "2023-08-10",
+          "licenseOrAttribution": "Official Public Record — Comptroller and Auditor General of India"
+        }
+      ],
+      "tags": [
+        "Bharatmala Pariyojana",
+        "Escrow Diversion",
+        "Toll Overcharging",
+        "CAG Report 19 of 2023",
+        "CAG Report 7 of 2023",
+        "PRS Research",
+        "DPR Lapses",
+        "PAC"
+      ]
+    },
+    {
+      "id": "ayushman-bharat-pmjay-beneficiary-audit",
+      "domain": "cag-infrastructure",
+      "title": "Ayushman Bharat (PM-JAY) Beneficiary Verification & Claims Audit",
+      "subtitle": "CAG Report No. 11 of 2023 found 7.49 lakh beneficiaries linked to mobile '9999999999' and ₹6.97 Cr in post-death claims; NHA cited Aadhaar e-KYC and BIS 2.0 fixes",
+      "period": "2018–2025",
+      "locationOrScope": "Pan-India Healthcare Assurance Scheme (AB-PMJAY, Sept 2018 – March 2021 Audit)",
+      "legalStatus": "CAG Audit Tabled",
+      "amountDisputedOrInvolved": "₹6.97 Cr across 3,903 claims for 3,446 patients recorded dead (within 88,760 deceased-patient records); 7,49,820 beneficiaries linked to '9999999999' (CAG Report No. 11 of 2023)",
+      "summary": "Tabled in Parliament on 8 August 2023, CAG Report No. 11 of 2023 audited the National Health Authority (NHA) and Ministry of Health and Family Welfare (MoHFW) rollout of Ayushman Bharat–PMJAY from September 2018 to March 2021. The audit uncovered severe database hygiene and verification gaps: 7,49,820 beneficiaries registered against a single mobile number ('9999999999'), millions of cards approved with zero or missing SECC matching scores, ~2 crore erroneous SECC 2011 entries, and ₹6.97 crore across 3,903 claims paid for 3,446 patients after their recorded dates of death. MoHFW and the NHA formally countered that mobile numbers were never used for beneficiary verification—which relies strictly on Aadhaar e-KYC—and explained via a PIB 'Myths Vs Facts' clarification that 3-day post-admission pre-authorization windows caused emergency death timestamps to overlap with claims workflows, while BIS 2.0 subsequently made mobile fields optional with strict validation.",
+      "primaryFindings": [
+        "CAG Report No. 11 of 2023 documented 7,49,820 beneficiaries linked to placeholder mobile number '9999999999', alongside over 1.39 lakh linked to '8888888888' and over 96,000 linked to '9000000000' in the Beneficiary Identification System (BIS).",
+        "PRS Legislative Research's August 2023 review highlighted that out of 11 crore approved beneficiary cases, 32% lacked any matching score against eligible databases and 15% had a zero matching score, while the underlying SECC 2011 database held ~2 crore erroneous entries.",
+        "In the Transaction Management System (TMS), CAG found 88,760 patients died during treatment while 2,14,923 fresh claims were associated with them, specifically flagging ₹6.97 crore paid across 3,903 claims for 3,446 patients marked dead in states including Chhattisgarh, Haryana, and Jharkhand.",
+        "Audit also flagged ineligible individuals—including government employees and pensioners—receiving scheme benefits due to absent database cross-checks.",
+        "Following October 2023 media reports on the transfers of IA&AS officers Dattaprasad Suryakant Shirsat and Ashok Sinha (linked to the PM-JAY audit) along with Atoorva Sinha, the CAG office publicly asserted on 13 October 2023 that allegations of retaliatory transfers were 'baseless'."
+      ],
+      "officialResponseAndDefense": "MoHFW and the NHA issued immediate clarifications on 9 August 2023 and a detailed PIB 'Myths Vs Facts' rebuttal on 17 August 2023. They emphasized that mobile numbers play zero role in verifying identity or determining eligibility—which strictly mandates Aadhaar e-KYC biometric/OTP matching—and were only collected for beneficiary outreach and feedback. Prior to August 2022, field operators entered dummy 10-digit numbers solely because BIS software enforced a mandatory phone input even when rural patients lacked phones; NHA noted it agreed with CAG's observation and rolled out BIS 2.0 making phone numbers optional with anti-duplication checks. On deceased-patient claims, MoHFW explained that hospitals are permitted up to 3 days post-admission to raise emergency pre-authorization requests, meaning critically ill patients sometimes passed away before paperwork concluded, and noted over 50% of such entries occurred in public hospitals with no commercial profit motive.",
+      "whyUnderReportedOrObscured": "While the '9999999999' phone number and 'treatment of dead patients' made dramatic headlines for several days in August 2023, sustained follow-up on whether BIS 2.0 cleared duplicate/ineligible SECC records across states or recovered irregular private-hospital payouts received minimal follow-up outside specialist health and data journalism.",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "MoHFW and PIB labeled media claims of fraud against dead beneficiaries 'completely misleading and ill-informed,' attributing both dummy phone numbers and post-death billing timestamps to legacy IT field constraints and emergency 3-day pre-authorization workflows.",
+        "mainstreamOutletsOrStatements": "MoHFW / NHA statements (9 Aug 2023), PIB 'Myths Vs Facts' press release (17 Aug 2023), and CAG transfer denial (13 Oct 2023).",
+        "primaryRecordOrIndependentFinding": "CAG Report No. 11 of 2023 and PRS policy review established systemic pre-2022 verification weaknesses beyond phone numbers—including 47% of 11 crore cards approved with either zero or missing matching scores, ineligible government-employee beneficiaries, and ₹6.97 crore in claims linked to 3,446 deceased records.",
+        "independentSourceIds": [
+          "src-pmjay-cag-pdf",
+          "src-pmjay-ie-phone",
+          "src-pmjay-scroll-dead",
+          "src-pmjay-prs-review",
+          "src-pmjay-scroll-transfers",
+          "src-pmjay-ie-video"
+        ],
+        "officialSourceIds": [
+          "src-pmjay-pib-launch",
+          "src-pmjay-hindu-defense",
+          "src-pmjay-pib-rebuttal",
+          "src-pmjay-cag-transfers"
+        ],
+        "framingGapSummary": "Official rebuttals convincingly contextualized the phone-field bottleneck and 3-day emergency pre-authorization timing, but largely sidestepped CAG's core finding that 47% of approved cards lacked positive SECC matching scores and lacked automated exclusion of ineligible salaried/government employees."
+      },
+      "timeline": [
+        {
+          "date": "2018-09-23",
+          "title": "Ayushman Bharat PM-JAY launched nationwide",
+          "description": "PM Narendra Modi launches AB-PMJAY in Ranchi covering 10.74 crore vulnerable families (50 crore individuals) up to ₹5 lakh per family per year.",
+          "sourceId": "src-pmjay-pib-launch"
+        },
+        {
+          "date": "2023-08-08",
+          "title": "CAG Report No. 11 of 2023 tabled in Parliament",
+          "description": "Performance audit covering September 2018 to March 2021 highlights BIS phone anomalies, SECC matching gaps, and TMS deceased-patient claims.",
+          "sourceId": "src-pmjay-cag-pdf"
+        },
+        {
+          "date": "2023-08-09",
+          "title": "7.49 lakh linked to single phone; MoHFW clarifies Aadhaar e-KYC",
+          "description": "Indian Express reports 7.5 lakh recipients linked to '9999999999'; Health Ministry tells The Hindu mobile numbers were used only for outreach, not verification.",
+          "sourceId": "src-pmjay-hindu-defense"
+        },
+        {
+          "date": "2023-08-17",
+          "title": "PIB issues 'Myths Vs Facts' on deceased-patient claims",
+          "description": "MoHFW clarifies 3-day post-admission pre-authorization window caused death dates to coincide with emergency claims processing and highlights BIS 2.0 rollout.",
+          "sourceId": "src-pmjay-pib-rebuttal"
+        },
+        {
+          "date": "2023-10-11",
+          "title": "Media report transfers of IA&AS audit officials",
+          "description": "Scroll reports transfers of officials overseeing PM-JAY and Bharatmala audits; CAG rejects political allegations on 13 October 2023.",
+          "sourceId": "src-pmjay-scroll-transfers"
+        },
+        {
+          "date": "2024-03-14",
+          "title": "Indian Express investigation reviews 6 years of PM-JAY data",
+          "description": "Follow-up investigation evaluates long-term utilization patterns, hospital empanelment, and claims integrity across six years of PM-JAY.",
+          "sourceId": "src-pmjay-ie-video"
+        }
+      ],
+      "entityIds": [
+        "cag",
+        "mohfw",
+        "national-health-authority",
+        "ayushman-bharat-pmjay",
+        "parliament-india",
+        "prs-legislative-research",
+        "indian-express",
+        "the-hindu",
+        "scroll-in",
+        "pib"
+      ],
+      "sources": [
+        {
+          "id": "src-pmjay-pib-launch",
+          "title": "Ayushman Bharat – Pradhan Mantri Jan Arogya Yojana (AB-PMJAY) Launch Release",
+          "publisher": "Press Information Bureau (Ministry of Health & Family Welfare)",
+          "date": "2018-09-22",
+          "type": "statutory_filing",
+          "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1546948",
+          "excerpt": "AB-PMJAY launched on 23 September 2018 in Ranchi targeting 10.74 crore families (50 crore beneficiaries) with ₹5 lakh annual cover."
+        },
+        {
+          "id": "src-pmjay-cag-pdf",
+          "title": "Report No. 11 of 2023 – Performance Audit of Ayushman Bharat – PMJAY (English PDF)",
+          "publisher": "Comptroller and Auditor General of India (CAG)",
+          "date": "2023-08-08",
+          "type": "primary_audit",
+          "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-11-of-2023_PA-on-PMJAY_English-PDF-A-064d22bab2b83b5.38721048.pdf",
+          "excerpt": "Official CAG Report No. 11 of 2023 (September 2018–March 2021) documenting BIS dummy mobile numbers, zero/missing matching scores, and TMS post-death claims."
+        },
+        {
+          "id": "src-pmjay-ie-phone",
+          "title": "PMJAY registration: CAG reports 7.5 lakh recipients linked to single number",
+          "publisher": "The Indian Express",
+          "date": "2023-08-09",
+          "type": "investigative_report",
+          "url": "https://indianexpress.com/article/india/pmay-irregularities-cag-report-pmjay-beneficiaries-mjay-performance-audit-8882978/",
+          "excerpt": "CAG audit found 7,49,820 beneficiaries linked to '9999999999', 1.39 lakh to '8888888888', and 96,000 to '9000000000'."
+        },
+        {
+          "id": "src-pmjay-hindu-defense",
+          "title": "Health Ministry defends PMJAY as CAG audit exposes multiple frauds",
+          "publisher": "The Hindu",
+          "date": "2023-08-09",
+          "type": "official_rebuttal",
+          "url": "https://www.thehindu.com/news/national/health-ministry-defends-pmjay-as-cag-audit-exposes-multiple-frauds/article67175861.ece",
+          "excerpt": "MoHFW clarified mobile numbers were used only for outreach and feedback, while Aadhaar e-KYC governed verification and BIS 2.0 fixed validation."
+        },
+        {
+          "id": "src-pmjay-scroll-dead",
+          "title": "PMJAY scheme: Nearly Rs 7 crore paid for treatment of 'dead' patients, shows CAG report",
+          "publisher": "Scroll.in",
+          "date": "2023-08-16",
+          "type": "investigative_report",
+          "url": "https://scroll.in/latest/1054419/pmjay-scheme-nearly-rs-7-crore-paid-for-treatment-of-dead-patients-shows-cag-report",
+          "excerpt": "CAG TMS analysis showed ₹6.97 Cr paid across 3,903 claims for 3,446 patients already recorded as dead."
+        },
+        {
+          "id": "src-pmjay-pib-rebuttal",
+          "title": "Myths Vs Facts: Media Reports claiming AB PM-JAY beneficiaries declared dead availing treatment are misleading",
+          "publisher": "Press Information Bureau (Ministry of Health & Family Welfare)",
+          "date": "2023-08-17",
+          "type": "official_rebuttal",
+          "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1949844",
+          "excerpt": "PIB clarified hospitals may initiate pre-authorization up to three days post-admission during emergencies, resulting in timestamp overlap when critical patients die during care."
+        },
+        {
+          "id": "src-pmjay-prs-review",
+          "title": "Monthly Policy Review – August 2023 (CAG Audit on Ayushman Bharat PMJAY)",
+          "publisher": "PRS Legislative Research",
+          "date": "2023-08-31",
+          "type": "primary_audit",
+          "url": "https://prsindia.org/policy/monthly-policy-review/august-2023",
+          "excerpt": "PRS summary notes 32% of 11 crore approved cases had no matching score, 15% had a zero matching score, and SECC 2011 contained ~2 crore erroneous entries."
+        },
+        {
+          "id": "src-pmjay-scroll-transfers",
+          "title": "CAG transfers auditors who flagged irregularities in central schemes",
+          "publisher": "Scroll.in",
+          "date": "2023-10-11",
+          "type": "investigative_report",
+          "url": "https://scroll.in/latest/1057421/cag-transfers-officers-involved-in-audit-reports-alleging-irregularities-in-central-schemes",
+          "excerpt": "Reported transfers of IA&AS officers Dattaprasad Suryakant Shirsat, Ashok Sinha, and Atoorva Sinha following August 2023 audit tabling."
+        },
+        {
+          "id": "src-pmjay-cag-transfers",
+          "title": "CAG terms media reports on transfer of officials 'baseless'",
+          "publisher": "The Hindu",
+          "date": "2023-10-13",
+          "type": "official_rebuttal",
+          "url": "https://www.thehindu.com/news/national/reports-on-the-transfer-of-officials-who-exposed-corruption-are-baseless-cag-office/article67416611.ece",
+          "excerpt": "CAG stated transfers were routine administrative practice and rejected claims linking them to PM-JAY or Dwarka Expressway reports."
+        },
+        {
+          "id": "src-pmjay-ie-video",
+          "title": "Express Investigation: What 6 years of Ayushman Bharat data reveals",
+          "publisher": "The Indian Express",
+          "date": "2024-03-14",
+          "type": "investigative_report",
+          "url": "https://www.youtube.com/watch?v=xT4maTciW_E",
+          "excerpt": "Video investigation examining six years of AB-PMJAY claims, beneficiary patterns, and hospital claims data."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-pmjay-aiims",
+          "kind": "image",
+          "title": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+          "caption": "Public tertiary hospital infrastructure emblematic of India's public healthcare delivery alongside AB-PMJAY empanelled hospitals audited in CAG Report No. 11 of 2023.",
+          "url": "/media/cag/aiims-delhi.jpg",
+          "thumbnailUrl": "/media/cag/aiims-delhi.jpg",
+          "sourceName": "Wikimedia Commons",
+          "date": "2018-07-26",
+          "licenseOrAttribution": "CC BY-SA 4.0 — Photo by Niloy6801 via Wikimedia Commons (File:AIIMS DELHI.jpg)"
+        },
+        {
+          "id": "med-pmjay-cag-emblem",
+          "kind": "image",
+          "title": "Comptroller and Auditor General of India (CAG) Official Emblem",
+          "caption": "Official emblem of the Comptroller and Auditor General of India, the constitutional audit authority under Article 148.",
+          "url": "/media/cag/cag-india-emblem.png",
+          "thumbnailUrl": "/media/cag/cag-india-emblem.png",
+          "sourceName": "Wikimedia Commons (CAG India)",
+          "date": "2023-08-08",
+          "licenseOrAttribution": "GODL-India — Comptroller and Auditor General of India via Wikimedia Commons"
+        },
+        {
+          "id": "med-pmjay-cag-pdf",
+          "kind": "document",
+          "title": "CAG Report No. 11 of 2023: Performance Audit of Ayushman Bharat – PMJAY",
+          "caption": "Official CAG performance audit PDF covering September 2018 to March 2021 under NHA and MoHFW.",
+          "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-11-of-2023_PA-on-PMJAY_English-PDF-A-064d22bab2b83b5.38721048.pdf",
+          "sourceName": "Comptroller and Auditor General of India (cag.gov.in)",
+          "date": "2023-08-08",
+          "licenseOrAttribution": "Official Public Record — Comptroller and Auditor General of India"
+        },
+        {
+          "id": "med-pmjay-ie-vid",
+          "kind": "video",
+          "title": "Express Investigation: What 6 years of Ayushman Bharat data reveals",
+          "caption": "The Indian Express video investigation examining six years of AB-PMJAY hospital claims and verification data.",
+          "url": "https://www.youtube.com/watch?v=xT4maTciW_E",
+          "thumbnailUrl": "https://i.ytimg.com/vi/xT4maTciW_E/hqdefault.jpg",
+          "sourceName": "The Indian Express (YouTube)",
+          "date": "2024-03-14",
+          "licenseOrAttribution": "Embedded / External Broadcast Link — The Indian Express YouTube Channel"
+        }
+      ],
+      "tags": [
+        "Ayushman Bharat",
+        "PM-JAY",
+        "CAG Report 11 of 2023",
+        "NHA",
+        "MoHFW",
+        "Aadhaar e-KYC",
+        "BIS 2.0",
+        "Welfare Audit"
+      ]
+    },
+    {
+      "id": "swadesh-darshan-ayodhya-development-audit",
+      "domain": "cag-infrastructure",
+      "title": "Swadesh Darshan Scheme & Ayodhya Development Project Audit",
+      "subtitle": "CAG Report No. 17 of 2023 flagged ₹19.73 Cr undue contractor benefits and reduced ₹1.86 Cr performance guarantee in Ayodhya; Tourism Ministry incorporated fixes in Swadesh Darshan 2.0",
+      "period": "2015–2025",
+      "locationOrScope": "Ayodhya (Ramayana Circuit, Uttar Pradesh) & Pan-India Swadesh Darshan Circuits",
+      "legalStatus": "CAG Audit Tabled",
+      "amountDisputedOrInvolved": "₹19.73 Cr undue contractor benefits across 6 states; ₹62.17 Cr UPRNN Ayodhya contract with performance guarantee cut from ₹3.11 Cr to ₹1.86 Cr (CAG Report No. 17 of 2023)",
+      "summary": "Tabled in Parliament on 9 August 2023, CAG Report No. 17 of 2023 audited the Ministry of Tourism's flagship Swadesh Darshan Scheme from 2015 to March 2022, identifying ₹19.73 crore in undue contractor benefits across six states alongside weak DPR quality and monitoring gaps. In the Ramayana Circuit's Ayodhya Development Project (sanctioned 27 September 2017 for ₹127.21 crore, with ₹115.46 crore released), state implementing agency Uttar Pradesh Rajkiya Nirman Nigam (UPRNN) allowed a contractor on a ₹62.17 crore package to furnish a reduced ₹1.86 crore performance guarantee at renewal in September 2021 instead of the mandatory 5% (₹3.11 crore) without recorded justification, while the UP Irrigation Department split Guptar Ghat works into 14 equal lots without comparative rate analysis. In response, the Ministry of Tourism formally adopted CAG Report No. 17's recommendations in revamping the program into Swadesh Darshan 2.0 (SD 2.0) with Treasury Single Account (TSA) fund tracking, standardized DPR templates, and State Perspective Plans.",
+      "primaryFindings": [
+        "CAG Report No. 17 of 2023 (tabled 9 August 2023) found ₹19.73 crore in undue benefits extended to contractors across six states/projects due to irregular mobilization advances, unauthorized payments, and weakened contract safeguards.",
+        "For the Ayodhya Development Project under the Ramayana Circuit (sanctioned 27 September 2017 at ₹127.21 crore; ₹115.46 crore released), UPRNN awarded a ₹62.17 crore work requiring a 5% performance guarantee of ₹3.11 crore, but accepted a reduced guarantee of ₹1.86 crore upon renewal in September 2021 with no recorded justification.",
+        "At Guptar Ghat in Ayodhya, the UP Irrigation Department split development works into 14 equal-sized lots allotted to private contractors without proper comparative rate evaluation, resulting in widely varying unit rates and an avoidable loss/failure to save ₹19.13 lakh on stonework and clamps.",
+        "Broader scheme-wide audit findings included delays in constituting state-level monitoring committees, irregular retention/non-surrender of unspent balances, and non-submission of timely physical and financial progress reports to the Ministry of Tourism."
+      ],
+      "officialResponseAndDefense": "In its formal review and August 2025 PIB disclosure ('Adoption of CAG Report in SDS 2.0'), the Ministry of Tourism acknowledged the structural, planning, and monitoring gaps identified in CAG Report No. 17 of 2023. To remedy these issues, the Ministry revamped the original circuit-based program into Swadesh Darshan 2.0 (SD 2.0)—sanctioning 52 destination-centric projects for ₹2,108.87 crore plus 36 Challenge Based Destination Development (CBDD) projects—while instituting State Perspective Plans, standardized DPR templates, mandatory online proposal submission, broadened Central Sanctioning and Monitoring Committee (CSMC) oversight, and flow of funds through the Treasury Single Account (TSA) model.",
+      "whyUnderReportedOrObscured": "Because Ayodhya infrastructure became heavily centered on mega-project inaugurations and spiritual tourism narratives in 2023–2024, technical contract-guarantee reductions by UPRNN and lot-splitting at Guptar Ghat documented in CAG Report No. 17 received brief press coverage in August 2023 with limited state-level accountability tracking afterward.",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "Ministry of Tourism announcements emphasized destination-centric transformation, heritage infrastructure upgrades across 76 SDS and 52 SD 2.0 projects, and adoption of digital monitoring and TSA transparency.",
+        "mainstreamOutletsOrStatements": "Ministry of Tourism / PIB releases (31 Jul 2025 & 4 Aug 2025 on Swadesh Darshan 2.0 and adoption of CAG Report No. 17 of 2023).",
+        "primaryRecordOrIndependentFinding": "CAG Report No. 17 of 2023 and Indian Express / Financial Express reporting documented specific state-level contract favors in Ayodhya—including the ₹1.25 Cr shortfall in contractor performance guarantee under UPRNN and ₹19.13 lakh lost via Guptar Ghat lot-splitting.",
+        "independentSourceIds": [
+          "src-ayodhya-cag-details",
+          "src-ayodhya-cag-pdf",
+          "src-ayodhya-ie",
+          "src-ayodhya-fe"
+        ],
+        "officialSourceIds": [
+          "src-ayodhya-pib-cag-adoption"
+        ],
+        "framingGapSummary": "Central Ministry responses transparently pivoted toward systemic policy redesign under Swadesh Darshan 2.0, while accountability outcomes regarding specific state-level UPRNN and Irrigation Department contract lapses in Ayodhya remained unaddressed publicly."
+      },
+      "timeline": [
+        {
+          "date": "2017-09-27",
+          "title": "Ayodhya Ramayana Circuit sanctioned under Swadesh Darshan",
+          "description": "Ministry of Tourism sanctions Ayodhya development works under the Ramayana Circuit at an approved cost of ₹127.21 crore (with ₹115.46 crore subsequently released).",
+          "sourceId": "src-ayodhya-fe"
+        },
+        {
+          "date": "2021-09-01",
+          "title": "Reduced contractor performance guarantee accepted in Ayodhya",
+          "description": "At contract renewal in September 2021, UPRNN accepts a ₹1.86 crore performance guarantee instead of the mandatory 5% (₹3.11 crore) on a ₹62.17 crore contract without recorded reasons.",
+          "sourceId": "src-ayodhya-ie"
+        },
+        {
+          "date": "2023-08-09",
+          "title": "CAG Report No. 17 of 2023 tabled in Parliament",
+          "description": "Performance Audit on Swadesh Darshan Scheme (2015–March 2022) tabled, flagging ₹19.73 Cr undue contractor benefits across six states including Ayodhya.",
+          "sourceId": "src-ayodhya-cag-details"
+        },
+        {
+          "date": "2023-08-11",
+          "title": "National press details Ayodhya & Guptar Ghat audit findings",
+          "description": "The Indian Express and Financial Express report UPRNN guarantee shortfall and Guptar Ghat 14-lot splitting by the UP Irrigation Department.",
+          "sourceId": "src-ayodhya-ie"
+        },
+        {
+          "date": "2025-08-04",
+          "title": "Ministry of Tourism details adoption of CAG recommendations in SD 2.0",
+          "description": "PIB release outlines Swadesh Darshan 2.0 reforms—TSA fund tracking, DPR templates, and State Perspective Plans—adopted following CAG Report No. 17 of 2023.",
+          "sourceId": "src-ayodhya-pib-cag-adoption"
+        }
+      ],
+      "entityIds": [
+        "cag",
+        "ministry-of-tourism",
+        "swadesh-darshan-scheme",
+        "uprnn",
+        "up-irrigation-department",
+        "parliament-india",
+        "indian-express",
+        "pib"
+      ],
+      "sources": [
+        {
+          "id": "src-ayodhya-cag-details",
+          "title": "Report No. 17 of 2023 – Performance Audit on Swadesh Darshan Scheme",
+          "publisher": "Comptroller and Auditor General of India (CAG)",
+          "date": "2023-08-09",
+          "type": "primary_audit",
+          "url": "https://cag.gov.in/en/audit-report/details/119135",
+          "excerpt": "Performance Audit of the Ministry of Tourism's Swadesh Darshan Scheme tabled in Parliament on 9 August 2023."
+        },
+        {
+          "id": "src-ayodhya-cag-pdf",
+          "title": "CAG Report No. 17 of 2023 Full Audit Report: Swadesh Darshan Scheme (PDF)",
+          "publisher": "Comptroller and Auditor General of India (CAG)",
+          "date": "2023-08-09",
+          "type": "primary_audit",
+          "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-17,-2023,-Union-Government-068b175c1770a89.18136712.pdf",
+          "excerpt": "Full CAG report detailing ₹19.73 Cr undue benefits to contractors across six states, Ayodhya Ramayana Circuit execution by UPRNN, and Guptar Ghat contracting."
+        },
+        {
+          "id": "src-ayodhya-ie",
+          "title": "CAG: Undue benefits to contractors in Ayodhya development project",
+          "publisher": "The Indian Express",
+          "date": "2023-08-11",
+          "type": "investigative_report",
+          "url": "https://indianexpress.com/article/india/cag-undue-benefits-to-contractors-in-ayodhya-development-project-8886869/",
+          "excerpt": "Audit found UPRNN accepted a reduced ₹1.86 Cr performance guarantee instead of ₹3.11 Cr (5% of ₹62.17 Cr contract) at September 2021 renewal without recorded justification."
+        },
+        {
+          "id": "src-ayodhya-fe",
+          "title": "CAG flags undue benefits to contractors in Ayodhya development project",
+          "publisher": "The Financial Express",
+          "date": "2023-08-11",
+          "type": "investigative_report",
+          "url": "https://www.financialexpress.com/india-news/cag-flags-undue-benefits-to-contractors-in-ayodhya-development-project/3207550/",
+          "excerpt": "Details ₹127.21 Cr Ayodhya project sanction (₹115.46 Cr released) and UP Irrigation Department splitting Guptar Ghat works into 14 lots with ₹19.13 lakh lost savings."
+        },
+        {
+          "id": "src-ayodhya-pib-cag-adoption",
+          "title": "Adoption of CAG Report in SDS 2.0",
+          "publisher": "Press Information Bureau (Ministry of Tourism)",
+          "date": "2025-08-04",
+          "type": "official_rebuttal",
+          "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2152159",
+          "excerpt": "Ministry of Tourism confirmed revamping Swadesh Darshan into SD 2.0 following CAG Report No. 17 of 2023, introducing TSA fund tracking, DPR templates, and State Perspective Plans."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-ayodhya-guptar-ghat",
+          "kind": "image",
+          "title": "Guptar Ghat on the Saryu River, Ayodhya",
+          "caption": "Guptar Ghat in Ayodhya, where CAG Report No. 17 of 2023 flagged splitting of tourism development works into 14 equal lots without comparative rate analysis.",
+          "url": "/media/cag/guptar-ghat-ayodhya.jpg",
+          "thumbnailUrl": "/media/cag/guptar-ghat-ayodhya.jpg",
+          "sourceName": "Wikimedia Commons",
+          "date": "2010-11-17",
+          "licenseOrAttribution": "CC BY-SA 3.0 — Photo by Mukulfaiz via Wikimedia Commons (File:Guptar Ghat.jpg)"
+        },
+        {
+          "id": "med-ayodhya-ram-ki-paidi",
+          "kind": "image",
+          "title": "Ram Ki Paidi Waterfront, Ayodhya",
+          "caption": "Ayodhya tourism waterfront infrastructure in Uttar Pradesh, part of the Ramayana Circuit examined under Swadesh Darshan audits.",
+          "url": "/media/cag/ram-ki-paidi-ayodhya.jpg",
+          "thumbnailUrl": "/media/cag/ram-ki-paidi-ayodhya.jpg",
+          "sourceName": "Wikimedia Commons",
+          "date": "2020-11-23",
+          "licenseOrAttribution": "CC BY-SA 4.0 — Photo by AyodhyaDiary via Wikimedia Commons (File:Ram ki Paidi.jpg)"
+        },
+        {
+          "id": "med-ayodhya-cag-pdf",
+          "kind": "document",
+          "title": "CAG Report No. 17 of 2023: Swadesh Darshan Scheme (PDF)",
+          "caption": "Official full-text CAG performance audit PDF covering Swadesh Darshan projects and Ayodhya Ramayana Circuit findings.",
+          "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-17,-2023,-Union-Government-068b175c1770a89.18136712.pdf",
+          "sourceName": "Comptroller and Auditor General of India (cag.gov.in)",
+          "date": "2023-08-09",
+          "licenseOrAttribution": "Official Public Record — Comptroller and Auditor General of India"
+        }
+      ],
+      "tags": [
+        "Swadesh Darshan",
+        "Ayodhya",
+        "Ramayana Circuit",
+        "Guptar Ghat",
+        "UPRNN",
+        "CAG Report 17 of 2023",
+        "Ministry of Tourism"
+      ]
+    },
+    {
+      "id": "udan-regional-connectivity-sustainability-audit",
+      "domain": "cag-infrastructure",
+      "title": "UDAN Regional Connectivity Scheme Viability & Route Attrition Audit",
+      "subtitle": "CAG Report No. 22 of 2023 found 52% of awarded routes never commenced and only 7% sustained past 3-year VGF; Cabinet approved ₹28,840 Cr Modified UDAN in March 2026",
+      "period": "2017–2026",
+      "locationOrScope": "Pan-India Regional Airports & RCS Corridors (774 Awarded Routes up to UDAN-3)",
+      "legalStatus": "CAG Audit Tabled",
+      "amountDisputedOrInvolved": "403 of 774 routes (52%) failed to commence; 54 routes (7%) sustained beyond 3-year VGF (CAG Report No. 22 of 2023); ₹28,840 Cr Modified UDAN outlay approved Mar 2026",
+      "summary": "Tabled in Parliament on 10 August 2023, CAG Report No. 22 of 2023 evaluated the Ministry of Civil Aviation's flagship Regional Connectivity Scheme – UDAN (Ude Desh Ka Aam Naagrik) across rounds UDAN-1 to UDAN-3. The compliance audit found that out of 774 awarded routes, 403 (52%) never commenced operations; of the 371 routes that launched, only 112 (30%) completed the 3-year Viability Gap Funding (VGF) period, and just 54 routes (7% of awarded total) across 17 airports remained operational once subsidies expired (as of March 2023). The Ministry defended UDAN as enabling over 13 million regional passengers and re-bidding failed routes under rounds 4.1–5.4, culminating in the Union Cabinet approving 'Modified UDAN' on 25 March 2026 with a ₹28,840 crore 10-year outlay—a move *The Hindu* editorial cautioned still left underlying commercial viability concerns unresolved.",
+      "primaryFindings": [
+        "CAG Report No. 22 of 2023 (tabled 10 August 2023) found that 403 out of 774 awarded routes (52%) up to UDAN-3 failed to commence flights at all.",
+        "Among the 371 routes that commenced operations, only 112 (30%) completed the full three-year VGF concession period, with widespread premature discontinuations.",
+        "Only 54 routes—just 7% of the 774 awarded routes—connecting 17 RCS airports sustained commercial operations beyond the 3-year subsidy period as of March 2023.",
+        "Audit flagged deficiencies in demand assessment during route bidding, delays in regional airport readiness, gaps in tracking Regional Air Connectivity Fund (RCF) levies and VGF disbursements, and lack of independent verification that subsidized RCS seats were transparently available to ordinary passengers."
+      ],
+      "officialResponseAndDefense": "Civil Aviation Minister Jyotiraditya Scindia defended UDAN by calling the outcome 'a glass three-fourths full,' arguing VGF was essential to overcome initial market failure, connect Tier-2/Tier-3 cities, and enable over 13 million air journeys. In subsequent parliamentary replies, the Ministry highlighted active cancellation and re-bidding of non-performing routes across UDAN 4.1–5.4 alongside NITI Aayog DMEO evaluations citing lower regional airfares and consumer surplus. On 25 March 2026, the Union Cabinet approved Modified UDAN (FY 2026–27 to FY 2035–36) with a ₹28,840 crore budgetary outlay—including ₹12,159 crore capex to develop 100 airports and ₹2,577 crore for 3-year capped O&M support (₹3.06 crore/year per airport and ₹0.90 crore/year per heliport/water aerodrome).",
+      "whyUnderReportedOrObscured": "Successive headline launches of new UDAN bidding rounds (UDAN 5.0–5.4) and terminal inaugurations overshadowed low multi-year route retention rates until CAG's 7% post-VGF survival metric crystallized the structural viability gap—and even then, policy redesign extended public O&M subsidies under Modified UDAN.",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "Civil Aviation Ministry statements and Cabinet releases framed UDAN and Modified UDAN (₹28,840 Cr) as transformative 'Viksit Bharat' democratization of air travel connecting underserved cities.",
+        "mainstreamOutletsOrStatements": "Minister Jyotiraditya Scindia defense (2023) and Union Cabinet PIB release on Modified UDAN (25 Mar 2026).",
+        "primaryRecordOrIndependentFinding": "CAG Report No. 22 of 2023 and CNBC-TV18 / The Hindu analyses documented that 52% of awarded UDAN-1 to UDAN-3 routes never launched and only 7% survived past the 3-year VGF subsidy window, questioning permanent fiscal dependence.",
+        "independentSourceIds": [
+          "src-udan-cag-details",
+          "src-udan-cag-pdf",
+          "src-udan-cag-pr",
+          "src-udan-cnbc-video",
+          "src-udan-hindu-editorial"
+        ],
+        "officialSourceIds": [
+          "src-udan-pib-modified-2026"
+        ],
+        "framingGapSummary": "Government messaging highlighted aggregate passenger counts and cumulative airport openings, whereas the CAG compliance audit and 2026 editorial scrutiny focused on route attrition once VGF subsidies expired and the recurring public O&M cost burden."
+      },
+      "timeline": [
+        {
+          "date": "2017-04-27",
+          "title": "First UDAN flight flagged off from Shimla Airport",
+          "description": "Inaugural Regional Connectivity Scheme flight operates on the Shimla–Delhi sector under UDAN-1.",
+          "sourceId": "src-udan-cag-pdf"
+        },
+        {
+          "date": "2023-08-10",
+          "title": "CAG Report No. 22 of 2023 tabled in Parliament",
+          "description": "CAG tables compliance audit on RCS-UDAN showing 403 of 774 routes never commenced and only 54 routes (7%) sustained past 3-year VGF.",
+          "sourceId": "src-udan-cag-details"
+        },
+        {
+          "date": "2023-08-21",
+          "title": "CNBC-TV18 examines 7% UDAN route survival finding",
+          "description": "Business broadcast reviews CAG's UDAN findings alongside Civil Aviation Ministry defenses on regional connectivity demand.",
+          "sourceId": "src-udan-cnbc-video"
+        },
+        {
+          "date": "2026-03-25",
+          "title": "Union Cabinet approves ₹28,840 Cr Modified UDAN",
+          "description": "Cabinet approves Modified UDAN for FY 2026–27 to FY 2035–36 including ₹12,159 Cr capex for 100 airports and ₹2,577 Cr in capped 3-year O&M support.",
+          "sourceId": "src-udan-pib-modified-2026"
+        },
+        {
+          "date": "2026-03-30",
+          "title": "The Hindu editorial flags persistent UDAN viability gaps",
+          "description": "Editorial notes India's regional aviation remains structurally fragile with unresolved route-sustainability issues since the 2023 CAG audit.",
+          "sourceId": "src-udan-hindu-editorial"
+        }
+      ],
+      "entityIds": [
+        "cag",
+        "ministry-of-civil-aviation",
+        "airports-authority-of-india",
+        "udan-scheme",
+        "jyotiraditya-scindia",
+        "parliament-india",
+        "the-hindu",
+        "pib"
+      ],
+      "sources": [
+        {
+          "id": "src-udan-cag-details",
+          "title": "Report No. 22 of 2023 – Compliance Audit on Regional Connectivity Scheme – UDAN",
+          "publisher": "Comptroller and Auditor General of India (CAG)",
+          "date": "2023-08-10",
+          "type": "primary_audit",
+          "url": "https://cag.gov.in/en/audit-report/details/119178",
+          "excerpt": "Compliance audit of Ministry of Civil Aviation's RCS-UDAN scheme tabled in Parliament on 10 August 2023."
+        },
+        {
+          "id": "src-udan-cag-pdf",
+          "title": "CAG Report No. 22 of 2023 Full Audit Report: RCS – UDAN (English PDF)",
+          "publisher": "Comptroller and Auditor General of India (CAG)",
+          "date": "2023-08-10",
+          "type": "primary_audit",
+          "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.22-English-064d5dc4be9bf67.48739275.pdf",
+          "excerpt": "Full audit report detailing 774 awarded routes, 403 non-starters (52%), 112 completing 3-year VGF, and 54 routes (7%) sustained post-concession across 17 airports."
+        },
+        {
+          "id": "src-udan-cag-pr",
+          "title": "CAG Press Release on Audit Report No. 22 of 2023 (RCS – UDAN)",
+          "publisher": "Comptroller and Auditor General of India (CAG)",
+          "date": "2023-08-10",
+          "type": "primary_audit",
+          "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/PressRelease/PR-PR-PRESS-RELEASE-ON-AUDIT-REPORT-NO-22-ENGLISH-064d5b80dd60133-78089914-064e83d7deadeb5-12374333.pdf",
+          "excerpt": "Official CAG press brief summarizing key compliance findings on UDAN route commencement, VGF sustainability, and airport readiness."
+        },
+        {
+          "id": "src-udan-cnbc-video",
+          "title": "CAG Report: Only 7% Of UDAN Routes Are Operational | Business 360",
+          "publisher": "CNBC-TV18",
+          "date": "2023-08-21",
+          "type": "investigative_report",
+          "url": "https://www.youtube.com/watch?v=qOY5gey5fUE",
+          "excerpt": "CNBC-TV18 report breaking down the CAG finding that only 54 of 774 awarded UDAN routes sustained operations after 3-year VGF expiry."
+        },
+        {
+          "id": "src-udan-pib-modified-2026",
+          "title": "Cabinet approves Regional Connectivity Scheme – Modified UDAN with a total outlay of Rs.28,840 crore",
+          "publisher": "Press Information Bureau (Union Cabinet)",
+          "date": "2026-03-25",
+          "type": "official_rebuttal",
+          "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2245096",
+          "excerpt": "Union Cabinet approved Modified UDAN (FY 2026–27 to FY 2035–36) with ₹28,840 Cr outlay, including ₹12,159 Cr capex for 100 airports and ₹2,577 Cr O&M support."
+        },
+        {
+          "id": "src-udan-hindu-editorial",
+          "title": "On a wing: On the Modified UDAN scheme",
+          "publisher": "The Hindu",
+          "date": "2026-03-30",
+          "type": "investigative_report",
+          "url": "https://www.thehindu.com/opinion/editorial/on-a-wing-on-the-modified-udan-scheme/article70799557.ece",
+          "excerpt": "Editorial analyzing Modified UDAN's ₹28,840 Cr commitment and noting persistent structural viability vulnerabilities highlighted since the 2023 CAG audit."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-udan-shimla-airport",
+          "kind": "image",
+          "title": "Shimla Airport (Jubbarhatti) – First UDAN Route Terminal",
+          "caption": "Shimla Airport (Jubbarhatti), where India's first UDAN regional flight launched in April 2017 and one of the RCS airports reviewed in CAG Report No. 22 of 2023.",
+          "url": "/media/cag/shimla-airport-udan.jpg",
+          "thumbnailUrl": "/media/cag/shimla-airport-udan.jpg",
+          "sourceName": "Wikimedia Commons",
+          "date": "2017-04-27",
+          "licenseOrAttribution": "CC BY-SA 3.0 — Photo by Betelgeuse via Wikimedia Commons (File:Shimla airport JubbarHatti.JPG)"
+        },
+        {
+          "id": "med-udan-cag-pdf",
+          "kind": "document",
+          "title": "CAG Report No. 22 of 2023: Regional Connectivity Scheme – UDAN (PDF)",
+          "caption": "Official full-text CAG compliance audit PDF detailing UDAN-1 to UDAN-3 route attrition and VGF management.",
+          "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.22-English-064d5dc4be9bf67.48739275.pdf",
+          "sourceName": "Comptroller and Auditor General of India (cag.gov.in)",
+          "date": "2023-08-10",
+          "licenseOrAttribution": "Official Public Record — Comptroller and Auditor General of India"
+        },
+        {
+          "id": "med-udan-cag-pr",
+          "kind": "document",
+          "title": "CAG Official Press Release on Report No. 22 of 2023 (PDF)",
+          "caption": "Official CAG summary brief on the UDAN Regional Connectivity Scheme compliance audit.",
+          "url": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/PressRelease/PR-PR-PRESS-RELEASE-ON-AUDIT-REPORT-NO-22-ENGLISH-064d5b80dd60133-78089914-064e83d7deadeb5-12374333.pdf",
+          "sourceName": "Comptroller and Auditor General of India (cag.gov.in)",
+          "date": "2023-08-10",
+          "licenseOrAttribution": "Official Public Record — Comptroller and Auditor General of India"
+        },
+        {
+          "id": "med-udan-cnbc-vid",
+          "kind": "video",
+          "title": "CNBC-TV18 Report: Only 7% of UDAN Routes Sustained Operations",
+          "caption": "Broadcast breakdown of CAG Report No. 22 of 2023 findings on UDAN route attrition after Viability Gap Funding.",
+          "url": "https://www.youtube.com/watch?v=qOY5gey5fUE",
+          "thumbnailUrl": "https://i.ytimg.com/vi/qOY5gey5fUE/hqdefault.jpg",
+          "sourceName": "CNBC-TV18 (YouTube)",
+          "date": "2023-08-21",
+          "licenseOrAttribution": "Embedded / External Broadcast Link — CNBC-TV18 YouTube Channel"
+        }
+      ],
+      "tags": [
+        "UDAN",
+        "Regional Connectivity",
+        "Viability Gap Funding",
+        "CAG Report 22 of 2023",
+        "Ministry of Civil Aviation",
+        "AAI",
+        "Modified UDAN 2026"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "cag",
+      "name": "Comptroller and Auditor General of India (CAG)",
+      "type": "court_or_audit",
+      "roleSummary": "Constitutional audit authority (Article 148) that tabled Reports 7, 11, 17, 19, and 22 of 2023 in Parliament examining public infrastructure and welfare expenditures."
+    },
+    {
+      "id": "parliament-india",
+      "name": "Parliament of India",
+      "type": "court_or_audit",
+      "roleSummary": "Legislative institution before which all Union CAG audit reports are tabled under Article 151 and referred to parliamentary committees."
+    },
+    {
+      "id": "public-accounts-committee",
+      "name": "Public Accounts Committee (PAC)",
+      "type": "court_or_audit",
+      "roleSummary": "Premier parliamentary financial oversight panel examining CAG reports, summoning NHAI/ministries, and issuing reform recommendations."
+    },
+    {
+      "id": "k-c-venugopal",
+      "name": "K. C. Venugopal",
+      "type": "person",
+      "roleSummary": "Chairperson of the Public Accounts Committee (PAC) overseeing 2024–2026 hearings on Bharatmala delays, highway user fees, and DPR consultation reforms."
+    },
+    {
+      "id": "k-sanjay-murthy",
+      "name": "K. Sanjay Murthy",
+      "type": "person",
+      "roleSummary": "15th Comptroller and Auditor General of India (assumed office November 21, 2024)."
+    },
+    {
+      "id": "morth",
+      "name": "Ministry of Road Transport and Highways (MoRTH)",
+      "type": "ministry",
+      "roleSummary": "Union ministry responsible for Bharatmala Pariyojana and Dwarka Expressway; contested CAG cost comparisons and issued 2026 DPR consultation guidelines."
+    },
+    {
+      "id": "nhai",
+      "name": "National Highways Authority of India (NHAI)",
+      "type": "agency",
+      "roleSummary": "Statutory highway agency audited in CAG Reports No. 19 and No. 7 of 2023 over Bharatmala costs, escrow monitoring, bidder eligibility, and Southern toll operations."
+    },
+    {
+      "id": "nitin-gadkari",
+      "name": "Nitin Gadkari",
+      "type": "person",
+      "roleSummary": "Union Minister of Road Transport and Highways who publicly contested CAG's Dwarka Expressway cost comparison and cited ~12% tender savings."
+    },
+    {
+      "id": "larsen-and-toubro",
+      "name": "Larsen & Toubro (L&T)",
+      "type": "company",
+      "roleSummary": "Major engineering conglomerate that executed Package IV and complex elevated/interchange stretches of the Dwarka Expressway under NHAI."
+    },
+    {
+      "id": "j-kumar-infraprojects",
+      "name": "J. Kumar Infraprojects",
+      "type": "company",
+      "roleSummary": "Infrastructure contractor awarded packages on the Delhi section of the Dwarka Expressway (NH-248BB) by NHAI."
+    },
+    {
+      "id": "dwarka-expressway",
+      "name": "Dwarka Expressway (NH-248BB)",
+      "type": "scheme_or_project",
+      "roleSummary": "29.06 km 14-lane urban expressway connecting Delhi and Gurugram whose ₹250.77 Cr/km civil cost sparked the August 2023 CAG–MoRTH dispute."
+    },
+    {
+      "id": "bharatmala-pariyojana",
+      "name": "Bharatmala Pariyojana (Phase-I)",
+      "type": "scheme_or_project",
+      "roleSummary": "Flagship 34,800 km national highway development program approved by CCEA in October 2017 at ₹5,35,000 Cr and audited in CAG Report No. 19 of 2023."
+    },
+    {
+      "id": "mohfw",
+      "name": "Ministry of Health and Family Welfare (MoHFW)",
+      "type": "ministry",
+      "roleSummary": "Union ministry overseeing AB-PMJAY; issued PIB 'Myths Vs Facts' clarification explaining Aadhaar e-KYC and 3-day pre-authorization rules."
+    },
+    {
+      "id": "national-health-authority",
+      "name": "National Health Authority (NHA)",
+      "type": "agency",
+      "roleSummary": "Implementing apex body for Ayushman Bharat PM-JAY that transitioned from BIS to BIS 2.0 following CAG Report No. 11 of 2023."
+    },
+    {
+      "id": "ayushman-bharat-pmjay",
+      "name": "Ayushman Bharat – PM-JAY",
+      "type": "scheme_or_project",
+      "roleSummary": "National public health assurance scheme providing ₹5 lakh annual cover, audited in CAG Report No. 11 of 2023."
+    },
+    {
+      "id": "ministry-of-tourism",
+      "name": "Ministry of Tourism",
+      "type": "ministry",
+      "roleSummary": "Union ministry implementing Swadesh Darshan; formally adopted CAG Report No. 17 of 2023 findings in designing Swadesh Darshan 2.0."
+    },
+    {
+      "id": "swadesh-darshan-scheme",
+      "name": "Swadesh Darshan Scheme (SDS / SD 2.0)",
+      "type": "scheme_or_project",
+      "roleSummary": "Central tourism infrastructure scheme covering the Ayodhya Ramayana Circuit, revamped into destination-centric SD 2.0 following CAG Report No. 17 of 2023."
+    },
+    {
+      "id": "uprnn",
+      "name": "Uttar Pradesh Rajkiya Nirman Nigam (UPRNN)",
+      "type": "agency",
+      "roleSummary": "State executing agency flagged in CAG Report No. 17 of 2023 for accepting a reduced ₹1.86 Cr contractor performance guarantee in Ayodhya."
+    },
+    {
+      "id": "up-irrigation-department",
+      "name": "UP Irrigation Department",
+      "type": "agency",
+      "roleSummary": "State executing department cited in CAG Report No. 17 of 2023 for splitting Ayodhya Guptar Ghat works into 14 lots without comparative rate analysis."
+    },
+    {
+      "id": "ministry-of-civil-aviation",
+      "name": "Ministry of Civil Aviation (MoCA)",
+      "type": "ministry",
+      "roleSummary": "Union ministry administering RCS-UDAN; defended route connectivity impact and launched the ₹28,840 Cr Modified UDAN framework in 2026."
+    },
+    {
+      "id": "airports-authority-of-india",
+      "name": "Airports Authority of India (AAI)",
+      "type": "agency",
+      "roleSummary": "Implementing agency managing RCS airports, Viability Gap Funding disbursements, and regional aerodrome upgrades under UDAN."
+    },
+    {
+      "id": "udan-scheme",
+      "name": "Regional Connectivity Scheme – UDAN",
+      "type": "scheme_or_project",
+      "roleSummary": "Flagship regional aviation subsidy scheme audited in CAG Report No. 22 of 2023 and extended via Modified UDAN in March 2026."
+    },
+    {
+      "id": "jyotiraditya-scindia",
+      "name": "Jyotiraditya Scindia",
+      "type": "person",
+      "roleSummary": "Former Union Minister of Civil Aviation who defended UDAN's passenger reach in response to CAG's route attrition audit."
+    },
+    {
+      "id": "prs-legislative-research",
+      "name": "PRS Legislative Research",
+      "type": "media_outlet",
+      "roleSummary": "Non-partisan legislative research body that published analytical summaries of the 2023 CAG reports on Bharatmala and PM-JAY."
+    },
+    {
+      "id": "the-hindu",
+      "name": "The Hindu",
+      "type": "media_outlet",
+      "roleSummary": "National daily covering CAG audit findings, MoRTH rebuttals, PAC hearings, Modified UDAN, and the multi-year drop in tabled Union CAG reports."
+    },
+    {
+      "id": "indian-express",
+      "name": "The Indian Express",
+      "type": "media_outlet",
+      "roleSummary": "National daily reporting Ayodhya contractor findings, NH cost increases, PM-JAY 7.5 lakh mobile anomaly, and 6-year PM-JAY data follow-up."
+    },
+    {
+      "id": "scroll-in",
+      "name": "Scroll.in",
+      "type": "media_outlet",
+      "roleSummary": "Digital news publication reporting PM-JAY deceased-patient claims and the October 2023 transfers of IA&AS audit officials."
+    },
+    {
+      "id": "pib",
+      "name": "Press Information Bureau (PIB)",
+      "type": "agency",
+      "roleSummary": "Official Government of India communications agency issuing ministerial rebuttals (PM-JAY 'Myths Vs Facts'), Swadesh Darshan 2.0 adoption notes, and Cabinet UDAN releases."
+    }
+  ],
+  "links": [
+    {
+      "id": "cag-link-1",
+      "source": "cag",
+      "target": "dwarka-expressway-cost-escalation",
+      "relationship": "AUDITED_AND_TABLED",
+      "description": "CAG Report No. 19 of 2023 flagged ₹250.77 Cr/km civil construction cost vs ₹18.20 Cr/km CCEA baseline.",
+      "sourceUrl": "https://cag.gov.in/en/audit-report/details/119177"
+    },
+    {
+      "id": "cag-link-2",
+      "source": "morth",
+      "target": "dwarka-expressway-cost-escalation",
+      "relationship": "CONTESTED_AUDIT_FINDING",
+      "description": "MoRTH and Nitin Gadkari called CAG's comparison erroneous, citing 563 lane-km (₹9.35 Cr/lane-km) and ~12% bid savings.",
+      "sourceUrl": "https://www.thehindu.com/news/national/cag-report-on-dwarka-expressway-erroneous-says-highways-ministry-official/article67201929.ece"
+    },
+    {
+      "id": "cag-link-3",
+      "source": "larsen-and-toubro",
+      "target": "dwarka-expressway",
+      "relationship": "EXECUTED_CONSTRUCTION_PACKAGE",
+      "description": "Larsen & Toubro constructed major elevated and interchange packages on the Dwarka Expressway under NHAI.",
+      "sourceUrl": "https://cag.gov.in/en/audit-report/details/119177"
+    },
+    {
+      "id": "cag-link-4",
+      "source": "cag",
+      "target": "bharatmala-phase1-cost-overruns-escrow-tendering",
+      "relationship": "AUDITED_AND_TABLED",
+      "description": "CAG Reports No. 19 and No. 7 of 2023 flagged 158.24% outlay commitment, ₹3,598.52 Cr escrow diversion, and ₹132.05 Cr excess Southern tolls.",
+      "sourceUrl": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-19,-2023,-Union-Government-068b1756bd99986.27522696.pdf"
+    },
+    {
+      "id": "cag-link-5",
+      "source": "public-accounts-committee",
+      "target": "nhai",
+      "relationship": "EXAMINED_IN_HEARINGS",
+      "description": "PAC chaired by K.C. Venugopal questioned NHAI on Bharatmala delays, toll regulation, and DPR consultations (2025–2026).",
+      "sourceUrl": "https://www.thehindu.com/news/national/pac-questions-nhai-on-delay-in-bharatmala-project/article69299069.ece"
+    },
+    {
+      "id": "cag-link-6",
+      "source": "cag",
+      "target": "ayushman-bharat-pmjay-beneficiary-audit",
+      "relationship": "AUDITED_AND_TABLED",
+      "description": "CAG Report No. 11 of 2023 flagged 7.49 lakh beneficiaries on '9999999999' and ₹6.97 Cr in claims linked to deceased records.",
+      "sourceUrl": "https://d1jmc0u14z2tmp.cloudfront.net/uploads/download_audit_report/2023/Report-No.-11-of-2023_PA-on-PMJAY_English-PDF-A-064d22bab2b83b5.38721048.pdf"
+    },
+    {
+      "id": "cag-link-7",
+      "source": "national-health-authority",
+      "target": "ayushman-bharat-pmjay-beneficiary-audit",
+      "relationship": "CLARIFIED_AND_UPGRADED_BIS",
+      "description": "NHA and MoHFW clarified Aadhaar e-KYC governed eligibility, explained 3-day emergency pre-authorization, and deployed BIS 2.0.",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1949844"
+    },
+    {
+      "id": "cag-link-8",
+      "source": "cag",
+      "target": "swadesh-darshan-ayodhya-development-audit",
+      "relationship": "AUDITED_AND_TABLED",
+      "description": "CAG Report No. 17 of 2023 flagged ₹19.73 Cr undue contractor benefits and UPRNN/Irrigation lapses in Ayodhya.",
+      "sourceUrl": "https://cag.gov.in/en/audit-report/details/119135"
+    },
+    {
+      "id": "cag-link-9",
+      "source": "ministry-of-tourism",
+      "target": "swadesh-darshan-ayodhya-development-audit",
+      "relationship": "REFORMED_SCHEME_POST_AUDIT",
+      "description": "Ministry of Tourism adopted CAG Report No. 17 recommendations into Swadesh Darshan 2.0 with TSA tracking and standardized DPRs.",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2152159"
+    },
+    {
+      "id": "cag-link-10",
+      "source": "cag",
+      "target": "udan-regional-connectivity-sustainability-audit",
+      "relationship": "AUDITED_AND_TABLED",
+      "description": "CAG Report No. 22 of 2023 documented 52% non-commencement and 7% post-VGF survival across UDAN-1 to UDAN-3 routes.",
+      "sourceUrl": "https://cag.gov.in/en/audit-report/details/119178"
+    },
+    {
+      "id": "cag-link-11",
+      "source": "ministry-of-civil-aviation",
+      "target": "udan-regional-connectivity-sustainability-audit",
+      "relationship": "DEFENDED_AND_EXTENDED_SCHEME",
+      "description": "MoCA defended passenger reach and obtained ₹28,840 Cr Union Cabinet approval for Modified UDAN in March 2026.",
+      "sourceUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2245096"
+    },
+    {
+      "id": "cag-link-12",
+      "source": "parliament-india",
+      "target": "cag",
+      "relationship": "CONSTITUTIONAL_AUDIT_TABLING",
+      "description": "CAG submits Union audit reports to Parliament; annual tabled report counts fell from 40/year (2014–18) to 18 in 2023.",
+      "sourceUrl": "https://www.thehindu.com/data/data-number-of-cag-audits-on-union-govt-tabled-in-parliament-hits-a-low-in-2023/article67657227.ece"
+    }
+  ]
+}

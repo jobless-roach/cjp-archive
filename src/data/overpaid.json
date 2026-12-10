@@ -1,0 +1,1468 @@
+[
+ {
+  "id": "rafale-36-jets-per-aircraft-price",
+  "cat": "big",
+  "date": "2016-09",
+  "where": "Union, Ministry of Defence",
+  "item": "36 Rafale fighter jets",
+  "unit": "per aircraft",
+  "paid": 1670.7,
+  "paidText": "₹1,670.7 crore a jet, by the opposition's maths",
+  "benchmark": 526.1,
+  "benchmarkText": "₹526.1 crore a jet in the 2012 bid under UPA, by Congress's maths",
+  "scale": "crore",
+  "evidence": "allegation",
+  "disputed": true,
+  "caseId": "rafale-mediapart-sushen-gupta-french-probe",
+  "headline": "Rafale: ₹526 crore a jet or ₹1,670 crore?",
+  "summary": "India signed for 36 Rafale jets in September 2016 for about 7.87 billion euros, roughly ₹58,000 to ₹59,000 crore. Congress says the price per jet tripled against the 2012 bid. The government says the two deals are not like for like and keeps the per-jet price secret, citing its agreement with France.",
+  "theirSide": "The CAG said in February 2019 that the 2016 deal was 2.86% cheaper than the 2007 offer. It also found engineering support and logistics 6.54% costlier. Its report blacked out the prices.",
+  "outcome": "The Supreme Court refused a probe in December 2018 and rejected review pleas in November 2019. A French judge opened a corruption probe in June 2021.",
+  "sources": [
+   {
+    "outlet": "Scroll / Gulf News",
+    "title": "Latest on CAG report: Rafales '2.86% cheaper'",
+    "date": "2019-02-13",
+    "url": "https://gulfnews.com/world/asia/india/latest-on-cag-report-rafales-286-cheaper-1.1550059889802",
+    "type": "news"
+   },
+   {
+    "outlet": "Scroll",
+    "title": "Final Rafale deal was 2.9% cheaper than offer negotiated by UPA government, says CAG report",
+    "date": "2019-02-13",
+    "url": "https://scroll.in/latest/913094/scroll_in",
+    "type": "news"
+   },
+   {
+    "outlet": "Business Standard (IANS)",
+    "title": "NDA's Rafale deal 2.86% cheaper than UPA's: CAG",
+    "date": "2019-02-13",
+    "url": "https://www.business-standard.com/article/news-ians/cag-nda-s-rafale-deal-2-86-per-cent-cheaper-than-upa-s-119021300575_1.html",
+    "type": "news"
+   },
+   {
+    "outlet": "Scroll",
+    "title": "Rafale: Similar specifications but each jet 41% costlier in NDA deal than UPA's, reports The Hindu",
+    "date": "2019-01-18",
+    "url": "https://scroll.in/latest/909932/scroll_in",
+    "type": "news"
+   },
+   {
+    "outlet": "ThePrint",
+    "title": "Decoding the Rafale numbers: where Rahul Gandhi and Modi government went wrong",
+    "date": "2019-01-01",
+    "url": "https://theprint.in/opinion/decoding-the-rafale-numbers-where-rahul-gandhi-and-modi-government-went-wrong/174450",
+    "type": "factcheck"
+   },
+   {
+    "outlet": "Supreme Court of India",
+    "title": "Supreme Court judgment, Rafale petitions",
+    "date": "2018-12-14",
+    "url": "https://api.sci.gov.in/supremecourt/2018/32813/32813_2018_Judgement_14-Dec-2018.pdf",
+    "type": "court"
+   },
+   {
+    "outlet": "Scroll",
+    "title": "Rafale case: SC rejects review pleas for lack of merit, again dismisses plea for CBI inquiry",
+    "date": "2019-11-14",
+    "url": "https://scroll.in/latest/943639/scroll_in",
+    "type": "court"
+   },
+   {
+    "outlet": "Dawn",
+    "title": "French judge tasked with probing Rafale jet sale to India",
+    "date": "2021-06-15",
+    "url": "https://www.dawn.com/news/1632996",
+    "type": "news"
+   },
+   {
+    "outlet": "Scroll",
+    "title": "Rafale: French NGO filed complaint with National Financial Prosecutor's office, reports Mediapart",
+    "date": "2018-11-23",
+    "url": "https://scroll.in/latest/903271/scroll_in",
+    "type": "investigation"
+   }
+  ],
+  "benchmarkKind": "claim",
+  "benchmarkBulk": null
+ },
+ {
+  "id": "g20-delhi-2023-spending",
+  "cat": "publicity",
+  "date": "2023-09",
+  "where": "Union and Delhi",
+  "item": "G20 summit, Delhi",
+  "unit": "total",
+  "paid": 4100,
+  "paidText": "₹4,100 crore spent in Delhi before the summit",
+  "benchmark": 990,
+  "benchmarkText": "₹990 crore in the 2023-24 budget for the G20 presidency",
+  "scale": "crore",
+  "evidence": "govt",
+  "disputed": true,
+  "headline": "G20: ₹990 crore budgeted, ₹4,100 crore spent",
+  "summary": "A document posted by minister Meenakshi Lekhi put spending in Delhi before the G20 summit at over ₹4,100 crore, mostly on roads, lights, security and footpaths. The budget line for the G20 presidency was ₹990 crore.",
+  "theirSide": "PIB called the comparison misleading. It said the Bharat Mandapam venue is a permanent asset built outside the G20 budget.",
+  "outcome": "No audit of the gap has been published.",
+  "sources": [
+   {
+    "outlet": "Outlook Business",
+    "title": "G20 budget: how much has India spent on hosting the G20 summit in Delhi",
+    "date": "",
+    "url": "https://www.outlookbusiness.com/news/g20-budget-how-much-has-india-spent-on-hosting-the-g20-summit-in-delhi",
+    "type": "news"
+   },
+   {
+    "outlet": "Telangana Today",
+    "title": "BJP govt spent Rs 4100cr for G20 summit, says Congress",
+    "date": "",
+    "url": "https://telanganatoday.com/bjp-govt-spent-rs-4100cr-for-g20-summit-says-congress",
+    "type": "news"
+   },
+   {
+    "outlet": "Outlook India",
+    "title": "Misleading: Centre's PIB refutes opposition's claims of overspending on G20 summit in Delhi",
+    "date": "",
+    "url": "https://www.outlookindia.com/national/-misleading-centre-s-pib-refutes-opposition-s-claims-of-overspending-on-g20-summit-in-delhi-news-317309",
+    "type": "govt"
+   }
+  ],
+  "benchmarkKind": "approved",
+  "benchmarkBulk": null
+ },
+ {
+  "id": "mumbai-ahmedabad-bullet-train-cost-rise",
+  "cat": "big",
+  "date": "2026-10",
+  "where": "Union, Ministry of Railways",
+  "item": "Mumbai-Ahmedabad bullet train",
+  "unit": "total",
+  "paid": 200000,
+  "paidText": "About ₹2 lakh crore, revised estimate",
+  "benchmark": 108000,
+  "benchmarkText": "About ₹1.08 lakh crore, original estimate",
+  "scale": "crore",
+  "evidence": "govt",
+  "disputed": false,
+  "headline": "Bullet train cost nearly doubled",
+  "summary": "The original estimate for the 508 km line was about ₹1.08 lakh crore. Reports in October 2026 put the revised estimate near ₹2 lakh crore. Delays in land, clearances and Covid drove most of the rise, per the reports.",
+  "theirSide": "Cost revisions are normal for large projects, and the first estimate was preliminary, officials have said.",
+  "outcome": "The revised estimate was headed to the Cabinet in the latest reports. The Railways may absorb about ₹90,000 crore of it.",
+  "sources": [
+   {
+    "outlet": "Business Today",
+    "title": "Rs 1.08 lakh crore to Rs 2 lakh crore: why India's bullet train costs have surged",
+    "date": "2026-10-25",
+    "url": "https://www.businesstoday.in/india/story/rs1-08-lakh-crore-to-rs2-lakh-crore-why-indias-bullet-train-costs-have-surged-563453-2026-10-25",
+    "type": "news"
+   },
+   {
+    "outlet": "The Wire",
+    "title": "At Rs 2 lakh crore, cost of the Ahmedabad-Mumbai bullet train has nearly doubled its original estimate",
+    "date": "2026-10-24",
+    "url": "https://thewire.in/government/at-rs-2-lakh-crore-cost-of-the-ahmedabad-mumbai-bullet-train-has-nearly-doubled-its-original-estimate",
+    "type": "news"
+   }
+  ],
+  "benchmarkKind": "approved",
+  "benchmarkBulk": null
+ },
+ {
+  "id": "dwarka-expressway-per-km-cag-2023",
+  "cat": "roads",
+  "date": "2023-08",
+  "where": "Union, NHAI",
+  "item": "Dwarka Expressway, 29 km",
+  "unit": "per km",
+  "paid": 250.77,
+  "paidText": "₹250.77 crore a km, sanctioned",
+  "benchmark": 18.2,
+  "benchmarkText": "₹18.20 crore a km, the approved norm",
+  "scale": "crore",
+  "evidence": "cag",
+  "disputed": true,
+  "caseId": "dwarka-expressway-rs-250-crore-per-km-cag",
+  "headline": "₹250 crore a km against ₹18 crore approved",
+  "summary": "The CAG's audit of Bharatmala Phase I, tabled on 10 August 2023, found the Dwarka Expressway sanctioned at ₹250.77 crore a km. The Cabinet's norm for the programme was ₹18.20 crore a km. The audit also said it was sanctioned without a detailed project report.",
+  "theirSide": "The road ministry called the comparison wrong. It said this was an eight-lane elevated road, and that contracts were awarded at about ₹182 crore a km, 12% below estimate.",
+  "outcome": "No recovery or penalty.",
+  "sources": [
+   {
+    "outlet": "ThePrint",
+    "title": "Oppn cries scam, govt says erroneous: What's in CAG report on Rs 250 cr/km Dwarka Expressway",
+    "date": "2023-08-14",
+    "url": "https://theprint.in/india/oppn-cries-scam-govt-says-erroneous-whats-in-cag-report-on-rs-250-cr-km-dwarka-expressway/1718639",
+    "type": "news"
+   },
+   {
+    "outlet": "Swarajya",
+    "title": "This expressway in Delhi costs 14 times more than the approved budget. Here's what the CAG found",
+    "date": "2023-08-14",
+    "url": "https://swarajyamag.com/infrastructure/this-expressway-in-delhi-costs-14-times-more-than-the-approved-budget-heres-what-the-cag-found",
+    "type": "news"
+   },
+   {
+    "outlet": "Business Standard (PTI)",
+    "title": "Govt saved 12% in cost in awarding Dwarka Expressway project: Report",
+    "date": "2023-08-16",
+    "url": "https://www.business-standard.com/india-news/govt-saved-12-cost-in-awarding-dwarka-experssway-project-report-123081600613_1.html",
+    "type": "news"
+   },
+   {
+    "outlet": "Comptroller and Auditor General of India",
+    "title": "CAG Press Release on Audit Report No. 19 (Bharatmala Pariyojana Phase-I)",
+    "date": "2023-08-10",
+    "url": "https://cag.gov.in/uploads/PressRelease/PR-PR-PRESS-RELEASE-ON-AUDIT-REPORT-NO-19-ENGLISH-064d5b601ef3ed6-18810489-064e83c8ccceda2-92720020.pdf",
+    "type": "cag"
+   }
+  ],
+  "benchmarkKind": "approved",
+  "benchmarkBulk": null
+ },
+ {
+  "id": "bharatmala-phase-1-cag-per-km",
+  "cat": "roads",
+  "date": "2023-08",
+  "where": "Union, Ministry of Road Transport",
+  "item": "Bharatmala Phase I highways",
+  "unit": "per km",
+  "paid": 32.17,
+  "paidText": "₹32.17 crore a km, sanctioned",
+  "benchmark": 15.37,
+  "benchmarkText": "₹15.37 crore a km, approved by the Cabinet",
+  "scale": "crore",
+  "evidence": "cag",
+  "disputed": true,
+  "caseId": "bharatmala-phase1-cost-overruns-escrow-cag",
+  "headline": "Highways sanctioned at twice the approved cost per km",
+  "summary": "CAG Report No. 19 of 2023 found Bharatmala Phase I sanctioned at ₹32.17 crore a km, against ₹15.37 crore a km in the Cabinet approval. The CAG linked the rise to scope changes and richer specifications. The two figures cover different lengths, so the comparison is approximate.",
+  "theirSide": "The ministry said the Cabinet approved only an overall outlay, not costs project by project.",
+  "outcome": "No recovery or penalty.",
+  "sources": [
+   {
+    "outlet": "Comptroller and Auditor General of India",
+    "title": "Press release on Audit Report No. 19 of 2023",
+    "date": "",
+    "url": "https://cag.gov.in/uploads/PressRelease/PR-PR-PRESS-RELEASE-ON-AUDIT-REPORT-NO-19-ENGLISH-064d5b601ef3ed6-18810489-064e83c8ccceda2-92720020.pdf",
+    "type": "cag"
+   },
+   {
+    "outlet": "PRS India",
+    "title": "CAG Summary: Implementation of Phase 1 of Bharatmala Pariyojana",
+    "date": "",
+    "url": "https://prsindia.org/policy/report-summaries/implementation-of-phase-1-of-bharatmala-pariyojana",
+    "type": "factcheck"
+   }
+  ],
+  "benchmarkKind": "approved",
+  "benchmarkBulk": null
+ },
+ {
+  "id": "mumbai-coastal-road-cag-escalation",
+  "cat": "roads",
+  "date": "2025-04",
+  "where": "Maharashtra, BMC",
+  "item": "Mumbai Coastal Road bridge span",
+  "unit": "extra cost",
+  "paid": null,
+  "paidText": "₹922 crore extra",
+  "benchmark": null,
+  "benchmarkText": "Cost before a 2023 design change",
+  "scale": "crore",
+  "evidence": "cag",
+  "disputed": true,
+  "extraCrore": 922,
+  "headline": "A design change added ₹922 crore to the Coastal Road",
+  "summary": "In 2023 the BMC widened a bridge span from 60 to 120 metres, which needed a costly bow-string design. A CAG draft report called the change unjustified and put the extra cost at ₹922 crore. The BMC was run by a state-appointed administrator at the time.",
+  "theirSide": "A BMC official said several parts of the draft report were not presented correctly.",
+  "outcome": "No recovery or penalty.",
+  "sources": [
+   {
+    "outlet": "Scroll.in",
+    "title": "CAG flags Rs 922 crore cost escalation in Mumbai Coastal Road due to 'unjustified' design change",
+    "date": "2025-04-12",
+    "url": "https://scroll.in/latest/1081278/cag-flags-rs-922-crore-cost-escalation-in-mumbai-coastal-road-due-to-unjustified-design-change",
+    "type": "news"
+   }
+  ],
+  "benchmarkKind": "earlier",
+  "benchmarkBulk": null
+ },
+ {
+  "id": "karnataka-ppe-kits-chinese-suppliers-2020",
+  "cat": "covid",
+  "date": "2020-04",
+  "where": "Karnataka, BJP government",
+  "item": "PPE kits from China",
+  "unit": "per kit",
+  "paid": 2117.53,
+  "paidText": "₹2,117.53 a kit",
+  "benchmark": 1444,
+  "benchmarkText": "₹400 to ₹1,444 a kit from Indian suppliers",
+  "scale": "rupees",
+  "evidence": "inquiry",
+  "disputed": false,
+  "caseId": "karnataka-covid-ppe-dcunha-commission",
+  "headline": "Chinese PPE kits at up to five times the Indian price",
+  "summary": "A commission under retired judge John Michael D'Cunha found Karnataka bought PPE kits from two Chinese firms at ₹2,117 a kit, while Indian suppliers charged ₹400 to ₹1,444. The state also spent ₹14.21 crore more to fly them in.",
+  "theirSide": "No reply from B.S. Yediyurappa or B. Sreeramulu appears in the coverage.",
+  "outcome": "The commission recommended prosecuting both. The state set up a Special Investigation Team.",
+  "sources": [
+   {
+    "outlet": "The News Minute",
+    "title": "Commission accuses Yediyurappa, Sreeramulu of bloating COVID supply deals, seeks prosecution",
+    "date": "2024-11-09",
+    "url": "https://www.thenewsminute.com/karnataka/commission-accuses-yediyurappa-sreeramulu-of-bloating-covid-supply-deals-seeks-prosecution",
+    "type": "news"
+   }
+  ],
+  "benchmarkKind": "other-buyer",
+  "benchmarkBulk": true,
+  "local": {
+   "outlet": "The News Minute",
+   "kind": "regional"
+  }
+ },
+ {
+  "id": "icmr-rapid-antibody-kits-2020",
+  "cat": "covid",
+  "date": "2020-04",
+  "where": "Union, ICMR",
+  "item": "Rapid antibody test kits",
+  "unit": "per test",
+  "paid": 600,
+  "paidText": "₹600 a test, plus GST",
+  "benchmark": 245,
+  "benchmarkText": "₹245 a test, the landed import price",
+  "scale": "rupees",
+  "evidence": "court",
+  "disputed": false,
+  "headline": "Covid test kits bought at a 145% markup",
+  "summary": "ICMR ordered 5 lakh rapid antibody kits in March 2020 at ₹600 a test. In a dispute between the importer and distributor, the Delhi High Court noted the kits landed in India at ₹245.",
+  "theirSide": "The Centre said ICMR had paid nothing for the kits.",
+  "outcome": "On 27 April 2020 the order was cancelled after the kits gave poor results.",
+  "sources": [
+   {
+    "outlet": "The Caravan",
+    "title": "Delhi HC exposes companies profiteering from COVID antibody test kits; ICMR cancels procurement order",
+    "date": "2020-04-26",
+    "url": "https://caravanmagazine.in/health/delhi-hc-exposes-companies-profiteering-from-covid-antibody-test-kits-icmr-cancels-procurement-order",
+    "type": "news"
+   }
+  ],
+  "benchmarkKind": "cost",
+  "benchmarkBulk": true
+ },
+ {
+  "id": "pm-cares-ventilators-allied-medical-2020",
+  "cat": "covid",
+  "date": "2020-07",
+  "where": "Union, Health Ministry (PM CARES)",
+  "item": "Ventilators",
+  "unit": "per ventilator",
+  "paid": 862000,
+  "paidText": "₹8.62 lakh each (Allied Medical)",
+  "benchmark": 166000,
+  "benchmarkText": "₹1.66 lakh each (AgVa), same RTI reply",
+  "scale": "rupees",
+  "evidence": "rti",
+  "disputed": true,
+  "caseId": "pm-cares-ventilators-faulty-agva-jyoti-cnc",
+  "headline": "Ventilators from ₹1.66 lakh to ₹8.62 lakh each",
+  "summary": "A Health Ministry RTI reply listed very different prices for ventilators bought with PM CARES money. The machines were not identical, and government panels questioned the cheaper AgVa units, so the gap alone does not prove waste.",
+  "theirSide": "The ministry said a technical committee approved three of six firms.",
+  "outcome": "Doctors in several states later reported PM CARES ventilators that did not work.",
+  "sources": [
+   {
+    "outlet": "The Week",
+    "title": "RTI query reveals wide variations in prices of PM-Cares ventilators",
+    "date": "2020-08-22",
+    "url": "https://www.theweek.in/news/india/2020/08/22/rti-query-reveals-wide-gap-price-ventilators-pmcares.amp.html",
+    "type": "news"
+   }
+  ],
+  "benchmarkKind": "other-buyer",
+  "benchmarkBulk": true
+ },
+ {
+  "id": "assam-ppe-kits-cm-wife-firm-2020",
+  "cat": "covid",
+  "date": "2020",
+  "where": "Assam, BJP government",
+  "item": "PPE kits",
+  "unit": "per kit",
+  "paid": 990,
+  "paidText": "₹990 a kit to a firm run by Himanta Sarma's wife",
+  "benchmark": 600,
+  "benchmarkText": "₹600 a kit from other suppliers",
+  "scale": "rupees",
+  "evidence": "allegation",
+  "disputed": true,
+  "caseId": "assam-ppe-himanta-wife-firm",
+  "headline": "PPE at ₹990 from the health minister's wife's firm",
+  "summary": "AAP's Manish Sisodia alleged in 2022 that Assam placed an urgent order for PPE kits at ₹990 each with JCB Industries, run by Himanta Biswa Sarma's wife, while others were paid ₹600. Sarma was health minister at the time. This is an allegation.",
+  "theirSide": "Sarma denied it. He said his wife donated about 1,500 kits and took no money.",
+  "outcome": "AAP filed a police complaint. No probe result has been reported.",
+  "sources": [
+   {
+    "outlet": "The Tribune",
+    "title": "AAP alleges scam in Assam PPE kit contracts; Sarma denies claim",
+    "date": "2022-06-04",
+    "url": "https://www.tribuneindia.com/news/nation/aap-alleges-scam-in-assam-ppe-kit-contracts-sarma-denies-claim-401039",
+    "type": "news"
+   }
+  ],
+  "benchmarkKind": "other-buyer",
+  "benchmarkBulk": true
+ },
+ {
+  "id": "up-oximeters-thermometers-sultanpur-2020",
+  "cat": "covid",
+  "date": "2020-09",
+  "where": "Uttar Pradesh, Sultanpur",
+  "item": "Covid kits (oximeter, thermometer)",
+  "unit": "per kit",
+  "paid": 9950,
+  "paidText": "₹9,950 a kit",
+  "benchmark": 2800,
+  "benchmarkText": "₹2,800 a kit, the state rate",
+  "scale": "rupees",
+  "evidence": "allegation",
+  "disputed": true,
+  "headline": "A BJP MLA said his district paid ₹9,950 for a ₹2,800 kit",
+  "summary": "BJP MLA Devmani Dwivedi wrote to the chief minister that Sultanpur bought Covid kits at ₹9,950 against a state rate of ₹2,800. The state set up a special team to check purchases of oximeters and thermometers.",
+  "theirSide": "The district said buying was urgent and decentralised, and that it stopped payments to vendors who overcharged.",
+  "outcome": "The SIT was given 10 days. Its findings were not published.",
+  "sources": [
+   {
+    "outlet": "The Week",
+    "title": "UP govt sets up SIT to probe procurement of thermometers and oximeters",
+    "date": "2020-09-10",
+    "url": "https://www.theweek.in/news/india/2020/09/10/UP-govt-sets-up-SIT-to-probe-procurement-of-thermometers-and-oximeters.html",
+    "type": "news"
+   }
+  ],
+  "benchmarkKind": "rate-list",
+  "benchmarkBulk": true
+ },
+ {
+  "id": "bihar-medical-waste-bin-15490-2026",
+  "cat": "small",
+  "date": "2026-08",
+  "where": "Bihar, NDA government (BMSICL)",
+  "item": "Bin for hospital waste",
+  "unit": "per bin",
+  "paid": 15490,
+  "paidText": "₹15,490 a bin",
+  "benchmark": 1500,
+  "benchmarkText": "About ₹1,500 for an ordinary bin, per an RTI comparison",
+  "scale": "rupees",
+  "evidence": "allegation",
+  "disputed": true,
+  "headline": "The ₹15,000 dustbin",
+  "summary": "The RJD said Bihar's health infrastructure corporation bought bins worth about ₹1,500 at ₹15,490 each. Officials said it is a 75-litre bin made for a microwave system that treats hospital waste, not a household dustbin.",
+  "theirSide": "Managing director Subrat Sen said the purchase was made under his predecessor and promised a written clarification.",
+  "outcome": "No inquiry has been announced.",
+  "sources": [
+   {
+    "outlet": "Oneindia",
+    "title": "Dustbin Scam In Bihar? Lalu Yadav's RJD Alleges Samrat Chaudhary Govt Bought 1,500 Bins For 15,000",
+    "date": "2026-08-17",
+    "url": "https://www.oneindia.com/patna/dustbin-scam-in-bihar-lalu-yadavs-rjd-alleges-samrat-chaudhary-govt-bought-1-500-bins-for-15-000-8178561.html",
+    "type": "news"
+   },
+   {
+    "outlet": "The Indian Awaaz",
+    "title": "Dustbin scam in Bihar: 10 times the market price or a specialised product?",
+    "date": "2026-08-12",
+    "url": "https://theindianawaaz.com/dustbin-scam-in-bihar-10-times-the-market-price-or-a-specialised-product/",
+    "type": "news"
+   }
+  ],
+  "benchmarkKind": "market",
+  "benchmarkBulk": false
+ },
+ {
+  "id": "mp-ulb-phenyl-led-gem-2026",
+  "cat": "small",
+  "date": "2026-10",
+  "where": "Madhya Pradesh, city bodies",
+  "item": "60-watt LED light",
+  "unit": "per light",
+  "paid": 11800,
+  "paidText": "₹11,800 in Bhopal",
+  "benchmark": 4000,
+  "benchmarkText": "About ₹4,000, the median, per Urban Development official Sanjay Dubey. Another city body paid ₹306.",
+  "scale": "rupees",
+  "evidence": "govt",
+  "disputed": false,
+  "headline": "₹11,800 for an LED light. Another town paid ₹306.",
+  "summary": "The state's own review of ₹1,134 crore of city purchases on the GeM portal found huge gaps. One body booked a bottle of phenyl at ₹33,500, another at ₹5. Dubey called the ₹11,800 light an extreme outlier. No one has published how the ₹4,000 median was worked out or from how many purchases.",
+  "theirSide": "The urban development department said purchases need not be at the lowest price.",
+  "outcome": "Action against 392 officials and 80 suppliers. Seven officials removed, about ₹3 to 4 crore recovered. Lokayukta police are investigating.",
+  "sources": [
+   {
+    "outlet": "Outlook India",
+    "title": "Madhya Pradesh Acts Against 392 Civic Officials In Rs 1,134 Crore Procurement Probe",
+    "date": "2026-10-26",
+    "url": "https://www.outlookindia.com/national/madhya-pradesh-acts-against-392-civic-officials-in-rs-1134-crore-procurement-probe",
+    "type": "news"
+   },
+   {
+    "outlet": "National Herald",
+    "title": "Phenyl at Rs 33,500, lights at Rs 11,800: inside MP's procurement scandal",
+    "date": "2026-10-31",
+    "url": "https://www.nationalheraldindia.com/national/madhya-pradesh-municipal-procurement-irregularities-ai-lokayukta",
+    "type": "news"
+   }
+  ],
+  "benchmarkKind": "median",
+  "benchmarkBulk": true
+ },
+ {
+  "id": "nagpur-nmc-exhaust-coolers-2017",
+  "cat": "small",
+  "date": "2017",
+  "where": "Maharashtra, Nagpur Municipal Corporation (BJP-run)",
+  "item": "120-litre air cooler",
+  "unit": "per cooler",
+  "paid": 79000,
+  "paidText": "₹79,000 a cooler",
+  "benchmark": 8496,
+  "benchmarkText": "₹8,496 market price, per RTI papers",
+  "scale": "rupees",
+  "evidence": "rti",
+  "disputed": true,
+  "headline": "A ₹79,000 cooler that sells for ₹8,500",
+  "summary": "RTI papers cited by a Congress corporator showed Nagpur's civic body bought 120-litre coolers at ₹79,000 each in 2017. A 40-litre model cost ₹59,000 against ₹8,024 in the market.",
+  "theirSide": "No reply from the corporation was reported.",
+  "outcome": "A seven-member inquiry was formed in December 2021. Its report has not been made public.",
+  "sources": [
+   {
+    "outlet": "Nagpur Today",
+    "title": "One more scam hits NMC: materials purchased at much higher prices than market value",
+    "date": "2021-12-29",
+    "url": "https://www.nagpurtoday.in/one-more-scam-hits-nmc-materials-purchased-at-much-higher-prices-than-market-value/",
+    "type": "news"
+   }
+  ],
+  "benchmarkKind": "market",
+  "benchmarkBulk": false,
+  "local": {
+   "outlet": "Nagpur Today",
+   "kind": "local"
+  }
+ },
+ {
+  "id": "nagpur-nmc-benches-12-crore-2022",
+  "cat": "small",
+  "date": "2022-05",
+  "where": "Maharashtra, Nagpur Municipal Corporation",
+  "item": "Park benches",
+  "unit": "total",
+  "paid": null,
+  "paidText": "₹11.9 crore for 17,562 benches",
+  "benchmark": null,
+  "benchmarkText": "Only 10,000 to 12,000 benches found installed",
+  "scale": "crore",
+  "evidence": "investigation",
+  "disputed": true,
+  "headline": "Paid for 17,500 benches. Found about 12,000.",
+  "summary": "Nagpur's civic body paid about ₹11.9 crore for benches over three years. Its own staff checked all 10 zones and found irregularities in almost every ward.",
+  "theirSide": "The municipal commissioner ordered a full probe.",
+  "outcome": "No final finding has been published.",
+  "sources": [
+   {
+    "outlet": "Nagpur Today",
+    "title": "Nasty act: Rs 12 crore benches scam comes to light in cash-starved NMC",
+    "date": "2022-05-20",
+    "url": "https://www.nagpurtoday.in/nasty-act-rs-12-crore-benches-scam-comes-to-light-in-cash-starved-nmc/",
+    "type": "news"
+   }
+  ],
+  "local": {
+   "outlet": "Nagpur Today",
+   "kind": "local"
+  }
+ },
+ {
+  "id": "haryana-mahendragarh-dustbins-2016",
+  "cat": "small",
+  "date": "2016-07",
+  "where": "Haryana, Mahendragarh panchayats",
+  "item": "Swachh Bharat dustbins",
+  "unit": "per dustbin",
+  "paid": 6200,
+  "paidText": "₹3,200 to ₹6,200 a dustbin",
+  "benchmark": null,
+  "benchmarkText": "₹1,350 to ₹3,000 above market, per the inquiry",
+  "scale": "rupees",
+  "evidence": "inquiry",
+  "disputed": false,
+  "headline": "Swachh Bharat dustbins at up to ₹6,200 each",
+  "summary": "136 village panchayats in Mahendragarh bought dustbins. A district inquiry found they paid ₹1,350 to ₹3,000 a bin above market. In three sampled villages, the survey found no dustbins at all.",
+  "theirSide": "No reply from the panchayats was reported.",
+  "outcome": "The inquiry asked for recovery from sarpanches and secretaries. No action was reported.",
+  "sources": [
+   {
+    "outlet": "The Tribune",
+    "title": "Dustbin scam surfaces in Mahendragarh",
+    "date": "2016-07-30",
+    "url": "https://www.tribuneindia.com/news/archive/features/dustbin-scam-surfaces-in-m-garh-273203",
+    "type": "news"
+   }
+  ],
+  "benchmarkKind": "market",
+  "benchmarkBulk": null,
+  "local": {
+   "outlet": "The Tribune",
+   "kind": "regional"
+  }
+ },
+ {
+  "id": "jhabua-sports-kits-schools-2022",
+  "cat": "small",
+  "date": "2022-03",
+  "where": "Madhya Pradesh, Jhabua schools",
+  "item": "School sports kits",
+  "unit": "per school",
+  "paid": 10000,
+  "paidText": "Up to ₹10,000 a middle school",
+  "benchmark": 2500,
+  "benchmarkText": "₹2,000 to ₹2,500, per parents and locals",
+  "scale": "rupees",
+  "evidence": "allegation",
+  "disputed": true,
+  "headline": "₹10,000 for a ₹2,500 school sports kit, parents said",
+  "summary": "Government schools in Jhabua were told they could spend up to ₹10,000 on sports kits. Parents said the kits supplied were worth about ₹2,500.",
+  "theirSide": "Officials said the amounts were upper limits, not fixed prices.",
+  "outcome": "The collector ordered an inquiry with a three-day deadline. No findings were published.",
+  "sources": [
+   {
+    "outlet": "Free Press Journal",
+    "title": "Meghnagar: Is sports equipment for schools overpriced? Collector orders an inquiry",
+    "date": "2022-03-16",
+    "url": "https://www.freepressjournal.in/amp/indore/meghnagar-is-sports-equipment-for-schools-overpriced-collector-orders-an-inquiry",
+    "type": "news"
+   }
+  ],
+  "benchmarkKind": "claim",
+  "benchmarkBulk": null,
+  "local": {
+   "outlet": "Free Press Journal",
+   "kind": "regional"
+  }
+ },
+ {
+  "id": "modi-selfie-booths-railway-stations",
+  "cat": "publicity",
+  "date": "2023-12",
+  "where": "Union, Central Railway",
+  "item": "Modi 3D selfie booths at stations",
+  "unit": "per booth",
+  "paid": 625000,
+  "paidText": "₹6.25 lakh a permanent booth",
+  "benchmark": null,
+  "benchmarkText": "No outside price published. A temporary booth was ₹1.25 lakh.",
+  "scale": "rupees",
+  "evidence": "rti",
+  "disputed": false,
+  "headline": "₹6.25 lakh for each Modi selfie booth",
+  "summary": "An RTI reply showed Central Railway paid up to ₹6.25 lakh for each permanent 3D selfie booth with Modi's picture, at 50 stations. Total spend was about ₹1.62 crore.",
+  "theirSide": "The railway said these were approved rates from the Central Bureau of Communication.",
+  "outcome": "The officer who answered the RTI was transferred, and the Railways tightened its RTI rules.",
+  "sources": [
+   {
+    "outlet": "BW Businessworld",
+    "title": "Indian Railway Spends Rs 6.25 Lakh On Each Selfie Booth Of PM Modi Across 50 Stations: RTI",
+    "date": "2023-12-27",
+    "url": "https://www.businessworld.in/article/indian-railway-spends-rs-625-lakh-on-each-selfie-booth-of-pm-modi-across-50-stations-rti--503666",
+    "type": "news"
+   },
+   {
+    "outlet": "Scroll",
+    "title": "Central Railway to spend Rs 1.62 crore on selfie points featuring PM Modi at stations",
+    "date": "",
+    "url": "https://scroll.in/latest/1061226/scroll_in",
+    "type": "news"
+   },
+   {
+    "outlet": "The Wire",
+    "title": "After row over PM selfie points, Railways tightens RTI norms",
+    "date": "",
+    "url": "https://thewire.in/government/after-row-over-pm-selfie-points-railways-tightens-rti-norms",
+    "type": "news"
+   }
+  ]
+ },
+ {
+  "id": "mahakal-lok-saptarishi-statues-ujjain",
+  "cat": "publicity",
+  "date": "2023-05",
+  "where": "Madhya Pradesh, Ujjain Smart City",
+  "item": "Saptarishi statues at Mahakal Lok",
+  "unit": "per statue",
+  "paid": 1020000,
+  "paidText": "₹10.2 lakh a statue, per Congress",
+  "benchmark": 300000,
+  "benchmarkText": "About ₹3 lakh, per Congress",
+  "scale": "rupees",
+  "evidence": "allegation",
+  "disputed": true,
+  "headline": "Statues blew over in a storm. Congress says they were overpriced.",
+  "summary": "Six of seven fibreglass Saptarishi statues at the Mahakal Lok corridor fell in a storm in May 2023, seven months after Modi opened it. Congress said each was bought at about three times its worth. No official audit has confirmed the prices.",
+  "theirSide": "Minister Bhupendra Singh denied corruption and said the contractor would replace the statues.",
+  "outcome": "The Lokayukta ordered an inquiry. No result has been published.",
+  "sources": [
+   {
+    "outlet": "Free Press Journal",
+    "title": "Bhopal: Lokayukta orders probe into falling down of idols in Mahakal Lok",
+    "date": "2023-06-01",
+    "url": "https://www.freepressjournal.in/amp/bhopal/bhopal-lokayukta-orders-probe-into-falling-down-of-idols-in-mahakal-lok",
+    "type": "news"
+   },
+   {
+    "outlet": "ThePrint",
+    "title": "Congress fires corruption salvo at MP BJP after squall topples Mahakal statues made of paper",
+    "date": "",
+    "url": "https://theprint.in/politics/congress-fires-corruption-salvo-at-mp-bjp-after-squall-topples-mahakal-statues-made-of-paper/1602907",
+    "type": "news"
+   }
+  ],
+  "benchmarkKind": "claim",
+  "benchmarkBulk": null,
+  "local": {
+   "outlet": "Free Press Journal",
+   "kind": "regional"
+  }
+ },
+ {
+  "id": "namaste-trump-ahmedabad-2020-cost",
+  "cat": "publicity",
+  "date": "2020-02",
+  "where": "Gujarat, BJP government",
+  "item": "Namaste Trump event",
+  "unit": "total",
+  "paid": 120,
+  "paidText": "₹80 to ₹120 crore, per opposition and press estimates",
+  "benchmark": 12.5,
+  "benchmarkText": "₹12.5 crore, the state's own figure (₹8 crore plus ₹4.5 crore)",
+  "scale": "crore",
+  "evidence": "allegation",
+  "disputed": true,
+  "headline": "A three-hour event: ₹12.5 crore or ₹120 crore?",
+  "summary": "Congress said Gujarat spent ₹120 crore on the three-hour Namaste Trump event in February 2020. Press estimates ran from ₹80 crore to ₹115 crore.",
+  "theirSide": "Chief Minister Vijay Rupani told the Assembly the state sanctioned ₹8 crore and the city spent ₹4.5 crore.",
+  "outcome": "No audit has settled the total.",
+  "sources": [
+   {
+    "outlet": "DeshGujarat",
+    "title": "Talk of Rs. 100 crore spent on Trump visit to Gujarat is all gas, says CM Rupani, shares actual figures",
+    "date": "2020-02-28",
+    "url": "https://deshgujarat.com/2020/02/28/rs-100-crore-expenditure-on-namaste-trump-a-falsehood-gujarat-govt-shares-actual-figures",
+    "type": "news"
+   },
+   {
+    "outlet": "Deccan Herald",
+    "title": "Why Rs 120 cr expense on 3 hour Trump visit, asks Congress",
+    "date": "",
+    "url": "https://www.deccanherald.com/india/why-rs-120-cr-expense-on-3-hour-trump-visit-asks-congress-806582.html",
+    "type": "news"
+   }
+  ],
+  "benchmarkKind": "official",
+  "benchmarkBulk": null,
+  "local": {
+   "outlet": "DeshGujarat",
+   "kind": "regional"
+  }
+ },
+ {
+  "id": "karnataka-keonics-tribal-computer-labs-cag",
+  "cat": "small",
+  "date": "2021-07",
+  "where": "Karnataka, Tribal Welfare Department via KEONICS",
+  "partyAtTime": "BJP (B S Yediyurappa, then Basavaraj Bommai from 28 July 2021)",
+  "item": "Computer lab for tribal schools",
+  "unit": "per lab",
+  "quantity": "40 labs",
+  "paid": 2415410,
+  "paidText": "₹24.15 lakh a lab",
+  "benchmark": 737111,
+  "benchmarkText": "₹7.37 lakh a lab, at MRP on the boxes, online prices and KEONICS's own rates",
+  "benchmarkKind": "market",
+  "benchmarkSource": "CAG Report No. 1 of 2025 (Karnataka SPSEs), Appendix 23",
+  "benchmarkBulk": false,
+  "paidIncludes": "installation, transport, one year of internet and room painting, which the CAG left at the price paid",
+  "scale": "rupees",
+  "evidence": "cag",
+  "disputed": false,
+  "headline": "A ₹1,990 router billed at ₹11,398 in tribal school labs",
+  "summary": "In July and August 2021 the Tribal Welfare Department ordered 40 computer labs through KEONICS. The CAG checked each item against the MRP printed on the box and online prices: a Wi-Fi router with a ₹1,990 MRP was billed at ₹11,398, anti-virus worth ₹6,960 at ₹76,700, and a CCTV set KEONICS itself sold for ₹53,454 at ₹6.72 lakh. Each lab cost ₹16.78 lakh more than its market value, ₹6.71 crore across 40 labs.",
+  "theirSide": "KEONICS could not explain to the auditors how it set its rates. The KEONICS vendors' association said the price covers software, a three-year warranty, transport and installation.",
+  "outcome": "The CAG put the extra cost of nine such purchases at ₹47.97 crore. In November 2023 IT minister Priyank Kharge said the findings would go to the Justice H N Nagmohan Das commission probing BJP-era contracts.",
+  "local": {
+   "outlet": "Deccan Herald",
+   "kind": "regional"
+  },
+  "sources": [
+   {
+    "title": "Report of the CAG on State Public Sector Enterprises for the period ended March 2023, Government of Karnataka (Report No. 1 of 2025), para 6.1.7.6 and Appendix 23",
+    "outlet": "CAG",
+    "date": "2025",
+    "url": "https://cag.gov.in/uploads/download_audit_report/2023/SPSE-Report-for-the-period-ending-2023-Karnataka-067e82844099fb0.83214280.pdf",
+    "type": "cag"
+   },
+   {
+    "title": "Keonics saw Rs 500-crore scam during BJP rule: Priyank Kharge",
+    "outlet": "Deccan Herald",
+    "date": "2023-11-10",
+    "url": "https://www.deccanherald.com/india/karnataka/keonics-saw-rs-500-crore-scam-during-bjp-rule-priyank-kharge-2764824",
+    "type": "news"
+   }
+  ]
+ },
+ {
+  "id": "vadodara-fire-dept-gem-kit-2025",
+  "cat": "small",
+  "date": "2025",
+  "where": "Gujarat, Vadodara Municipal Corporation",
+  "partyAtTime": "BJP (VMC council and state government)",
+  "item": "Flood rescue kit",
+  "unit": "per piece",
+  "quantity": "16 of each; ₹3.17 crore order in all",
+  "paid": 3639.71,
+  "paidText": "₹3,639.71 each for a pocket knife, a gas lighter or a mosquito net. ₹3,238.73 a whistle.",
+  "benchmark": null,
+  "benchmarkText": "No market price published. The commissioner said some prices were \"evidently inflated\".",
+  "scale": "rupees",
+  "evidence": "govt",
+  "disputed": false,
+  "headline": "₹3,639 for a pocket knife, and the same for a lighter",
+  "summary": "Vadodara's fire department bought flood rescue gear worth ₹3.17 crore on the government's own GeM portal. Pocket knives, gas lighters and mosquito nets were all billed at the same ₹3,639.71 each, whistles at ₹3,238.73 and rucksacks at ₹10,919. An inspection agency, the audit wing and the standing committee had all passed it.",
+  "theirSide": "Commissioner Arun Mahesh Babu said some prices were evidently inflated and the civic body would issue new buying rules.",
+  "outcome": "In August 2025 the corporation suspended three officials, including the chief fire officer. A departmental inquiry was still open when this was reported.",
+  "local": {
+   "outlet": "DeshGujarat",
+   "kind": "regional"
+  },
+  "sources": [
+   {
+    "title": "VMC suspends three fire dept officials, including Chief Fire Officer",
+    "outlet": "DeshGujarat",
+    "date": "2025-08-06",
+    "url": "https://deshgujarat.com/2025/08/06/vmc-suspends-three-fire-dept-officials-including-chief-fire-officer/",
+    "type": "news"
+   }
+  ],
+  "paidIncludes": ""
+ },
+ {
+  "id": "himachal-ayurveda-glucometers-gem-2019",
+  "cat": "health",
+  "date": "2019-03",
+  "where": "Himachal Pradesh, Ayurveda Department",
+  "partyAtTime": "BJP (Jai Ram Thakur government)",
+  "item": "Accu-Chek sugar meters",
+  "unit": "per meter",
+  "quantity": "700 meters",
+  "paid": 4100,
+  "paidText": "₹4,100 a meter, bought on GeM",
+  "benchmark": 1599,
+  "benchmarkText": "₹1,599, the MRP. Amazon and Flipkart sold it for about ₹1,300.",
+  "benchmarkKind": "market",
+  "benchmarkBulk": false,
+  "scale": "rupees",
+  "evidence": "govt",
+  "disputed": false,
+  "headline": "A ₹1,599 sugar meter, bought for ₹4,100 on the government portal",
+  "summary": "In March 2019 a purchase committee of Himachal's Ayurveda Department ordered 700 Accu-Chek blood sugar meters on GeM, the government's own online market, at ₹4,100 each. The printed MRP was ₹1,599. In a letter to the Centre the state said the supplier had quoted above MRP, which broke a GeM rule of a 10% discount on MRP.",
+  "theirSide": "Ayurveda director Sanjeev Bhatnagar said the officials should have surveyed the market even when buying on GeM, as the meter sold for under ₹1,500.",
+  "outcome": "Three officials of the purchase committee, including a deputy director, were suspended, and the state wrote to the Centre to take it up with GeM.",
+  "sources": [
+   {
+    "title": "Sugar testing kits snowball into major scam, courtesy government's e-portal (IANS)",
+    "outlet": "National Herald (IANS)",
+    "date": "2019-07-02",
+    "url": "https://www.nationalheraldindia.com/national/sugar-testing-kits-snowball-into-major-scam-courtesy-governments-e-portal",
+    "type": "news"
+   }
+  ],
+  "paidIncludes": ""
+ },
+ {
+  "id": "ner-gorakhpur-9w-led-lights-cag",
+  "cat": "small",
+  "date": "2019-08",
+  "where": "Union, North Eastern Railway, Gorakhpur",
+  "partyAtTime": "Union (NDA)",
+  "item": "9-watt LED tubes for coaches",
+  "unit": "per light",
+  "quantity": "33,850 lights",
+  "paid": 891.52,
+  "paidText": "₹891.52 a light, on a single bid",
+  "benchmark": 135.8,
+  "benchmarkText": "₹135.80, what the same supplier charged South Eastern Railway in May 2018",
+  "benchmarkKind": "other-buyer",
+  "benchmarkSource": "CAG Report No. 4 of 2024 (Railways), Table 4.8",
+  "benchmarkBulk": true,
+  "scale": "rupees",
+  "evidence": "cag",
+  "disputed": false,
+  "headline": "Railways paid ₹891 for a light the same firm sold for ₹136",
+  "summary": "In August 2019 North Eastern Railway gave a ₹8.24 crore lighting contract to the only bidder. It paid ₹891.52 each for 33,850 nine-watt LED tubes that the same firm had supplied to another railway zone for ₹135.80, and its own stores had bought the same item for ₹170 in 2018. The CAG put the extra cost at ₹6.05 crore.",
+  "theirSide": "North Eastern Railway said the lights had to come from sources approved by the Integral Coach Factory. The CAG noted the contractor itself was not on that approved list.",
+  "outcome": "The CAG asked for responsibility to be fixed. The railway ministry had not replied by December 2023.",
+  "sources": [
+   {
+    "title": "Report No. 4 of 2024, Union Government (Railways), para 4.8 and Table 4.8",
+    "outlet": "CAG",
+    "date": "2024",
+    "url": "https://cag.gov.in/uploads/download_audit_report/2024/Report-No.-4-of-2024,-Union-Government(Railways)-digitally-signed-066b5eb7fb4f478.11248038.pdf",
+    "type": "cag"
+   }
+  ],
+  "paidIncludes": ""
+ },
+ {
+  "id": "cghs-rosuvastatin-local-chemist-cag",
+  "cat": "health",
+  "date": "2020",
+  "where": "Union, Central Government Health Scheme (CGHS)",
+  "partyAtTime": "Union (NDA)",
+  "item": "Rosuvastatin, a cholesterol tablet",
+  "unit": "per tablet",
+  "paid": 24.02,
+  "paidText": "₹24.02 a tablet, branded, from a local chemist after discount",
+  "benchmark": 0.89,
+  "benchmarkText": "₹0.89 a tablet, the government rate contract price for the same generic",
+  "benchmarkKind": "rate-list",
+  "benchmarkSource": "CAG Report No. 17 of 2022, footnote 10",
+  "benchmarkBulk": true,
+  "scale": "rupees",
+  "evidence": "cag",
+  "disputed": false,
+  "headline": "An 89-paise tablet, bought for ₹24 at the chemist",
+  "summary": "CGHS, the health scheme for central government staff, buys medicine at local chemists when its own stores run out. Its list of drugs went unrevised from 2015 to 2022, so wellness centres bought branded drugs even where a cheap generic was on contract. The CAG gave one example: rosuvastatin at ₹24.02 a tablet against ₹0.89. It put the avoidable spending from 2016-17 to 2020-21 at ₹206.89 crore.",
+  "theirSide": "",
+  "outcome": "The CAG asked the health ministry to fix the supply chain so contracted generics stay in stock. The drug list was revised in February 2022.",
+  "sources": [
+   {
+    "title": "Report No. 17 of 2022, Performance Audit of Procurement and Supply of Drugs in CGHS, paras 2.2.2 and 2.7.2",
+    "outlet": "CAG",
+    "date": "2022",
+    "url": "https://cag.gov.in/uploads/download_audit_report/2022/Report%20No.%2017%20of%202022_PA%20on%20CGHS_English_PDF-A-062f0e5d1382fa5.21939167.pdf",
+    "type": "cag"
+   }
+  ],
+  "paidIncludes": "",
+  "quantity": ""
+ },
+ {
+  "id": "chhattisgarh-tb-food-baskets-cag",
+  "cat": "health",
+  "date": "2017-05",
+  "where": "Chhattisgarh, Chhattisgarh Medical Services Corporation",
+  "partyAtTime": "BJP (Raman Singh government)",
+  "item": "Food basket for TB patients",
+  "unit": "per basket",
+  "quantity": "1.65 lakh baskets in all",
+  "paid": 892.5,
+  "paidText": "₹892.50 a basket, from the only qualified bidder",
+  "benchmark": 633,
+  "benchmarkText": "₹633, the local shop price the corporation itself collected in January 2017. A state pilot had paid ₹409.",
+  "benchmarkKind": "market",
+  "benchmarkSource": "CAG Report No. 1 of 2020 (PSUs, Chhattisgarh), para 4.3",
+  "benchmarkBulk": false,
+  "scale": "rupees",
+  "evidence": "cag",
+  "disputed": false,
+  "headline": "TB patients' food baskets, bought at ₹892 when shops charged ₹633",
+  "summary": "Chhattisgarh gives TB patients a monthly basket of soyabean oil, groundnuts and milk powder. The state corporation changed the tender rules at a bidder's request, took the only qualified bid, and paid ₹892.50 a basket though its own market check put the same basket at ₹633. A state pilot had bought it for ₹409.",
+  "theirSide": "The government said the pilot price was never sent to the corporation and that the supplier had since cut its price. The CAG called this factually incorrect.",
+  "outcome": "After the audit flagged it, the supplier cut the price to ₹714. The CAG put the avoidable spending on 1.65 lakh baskets at ₹5.04 crore.",
+  "sources": [
+   {
+    "title": "Report No. 1 of 2020, Public Sector Undertakings, Government of Chhattisgarh, Chapter 4, para 4.3",
+    "outlet": "CAG",
+    "date": "2020",
+    "url": "https://cag.gov.in/uploads/download_audit_report/2020/Chapter_4_Compliance_Audit_Observations_of_Public_Sector_Undertakings_other_than_Power_Sector_of_Report_No_1_of_2020_Public_Sector_Undertakings_Government_of_Chhattisgarh.pdf",
+    "type": "cag"
+   }
+  ],
+  "paidIncludes": ""
+ },
+ {
+  "id": "shahdol-school-paint-bills-2025",
+  "cat": "small",
+  "date": "2025-07",
+  "where": "Madhya Pradesh, Shahdol district schools",
+  "partyAtTime": "BJP (Madhya Pradesh state government)",
+  "item": "Painting a school",
+  "unit": "total",
+  "paid": null,
+  "paidText": "₹1,06,984 for 4 litres of paint at Sakandi. ₹2,31,685 for 20 litres of oil paint, 10 windows and 4 doors at Nipaniya.",
+  "benchmark": null,
+  "benchmarkText": "No per-litre price. The bills mix paint, doors, windows and labour, so no like-for-like market price was found.",
+  "benchmarkSource": null,
+  "benchmarkBulk": null,
+  "paidIncludes": "",
+  "quantity": "",
+  "evidence": "govt",
+  "disputed": false,
+  "headline": "₹1.07 lakh to paint a school with 4 litres of paint",
+  "summary": "Two government schools in Shahdol's Byohari block billed for hundreds of workers to paint walls. Sakandi's bill of ₹1,06,984 lists 168 labourers and 65 masons for 4 litres of paint. Nipaniya's bill of ₹2,31,685 lists 275 labourers and 150 masons for 20 litres of paint, 10 windows and 4 doors.",
+  "theirSide": "Sub-divisional magistrate Narendra Singh Dhurve said the work was incomplete and of poor quality, and promised strict action. No reply from the contractor or the school is reported.",
+  "outcome": "The administration ordered an inquiry. A news headline says a principal was suspended over the scandal. I found no final inquiry report.",
+  "sources": [
+   {
+    "title": "4 लीटर पेंट के लिए 168 मजदूर और लाखों का बिल! MP के स्कूलों में मेंटेनेंस घोटाला",
+    "outlet": "Navbharat Live",
+    "date": "2025-07-05",
+    "url": "https://navbharatlive.com/madhya-pradesh/mp-school-painting-scam-shahdol-bill-viral-post-1275349.html",
+    "type": "news"
+   },
+   {
+    "title": "MP principal suspended over school wall painting scandal",
+    "outlet": "Asian Age",
+    "date": "2025-07",
+    "url": "https://www.asianage.com/nation/mp-principal-suspended-over-school-wall-paintingscandal-1889801",
+    "type": "news"
+   }
+  ],
+  "local": {
+   "outlet": "Navbharat Live",
+   "kind": "hindi"
+  },
+  "scale": "rupees"
+ },
+ {
+  "id": "shahdol-bhadwahi-meeting-dry-fruits-2025",
+  "cat": "small",
+  "date": "2025-05",
+  "where": "Madhya Pradesh, Shahdol district, Bhadwahi panchayat",
+  "partyAtTime": "BJP (Madhya Pradesh state government)",
+  "item": "Dry fruits for a meeting",
+  "unit": "total",
+  "paid": null,
+  "paidText": "₹19,010 for a meeting of about 60 minutes",
+  "benchmark": null,
+  "benchmarkText": "No market price for the items is given in the article. Villagers were served plain khichdi.",
+  "benchmarkSource": null,
+  "benchmarkBulk": null,
+  "paidIncludes": "",
+  "quantity": "",
+  "evidence": "govt",
+  "disputed": false,
+  "headline": "₹19,010 of dry fruits for a one-hour meeting",
+  "summary": "A water-conservation meeting in Bhadwahi gram panchayat, Shahdol, was billed at ₹19,010 for 14 kg of dry fruits and 5 kg of sugar. Officials were served premium snacks, while villagers got plain khichdi. The bill went viral on social media and the Collector ordered an enquiry.",
+  "theirSide": "Collector Kedar Singh told Free Press he was unaware of the spending.",
+  "outcome": "Collector Kedar Singh ordered an enquiry and asked the SDM and other officials for reports. The article reports no disciplinary action.",
+  "sources": [
+   {
+    "title": "Madhya Pradesh: Shahdol Panchayati's 1-Hour Binge Sparks Probe",
+    "outlet": "Free Press Journal",
+    "date": "2025-07-11",
+    "url": "https://www.freepressjournal.in/bhopal/madhya-pradesh-shahdol-panchayatis-1-hour-binge-sparks-probe",
+    "type": "news"
+   }
+  ],
+  "local": {
+   "outlet": "Free Press Journal",
+   "kind": "regional"
+  },
+  "scale": "rupees"
+ },
+ {
+  "id": "bemetara-saja-school-computers-2025",
+  "cat": "small",
+  "date": "2025",
+  "where": "Chhattisgarh, Bemetara district schools",
+  "partyAtTime": "BJP (Chhattisgarh state government)",
+  "item": "School computers",
+  "unit": "per piece",
+  "paid": 83333,
+  "paidText": "₹2.5 lakh for a set of three computers, about ₹83,000 each",
+  "benchmark": null,
+  "benchmarkText": "Patrika says the market price was one-fourth of the price paid, a gap of about ₹70 lakh. The article gives no market figure or source.",
+  "benchmarkSource": null,
+  "benchmarkBulk": null,
+  "paidIncludes": "",
+  "quantity": "120 computers, 3 per school, 40 schools",
+  "evidence": "investigation",
+  "disputed": false,
+  "headline": "School computers at four times the market price, Patrika says",
+  "summary": "Computers for 40 government schools in Saja were bought under the MLA's constituency fund, at ₹2.5 lakh a set of three. The total was about ₹1 crore across 2024-25 and 2025-26. Patrika says the market price was a quarter of that, but gives no market figure, and many sets were found unused in school stores.",
+  "theirSide": "MLA Ishwar Sahu said he had only sanctioned the amount and told reporters to ask the Collector and the block education officer. Saja block education officer D.G. Patra said the purchase was not made in his tenure.",
+  "outcome": "Collector Pratishtha Mamgai said an inquiry team would be formed and action would follow its report. The text is in the future tense. I found no inquiry result.",
+  "sources": [
+   {
+    "title": "120 कम्प्यूटर की खरीदी",
+    "outlet": "Patrika",
+    "date": "2026-07-29",
+    "url": "https://www.patrika.com/bemetara-news/purchase-of-120-computers-for-1-crore-in-saja-assembly-constituency-20787722",
+    "type": "news"
+   }
+  ],
+  "local": {
+   "outlet": "Patrika",
+   "kind": "hindi"
+  },
+  "scale": "rupees"
+ },
+ {
+  "id": "mlb-college-gwalior-computers-2024",
+  "cat": "small",
+  "date": "2024",
+  "where": "Madhya Pradesh, MLB College, Gwalior",
+  "partyAtTime": "BJP (Madhya Pradesh state government)",
+  "item": "Computers for a college lab",
+  "unit": "per piece",
+  "paid": 93324,
+  "paidText": "₹93,324 a computer system, per the complaint's RTI papers",
+  "benchmark": 35000,
+  "benchmarkText": "₹35,000 a computer, the complainant's 'alleged market price'",
+  "benchmarkKind": "claim",
+  "benchmarkSource": "Unnamed complainant, as reported by Free Press Journal. No market source named.",
+  "benchmarkBulk": false,
+  "paidIncludes": "",
+  "quantity": "75 computers",
+  "evidence": "allegation",
+  "disputed": true,
+  "headline": "Gwalior college paid ₹93,324 a computer, complaint says",
+  "summary": "MLB College in Gwalior bought 75 computers for two labs under a World Bank project, at ₹93,324 each, according to RTI papers cited by a complainant. The complainant puts the market price at ₹35,000, so the price paid is more than 2.5 times that. The labs were not opened to students until after the complaint.",
+  "theirSide": "No named official or firm responded in the article. It says officials assured strict action.",
+  "outcome": "The state higher education department set up an investigative committee headed by two college principals. The article reports no findings. It says the scandal has reached the Prime Minister's Office.",
+  "sources": [
+   {
+    "title": "Madhya Pradesh: Probe into 70 lakh scam in MLB college computer purchase reaches PMO",
+    "outlet": "Free Press Journal",
+    "date": "2025-08-27",
+    "url": "https://www.freepressjournal.in/bhopal/madhya-pradesh-probe-into-70-lakh-scam-in-mlb-college-computer-purchase-scandal-reaches-pmo",
+    "type": "news"
+   }
+  ],
+  "local": {
+   "outlet": "Free Press Journal",
+   "kind": "regional"
+  },
+  "scale": "rupees"
+ },
+ {
+  "id": "muzaffarpur-kgbv-chana-eggs-2019",
+  "cat": "small",
+  "date": "2019",
+  "where": "Bihar, Muzaffarpur girls' residential schools",
+  "partyAtTime": "NDA (JD(U)-BJP state government)",
+  "item": "Chana and eggs for girls' schools",
+  "unit": "per kg",
+  "paid": 199,
+  "paidText": "₹199 a kg for chana, ₹16 an egg",
+  "benchmark": 90,
+  "benchmarkText": "₹80 to ₹90 a kg in the open market, and ₹6 an egg. The higher figure is used.",
+  "benchmarkKind": "market",
+  "benchmarkSource": "PTI report of 20 Aug 2019, citing open-market rates. No shop named.",
+  "benchmarkBulk": false,
+  "paidIncludes": "",
+  "quantity": "",
+  "evidence": "rti",
+  "disputed": false,
+  "headline": "Muzaffarpur schools paid ₹199 a kg for chana, RTI shows",
+  "summary": "Girls' residential schools in Muzaffarpur bought chana and chana dal at ₹199 a kg and eggs at ₹16 each. Open-market prices were ₹80 to ₹90 a kg for chana and ₹6 an egg, a PTI report said in August 2019. A local resident's RTI query exposed the spending, and a complainant alleged bills were raised for items never bought.",
+  "theirSide": "District programme officer Amarendra Kumar Pandey said an inquiry committee had been set up and action would follow its report.",
+  "outcome": "An inquiry committee was formed. I found no findings or action in later coverage.",
+  "sources": [
+   {
+    "title": "Schools in Muzaffarpur buying dry fruits for Re 1 per kg, eggs for Rs 16 a piece (PTI)",
+    "outlet": "India TV (PTI)",
+    "date": "2019-08-20",
+    "url": "https://www.indiatvnews.com/news/india-muzaffarpur-schools-dry-fruits-eggs-cashew-nuts-raisins-bihar-543613",
+    "type": "news"
+   }
+  ],
+  "scale": "rupees"
+ },
+ {
+  "id": "tripura-covid-test-kits-nhm-2020",
+  "cat": "covid",
+  "date": "2020-04",
+  "where": "Tripura, health department (NHM)",
+  "partyAtTime": "BJP-led (BJP-IPFT government, Chief Minister Biplab Kumar Deb)",
+  "item": "Covid test kits",
+  "unit": "per kit",
+  "paid": 2912,
+  "paidText": "₹2,912 a kit, including GST",
+  "benchmark": 1150,
+  "benchmarkText": "₹1,150 a kit, the price in an earlier order",
+  "benchmarkKind": "earlier",
+  "benchmarkSource": "Sudip Roy Barman, BJP MLA and former health minister, in his letter to the chief minister",
+  "benchmarkBulk": true,
+  "paidIncludes": "GST, per the complaint",
+  "quantity": "1,920 kits",
+  "evidence": "allegation",
+  "disputed": true,
+  "headline": "Tripura kit price jumped from ₹1,150 to ₹2,912 in days, MLA alleges",
+  "summary": "A ruling BJP MLA wrote to the chief minister that COVID-19 test kits rose from ₹1,150 to ₹2,912 each in three days. He put the extra cost on 1,920 kits at ₹33,83,040. The government ordered a two-member inquiry and removed the health secretary and the NHM director.",
+  "theirSide": "",
+  "outcome": "The chief minister ordered a two-member inquiry and moved the health secretary and the NHM director out of their posts while it ran. Its findings were not found.",
+  "sources": [
+   {
+    "title": "COVID-19: Tripura govt orders probe into misappropriation of funds",
+    "outlet": "EastMojo",
+    "date": "2020-04-25",
+    "url": "https://eastmojo.com/news/2020/04/25/covid-19-tripura-govt-orders-probe-into-misappropriation-of-funds/",
+    "type": "news"
+   },
+   {
+    "title": "Tripura BJP MLA alleges fund misuse in procuring COVID-19 kits",
+    "outlet": "EastMojo",
+    "date": "2020-04-24",
+    "url": "https://eastmojo.com/news/2020/04/24/tripura-bjp-mla-alleges-fund-misuse-in-procuring-covid-19-kits/",
+    "type": "news"
+   }
+  ],
+  "local": {
+   "outlet": "EastMojo",
+   "kind": "regional"
+  },
+  "scale": "rupees"
+ },
+ {
+  "id": "nagpur-nmc-office-stationery-2017",
+  "cat": "small",
+  "date": "2017-10",
+  "where": "Maharashtra, Nagpur Municipal Corporation",
+  "partyAtTime": "BJP (NMC; BJP's Nanda Jichkar elected mayor in March 2017)",
+  "item": "Writing stand set",
+  "unit": "per set",
+  "paid": 4450,
+  "paidText": "₹4,450 for a set of 4 pieces",
+  "benchmark": 1400,
+  "benchmarkText": "₹1,400 for a set of 4 pieces, the market price",
+  "benchmarkKind": "claim",
+  "benchmarkSource": "Sandip Sahare, Congress corporator, who bought the items in the market for comparison",
+  "benchmarkBulk": false,
+  "paidIncludes": "",
+  "quantity": "",
+  "evidence": "allegation",
+  "disputed": true,
+  "headline": "Nagpur civic body paid ₹4,450 for a writing stand, RTI-based claim says",
+  "summary": "A Congress corporator compared NMC purchase rates from RTI replies with his own market purchases. The article's table shows a four-piece writing stand bought at ₹4,450 against ₹1,400 in the market, and a gel pen at ₹34 against ₹4. The items were bought between July and October 2017.",
+  "theirSide": "The article reports no NMC reply on the prices. The NMC administration told the Standing Committee that it had no power to set up an inquiry into the stationery scam.",
+  "outcome": "In December 2021 the commissioner formed a seven-member committee to report within seven days, and the Standing Committee formed a panel to review contracts from the last five years. The article gives no findings.",
+  "sources": [
+   {
+    "title": "One more scam hits NMC: materials purchased at much higher prices than market value",
+    "outlet": "Nagpur Today",
+    "date": "2021-12-29",
+    "url": "https://www.nagpurtoday.in/one-more-scam-hits-nmc-materials-purchased-at-much-higher-prices-than-market-value/",
+    "type": "news"
+   },
+   {
+    "title": "BJP's Nanda Jichkar elected Nagpur Mayor",
+    "outlet": "Business Standard (PTI)",
+    "date": "2017-03-05",
+    "url": "https://www.business-standard.com/article/pti-stories/bjp-s-nanda-jichkar-elected-nagpur-mayor-117030500382_1.html",
+    "type": "news"
+   }
+  ],
+  "local": {
+   "outlet": "Nagpur Today",
+   "kind": "regional"
+  },
+  "scale": "rupees"
+ },
+ {
+  "id": "aiims-bhopal-tube-943",
+  "cat": "health",
+  "date": "2025-04",
+  "where": "Union, AIIMS Bhopal",
+  "partyAtTime": "Union (NDA)",
+  "item": "Extension tube, 200 cm",
+  "unit": "per tube",
+  "paid": 943.49,
+  "paidText": "₹943.49 a tube",
+  "benchmark": 14.27,
+  "benchmarkText": "₹14.27 a tube, the rate AIIMS already had in its own contract",
+  "benchmarkKind": "rate-list",
+  "benchmarkSource": "AIIMS Bhopal internal committee, as reported by Free Press Journal",
+  "benchmarkBulk": true,
+  "paidIncludes": "",
+  "quantity": "",
+  "evidence": "inquiry",
+  "disputed": false,
+  "headline": "AIIMS Bhopal bought a ₹14 tube for ₹943, internal probe finds",
+  "summary": "AIIMS Bhopal buys some medicines and supplies through AMRIT, a government pharmacy chain. An internal committee set up on 15 April 2025 compared AMRIT's bills with the institute's own rate contracts. A 200 cm extension tube on contract at ₹14.27 had been billed at ₹943.49, and rates for over 125 medicines and 200 surgical items were 500% to 6,500% higher than expected.",
+  "theirSide": "AIIMS said it had told the AMRIT pharmacy to supply at the lowest bidder's rates. Its medical superintendent said he had received no word from the Centre on the matter.",
+  "outcome": "AMRIT was told to supply at the lowest bidder (L-1) rates, and its purchases are to be limited to emergencies. AIIMS is setting up its own rate contracts. No recovery, suspension or new inquiry is reported.",
+  "sources": [
+   {
+    "title": "AIIMS Bhopal Bought ₹14 Tube For ₹943, Finds Internal Probe",
+    "outlet": "Free Press Journal",
+    "date": "2026-10-29",
+    "url": "https://www.freepressjournal.in/bhopal/aiims-bhopal-bought-14-tube-for-943-finds-internal-probe",
+    "type": "news"
+   }
+  ],
+  "local": {
+   "outlet": "Free Press Journal",
+   "kind": "regional"
+  },
+  "scale": "rupees"
+ },
+ {
+  "id": "gmch-sambhajinagar-nebuliser-masks-gem",
+  "cat": "health",
+  "date": "2026-07",
+  "where": "Maharashtra, GMCH Chhatrapati Sambhajinagar",
+  "partyAtTime": "BJP-led NDA (Mahayuti) state government",
+  "item": "Nebuliser masks",
+  "unit": "per mask",
+  "paid": 249,
+  "paidText": "₹249 a mask",
+  "benchmark": 70,
+  "benchmarkText": "₹70 a mask, what BJ Government Medical College and Sassoon Hospital, Pune paid on GeM for the same quantity",
+  "benchmarkKind": "other-buyer",
+  "benchmarkSource": "BJ Government Medical College and Sassoon Hospital, Pune, GeM purchase, as reported by Times of India",
+  "benchmarkBulk": true,
+  "paidIncludes": "",
+  "quantity": "4,000 masks",
+  "evidence": "investigation",
+  "disputed": false,
+  "headline": "Sambhajinagar hospital paid ₹249 a mask on GeM; Pune paid ₹70",
+  "summary": "On the same day, 4 July, two government medical colleges in Maharashtra each bought 4,000 adult nebuliser masks on GeM. Sassoon Hospital in Pune paid ₹70 a mask. GMCH Chhatrapati Sambhajinagar paid ₹249, which added more than ₹7 lakh to its bill.",
+  "theirSide": "",
+  "outcome": "The medical education department asked the DMER to examine the purchase order, rates, supplier and need for the masks, and to fix responsibility if rules were broken. No finding is reported yet.",
+  "sources": [
+   {
+    "title": "Maharashtra orders probe into Sambhajinagar GMCH purchase of 4000 nebuliser masks",
+    "outlet": "Medical Dialogues",
+    "date": "2026-08-29",
+    "url": "https://medicaldialogues.in/news/health/hospital-diagnostics/maharashtra-orders-probe-into-sambhajinagar-gmch-purchase-of4000-nebuliser-masks-178166",
+    "type": "news"
+   }
+  ],
+  "scale": "rupees"
+ },
+ {
+  "id": "mp-brachytherapy-machine-mphscl",
+  "cat": "health",
+  "date": "2025",
+  "where": "Madhya Pradesh, state medical colleges (MPHSCL)",
+  "partyAtTime": "BJP (Madhya Pradesh government)",
+  "item": "Brachytherapy cancer machine",
+  "unit": "per machine",
+  "paid": 75000000,
+  "paidText": "₹7.5 crore a machine, including taxes",
+  "benchmark": 36000000,
+  "benchmarkText": "₹3.6 crore a machine, including taxes, paid by J&K for one machine at its state cancer institute in 2024",
+  "benchmarkKind": "other-buyer",
+  "benchmarkSource": "Jammu and Kashmir government purchase, as reported by Free Press Journal",
+  "benchmarkBulk": true,
+  "paidIncludes": "taxes. MP got a one-year warranty; J&K got five years",
+  "quantity": "",
+  "evidence": "investigation",
+  "disputed": true,
+  "headline": "MP paid ₹7.5 crore a brachytherapy machine, double J&K's ₹3.6 crore",
+  "summary": "The state corporation paid ₹7.5 crore a machine for medical colleges in 2025, including taxes. J&K paid ₹3.6 crore in 2024 for one machine at its state cancer institute, also including taxes. The corporation says the MP machine is the cobalt type, which has a lower running cost.",
+  "theirSide": "MPHSCL chairman Mayank Agrawal said specifications differ, since machines come in cobalt and iridium versions, and that the cobalt version has a very low running cost.",
+  "outcome": "Installation at the other colleges had not started, because payment to the company was pending, according to sources the article cites. No inquiry is reported.",
+  "sources": [
+   {
+    "title": "MP's High Dose Rate Brachytherapy Machine Costs Double J&K Rate",
+    "outlet": "Free Press Journal",
+    "date": "2026-03-02",
+    "url": "https://www.freepressjournal.in/bhopal/bhopal-news-mps-high-dose-rate-brachytherapy-machine-costs-double-jk-rate",
+    "type": "news"
+   }
+  ],
+  "local": {
+   "outlet": "Free Press Journal",
+   "kind": "regional"
+  },
+  "scale": "rupees"
+ },
+ {
+  "id": "udaipur-olaparib-overpriced-rajasthan",
+  "cat": "health",
+  "date": "2026",
+  "where": "Rajasthan, RNT Medical College hospital, Udaipur",
+  "partyAtTime": "BJP (Rajasthan government, from Dec 2023)",
+  "item": "Diabetes and cancer tablets",
+  "unit": "per tablet",
+  "paid": 17,
+  "paidText": "₹17 a dapagliflozin tablet. ₹446.44 an olaparib tablet.",
+  "benchmark": 0.88,
+  "benchmarkText": "₹0.88 and ₹83, the hospital's own tender rates for the same tablets",
+  "benchmarkKind": "rate-list",
+  "benchmarkSource": "State tender rate, as reported by Bhaskar English and Medical Dialogues",
+  "benchmarkBulk": true,
+  "paidIncludes": "",
+  "quantity": "",
+  "evidence": "investigation",
+  "disputed": false,
+  "headline": "Tablets on tender at 88 paise, bought at ₹17 as \"emergency\" buys",
+  "summary": "A super speciality hospital linked to RNT Medical College ordered only small lots from its tender suppliers, then bought the rest at full MRP as emergency purchases, Bhaskar English reported from hospital records. Dapagliflozin, a diabetes drug on tender at ₹0.88, was bought at ₹17, over 50,000 tablets a month. The cancer drug olaparib, on tender at ₹83, was bought at ₹446.44.",
+  "theirSide": "Superintendent Vipin Sagar said the supplier has been issued a notice and any excess charged will be recovered.",
+  "outcome": "The supplier was sent a notice, and the hospital says any excess will be recovered. No inquiry body, finding or recovery is reported yet.",
+  "sources": [
+   {
+    "title": "Olaparib to Dapagliflozin: Alleged Overpriced Drug Procurement Scam Surfaces at Rajasthan Hospital",
+    "outlet": "Medical Dialogues",
+    "date": "2026-05-28",
+    "url": "https://medicaldialogues.in/amp/news/industry/pharma/olaparib-to-dapagliflozin-alleged-overpriced-drug-procurement-scam-surfaces-at-rajasthan-hospital-171556",
+    "type": "news"
+   }
+  ],
+  "local": {
+   "outlet": "Bhaskar English",
+   "kind": "regional"
+  },
+  "scale": "rupees"
+ },
+ {
+  "id": "rajasthan-tribal-ashram-hostels-ghee-2026",
+  "cat": "small",
+  "date": "2026-02",
+  "where": "Rajasthan, tribal area ashram hostels",
+  "partyAtTime": "BJP (Rajasthan government from Dec 2023)",
+  "item": "Ghee for tribal hostels",
+  "unit": "per litre",
+  "paid": 800,
+  "paidText": "₹800 a litre at one hostel (other hostels were cited at ₹550 and ₹408 a litre)",
+  "benchmark": 551,
+  "benchmarkText": "₹551 a litre, the one-litre retail price of Sarass ghee in Jaipur in January 2026",
+  "benchmarkKind": "market",
+  "benchmarkSource": "The PinkCity Post (3 Jan 2026), citing retail prices set by the Rajasthan Cooperative Dairy Federation (Sarass)",
+  "benchmarkBulk": false,
+  "paidIncludes": "",
+  "quantity": "",
+  "evidence": "allegation",
+  "disputed": true,
+  "headline": "Some Rajasthan hostels paid ₹800 a litre for ghee, Saras retail ₹551",
+  "summary": "In the Rajasthan Assembly on 18 Feb 2026, Congress MLA Arjun Singh Bamaniya cited ghee bought at ₹800, ₹550 and ₹408 a litre at different tribal-area ashram hostels. The one-litre Sarass retail price in January 2026 was ₹551. The Speaker ordered an inquiry and directed that payments wait until it ends.",
+  "theirSide": "Tribal Area Development Minister Babulal Kharadi defended local buying because shops were not available in many places. He said the rates were below market and that higher-rate places were under inquiry.",
+  "outcome": "The Speaker ordered an inquiry into the whole matter and directed that payments be held until it is complete. The article does not name the inquiry body, and I found no finding.",
+  "sources": [
+   {
+    "title": "Rajasthan ruckus over purchase of food items without tender in ashram hostels; Speaker orders investigation",
+    "outlet": "Amar Ujala",
+    "date": "2026-02-18",
+    "url": "https://www.amarujala.com/rajasthan/jaipur/rajasthan-ruckus-over-purchase-of-food-items-without-tender-in-ashram-hostels-speaker-orders-investigation-2026-02-18",
+    "type": "news"
+   },
+   {
+    "title": "Saras ghee gets costlier for Jaipur households despite earlier tax relief",
+    "outlet": "The PinkCity Post",
+    "date": "2026-01-03",
+    "url": "https://www.pinkcitypost.com/saras-ghee-gets-costlier-for-jaipur-households-despite-earlier-tax-relief/",
+    "type": "news"
+   }
+  ],
+  "local": {
+   "outlet": "Amar Ujala",
+   "kind": "hindi"
+  },
+  "scale": "rupees"
+ }
+]

@@ -1,0 +1,1896 @@
+{
+  "agent": "r26-top-two",
+  "generatedAt": "2026-12-07",
+  "cases": [
+    {
+      "id": "sahara-birla-papers-gujarat-cm-entries-sc-refuses-probe",
+      "chapter": "cover-up",
+      "headline": "Petitioners' 'Gujarat CM' payment entries: Supreme Court refused a probe.",
+      "dek": "Papers seized in Income Tax raids on the Birla and Sahara groups carried entries that petitioners said showed payments to a 'Gujarat CM'. On 11 January 2017 the Supreme Court refused to order an investigation, holding there was no cogent material.",
+      "dateStart": "2016-12",
+      "dateEnd": "2017-01-11",
+      "where": "National",
+      "evidence": "allegation",
+      "outcome": "buried",
+      "outcomeText": "Probe refused January 2017. Court did not decide if entries are genuine.",
+      "whatHappened": [
+        {
+          "text": "Lawyer Prashant Bhushan, for the NGO Common Cause, asked the Supreme Court to order a probe into the papers. He argued that they showed public officials were paid bribes.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 21 December 2016 Rahul Gandhi said the seized documents proved that Modi had taken bribes from the Sahara and Birla groups as Gujarat chief minister.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The payment entries list leaders from many parties, including BJP, Congress, JD(U), RJD, SP and NCP, according to PTI. Sheila Dikshit, named in the list, called the allegations hearsay.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The Income Tax Settlement Commission had concluded that the documents seized in the Sahara raids were not genuine, National Herald reported.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 11 January 2017 Justices Arun Mishra and Amitava Roy dismissed the plea. They said investigations cannot be set in motion without cogent material on record, and found nothing showed that any named person received money.",
+          "sources": [
+            "s4",
+            "s3",
+            "s1"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Attorney General Mukul Rohatgi told the Supreme Court there was no evidence that Modi was paid money by corporate houses when he was Gujarat chief minister. He argued that such papers cannot be treated as evidence on their own, citing the Jain hawala case. The sources reviewed do not record a response from Modi.",
+        "sources": [
+          "s2",
+          "s4"
+        ]
+      },
+      "verdict": "The Supreme Court refused a probe and found nothing showed that any payment was made. Its order did not decide whether the entries are genuine, and the Income Tax Settlement Commission had found the Sahara documents not genuine. No court has tested who 'Gujarat CM' referred to.",
+      "timeline": [
+        {
+          "date": "2016-12-21",
+          "kind": "statement",
+          "text": "Rahul Gandhi says seized Sahara-Birla papers prove Modi took bribes.",
+          "source": "s2"
+        },
+        {
+          "date": "2017-01-11",
+          "kind": "verdict",
+          "text": "Supreme Court refuses probe into Sahara-Birla papers; no cogent material.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-narendra-modi",
+        "p-prashant-bhushan",
+        "i-supreme-court",
+        "c-aditya-birla-group",
+        "c-sahara-group"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "SC Dismisses Plea For Probe Into Sahara-Birla Documents After A Day-Long Hearing",
+          "outlet": "LiveLaw",
+          "date": "2017-01-11",
+          "url": "https://www.livelaw.in/sc-dismisses-plea-probe-sahara-birla-documents-day-long-hearing/",
+          "type": "news",
+          "supports": "LiveLaw headline: Supreme Court dismissed the plea for a probe into the Sahara-Birla documents on 11 January 2017. Article body not readable.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Supreme Court dismisses plea asking for probe into Birla-Sahara diaries",
+          "outlet": "Scroll.in",
+          "date": "2017-01-11",
+          "url": "https://scroll.in/latest/826442/scroll_in",
+          "type": "news",
+          "supports": "Report of the 11 January 2017 dismissal by the Supreme Court.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Sahara-Birla payoffs: democracy cannot function if investigation ordered without cogent material",
+          "outlet": "Bar & Bench",
+          "date": "2017-01-11",
+          "url": "https://www.barandbench.com/news/sahara-birla-payoffs-democracy-cannot-function-investigation-ordered-without-cogent-material",
+          "type": "news",
+          "supports": "Bar & Bench headline and report: Supreme Court dismissed Common Cause's plea, saying investigation cannot be ordered without cogent material. Page text is short.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "SC dismisses plea for probe into alleged Sahara-Birla payoffs",
+          "outlet": "National Herald",
+          "date": "2017-01-11",
+          "url": "https://www.nationalheraldindia.com/news/2017/01/11/sc-dismisses-common-cause-plea-for-probe-into-alleged-sahara-birla-payoffs-finds-parallel-with-jain-hawala-case",
+          "type": "news",
+          "supports": "Bench of Justices Arun Mishra and Amitava Roy dismissed the plea; cogent material test; Income Tax Settlement Commission found Sahara documents not genuine; AG relied on the Jain hawala case.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Common Cause v. Union of India, Supreme Court order of 11 Jan 2017 (IA Nos. 3 and 4 of 2017, WP(C) 505/2015)",
+          "outlet": "Taxscan (copy)",
+          "date": "2017-01-11",
+          "url": "https://documents.taxscan.in/judgments/2017/1417700-order_watermark.pdf",
+          "type": "court",
+          "supports": "Order dismissing the interim applications for investigation. Not downloaded (403); text not verified against the order.",
+          "checked": false
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "p-narendra-modi",
+          "why": "Entries said to refer to the then Gujarat CM"
+        }
+      ],
+      "tags": [
+        "Sahara",
+        "Birla",
+        "Supreme Court",
+        "Prashant Bhushan",
+        "Common Cause",
+        "Gujarat CM"
+      ]
+    },
+    {
+      "id": "judge-loya-death-caravan-supreme-court-natural-causes",
+      "chapter": "cover-up",
+      "headline": "Judge in Amit Shah's case died in 2014. Supreme Court: natural death.",
+      "dek": "Judge BH Loya died in Nagpur on 1 December 2014 while hearing the Sohrabuddin case, in which Amit Shah was an accused. In 2017 The Caravan published his family's questions. In April 2018 the Supreme Court found a natural death, refused an inquiry and called the petitioners' conduct a misuse of judicial process.",
+      "dateStart": "2014-06",
+      "dateEnd": "2018-07-31",
+      "where": "Maharashtra",
+      "evidence": "court",
+      "outcome": "cleared",
+      "outcomeText": "Supreme Court found natural death in 2018 and refused an inquiry. Review dismissed.",
+      "whatHappened": [
+        {
+          "text": "In 2012 the Supreme Court moved the Sohrabuddin trial to Mumbai and directed that one officer hear it from start to end. On 25 June 2014 the Bombay High Court transferred Judge JT Utpat, and Judge BH Loya replaced him.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The Supreme Court said Utpat's transfer was made on his own request, and that this \"cannot be faulted\".",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Loya died in Nagpur on 1 December 2014, reported as a heart attack. Judge MB Gosavi discharged Amit Shah on 30 December, accepting the defence plea of CBI political motives. The CBI did not appeal the discharge.",
+          "sources": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "On 20 November 2017 The Caravan (Niranjan Takle) published the family's questions about the records, the post-mortem and the state of the body. This was the family's account, not a finding.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 19 April 2018 the Supreme Court dismissed the petitions. It saw no reason to doubt four judicial officers who were with Loya, found the records showed natural causes, and saw no reasonable suspicion needing inquiry.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The court said the petitioners' conduct lacked bona fides and misused judicial process, and prima facie amounted to criminal contempt, though it started no proceedings. It said the Utpat transfer had no bearing on how Loya died.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 31 July 2018 the Supreme Court dismissed a review petition filed by the Bombay Lawyers Association.",
+          "sources": [
+            "s5",
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "A discreet inquiry dated 28 November 2017, initiated by Director General and Commissioner of State Intelligence Sanjay Barve, concluded Loya had a heart attack. Four judicial officers who were with him gave statements to the same effect, and the Supreme Court accepted them. BJP criticised Rahul Gandhi after the verdict. Congress said many questions remained unanswered.",
+        "sources": [
+          "s1",
+          "s6"
+        ]
+      },
+      "verdict": "The Supreme Court found Loya died of natural causes and saw no ground for an inquiry. No court has found that Amit Shah or anyone else had a hand in his death. The Caravan published the family's questions in 2017. The Supreme Court refused an inquiry.",
+      "timeline": [
+        {
+          "date": "2014-06-25",
+          "kind": "event",
+          "text": "Bombay HC transfers Judge Utpat from the Sohrabuddin trial; Loya replaces him.",
+          "source": "s1"
+        },
+        {
+          "date": "2014-12-01",
+          "kind": "event",
+          "text": "Judge Loya dies in Nagpur.",
+          "source": "s1"
+        },
+        {
+          "date": "2014-12-30",
+          "kind": "relief",
+          "text": "Judge Gosavi discharges Amit Shah.",
+          "source": "s1"
+        },
+        {
+          "date": "2017-11-20",
+          "kind": "report",
+          "text": "The Caravan publishes the Loya family's questions.",
+          "source": "s2"
+        },
+        {
+          "date": "2018-04-19",
+          "kind": "verdict",
+          "text": "Supreme Court dismisses petitions, finds natural death.",
+          "source": "s1"
+        },
+        {
+          "date": "2018-07-31",
+          "kind": "verdict",
+          "text": "Supreme Court dismisses review petition.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-amit-shah",
+        "p-bh-loya",
+        "p-niranjan-takle",
+        "i-supreme-court",
+        "m-the-caravan"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Judgment on petitions concerning the death of Judge BH Loya (19 April 2018)",
+          "outlet": "Supreme Court of India",
+          "date": "2018-04-19",
+          "url": "https://api.sci.gov.in/supremecourt/2017/40744/40744_2017_Judgement_19-Apr-2018.pdf",
+          "type": "court",
+          "supports": "Recites the Utpat transfer, Gosavi's discharge of Shah and the CBI not appealing; holds Loya died of natural causes, no ground for inquiry, petitioners' conduct lacked bona fides (paras 59, 77-78).",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "A Family Breaks Its Silence: details emerge in death of judge presiding over Sohrabuddin trial",
+          "outlet": "The Caravan",
+          "date": "2017-11-20",
+          "url": "https://caravanmagazine.in/vantage/shocking-details-emerge-in-death-of-judge-presiding-over-sohrabuddin-trial-family-breaks-silence",
+          "type": "investigation",
+          "supports": "The family's account and questions about Loya's death; Shah and Mohit Shah had not responded at publication.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Sohrabuddin Sheikh case: CBI inquiry was 'preconceived and premeditated', says trial court judge",
+          "outlet": "Scroll.in",
+          "date": "2018-12-28",
+          "url": "https://scroll.in/latest/907447/scroll_in",
+          "type": "news",
+          "supports": "Notes Gosavi had discharged Shah and recorded the investigation as politically motivated.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Family raises questions over suspicious death of judge presiding over Sohrabuddin case: Caravan",
+          "outlet": "Scroll.in",
+          "date": "2017-11-20",
+          "url": "https://scroll.in/latest/858520/scroll_in",
+          "type": "news",
+          "supports": "Report of the Caravan story and the family's demand for an inquiry.",
+          "checked": false
+        },
+        {
+          "id": "s5",
+          "title": "Supreme Court dismisses review petition in Judge Loya death case",
+          "outlet": "The Wire",
+          "date": "2018-07-31",
+          "url": "https://thewire.in/law/supreme-court-dismisses-review-petition-in-judge-loya-death-case",
+          "type": "news",
+          "supports": "Review petition against the April 2018 verdict was dismissed.",
+          "checked": false
+        },
+        {
+          "id": "s6",
+          "title": "Loya verdict: Congress says it is a 'sad day', while BJP accuses it of 'politicising judiciary'",
+          "outlet": "Scroll.in",
+          "date": "2018-04-19",
+          "url": "https://scroll.in/latest/876219/scroll_in",
+          "type": "news",
+          "supports": "Reactions to the 19 April 2018 verdict: BJP leaders asked Rahul Gandhi to apologise to Shah; Congress said the verdict left questions unanswered.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Judge Loya Case: SC Dismisses Bombay Lawyers Association's Review Petition [Read Order]",
+          "outlet": "LiveLaw",
+          "date": "2018-07-31",
+          "url": "https://www.livelaw.in/judge-loya-case-sc-dismisses-bombay-lawyers-associations-review-petition-read-order",
+          "type": "news",
+          "supports": "Supreme Court dismissed the review petition filed by the Bombay Lawyers Association against the 19 April 2018 judgment.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2017/40744/40744_2017_Judgement_19-Apr-2018.pdf",
+          "caption": "Supreme Court judgment of 19 April 2018 dismissing the petitions on Judge Loya's death (114 pages).",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "sohrabuddin-amit-shah-charged-2010-discharged-2014-acquittals",
+          "why": "The trial Loya was hearing"
+        },
+        {
+          "to": "p-amit-shah",
+          "why": "Accused in the case Loya was hearing"
+        }
+      ],
+      "tags": [
+        "Loya",
+        "Sohrabuddin",
+        "Amit Shah",
+        "Caravan",
+        "Supreme Court"
+      ]
+    },
+    {
+      "id": "sohrabuddin-amit-shah-charged-2010-discharged-2014-acquittals",
+      "chapter": "protected",
+      "headline": "CBI arrested Amit Shah in 2010. He was discharged in 2014.",
+      "dek": "The CBI arrested Gujarat's then junior home minister over a 2005 killing it called staged. A court discharged him in December 2014. In December 2018 a trial court acquitted the 22 other accused, and in May 2026 the Bombay High Court upheld those acquittals.",
+      "dateStart": "2010-07",
+      "dateEnd": "2026-09-28",
+      "where": "Gujarat, Maharashtra",
+      "evidence": "court",
+      "outcome": "cleared",
+      "outcomeText": "Shah discharged 2014. All 22 acquitted 2018; HC upheld May 2026; SC appeal pending.",
+      "whatHappened": [
+        {
+          "text": "The CBI said Gujarat police killed Sohrabuddin Sheikh in a staged 2005 encounter. Its 23 July 2010 chargesheet named Amit Shah, then Gujarat's minister of state for home. He was arrested on 25 July and got bail on 29 October.",
+          "sources": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "On 27 September 2012 the Supreme Court moved the trial to Maharashtra and directed that one judge hear it throughout.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 30 December 2014 Judge Gosavi discharged Shah, finding political motives in the CBI case. The CBI did not challenge that discharge.",
+          "sources": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 21 December 2018 special CBI judge SJ Sharma acquitted all 22 accused. His 350-page judgment said the CBI inquiry was preconceived and premeditated, aimed at implicating political leaders.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "In October 2025 the CBI told the Bombay High Court it had accepted the 2018 verdict. Its lawyer said a decision on challenging it was yet to be taken.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "On 7 May 2026 the Bombay High Court dismissed the brothers' appeals and upheld all 22 acquittals. The trial judge had found no iota of evidence of any politician's involvement, and 92 witnesses turned hostile.",
+          "sources": [
+            "s6",
+            "s8"
+          ]
+        },
+        {
+          "text": "On 28 September 2026 the Supreme Court issued notice on an appeal against the acquittals and said it would not reopen Shah's discharge. It also voiced concern at the number of hostile witnesses.",
+          "sources": [
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Shah was discharged on 30 December 2014, and the Supreme Court said in September 2026 it will not reopen that discharge. The discharge judge accepted the defence case that the CBI case had political motives. The Bombay High Court in 2026 found no evidence that any politician was involved in the killings. The sources reviewed do not record Shah's own response. No court has convicted anyone.",
+        "sources": [
+          "s2",
+          "s7",
+          "s8"
+        ]
+      },
+      "verdict": "A CBI case that arrested Gujarat's minister of state for home ended with no one convicted. Gosavi in 2014 and Sharma in 2018 recorded political motives or a preconceived CBI inquiry. Shah's discharge stands, and the Supreme Court is hearing an appeal on the 22 acquittals.",
+      "timeline": [
+        {
+          "date": "2010-07",
+          "kind": "chargesheet",
+          "text": "CBI files chargesheet naming Amit Shah; he is arrested.",
+          "source": "s1"
+        },
+        {
+          "date": "2012-09-27",
+          "kind": "verdict",
+          "text": "Supreme Court moves Sohrabuddin trial to Maharashtra.",
+          "source": "s2"
+        },
+        {
+          "date": "2014-12-30",
+          "kind": "relief",
+          "text": "Judge Gosavi discharges Amit Shah.",
+          "source": "s2"
+        },
+        {
+          "date": "2018-12-21",
+          "kind": "verdict",
+          "text": "CBI court acquits all 22 accused.",
+          "source": "s4"
+        },
+        {
+          "date": "2025-10-09",
+          "kind": "statement",
+          "text": "CBI tells Bombay HC it has accepted the 2018 verdict.",
+          "source": "s5"
+        },
+        {
+          "date": "2026-05-07",
+          "kind": "verdict",
+          "text": "Bombay HC dismisses brothers' appeals, upholds acquittals.",
+          "source": "s6"
+        },
+        {
+          "date": "2026-09-28",
+          "kind": "verdict",
+          "text": "Supreme Court issues notice; will not reopen Shah's discharge.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "p-amit-shah",
+        "p-bh-loya",
+        "i-cbi",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "CBI files chargesheet against Shah, 14 others in Sohrabuddin case",
+          "outlet": "OneIndia",
+          "date": "2010-07-23",
+          "url": "https://www.oneindia.com/2010/07/23/cbifiles-chargesheet-against-shah-14-others-insohrabbu.html",
+          "type": "news",
+          "supports": "CBI chargesheet of 23 July 2010 naming Amit Shah and 14 others; a CBI court rejected his anticipatory bail the same day.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Judgment on petitions concerning the death of Judge BH Loya (19 April 2018)",
+          "outlet": "Supreme Court of India",
+          "date": "2018-04-19",
+          "url": "https://api.sci.gov.in/supremecourt/2017/40744/40744_2017_Judgement_19-Apr-2018.pdf",
+          "type": "court",
+          "supports": "Recites the 2012 transfer order and Gosavi's discharge of Shah on 30 December 2014.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Sohrabuddin case: timeline",
+          "outlet": "The Quint",
+          "date": "2018-12-21",
+          "url": "https://www.thequint.com/news/india/sohrabuddin-fake-encounter-case-timeline",
+          "type": "news",
+          "supports": "Timeline: Shah arrested 25 July 2010, bail 29 October 2010, discharged 30 December 2014 by a special CBI court in Mumbai.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Sohrabuddin Sheikh case: CBI inquiry was 'preconceived and premeditated', says trial court judge",
+          "outlet": "Scroll.in",
+          "date": "2018-12-28",
+          "url": "https://scroll.in/latest/907447/scroll_in",
+          "type": "news",
+          "supports": "Judge Sharma's 350-page judgment: premeditated inquiry, created evidence, placed witnesses; Gosavi's finding of political motive.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Bombay High Court on CBI appeal against Sohrabuddin encounter case acquittals",
+          "outlet": "LiveLaw",
+          "date": "2025-10-09",
+          "url": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-cbi-appeal-against-sohrabuddin-encounter-case-306453",
+          "type": "news",
+          "supports": "CBI told the Bombay HC it accepted the acquittals; decision on appeal yet to be taken; brothers' appeal pending.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Bombay High Court upholds acquittal of all 22 accused in Sohrabuddin fake encounter case",
+          "outlet": "Bar & Bench",
+          "date": "2026-05-07",
+          "url": "https://www.barandbench.com/news/bombay-high-court-upholds-acquittal-of-all-22-accused-in-sohrabuddin-fake-encounter-case",
+          "type": "news",
+          "supports": "Division bench dismissed the appeals of Sohrabuddin's brothers on 7 May 2026.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Sohrabuddin case: Supreme Court says it will not reopen Amit Shah's discharge, seeks CBI reply on plea against acquittal of others",
+          "outlet": "Bar & Bench",
+          "date": "2026-09-28",
+          "url": "https://www.barandbench.com/news/litigation/sohrabuddin-case-supreme-court-says-it-will-not-reopen-amit-shahs-discharge-seeks-cbi-reply-on-plea-against-acquittal-of-others",
+          "type": "news",
+          "supports": "Supreme Court issued notice on appeal against acquittals and said Shah's discharge will not be reopened.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Rubabuddin Shaikh v. CBI and another, Criminal Appeal Nos. 641 and 656 of 2019 (judgment)",
+          "outlet": "Bombay High Court (via Indian Kanoon)",
+          "date": "2026-05-07",
+          "url": "https://indiankanoon.org/doc/97567521/",
+          "type": "court",
+          "supports": "Appeals dismissed; acquittal of 22 upheld; trial judge found no iota of evidence of politician involvement; 92 witnesses turned hostile; 13 discharged on 30 Dec 2014.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "judge-loya-death-caravan-supreme-court-natural-causes",
+          "why": "The judge who was hearing this trial when he died"
+        },
+        {
+          "to": "p-amit-shah",
+          "why": "Accused, discharged December 2014"
+        }
+      ],
+      "tags": [
+        "Sohrabuddin",
+        "Amit Shah",
+        "CBI",
+        "acquittal",
+        "fake encounter",
+        "Gujarat"
+      ]
+    },
+    {
+      "id": "jay-shah-temple-enterprise-wire-report-defamation",
+      "chapter": "cover-up",
+      "headline": "Jay Shah's firm revenue jumped from Rs 50,000 to Rs 80.5 crore.",
+      "dek": "On 8 October 2017 The Wire reported, from company filings, that Temple Enterprise, owned by BJP president Amit Shah's son, rose from Rs 50,000 to Rs 80.5 crore in revenue in a year. Jay Shah filed a criminal complaint and promised a Rs 100 crore civil suit.",
+      "dateStart": "2017-10",
+      "dateEnd": "2026-11",
+      "where": "Gujarat, National",
+      "money": {
+        "crore": 80.5,
+        "label": "Rs 80.5 crore revenue in 2015-16, up from Rs 50,000 a year earlier (The Wire, from Registrar of Companies filings)"
+      },
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Gujarat HC refused to quash in 2018. Later trial stage not found.",
+      "whatHappened": [
+        {
+          "text": "On 8 October 2017 The Wire, reporting from Registrar of Companies filings, said Temple Enterprise's revenue rose from Rs 50,000 in 2014-15 to Rs 80.5 crore in 2015-16. That is a jump of about 16,000 times in one year.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Jay Shah filed a criminal complaint on 9 October (Newslaundry). By 11 October he had not filed the promised Rs 100 crore civil suit. On 12 October an Ahmedabad court barred The Wire from writing on his business.",
+          "sources": [
+            "s2",
+            "s1"
+          ]
+        },
+        {
+          "text": "On 23 December 2017 Additional Senior Civil Judge B. K. Dasondi partly lifted the gag. The Wire could write on Shah's business but not link it to Prime Minister Narendra Modi.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 8 January 2018 Gujarat High Court (Justice JB Pardiwala) refused to quash the criminal case. It called the article prima facie defamatory and said the journalists would have to face trial. The finding was made before any trial.",
+          "sources": [
+            "s9",
+            "s5"
+          ]
+        },
+        {
+          "text": "On 27 August 2019 the Supreme Court let The Wire withdraw its petitions against both cases. It said the trial would now be completed by the competent court. The Wire said it would use the trial to justify its report.",
+          "sources": [
+            "s8"
+          ]
+        },
+        {
+          "text": "Jay Shah became BCCI secretary in October 2019. He was elected unopposed as ICC Independent Chair in August 2024 and took over in December 2024. The ICC reappointed him unopposed in November 2026.",
+          "sources": [
+            "s6",
+            "s10"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Jay Shah called the report defamatory. His lawyer Nirupam Nanavati told CPJ the injury was irreversible and irreparable. Railway minister Piyush Goyal defended him in public. Newslaundry reported that Shah complained The Wire gave him unreasonable time to respond. The Gujarat High Court held the article prima facie defamatory. No probe into the company was found in the sources reviewed.",
+        "sources": [
+          "s1",
+          "s2",
+          "s9"
+        ]
+      },
+      "verdict": "The Wire's story rested on company filings. Within days Shah filed a criminal complaint, and an Ahmedabad court barred The Wire from writing on his business. The Gujarat High Court called the article prima facie defamatory. No court has ruled on whether the report is true, and The Wire says it will prove it at trial.",
+      "timeline": [
+        {
+          "date": "2017-10-08",
+          "kind": "report",
+          "text": "The Wire publishes Temple Enterprise revenue report.",
+          "source": "s2"
+        },
+        {
+          "date": "2017-10-09",
+          "kind": "event",
+          "text": "Jay Shah files criminal defamation complaint in Ahmedabad.",
+          "source": "s2"
+        },
+        {
+          "date": "2017-10-12",
+          "kind": "event",
+          "text": "Ahmedabad court bars The Wire from writing on Shah's business.",
+          "source": "s1"
+        },
+        {
+          "date": "2017-12-23",
+          "kind": "relief",
+          "text": "Court partly lifts gag order on The Wire.",
+          "source": "s3"
+        },
+        {
+          "date": "2018-01-08",
+          "kind": "verdict",
+          "text": "Gujarat HC refuses to quash criminal complaint against The Wire.",
+          "source": "s9"
+        },
+        {
+          "date": "2019-08-27",
+          "kind": "verdict",
+          "text": "Supreme Court lets The Wire withdraw petitions; trial to continue.",
+          "source": "s8"
+        },
+        {
+          "date": "2019-10",
+          "kind": "event",
+          "text": "Jay Shah becomes BCCI secretary.",
+          "source": "s6"
+        },
+        {
+          "date": "2024-08-27",
+          "kind": "event",
+          "text": "Elected unopposed ICC Independent Chair.",
+          "source": "s6"
+        },
+        {
+          "date": "2024-12-01",
+          "kind": "event",
+          "text": "Takes charge as ICC chair, December 2024.",
+          "source": "s10"
+        },
+        {
+          "date": "2026-11-16",
+          "kind": "event",
+          "text": "ICC board reappoints Shah unopposed for a second term.",
+          "source": "s10"
+        }
+      ],
+      "people": [
+        "p-jay-shah",
+        "p-amit-shah",
+        "p-narendra-modi",
+        "m-the-wire"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Indian court bars The Wire from publishing stories on businessman Jay Shah",
+          "outlet": "Committee to Protect Journalists",
+          "date": "2017-10-17",
+          "url": "https://cpj.org/2017/10/indian-court-bars-the-wire-from-publishing-stories/",
+          "type": "international",
+          "supports": "CPJ: describes the Wire report, Shah's criminal complaint, the 12 October Ahmedabad injunction, and his lawyer's statement. CPJ dates the complaint 11 October; Newslaundry says 9 October.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Jay Shah files defamation suit against The Wire",
+          "outlet": "Newslaundry",
+          "date": "2017-10-11",
+          "url": "https://www.newslaundry.com/amp/story/2017%2F10%2F11%2Fwire-case-jay-amit-shah-bjp-chief-rohini-singh",
+          "type": "news",
+          "supports": "Newslaundry: Wire report of revenue Rs 50,000 (2014-15) to Rs 80.5 crore (2015-16) from RoC filings; criminal complaint filed 9 October; Goyal's defence; Shah's complaint about time to respond.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Jay Shah case: court partly allows portal's plea against gag",
+          "outlet": "Business Standard (PTI)",
+          "date": "2017-12-23",
+          "url": "https://www.business-standard.com/article/pti-stories/jay-shah-case-court-partly-allows-portal-s-plea-against-gag-117122300636_1.html",
+          "type": "news",
+          "supports": "Additional Senior Civil Judge B K Dasondi partly lifted the gag on 23 Dec 2017; The Wire may report on Shah's business but not link it to PM Modi.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "What the Court Said While Lifting Injunction Granted to Jay Shah Against The Wire",
+          "outlet": "The Wire",
+          "date": "2017-12-24",
+          "url": "https://m.thewire.in/article/media/the-wire-jay-amit-shah",
+          "type": "news",
+          "supports": "The Wire's account of the order: story based on public RoC filings; Shah's loss claim rested on apprehended future losses.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "The Wire story on Jay Shah is prima facie defamatory, says Gujarat High Court",
+          "outlet": "Scroll.in",
+          "date": "2018-01-09",
+          "url": "https://scroll.in/latest/864416/scroll_in",
+          "type": "news",
+          "supports": "Justice Pardiwala refused to quash the criminal defamation case and called the article prima facie defamatory.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Jay Shah elected unopposed as Independent Chair of ICC",
+          "outlet": "International Cricket Council",
+          "date": "2024-08-27",
+          "url": "https://www.icc-cricket.com/media-releases/jay-shah-elected-unopposed-as-independent-chair-of-international-cricket-council-icc-x2707",
+          "type": "international",
+          "supports": "ICC: Shah elected unopposed as Independent Chair; BCCI Honorary Secretary since October 2019; takes over 1 December 2024.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Jay Shah defamation case: 'The Wire' withdraws its plea from Supreme Court, says will stand trial",
+          "outlet": "Scroll.in",
+          "date": "2019-08-27",
+          "url": "https://scroll.in/latest/935353/scroll_in",
+          "type": "news",
+          "supports": "Supreme Court allowed The Wire to withdraw petitions against the criminal and Rs 100 crore civil cases; trial to be completed by competent court; The Wire said it would justify its report at trial.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Rohini Singh vs State of Gujarat, Special Criminal Application (Quashing) No. 8885 of 2017",
+          "outlet": "Gujarat High Court (via Indian Kanoon)",
+          "date": "2018-01-08",
+          "url": "https://indiankanoon.org/doc/124441056/",
+          "type": "court",
+          "supports": "Justice JB Pardiwala refused to quash the criminal defamation complaint; found the article prima facie defamatory.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "Jay Shah continues as ICC Chairman for second term",
+          "outlet": "Onmanorama",
+          "date": "2026-11-16",
+          "url": "https://www.onmanorama.com/sports/cricket/2026/11/16/jay-shah-continues-icc-chairman-second-term.html",
+          "type": "news",
+          "supports": "Shah reappointed unopposed as ICC Chairman for a second term at the Bali board meetings; says he took over in December 2024.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "p-amit-shah",
+          "why": "Jay Shah's father; BJP president when the story ran"
+        }
+      ],
+      "tags": [
+        "Jay Shah",
+        "Temple Enterprise",
+        "The Wire",
+        "defamation",
+        "BCCI",
+        "ICC"
+      ]
+    },
+    {
+      "id": "modi-degree-rti-courts-block-disclosure",
+      "chapter": "cover-up",
+      "headline": "Modi degree RTI: courts quashed disclosure orders, Kejriwal owes Rs 25,000 costs.",
+      "dek": "The Central Information Commission ordered disclosure of Narendra Modi's degree records in 2016. Gujarat High Court quashed the Gujarat University order in March 2023 and imposed Rs 25,000 costs on Arvind Kejriwal. Delhi High Court set aside the Delhi University order in August 2025, and that ruling is being appealed.",
+      "dateStart": "2016",
+      "dateEnd": "2026-09",
+      "where": "Gujarat, Delhi",
+      "evidence": "court",
+      "outcome": "pending",
+      "outcomeText": "Disclosure blocked; Delhi HC ruling under appeal; Gujarat costs upheld 2026.",
+      "whatHappened": [
+        {
+          "text": "In 2016 the Central Information Commission (CIC), on Kejriwal's RTI request, ordered Gujarat University to disclose Modi's degree information. On 21 December 2016 it ordered Delhi University to allow inspection of its 1978 BA records, on Neeraj's RTI.",
+          "sources": [
+            "s5",
+            "s9"
+          ]
+        },
+        {
+          "text": "On 31 March 2023 Gujarat High Court quashed the CIC order and imposed Rs 25,000 costs on Kejriwal. It said his request for an already public degree mocked the RTI Act and raised doubts about his motives.",
+          "sources": [
+            "s3",
+            "s1"
+          ]
+        },
+        {
+          "text": "On 25 August 2025 Delhi High Court (Justice Sachin Datta) set aside the CIC order on Delhi University's 1978 BA records as exempt personal information under Section 8(1)(j) of the RTI Act. An appeal is pending before a Division Bench.",
+          "sources": [
+            "s9",
+            "s2",
+            "s11"
+          ]
+        },
+        {
+          "text": "Delhi University argued the data is personal information held in a fiduciary capacity. The Delhi High Court said the records are exempt and cannot be disclosed to satisfy public curiosity.",
+          "sources": [
+            "s9",
+            "s4"
+          ]
+        },
+        {
+          "text": "In September 2026 a Gujarat High Court Division Bench (Chief Justice Sunita Agarwal, Justice DN Ray) dismissed Kejriwal's appeal against the Rs 25,000 costs. The appeal concerned costs, not the records.",
+          "sources": [
+            "s5",
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "In May 2016 the BJP released Modi's mark sheets, and Arun Jaitley said Kejriwal's fake-degree charge took politics to its lowest level. Delhi University argued the records are personal information. The Gujarat High Court quashed the CIC order and said Kejriwal's request created doubt about his motives. Kejriwal argued the Prime Minister's qualifications are a public-interest matter. The Gujarat Division Bench rejected that argument.",
+        "sources": [
+          "s7",
+          "s9",
+          "s3",
+          "s6"
+        ]
+      },
+      "verdict": "The Delhi High Court held the Delhi University records exempt from RTI, and that ruling is under appeal. The Gujarat High Court quashed the order on Gujarat University records. No court has ruled on whether the degree is genuine, and no court order requires disclosure of either university's records. The Gujarat courts ordered Kejriwal to pay Rs 25,000 costs.",
+      "timeline": [
+        {
+          "date": "2017-01-23",
+          "kind": "relief",
+          "text": "Delhi HC stays CIC order on Delhi University records.",
+          "source": "s2"
+        },
+        {
+          "date": "2023-03-31",
+          "kind": "verdict",
+          "text": "Gujarat HC quashes CIC order; Kejriwal ordered to pay Rs 25,000 costs.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-08-25",
+          "kind": "verdict",
+          "text": "Delhi HC sets aside CIC order on DU records.",
+          "source": "s9"
+        },
+        {
+          "date": "2026-09",
+          "kind": "verdict",
+          "text": "Gujarat HC Division Bench dismisses Kejriwal's appeal on costs.",
+          "source": "s6"
+        }
+      ],
+      "people": [
+        "p-narendra-modi",
+        "p-arvind-kejriwal",
+        "p-amit-shah",
+        "i-cic",
+        "i-gujarat-high-court",
+        "i-delhi-high-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "HC quashes CIC order on PM Modi's degree, imposes Rs 25k cost on Kejriwal",
+          "outlet": "Business Standard",
+          "date": "2023-03-31",
+          "url": "https://www.business-standard.com/india-news/hc-quashes-cic-order-on-pm-modi-s-degree-imposes-rs-25k-cost-on-kejriwal-123033100570_1.html",
+          "type": "news",
+          "supports": "Gujarat HC quashed the CIC order and imposed Rs 25,000 costs on Kejriwal on 31 March 2023.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Delhi High Court Sets Aside CIC Order Directing Disclosure Of Information On PM Modi's Degree",
+          "outlet": "LiveLaw",
+          "date": "2025-08-25",
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/narendra-modi-degree-information-delhi-university-rti-301885",
+          "type": "news",
+          "supports": "LiveLaw report: Justice Sachin Datta set aside the CIC order on DU's 1978 BA records; arguments of DU and the Solicitor General.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Modi degree: HC quashes order asking Gujarat University to provide details, fines Arvind Kejriwal",
+          "outlet": "Scroll.in",
+          "date": "2023-03-31",
+          "url": "https://scroll.in/latest/1046606/modis-degree-hc-quashes-order-asking-gujarat-university-to-provide-details-fines-arvind-kejriwal",
+          "type": "news",
+          "supports": "Scroll: Gujarat HC quashed the 2016 CIC order, fined Kejriwal Rs 25,000 payable to the state legal services authority; said he made a mockery of RTI, the degree being already public.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Why Delhi HC said Modi's degree is exempt from RTI, can't be disclosed to satisfy public curiosity",
+          "outlet": "ThePrint",
+          "date": "2025-08-25",
+          "url": "https://theprint.in/judiciary/why-delhi-hc-said-modis-degree-is-exempt-from-rti-cant-be-disclosed-to-satisfy-public-curiosity/2729207",
+          "type": "news",
+          "supports": "ThePrint: Delhi HC held academic records are personal information under Section 8(1)(j); records cannot be disclosed to satisfy public curiosity; CIC order called misconceived.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "PM Modi degree case: Gujarat HC rejects Kejriwal's appeal, upholds Rs 25,000 cost on him",
+          "outlet": "ThePrint",
+          "date": "2026-09-29",
+          "url": "https://theprint.in/india/pm-modi-degree-case-gujarat-hc-rejects-kejriwals-appeal-upholds-rs-25000-cost-on-him/3056758/",
+          "type": "news",
+          "supports": "Division Bench of CJ Sunita Agarwal and Justice DN Ray dismissed Kejriwal's appeal; the quashed CIC directive dated from 2016.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "PM Modi degree row: Gujarat High Court dismisses Arvind Kejriwal's appeal, upholds Rs 25,000 costs",
+          "outlet": "Bar & Bench",
+          "date": "2026-09-30",
+          "url": "https://www.barandbench.com/news/litigation/pm-modi-degree-row-gujarat-high-court-dismisses-arvind-kejriwals-appeal-upholds-25000-costs",
+          "type": "news",
+          "supports": "Division Bench upheld the costs and dismissed Kejriwal's appeal; rejected the argument that the PM's office made his records a public interest matter.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "BJP releases Modi mark sheets, AAP doubts authenticity",
+          "outlet": "Deccan Herald",
+          "date": "2016-05-09",
+          "url": "https://www.deccanherald.com/national/bjp-releases-modi-mark-sheets-aap-doubts-authenticity-525174.html",
+          "type": "news",
+          "supports": "Deccan Herald: in May 2016 the BJP released Modi's mark sheets; Arun Jaitley called Kejriwal's fake-degree charge politics at its lowest level.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "BJP shows PM's degrees but AAP keeps row alive",
+          "outlet": "Business Standard (IANS)",
+          "date": "2016-05-09",
+          "url": "https://www.business-standard.com/article/news-ians/bjp-shows-pm-s-degrees-but-aap-keeps-row-alive-roundup-116050901101_1.html",
+          "type": "news",
+          "supports": "Headline: AAP kept the row alive after BJP showed the degrees. Page blocked (403), headline only.",
+          "checked": false
+        },
+        {
+          "id": "s9",
+          "title": "University of Delhi v. Neeraj & Anr, W.P.(C) 600/2017 and connected matters (Judgment, 25 August 2025)",
+          "outlet": "Delhi High Court (judgment copy hosted by LiveLaw)",
+          "date": "2025-08-25",
+          "url": "https://www.livelaw.in/pdf_upload/58725082025cw6002017153545-617199.pdf",
+          "type": "court",
+          "supports": "Justice Sachin Datta sets aside the CIC orders (including 21.12.2016 on Neeraj's RTI); information exempt under Section 8(1)(j); stay of 23.01.2017 recorded.",
+          "checked": true
+        },
+        {
+          "id": "s11",
+          "title": "PM Modi's degree row: Delhi HC gives DU 3 weeks to object to appeal delay",
+          "outlet": "Business Standard",
+          "date": "2026-02-10",
+          "url": "https://www.business-standard.com/india-news/pm-degree-row-delhi-hc-du-objections-delay-filing-appeal-non-disclosure-126021000885_1.html",
+          "type": "news",
+          "supports": "Delhi HC gave DU three weeks to object to the delayed appeals against the 2025 ruling; names the appellants, including RTI activist Neeraj and AAP's Sanjay Singh.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.livelaw.in/pdf_upload/58725082025cw6002017153545-617199.pdf",
+          "caption": "Delhi High Court judgment of 25 August 2025 setting aside the CIC orders on Delhi University degree records (175 pages).",
+          "credit": "Delhi High Court"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-arvind-kejriwal",
+          "why": "RTI applicant fined Rs 25,000"
+        }
+      ],
+      "tags": [
+        "Modi degree",
+        "RTI",
+        "CIC",
+        "Delhi University",
+        "Gujarat University",
+        "Kejriwal"
+      ]
+    },
+    {
+      "id": "zakia-jafri-sc-clean-chit-modi-teesta-setalvad-arrest",
+      "chapter": "agency-raj",
+      "headline": "Court upheld Modi's 2002 clean chit. Next day, Teesta Setalvad was arrested.",
+      "dek": "On 24 June 2022 the Supreme Court upheld the SIT clean chit to Narendra Modi over the 2002 Gujarat riots. On 25 June Gujarat police arrested activist Teesta Setalvad and ex-DGP RB Sreekumar for allegedly fabricating evidence. An Ahmedabad court refused Setalvad's discharge in July 2023.",
+      "dateStart": "2012-02",
+      "dateEnd": "2023-07",
+      "where": "Gujarat",
+      "evidence": "court",
+      "outcome": "cleared",
+      "outcomeText": "SC upheld Modi’s clean chit in 2022. Setalvad’s forgery case awaits trial.",
+      "whatHappened": [
+        {
+          "text": "Zakia Jafri alleged a larger conspiracy behind the 2002 riots, naming then CM Narendra Modi and other officials in a complaint dated 8 June 2006. The SIT's final report of 8 February 2012 found no case. A magistrate accepted it.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "On 24 June 2022 Justices AM Khanwilkar, Dinesh Maheshwari and CT Ravikumar dismissed her plea. They found no proof of conspiracy and held the Tehelka sting tapes of no avail against the persons named.",
+          "sources": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "text": "The court said the protest petition was pursued \"to keep the pot boiling, obviously, for ulterior design\". It said those involved in such abuse of process need to be in the dock.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "The judgment does not name Setalvad in that passage. It records the SIT counsel's submission that the matter was pursued \"at the behest of Ms. Teesta Setalvad\".",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "On 25 June 2022 Gujarat's Anti-Terror Squad took Teesta Setalvad into custody. The Ahmedabad Crime Branch arrested former DGP RB Sreekumar at his Gandhinagar home. The FIR named Sanjiv Bhatt and alleged fabricated evidence in the 2002 cases.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Hours later Amit Shah told ANI that Setalvad had given baseless information to police about the 2002 riots.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "In July 2023 the Supreme Court granted Setalvad bail, noting a chargesheet had been filed and custodial interrogation was not needed. The same month an Ahmedabad court refused her discharge, finding a prima facie case against her.",
+          "sources": [
+            "s6",
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The SIT's final report, the magistrate and the Supreme Court all found no case against Modi. The Supreme Court said the SIT's opinion was a plausible view. Shah said Setalvad had given baseless information to police. The sources reviewed do not record Setalvad's or Sreekumar's response to the fabrication charge.",
+        "sources": [
+          "s5",
+          "s3",
+          "s6"
+        ]
+      },
+      "verdict": "The Supreme Court upheld the clean chit and found no proof of a conspiracy. The next day Gujarat police arrested Setalvad, on an FIR alleging fabricated evidence. An Ahmedabad court refused her discharge in July 2023, finding a prima facie case. Whether the charges hold is for a trial.",
+      "timeline": [
+        {
+          "date": "2012-02-08",
+          "kind": "report",
+          "text": "SIT final report finds no case against Modi; magistrate accepts it.",
+          "source": "s5"
+        },
+        {
+          "date": "2022-06-24",
+          "kind": "verdict",
+          "text": "Supreme Court dismisses Zakia Jafri's plea against the clean chit.",
+          "source": "s5"
+        },
+        {
+          "date": "2022-06-25",
+          "kind": "arrest",
+          "text": "Setalvad taken into custody; Sreekumar arrested in Gandhinagar.",
+          "source": "s3"
+        },
+        {
+          "date": "2023-07-19",
+          "kind": "relief",
+          "text": "Supreme Court grants Setalvad bail; chargesheet already filed.",
+          "source": "s6"
+        },
+        {
+          "date": "2023-07",
+          "kind": "verdict",
+          "text": "Ahmedabad court refuses Setalvad's discharge; prima facie case found.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "p-narendra-modi",
+        "p-amit-shah",
+        "p-teesta-setalvad",
+        "p-zakia-jafri",
+        "p-rb-sreekumar",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Zakia Jafri: Judgment Summary",
+          "outlet": "Supreme Court Observer",
+          "date": "2022-06-24",
+          "url": "https://www.scobserver.in/reports/zakia-jafri-judgment-summary/",
+          "type": "news",
+          "supports": "Summary of the 24 June 2022 judgment: no proof of conspiracy, Tehelka tapes a red herring, Setalvad remark.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "SC dismisses Zakia Jafri's plea challenging SIT's clean chit to 64 people including then CM Narendra Modi",
+          "outlet": "The Tribune",
+          "date": "2022-06-24",
+          "url": "https://www.tribuneindia.com/news/nation/sc-dismisses-zakia-jafris-plea-challenging-sits-clean-chit-to-64-people-including-then-cm-narendra-modi-in-2002-gujarat-riots-case-406574",
+          "type": "news",
+          "supports": "Supreme Court upheld the SIT clean chit and the magistrate's acceptance of the SIT's report.",
+          "checked": false
+        },
+        {
+          "id": "s3",
+          "title": "Gujarat Police take Mumbai activist Teesta Setalvad into custody for alleged forgery",
+          "outlet": "Scroll.in",
+          "date": "2022-06-25",
+          "url": "https://scroll.in/latest/1026938/scroll_in",
+          "type": "news",
+          "supports": "Setalvad detained and Sreekumar arrested on 25 June 2022; FIR charges; Shah's ANI remarks; link to the Supreme Court remark.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Teesta Setalvad arrest: Residents from 21 states, human rights group call for her release",
+          "outlet": "Scroll.in",
+          "date": "2022-06-27",
+          "url": "https://scroll.in/latest/1027062/scroll_in",
+          "type": "news",
+          "supports": "Public calls for Setalvad's release after the arrest.",
+          "checked": false
+        },
+        {
+          "id": "s5",
+          "title": "Zakia Ahsan Jafri v. State of Gujarat (Judgment, 24 June 2022)",
+          "outlet": "Supreme Court of India (copy hosted by Supreme Court Observer)",
+          "date": "2022-06-24",
+          "url": "https://www.scobserver.in/wp-content/uploads/2021/11/Judgment-Zakia-Jafri-v-Gujarat.pdf",
+          "type": "court",
+          "supports": "SIT final report of 8.2.2012 upheld; complaint dated 8.6.2006; Tehelka tapes of no avail; \"pot boiling\" paragraph; SIT counsel's submission naming Setalvad.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "SC grants bail to activist Teesta Setalvad",
+          "outlet": "Editorji",
+          "date": "2023-07-19",
+          "url": "https://www.editorji.com/india-news/sc-grants-bail-to-activist-teesta-setalvad-1689763040820",
+          "type": "news",
+          "supports": "Supreme Court bench of Justices Gavai, Bopanna and Datta granted Setalvad bail, noting a chargesheet was filed and custodial interrogation was not necessary.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Gujarat Riots 2002: Ahmedabad Court dismisses Teesta Setalvad's discharge application in Fabrication of Evidence case",
+          "outlet": "Organiser",
+          "date": "2023-07-21",
+          "url": "https://organiser.org/2023/07/21/184791/bharat/gujarat/gujarat-riots-2002-ahmedabad-court-dismisses-teesta-setalvads-discharge-application-in-fabrication-of-evidence-case/amp/",
+          "type": "news",
+          "supports": "Trial court held the material prima facie indicates a case against Setalvad can be sustained; rejected her contention that evidence does not connect her to the offence.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "p-narendra-modi",
+          "why": "Given clean chit by SIT and Supreme Court"
+        },
+        {
+          "to": "p-teesta-setalvad",
+          "why": "Arrested a day after the verdict"
+        }
+      ],
+      "tags": [
+        "Gujarat 2002",
+        "Zakia Jafri",
+        "SIT",
+        "Teesta Setalvad",
+        "Supreme Court",
+        "Sreekumar"
+      ]
+    },
+    {
+      "id": "pm-photo-vaccine-certificates-ration-bags",
+      "chapter": "public-loot",
+      "headline": "Modi-photo ration bags: Rs 13.29 crore ordered in Rajasthan alone.",
+      "dek": "In March 2021 the Election Commission asked the Centre to remove Modi's photo from vaccine certificates in poll-bound states, and the Health Ministry did so again before the 2022 polls. In February 2024 The News Minute reported an RTI reply showing FCI's Jaipur office ordered 1.07 crore ration bags with his image.",
+      "dateStart": "2021-03",
+      "dateEnd": "2024-02",
+      "where": "National, Kerala, Rajasthan",
+      "money": {
+        "crore": 13.29,
+        "label": "Rs 13.29 crore on Modi-branded ration bags in Rajasthan alone (FCI RTI reply)"
+      },
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Photo removed in poll states only; Kerala High Court dismissed a challenge to it.",
+      "whatHappened": [
+        {
+          "text": "Reports on 6 March 2021 said the Election Commission had asked the Centre to remove the PM's photo from vaccine certificates in poll-bound states. On 9 March Health Secretary Rajesh Bhushan wrote that the directions would be complied with.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "In January 2022 the Health Ministry again applied CoWIN filters to remove the PM's photo in five poll-bound states: Uttar Pradesh, Uttarakhand, Punjab, Goa and Manipur, to comply with the model code.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "In December 2021 a Kerala High Court single judge dismissed Peter Myaliparambil's plea, called it politically motivated, and imposed Rs 1 lakh costs. On 25 January 2022 a Division Bench dismissed the appeal and cut costs to Rs 25,000.",
+          "sources": [
+            "s4",
+            "s8",
+            "s7"
+          ]
+        },
+        {
+          "text": "A 19 February 2024 News Minute report, citing an RTI reply obtained by Ajay Bose, said FCI's Jaipur office ordered 1.07 crore bags with the PM's image at Rs 12.375 each, Rs 13.29 crore. Spending elsewhere is unclear.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "An unnamed Consumer Affairs official, quoted by The News Minute from The Hindu, said branding grain bags with political faces began in 2024, ahead of the election, and that plain jute sacks were used from 2020.",
+          "sources": [
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "An unidentified EC official told ThePrint that the Health Ministry said the vaccination scheme was rolled out before the polls. The Kerala High Court Division Bench held the photo is not an advertisement. No response from the Centre or FCI to the ration bag report was found in the sources reviewed.",
+        "sources": [
+          "s1",
+          "s7"
+        ]
+      },
+      "verdict": "After the Election Commission asked, the Health Ministry said it would comply within days. Elsewhere the Prime Minister's photo stayed on the certificates, and the Kerala High Court dismissed a challenge to it. One state's ration bag order alone came to Rs 13.29 crore.",
+      "timeline": [
+        {
+          "date": "2021-03-06",
+          "kind": "event",
+          "text": "EC asks Centre to remove PM photo from vaccine certificates in poll states.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-12-21",
+          "kind": "verdict",
+          "text": "Kerala HC dismisses plea to remove photo; Rs 1 lakh costs.",
+          "source": "s4"
+        },
+        {
+          "date": "2022-01-25",
+          "kind": "verdict",
+          "text": "Division Bench dismisses appeal, holds photo not an ad, cuts costs to Rs 25,000.",
+          "source": "s7"
+        },
+        {
+          "date": "2022-01-10",
+          "kind": "relief",
+          "text": "Photo removed from certificates in five poll-bound states.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-02-19",
+          "kind": "report",
+          "text": "RTI reveals Rs 13.29 crore ration bags with PM image in Rajasthan.",
+          "source": "s6"
+        }
+      ],
+      "people": [
+        "p-narendra-modi",
+        "i-eci",
+        "i-fci",
+        "i-health-ministry"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "EC asks Centre to remove PM Modi's photos from coronavirus vaccination certificates",
+          "outlet": "Scroll.in",
+          "date": "2021-03-06",
+          "url": "https://scroll.in/latest/988739/ec-asks-centre-to-remove-pm-modis-photos-from-coronavirus-vaccination-certificates-reports",
+          "type": "news",
+          "supports": "EC directed the Centre to remove the PM photo from vaccine certificates in poll-bound states; reports dated 6 March 2021.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "No PM photo on Covid-19 vaccine certificates in poll-bound states as Centre adds 'necessary filters'",
+          "outlet": "Scroll.in",
+          "date": "2021-03-10",
+          "url": "https://scroll.in/latest/989255/no-pm-photo-on-covid-19-vaccine-certificates-in-poll-bound-states-as-centre-adds-necessary-filters",
+          "type": "news",
+          "supports": "Health Secretary Rajesh Bhushan letter of 9 March 2021 saying the EC directions will be complied with; Co-WIN filters applied.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "No photo of PM Modi on COVID-19 vaccination certificate in 5 poll-bound states",
+          "outlet": "Free Press Journal (ANI)",
+          "date": "2022-01-10",
+          "url": "https://www.freepressjournal.in/amp/india/no-photo-of-pm-modi-on-covid-19-vaccination-certificate-in-5-poll-bound-states",
+          "type": "news",
+          "supports": "Photo removed from certificates in UP, Uttarakhand, Punjab, Goa and Manipur before assembly polls.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Kerala High Court dismisses plea to remove PM Modi photo from COVID vaccine certificate, imposes Rs 1 lakh costs",
+          "outlet": "Bar & Bench",
+          "date": "2021-12-21",
+          "url": "https://www.barandbench.com/news/kerala-high-court-dismisses-plea-to-remove-pm-modi-photo-from-covid-vaccine-certificate-imposes-1-lakh-costs",
+          "type": "news",
+          "supports": "Kerala HC dismissed the plea and imposed Rs 1 lakh costs; petitioner argued it was a media campaign for the PM.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Kerala HC dismisses appeal against PM's photo on vaccine certificate, says not ad",
+          "outlet": "The News Minute",
+          "date": "2022-01-25",
+          "url": "https://www.thenewsminute.com/amp/story/kerala/kerala-hc-dismisses-appeal-against-pm-s-photo-vaccine-certificate-says-not-ad-160218",
+          "type": "news",
+          "supports": "Division Bench dismissed the appeal and held the photo is not an advertisement.",
+          "checked": false
+        },
+        {
+          "id": "s6",
+          "title": "Rs 13 crore spent on ration bags with PM Modi's image in just one state",
+          "outlet": "The News Minute",
+          "date": "2024-02-19",
+          "url": "https://www.thenewsminute.com/news/newsrs-13-crore-spent-on-ration-bags-with-pm-modis-image-in-just-one-state",
+          "type": "investigation",
+          "supports": "News Minute: RTI by Ajay Bose, 1.07 crore PM-image bags ordered by FCI Jaipur at Rs 12.375 each, Rs 13.29 crore; reply date not given; contractors named.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Peter Myaliparambil vs Union of India, Kerala High Court Division Bench (W.A. 116/2022)",
+          "outlet": "Kerala High Court (via Indian Kanoon)",
+          "date": "2022-01-25",
+          "url": "https://indiankanoon.org/doc/111523608/",
+          "type": "court",
+          "supports": "Division Bench dismissed the appeal, held the photo is not an advertisement, and reduced costs to Rs 25,000.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Kerala HC quashes plea to remove PM's photo from vax certificate, imposes Rs 1L fine on petitioner",
+          "outlet": "Onmanorama",
+          "date": "2021-12-21",
+          "url": "https://www.onmanorama.com/news/kerala/2021/12/21/kc-quashes-plea-against-pm-photo-on-vax-certificate-imposes-fine.html",
+          "type": "news",
+          "supports": "Single judge called the plea frivolous, politically motivated and publicity interest litigation; imposed Rs 1 lakh costs.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "pm-modi-ads-rs-2586-crore-rti-cbc",
+          "why": "The same publicity push, in advertising spend"
+        },
+        {
+          "to": "p-narendra-modi",
+          "why": "His photo and image on the material"
+        }
+      ],
+      "tags": [
+        "vaccine certificate",
+        "ration bags",
+        "PM photo",
+        "FCI",
+        "Election Commission",
+        "Kerala High Court"
+      ]
+    },
+    {
+      "id": "pm-modi-ads-rs-2586-crore-rti-cbc",
+      "chapter": "public-loot",
+      "headline": "Rs 2,586 crore on ads promoting Modi since 2020, RTI reply says.",
+      "dek": "A Central Bureau of Communication reply to an RTI by Saket Gokhale, reported in June 2026, put one agency's spend on promoting the Prime Minister at Rs 2,586 crore since 2020. A separate Lok Sabha reply gave Rs 5,987.46 crore for all Union ad spend from 2014-15 to 2024-25.",
+      "dateStart": "2014-04",
+      "dateEnd": "2026-06",
+      "where": "National",
+      "money": {
+        "crore": 2586,
+        "label": "Rs 2,586 crore on Union ads promoting PM Modi since 2020 (RTI reply, one agency)"
+      },
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "Recipients withheld in RTI reply; no government response found in sources reviewed.",
+      "whatHappened": [
+        {
+          "text": "A Lok Sabha written reply by MoS I&B L Murugan to SP MP Iqra Hasan said the Centre spent Rs 5,987.46 crore on advertisements from 2014-15 to 2024-25. Newslaundry puts that at about Rs 1.5 crore a day.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Former Trinamool Rajya Sabha MP Saket Gokhale filed an RTI on 1 June 2026. The Central Bureau of Communication replied on 16 June: Rs 2,586 crore on ads promoting PM Modi from 2020. Outlets differ on the end date.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "As reported, about Rs 796 crore went to print, Rs 936 crore to radio and TV, Rs 583.97 crore to hoardings. New media rose from Rs 14 crore in 2020-21 to Rs 131.35 crore in 2025-26.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "The reply came from one agency, the Central Bureau of Communication. The bureau did not name the agencies that received the money. The reports do not say whether other ministries, PSUs or party advertising are included.",
+          "sources": [
+            "s2"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "No response from the Centre or the BJP was found in the sources reviewed. The bureau's reply, which did not name the recipients, is the only official statement in the sources. The RTI reply itself was not seen, only press reports of it.",
+        "sources": [
+          "s2"
+        ]
+      },
+      "verdict": "A Lok Sabha reply gave Rs 5,987.46 crore for all Union ads from 2014-15 to 2024-25. A separate RTI reply, as reported, gave Rs 2,586 crore for one agency's ads promoting the Prime Minister since 2020. The two figures cover different scopes and do not compare directly. The bureau did not say who was paid.",
+      "timeline": [
+        {
+          "date": "2026-03-31",
+          "kind": "report",
+          "text": "Newslaundry publishes Lok Sabha ad-spend total of Rs 5,987.46 crore.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-06-01",
+          "kind": "probe",
+          "text": "Saket Gokhale files RTI on ads promoting PM.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-06-16",
+          "kind": "report",
+          "text": "CBC replies: Rs 2,586 crore since 2020; recipients not named.",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "p-narendra-modi",
+        "p-saket-gokhale",
+        "i-cbc"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Follow the money: Inside Modi govt's Rs 1.5 crore-a-day ad spend",
+          "outlet": "Newslaundry",
+          "date": "2026-03-31",
+          "url": "https://www.newslaundry.com/2026/03/31/follow-the-money-inside-modi-govts-rs-15-crore-a-day-ad-spend",
+          "type": "investigation",
+          "supports": "Lok Sabha reply by MoS L Murugan: Rs 5,987.46 crore on advertisements, 2014-15 to 2024-25.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Centre spent Rs 2,586 crore on PM Modi's ads from 2020-26: RTI",
+          "outlet": "Siasat",
+          "date": "2026-06-19",
+          "url": "https://www.siasat.com/centre-spent-rs-2586-crore-on-pm-modis-ads-from-2020-26-rti-3492198/",
+          "type": "news",
+          "supports": "CBC reply to Saket Gokhale's RTI: Rs 2,586 crore on ads promoting PM Modi; platform split; recipients withheld.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Centre spent Rs 2,586 crore on PM Modi publicity since 2020, RTI reveals",
+          "outlet": "National Herald (Congress-linked outlet)",
+          "date": "2026-06",
+          "url": "https://www.nationalheraldindia.com/politics/centre-spent-rs-2586-crore-on-pm-narendra-modi-publicity-campaigns-since-2020-rti-reveals",
+          "type": "news",
+          "supports": "National Herald: same CBC RTI reply, obtained by former TMC Rajya Sabha MP Saket Gokhale; new-media rise from Rs 14 crore to Rs 131.35 crore.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "pm-photo-vaccine-certificates-ration-bags",
+          "why": "Same publicity push on certificates and ration bags"
+        },
+        {
+          "to": "p-narendra-modi",
+          "why": "Subject of the advertising"
+        }
+      ],
+      "tags": [
+        "advertising",
+        "CBC",
+        "RTI",
+        "Saket Gokhale",
+        "publicity",
+        "Lok Sabha reply"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "p-narendra-modi",
+      "name": "Narendra Modi",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Prime Minister of India since May 2014; Gujarat Chief Minister 2001 to 2014.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Official_Photograph_of_Prime_Minister_Narendra_Modi_Portrait.png?width=640",
+      "photoCredit": "Wikimedia Commons / Prime Minister's Office, Government of India / GODL-India"
+    },
+    {
+      "id": "p-amit-shah",
+      "name": "Amit Shah",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Union Home Minister since 2019; BJP president 2014 to 2020; Gujarat minister of state for home 2003 to 2010.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Shri_Amit_Shah.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Ministry of Home Affairs, Government of India / GODL-India"
+    },
+    {
+      "id": "p-jay-shah",
+      "name": "Jay Shah",
+      "type": "person",
+      "role": "Amit Shah's son; BCCI secretary 2019 to 2024; ICC Independent Chair since December 2024.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/BCCI_Secretary_Shri_Jay_Shah_in_PMO_New_Delhi.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Prime Minister's Office, Government of India / GODL-India"
+    },
+    {
+      "id": "p-arvind-kejriwal",
+      "name": "Arvind Kejriwal",
+      "type": "person",
+      "party": "party-aap",
+      "role": "AAP leader and former Delhi Chief Minister; RTI applicant in the Modi degree case."
+    },
+    {
+      "id": "p-prashant-bhushan",
+      "name": "Prashant Bhushan",
+      "type": "person",
+      "role": "Supreme Court lawyer who argued the Sahara-Birla petition for Common Cause."
+    },
+    {
+      "id": "p-bh-loya",
+      "name": "Brijgopal Harkishan Loya",
+      "type": "person",
+      "role": "Special CBI judge in Mumbai who presided over the Sohrabuddin trial; died 1 December 2014."
+    },
+    {
+      "id": "p-niranjan-takle",
+      "name": "Niranjan Takle",
+      "type": "person",
+      "role": "Journalist who wrote The Caravan's November 2017 reports on Judge Loya's death."
+    },
+    {
+      "id": "p-teesta-setalvad",
+      "name": "Teesta Setalvad",
+      "type": "person",
+      "role": "Activist and co-petitioner in the Zakia Jafri case; arrested 25 June 2022 on a fabrication-of-evidence FIR; later granted bail."
+    },
+    {
+      "id": "p-zakia-jafri",
+      "name": "Zakia Jafri",
+      "type": "person",
+      "role": "Petitioner who challenged the SIT clean chit to Modi in the 2002 Gujarat riots case."
+    },
+    {
+      "id": "p-rb-sreekumar",
+      "name": "RB Sreekumar",
+      "type": "person",
+      "role": "Former Gujarat DGP; arrested on 25 June 2022 in the fabrication-of-evidence case."
+    },
+    {
+      "id": "p-saket-gokhale",
+      "name": "Saket Gokhale",
+      "type": "person",
+      "party": "party-tmc",
+      "role": "Trinamool Congress MP who filed the RTI on advertising that promotes the Prime Minister."
+    },
+    {
+      "id": "i-supreme-court",
+      "name": "Supreme Court of India",
+      "type": "institution",
+      "role": "India's apex court."
+    },
+    {
+      "id": "i-cbi",
+      "name": "Central Bureau of Investigation",
+      "type": "agency",
+      "role": "Central investigating agency that prosecuted the Sohrabuddin case."
+    },
+    {
+      "id": "i-cic",
+      "name": "Central Information Commission",
+      "type": "institution",
+      "role": "Appeal body under the Right to Information Act."
+    },
+    {
+      "id": "i-eci",
+      "name": "Election Commission of India",
+      "type": "institution",
+      "role": "Constitutional body that runs elections and enforces the model code of conduct."
+    },
+    {
+      "id": "i-fci",
+      "name": "Food Corporation of India",
+      "type": "agency",
+      "role": "Central agency that buys and distributes foodgrain, including free ration."
+    },
+    {
+      "id": "i-health-ministry",
+      "name": "Union Health Ministry",
+      "type": "institution",
+      "role": "Ministry that runs the CoWIN portal and vaccine certificates."
+    },
+    {
+      "id": "i-cbc",
+      "name": "Central Bureau of Communication",
+      "type": "agency",
+      "role": "Information and Broadcasting Ministry body that places Union government advertising."
+    },
+    {
+      "id": "i-gujarat-high-court",
+      "name": "Gujarat High Court",
+      "type": "institution",
+      "role": "High court that quashed the CIC degree order in 2023 and heard The Wire's case."
+    },
+    {
+      "id": "i-delhi-high-court",
+      "name": "Delhi High Court",
+      "type": "institution",
+      "role": "High court that set aside the CIC order on Delhi University records in August 2025."
+    },
+    {
+      "id": "c-aditya-birla-group",
+      "name": "Aditya Birla Group",
+      "type": "company",
+      "role": "Industrial group raided by the Income Tax department in October 2013."
+    },
+    {
+      "id": "c-sahara-group",
+      "name": "Sahara India Pariwar",
+      "type": "company",
+      "role": "Group raided by the Income Tax department in November 2014."
+    },
+    {
+      "id": "m-the-wire",
+      "name": "The Wire",
+      "type": "media",
+      "role": "Independent news site that published the October 2017 Temple Enterprise report."
+    },
+    {
+      "id": "m-the-caravan",
+      "name": "The Caravan",
+      "type": "media",
+      "role": "Magazine that published the Loya family's account in November 2017."
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "Modi's monogrammed suit cost Rs 10 lakh (Jan 2015) and was a gift or favour to the PM.",
+      "whatWasFound": "The Rs 10 lakh figure is Rahul Gandhi's claim at a Delhi rally in late January 2015. Other reports gave Rs 1 lakh to Rs 7 lakh. No bill or invoice was found. The suit, with 'Narendra Damodardas Modi' woven into the stripes, was one of 455 gifts auctioned in Surat; it sold on 20 February 2015 for Rs 4.31 crore to diamond trader Lalji Patel and son, proceeds to the Ganga clean-up. Who paid for the suit was not found. Not written up as a case: no documented wrongdoing.",
+      "sources": [
+        "https://www.business-standard.com/article/pti-stories/modi-s-suit-goes-under-the-hammer-for-rs-4-31-crore-115022000899_1.html",
+        "https://www.aljazeera.com/amp/news/2015/2/18/india-pm-to-auction-controversial-suit-bearing-his-name",
+        "https://www.tribuneindia.com/news/archive/nation/narendra-modi-s-suit-sold-for-rs-4-31-cr-44489"
+      ]
+    },
+    {
+      "claim": "Sahara-Birla papers: Modi's or BJP's own response, and whether any agency ever examined the 'Gujarat CM' entries.",
+      "whatWasFound": "The Supreme Court order text was not opened; details come from LiveLaw's report (opened). No statement from Modi or the BJP on the entries was found in LiveLaw or Newslaundry's explainer, and no agency examination of the 'Gujarat CM' entries was found. Sahara's 'fictitious' claim and Birla's explanation come from the same report.",
+      "sources": [
+        "https://www.livelaw.in/sc-dismisses-plea-probe-sahara-birla-documents-day-long-hearing/"
+      ]
+    },
+    {
+      "claim": "The Wire's original 8 October 2017 report: exact turnover figures (Rs 50,000 to Rs 80.5 crore) and loan details.",
+      "whatWasFound": "The original article could not be opened. Revenue figures (Rs 50,000 in 2014-15 to Rs 80.5 crore in 2015-16) come from Newslaundry's report of it, which cites Registrar of Companies filings. The 16,000 times figure is from Scroll's report of the High Court hearing. Loan details were not confirmed.",
+      "sources": [
+        "https://cpj.org/2017/10/indian-court-bars-the-wire-from-publishing-stories/",
+        "https://scroll.in/latest/864416/scroll_in"
+      ]
+    },
+    {
+      "claim": "Current status of Jay Shah's criminal and civil defamation cases against The Wire.",
+      "whatWasFound": "The last stage found is 27 August 2019, when the Supreme Court let The Wire withdraw its petitions and the Wire said it would face trial. No later report was found on the trial or the civil suit.",
+      "sources": []
+    },
+    {
+      "claim": "Any wrongdoing in Jay Shah's rise to BCCI secretary (2019) and ICC chair (2024).",
+      "whatWasFound": "Only the facts of his election are documented (ICC release: elected unopposed 27 August 2024, took charge 1 December 2024). No source reviewed alleges rule-breaking. Not treated as a corruption case.",
+      "sources": [
+        "https://www.icc-cricket.com/media-releases/jay-shah-elected-unopposed-as-independent-chair-of-international-cricket-council-icc-x2707"
+      ]
+    },
+    {
+      "claim": "Loya family's claims of an offer of money and pressure to stay silent, as reported by The Caravan.",
+      "whatWasFound": "These appear in Caravan reporting that the Supreme Court judgment recites, but the Supreme Court dismissed the petitions and found no ground for inquiry. Not used as fact. The Caravan page opened did not state them clearly to this agent.",
+      "sources": [
+        "https://api.sci.gov.in/supremecourt/2017/40744/40744_2017_Judgement_19-Apr-2018.pdf"
+      ]
+    },
+    {
+      "claim": "CBI formally decided not to appeal the 2018 Sohrabuddin acquittals.",
+      "whatWasFound": "LiveLaw (9 October 2025) says the CBI accepted the verdict but a decision on appealing was yet to be taken. A Deccan Herald headline says the CBI would not challenge it. Not stated as settled. Also, LiveLaw gives 13 December 2018 as the judgment date while news reports give 21 December 2018.",
+      "sources": [
+        "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-cbi-appeal-against-sohrabuddin-encounter-case-306453"
+      ]
+    },
+    {
+      "claim": "Teesta Setalvad's later bail and the outcome of the forgery case.",
+      "whatWasFound": "Supreme Court bail is reported by Editorji (date shown inconsistently on the page, so no date is given). Her discharge plea was reported rejected by an Ahmedabad court in 2023. Trial progress after that, and Sreekumar's bail, were not found.",
+      "sources": []
+    },
+    {
+      "claim": "Legal basis for the PM's photo in government ads (Supreme Court 2015 order) and whether the Rs 2,586 crore RTI total counts only PM-promoting ads.",
+      "whatWasFound": "The Supreme Court's earlier order on leaders' photos in government ads was not checked. The Rs 2,586 crore total is as reported from the CBC's RTI reply via Siasat; the CBC's own classification was not seen.",
+      "sources": [
+        "https://www.siasat.com/centre-spent-rs-2586-crore-on-pm-modis-ads-from-2020-26-rti-3492198/"
+      ]
+    },
+    {
+      "claim": "Gujarat University released Modi's degree documents, and the BA/MA certificates shown in 2016 are genuine or forged.",
+      "whatWasFound": "BJP showed the certificates in May 2016 and AAP questioned them. No court has ruled on authenticity. Only the RTI exemption rulings are documented. The Gujarat High Court's 31 March 2023 and Division Bench orders were not found on an official site; they are cited from news reports. The Delhi High Court judgment was read in full text. Delhi HC Solicitor General's statement that a 1978 BA degree exists is from LiveLaw.",
+      "sources": [
+        "https://www.deccanherald.com/national/bjp-releases-modi-mark-sheets-aap-doubts-authenticity-525174.html"
+      ]
+    },
+    {
+      "claim": "Date Jay Shah filed the criminal defamation complaint.",
+      "whatWasFound": "Newslaundry says 9 October 2017. CPJ says 11 October. The case uses 9 October. The date of the Rs 100 crore civil suit was not found; only the 12 October injunction is dated (CPJ).",
+      "sources": [
+        "https://www.newslaundry.com/amp/story/2017%2F10%2F11%2Fwire-case-jay-amit-shah-bjp-chief-rohini-singh",
+        "https://cpj.org/2017/10/indian-court-bars-the-wire-from-publishing-stories/"
+      ]
+    },
+    {
+      "claim": "Modi degree: Shah and Jaitley displayed Modi's BA and MA certificates in May 2016; AAP questioned them.",
+      "whatWasFound": "Deccan Herald and Business Standard pages returned 403 (headlines only). Sentence removed from the case."
+    },
+    {
+      "claim": "Judge Loya: a named BJP response (Jitendra Singh, Yogi Adityanath) beyond the Scroll verdict report.",
+      "whatWasFound": "Only the Scroll report of BJP leaders asking Rahul Gandhi to apologise was opened. Names removed."
+    },
+    {
+      "claim": "Judge Loya: Amit Shah's response to The Caravan's questions.",
+      "whatWasFound": "The Caravan says Shah had not responded at publication. No later response from Shah found in the sources opened."
+    },
+    {
+      "claim": "Setalvad: residents of 21 states and a rights group demanded her release.",
+      "whatWasFound": "Scroll report not opened (checked false). Sentence removed."
+    },
+    {
+      "claim": "Kerala photo case: Division Bench dismissed the appeal in January 2022 (The News Minute).",
+      "whatWasFound": "The News Minute page not opened (checked false). Kept as stated; needs an opened source before publication."
+    },
+    {
+      "claim": "Jay Shah: the Business Standard (PTI) account of the December 2017 partial lifting of the gag order.",
+      "whatWasFound": "Page not opened. The claim rests on The Wire account (opened)."
+    },
+    {
+      "claim": "Sahara sheets: Rs 40 crore to Gujarat CM in nine payments; Rs 25 crore Birla entry; Rs 115 crore and Rs 113 crore Sahara figures",
+      "whatWasFound": "Not in fetched LiveLaw, Scroll, Bar & Bench or National Herald text. Removed from the case. Earlier search summaries only.",
+      "sources": [
+        "https://www.nationalheraldindia.com/news/2017/01/11/sc-dismisses-common-cause-plea-for-probe-into-alleged-sahara-birla-payoffs-finds-parallel-with-jain-hawala-case"
+      ]
+    },
+    {
+      "claim": "Sahara and Birla raid dates (Oct 2013, Nov 2014) and Birla explanation (Gujarat Alkalis)",
+      "whatWasFound": "No date source in fetched text. Removed from the case.",
+      "sources": []
+    },
+    {
+      "claim": "Gujarat HC 31 Mar 2023 costs order (Justice Biren Vaishnav) read in full",
+      "whatWasFound": "Not fetched; reported text only (Business Standard, Scroll). Order text not verified.",
+      "sources": [
+        "https://scroll.in/latest/1046606/modis-degree-hc-quashes-order-asking-gujarat-university-to-provide-details-fines-arvind-kejriwal"
+      ]
+    },
+    {
+      "claim": "Modi-degree: Solicitor General said DU had no objection and a 1978 BA exists",
+      "whatWasFound": "Not in the Delhi HC judgment text. Removed from the case.",
+      "sources": [
+        "https://www.livelaw.in/pdf_upload/58725082025cw6002017153545-617199.pdf"
+      ]
+    },
+    {
+      "claim": "Judge Loya: 2026 developments in the case",
+      "whatWasFound": "Search on 9 Dec 2026 found no 2026 court filing or reopened probe. Latest verified development is the 31 July 2018 review dismissal.",
+      "sources": []
+    },
+    {
+      "claim": "Zakia Jafri: Setalvad and Sreekumar denial of fabrication",
+      "whatWasFound": "Not recorded in the sources reviewed; the site says so.",
+      "sources": []
+    },
+    {
+      "claim": "Sahara: BJP denial of the Gujarat CM entries (search summaries)",
+      "whatWasFound": "Not confirmed in a fetched source; not used.",
+      "sources": []
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "judge-loya-death-caravan-supreme-court-natural-causes",
+      "lead": "Sohrabuddin, Ishrat Jahan and other Gujarat encounter cases could be a protected-chapter theme (r23)."
+    },
+    {
+      "from": "modi-degree-rti-courts-block-disclosure",
+      "lead": "RTI dilution and information commission vacancies (r21 hidden-data)."
+    },
+    {
+      "from": "jay-shah-temple-enterprise-wire-report-defamation",
+      "lead": "Gag orders and defamation suits against media (r20 muzzled)."
+    },
+    {
+      "from": "sahara-birla-papers-gujarat-cm-entries-sc-refuses-probe",
+      "lead": "Amit Shah and the Ahmedabad District Cooperative Bank demonetisation deposits: r24 covers it."
+    },
+    {
+      "from": "pm-modi-ads-rs-2586-crore-rti-cbc",
+      "lead": "Government ad spend and who received it (r20 muzzled, r13 cag-loot publicity spend)."
+    },
+    {
+      "from": "zakia-jafri-sc-clean-chit-modi-teesta-setalvad-arrest",
+      "lead": "Arrests of critics after adverse verdicts (r04/r05 agency-raj); Sreekumar and Bhatt prosecutions."
+    },
+    {
+      "from": "pm-photo-vaccine-certificates-ration-bags",
+      "lead": "Modi flying in Adani's aircraft in 2014 campaign: r08 covers; not researched here."
+    }
+  ]
+}

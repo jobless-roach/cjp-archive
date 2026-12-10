@@ -1,0 +1,3911 @@
+{
+  "agent": "r20-muzzled",
+  "generatedAt": "2026-12-07",
+  "cases": [
+    {
+      "id": "rsf-press-freedom-rank-india-2014-2026",
+      "chapter": "muzzled",
+      "headline": "India's press freedom rank: 140th in 2014, 161st in 2023, 157th now",
+      "dek": "RSF ranked India 140th of 180 in 2014 and 157th in 2026, with a low of 161st in 2023. The government rejects the index as flawed.",
+      "dateStart": "2014",
+      "dateEnd": "2026",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "Government calls the ranking flawed. India stood 157th of 180 in the 2026 index.",
+      "whatHappened": [
+        {
+          "text": "RSF rank of 180 countries by year: 2014: 140. 2015: 136. 2016: 133. 2017: 136. 2018: 138. 2019: 140. 2020: 142. 2021: 142. 2022: 150. 2023: 161. 2024: 159. 2025: 151. 2026: 157.",
+          "sources": [
+            "s1",
+            "s2",
+            "s3",
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8",
+            "s9",
+            "s10",
+            "s11",
+            "s12",
+            "s13"
+          ]
+        },
+        {
+          "text": "RSF's 2014 index, published before Narendra Modi became PM in May 2014, placed India 140th. The first index of his term, 2015, placed it 136th, and it was 133rd in 2016.",
+          "sources": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "India then slid: 136th in 2017, 138th in 2018, 140th in 2019, and 142nd in both 2020 and 2021.",
+          "sources": [
+            "s4",
+            "s5",
+            "s6",
+            "s7",
+            "s8"
+          ]
+        },
+        {
+          "text": "In 2022 India fell to 150th. In 2023 it hit its lowest place, 161st of 180. In 2024 it was 159th. In 2025 it recovered to 151st.",
+          "sources": [
+            "s9",
+            "s10",
+            "s11",
+            "s12"
+          ]
+        },
+        {
+          "text": "In 2026 India dropped six places to 157th, with a score of 31.96. RSF's country page says the media have lived in an unofficial state of emergency since Modi came to power.",
+          "sources": [
+            "s13"
+          ]
+        },
+        {
+          "text": "From 2022 RSF scores countries on five indicators, and says care should be taken when comparing 2022 rankings and scores with those from 2021. The 2014 index was published on 12 February 2014, before Modi became PM in May 2014.",
+          "sources": [
+            "s15",
+            "s1",
+            "s19",
+            "s20"
+          ]
+        },
+        {
+          "text": "RSF changed its method in 2022 and says care should be taken comparing its 2022 rankings and scores with 2021. On the old method India moved from 140th in 2014 to 142nd in 2021.",
+          "sources": [
+            "s15",
+            "s9"
+          ]
+        },
+        {
+          "text": "On the new method its score fell from 41.00 in 2022 to 31.96 in 2026. Freedom House, a separate index, cut India's score from 78 to 62 out of 100 (2015 to 2026 editions) and rates it Partly Free.",
+          "sources": [
+            "s16",
+            "s17",
+            "s18"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "On 21 July 2022 I&B Minister Anurag Thakur told the Rajya Sabha the government disagrees with RSF's conclusions, citing a very low sample size and a methodology he called questionable and non-transparent.",
+        "sources": [
+          "s14"
+        ]
+      },
+      "verdict": "India's rank has been worse than 140th in every year since 2020. The government's answer in Parliament was to reject the index's method.",
+      "timeline": [
+        {
+          "date": "2014",
+          "kind": "report",
+          "text": "RSF index ranks India 140th of 180 (before Modi took office).",
+          "source": "s1"
+        },
+        {
+          "date": "2016",
+          "kind": "report",
+          "text": "India's best rank of the period: 133rd.",
+          "source": "s3"
+        },
+        {
+          "date": "2021",
+          "kind": "report",
+          "text": "India ranked 142nd for the second straight year.",
+          "source": "s8"
+        },
+        {
+          "date": "2022",
+          "kind": "report",
+          "text": "India falls to 150th under RSF's new 2022 method.",
+          "source": "s9"
+        },
+        {
+          "date": "2022-07-21",
+          "kind": "denial",
+          "text": "Anurag Thakur rejects RSF index in Rajya Sabha reply.",
+          "source": "s14"
+        },
+        {
+          "date": "2023",
+          "kind": "report",
+          "text": "India falls to 161st, its lowest rank in these years.",
+          "source": "s10"
+        },
+        {
+          "date": "2025",
+          "kind": "report",
+          "text": "India recovers to 151st.",
+          "source": "s12"
+        },
+        {
+          "date": "2026",
+          "kind": "report",
+          "text": "India drops to 157th, score 31.96.",
+          "source": "s13"
+        }
+      ],
+      "people": [
+        "p-narendra-modi",
+        "p-anurag-thakur"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "RSF World Press Freedom Index 2014",
+          "outlet": "Reporters Without Borders",
+          "date": "2014",
+          "url": "https://rsf.org/en/index?year=2014",
+          "type": "international",
+          "supports": "India ranked 140th of 180 in the 2014 index.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "RSF World Press Freedom Index 2015",
+          "outlet": "Reporters Without Borders",
+          "date": "2015",
+          "url": "https://rsf.org/en/index?year=2015",
+          "type": "international",
+          "supports": "India ranked 136th in 2015.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "RSF World Press Freedom Index 2016",
+          "outlet": "Reporters Without Borders",
+          "date": "2016",
+          "url": "https://rsf.org/en/index?year=2016",
+          "type": "international",
+          "supports": "India ranked 133rd in 2016.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "RSF World Press Freedom Index 2017",
+          "outlet": "Reporters Without Borders",
+          "date": "2017",
+          "url": "https://rsf.org/en/index?year=2017",
+          "type": "international",
+          "supports": "India ranked 136th in 2017.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "RSF World Press Freedom Index 2018",
+          "outlet": "Reporters Without Borders",
+          "date": "2018",
+          "url": "https://rsf.org/en/index?year=2018",
+          "type": "international",
+          "supports": "India ranked 138th in 2018.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "RSF World Press Freedom Index 2019",
+          "outlet": "Reporters Without Borders",
+          "date": "2019",
+          "url": "https://rsf.org/en/index?year=2019",
+          "type": "international",
+          "supports": "India ranked 140th in 2019.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "RSF World Press Freedom Index 2020",
+          "outlet": "Reporters Without Borders",
+          "date": "2020",
+          "url": "https://rsf.org/en/index?year=2020",
+          "type": "international",
+          "supports": "India ranked 142nd in 2020.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "RSF World Press Freedom Index 2021",
+          "outlet": "Reporters Without Borders",
+          "date": "2021",
+          "url": "https://rsf.org/en/index?year=2021",
+          "type": "international",
+          "supports": "India ranked 142nd in 2021.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "RSF World Press Freedom Index 2022",
+          "outlet": "Reporters Without Borders",
+          "date": "2022",
+          "url": "https://rsf.org/en/index?year=2022",
+          "type": "international",
+          "supports": "India ranked 150th in 2022, down eight places, under a revised scoring method.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "RSF World Press Freedom Index 2023",
+          "outlet": "Reporters Without Borders",
+          "date": "2023",
+          "url": "https://rsf.org/en/index?year=2023",
+          "type": "international",
+          "supports": "India ranked 161st in 2023, score 36.62.",
+          "checked": true
+        },
+        {
+          "id": "s11",
+          "title": "RSF World Press Freedom Index 2024",
+          "outlet": "Reporters Without Borders",
+          "date": "2024",
+          "url": "https://rsf.org/en/index?year=2024",
+          "type": "international",
+          "supports": "India ranked 159th in 2024, score 31.28.",
+          "checked": true
+        },
+        {
+          "id": "s12",
+          "title": "RSF World Press Freedom Index 2025",
+          "outlet": "Reporters Without Borders",
+          "date": "2025",
+          "url": "https://rsf.org/en/index?year=2025",
+          "type": "international",
+          "supports": "India ranked 151st in 2025, score 32.96.",
+          "checked": true
+        },
+        {
+          "id": "s13",
+          "title": "RSF country profile: India",
+          "outlet": "Reporters Without Borders",
+          "date": "2026",
+          "url": "https://rsf.org/en/country/india",
+          "type": "international",
+          "supports": "India 157th in the 2026 index, score 31.96, down from 151st. Describes an unofficial state of emergency since 2014.",
+          "checked": true
+        },
+        {
+          "id": "s14",
+          "title": "Govt rejects World Press Freedom Index findings, says methodology questionable",
+          "outlet": "The Week",
+          "date": "2022-07-21",
+          "url": "https://www.theweek.in/news/india/2022/07/21/gov-rejects-world-press-freedom-index-findings-says-methodology-questionable-non-transparent.html",
+          "type": "news",
+          "supports": "Thakur's Rajya Sabha written reply rejecting the RSF index over sample size and methodology.",
+          "checked": true
+        },
+        {
+          "id": "s15",
+          "title": "RSF's 2022 World Press Freedom Index: a new era of polarisation",
+          "outlet": "Reporters Without Borders",
+          "date": "2022",
+          "url": "https://rsf.org/en/rsf-s-2022-world-press-freedom-index-new-era-polarisation",
+          "type": "international",
+          "supports": "RSF changed its method in 2022 and warns against comparing 2022 rankings and scores with 2021.",
+          "checked": true
+        },
+        {
+          "id": "s16",
+          "title": "India country profile, World Press Freedom Index",
+          "outlet": "Reporters Without Borders",
+          "date": "2026-04-30",
+          "url": "https://rsf.org/en/country/india",
+          "type": "international",
+          "supports": "India's score on the current method: 32.96 in 2025 and 31.96 in 2026.",
+          "checked": true
+        },
+        {
+          "id": "s17",
+          "title": "Freedom in the World 2026: India",
+          "outlet": "Freedom House",
+          "date": "2026",
+          "url": "https://freedomhouse.org/country/india/freedom-world/2026",
+          "type": "international",
+          "supports": "India scores 62 of 100 and is rated Partly Free.",
+          "checked": true
+        },
+        {
+          "id": "s18",
+          "title": "Freedom in the World 2015: India (covers 2014)",
+          "outlet": "Freedom House",
+          "date": "2015-01-28",
+          "url": "https://www.ecoi.net/en/document/296800",
+          "type": "international",
+          "supports": "Political rights 35 and civil liberties 43, a total of 78.",
+          "checked": true
+        },
+        {
+          "id": "s19",
+          "title": "India ranks 140th in world's Press Freedom Index",
+          "outlet": "Business Standard (ANI)",
+          "date": "2014-02-12",
+          "url": "https://www.business-standard.com/amp/article/news-ani/india-ranks-140th-in-world-s-press-freedom-index-114021200896_1.html",
+          "type": "news",
+          "supports": "Dates the RSF 2014 index to 12 February 2014, before Modi became PM in May 2014.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "The methodology used for compiling the World Press Freedom Index 2026",
+          "outlet": "Reporters Without Borders",
+          "date": "2026",
+          "url": "https://rsf.org/en/methodology-used-compiling-world-press-freedom-index-2026",
+          "type": "international",
+          "supports": "Index method: five indicators (political, legal, economic, sociocultural, safety); index covers the prior calendar year.",
+          "checked": false
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://rsf.org/en/country/india",
+          "caption": "RSF's India page: 2026 rank 157th of 180 and its assessment of media pressure.",
+          "credit": "Reporters Without Borders"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-anurag-thakur",
+          "why": "Minister who rejected the index in Parliament"
+        }
+      ],
+      "tags": [
+        "press-freedom",
+        "rsf",
+        "ranking",
+        "stats"
+      ]
+    },
+    {
+      "id": "siddique-kappan-hathras-journalist-jailed-uapa",
+      "chapter": "muzzled",
+      "headline": "Journalist stopped on way to Hathras spent two years in jail",
+      "dek": "UP Police arrested Kerala journalist Siddique Kappan in October 2020 and booked him under the UAPA. The Supreme Court gave bail in September 2022 and he left jail in February 2023.",
+      "dateStart": "2020-10",
+      "dateEnd": "2023-02",
+      "where": "Uttar Pradesh",
+      "evidence": "investigation",
+      "outcome": "punished-messenger",
+      "outcomeText": "Out on bail since February 2023. Passport plea deferred to 2 Nov 2026.",
+      "whatHappened": [
+        {
+          "text": "On 5 October 2020 UP Police stopped Kappan and three others at a Mathura toll plaza, heading to Hathras, where a Dalit woman had died after an alleged gang-rape. He was first held for possible breach of peace.",
+          "sources": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "An FIR on 7 October 2020 booked him under sedition, promoting enmity, the UAPA and the IT Act. It said the four were going to Hathras to breach the peace.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "In June 2021 an SDM discharged the breach-of-peace proceedings. The UAPA charges remained.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "Kappan met a lawyer for the first time on 21 November 2020, after 46 days in custody. The UP government said no lawyer or family member had asked the jail for a meeting.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 9 September 2022 the Supreme Court granted him bail in the UAPA case, with conditions including living in Delhi and reporting weekly to police.",
+          "sources": [
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "text": "The UAPA case had moved to a Lucknow NIA court in December 2021. He stayed in jail on a separate Enforcement Directorate money-laundering case.",
+          "sources": [
+            "s7"
+          ]
+        },
+        {
+          "text": "On 23 December 2022 the Allahabad High Court gave bail in the Enforcement Directorate money-laundering case. He left jail on 2 February 2023.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "In September 2024 Kappan asked the Supreme Court to relax the weekly reporting condition. LiveLaw's report does not say where the UAPA trial stands.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "UP Police and the Special Task Force alleged Kappan and three co-accused, described as Popular Front of India activists, were travelling to Hathras in a conspiracy to breach the peace. Kappan's family and the Kerala Union of Working Journalists say he was going to report the case.",
+        "sources": [
+          "s2",
+          "s6"
+        ]
+      },
+      "verdict": "A journalist on his way to Hathras was held for over two years under the UAPA. The Supreme Court and the Allahabad High Court later granted him bail.",
+      "timeline": [
+        {
+          "date": "2020-10-05",
+          "kind": "arrest",
+          "text": "Kappan arrested at Mathura toll plaza on way to Hathras.",
+          "source": "s1"
+        },
+        {
+          "date": "2020-10-07",
+          "kind": "probe",
+          "text": "FIR cites sedition, UAPA and IT Act.",
+          "source": "s1"
+        },
+        {
+          "date": "2020-11-21",
+          "kind": "event",
+          "text": "Meets his lawyer for first time, after 46 days.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-09-09",
+          "kind": "relief",
+          "text": "Supreme Court grants bail in UAPA case.",
+          "source": "s5"
+        },
+        {
+          "date": "2022-12-23",
+          "kind": "relief",
+          "text": "Allahabad High Court grants bail in money-laundering case.",
+          "source": "s4"
+        },
+        {
+          "date": "2023-02-02",
+          "kind": "relief",
+          "text": "Walks out of jail after over two years.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-09-17",
+          "kind": "event",
+          "text": "Asks Supreme Court to relax bail reporting condition.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-siddique-kappan",
+        "p-yogi-adityanath",
+        "i-supreme-court",
+        "i-ed"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Journalist Siddique Kappan meets lawyer 46 days after arrest while en route to Hathras",
+          "outlet": "ThePrint",
+          "date": "2020-11-21",
+          "url": "https://theprint.in/india/journalist-siddique-kappan-meets-lawyer-46-days-after-arrest-while-enroute-to-hathras/549352/",
+          "type": "news",
+          "supports": "Arrest on 5 October 2020 at Mathura toll plaza; FIR of 7 October with sedition and UAPA; first meeting with lawyer after 46 days.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Kerala journo Siddique Kappan charged under UAPA, IT Act by Special Task Force",
+          "outlet": "The News Minute",
+          "date": "2021-04-03",
+          "url": "https://www.thenewsminute.com/article/kerala-journo-siddique-kappan-charged-under-uapa-it-act-special-task-force-146475",
+          "type": "news",
+          "supports": "UP STF chargesheet names Kappan and three others as alleged PFI activists and alleges a conspiracy to breach peace.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "BREAKING: Siddique Kappan walks out of jail on bail after over two years of incarceration",
+          "outlet": "LiveLaw",
+          "date": "2023-02-02",
+          "url": "https://www.livelaw.in/top-stories/siddique-kappan-walks-out-jail-after-over-two-years-jail-220486",
+          "type": "court",
+          "supports": "Bail sequence from Supreme Court (Sept 2022) to High Court (Dec 2022) and release on 2 February 2023.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Allahabad High Court grants bail to journalist Siddique Kappan in PMLA case",
+          "outlet": "Bar & Bench",
+          "date": "2022-12-23",
+          "url": "https://www.barandbench.com/news/litigation/breaking-allahabad-high-court-grants-bail-to-siddique-kappan-in-pmla-case",
+          "type": "court",
+          "supports": "Allahabad High Court granted Kappan bail in the ED money-laundering case on 23 December 2022.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Siddique Kappan approaches Supreme Court seeking relaxation of bail conditions",
+          "outlet": "LiveLaw",
+          "date": "2024-09-17",
+          "url": "https://www.livelaw.in/top-stories/siddique-kappan-approaches-supreme-court-seeking-relaxation-of-bail-conditions-269759",
+          "type": "court",
+          "supports": "Supreme Court bail of 9 September 2022 and its conditions; Kappan's 2024 plea to relax reporting.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Siddique Kappan and three others discharged of breach of peace charges",
+          "outlet": "The News Minute",
+          "date": "2021-06-16",
+          "url": "https://www.thenewsminute.com/kerala/siddique-kappan-and-three-others-discharged-breach-peace-charges-150726",
+          "type": "news",
+          "supports": "SDM at Mant discharged the breach-of-peace proceedings in June 2021 because the probe was not completed in six months; UAPA charges remained.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s7",
+          "title": "UAPA case against Siddique Kappan and seven Muslim men shifted to NIA court in Lucknow",
+          "outlet": "Maktoob Media",
+          "date": "2021-12-16",
+          "url": "https://maktoobmedia.com/post?id=40110&slug=uapa-case-against-siddique-kappan-and-seven-muslim-men-shifted-to-nia-court-in-lucknow",
+          "type": "news",
+          "supports": "Mathura court transferred the UAPA case to a Lucknow NIA court on 13 December 2021.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s8",
+          "title": "SC defers journalist Siddique Kappan passport release plea to Nov 2",
+          "outlet": "Deccan Chronicle (PTI)",
+          "date": "2026-10-27",
+          "url": "https://www.deccanchronicle.com/amp/southern-states/kerala/sc-defers-journalist-siddique-kappans-passport-release-plea-to-nov-2-1999232",
+          "type": "news",
+          "supports": "Supreme Court deferred to 2 November 2026 a plea to release Kappan's passport, deposited as a bail condition.",
+          "checked": false
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.livelaw.in/top-stories/siddique-kappan-walks-out-jail-after-over-two-years-jail-220486",
+          "caption": "LiveLaw report on Kappan's release in February 2023 after more than two years in jail.",
+          "credit": "LiveLaw"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-yogi-adityanath",
+          "why": "UP government whose police arrested him"
+        },
+        {
+          "to": "zubair-alt-news-arrest-and-firs-2022",
+          "why": "Same pattern: stacked FIRs against a journalist"
+        }
+      ],
+      "tags": [
+        "journalist-jailed",
+        "uapa",
+        "hathras",
+        "uttar-pradesh"
+      ]
+    },
+    {
+      "id": "zubair-alt-news-arrest-and-firs-2022",
+      "chapter": "muzzled",
+      "headline": "Fact-checker Zubair jailed over a 2018 tweet. Supreme Court granted UP bail.",
+      "dek": "Delhi Police arrested Mohammed Zubair in June 2022 over a 2018 tweet, and UP Police filed more FIRs. A Delhi court gave him bail on 15 July 2022, and on 20 July the Supreme Court granted interim bail in all UP FIRs. A 2024 Ghaziabad FIR was still under investigation in May 2025.",
+      "dateStart": "2022-06",
+      "dateEnd": "2025-05",
+      "where": "Delhi, Uttar Pradesh",
+      "evidence": "court",
+      "outcome": "punished-messenger",
+      "outcomeText": "Free on bail since 2022. 2024 Ghaziabad FIR under investigation as of May 2025.",
+      "whatHappened": [
+        {
+          "text": "Delhi Police arrested Zubair in June 2022 on an FIR over a 2018 tweet that used a screenshot from a 1983 film. The charges included promoting enmity and an FCRA violation. A Delhi court gave bail on 15 July 2022.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "UP Police had registered separate FIRs on his tweets in several districts. In Lakhimpur Kheri the complaint came from a Sudarshan News associate, over a tweet criticising the channel. A court there sent him to 14 days of judicial custody.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 20 July 2022 the Supreme Court (led by Justice DY Chandrachud) ordered interim bail in all UP FIRs, moved them to Delhi Police, disbanded the UP Police SIT and refused to bar him from tweeting.",
+          "sources": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "text": "The 25 July 2022 judgment said arrest is not meant to be a punitive tool and that the criminal process had been relentlessly used against him.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "In October 2024 Ghaziabad Police booked Zubair over X posts about a remark on the Prophet by Yati Narsinghanand. A complaint came from a Narsinghanand aide, and BNS Section 152 was added.",
+          "sources": [
+            "s6",
+            "s7",
+            "s9"
+          ]
+        },
+        {
+          "text": "On 22 May 2025 the Allahabad High Court refused to quash the FIR and protected him from arrest until the investigation ends.",
+          "sources": [
+            "s6",
+            "s10"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The UP government told the Allahabad High Court in December 2024 that Zubair's X posts threatened India's sovereignty and promoted separatist sentiment. Delhi Police booked him in 2022 for promoting enmity over a 2018 tweet. The Lakhimpur Kheri complaint came from a Sudarshan News associate.",
+        "sources": [
+          "s7",
+          "s1",
+          "s3"
+        ]
+      },
+      "verdict": "A fact-checker was arrested over a four-year-old tweet, then faced FIRs in several UP districts. The Supreme Court granted interim bail and said the criminal process had been relentlessly used against him.",
+      "timeline": [
+        {
+          "date": "2022-06",
+          "kind": "arrest",
+          "text": "Delhi Police arrest Zubair over a 2018 tweet.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-07-11",
+          "kind": "arrest",
+          "text": "Lakhimpur Kheri court sends him to 14 days' judicial custody.",
+          "source": "s3"
+        },
+        {
+          "date": "2022-07-15",
+          "kind": "relief",
+          "text": "Delhi court grants bail in 2018 tweet case.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-07-20",
+          "kind": "verdict",
+          "text": "Supreme Court grants bail in all UP FIRs, disbands SIT.",
+          "source": "s4"
+        },
+        {
+          "date": "2022-07-25",
+          "kind": "verdict",
+          "text": "Judgment: arrest is not a punitive tool.",
+          "source": "s5"
+        },
+        {
+          "date": "2024-11-20",
+          "kind": "probe",
+          "text": "Zubair moves High Court against UP Police FIR over X post.",
+          "source": "s8"
+        },
+        {
+          "date": "2025-05-22",
+          "kind": "verdict",
+          "text": "High Court refuses to quash FIR, protects him from arrest.",
+          "source": "s6"
+        }
+      ],
+      "people": [
+        "p-mohammed-zubair",
+        "i-delhi-police",
+        "i-supreme-court",
+        "m-sudarshan-news",
+        "p-yogi-adityanath"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Alt News co-founder Mohammad Zubair arrested for hurting religious sentiments",
+          "outlet": "Hindustan Times",
+          "date": "2022-06-27",
+          "url": "https://www.hindustantimes.com/india-news/alt-news-co-founder-mohammad-zubair-arrested-for-hurting-religious-sentiments-101656340785690.html",
+          "type": "news",
+          "supports": "Delhi Police arrested Zubair in June 2022 over a 2018 tweet (page not opened; cited from a reference list).",
+          "checked": false
+        },
+        {
+          "id": "s2",
+          "title": "Patiala House Court grants bail to Alt News co-founder Mohammed Zubair in Delhi Police FIR",
+          "outlet": "Bar & Bench",
+          "date": "2022-07-15",
+          "url": "https://www.barandbench.com/news/litigation/patiala-house-court-grants-bail-alt-news-co-founder-mohammed-zubair-delhi-police-fir",
+          "type": "court",
+          "supports": "Delhi court bail on 15 July 2022 in the FIR over a 2018 tweet.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "In case filed by Sudarshan News staffer, UP court sends Zubair to judicial custody for 14 days",
+          "outlet": "Newslaundry",
+          "date": "2022-07-11",
+          "url": "https://www.newslaundry.com/2022/07/11/in-case-filed-by-sudarshan-news-staffer-up-court-sends-zubair-to-judicial-custody-for-14-days",
+          "type": "news",
+          "supports": "Lakhimpur Kheri FIR filed by a Sudarshan News associate over a May 2021 tweet; 14 days judicial custody.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Supreme Court orders release of Mohammed Zubair forthwith on interim bail in all UP Police FIRs",
+          "outlet": "LiveLaw",
+          "date": "2022-07-20",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-orders-release-of-mohammed-zubair-forthwith-on-interim-bail-in-all-up-police-firs-204292",
+          "type": "court",
+          "supports": "20 July 2022 order: bail in all UP FIRs, transfer to Delhi Police, SIT disbanded, no bar on tweeting.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Arrest must not be used as punitive tool: Supreme Court says Zubair was trapped in vicious cycle of criminal process",
+          "outlet": "LiveLaw",
+          "date": "2022-07-25",
+          "url": "https://www.livelaw.in/top-stories/arrest-must-not-be-used-as-punitive-tool-supreme-court-says-mohammed-zubair-was-trapped-in-vicious-cycle-of-criminal-process-204766",
+          "type": "court",
+          "supports": "Detailed judgment by Justices Chandrachud and Bopanna on misuse of arrest and the criminal process against Zubair.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Allahabad High Court refuses to quash FIR against Mohammed Zubair over X posts on Yati Narsinghanand",
+          "outlet": "LiveLaw",
+          "date": "2025-05-22",
+          "url": "https://www.livelaw.in/top-stories/allahabad-high-court-mohammed-zubair-quash-fir-x-posts-yati-narsinghanand-293026",
+          "type": "court",
+          "supports": "FIR lodged by Ghaziabad Police in October 2024; Section 152 BNS added; High Court keeps protection from arrest.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "UP government tells Allahabad HC Zubair's X posts threatened India's sovereignty",
+          "outlet": "LiveLaw",
+          "date": "2024-12-20",
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-mohammed-zubair-x-post-threatened-india-sovereignty-promoted-feeling-separatist-activity-up-govt-278985",
+          "type": "court",
+          "supports": "UP government's argument in High Court that the posts threatened sovereignty (headline only).",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Zubair moves Allahabad HC against UP Police FIR over his X post",
+          "outlet": "LiveLaw",
+          "date": "2024-11-20",
+          "url": "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-high-court-mohammed-zubair-alt-news-up-police-fir-yati-narsinghanand-speech-x-post-tweet-275781",
+          "type": "court",
+          "supports": "Zubair challenged the 2024 UP Police FIR in the High Court (headline only).",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "FIR filed against Alt News co-founder Mohammed Zubair for tweet about Yati Narsinghanand",
+          "outlet": "Scroll.in",
+          "date": "2024-10-07",
+          "url": "https://scroll.in/latest/1074174/scroll_in",
+          "type": "news",
+          "supports": "Zubair shared a video of Yati Narsinghanand allegedly making a derogatory remark about the Prophet and demanded action; the FIR came on a complaint by a Narsinghanand aide.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "Mohammed Zubair vs State of Uttar Pradesh and 3 Others (Allahabad HC, Criminal Misc. Writ Petition No. 21016 of 2024), order dated 22 May 2025",
+          "outlet": "Allahabad High Court (Columbia Global Freedom of Expression copy)",
+          "date": "2025-05-22",
+          "url": "https://globalfreedomofexpression.columbia.edu/wp-content/uploads/2025/09/Mohammed_Zubair_vs_State_Of_Uttar_Pradesh_And_3_Others_on_22_May_2025.pdf",
+          "type": "court",
+          "supports": "FIR of 7 Oct 2024 (Kavi Nagar PS, Ghaziabad) under BNS 152 and others; HC refused to quash, gave protection from arrest till investigation ends, barred leaving the country.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.livelaw.in/top-stories/arrest-must-not-be-used-as-punitive-tool-supreme-court-says-mohammed-zubair-was-trapped-in-vicious-cycle-of-criminal-process-204766",
+          "caption": "LiveLaw report of the Supreme Court judgment on Zubair's cases, 25 July 2022.",
+          "credit": "LiveLaw"
+        },
+        {
+          "type": "document",
+          "url": "https://globalfreedomofexpression.columbia.edu/wp-content/uploads/2025/09/Mohammed_Zubair_vs_State_Of_Uttar_Pradesh_And_3_Others_on_22_May_2025.pdf",
+          "caption": "Allahabad High Court order refusing to quash the Ghaziabad FIR against Zubair, 22 May 2025.",
+          "credit": "Allahabad High Court"
+        }
+      ],
+      "links": [
+        {
+          "to": "m-sudarshan-news",
+          "why": "Its staffer's complaint led to a UP FIR"
+        },
+        {
+          "to": "siddique-kappan-hathras-journalist-jailed-uapa",
+          "why": "Another journalist held by UP and Delhi police"
+        }
+      ],
+      "tags": [
+        "journalist-jailed",
+        "alt-news",
+        "fact-checker",
+        "fir",
+        "bns-152"
+      ]
+    },
+    {
+      "id": "newsclick-purkayastha-uapa-arrest-struck-down",
+      "chapter": "muzzled",
+      "headline": "Supreme Court voided NewsClick founder's arrest. High Court quashed ED case.",
+      "dek": "Delhi Police arrested NewsClick founder Prabir Purkayastha under the UAPA on 3 October 2023. The Supreme Court held the arrest illegal for want of written grounds in May 2024, and in 2026 the Delhi High Court quashed the separate foreign-funding FIR and ED case.",
+      "dateStart": "2020-08",
+      "dateEnd": "2026-11",
+      "where": "Delhi",
+      "money": {
+        "crore": 9.59,
+        "label": "Rs 9.59 crore in FDI the ED and police allege was routed via overvalued shares (allegation)"
+      },
+      "evidence": "investigation",
+      "outcome": "punished-messenger",
+      "outcomeText": "UAPA case still on file. ED appeal at Supreme Court since Nov 2026.",
+      "whatHappened": [
+        {
+          "text": "In August 2020 Delhi Police filed an FIR, on a complaint forwarded by the Information Ministry, alleging NewsClick took Rs 9.59 crore from a US firm via an overvalued share deal. ED searches followed in February 2021.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 3 October 2023 Delhi Police arrested Purkayastha under the UAPA, alleging he received Chinese funds to push anti-national propaganda. The remand order was passed at 6 am on 4 October.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 15 May 2024 the Supreme Court held his arrest and remand illegal because the grounds were not given to him in writing before remand. It said the ruling was not a finding on the merits, and ordered his release.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Delhi High Court ordered release of co-accused Amit Chakraborty, an approver, on 6 May 2024. On 23 July 2025 the High Court gave Purkayastha anticipatory bail in the ED and EOW cases.",
+          "sources": [
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "text": "In 2026 Justice Neena Bansal Krishna quashed the EOW FIR and the ED case, in a judgment dated 29 May 2026. She found no offence under IPC sections 406, 420 or 120B and called the ED case mala fide.",
+          "sources": [
+            "s4",
+            "s7"
+          ]
+        },
+        {
+          "text": "On 6 November 2026 the Supreme Court issued notice on the ED's appeal. Justice Bagchi said the bench was not very impressed with it. LiveLaw reports no stay of the High Court order.",
+          "sources": [
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Delhi Police told the Supreme Court the case concerned receiving Chinese funds to propagate anti-national propaganda, and argued the remand application met the legal need for grounds. The ED says the foreign investment was routed through an overvalued share deal.",
+        "sources": [
+          "s1",
+          "s4"
+        ]
+      },
+      "verdict": "Police held a news editor under the UAPA and remanded him at 6 am without written grounds, and the Supreme Court voided it. In 2026 the Delhi High Court called the ED case mala fide and quashed it. The UAPA case remains on file.",
+      "timeline": [
+        {
+          "date": "2020-08",
+          "kind": "probe",
+          "text": "Delhi Police EOW registers FIR over NewsClick's foreign investment.",
+          "source": "s4"
+        },
+        {
+          "date": "2021-02",
+          "kind": "raid",
+          "text": "ED searches NewsClick and its editors' homes.",
+          "source": "s4"
+        },
+        {
+          "date": "2023-10-03",
+          "kind": "arrest",
+          "text": "Purkayastha arrested under UAPA.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-05-06",
+          "kind": "relief",
+          "text": "Delhi HC orders release of approver Amit Chakraborty.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-05-15",
+          "kind": "verdict",
+          "text": "Supreme Court voids arrest and remand, orders release.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-07-23",
+          "kind": "relief",
+          "text": "Delhi HC grants Purkayastha anticipatory bail in ED and EOW cases.",
+          "source": "s5"
+        },
+        {
+          "date": "2026-05-29",
+          "kind": "verdict",
+          "text": "Delhi HC quashes FIR and ED case as mala fide.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-11-06",
+          "kind": "verdict",
+          "text": "Supreme Court issues notice on ED's appeal.",
+          "source": "s6"
+        }
+      ],
+      "people": [
+        "p-prabir-purkayastha",
+        "m-newsclick",
+        "i-ed",
+        "i-delhi-police",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Prabir Purkayastha's arrest by Delhi Police and remand illegal: Supreme Court orders NewsClick editor's release",
+          "outlet": "LiveLaw",
+          "date": "2024-05-15",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-newsclick-prabir-purkayastha-uapa-arrest-remand-judgment-257956",
+          "type": "court",
+          "supports": "Arrest 3 Oct 2023, remand 4 Oct at 6 am, grounds not supplied in writing, SC bench and release order of 15 May 2024.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Accused must be given written grounds of arrest in UAPA cases too: Supreme Court extends Pankaj Bansal ratio",
+          "outlet": "LiveLaw",
+          "date": "2024-05-15",
+          "url": "https://www.livelaw.in/top-stories/accused-must-be-given-written-grounds-of-arrest-in-uapa-cases-too-supreme-court-extends-ratio-of-pankaj-bansal-judgment-258000",
+          "type": "court",
+          "supports": "The ruling extends the written-grounds requirement to UAPA arrests (headline only).",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "NewsClick UAPA case: Delhi High Court orders release of approver Amit Chakraborty",
+          "outlet": "LiveLaw",
+          "date": "2024-05-06",
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-newsclick-case-amit-chakraborty-approver-released-257177",
+          "type": "court",
+          "supports": "Delhi High Court ordered release of approver Amit Chakraborty on 6 May 2024 (headline only).",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "'Gross abuse of law': Delhi High Court quashes FIR and ED case against NewsClick, Prabir Purkayastha over foreign funding",
+          "outlet": "LiveLaw",
+          "date": "2026-06-10",
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/gross-abuse-of-law-delhi-high-court-quashes-fir-ed-case-against-newsclick-prabir-purkayastha-over-foreign-funding-537448",
+          "type": "court",
+          "supports": "EOW FIR of August 2020 and ED ECIR quashed; Rs 9.59 crore allegation; court called ED case mala fide.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Delhi High Court grants anticipatory bail to NewsClick founder Prabir Purkayastha in ED, EOW cases",
+          "outlet": "LiveLaw",
+          "date": "2025-07-23",
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/newsclick-prabir-purkayastha-anticipatory-bail-foreign-funding-ed-298545",
+          "type": "court",
+          "supports": "Anticipatory bail on 23 July 2025 in ED and EOW foreign-funding cases.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Supreme Court issues notice on ED's plea challenging Delhi HC's quashing of case against NewsClick, Prabir Purkayastha",
+          "outlet": "LiveLaw",
+          "date": "2026-11-06",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-ed-plea-against-delhi-hc-quashing-of-eow-fir-ed-ecir-against-newsclick-prabir-purkayastha-foreign-funding-notice-557626",
+          "type": "court",
+          "supports": "Supreme Court bench of CJI Surya Kant issued notice on ED appeal on 6 November 2026; no stay reported.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "'Not a whisper of incriminating evidence': What Delhi HC said while quashing case against NewsClick",
+          "outlet": "Newslaundry",
+          "date": "2026-06-12",
+          "url": "https://www.newslaundry.com/2026/06/12/not-a-whisper-of-incriminating-evidence-what-delhi-hc-said-while-quashing-case-against-newsclick",
+          "type": "news",
+          "supports": "Justice Neena Bansal Krishna said investigators failed to establish cheating, criminal breach of trust, conspiracy or any scheduled offence.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-newsclick-prabir-purkayastha-uapa-arrest-remand-judgment-257956",
+          "caption": "LiveLaw report on the Supreme Court judgment voiding Purkayastha's arrest, 15 May 2024.",
+          "credit": "LiveLaw"
+        }
+      ],
+      "links": [
+        {
+          "to": "bhaskar-newslaundry-newsclick-tax-raids-2021",
+          "why": "Earlier 2021 raids on same outlet"
+        },
+        {
+          "to": "i-ed",
+          "why": "ED case quashed as mala fide"
+        }
+      ],
+      "tags": [
+        "journalist-jailed",
+        "newsclick",
+        "uapa",
+        "ed",
+        "supreme-court"
+      ]
+    },
+    {
+      "id": "fahad-shah-irfan-mehraj-rupesh-singh-uapa-journalists",
+      "chapter": "muzzled",
+      "headline": "Journalists held for up to three years under terror laws",
+      "dek": "Kashmir editor Fahad Shah was arrested in February 2022 and freed in November 2023 after about 21 months. Irfan Mehraj was held from March 2023 until bail in July 2026. Jharkhand reporter Rupesh Kumar Singh was booked under the UAPA in July 2022.",
+      "dateStart": "2022-02",
+      "dateEnd": "2026-07",
+      "where": "Jammu and Kashmir, Jharkhand",
+      "evidence": "investigation",
+      "outcome": "punished-messenger",
+      "outcomeText": "Shah freed Nov 2023; Mehraj on bail July 2026; trials continue. Singh's status unconfirmed.",
+      "whatHappened": [
+        {
+          "text": "Fahad Shah was arrested on 4 February 2022 and booked in four cases, three under the UAPA. On 13 April 2023 the J&K High Court quashed his Public Safety Act detention, saying it had no basis.",
+          "sources": [
+            "s1",
+            "s9",
+            "s10"
+          ]
+        },
+        {
+          "text": "On 17 November 2023 the J&K High Court granted Shah bail in the UAPA case. It found no evidence that his 2011 article provoked militancy. He came home on 23 November 2023 after about 21 months.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "In August 2023 The Kashmir Walla's website and social accounts were blocked in India. The outlet said its server provider cited an order from the IT Ministry under the IT Act. VOA reported no official explanation was given.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 20 March 2023 the NIA detained Irfan Mehraj in Srinagar in its NGO terror-funding case. Amnesty International called the detention arbitrary in 2024. On 18 July 2026 a Delhi court granted him and Khurram Parvez bail.",
+          "sources": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "text": "On 21 July 2026 the Delhi High Court declined to stay that bail but added conditions, including meeting the investigator twice a week. The NIA argued release was against national interest. The next hearing was listed for 23 August.",
+          "sources": [
+            "s7"
+          ]
+        },
+        {
+          "text": "Jharkhand Police arrested independent journalist Rupesh Kumar Singh in July 2022 under the UAPA, in a Saraikela case against Maoist leaders. Police said he collected funds for Maoists. His family said he was targeted for his reporting.",
+          "sources": [
+            "s8"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The NIA says Mehraj and Parvez are accused in a case over funding of terror activities by Valley-based NGOs, and argued in the Delhi High Court that their release could harm national security. Jharkhand Police say Singh collected funds for Maoists.",
+        "sources": [
+          "s6",
+          "s7",
+          "s8"
+        ]
+      },
+      "verdict": "Shah was held about 21 months and Mehraj about three years and four months before bail. The J&K High Court found no evidence that Shah's 2011 article provoked militancy.",
+      "timeline": [
+        {
+          "date": "2022-02-04",
+          "kind": "arrest",
+          "text": "Fahad Shah arrested in Pulwama.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-07",
+          "kind": "arrest",
+          "text": "Rupesh Kumar Singh arrested under UAPA in Jharkhand's Saraikela case.",
+          "source": "s8"
+        },
+        {
+          "date": "2023-03-20",
+          "kind": "arrest",
+          "text": "NIA detains Irfan Mehraj in Srinagar.",
+          "source": "s5"
+        },
+        {
+          "date": "2023-08-19",
+          "kind": "law",
+          "text": "The Kashmir Walla website and accounts blocked in India.",
+          "source": "s4"
+        },
+        {
+          "date": "2023-11-23",
+          "kind": "relief",
+          "text": "Fahad Shah released after about 21 months.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-07-18",
+          "kind": "relief",
+          "text": "Delhi court grants bail to Mehraj and Khurram Parvez.",
+          "source": "s6"
+        },
+        {
+          "date": "2026-07-21",
+          "kind": "verdict",
+          "text": "High Court declines to stay bail, adds conditions.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "p-fahad-shah",
+        "p-irfan-mehraj",
+        "p-rupesh-kumar-singh",
+        "i-nia",
+        "m-kashmir-walla"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Fahad Shah on prison, UAPA and PSA: interview after release",
+          "outlet": "The Quint",
+          "date": "2024-07-11",
+          "url": "https://www.thequint.com/news/india/fahad-shah-interview-changed-man-after-prison-uapa-psa-case",
+          "type": "news",
+          "supports": "Arrest 4 Feb 2022, four cases, PSA order cancelled, High Court bail in UAPA case, release in Nov 2023 after about 21 months.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Indian authorities raid The Kashmir Walla, arrest contributor over 2011 article",
+          "outlet": "Committee to Protect Journalists",
+          "date": "2022-04-19",
+          "url": "https://cpj.org/2022/04/indian-authorities-raid-the-kashmir-walla-arrest-contributor-over-2011-article/",
+          "type": "international",
+          "supports": "Police and SIA searched Shah's home in April 2022 and seized devices; he was granted bail in two UAPA investigations while held under PSA.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Kashmir Walla website, social media blocked in India",
+          "outlet": "Voice of America",
+          "date": "2023-08-21",
+          "url": "https://www.voanews.com/a/kashmir-walla-website-social-media-blocked-/7234327.html",
+          "type": "international",
+          "supports": "Site and social accounts blocked August 2023; outlet cited IT Ministry order under the IT Act; no official explanation.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "It won't stop Kashmir, says senior editor about key news site being blocked",
+          "outlet": "Reuters Institute for the Study of Journalism",
+          "date": "2023-08-25",
+          "url": "https://reutersinstitute.politics.ox.ac.uk/news/it-wont-stop-kashmir-says-senior-editor-about-key-news-site-being-blocked",
+          "type": "international",
+          "supports": "Blocking on 19 August 2023 and Shah's imprisonment since February 2022.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "India: Release journalist Irfan Mehraj (statement ASA 20/7854/2024)",
+          "outlet": "Amnesty International",
+          "date": "2024-03-20",
+          "url": "https://www.amnesty.org/en/documents/asa20/7854/2024/en/",
+          "type": "international",
+          "supports": "Mehraj detained by NIA in Srinagar on 20 March 2023; Amnesty called the detention arbitrary one year on.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Delhi court grants bail to Khurram Parvez, Irfan Mehraj in UAPA terror funding case",
+          "outlet": "LiveLaw",
+          "date": "2026-07-18",
+          "url": "https://www.livelaw.in/news-updates/khurram-parvez-irfan-mehraj-bail-uapa-case-541865",
+          "type": "court",
+          "supports": "Patiala House court granted bail on 18 July 2026 in the NIA's NGO terror-funding case registered in October 2020.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Delhi High Court refuses to stay bail granted to Khurram Parvez, Irfan Mehraj in UAPA case",
+          "outlet": "LiveLaw",
+          "date": "2026-07-21",
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/khurram-parvez-irfan-mehraj-bail-cancellation-declined-uapa-terror-funding-542152",
+          "type": "court",
+          "supports": "High Court declined to stay bail on 21 July 2026, added conditions; NIA argued national security risk.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Jharkhand reporter in Pegasus list arrested; family and journalists say targeted for his work",
+          "outlet": "Newslaundry",
+          "date": "2022-07-18",
+          "url": "https://www.newslaundry.com/2022/07/18/jharkhand-reporter-in-pegasus-list-arrested-family-and-journalists-say-targeted-for-his-work",
+          "type": "news",
+          "supports": "Rupesh Kumar Singh arrested under UAPA in a Saraikela case against Maoist leaders; police allege fund collection; family disputes it.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "'Cannot sustain the test of law': J&K HC quashes Fahad Shah's detention under PSA",
+          "outlet": "Newslaundry",
+          "date": "2023-04-20",
+          "url": "https://www.newslaundry.com/2023/04/20/cannot-sustain-the-test-of-law-jk-hc-quashes-fahad-shahs-detention-under-psa",
+          "type": "news",
+          "supports": "J&K High Court quashed the PSA detention: 'the detention order has no basis'; the authority used public order grounds with a wavering mind.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s10",
+          "title": "A quashed PSA, three bails in a year: Fahad Shah continues to be imprisoned",
+          "outlet": "Maktoob Media",
+          "date": "2023-04-19",
+          "url": "https://maktoobmedia.com/post?id=65850&slug=a-quashed-psa-three-bails-in-a-year-fahad-shah-continues-to-be-imprisoned",
+          "type": "news",
+          "supports": "J&K HC quashed the PSA order on 13 April 2023 for non-application of mind; Shah was rearrested after bail in a series of cases.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.amnesty.org/en/documents/asa20/7854/2024/en/",
+          "caption": "Amnesty International statement on Irfan Mehraj's detention, March 2024.",
+          "credit": "Amnesty International"
+        }
+      ],
+      "links": [
+        {
+          "to": "siddique-kappan-hathras-journalist-jailed-uapa",
+          "why": "Same pattern: UAPA used against reporters"
+        },
+        {
+          "to": "i-nia",
+          "why": "Agency that held Mehraj"
+        }
+      ],
+      "tags": [
+        "journalist-jailed",
+        "uapa",
+        "kashmir",
+        "psa",
+        "jharkhand"
+      ]
+    },
+    {
+      "id": "assam-bns-152-fir-wire-varadarajan-thapar-abhisar-2025",
+      "chapter": "muzzled",
+      "headline": "Assam booked The Wire's editor and Thapar under a sedition-style law",
+      "dek": "In July 2025 Assam Police filed an FIR under BNS Section 152 against The Wire over an Operation Sindoor story. In August the Supreme Court barred coercive action against Siddharth Varadarajan and Karan Thapar in that FIR. A separate Assam FIR targets journalist Abhisar Sharma.",
+      "dateStart": "2025-07",
+      "dateEnd": "2025-08",
+      "where": "Assam",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Supreme Court protection from arrest. FIRs not quashed; Section 152 challenge notice issued.",
+      "whatHappened": [
+        {
+          "text": "On 11 July 2025 Assam Police (Morigaon) filed an FIR under BNS Section 152 over a Wire article headlined 'IAF lost fighter jets to Pak because of political leadership's constraints'.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 12 August 2025 the Supreme Court (Justices Surya Kant and Joymalya Bagchi) issued notice on The Wire owner's challenge to Section 152 and gave Varadarajan interim protection. Justice Kant said custodial interrogation may not be needed for published articles.",
+          "sources": [
+            "s2",
+            "s1"
+          ]
+        },
+        {
+          "text": "The same day Guwahati Crime Branch summoned Varadarajan and Karan Thapar in a second case. On 22 August the Supreme Court barred coercive action against them in that second Section 152 FIR, subject to their cooperating with investigation.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Journalist Abhisar Sharma faces Assam FIR sections 152, 196 and 197 of the BNS over a YouTube video criticising the state government's land allotment and 'communal politics'. The complainant was Alok Baruah.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 28 August 2025 the Supreme Court declined to quash Sharma's FIR. It gave four weeks of protection to approach the Gauhati High Court and issued notice on the validity of Section 152. No finding of guilt was made.",
+          "sources": [
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Assam Police invoked Section 152 BNS, which punishes acts endangering the sovereignty, unity and integrity of India. Sharma's complaint, per The Assam Tribune, alleged his video could create communal tension and distrust among state authorities.",
+        "sources": [
+          "s2",
+          "s3",
+          "s5"
+        ]
+      },
+      "verdict": "Newslaundry called Section 152 a rebranded sedition provision. Assam Police used it against a news report and a YouTube video, and the Supreme Court stepped in.",
+      "timeline": [
+        {
+          "date": "2025-07-11",
+          "kind": "probe",
+          "text": "Assam Police register Section 152 BNS FIR over Wire article.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-08-12",
+          "kind": "verdict",
+          "text": "Supreme Court gives Varadarajan interim protection, issues notice.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-08-12",
+          "kind": "event",
+          "text": "Guwahati Crime Branch summons Varadarajan and Karan Thapar.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-08-22",
+          "kind": "verdict",
+          "text": "Supreme Court bars coercive action in second Guwahati FIR against both.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-08-28",
+          "kind": "verdict",
+          "text": "Supreme Court gives Abhisar Sharma four weeks to approach High Court.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-siddharth-varadarajan",
+        "p-karan-thapar",
+        "p-abhisar-sharma",
+        "p-himanta-biswa-sarma",
+        "m-the-wire",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Supreme Court stays coercive action against The Wire editor and Karan Thapar in Assam Police FIR under S.152 BNS",
+          "outlet": "LiveLaw",
+          "date": "2025-08-22",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-section-152-bns-guwahati-sedition-case-summons-to-the-wire-founding-editor-siddharth-varadarajan-karan-thapar-not-to-be-arrested-301638",
+          "type": "court",
+          "supports": "Morigaon FIR of 11 July 2025, Guwahati Crime Branch summons of 12 August, Supreme Court order of 22 August 2025.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Supreme Court grants interim protection to The Wire editor in Assam FIR under S.152 BNS over article on Operation Sindoor",
+          "outlet": "LiveLaw",
+          "date": "2025-08-12",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-writ-petition-filed-by-the-wire-founding-editor-300611",
+          "type": "court",
+          "supports": "The article at issue, the FIR, the 12 August 2025 interim protection and notice, and Justice Kant's remark on custodial interrogation.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Journalist Abhisar Sharma moves Supreme Court against Assam Police FIR under Section 152 BNS",
+          "outlet": "LiveLaw",
+          "date": "2025-08-26",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-journalist-abhisar-sharma-plea-against-assam-police-fir-section-152-bns-sedition-communal-politics-3000-bighas-land-allotment-302063",
+          "type": "court",
+          "supports": "FIR on complaint of Alok Baruah under BNS 152, 196, 197 over a YouTube video on Assam land allotment.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Supreme Court declines Abhisar Sharma's challenge to Assam FIR, issues notice on vires of S.152 BNS",
+          "outlet": "LiveLaw",
+          "date": "2025-08-28",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-journalist-abhisar-sharma-challenge-to-assam-police-fir-s152-bns-sedition-rejected-notice-issued-on-vires-challenge-302194",
+          "type": "court",
+          "supports": "28 August 2025 order: four weeks of protection to approach Gauhati High Court; notice on validity of Section 152.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Assam FIR: SC shields Abhisar Sharma for 4 weeks, seeks Centre's reply on BNS Section 152",
+          "outlet": "The Assam Tribune",
+          "date": "2025-08-28",
+          "url": "https://assamtribune.com/assam/assam-fir-sc-shields-abhisar-sharma-for-4-weeks-seeks-centres-reply-on-bns-section152-1589486",
+          "type": "news",
+          "supports": "Regional report: Guwahati Crime Branch FIR; complaint says the 8 August video could create communal tension and distrust among state authorities.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-section-152-bns-guwahati-sedition-case-summons-to-the-wire-founding-editor-siddharth-varadarajan-karan-thapar-not-to-be-arrested-301638",
+          "caption": "LiveLaw report of the Supreme Court order protecting The Wire's editors, 22 August 2025.",
+          "credit": "LiveLaw"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-himanta-biswa-sarma",
+          "why": "Assam CM whose government's police filed the FIRs"
+        },
+        {
+          "to": "wire-4pm-youtube-blocking-2025-2026",
+          "why": "Same month: The Wire blocked in India"
+        }
+      ],
+      "tags": [
+        "journalist-fir",
+        "bns-152",
+        "assam",
+        "the-wire",
+        "sedition"
+      ]
+    },
+    {
+      "id": "bhaskar-newslaundry-newsclick-tax-raids-2021",
+      "chapter": "muzzled",
+      "headline": "Tax department raided Dainik Bhaskar and Bharat Samachar in July 2021",
+      "dek": "On 22 July 2021 Income Tax teams raided Dainik Bhaskar and Bharat Samachar, which had reported on Covid undercounts. In November 2022 a Delhi magistrate dismissed the tax department's complaints against Newslaundry.",
+      "dateStart": "2021-07",
+      "dateEnd": "2023-05",
+      "where": "Madhya Pradesh, Rajasthan, Gujarat, Maharashtra, Uttar Pradesh, Delhi",
+      "money": {
+        "crore": 700,
+        "label": "Rs 700 crore the tax department alleged Bhaskar hid (allegation)"
+      },
+      "evidence": "investigation",
+      "outcome": "punished-messenger",
+      "outcomeText": "Newslaundry complaints dismissed Nov 2022. Bhaskar tax allegation: no outcome found.",
+      "whatHappened": [
+        {
+          "text": "On 22 July 2021 Income Tax officials searched Dainik Bhaskar offices in five cities and Bharat Samachar's Lucknow office. Bhaskar had reported on Covid undercounting and bodies in the Ganga. The department said the searches concerned tax evasion.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Bhaskar said the government was scared of honest journalism. The opposition called the raids a 'Modified Emergency'.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 24 July 2021 the tax department alleged Bhaskar hid about Rs 700 crore of income over six years using companies in employees' names. Scroll reported the department also called cyclical trading of Rs 2,200 crore fictitious.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 10 September 2021 tax officials spent nearly 13 hours at Newslaundry, took the CEO's phone and laptop and copied data. On 21 September the Delhi High Court recorded the department's undertaking not to leak the 300 GB of material.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "In November 2022 a Delhi magistrate dismissed three tax department complaints against Newslaundry, finding no criminal conspiracy and no irregularity in its share valuation.",
+          "sources": [
+            "s5",
+            "s7"
+          ]
+        },
+        {
+          "text": "Newslaundry counted at least 44 incidents from 2018 to May 2023 in which the NIA, ED or Income Tax department filed cases, summoned or issued notices to media houses and journalists: NIA 20, ED 15, Income Tax 9.",
+          "sources": [
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Income Tax Department said the Bhaskar searches concerned tax evasion, and that companies in employees' names were used to route funds. It filed complaints over Newslaundry's share valuation. An unnamed official told ThePrint the Bhaskar search was in connection with tax evasion.",
+        "sources": [
+          "s2",
+          "s3",
+          "s5"
+        ]
+      },
+      "verdict": "Bhaskar's raid followed its Covid undercount reporting, and the tax department cited evasion. No court has tested the Bhaskar allegation. In the one case a court ruled on, against Newslaundry, the magistrate found no conspiracy and no valuation irregularity.",
+      "timeline": [
+        {
+          "date": "2021-07-22",
+          "kind": "raid",
+          "text": "Tax raids on Dainik Bhaskar and Bharat Samachar.",
+          "source": "s2"
+        },
+        {
+          "date": "2021-07-24",
+          "kind": "probe",
+          "text": "Tax department alleges Rs 700 crore evasion by Bhaskar.",
+          "source": "s3"
+        },
+        {
+          "date": "2021-09-10",
+          "kind": "raid",
+          "text": "13-hour tax survey at Newslaundry.",
+          "source": "s4"
+        },
+        {
+          "date": "2021-09-21",
+          "kind": "verdict",
+          "text": "High Court records tax department's no-leak undertaking.",
+          "source": "s4"
+        },
+        {
+          "date": "2022-11",
+          "kind": "verdict",
+          "text": "Delhi court dismisses tax complaints against Newslaundry.",
+          "source": "s5"
+        },
+        {
+          "date": "2023-05-05",
+          "kind": "report",
+          "text": "Newslaundry counts 44 agency actions on media since 2018.",
+          "source": "s6"
+        }
+      ],
+      "people": [
+        "m-dainik-bhaskar",
+        "m-bharat-samachar",
+        "m-newslaundry",
+        "i-income-tax"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "India raids media companies critical of government",
+          "outlet": "Al Jazeera",
+          "date": "2021-07-22",
+          "url": "https://www.aljazeera.com/news/2021/7/22/india-raids-media-companies-critical-of-government",
+          "type": "international",
+          "supports": "22 July 2021 raids on Dainik Bhaskar and Bharat Samachar; Bhaskar's pandemic and Ganga coverage; Gehlot's reaction.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Income tax dept raids Dainik Bhaskar media group; 'Modified Emergency', says Opposition",
+          "outlet": "ThePrint",
+          "date": "2021-07-22",
+          "url": "https://theprint.in/india/income-tax-dept-raids-dainik-bhaskar-media-group-modified-emergency-says-opposition/700585/",
+          "type": "news",
+          "supports": "Cities searched, Bharat Samachar Lucknow raid, Bhaskar's response, Jairam Ramesh quote, Covid undercount reporting.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Dainik Bhaskar group evaded tax worth Rs 700 crore, alleges IT department days after raids",
+          "outlet": "Scroll.in",
+          "date": "2021-07-24",
+          "url": "https://scroll.in/latest/1001023/dainik-bhaskar-group-evaded-tax-worth-rs-700-crore-alleges-it-department-days-after-raids",
+          "type": "news",
+          "supports": "Tax department's allegations: about Rs 700 crore hidden over six years, companies in employees' names, Rs 2,200 crore cyclical trading.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "IT dept tells High Court that material seized during Newslaundry survey is in safe custody",
+          "outlet": "Newslaundry",
+          "date": "2021-09-21",
+          "url": "https://www.newslaundry.com/2021/09/21/it-dept-tells-high-court-that-material-seized-during-newslaundry-survey-is-in-safe-custody",
+          "type": "news",
+          "supports": "13-hour survey on 10 September 2021, seized phone and laptop, 300 GB, High Court recorded no-leak undertaking on 21 September.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "No criminal conspiracy, no material irregularities in valuation report: Delhi court junks Income Tax Dept complaint against Newslaundry",
+          "outlet": "LiveLaw",
+          "date": "2022-11-29",
+          "url": "https://www.livelaw.in/news-updates/no-criminal-conspiracy-no-material-irregularities-in-valuation-report-delhi-court-junks-income-tax-dept-complaint-against-newslaundry-215346",
+          "type": "court",
+          "supports": "Magistrate Anurag Thakur dismissed three tax complaints against Newslaundry and its CEO over share valuation.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "At least 44 times over 5 years, the NIA, ED and I-T crackdown on the media",
+          "outlet": "Newslaundry",
+          "date": "2023-05-05",
+          "url": "https://www.newslaundry.com/2023/05/05/at-least-44-times-over-5-years-the-nia-ed-and-i-t-crackdown-on-the-media",
+          "type": "investigation",
+          "supports": "Tally of at least 44 agency actions on media since 2018: NIA 20, ED 15, Income Tax 9; examples and outcomes.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Delhi court dismisses three complaints against Newslaundry alleging tax evasion",
+          "outlet": "Scroll.in",
+          "date": "2022-11-29",
+          "url": "https://scroll.in/latest/1038646/scroll_in",
+          "type": "news",
+          "supports": "Confirms the dismissal of three tax complaints against Newslaundry and the share-valuation dispute.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.newslaundry.com/2023/05/05/at-least-44-times-over-5-years-the-nia-ed-and-i-t-crackdown-on-the-media",
+          "caption": "Newslaundry's count of 44 agency actions against media houses and journalists, 2018 to 2023.",
+          "credit": "Newslaundry"
+        }
+      ],
+      "links": [
+        {
+          "to": "newsclick-purkayastha-uapa-arrest-struck-down",
+          "why": "ED also searched NewsClick in February 2021"
+        },
+        {
+          "to": "bbc-documentary-blocked-then-tax-survey-2023",
+          "why": "Same tax-survey tool used on BBC in 2023"
+        }
+      ],
+      "tags": [
+        "raids",
+        "income-tax",
+        "dainik-bhaskar",
+        "newslaundry",
+        "covid"
+      ]
+    },
+    {
+      "id": "bbc-documentary-blocked-then-tax-survey-2023",
+      "chapter": "muzzled",
+      "headline": "Modi film blocked in January. Tax department surveyed BBC in February.",
+      "dek": "In January 2023 the government ordered Twitter and YouTube to block links to the BBC film on Modi and the 2002 Gujarat riots. On 14 February Income Tax officers surveyed BBC offices in Delhi and Mumbai. The tax department cited transfer-pricing non-compliance, and no court or agency has linked the two.",
+      "dateStart": "2023-01",
+      "dateEnd": "2023-02",
+      "where": "Delhi, Mumbai",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Blocking challenge listed as pending; no ruling found since 2023.",
+      "whatHappened": [
+        {
+          "text": "BBC released 'India: The Modi Question' on 17 January 2023. It examines Modi's role in the 2002 Gujarat riots, when he was chief minister. The government called it propaganda.",
+          "sources": [
+            "s6",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 20 January 2023 the Information Ministry asked Twitter to block about 50 tweets linking to the film. Adviser Kanchan Gupta said Twitter and YouTube were ordered to block links and complied.",
+          "sources": [
+            "s4",
+            "s3"
+          ]
+        },
+        {
+          "text": "On 21 January the ministry issued blocking directions under Rule 16 of the IT Rules and Section 69A. LiveLaw reported that emergency powers were reportedly invoked.",
+          "sources": [
+            "s5",
+            "s1"
+          ]
+        },
+        {
+          "text": "On 25 January Delhi Police detained four SFI members before a planned screening at Jamia University. Police said it was at the chief proctor's request.",
+          "sources": [
+            "s7"
+          ]
+        },
+        {
+          "text": "On 3 February 2023 the Supreme Court issued notice on petitions by N Ram, Prashant Bhushan and Mahua Moitra. It asked the Centre for the original blocking records and gave no interim relief.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 10 February 2023 the Supreme Court dismissed a separate plea seeking a complete ban on the BBC in India, calling it 'entirely misconceived'.",
+          "sources": [
+            "s8"
+          ]
+        },
+        {
+          "text": "On 14 February 2023 Income Tax officers began a survey of BBC's Delhi and Mumbai offices. Reports said staff phones and laptops were taken. The department cited deliberate non-compliance with transfer pricing rules and called BBC a repeat offender.",
+          "sources": [
+            "s2"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The government called the documentary propaganda. The tax department said its survey was over the BBC's deliberate non-compliance with transfer pricing rules, and called it routine. A BJP spokesperson said the BBC was spewing venom against India and the tax department should do its job. The BBC said it was 'fully co-operating' with the tax authorities.",
+        "sources": [
+          "s2",
+          "s4"
+        ]
+      },
+      "verdict": "The government blocked links to the film in January. Tax officers surveyed the BBC in February, citing transfer-pricing non-compliance. No court or agency has linked the two.",
+      "timeline": [
+        {
+          "date": "2023-01-20",
+          "kind": "law",
+          "text": "Information Ministry asks Twitter to block tweets linking to BBC film.",
+          "source": "s4"
+        },
+        {
+          "date": "2023-01-21",
+          "kind": "law",
+          "text": "Ministry directs blocking of tweets and links under IT Rules Rule 16.",
+          "source": "s5"
+        },
+        {
+          "date": "2023-02-03",
+          "kind": "verdict",
+          "text": "Supreme Court issues notice, asks Centre for original blocking records.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-02-14",
+          "kind": "raid",
+          "text": "Income Tax survey begins at BBC Delhi and Mumbai offices.",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "m-bbc",
+        "i-income-tax",
+        "i-supreme-court",
+        "p-narendra-modi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Supreme Court asks Centre to produce original records relating to order blocking BBC's documentary on Modi",
+          "outlet": "LiveLaw",
+          "date": "2023-02-03",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-issues-notice-to-centre-on-pleas-challenging-blocking-of-bbcs-documentary-on-modi-220611",
+          "type": "news",
+          "supports": "Ministry used emergency IT Rules powers on 21 January; Supreme Court notice and order for records on 3 February 2023.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Indian tax officials search BBC offices after Modi documentary",
+          "outlet": "CBS News",
+          "date": "2023-02-15",
+          "url": "https://www.cbsnews.com/news/india-bbc-raid-tax-department-search-survey-narendra-modi-documentary/",
+          "type": "international",
+          "supports": "Survey began 14 February 2023; tax department and BJP statements; BBC says it is cooperating and stands by the film.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "India asks Twitter and YouTube to block BBC documentary on Modi",
+          "outlet": "The Intercept",
+          "date": "2023-01-24",
+          "url": "https://theintercept.com/2023/01/24/twitter-elon-musk-modi-india-bbc/",
+          "type": "news",
+          "supports": "Kanchan Gupta of the Information Ministry said Twitter and YouTube were ordered to block links and complied.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "BBC documentary on Modi skirts Indian censors",
+          "outlet": "Time",
+          "date": "2023-01-26",
+          "url": "https://time.com/6250480/bbc-modi-documentary-skirting-censors/",
+          "type": "international",
+          "supports": "Government called the film propaganda; Twitter blocked 50 tweets after a ministry request on 20 January.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "SCObserver case page: N. Ram v. Union of India, W.P.(C) 116/2023 (ban on PM Modi documentary)",
+          "outlet": "SCObserver (case tracker)",
+          "date": "2023-05-26",
+          "url": "https://www.scobserver.in/cases/n-ram-v-union-of-india-bbc-modi-documentary/",
+          "type": "news",
+          "supports": "Case number, status Pending (last updated 26 May 2023); 21 Jan 2023 directions under Rule 16 IT Rules and Section 69A.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Scroll report on BBC documentary release",
+          "outlet": "Scroll.in",
+          "date": "2023-01-17",
+          "url": "https://scroll.in/latest/1043644/scroll_in",
+          "type": "news",
+          "supports": "First episode of 'India: The Modi Question' released on 17 January 2023.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Four SFI members detained hours ahead of proposed BBC Modi documentary screening at Jamia University",
+          "outlet": "Scroll.in",
+          "date": "2023-01-25",
+          "url": "https://scroll.in/latest/1042580/scroll_in",
+          "type": "news",
+          "supports": "Delhi Police detained four SFI members before a planned Jamia screening of the film; police said at the chief proctor's request.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s8",
+          "title": "'Entirely misconceived': Supreme Court dismisses plea seeking ban on BBC after PM Modi documentary",
+          "outlet": "BusinessToday",
+          "date": "2023-02-10",
+          "url": "https://www.businesstoday.in/latest/politics/story/entirely-misconceived-supreme-court-dismisses-plea-seeking-ban-on-bbc-after-pm-modi-documentary-369783-2023-02-10",
+          "type": "news",
+          "supports": "Supreme Court dismissed a plea seeking a complete ban on the BBC in India on 10 Feb 2023, calling it entirely misconceived.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-issues-notice-to-centre-on-pleas-challenging-blocking-of-bbcs-documentary-on-modi-220611",
+          "caption": "LiveLaw report on the Supreme Court notice over the blocking of the BBC documentary, 3 February 2023.",
+          "credit": "LiveLaw"
+        }
+      ],
+      "links": [
+        {
+          "to": "bhaskar-newslaundry-newsclick-tax-raids-2021",
+          "why": "Same Income Tax survey tool used on media in 2021"
+        },
+        {
+          "to": "p-narendra-modi",
+          "why": "Film examined his role in the 2002 riots"
+        }
+      ],
+      "tags": [
+        "blocking",
+        "it-rules",
+        "bbc",
+        "income-tax",
+        "survey"
+      ]
+    },
+    {
+      "id": "gujarat-samachar-owner-ed-arrest-2025",
+      "chapter": "muzzled",
+      "headline": "ED arrested Gujarat Samachar co-owner a day after tax raids",
+      "dek": "Income Tax officers searched at least 24 premises linked to Gujarat Samachar in May 2025. On 15 May the ED arrested director Bahubali Shah in a money-laundering case over IPO share allotments. His family says the paper is being targeted.",
+      "dateStart": "2025-05",
+      "where": "Gujarat",
+      "money": {
+        "crore": 27,
+        "label": "More than Rs 27 crore the ED says was routed to grab IPO shares (allegation)"
+      },
+      "evidence": "allegation",
+      "outcome": "pending",
+      "outcomeText": "Regular bail 10 Sept 2025. ED prosecution complaint filed; no trial outcome.",
+      "whatHappened": [
+        {
+          "text": "Income Tax officers searched at least 24 premises linked to Gujarat Samachar and the Shah family in Ahmedabad. On 15 May 2025 the ED arrested director Bahubali Shah under the money-laundering law.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The ED case rests on a 2016 SEBI complaint over NTPC and TCS IPO share allotments. The ED alleges Lok Prakashan financed more than Rs 27 crore to two firms that took the shares. These are allegations.",
+          "sources": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "text": "Principal district and sessions judge K M Sojitra granted Shah interim bail on health grounds on 16 May 2025. The ED did not oppose it. He was reportedly in ICU at Zydus Hospital.",
+          "sources": [
+            "s6",
+            "s7"
+          ]
+        },
+        {
+          "text": "Editor Shreyans Shah said the arrest was in an old case and the family was being targeted. Congress's Jignesh Mevani said the paper had criticised the Centre for 25 years.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The ED opposed regular bail on 1 June 2025, saying Shah could influence witnesses. On 10 September 2025 special judge K M Sojitra granted regular bail.",
+          "sources": [
+            "s5",
+            "s4"
+          ]
+        },
+        {
+          "text": "The court said nothing on record showed Shah was involved in the offence as alleged. The ED had filed a prosecution complaint. No trial outcome was found.",
+          "sources": [
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Shah's rejoinder calls the case a witch-hunt, says other people tied to the two firms were not arrested, and says SEBI did not name him as an accused. Newslaundry reported that neither the ED nor the income tax department issued an official statement. In court the ED said Shah could influence witnesses.",
+        "sources": [
+          "s8",
+          "s1",
+          "s5"
+        ]
+      },
+      "verdict": "The ED case concerns IPO share allotments, and the arrest came a day after tax searches on the paper. Neither agency gave an official statement on the timing, per Newslaundry.",
+      "timeline": [
+        {
+          "date": "2016",
+          "kind": "probe",
+          "text": "SEBI complaint over NTPC and TCS IPO share allotments.",
+          "source": "s4"
+        },
+        {
+          "date": "2025-05",
+          "kind": "raid",
+          "text": "Income Tax searches at 24 or more premises linked to the paper.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-05-15",
+          "kind": "arrest",
+          "text": "ED arrests director Bahubali Shah under the money-laundering law.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-05-16",
+          "kind": "relief",
+          "text": "Special court grants interim bail on health grounds; ED does not oppose.",
+          "source": "s6"
+        },
+        {
+          "date": "2025-09-10",
+          "kind": "relief",
+          "text": "Court grants regular bail; says nothing shows Shah's involvement.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-bahubali-shah",
+        "m-gujarat-samachar",
+        "i-ed",
+        "i-income-tax"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "After I-T searches, ED arrests owner of Gujarat's leading newspaper",
+          "outlet": "Newslaundry",
+          "date": "2025-05-16",
+          "url": "https://www.newslaundry.com/2025/05/16/after-i-t-searches-ed-arrests-owner-of-gujarats-leading-newspaper",
+          "type": "news",
+          "supports": "Tax searches at 24 or more premises on 14 May 2025, ED arrest of Bahubali Shah, family and Mevani reactions.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "ED arrests Gujarat Samachar MD for money laundering; targeted for fearless critique of BJP govt, says Opposition",
+          "outlet": "ThePrint",
+          "date": "2025-05-16",
+          "url": "https://theprint.in/india/ed-arrests-gujarat-samachar-md-for-money-laundering-targeted-for-fearless-critique-of-bjp-govt-oppn/2627806",
+          "type": "news",
+          "supports": "ED case from 2023 ECIR tied to 2016 SEBI proceedings; interim bail on 16 May; opposition claims; no BJP response reported.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "In case against Gujarat Samachar publisher, editor, ED cites illegal acquisition of NTPC, TCS shares",
+          "outlet": "ThePrint",
+          "date": "2025-05-24",
+          "url": "https://theprint.in/india/in-case-against-gujarat-samachar-publisher-editor-ed-cites-illegal-acquisition-of-ntpc-tcs-shares/2643736",
+          "type": "news",
+          "supports": "ED alleges Lok Prakashan financed firms that took NTPC and TCS IPO shares. Page not readable; not cited for specific figures.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Special court grants regular bail to Bahubali Shah, co-owner of daily Gujarat Samachar",
+          "outlet": "Deccan Herald",
+          "date": "2025-09-11",
+          "url": "https://www.deccanherald.com/india/gujarat/special-court-grants-regular-bail-to-bahubali-shah-co-owner-of-daily-gujarat-samachar-3723915",
+          "type": "news",
+          "supports": "Regular bail granted by special PMLA judge K M Sojitra (order 10 Sept 2025); ED had filed a prosecution complaint; court found nothing on record showed Shah was involved as alleged.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "ED opposes regular bail of Gujarat Samachar co-owner, says involved in IPO scam",
+          "outlet": "Deccan Herald",
+          "date": "2025-06-01",
+          "url": "https://www.deccanherald.com/amp/story/india/gujarat/ed-opposes-regular-bail-of-gujarat-samachar-co-owner-says-involved-in-ipo-scam-3566236",
+          "type": "news",
+          "supports": "ED opposed regular bail, citing risk of witness influence; ED says Shah was involved in the IPO scam.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Gujarat Samachar owner Bahubali Shah arrested by ED gets interim bail",
+          "outlet": "The Tribune",
+          "date": "2025-05-16",
+          "url": "https://www.tribuneindia.com/news/india/gujarat-samachar-owner-bahubali-shah-arrested-by-ed-gets-interim-bail",
+          "type": "news",
+          "supports": "Principal district and sessions judge K M Sojitra ordered Shah released on interim bail on 16 May 2025.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Gujarat Samachar co-owner Bahubali Shah gets bail on health grounds hours after ED arrest",
+          "outlet": "DeshGujarat",
+          "date": "2025-05-16",
+          "url": "https://deshgujarat.com/2025/05/16/gujarat-samachar-co-owner-bahubali-shah-gets-bail-on-health-grounds-hours-after-ed-arrest",
+          "type": "news",
+          "supports": "Shah admitted to hospital, then Zydus Hospital ICU; family says authorities came without prior notice.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        },
+        {
+          "id": "s8",
+          "title": "'Witch-hunt': Gujarat Samachar owner on ED case",
+          "outlet": "Deccan Herald (PTI)",
+          "date": "2025-06-12",
+          "url": "https://www.deccanherald.com/india/gujarat/witch-hunt-gujarat-samachar-owner-on-ed-case-3582223",
+          "type": "news",
+          "supports": "Shah's rejoinder: the case is a witch-hunt; other people tied to the firms were not arrested; SEBI's 2016 complaint did not name him. This is his defence, not a finding.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://theprint.in/india/in-case-against-gujarat-samachar-publisher-editor-ed-cites-illegal-acquisition-of-ntpc-tcs-shares/2643736",
+          "caption": "ThePrint's report on the ED's allegations against Gujarat Samachar's publisher and editor.",
+          "credit": "ThePrint"
+        }
+      ],
+      "links": [
+        {
+          "to": "i-ed",
+          "why": "Agency that made the arrest"
+        },
+        {
+          "to": "bhaskar-newslaundry-newsclick-tax-raids-2021",
+          "why": "Earlier tax raids on a critical newspaper group"
+        }
+      ],
+      "tags": [
+        "raids",
+        "ed",
+        "pmla",
+        "gujarat",
+        "newspaper-owner"
+      ]
+    },
+    {
+      "id": "x-twitter-blocking-orders-farm-protest-to-8000-accounts-2025",
+      "chapter": "muzzled",
+      "headline": "X says India ordered 8,000 account blocks in May 2025",
+      "dek": "In February 2021 the IT Ministry told Twitter to remove 1,178 accounts that officials linked to Khalistan or Pakistan. In May 2025 X said the government had ordered it to block over 8,000 accounts, and in September 2025 the Karnataka High Court dismissed X's challenge to the Sahyog portal.",
+      "dateStart": "2021-02",
+      "dateEnd": "2026-03",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Karnataka HC upheld Sahyog portal in 2025. X's appeal admitted in March 2026.",
+      "whatHappened": [
+        {
+          "text": "On 4 February 2021 the IT Ministry asked Twitter to remove 1,178 accounts. Officials said they were Khalistan or Pakistan linked and spread farm-protest misinformation. A non-compliance notice had threatened executives with jail and fines.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 8 May 2025 X said India had ordered it to block over 8,000 accounts, amid India-Pakistan escalation. The figure is X's own count, not a government total.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "Withheld in India were Maktoob Media, BBC Urdu, Free Press Kashmir and journalists Muzamil Jaleel and Anuradha Bhasin. Kashmir Life's X handle was also withheld on 11 May.",
+          "sources": [
+            "s3",
+            "s8"
+          ]
+        },
+        {
+          "text": "An unnamed IT Ministry official told Newslaundry that in a war situation freedom of expression is not absolute. Several of the affected journalists said they had not been notified by X or the government.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 24 September 2025 Karnataka High Court Justice M Nagaprasanna dismissed X Corp's petition against the Sahyog portal, which sends takedown notices under Section 79(3)(b) of the IT Act. He said social media must be regulated.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "On 10 March 2026 a Karnataka High Court division bench admitted X's appeal and issued notice to the Centre. On 31 March X told the Delhi High Court a ministry order blocking 12 accounts was disproportionate and gave no hearing.",
+          "sources": [
+            "s6",
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "An unidentified official told The Hindu the 2021 accounts were flagged by security agencies as Khalistan or Pakistan-linked. In court the Centre argued unlawful content gets no constitutional protection. An official said freedom of expression is not absolute in war.",
+        "sources": [
+          "s2",
+          "s3",
+          "s5"
+        ]
+      },
+      "verdict": "The state has widened its blocking net from 1,178 accounts in 2021 to over 8,000 in 2025, by X's count. The Karnataka High Court dismissed X's challenge to the Sahyog portal, which X argues lets officers bypass Section 69A.",
+      "timeline": [
+        {
+          "date": "2021-02-04",
+          "kind": "law",
+          "text": "IT Ministry asks Twitter to remove 1,178 accounts.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-05-08",
+          "kind": "law",
+          "text": "X says India ordered it to block over 8,000 accounts (its count).",
+          "source": "s3"
+        },
+        {
+          "date": "2025-09-24",
+          "kind": "verdict",
+          "text": "Karnataka High Court dismisses X Corp's Sahyog portal challenge.",
+          "source": "s5"
+        },
+        {
+          "date": "2026-03-10",
+          "kind": "event",
+          "text": "Karnataka HC admits X's appeal, issues notice to Centre.",
+          "source": "s6"
+        },
+        {
+          "date": "2026-03-31",
+          "kind": "event",
+          "text": "X tells Delhi HC a 12-account blocking order is disproportionate.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "c-x-corp",
+        "m-maktoob-media",
+        "i-meity",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Twitter seeks talks with India over order to remove accounts",
+          "outlet": "Al Jazeera",
+          "date": "2021-02-09",
+          "url": "https://www.aljazeera.com/news/2021/2/9/twitter-seeks-talks-with-india-over-order-to-remove-accounts",
+          "type": "international",
+          "supports": "India wrote to Twitter on 4 February 2021 about 1,178 accounts and had sent a non-compliance notice threatening executives with jail and fines.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Farm laws: Centre asks Twitter to block 1,178 accounts for spreading misinformation, say reports",
+          "outlet": "Scroll.in",
+          "date": "2021-02-08",
+          "url": "https://scroll.in/latest/986300/scroll_in",
+          "type": "news",
+          "supports": "Accounts flagged by security agencies as Khalistan or Pakistan linked; ministry cited threat to public order.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Why no action against fake media industry behind the blocks of media accounts in India",
+          "outlet": "Newslaundry",
+          "date": "2025-05-09",
+          "url": "https://www.newslaundry.com/2025/05/09/why-no-action-against-fake-media-industry-behind-the-blocks-of-media-accounts-in-india",
+          "type": "news",
+          "supports": "X said it got orders to block over 8,000 accounts; named media accounts withheld; MeitY official's war remark.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "How an Indian news website was blocked by the government amid conflict with Pakistan",
+          "outlet": "Reuters Institute for the Study of Journalism",
+          "date": "2025-05-12",
+          "url": "https://reutersinstitute.politics.ox.ac.uk/news/how-indian-news-website-was-blocked-government-amid-conflict-pakistan",
+          "type": "international",
+          "supports": "On 8 May the government asked X to block over 8,000 handles, including BBC Urdu.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Karnataka High Court rejects X Corp's challenge: social media must be regulated",
+          "outlet": "LiveLaw",
+          "date": "2025-09-24",
+          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-x-sahyog-portal-centre-blocking-orders-304983",
+          "type": "court",
+          "supports": "Justice Nagaprasanna dismissed X Corp v Union of India (WP 7405/2025) on 24 September 2025; Centre's arguments.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Karnataka High Court issues notice to Centre on X Corp's appeal against Sahyog portal, content blocking orders",
+          "outlet": "LiveLaw",
+          "date": "2026-03-10",
+          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-x-corp-challenges-it-act-framework-525827",
+          "type": "court",
+          "supports": "Writ appeal 1827/2025 admitted on 10 March 2026 before CJ Vibhu Bakhru's bench; notice to Union.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Dr Nimo Yadav's account blocked on MEITY orders for showing PM Modi in bad taste: X tells Delhi High Court",
+          "outlet": "LiveLaw",
+          "date": "2026-03-31",
+          "url": "https://www.livelaw.in/high-court/delhi-high-court/x-account-blocked-meity-order-defaming-pm-modi-dr-nimo-yadav-528341",
+          "type": "court",
+          "supports": "MeitY order covering 12 accounts under Section 69A; X says disproportionate, no hearing to account holders.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Political Outcry Over Withholding of Kashmir Life X Account",
+          "outlet": "Kashmir Life",
+          "date": "2025-05-11",
+          "url": "https://kashmirlife.net/political-outcry-over-withholding-of-kashmir-life-x-account-391055/",
+          "type": "news",
+          "supports": "Kashmir Life X handle withheld in India on 11 May 2025 with a legal-demand notice.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-x-sahyog-portal-centre-blocking-orders-304983",
+          "caption": "LiveLaw report on the Karnataka High Court judgment dismissing X Corp's Sahyog portal challenge.",
+          "credit": "LiveLaw"
+        }
+      ],
+      "links": [
+        {
+          "to": "wire-4pm-youtube-blocking-2025-2026",
+          "why": "Same months: Wire site and 4PM channel blocked"
+        }
+      ],
+      "tags": [
+        "blocking",
+        "x",
+        "twitter",
+        "sahyog",
+        "section-69a",
+        "farm-protest"
+      ]
+    },
+    {
+      "id": "wire-4pm-youtube-blocking-2025-2026",
+      "chapter": "muzzled",
+      "headline": "The Wire blocked until it deleted a story. 4PM News blocked twice.",
+      "dek": "On 9 May 2025 the government had ISPs block The Wire's website until it removed a story. The YouTube channel 4PM News was blocked in April 2025 and again on 12 March 2026. In May 2026 the Delhi High Court ordered it restored only after YouTube blocks 26 videos.",
+      "dateStart": "2025-04",
+      "dateEnd": "2026-05",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Wire unblocked after removal; 26 4PM videos still blocked under 2026 order.",
+      "whatHappened": [
+        {
+          "text": "On 29 April 2025 YouTube showed 4PM News, with about 7.3 million subscribers, as unavailable in India under a government order citing national security or public order. The reason was not immediately clear.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The channel had criticised the government after Pahalgam.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 13 May 2025 the Supreme Court was told the Centre had withdrawn the order. Editor Sanjay Sharma's petition against the blocking rules stayed pending.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 9 May 2025 an IT Ministry order blocked The Wire's website. The Information and Broadcasting Ministry said it was over a story on a CNN report about Pakistan's Rafale claim. It would lift once The Wire acted.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "The Wire removed the story under protest. The site returned on 10 May after more than 12 hours offline.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "The Wire said it was the first time in 10 years the government had blocked its site.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 12 March 2026 the Centre ordered 4PM News blocked again. On 5 May 2026 Delhi High Court ordered YouTube to block 26 of about 50,000 videos first.",
+          "sources": [
+            "s5",
+            "s7"
+          ]
+        },
+        {
+          "text": "The channel is restored only upon that compliance.",
+          "sources": [
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The IT Ministry told The Wire the whole site was blocked because of a technical limitation: for HTTPS sites only full domains can be blocked, not single pages. In the High Court the government said 4PM's content harmed national security, sovereignty and public order, and cited 'digital lobbying' and Pahalgam conspiracy theories. The court did not decide the legal issues.",
+        "sources": [
+          "s3",
+          "s5",
+          "s6",
+          "s7"
+        ]
+      },
+      "verdict": "A news site had to delete a story to get back online. A channel with over 7 million subscribers was blocked twice. The High Court ordered restoration only after YouTube blocks 26 videos.",
+      "timeline": [
+        {
+          "date": "2025-04-29",
+          "kind": "law",
+          "text": "4PM News YouTube channel blocked in India.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-05-09",
+          "kind": "law",
+          "text": "The Wire's website blocked across India under an IT Ministry order.",
+          "source": "s4"
+        },
+        {
+          "date": "2025-05-10",
+          "kind": "relief",
+          "text": "Wire unblocked after it removes the story.",
+          "source": "s3"
+        },
+        {
+          "date": "2025-05-13",
+          "kind": "relief",
+          "text": "Centre tells Supreme Court it withdrew 4PM blocking order.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-03-12",
+          "kind": "law",
+          "text": "4PM News blocked a second time.",
+          "source": "s5"
+        },
+        {
+          "date": "2026-05-05",
+          "kind": "verdict",
+          "text": "Delhi High Court orders restoration once YouTube blocks 26 videos.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "m-the-wire",
+        "m-4pm-news",
+        "p-siddharth-varadarajan",
+        "i-meity"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "'4 PM News' YouTube channel blocked on Centre's orders",
+          "outlet": "Scroll.in",
+          "date": "2025-04-29",
+          "url": "https://scroll.in/latest/1081823/4-pm-news-youtube-channel-blocked-on-centres-orders",
+          "type": "news",
+          "supports": "Block on 29 April 2025, about 7.3 million subscribers, YouTube notice cites national security or public order; no reason given.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Centre has withdrawn order to block our YouTube channel: 4PM News tells SC",
+          "outlet": "Scroll.in",
+          "date": "2025-05-13",
+          "url": "https://scroll.in/latest/1082306/scroll_in",
+          "type": "news",
+          "supports": "Supreme Court was told on 13 May 2025 that the block was withdrawn; plea on blocking rules kept pending.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Centre unblocks The Wire website after directing takedown of report",
+          "outlet": "Scroll.in",
+          "date": "2025-05-10",
+          "url": "https://scroll.in/latest/1082214/centre-unblocks-the-wire-website-after-directing-takedown-of-report",
+          "type": "news",
+          "supports": "Block on 9 May 2025, MeitY email citing technical limitation, story removed, site unblocked 10 May.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "How an Indian news website was blocked by the government amid conflict with Pakistan",
+          "outlet": "Reuters Institute for the Study of Journalism",
+          "date": "2025-05-12",
+          "url": "https://reutersinstitute.politics.ox.ac.uk/news/how-indian-news-website-was-blocked-government-amid-conflict-pakistan",
+          "type": "international",
+          "supports": "ISP-level domain block, no initial notice, offline for over 12 hours, first such block in 10 years per The Wire.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "HC restores '4PM News' YouTube channel blocked by Centre citing national security",
+          "outlet": "Scroll.in",
+          "date": "2026-05-05",
+          "url": "https://scroll.in/latest/1092778/scroll_in",
+          "type": "news",
+          "supports": "Delhi High Court order of 5 May 2026: channel restored, 26 videos blocked, government's reasons, second block of 12 March 2026.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Centre tells HC it blocked 4PM over Pahalgam 'conspiracy theories, lobbying effort'",
+          "outlet": "Newslaundry",
+          "date": "2026-04-21",
+          "url": "https://www.newslaundry.com/2026/04/21/centre-tells-hc-it-blocked-4pm-over-pahalgam-conspiracy-theories-lobbying-effort",
+          "type": "news",
+          "supports": "Government affidavit: the channel questioned the military response to Pahalgam and engaged in 'digital lobbying'. Petitioners say 26 videos were blocked in March 2026 with no explanation.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s7",
+          "title": "Delhi High Court order, Sanjay Sharma and Anr v. Union of India, W.P.(C) 4613/2026, dated 5 May 2026",
+          "outlet": "Delhi High Court (via LiveLaw)",
+          "date": "2026-05-05",
+          "url": "https://www.livelaw.in/pdf_upload/2026/05/11/59605052026cw46132026194346-673292.pdf",
+          "type": "court",
+          "supports": "Blocking email of 12 March 2026; inter-departmental committee order of 24 March 2026; about 50,000 videos with 26 objectionable; temporary blocking and restoration upon compliance.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://scroll.in/latest/1092778/scroll_in",
+          "caption": "Scroll report on the Delhi High Court order restoring 4PM News, May 2026.",
+          "credit": "Scroll.in"
+        },
+        {
+          "type": "document",
+          "url": "https://www.livelaw.in/pdf_upload/2026/05/11/59605052026cw46132026194346-673292.pdf",
+          "caption": "Delhi High Court order restoring 4PM News only after YouTube blocks 26 videos, May 2026.",
+          "credit": "Delhi High Court (via LiveLaw)"
+        }
+      ],
+      "links": [
+        {
+          "to": "x-twitter-blocking-orders-farm-protest-to-8000-accounts-2025",
+          "why": "Same period: thousands of X accounts blocked"
+        },
+        {
+          "to": "assam-bns-152-fir-wire-varadarajan-thapar-abhisar-2025",
+          "why": "The Wire also faced an Assam FIR"
+        }
+      ],
+      "tags": [
+        "blocking",
+        "youtube",
+        "the-wire",
+        "4pm-news",
+        "operation-sindoor"
+      ]
+    },
+    {
+      "id": "fact-check-unit-struck-down-broadcast-bill-withdrawn-2024",
+      "chapter": "muzzled",
+      "headline": "Government wanted to decide what is fake about itself. Courts stopped it.",
+      "dek": "A 2023 IT Rules change let a government unit label content about the Centre as fake. The Supreme Court stayed the unit in March 2024. In September 2024 a Bombay High Court tie-breaker held the rule unconstitutional, and the matter returned to a division bench.",
+      "dateStart": "2023",
+      "dateEnd": "2024-09",
+      "where": "National",
+      "evidence": "court",
+      "outcome": "struck-down",
+      "outcomeText": "High Court struck the rule down in 2024. Supreme Court refused a stay; appeal pending.",
+      "whatHappened": [
+        {
+          "text": "A 2023 amendment to IT Rule 3(1)(b)(v) let the Centre set up Fact Check Units to flag 'fake' content about its business. Kunal Kamra and the Editors Guild challenged it.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "In January 2024 Justices Patel and Gokhale split. On 20 March 2024 the PIB was notified as the Fact Check Unit. On 21 March the Supreme Court stayed that, saying the challenge raised serious constitutional questions.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 20 September 2024 tie-breaker Justice Atul Chandurkar found the rule ultra vires Articles 14 and 19(1)(a), and agreed with Justice Patel. The matter went back to a division bench, so the Supreme Court stay continues.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 12 August 2024 the Information Ministry withdrew its latest draft of the Broadcasting Services (Regulation) Bill after press bodies and civil society objected. Officials said existing regulations and the Digital India Act could cover the concerns.",
+          "sources": [
+            "s3",
+            "s5",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 19 August 2024 minister Ashwini Vaishnaw said the 2023 draft bill was on hold. An unnamed senior official told Financial Express it would not be introduced in Parliament that year.",
+          "sources": [
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Centre said the Fact Check Unit would identify fake and misleading information about its business on social media. Officials said the broadcasting draft was withdrawn because regulations already existed and the Digital India Act could cover the problems. Vaishnaw said the ministry would consult creators and was 'open-minded, very flexible'.",
+        "sources": [
+          "s1",
+          "s4",
+          "s5"
+        ]
+      },
+      "verdict": "The Centre tried to decide what is fake about itself. The Supreme Court stayed the unit, and a Bombay High Court tie-breaker held the rule unconstitutional. The broadcast draft was withdrawn, and officials cited existing regulations.",
+      "timeline": [
+        {
+          "date": "2024-01",
+          "kind": "verdict",
+          "text": "Bombay HC judges split on Fact Check Unit rule.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-03-20",
+          "kind": "law",
+          "text": "PIB notified as the Fact Check Unit.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-03-21",
+          "kind": "verdict",
+          "text": "Supreme Court stays notification of the unit.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-08-12",
+          "kind": "law",
+          "text": "Ministry withdraws latest draft Broadcasting Bill.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-08-19",
+          "kind": "statement",
+          "text": "Vaishnaw says Broadcasting Bill is on hold.",
+          "source": "s4"
+        },
+        {
+          "date": "2024-09-20",
+          "kind": "verdict",
+          "text": "Bombay HC tie-breaker holds fact-check rule unconstitutional; division bench to decide.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-03-10",
+          "kind": "verdict",
+          "text": "Supreme Court refuses to stay the ruling; sends appeal to three judges.",
+          "source": "s21"
+        }
+      ],
+      "people": [
+        "p-kunal-kamra",
+        "p-ashwini-vaishnaw",
+        "i-pib",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Supreme Court stays Centre's notification of 'Fact Check Unit' under IT Rules till final decision by Bombay HC",
+          "outlet": "LiveLaw",
+          "date": "2024-03-21",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-kunal-kamra-editors-guild-notifying-fact-check-unit-it-rules-2023-252998",
+          "type": "court",
+          "supports": "Fact Check Unit notified 20 March 2024; Supreme Court stay 21 March; Bombay HC split verdict background.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Citizens have right to free speech, not State's responsibility to ensure they only know truth: Bombay High Court on IT Amendment Rules",
+          "outlet": "LiveLaw",
+          "date": "2024-09-20",
+          "url": "https://www.livelaw.in/high-court/bombay-high-court/citizens-have-right-to-free-speech-not-states-responsibility-to-ensure-that-they-only-know-truth-bombay-high-court-on-it-amendment-rules-270211",
+          "type": "court",
+          "supports": "Justice Chandurkar's tie-breaker opinion of 20 September 2024 finding Rule 3(1)(b)(v) ultra vires Articles 14 and 19(1)(a); matter sent back to division bench.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Centre withdraws new draft of Broadcast bill amid criticism by press bodies, activists",
+          "outlet": "Scroll.in",
+          "date": "2024-08-13",
+          "url": "https://scroll.in/latest/1071963/scroll_in",
+          "type": "news",
+          "supports": "Withdrawal announced 12 August 2024; draft's provisions and criticism from press bodies and civil society.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Contentious Broadcasting Bill to go ahead only after wider consultations, says I&B minister",
+          "outlet": "Scroll.in",
+          "date": "2024-08-19",
+          "url": "https://scroll.in/latest/1072216/scroll_in",
+          "type": "news",
+          "supports": "Vaishnaw said the bill was on hold; it would not be introduced in Parliament that year.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Govt withdraws broadcast bill, extends window for suggestions",
+          "outlet": "Newslaundry",
+          "date": "2024-08-12",
+          "url": "https://www.newslaundry.com/2024/08/12/govt-says-fresh-draft-of-broadcast-bill-to-be-published-after-consultation",
+          "type": "news",
+          "supports": "I&B ministry withdrew the latest draft on 12 Aug 2024; its X statement did not mention the controversial draft; comment window extended to 15 October.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s21",
+          "title": "SC issues notice in Union’s appeal on IT Rules 2023",
+          "outlet": "Supreme Court Observer",
+          "date": "2026-03-10",
+          "url": "https://www.scobserver.in/reports/sc-issues-notice-in-unions-appeal-on-it-rules-2023/",
+          "type": "news",
+          "supports": "On 10 March 2026 the Supreme Court refused to stay the Bombay High Court judgment holding the IT Rules 2023 unconstitutional, issued notice on the Union’s appeal and sent it to a three-judge bench.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.livelaw.in/high-court/bombay-high-court/citizens-have-right-to-free-speech-not-states-responsibility-to-ensure-that-they-only-know-truth-bombay-high-court-on-it-amendment-rules-270211",
+          "caption": "LiveLaw report on the Bombay High Court opinion against the Fact Check Unit rule, 20 September 2024.",
+          "credit": "LiveLaw"
+        }
+      ],
+      "links": [
+        {
+          "to": "x-twitter-blocking-orders-farm-protest-to-8000-accounts-2025",
+          "why": "Blocking powers keep widening through other routes"
+        }
+      ],
+      "tags": [
+        "it-rules",
+        "fact-check-unit",
+        "broadcast-bill",
+        "bombay-high-court",
+        "censorship"
+      ]
+    },
+    {
+      "id": "adani-ndtv-takeover-ravish-kumar-exit-reliance-jiostar",
+      "chapter": "muzzled",
+      "headline": "Adani took NDTV and Ravish Kumar quit. Reliance and Disney merged.",
+      "dek": "In August 2022 an Adani company took control of RRPR Holding, which holds 29.18% of NDTV. By 30 December 2022 Adani held about 64.7% and the founders had left the board. In November 2024 Reliance and Disney completed their Indian media merger into JioStar.",
+      "dateStart": "2022-08",
+      "dateEnd": "2024-11",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "Adani control from Dec 2022; 2026 ownership not confirmed. JioStar running since Nov 2024.",
+      "whatHappened": [
+        {
+          "text": "On 23 August 2022 Adani's AMG Media Networks said its subsidiary was acquiring control of RRPR Holding, NDTV's promoter company, which holds 29.18% of NDTV. It also announced an open offer for up to 26% more.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 25 November 2022 Gautam Adani told the Financial Times his push into media was a responsibility rather than a business opportunity.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 29 November 2022 Prannoy and Radhika Roy quit as directors of RRPR Holding. The next day anchor Ravish Kumar left NDTV India after 26 years, saying in a video he did not know what he would do next.",
+          "sources": [
+            "s3",
+            "s4",
+            "s10"
+          ]
+        },
+        {
+          "text": "On 30 December 2022 the Roys resigned from NDTV's board. Adani Enterprises, through subsidiaries, held about 64.7%. The Roys kept 2.5% each.",
+          "sources": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "text": "The Roys had agreed to sell 27.26% of their remaining 32.26% stake to Adani.",
+          "sources": [
+            "s11"
+          ]
+        },
+        {
+          "text": "RSF's 2026 country profile says the Adani takeover signalled the end of pluralism in mainstream media. It says media ownership is concentrated in a few conglomerates allied with the government.",
+          "sources": [
+            "s7"
+          ]
+        },
+        {
+          "text": "On 28 August 2024 the Competition Commission approved Reliance's Viacom18 and Disney's Star India merger with modifications. It closed on 14 November 2024 at Rs 70,352 crore (about $8.5 billion), with Reliance controlling the joint venture.",
+          "sources": [
+            "s8",
+            "s9"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Adani's AMG Media said it was acting under SEBI's takeover rules. Gautam Adani said he invited Prannoy Roy to stay as chair. The Competition Commission approved the JioStar merger with modifications on cricket concerns.",
+        "sources": [
+          "s1",
+          "s2",
+          "s11",
+          "s8"
+        ]
+      },
+      "verdict": "RSF says the Adani takeover signalled the end of pluralism in mainstream media. Founders left the board within months, and Ravish Kumar quit a day later. Reliance controls JioStar.",
+      "timeline": [
+        {
+          "date": "2022-08-23",
+          "kind": "contract",
+          "text": "AMG Media announces control of NDTV promoter company, open offer.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-11-25",
+          "kind": "statement",
+          "text": "Gautam Adani calls media push a responsibility, not a business.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-11-29",
+          "kind": "event",
+          "text": "Roys resign as directors of RRPR Holding.",
+          "source": "s3"
+        },
+        {
+          "date": "2022-11-30",
+          "kind": "event",
+          "text": "Ravish Kumar resigns from NDTV India.",
+          "source": "s4"
+        },
+        {
+          "date": "2022-12-30",
+          "kind": "event",
+          "text": "Roys quit NDTV board. Adani holds about 64.7%.",
+          "source": "s5"
+        },
+        {
+          "date": "2024-08-28",
+          "kind": "relief",
+          "text": "CCI approves Reliance-Disney media merger with modifications.",
+          "source": "s8"
+        },
+        {
+          "date": "2024-11-14",
+          "kind": "contract",
+          "text": "JioStar merger completes at Rs 70,352 crore.",
+          "source": "s9"
+        }
+      ],
+      "people": [
+        "p-gautam-adani",
+        "p-ravish-kumar",
+        "p-prannoy-roy",
+        "p-mukesh-ambani",
+        "c-adani-group",
+        "c-reliance-industries",
+        "m-ndtv"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "AMG Media Networks Limited to indirectly acquire 29.18% stake in NDTV and launch open offer",
+          "outlet": "Adani Group (company release)",
+          "date": "2022-08-23",
+          "url": "https://www.adani.com/newsroom/media-releases/amg-media-networks-limited-to-indirectly-acquire-2918-stake-in-ndtv-and-launch-open-offer",
+          "type": "news",
+          "supports": "Adani's own release: VCPL exercises warrants for 99.5% of RRPR Holding, which holds 29.18% of NDTV; open offer for up to 26%.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Gautam Adani says his push into media is a responsibility, not a business",
+          "outlet": "Newslaundry",
+          "date": "2022-11-25",
+          "url": "https://www.newslaundry.com/2022/11/25/gautam-adani-says-his-push-into-media-is-a-responsibility-not-a-business",
+          "type": "news",
+          "supports": "Adani's Financial Times remarks on independence and responsibility; open offer ran 22 November to 5 December.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Prannoy Roy, Radhika Roy resign as directors of NDTV's promoter company",
+          "outlet": "Scroll.in",
+          "date": "2022-11-30",
+          "url": "https://scroll.in/latest/1038638/prannoy-roy-radhika-roy-resign-as-directors-of-ndtvs-promoter-company",
+          "type": "news",
+          "supports": "Roys resigned as directors of RRPR Holding on 29 November 2022 (from the title and a search snippet; page not opened).",
+          "checked": false
+        },
+        {
+          "id": "s4",
+          "title": "Concerns over free press in India after NDTV's Ravish Kumar quits",
+          "outlet": "Al Jazeera",
+          "date": "2022-12-01",
+          "url": "https://aljazeera.com/news/2022/12/1/concerns-over-free-press-in-india-after-ndtvs-ravish-kumar-quits",
+          "type": "international",
+          "supports": "Ravish Kumar left NDTV a day after the Roys left the promoter board; his YouTube remarks; reactions.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "NDTV founders resign from board after India's Adani takes control",
+          "outlet": "ThePrint (Reuters)",
+          "date": "2022-12-30",
+          "url": "https://theprint.in/india/ndtv-founders-resign-from-board-after-indias-adani-takes-control/1290785/",
+          "type": "news",
+          "supports": "Adani Enterprises holds 64.72% through subsidiaries; Roys resign as NDTV directors on 30 December 2022; Adani says it will invest in the newsroom.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "NDTV founders Prannoy and Radhika Roy resign from board after Gautam Adani takes control",
+          "outlet": "Business Today",
+          "date": "2022-12-30",
+          "url": "https://www.businesstoday.in/amp/latest/corporate/story/ndtv-founders-prannoy-and-radhika-roy-resign-from-board-after-gautam-adani-takes-control-358422-2022-12-30",
+          "type": "news",
+          "supports": "Adani holds 64.71%; Roys keep 2.5% each; six directors resigned.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "RSF country profile: India",
+          "outlet": "Reporters Without Borders",
+          "date": "2026",
+          "url": "https://rsf.org/en/country/india",
+          "type": "international",
+          "supports": "RSF's description of ownership concentration and the Adani takeover of NDTV.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Disney, Reliance overcome cricket concerns to win approval from CCI for $8.5 bn merger",
+          "outlet": "The Tribune (Reuters)",
+          "date": "2024-08-29",
+          "url": "https://www.tribuneindia.com/news/business/disney-reliance-overcome-cricket-concerns-to-win-approval-from-cci-for-8-5-bn-merger",
+          "type": "news",
+          "supports": "CCI approved the merger on 28 August 2024 with modifications; concerns over cricket rights and ad rates.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Reliance-Disney merger complete; 3 CEOs take charge",
+          "outlet": "afaqs",
+          "date": "2024-11-14",
+          "url": "https://www.afaqs.com/news/media/reliance-disney-complete-rs-70352-crore-merger-7580832",
+          "type": "news",
+          "supports": "Merger effective 14 November 2024; valuation Rs 70,352 crore; RIL controls JV; over 100 TV channels.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "'Don't know what I'll do at 9 pm now': Ravish explains move to quit NDTV journey in heartfelt video",
+          "outlet": "Newslaundry",
+          "date": "2022-12-01",
+          "url": "https://www.newslaundry.com/2022/12/01/dont-know-what-ill-do-at-9-pm-now-ravish-explains-move-to-quit-ndtv-journey-in-heartfelt-video",
+          "type": "news",
+          "supports": "Kumar explained his exit in a YouTube video after a 26-year association with NDTV.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s11",
+          "title": "Prannoy, Radhika Roy to sell most of their NDTV shares to Adani",
+          "outlet": "Newslaundry",
+          "date": "2022-12-24",
+          "url": "https://www.newslaundry.com/2022/12/24/prannoy-radhika-roy-to-sell-most-of-their-ndtv-shares-to-adani",
+          "type": "news",
+          "supports": "The founders agreed to sell 27.26% of their remaining 32.26% stake to AMG Media; they called discussions with Adani 'constructive'.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.adani.com/newsroom/media-releases/amg-media-networks-limited-to-indirectly-acquire-2918-stake-in-ndtv-and-launch-open-offer",
+          "caption": "Adani Group's August 2022 release announcing the route to control of NDTV.",
+          "credit": "Adani Group"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-gautam-adani",
+          "why": "Owner of NDTV since 2022"
+        },
+        {
+          "to": "p-mukesh-ambani",
+          "why": "Reliance controls JioStar"
+        }
+      ],
+      "tags": [
+        "ownership",
+        "ndtv",
+        "adani",
+        "reliance",
+        "jiostar",
+        "ravish-kumar"
+      ]
+    },
+    {
+      "id": "modi-no-open-solo-press-conference-since-2014",
+      "chapter": "muzzled",
+      "headline": "No open solo press conference by Modi in India since 2014",
+      "dek": "Reports through November 2026 say Narendra Modi has not held a solo press conference in India since becoming Prime Minister in May 2014. At his May 2019 BJP press event he took no questions, and Amit Shah answered them.",
+      "dateStart": "2014-05",
+      "dateEnd": "2026-11",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "Still no solo press conference. A BJP MP called them redundant in June 2026.",
+      "whatHappened": [
+        {
+          "text": "Modi became Prime Minister in May 2014. Scroll (2023) and Madhyamam (2026) report he has not held a press conference in India since.",
+          "sources": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 17 May 2019, at BJP headquarters, Modi spoke briefly and took no questions. Amit Shah answered them. ThePrint called it his first press conference as PM; Newslaundry disputed that framing.",
+          "sources": [
+            "s1",
+            "s9"
+          ]
+        },
+        {
+          "text": "In June 2023 Modi took questions at a joint press conference with US President Joe Biden in Washington. Al Jazeera says he rarely fielded questions abroad, including two in Washington in 2023.",
+          "sources": [
+            "s10"
+          ]
+        },
+        {
+          "text": "On 18 June 2026 BJP MP Tejasvi Surya told students press conferences are redundant in the age of social media. He said Modi communicates with citizens every day through other platforms.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "In May 2026, after a joint briefing in Norway, a Norwegian journalist asked why Modi would not take press questions. Madhyamam reports he walked away without responding.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "RSF's 2026 India profile says the prime minister grants interviews only to journalists and YouTubers who cover him in a favourable light.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "BJP MP Tejasvi Surya said in June 2026 that the Prime Minister communicates with citizens every day through other platforms, and that press conferences are redundant. Modi also talks to the public through interviews and social media.",
+        "sources": [
+          "s3",
+          "s5"
+        ]
+      },
+      "verdict": "Reports through 2026 say Modi has held no solo press conference in India since 2014. At his May 2019 BJP press meet he took no questions, and Amit Shah answered them.",
+      "timeline": [
+        {
+          "date": "2014-05",
+          "kind": "event",
+          "text": "Modi becomes Prime Minister.",
+          "source": "s2"
+        },
+        {
+          "date": "2019-05-17",
+          "kind": "event",
+          "text": "Modi at BJP press event takes no questions; Shah answers.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-06",
+          "kind": "event",
+          "text": "Modi takes questions at joint press conference with Biden in Washington.",
+          "source": "s10"
+        },
+        {
+          "date": "2026-05",
+          "kind": "event",
+          "text": "In Norway, Modi walks away from journalist's question.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-06-18",
+          "kind": "statement",
+          "text": "Tejasvi Surya calls press conferences redundant.",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "p-narendra-modi",
+        "p-amit-shah",
+        "p-tejasvi-surya"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "ThePrint report on Modi's 17 May 2019 press event",
+          "outlet": "ThePrint",
+          "date": "2019-05-17",
+          "url": "https://theprint.in/politics/narendra-modi-addresses-first-press-conference-as-pm-restricts-it-to-his-mann-ki-baat/236839",
+          "type": "news",
+          "supports": "17 May 2019 BJP event: Modi took no questions; Amit Shah answered all of them.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Narendra Modi to take two questions in rare press conference with Joe Biden",
+          "outlet": "Scroll.in",
+          "date": "2023-06",
+          "url": "https://scroll.in/latest/1051360/scroll_in",
+          "type": "news",
+          "supports": "Modi had not held a press conference in India since 2014; the joint event with Biden allowed one question per side.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "PM communicates every day: Tejasvi Surya defends Modi's decade-long absence from press conferences",
+          "outlet": "The Free Press Journal",
+          "date": "2026-06-29",
+          "url": "https://www.freepressjournal.in/india/pm-communicates-every-day-tejasvi-surya-defends-modis-decade-long-absence-from-press-conferences-calls-them-redundant",
+          "type": "news",
+          "supports": "Surya's 18 June 2026 remarks; report says Modi has held no open solo press conference in India since May 2014.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "PM Modi claims close media ties; but zero pressers in 12-yr rule",
+          "outlet": "Madhyamam",
+          "date": "2026-11-12",
+          "url": "https://madhyamamonline.com/india/pm-modi-claims-close-media-ties-but-zero-pressers-in-12-yr-rule-1571772",
+          "type": "news",
+          "supports": "Says Modi held no solo press conference in 12 years; Norway incident in May 2026; Diwali Milan remarks on 12 November 2026.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "RSF country profile: India",
+          "outlet": "Reporters Without Borders",
+          "date": "2026",
+          "url": "https://rsf.org/en/country/india",
+          "type": "international",
+          "supports": "RSF says the prime minister gives interviews only to journalists who cover him favourably.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "PM Modi's first press conference? Nope.",
+          "outlet": "Newslaundry",
+          "date": "2019-05-17",
+          "url": "https://www.newslaundry.com/amp/story/2019%2F05%2F17%2Fpm-modi-amit-shah-press-conference",
+          "type": "news",
+          "supports": "Report of the 17 May 2019 press meet at BJP Delhi headquarters, where Shah addressed questions; disputes the first-press-conference framing.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s10",
+          "title": "Modi avoids Norway media: How that led to storm over India's press freedom",
+          "outlet": "Al Jazeera",
+          "date": "2026-05-20",
+          "url": "https://www.aljazeera.com/news/2026/5/20/modi-avoids-norway-media-how-that-led-to-storm-over-indias-press-freedom",
+          "type": "news",
+          "supports": "Modi has not held a news conference in India in his 12-year term; abroad he fielded questions rarely, including two in Washington in 2023.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://theprint.in/politics/narendra-modi-addresses-first-press-conference-as-pm-restricts-it-to-his-mann-ki-baat/236839",
+          "caption": "ThePrint's report on Modi's May 2019 press event where Amit Shah answered the questions.",
+          "credit": "ThePrint"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-narendra-modi",
+          "why": "Prime Minister who avoids open press questions"
+        },
+        {
+          "to": "p-amit-shah",
+          "why": "Answered the press in Modi's place in 2019"
+        }
+      ],
+      "tags": [
+        "press-conference",
+        "pm",
+        "access",
+        "accountability"
+      ]
+    },
+    {
+      "id": "government-advertising-money-and-the-2019-ad-freeze",
+      "chapter": "muzzled",
+      "headline": "Rs 5,987 crore in ads since 2014. Three groups reportedly frozen out.",
+      "dek": "A March 2026 Lok Sabha reply put central government advertising at Rs 5,987.46 crore from 2014-15 to 2024-25. In June 2019 Reuters reported, citing unnamed executives, that ads to the Times Group, ABP Group and The Hindu were stopped; the BJP denied it.",
+      "dateStart": "2014",
+      "dateEnd": "2026-03",
+      "where": "National",
+      "money": {
+        "crore": 5987.46,
+        "label": "Rs 5,987.46 crore on advertisements, 2014-15 to 2024-25, Lok Sabha reply"
+      },
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "No inquiry found into the 2019 freeze claim. Print ad spending continues.",
+      "whatHappened": [
+        {
+          "text": "On 31 March 2026 MoS L Murugan told the Lok Sabha the government spent Rs 5,987.46 crore on advertisements from 2014-15 to 2024-25, about Rs 1.5 crore a day. The peak was Rs 889.34 crore in 2017-18.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "In June 2019 Scroll, citing Reuters, reported that the Centre had stopped ads to the Times Group, the ABP Group and The Hindu. Anonymous executives linked it to critical reports, but none cited a written government order.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "ThePrint reported that an unnamed top official called such bans a penalising measure with only verbal instructions. Congress's Adhir Ranjan Chowdhury said The Hindu had reported on Rafale and the Times of India on code of conduct violations by Modi.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On print alone, a Lok Sabha reply showed Rs 910.4 crore over 2020-21 to 2024-25. The Times of India got Rs 78.22 crore, Dainik Jagran Rs 59.14 crore, Hindustan Times Rs 47.80 crore and The Indian Express Rs 6.51 crore.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "In 2024-25 the Centre spent Rs 119.79 crore on print ads across 1,052 newspapers, and ten groups took Rs 63.23 crore, more than half. Murugan's reply did not fully answer the MP's questions, and the ministry uploaded only two annexes.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "RSF's 2026 profile says the government is the main advertiser and that central and state governments use that funding to pressure outlets to censor content.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "Across nine years to 2023, Newslaundry found over Rs 2,300 crore in government print ads. More than half went to 10 outlets.",
+          "sources": [
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "BJP spokesperson Nalin Kohli rejected the 2019 charge, saying criticism of the government in newspapers and on TV is free speech and that suggesting the BJP is throttling the press is ridiculous. The ministry says ad policy is programme and policy centric, not party promotion.",
+        "sources": [
+          "s2",
+          "s4"
+        ]
+      },
+      "verdict": "RSF says government ad money is the main source of media ad revenue. The 2019 freeze claim rests on anonymous executives, and the BJP denied it. The spending figures come from Parliament replies, as reported.",
+      "timeline": [
+        {
+          "date": "2019-06-28",
+          "kind": "report",
+          "text": "Reuters via Scroll: Centre stops ads to Times, ABP, The Hindu.",
+          "source": "s2"
+        },
+        {
+          "date": "2019-06-28",
+          "kind": "denial",
+          "text": "BJP's Nalin Kohli rejects the charge as 'ridiculous'.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-02",
+          "kind": "report",
+          "text": "Reply shows Rs 119.79 crore print ads in 2024-25.",
+          "source": "s5"
+        },
+        {
+          "date": "2026-03-31",
+          "kind": "report",
+          "text": "Lok Sabha told Rs 5,987.46 crore spent since 2014-15.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-08",
+          "kind": "report",
+          "text": "Reply shows Rs 910.4 crore print ad spend over five years.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-l-murugan",
+        "m-times-group",
+        "m-the-hindu",
+        "m-abp-news",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Follow the money: Inside Modi govt's Rs 1.5 crore-a-day ad spend",
+          "outlet": "Newslaundry",
+          "date": "2026-03-31",
+          "url": "https://www.newslaundry.com/2026/03/31/follow-the-money-inside-modi-govts-rs-15-crore-a-day-ad-spend",
+          "type": "investigation",
+          "supports": "Lok Sabha reply of 31 March 2026: Rs 5,987.46 crore on advertisements from 2014-15 to 2024-25; peak Rs 889.34 crore in 2017-18.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Centre freezes advertisements to the Times Group, ABP Group and The Hindu: report",
+          "outlet": "Scroll.in",
+          "date": "2019-06-28",
+          "url": "https://scroll.in/latest/928790/centre-freezes-advertisements-to-the-times-group-abp-group-and-the-hindu-report",
+          "type": "news",
+          "supports": "Reuters report citing anonymous executives of three groups; BJP's Nalin Kohli denied; no official government statement.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "How The Times of India, The Hindu, The Telegraph were banned from receiving govt ads",
+          "outlet": "ThePrint",
+          "date": "2019-06-28",
+          "url": "https://theprint.in/india/how-the-times-of-india-the-hindu-the-telegraph-were-banned-from-receiving-govt-ads/255412/",
+          "type": "news",
+          "supports": "Anonymous top official described ad denial as a penalising measure with only verbal orders; Chowdhury's Lok Sabha remarks.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Modi govt spent Rs 910 crore on print ads in 5 years; Times of India biggest beneficiary",
+          "outlet": "Newslaundry",
+          "date": "2026-08-04",
+          "url": "https://www.newslaundry.com/2026/08/04/modi-govt-spent-rs-910-crore-on-print-ads-in-5-years-times-of-india-biggest-beneficiary",
+          "type": "investigation",
+          "supports": "Lok Sabha reply to MP Radhakrishna: Rs 910.4 crore print ads 2020-21 to 2024-25 and top recipients.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Modi govt spent Rs 119 crore on print ads in 2024-25; 10 newspaper groups corner over half",
+          "outlet": "Newslaundry",
+          "date": "2026-02-12",
+          "url": "https://www.newslaundry.com/2026/02/12/modi-govt-spent-rs-119-crore-on-print-ads-in-2024-25-10-newspaper-groups-corner-over-half",
+          "type": "investigation",
+          "supports": "Rs 119.79 crore print ads in 2024-25 across 1,052 papers; ten groups took Rs 63.23 crore; incomplete reply.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "RSF country profile: India",
+          "outlet": "Reporters Without Borders",
+          "date": "2026",
+          "url": "https://rsf.org/en/country/india",
+          "type": "international",
+          "supports": "Government is the main advertiser and uses funding to pressure outlets, per RSF.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Exclusive: Small newspapers get govt ads worth crores – it's nine years of Narendra Modi",
+          "outlet": "Newslaundry",
+          "date": "2023-05-31",
+          "url": "https://newslaundry.com/2023/05/31/small-newspapers-but-with-govt-ads-worth-crores-its-nine-years-of-narendra-modi",
+          "type": "news",
+          "supports": "Govt print ad spend over nine years above Rs 2,300 crore; more than half went to 10 outlets; over 5,000 recipients including small papers.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.newslaundry.com/2026/03/31/follow-the-money-inside-modi-govts-rs-15-crore-a-day-ad-spend",
+          "caption": "Newslaundry's report on the Lok Sabha reply giving Rs 5,987.46 crore in ad spending since 2014-15.",
+          "credit": "Newslaundry"
+        }
+      ],
+      "links": [
+        {
+          "to": "rsf-press-freedom-rank-india-2014-2026",
+          "why": "RSF links ad dependence to self-censorship"
+        },
+        {
+          "to": "m-times-group",
+          "why": "Named in the 2019 ad freeze report"
+        }
+      ],
+      "tags": [
+        "advertising",
+        "cbc",
+        "davp",
+        "ad-freeze",
+        "parliament"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "p-narendra-modi",
+      "name": "Narendra Modi",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Prime Minister of India since May 2014.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Official_Photograph_of_Prime_Minister_Narendra_Modi_Portrait.png?width=640",
+      "photoCredit": "Wikimedia Commons / Prime Minister's Office / GODL-India"
+    },
+    {
+      "id": "p-gautam-adani",
+      "name": "Gautam Adani",
+      "type": "person",
+      "role": "Founder and chairman of the Adani Group, which now owns NDTV.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Gautam_Adani.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Gautam Adani / CC BY 3.0"
+    },
+    {
+      "id": "p-anurag-thakur",
+      "name": "Anurag Thakur",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP MP; Union Information and Broadcasting Minister from 2021 to 2024."
+    },
+    {
+      "id": "p-amit-shah",
+      "name": "Amit Shah",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Union Home Minister; BJP president in May 2019."
+    },
+    {
+      "id": "p-himanta-biswa-sarma",
+      "name": "Himanta Biswa Sarma",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Chief Minister of Assam since 2021."
+    },
+    {
+      "id": "p-mukesh-ambani",
+      "name": "Mukesh Ambani",
+      "type": "person",
+      "role": "Chairman of Reliance Industries."
+    },
+    {
+      "id": "p-siddique-kappan",
+      "name": "Siddique Kappan",
+      "type": "person",
+      "role": "Kerala journalist jailed from October 2020 to February 2023 over a Hathras trip."
+    },
+    {
+      "id": "p-mohammed-zubair",
+      "name": "Mohammed Zubair",
+      "type": "person",
+      "role": "Co-founder of the fact-checking site Alt News."
+    },
+    {
+      "id": "p-prabir-purkayastha",
+      "name": "Prabir Purkayastha",
+      "type": "person",
+      "role": "Founder and editor of NewsClick.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Prabir_Pukayastha.JPG?width=640",
+      "photoCredit": "Wikimedia Commons / Adv.tksujith / CC BY-SA 3.0"
+    },
+    {
+      "id": "p-fahad-shah",
+      "name": "Fahad Shah",
+      "type": "person",
+      "role": "Founder-editor of The Kashmir Walla; jailed February 2022 to November 2023."
+    },
+    {
+      "id": "p-irfan-mehraj",
+      "name": "Irfan Mehraj",
+      "type": "person",
+      "role": "Kashmiri journalist held under the UAPA from March 2023."
+    },
+    {
+      "id": "p-rupesh-kumar-singh",
+      "name": "Rupesh Kumar Singh",
+      "type": "person",
+      "role": "Independent Jharkhand journalist arrested under the UAPA in July 2022."
+    },
+    {
+      "id": "p-siddharth-varadarajan",
+      "name": "Siddharth Varadarajan",
+      "type": "person",
+      "role": "Founding editor of The Wire.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Siddharth_Varadarajan_-_2014_(cropped).jpg?width=640",
+      "photoCredit": "Wikimedia Commons / SiddharthVaradarajan / CC BY-SA 4.0"
+    },
+    {
+      "id": "p-karan-thapar",
+      "name": "Karan Thapar",
+      "type": "person",
+      "role": "Veteran interviewer and consulting editor at The Wire.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Karan_Thapar_speaking_at_The_Doon_School,_India.JPG?width=640",
+      "photoCredit": "Wikimedia Commons / Fixtaly / CC BY-SA 3.0"
+    },
+    {
+      "id": "p-abhisar-sharma",
+      "name": "Abhisar Sharma",
+      "type": "person",
+      "role": "Journalist and YouTuber booked by Assam Police in 2025."
+    },
+    {
+      "id": "p-kunal-kamra",
+      "name": "Kunal Kamra",
+      "type": "person",
+      "role": "Comedian who challenged the IT Rules Fact Check Unit in the Bombay High Court."
+    },
+    {
+      "id": "p-ashwini-vaishnaw",
+      "name": "Ashwini Vaishnaw",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Union minister for Information and Broadcasting and Electronics and IT."
+    },
+    {
+      "id": "p-bahubali-shah",
+      "name": "Bahubali Shah",
+      "type": "person",
+      "role": "Director of Lok Prakashan, publisher of Gujarat Samachar; arrested by the ED in May 2025."
+    },
+    {
+      "id": "p-ravish-kumar",
+      "name": "Ravish Kumar",
+      "type": "person",
+      "role": "Former NDTV India anchor who resigned on 30 November 2022.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ravish-Kumar-journalist.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Tony Sojka / CC BY-SA 2.0"
+    },
+    {
+      "id": "p-prannoy-roy",
+      "name": "Prannoy Roy",
+      "type": "person",
+      "role": "Co-founder of NDTV; left its board on 30 December 2022."
+    },
+    {
+      "id": "p-l-murugan",
+      "name": "L Murugan",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Minister of State for Information and Broadcasting."
+    },
+    {
+      "id": "p-tejasvi-surya",
+      "name": "Tejasvi Surya",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP MP from Bengaluru South."
+    },
+    {
+      "id": "p-yogi-adityanath",
+      "name": "Yogi Adityanath",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Chief Minister of Uttar Pradesh since 2017."
+    },
+    {
+      "id": "c-adani-group",
+      "name": "Adani Group",
+      "type": "company",
+      "role": "Indian conglomerate whose media arm AMG Media Networks controls NDTV."
+    },
+    {
+      "id": "c-reliance-industries",
+      "name": "Reliance Industries",
+      "type": "company",
+      "role": "Mukesh Ambani's conglomerate; controls the Reliance-Disney JioStar joint venture."
+    },
+    {
+      "id": "c-x-corp",
+      "name": "X Corp (Twitter)",
+      "type": "company",
+      "role": "Social media company that received Indian blocking orders and challenged them in court."
+    },
+    {
+      "id": "i-delhi-police",
+      "name": "Delhi Police",
+      "type": "agency",
+      "role": "Police force under the Union Home Ministry."
+    },
+    {
+      "id": "i-ed",
+      "name": "Enforcement Directorate",
+      "type": "agency",
+      "role": "Federal agency enforcing money-laundering and foreign-exchange law."
+    },
+    {
+      "id": "i-income-tax",
+      "name": "Income Tax Department",
+      "type": "agency",
+      "role": "Tax authority under the Finance Ministry; runs searches and surveys."
+    },
+    {
+      "id": "i-meity",
+      "name": "Ministry of Electronics and IT",
+      "type": "institution",
+      "role": "Issues content-blocking orders under Section 69A of the IT Act."
+    },
+    {
+      "id": "i-nia",
+      "name": "National Investigation Agency",
+      "type": "agency",
+      "role": "Federal anti-terror investigation agency."
+    },
+    {
+      "id": "i-pib",
+      "name": "Press Information Bureau",
+      "type": "agency",
+      "role": "Government communications agency; notified as the IT Rules Fact Check Unit in March 2024."
+    },
+    {
+      "id": "i-supreme-court",
+      "name": "Supreme Court of India",
+      "type": "institution",
+      "role": "Apex court of India."
+    },
+    {
+      "id": "m-4pm-news",
+      "name": "4PM News",
+      "type": "media",
+      "role": "YouTube news channel run by Sanjay Sharma, blocked in 2025 and 2026."
+    },
+    {
+      "id": "m-abp-news",
+      "name": "ABP Group",
+      "type": "media",
+      "role": "Publisher of The Telegraph and Anandabazar Patrika."
+    },
+    {
+      "id": "m-bbc",
+      "name": "BBC",
+      "type": "media",
+      "role": "British broadcaster that made the film India: The Modi Question."
+    },
+    {
+      "id": "m-bharat-samachar",
+      "name": "Bharat Samachar",
+      "type": "media",
+      "role": "Lucknow-based news channel raided by tax officers in July 2021."
+    },
+    {
+      "id": "m-dainik-bhaskar",
+      "name": "Dainik Bhaskar",
+      "type": "media",
+      "role": "Hindi newspaper group raided by tax officers in July 2021."
+    },
+    {
+      "id": "m-gujarat-samachar",
+      "name": "Gujarat Samachar",
+      "type": "media",
+      "role": "Leading Gujarati daily published by Lok Prakashan."
+    },
+    {
+      "id": "m-kashmir-walla",
+      "name": "The Kashmir Walla",
+      "type": "media",
+      "role": "Srinagar news outlet blocked in India in August 2023."
+    },
+    {
+      "id": "m-maktoob-media",
+      "name": "Maktoob Media",
+      "type": "media",
+      "role": "News outlet whose X account was withheld in India in May 2025."
+    },
+    {
+      "id": "m-ndtv",
+      "name": "NDTV",
+      "type": "media",
+      "role": "News network controlled by the Adani Group since December 2022."
+    },
+    {
+      "id": "m-newsclick",
+      "name": "NewsClick",
+      "type": "media",
+      "role": "News portal whose founder was arrested under the UAPA in 2023."
+    },
+    {
+      "id": "m-newslaundry",
+      "name": "Newslaundry",
+      "type": "media",
+      "role": "Independent news and media-critique outlet surveyed by tax officers in 2021."
+    },
+    {
+      "id": "m-sudarshan-news",
+      "name": "Sudarshan News",
+      "type": "media",
+      "role": "Hindi TV channel whose staffer filed a complaint against Zubair."
+    },
+    {
+      "id": "m-the-hindu",
+      "name": "The Hindu",
+      "type": "media",
+      "role": "English daily named in the 2019 ad freeze report."
+    },
+    {
+      "id": "m-the-wire",
+      "name": "The Wire",
+      "type": "media",
+      "role": "Independent news site blocked in May 2025 and booked in Assam."
+    },
+    {
+      "id": "m-times-group",
+      "name": "Times Group",
+      "type": "media",
+      "role": "Publisher of The Times of India; named in the 2019 ad freeze report and top print ad recipient."
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "Modi has not held an open solo press conference as PM since 2014",
+      "whatWasFound": "Supported with caveats. Reports through November 2026 (Madhyamam, Free Press Journal) say he has held none in India. ThePrint says the 17 May 2019 BJP event had no questions taken by him. He did take one question at a joint event with Biden in June 2023 (Scroll). No official count exists, so the claim rests on press reports, not a government record.",
+      "sources": [
+        "https://madhyamamonline.com/india/pm-modi-claims-close-media-ties-but-zero-pressers-in-12-yr-rule-1571772",
+        "https://scroll.in/latest/1051360/scroll_in"
+      ]
+    },
+    {
+      "claim": "Rupesh Kumar Singh was freed on bail in 2024 or later",
+      "whatWasFound": "Only his July 2022 arrest under the UAPA and his family's claim of targeting were confirmed. No court report on bail or trial status could be opened.",
+      "sources": [
+        "https://www.newslaundry.com/2022/07/18/jharkhand-reporter-in-pegasus-list-arrested-family-and-journalists-say-targeted-for-his-work"
+      ]
+    },
+    {
+      "claim": "Siddique Kappan UAPA trial status in 2025 and 2026",
+      "whatWasFound": "LiveLaw (September 2024) does not say where the UAPA trial stands. No later report was found.",
+      "sources": [
+        "https://www.livelaw.in/top-stories/siddique-kappan-approaches-supreme-court-seeking-relaxation-of-bail-conditions-269759"
+      ]
+    },
+    {
+      "claim": "Status of the UAPA case against NewsClick and Purkayastha after the 2024 Supreme Court ruling",
+      "whatWasFound": "LiveLaw reports the Delhi High Court quashed the EOW FIR and ED case in 2026 and the Supreme Court issued notice on the ED appeal on 6 November 2026. The UAPA case filed by the Delhi Police Special Cell is a separate case and no report on its status was found. LiveLaw gives 10 June 2026 as the report date while a later LiveLaw article says the High Court order was on 29 May.",
+      "sources": [
+        "https://www.livelaw.in/high-court/delhi-high-court/gross-abuse-of-law-delhi-high-court-quashes-fir-ed-case-against-newsclick-prabir-purkayastha-over-foreign-funding-537448",
+        "https://www.livelaw.in/top-stories/supreme-court-ed-plea-against-delhi-hc-quashing-of-eow-fir-ed-ecir-against-newsclick-prabir-purkayastha-foreign-funding-notice-557626"
+      ]
+    },
+    {
+      "claim": "ED fined BBC India in 2025 for FEMA violations (reported as Rs 3.44 crore)",
+      "whatWasFound": "An India Today URL seen on Wikipedia has a slug about an ED fine on BBC India, but the page could not be opened and the amount is not confirmed. Left out of the case.",
+      "sources": [
+        "https://www.indiatoday.in/india/story/ed-fines-bbc-india-rs-344-crore-for-alleged-foreign-exchange-violations-report-2683754-2025-02-22"
+      ]
+    },
+    {
+      "claim": "Supreme Court outcome on the challenge to the BBC documentary blocking order",
+      "whatWasFound": "Notice was issued on 3 February 2023. A Wikipedia entry says the main challenge was listed for January 2025. No ruling was found.",
+      "sources": [
+        "https://www.livelaw.in/top-stories/supreme-court-issues-notice-to-centre-on-pleas-challenging-blocking-of-bbcs-documentary-on-modi-220611"
+      ]
+    },
+    {
+      "claim": "MEA spokesperson Arindam Bagchi called the BBC film a propaganda piece with a colonial mindset",
+      "whatWasFound": "Time reports the government called the film propaganda. The specific Bagchi quote in an existing draft could not be traced to an opened source, so it was not used.",
+      "sources": [
+        "https://time.com/6250480/bbc-modi-documentary-skirting-censors/"
+      ]
+    },
+    {
+      "claim": "CBDT press release of 17 February 2023 (PRID 1900214) on the BBC survey",
+      "whatWasFound": "PIB returned HTTP 403. CBS News (15 February 2023) reports the tax department's own statement about transfer pricing and calling BBC a repeat offender, so that was used instead.",
+      "sources": [
+        "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1900214&reg=48&lang=2"
+      ]
+    },
+    {
+      "claim": "Tax survey at NewsClick in September 2021 alongside Newslaundry",
+      "whatWasFound": "The Newslaundry article on the survey does not mention NewsClick. The ED searched NewsClick in February 2021 (LiveLaw). A September 2021 tax survey of NewsClick was not confirmed.",
+      "sources": [
+        "https://www.newslaundry.com/2021/09/21/it-dept-tells-high-court-that-material-seized-during-newslaundry-survey-is-in-safe-custody"
+      ]
+    },
+    {
+      "claim": "Outcome of the Income Tax Department's Rs 700 crore claim against Dainik Bhaskar, and its claims about Bharat Samachar",
+      "whatWasFound": "The 24 July 2021 allegation is documented (Scroll). No later outcome was found. Figures for Bharat Samachar (Rs 200 crore, Rs 3 crore cash) appear only on Wikipedia and a blocked Deccan Herald page, so were left out.",
+      "sources": [
+        "https://scroll.in/latest/1001023/dainik-bhaskar-group-evaded-tax-worth-rs-700-crore-alleges-it-department-days-after-raids"
+      ]
+    },
+    {
+      "claim": "Gujarat Samachar: chargesheet, trial status, date of regular bail, and any link between the arrest and its reporting",
+      "whatWasFound": "The ED case (2023 ECIR, 2016 SEBI complaint, 2004 IPOs) and interim bail on 16 May 2025 are documented. A Deccan Herald headline says regular bail was granted but the page and date could not be opened. Retaliation is claimed by the family, Congress and AAP; the ED and BJP gave no on-record reply in the reports found.",
+      "sources": [
+        "https://theprint.in/india/in-case-against-gujarat-samachar-publisher-editor-ed-cites-illegal-acquisition-of-ntpc-tcs-shares/2643736"
+      ]
+    },
+    {
+      "claim": "Final order of the Bombay High Court division bench on the Fact Check Unit rule, and whether the Centre appealed",
+      "whatWasFound": "LiveLaw reports tie-breaker Justice Chandurkar found Rule 3(1)(b)(v) unconstitutional on 20 September 2024 and sent the matter back to the division bench. The formal final order and any appeal were not found.",
+      "sources": [
+        "https://www.livelaw.in/high-court/bombay-high-court/citizens-have-right-to-free-speech-not-states-responsibility-to-ensure-that-they-only-know-truth-bombay-high-court-on-it-amendment-rules-270211"
+      ]
+    },
+    {
+      "claim": "Government froze advertisements to the Times Group, ABP Group and The Hindu in 2019",
+      "whatWasFound": "Reported by Reuters via Scroll and by ThePrint, based only on anonymous executives and officials. The BJP's Nalin Kohli denied it and the government gave no on-record statement. No document confirms a freeze, so it is stated as a report, not a fact.",
+      "sources": [
+        "https://scroll.in/latest/928790/centre-freezes-advertisements-to-the-times-group-abp-group-and-the-hindu-report",
+        "https://theprint.in/india/how-the-times-of-india-the-hindu-the-telegraph-were-banned-from-receiving-govt-ads/255412/"
+      ]
+    },
+    {
+      "claim": "Total central government advertising spend: Rs 6,491.56 crore (2014 to December 2022) and Rs 5,987.46 crore (2014-15 to 2024-25)",
+      "whatWasFound": "The two official totals do not reconcile: the later total covers more years yet is smaller. Year-wise figures also differ: a March 2026 Lok Sabha reply gives Rs 353.98 crore for 2023-24 while TMC's analysis of the DAVP site gives Rs 656.08 crore. Only the March 2026 total is used.",
+      "sources": [
+        "https://www.newslaundry.com/2026/03/31/follow-the-money-inside-modi-govts-rs-15-crore-a-day-ad-spend",
+        "https://theprint.in/india/centres-advertising-budget-up-by-84-since-2020-21-tmc-quotes-official-data/2718375"
+      ]
+    },
+    {
+      "claim": "SEBI held in June 2018 that VCPL indirectly acquired control of NDTV in 2009; SEBI disposed of 2018 proceedings on 29 May 2026",
+      "whatWasFound": "Both are claims in an existing draft. The 2026 SEBI order PDF could not be read as text and no source for a June 2018 order was found, so neither is used.",
+      "sources": [
+        "https://www.sebi.gov.in/sebi_data/attachdocs/may-2026/ORDER_1780046247.pdf"
+      ]
+    },
+    {
+      "claim": "Ravish Kumar resigned citing moral grounds; Adani paid Rs 113.74 crore for VCPL; open offer price Rs 294",
+      "whatWasFound": "Ravish Kumar resigned on 30 November 2022 and in a video spoke of journalists being forced to work as brokers. Adani's release does not state the VCPL price or offer price in the part read. These figures from the existing draft were not confirmed and are not used.",
+      "sources": [
+        "https://aljazeera.com/news/2022/12/1/concerns-over-free-press-in-india-after-ndtvs-ravish-kumar-quits",
+        "https://www.adani.com/newsroom/media-releases/amg-media-networks-limited-to-indirectly-acquire-2918-stake-in-ndtv-and-launch-open-offer"
+      ]
+    },
+    {
+      "claim": "RIL holds about 56.89% of Network18",
+      "whatWasFound": "From an existing draft. Not confirmed. Only RIL's control of the JioStar joint venture is used."
+    },
+    {
+      "claim": "4PM News: Delhi High Court order of 5 May 2026 restoring the channel",
+      "whatWasFound": "A LiveLaw-hosted PDF dated 5 May 2026 (W.P.(C) 4613/2026 per link metadata) exists, but its text could not be read and the parties were not confirmed. Not cited as a court record.",
+      "sources": [
+        "https://www.livelaw.in/pdf_upload/2026/05/11/59605052026cw46132026194346-673292.pdf"
+      ]
+    },
+    {
+      "claim": "BBC case: Supreme Court bench (Khanna, Sundresh) and petitioners",
+      "whatWasFound": "LiveLaw report of 3 Feb 2023 cited; the Supreme Court order itself was not opened.",
+      "sources": [
+        "https://www.livelaw.in/top-stories/supreme-court-issues-notice-to-centre-on-pleas-challenging-blocking-of-bbcs-documentary-on-modi-220611"
+      ]
+    },
+    {
+      "claim": "BBC case: Supreme Court rejected a petition seeking a ban on the BBC in India, the week before the survey",
+      "whatWasFound": "Only cited through a CBS News report; no order opened.",
+      "sources": []
+    },
+    {
+      "claim": "Government ad freeze of June 2019 (Times, ABP, The Hindu)",
+      "whatWasFound": "Only anonymous executives via Reuters/Scroll and ThePrint. No government record found. Badge lowered to investigation.",
+      "sources": [
+        "https://scroll.in/latest/928790/centre-freezes-advertisements-to-the-times-group-abp-group-and-the-hindu-report"
+      ]
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "zubair-alt-news-arrest-and-firs-2022",
+      "lead": "Zubair's Lakhimpur Kheri FIR came from a Sudarshan News staffer over a fact-check of the channel (godi-media chapter, R19)."
+    },
+    {
+      "from": "adani-ndtv-takeover-ravish-kumar-exit-reliance-jiostar",
+      "lead": "Adani media entry and AMG Media Networks: tie to Adani group cases (cronies chapter, R08/R09)."
+    },
+    {
+      "from": "assam-bns-152-fir-wire-varadarajan-thapar-abhisar-2025",
+      "lead": "Abhisar Sharma's video questioned Assam land allotments to Mahabal Cements and the Adani Group under CM Himanta Biswa Sarma (R02/R16)."
+    },
+    {
+      "from": "fahad-shah-irfan-mehraj-rupesh-singh-uapa-journalists",
+      "lead": "Rupesh Kumar Singh was named on the Pegasus snooping list (spy-deals, R12)."
+    },
+    {
+      "from": "siddique-kappan-hathras-journalist-jailed-uapa",
+      "lead": "Hathras case context: night cremation and UP Police handling (protected chapter, R23)."
+    },
+    {
+      "from": "newsclick-purkayastha-uapa-arrest-struck-down",
+      "lead": "Delhi High Court called the ED case against NewsClick mala fide (agency-raj, R04/R05)."
+    },
+    {
+      "from": "x-twitter-blocking-orders-farm-protest-to-8000-accounts-2025",
+      "lead": "May 2025 blocking came alongside fake war claims on TV during Operation Sindoor (godi-media, R19)."
+    },
+    {
+      "from": "bbc-documentary-blocked-then-tax-survey-2023",
+      "lead": "Income Tax surveys and ED actions on critics, including Congress and media (agency-raj, R04/R05)."
+    }
+  ]
+}

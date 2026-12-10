@@ -1,0 +1,1448 @@
+{
+  "agent": "r25-policy-env",
+  "generatedAt": "2026-12-07",
+  "cases": [
+    {
+      "id": "hasdeo-arand-adani-coal-forged-consent",
+      "chapter": "cronies",
+      "headline": "State tribal panel called Hasdeo consent fake. Clearances kept coming.",
+      "dek": "Hasdeo Arand coal blocks are allotted to Rajasthan's power utility, RRVUNL, with Adani Enterprises as partner or operator. A state tribal commission called Parsa's consent fake and fabricated, and Kente Extension got environmental clearance in June 2026.",
+      "dateStart": "2022-07",
+      "dateEnd": "2026-07",
+      "where": "Chhattisgarh",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "No cancellation reported; Kente Extension got environmental clearance June 2026.",
+      "whatHappened": [
+        {
+          "text": "RRVUNL formed a joint venture with Adani Enterprises, which holds 74%, to run Parsa Kente Collieries. The Quint reported that the Congress-led Chhattisgarh government granted a final non-forestry permit for the Parsa mines on 6 April 2022.",
+          "sources": [
+            "s1",
+            "s10"
+          ]
+        },
+        {
+          "text": "In July 2022 the Chhattisgarh Assembly passed a private member's resolution asking the Centre to cancel all Hasdeo coal block allotments. The vote was unanimous.",
+          "sources": [
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "text": "In June 2022 the Union government deleted the clause requiring a gram sabha's consent before forest diversion, Scroll reported.",
+          "sources": [
+            "s8"
+          ]
+        },
+        {
+          "text": "In November 2024 the Chhattisgarh State Scheduled Tribes Commission called the Parsa gram sabha proposals fake and fabricated. It called for the forest clearance to be cancelled.",
+          "sources": [
+            "s9",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 7 July 2025 the Chhattisgarh forest department recommended diverting 1,742.6 hectares for Kente Extension. Residents filed 1,623 written objections at the public hearing. Official documents propose felling about 448,000 trees, in phases.",
+          "sources": [
+            "s3",
+            "s6",
+            "s5"
+          ]
+        },
+        {
+          "text": "On 8 October 2025 a Chhattisgarh High Court single judge dismissed a petition over Ghatbarra community forest rights, though the order agreed in principle with some points raised. Activists called the order a mockery of the Forest Rights Act.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 24 June 2026 the Environment Ministry granted environmental clearance for the Kente Extension block at 9 million tonnes a year, after in-principle forest approval on 9 June.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "RRVUNL is reported to dispute the commission's findings, and the gram sabha question is said to be before the courts. Full responses from RRVUNL and Adani were not readable in the sources checked.",
+        "sources": [
+          "s2",
+          "s1"
+        ]
+      },
+      "verdict": "A state tribal commission called Parsa's consent fake and fabricated. No cancellation is reported in the sources checked, and Kente Extension got environmental clearance in June 2026.",
+      "timeline": [
+        {
+          "date": "2022-04-06",
+          "kind": "contract",
+          "text": "Chhattisgarh grants final non-forestry permit for Parsa mines.",
+          "source": "s10"
+        },
+        {
+          "date": "2022-07",
+          "kind": "statement",
+          "text": "Assembly unanimously asks Centre to cancel Hasdeo coal block allotments.",
+          "source": "s3"
+        },
+        {
+          "date": "2022-12-14",
+          "kind": "report",
+          "text": "Scroll reports Adani-owned power plants received Hasdeo reject coal.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-11-07",
+          "kind": "report",
+          "text": "State tribal commission calls Parsa consent fake and fabricated.",
+          "source": "s9"
+        },
+        {
+          "date": "2025-07-07",
+          "kind": "contract",
+          "text": "Forest department recommends diverting 1,742.6 ha for Kente Extension.",
+          "source": "s3"
+        },
+        {
+          "date": "2025-10-08",
+          "kind": "verdict",
+          "text": "High Court dismisses Ghatbarra forest rights petition.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-06-24",
+          "kind": "contract",
+          "text": "Environment Ministry clears Kente Extension coal mining.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "c-adani-group",
+        "p-bhupesh-baghel",
+        "i-moefcc"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Investigation: Adani power stations get coal from Hasdeo Arand mine allocated to Rajasthan",
+          "outlet": "Scroll.in",
+          "date": "2022-12-14",
+          "url": "https://scroll.in/article/1039654/investigation-adani-power-stations-get-coal-from-hasdeo-arand-mine-allocated-to-rajasthan",
+          "type": "investigation",
+          "supports": "Railway records from 2021 show Adani-owned power stations received reject coal from Hasdeo mines.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Chhattisgarh tribal body says consent for mining in Hasdeo Arand was forged",
+          "outlet": "Mongabay India",
+          "date": "2024-11",
+          "url": "https://india.mongabay.com/2024/11/chhattisgarh-tribal-body-says-consent-for-mining-in-hasdeo-arand-was-forged/",
+          "type": "investigation",
+          "supports": "Tribes commission found inflated gram sabha attendance, late-added mining agenda, pressure on sarpanches; RRVUNL rejected findings.",
+          "checked": true,
+          "archiveUrl": "http://web.archive.org/web/20260711085936/https://india.mongabay.com/2024/11/chhattisgarh-tribal-body-says-consent-for-mining-in-hasdeo-arand-was-forged/"
+        },
+        {
+          "id": "s3",
+          "title": "Hasdeo under siege: Forests, tribes and the fight against corporate coal",
+          "outlet": "Down To Earth",
+          "date": "2025-08-06",
+          "url": "https://www.downtoearth.org.in/forests/hasdeo-under-siege-forests-tribes-and-the-fight-against-corporate-coal",
+          "type": "news",
+          "supports": "Forest department recommended 1,742.6 ha for Kente Extension on 7 July 2025; 2022 Assembly resolution; Baghel's objection.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "High Court order on Adani-operated mine a 'mockery' of Forest Rights Act: Hasdeo activists",
+          "outlet": "Down To Earth",
+          "date": "2025-10-25",
+          "url": "https://www.downtoearth.org.in/forests/high-court-order-on-adani-operated-mine-a-mockery-of-forest-rights-act-hasdeo-activists",
+          "type": "news",
+          "supports": "Chhattisgarh High Court dismissed the Ghatbarra community forest rights petition on 8 October 2025.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Environmental clearance for Kente Extension coal block in Hasdeo forests",
+          "outlet": "Construction World",
+          "date": "2026-07-10",
+          "url": "https://www.constructionworld.in/energy-infrastructure/coal-and-mining/environmental-clearance-for-kente-extension-coal-block-in-hasdeo-forests/94103",
+          "type": "news",
+          "supports": "Environment clearance dated 24 June, 9 mtpa, 1,742.6 ha, about 4.48 lakh trees, Adani as mine developer and operator.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Chhattisgarh's coal mining push triggers political row over forest rights in Hasdeo",
+          "outlet": "Outlook Business",
+          "date": "2025-08-05",
+          "url": "https://www.outlookbusiness.com/amp/story/industry/chhattisgarh-hasdeo-coal-mining-forest-diversion",
+          "type": "news",
+          "supports": "1,623 written objections at the public hearing; over 600,000 trees could be felled; EAC recommended clearance in 2025.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Will the change in forest conservation rules by the Centre affect Chhattisgarh's Hasdeo movement?",
+          "outlet": "Scroll.in",
+          "date": "2022-08",
+          "url": "https://scroll.in/article/1030101/will-the-change-in-forest-conservation-rules-by-the-centre-affect-chhattisgarhs-hasdeo-movement",
+          "type": "news",
+          "supports": "June 2022 deletion of the gram sabha consent clause in the Forest Conservation Rules; villagers' fake gram sabha allegation for Parsa; environment ministry did not respond.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Chhattisgarh Assembly passes resolution against Hasdeo coal mining",
+          "outlet": "Down To Earth",
+          "date": "2022-07",
+          "url": "https://www.downtoearth.org.in/governance/chhattisgarh-assembly-passes-resolution-against-hasdeo-coal-mining-83987",
+          "type": "news",
+          "supports": "Assembly passed a private member's resolution in July 2022 urging the Centre to cancel Hasdeo coal allocations.",
+          "checked": false
+        },
+        {
+          "id": "s9",
+          "title": "Chhattisgarh: ST Commission Recommends Cancellation Of FC Of Parsa Coal Block",
+          "outlet": "Free Press Journal",
+          "date": "2024-11-07",
+          "url": "https://www.freepressjournal.in/amp/india/chhattisgarh-st-commission-recommends-cancellation-of-fc-of-parsa-coal-block",
+          "type": "news",
+          "supports": "Reports the state ST commission finding that Parsa gram sabha proposals were fake and fabricated, and its call to cancel the forest clearance.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s10",
+          "title": "Adivasis Escalate Protest as Chhattisgarh Govt Grants Final Coal Mining Permits",
+          "outlet": "The Quint",
+          "date": "2022-04-27",
+          "url": "https://www.thequint.com/news/india/chhattisgarh-government-gives-final-approval-for-parsa-coal-mine-in-chhattisgarh-adivasi-protest-continues",
+          "type": "news",
+          "supports": "Reports the 6 April 2022 final permit of non-forestry use for the Parsa coal mines.",
+          "checked": false,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "c-adani-group",
+          "why": "Adani Enterprises is mine developer and operator"
+        }
+      ],
+      "tags": [
+        "hasdeo",
+        "coal",
+        "adani",
+        "forest rights",
+        "gram sabha",
+        "chhattisgarh"
+      ]
+    },
+    {
+      "id": "aravalli-100-metre-definition-supreme-court",
+      "chapter": "policy-harm",
+      "headline": "Supreme Court accepted 100-metre Aravalli rule. A month later it froze it.",
+      "dek": "On 20 November 2025 the Supreme Court accepted an Environment Ministry committee's definition: only landforms 100 metres above local ground count as Aravalli hills. On 29 December 2025 it put that order in abeyance, but kept a bar on new mining permits in the 2010 FSI range.",
+      "dateStart": "2025-11",
+      "dateEnd": "2026-12",
+      "where": "Rajasthan, Haryana, Gujarat, Delhi",
+      "evidence": "court",
+      "outcome": "pending",
+      "outcomeText": "Stayed 29 Dec 2025. Expert panel report due 30 Nov 2026 (LiveLaw, 7 Sep 2026).",
+      "whatHappened": [
+        {
+          "text": "On 20 November 2025 the Supreme Court accepted a committee's definition: a landform 100 metres or more above local relief is an Aravalli hill. Hills within 500 metres form a range. An Environment Ministry joint secretary led the committee.",
+          "sources": [
+            "s7",
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The amicus curiae K. Parmeshwar told the court that all hills below 100 metres would be opened up for mining. Mongabay reported an internal Forest Survey of India assessment finding 1,048 of 12,081 Rajasthan hills at 100 metres or higher.",
+          "sources": [
+            "s2",
+            "s7"
+          ]
+        },
+        {
+          "text": "On 21 December 2025 Environment Minister Bhupender Yadav said only 0.19% of the 1.44 lakh sq km range is eligible for mining and about 90% stays protected. He called it wrong to say mining is allowed below 100 metres.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 29 December 2025 a vacation bench led by the Chief Justice of India put the committee's recommendations and the November directions in abeyance. It asked whether the 1,048 of 12,081 figure was right.",
+          "sources": [
+            "s7",
+            "s4"
+          ]
+        },
+        {
+          "text": "In June 2026 the Supreme Court set up a five-member expert committee, headed by the director general of the Indian Council of Forestry Research and Education, to reassess the definition. It was told to report by 31 August 2026. In September 2026 the Court refused a six-month extension and set 30 November 2026.",
+          "sources": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "text": "Down To Earth reported on 2 December 2026 that only 5,844 of 14,992 landforms, or 5.6%, meet the 100-metre test.",
+          "sources": [
+            "s9"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Environment Ministry said only 0.19% of the 1.44 lakh sq km range is eligible for mining and about 90% stays protected. Its factsheet says all four states agreed to the 100-metre test, which Rajasthan has used since 9 January 2006. Its factsheet also says the Supreme Court imposed an interim moratorium on new leases.",
+        "sources": [
+          "s3",
+          "s8"
+        ]
+      },
+      "verdict": "The Supreme Court froze its own order and has not ruled that the definition opens hills to mining. Its 29 December order also bars new mining permits in the 2010 FSI range without Court permission.",
+      "timeline": [
+        {
+          "date": "2025-11-20",
+          "kind": "verdict",
+          "text": "Supreme Court accepts 100-metre Aravalli definition.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-12-21",
+          "kind": "statement",
+          "text": "Minister says only 0.19% of the range can be mined.",
+          "source": "s3"
+        },
+        {
+          "date": "2025-12-29",
+          "kind": "verdict",
+          "text": "Supreme Court keeps its own order in abeyance.",
+          "source": "s7"
+        },
+        {
+          "date": "2026-06",
+          "kind": "probe",
+          "text": "Court constitutes high-powered expert committee to reassess definition.",
+          "source": "s5"
+        },
+        {
+          "date": "2026-09-07",
+          "kind": "verdict",
+          "text": "Court reportedly refuses extension, sets 30 November deadline.",
+          "source": "s6"
+        }
+      ],
+      "people": [
+        "p-bhupender-yadav",
+        "i-moefcc",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Uniform definition of Aravallis accepted by Supreme Court will be catastrophic",
+          "outlet": "Down To Earth",
+          "date": "2025-12-02",
+          "url": "https://www.downtoearth.org.in/amp/story/forests/uniform-definition-of-aravallis-accepted-by-supreme-court-will-be-catastrophic-for-indias-oldest-mountain-range",
+          "type": "news",
+          "supports": "20 Nov 2025 judgment accepted an MoEFCC-led committee's 100-metre definition and the 500-metre range rule. Opinion piece by named authors.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "With a new identity, the Aravalli hills stare at an uncertain future",
+          "outlet": "Mongabay India",
+          "date": "2025-12",
+          "url": "https://india.mongabay.com/2025/12/with-a-new-identity-the-aravalli-hills-stare-at-an-uncertain-future/",
+          "type": "news",
+          "supports": "Committee composition, amicus warning, FSI figure of 1,048 of 12,081 Rajasthan hills, ministry's no-new-leases line, Rajasthan's use of 100 m since 2006.",
+          "checked": true,
+          "archiveUrl": "http://web.archive.org/web/20260718091420/https://india.mongabay.com/2025/12/with-a-new-identity-the-aravalli-hills-stare-at-an-uncertain-future/"
+        },
+        {
+          "id": "s3",
+          "title": "No mining allowed in Delhi, 90% of Aravalli range protected: Bhupender Yadav",
+          "outlet": "The Tribune",
+          "date": "2025-12-21",
+          "url": "https://www.tribuneindia.com/news/delhi/no-mining-allowed-in-delhi-90-of-aravalli-range-protected-environment-minister-bhupender-yadav/",
+          "type": "news",
+          "supports": "Minister's defence: 0.19% of 1.44 lakh sq km eligible for mining; 90% protected; 500 m rule.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Supreme Court keeps in abeyance its Aravalli Hills judgment, to set up fresh expert committee",
+          "outlet": "LiveLaw",
+          "date": "2025-12-29",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-suo-motu-case-aravalli-hills-definition-516324",
+          "type": "news",
+          "supports": "29 Dec 2025 order by CJI Surya Kant's bench stayed the recommendations and questioned the 1,048 of 12,081 figure.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Supreme Court constitutes high-powered expert committee to reassess definition of Aravalli hills",
+          "outlet": "LiveLaw",
+          "date": "2026-06-03",
+          "url": "https://www.livelaw.in/amp/top-stories/supreme-court-constitutes-high-powered-expert-committee-to-reassess-definition-of-aravalli-hills-536629",
+          "type": "news",
+          "supports": "Five-member committee chaired by ICFRE DG; report due 31 August 2026; hearing 7 September 2026.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Supreme Court rejects six-month extension for Aravalli Hills expert panel report, sets November 30 deadline",
+          "outlet": "LiveLaw",
+          "date": "2026-09-07",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-rejects-six-month-extension-for-aravalli-hills-expert-panel-report-sets-november-30-deadline-548900",
+          "type": "news",
+          "supports": "Court refused the panel's request for time till February 2027 and fixed 30 November 2026; next date 2 December.",
+          "checked": false
+        },
+        {
+          "id": "s7",
+          "title": "In Re: Definition of Aravalli Hills and Ranges, Suo Motu W.P.(C) 10/2025 (order, 29 December 2025)",
+          "outlet": "Supreme Court of India",
+          "date": "2025-12-29",
+          "url": "https://api.sci.gov.in/supremecourt/2025/75317/75317_2025_1_5_67202_Order_29-Dec-2025.pdf",
+          "type": "court",
+          "supports": "Vacation bench (CJI, Maheshwari, Masih JJ) records its 20 Nov 2025 acceptance of the committee's 100-metre definition, keeps the recommendations and directions in abeyance, and proposes a high-powered expert committee.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "PIB/MoEFCC factsheet on uniform Aravalli definition",
+          "outlet": "Press Information Bureau (MoEFCC)",
+          "date": "2025-12-21",
+          "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc20251221740901.pdf",
+          "type": "govt",
+          "supports": "Government account: four states agreed to the 100 m test in use in Rajasthan since 9 Jan 2006; hills of 100 m or more excluded from leases.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "100-metre rule would exclude over 94 per cent of Aravalli landforms from definition of hills",
+          "outlet": "Down To Earth",
+          "date": "2026-12-02",
+          "url": "https://www.downtoearth.org.in/forests/100-metre-rule-would-exclude-over-94-per-cent-of-aravalli-landforms-from-definition-of-hills",
+          "type": "news",
+          "supports": "Reports High Powered Committee figures: 5,844 of 14,992 landforms (5.6%) meet the 100 m criterion. Range-wide figure.",
+          "checked": false,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2025/75317/75317_2025_1_5_67202_Order_29-Dec-2025.pdf",
+          "caption": "Supreme Court order of 29 December 2025 keeping the Aravalli definition in abeyance.",
+          "credit": "Supreme Court of India"
+        },
+        {
+          "type": "document",
+          "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/dec/doc20251221740901.pdf",
+          "caption": "Environment Ministry factsheet on the uniform Aravalli definition, 21 December 2025.",
+          "credit": "Press Information Bureau"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-bhupender-yadav",
+          "why": "Environment minister who defended the definition"
+        }
+      ],
+      "tags": [
+        "aravalli",
+        "mining",
+        "supreme court",
+        "environment ministry",
+        "rajasthan"
+      ]
+    },
+    {
+      "id": "great-nicobar-project-tribal-consent-forest-rights",
+      "chapter": "policy-harm",
+      "headline": "Tribal council withdrew consent in 2022. Green Tribunal cleared it in 2026.",
+      "dek": "The Centre's mega port, airport and township plan on Great Nicobar needs about 130 sq km of forest and nearly a million trees. The Tribal Council says it withdrew its 2022 consent, and forest rights were never properly settled. The Green Tribunal cleared the project in February 2026.",
+      "dateStart": "2022-08",
+      "dateEnd": "2026-10",
+      "where": "Andaman and Nicobar Islands",
+      "money": {
+        "crore": 81000,
+        "label": "Rs 81,000 crore project cost (Down To Earth); Newslaundry reports Rs 80,000 crore"
+      },
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "NGT cleared project Feb 2026; Calcutta High Court forest rights case still pending.",
+      "whatHappened": [
+        {
+          "text": "On 27 February 2022 a stage-one forest clearance covered 130.75 sq km on Great Nicobar, a Calcutta High Court order records. The Tribal Council chairman had signed a no-objection certificate. The Council withdrew consent in November 2022.",
+          "sources": [
+            "s9",
+            "s8"
+          ]
+        },
+        {
+          "text": "The High Court order records a 12 August 2022 gram sabha resolution and a 18 August 2022 Form II certificate. Outlook reports the resolution allowed 166 sq km diversion. Petitioners allege non-tribal settlers led it.",
+          "sources": [
+            "s9",
+            "s8",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 3 August 2023 the Environment Ministry told the Rajya Sabha an estimated 964,000 trees would be felled, with about 15% of the area kept green.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 16 February 2026 the National Green Tribunal dismissed challenges under coastal zone rules, relying on studies by ministry-linked bodies. Ritwick Dutta, an environmental lawyer, said the tribunal did not review the merits.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "In January 2026 tribal chiefs said the administration asked them to sign land surrender certificates at a 7 January meeting. In October 2026 the Centre told the Calcutta High Court the Nicobarese applicants were not necessary parties.",
+          "sources": [
+            "s3",
+            "s1",
+            "s6",
+            "s8"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Centre told the Calcutta High Court the Nicobarese applicants are neither necessary nor proper parties and approached the court too late, Outlook reports. The NGT called the project vital for national security and economic growth.",
+        "sources": [
+          "s8",
+          "s7"
+        ]
+      },
+      "verdict": "The Tribal Council says it withdrew consent in November 2022. The Calcutta High Court has only held the forest-rights petitions maintainable, and has not ruled on whether consent was valid.",
+      "timeline": [
+        {
+          "date": "2022-08-12",
+          "kind": "event",
+          "text": "Gram sabha resolution recorded in Calcutta High Court order.",
+          "source": "s9"
+        },
+        {
+          "date": "2022-08-18",
+          "kind": "contract",
+          "text": "Deputy Commissioner issues Form II forest rights certificate.",
+          "source": "s9"
+        },
+        {
+          "date": "2022-11",
+          "kind": "event",
+          "text": "Tribal Council withdraws consent for the no-objection certificate.",
+          "source": "s8"
+        },
+        {
+          "date": "2023-08-03",
+          "kind": "statement",
+          "text": "Minister tells Rajya Sabha 964,000 trees will fall.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-01-22",
+          "kind": "event",
+          "text": "Chiefs allege pressure to sign land surrender certificates.",
+          "source": "s3"
+        },
+        {
+          "date": "2026-02-16",
+          "kind": "verdict",
+          "text": "NGT dismisses coastal-zone challenges to the project.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "i-moefcc",
+        "i-ngt"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Asked to surrender land for the Great Nicobar project, tribal leaders say no",
+          "outlet": "Mongabay India",
+          "date": "2026-01",
+          "url": "https://india.mongabay.com/2026/01/asked-to-surrender-land-for-the-great-nicobar-project-tribal-leaders-say-no/",
+          "type": "investigation",
+          "supports": "Chairman NOC and consent withdrawal in November 2022, January 2026 surrender certificates, administration reply.",
+          "checked": true,
+          "archiveUrl": "http://web.archive.org/web/20260728232223/https://india.mongabay.com/2026/01/asked-to-surrender-land-for-the-great-nicobar-project-tribal-leaders-say-no/"
+        },
+        {
+          "id": "s2",
+          "title": "Tribal council calls recognition of forest rights on Great Nicobar Island 'false'",
+          "outlet": "Mongabay India",
+          "date": "2026-07",
+          "url": "https://india.mongabay.com/2026/07/tribal-council-calls-recognition-of-forest-rights-on-great-nicobar-island-false/",
+          "type": "investigation",
+          "supports": "August 2022 sequence: SDLC, special gram sabha, Deputy Commissioner certificate; Calcutta HC petition by Meena Gupta.",
+          "checked": true,
+          "archiveUrl": "http://web.archive.org/web/20261012181630/http://india.mongabay.com/2026/07/tribal-council-calls-recognition-of-forest-rights-on-great-nicobar-island-false/"
+        },
+        {
+          "id": "s3",
+          "title": "Great Nicobar tribals allege administration asking them to surrender ancestral lands",
+          "outlet": "Scroll.in",
+          "date": "2026-01",
+          "url": "https://scroll.in/latest/1090188/scroll_in",
+          "type": "news",
+          "supports": "Scroll, 22 Jan 2026: chiefs say they were asked at a 7 January meeting to sign land surrender certificates.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "As told to Parliament (August 3, 2023): Almost a million trees to be felled for Great Nicobar Project",
+          "outlet": "Down To Earth",
+          "date": "2023-08-03",
+          "url": "https://www.downtoearth.org.in/governance/as-told-to-parliament-august-3-2023-almost-a-million-trees-to-be-felled-for-great-nicobar-project-62955",
+          "type": "parliament",
+          "supports": "Rajya Sabha reply of 3 Aug 2023 as reported by Down To Earth: 964,000 trees to be felled, about 15% of area green.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "In clearing Great Nicobar project, NGT continues its streak of failed merit review",
+          "outlet": "Newslaundry",
+          "date": "2026-02-18",
+          "url": "https://www.newslaundry.com/amp/story/2026%2F02%2F18%2Fin-clearing-great-nicobar-project-ngt-continues-its-streak-of-failed-merit-review",
+          "type": "news",
+          "supports": "NGT dismissed challenges on 16 February 2026; relied on ministry-linked bodies' studies; Ritwick Dutta's critique.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Centre says tribal leaders are not necessary parties to Great Nicobar forest rights dispute",
+          "outlet": "Mongabay India",
+          "date": "2026-10",
+          "url": "https://india.mongabay.com/2026/10/centre-says-tribal-leaders-are-not-necessary-parties-to-great-nicobar-forest-rights-dispute/",
+          "type": "investigation",
+          "supports": "Tribal Affairs Ministry affidavit; consent withdrawn November 2022; zero FRA claims settled per ministry annual report.",
+          "checked": true,
+          "archiveUrl": "http://web.archive.org/web/20261114093104/https://india.mongabay.com/2026/10/centre-says-tribal-leaders-are-not-necessary-parties-to-great-nicobar-forest-rights-dispute/"
+        },
+        {
+          "id": "s7",
+          "title": "NGT clears Rs 81,000-crore Great Nicobar Island Project, environmental concerns dismissed",
+          "outlet": "Down To Earth",
+          "date": "2026-02-19",
+          "url": "https://www.downtoearth.org.in/environment/ngt-clears-rs-81000-crore-great-nicobar-island-project-environmental-concerns-dismissed",
+          "type": "news",
+          "supports": "NGT cleared the project, calling it vital for national security and economic growth.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "One Signature, 166 Sq Km, A Withdrawn Consent: Great Nicobar's Forest Rights Puzzle",
+          "outlet": "Outlook India",
+          "date": "2026-10-29",
+          "url": "https://www.outlookindia.com/national/one-signature-166-sq-km-a-withdrawn-consent-great-nicobars-forest-rights-puzzle",
+          "type": "news",
+          "supports": "Names chairman Barnabas Manju as NOC signatory, consent withdrawal in Nov 2022, 166 sq km figure, and the Centre's \"neither necessary nor proper parties\" position.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Calcutta High Court (Port Blair Circuit Bench), order on maintainability in WP(PIL) of Meena Gupta",
+          "outlet": "Calcutta High Court",
+          "date": "2026-05-06",
+          "url": "https://www.livelaw.in/pdf_upload/2026/05/11/meena-gupta-wpas-order-dated-06052026-673072.pdf",
+          "type": "court",
+          "supports": "Para 8 lists the 12.08.2022 gram sabha resolution and 18.08.2022 Form II certificate; para 29 records the 27 Feb 2022 stage-one clearance for 130.75 sq km; PILs held maintainable.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.livelaw.in/pdf_upload/2026/05/11/meena-gupta-wpas-order-dated-06052026-673072.pdf",
+          "caption": "Calcutta High Court order of 6 May 2026 holding the Great Nicobar forest-rights petitions maintainable.",
+          "credit": "Calcutta High Court"
+        }
+      ],
+      "links": [
+        {
+          "to": "i-ngt",
+          "why": "Tribunal that cleared the project in February 2026"
+        }
+      ],
+      "tags": [
+        "great nicobar",
+        "forest rights",
+        "tribal",
+        "shompen",
+        "nicobarese",
+        "ngt"
+      ]
+    },
+    {
+      "id": "ex-post-facto-environmental-clearance-vanashakti",
+      "chapter": "policy-harm",
+      "headline": "Centre allowed after-the-fact clearance. Court struck it down, then reopened it.",
+      "dek": "The Environment Ministry issued a 2017 notification and a 2021 memo letting projects that built without environmental clearance apply afterwards. The Supreme Court struck both down in May 2025, recalled that in November 2025, and in July 2026 quashed only the 2021 memo.",
+      "dateStart": "2017-03",
+      "dateEnd": "2026-07",
+      "where": "National",
+      "evidence": "court",
+      "outcome": "struck-down",
+      "outcomeText": "2021 memo quashed prospectively July 2026; 2017 window upheld within narrow limits.",
+      "whatHappened": [
+        {
+          "text": "In March 2017 the Environment Ministry notified a one-time window for projects already in breach to seek clearance. On 7 July 2021 it issued an office memorandum setting a permanent post-facto procedure.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 16 May 2025 Justices Abhay Oka and Ujjal Bhuyan struck down both instruments in the Vanashakti case, holding that post-facto clearance is alien to environmental law.",
+          "sources": [
+            "s6",
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 18 November 2025 a bench recalled the May 2025 judgment 2:1, with Justice Ujjal Bhuyan dissenting. Counsel told the bench that public projects worth about Rs 20,000 crore, including AIIMS Odisha, could face demolition.",
+          "sources": [
+            "s5",
+            "s3"
+          ]
+        },
+        {
+          "text": "On 29 July 2026 a bench led by CJI Surya Kant quashed the 2021 memo as a perpetual amnesty scheme, with prospective effect only. The Court held the 2017 notification valid within narrow limits. Clearances already granted were left undisturbed.",
+          "sources": [
+            "s4",
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The review majority, Justices Gavai and Chandran, recalled the 2025 judgment. Justice Bhuyan dissented, finding no sufficient ground for review.",
+        "sources": [
+          "s3"
+        ]
+      },
+      "verdict": "The 2025 judgment called ex post facto clearance completely alien to environmental jurisprudence. The Supreme Court recalled that ruling in November 2025, and in July 2026 quashed only the 2021 memo, prospectively.",
+      "timeline": [
+        {
+          "date": "2017-03",
+          "kind": "law",
+          "text": "Ministry notifies one-time clearance window for violators.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-07-07",
+          "kind": "law",
+          "text": "Ministry issues memo for post-facto clearance.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-05-16",
+          "kind": "verdict",
+          "text": "Supreme Court strikes down both instruments in Vanashakti.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-11-18",
+          "kind": "verdict",
+          "text": "Three-judge bench recalls Vanashakti 2:1.",
+          "source": "s3"
+        },
+        {
+          "date": "2026-07-29",
+          "kind": "verdict",
+          "text": "Supreme Court quashes 2021 memo, prospectively.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "i-moefcc",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Vanashakti III judgement summary",
+          "outlet": "Supreme Court Observer",
+          "date": "2026-07-29",
+          "url": "https://www.scobserver.in/journal/vanashakti-iii-judgement-summary/",
+          "type": "news",
+          "supports": "29 July 2026 holdings on 2021 OM and 2017 notification, prospective effect, conditions for post-facto clearance; Vanashakti I history.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Supreme Court upholds Centre's power to notify post facto clearance",
+          "outlet": "Mongabay India",
+          "date": "2026-08",
+          "url": "https://india.mongabay.com/2026/08/supreme-court-upholds-centres-power-to-notify-post-facto-clearance/",
+          "type": "news",
+          "supports": "Timeline: 2017 notification, 7 July 2021 OM, January 2024 stay, May 2025 strike-down, November 2025 review, 29 July 2026 judgment.",
+          "checked": true,
+          "archiveUrl": "https://web.archive.org/web/20261003162508/https://india.mongabay.com/2026/08/supreme-court-upholds-centres-power-to-notify-post-facto-clearance/"
+        },
+        {
+          "id": "s3",
+          "title": "Ex-post environmental clearances: what the Supreme Court's 2:1 verdict says",
+          "outlet": "SCC Online",
+          "date": "2025-11-19",
+          "url": "https://www.scconline.com/blog/post/2025/11/19/ex-post-environmental-clearances-sc-2025-review-vanashakti/",
+          "type": "news",
+          "supports": "Review decided 18 Nov 2025 by Gavai, Chandran, Bhuyan; majority reasoning; Rs 20,000 crore projects; Bhuyan's dissent.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Vanashakti v. Union of India, W.P.(C) 1394 of 2023 (Supreme Court judgment, 29 July 2026, 2026 INSC 761)",
+          "outlet": "Supreme Court of India",
+          "date": "2026-07-29",
+          "url": "https://indiankanoon.org/doc/4715047/",
+          "type": "court",
+          "supports": "Judgment text (opened, truncated): 2021 OM is a standalone instruction, not an extension of the 2017 notification (paras 47-48); 2017 notification valid within narrow limits (para 63); conditions for post-facto clearance (para 62).",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Confederation of Real Estate Developers v. Vanashakti (Supreme Court review judgment, 18 November 2025, 2025 INSC 1326)",
+          "outlet": "Supreme Court of India",
+          "date": "2025-11-18",
+          "url": "https://indiankanoon.org/doc/5071903/",
+          "type": "court",
+          "supports": "Review by CREDAI of the 16 May 2025 judgment that struck down the 2017 notification and the 2021 memo. Opened text is truncated before the 2:1 result.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Vanashakti v. Union of India (Supreme Court judgment, 16 May 2025)",
+          "outlet": "Supreme Court of India",
+          "date": "2025-05-16",
+          "url": "https://indiankanoon.org/doc/44390976/",
+          "type": "court",
+          "supports": "The May 2025 judgment (Oka and Bhuyan JJ) striking down the 2017 notification and 2021 memo. Listed in Indian Kanoon search results; page not opened.",
+          "checked": false
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://indiankanoon.org/doc/4715047/",
+          "caption": "Supreme Court judgment of 29 July 2026 in Vanashakti on post-facto environmental clearance.",
+          "credit": "Supreme Court of India (via Indian Kanoon)"
+        }
+      ],
+      "links": [
+        {
+          "to": "i-moefcc",
+          "why": "Issued the 2017 notification and 2021 memo"
+        }
+      ],
+      "tags": [
+        "ex post facto",
+        "environmental clearance",
+        "vanashakti",
+        "supreme court",
+        "eia"
+      ]
+    },
+    {
+      "id": "forest-conservation-amendment-act-2023-forest-definition",
+      "chapter": "policy-harm",
+      "headline": "Modi govt narrowed 'forest' in law. Court kept 1996 meaning for now.",
+      "dek": "The 2023 amendment to the Forest Conservation Act protects only land notified or recorded as forest, and exempts strategic linear projects within 100 km of the border. In February 2024 the Supreme Court ordered states to keep following the 1996 Godavarman definition. The challenge was still being heard in 2026.",
+      "dateStart": "2023-12",
+      "dateEnd": "2026-09",
+      "where": "National",
+      "evidence": "court",
+      "outcome": "pending",
+      "outcomeText": "Interim order keeps 1996 definition; Supreme Court still hearing challenge in 2026.",
+      "whatHappened": [
+        {
+          "text": "The 2023 amendment limits the Act to land notified or recorded as forest. It exempts strategic linear projects of national security importance within 100 km of international borders. Mongabay reported both Houses passed it without discussion.",
+          "sources": [
+            "s2",
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "text": "On 30 November 2023 the Supreme Court refused to stay the amendments. Thirteen retired public servants had called them a death knell for forests. The Centre said exemptions would follow guidelines still being framed.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Petitioners said the new definition would take about 1.99 lakh sq km of forest land out of protection.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 19 February 2024 a bench led by CJI D.Y. Chandrachud ordered states to follow the 1996 Godavarman definition until they identify forest land. No zoo or safari in forest outside protected areas can be approved without the Court's permission.",
+          "sources": [
+            "s6",
+            "s1"
+          ]
+        },
+        {
+          "text": "Petitioners' analysis of ministry records, reported by Down To Earth on 11 July 2025, counted 8,518.23 hectares of forest approved from February to June 2025.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 16 September 2026 a bench led by CJI Surya Kant said it would confine the case to the constitutional validity of the forest definition. Individual plot disputes go to High Courts.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Additional Solicitor General Aishwarya Bhati told the Court the amendments further the Godavarman directions. The Centre undertook in November 2023 that no precipitative steps would be taken on forest land in the dictionary sense, and said exemptions would follow guidelines.",
+        "sources": [
+          "s1",
+          "s3"
+        ]
+      },
+      "verdict": "Petitioners say the 2023 amendment narrows the legal meaning of forest, and the Court has not ruled on that. It kept the Godavarman meaning in place, and the challenge was still being heard in 2026.",
+      "timeline": [
+        {
+          "date": "2023-11-30",
+          "kind": "verdict",
+          "text": "Supreme Court refuses to stay the amendments.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-02-19",
+          "kind": "verdict",
+          "text": "Court orders states to follow 1996 forest definition.",
+          "source": "s6"
+        },
+        {
+          "date": "2025-07-11",
+          "kind": "report",
+          "text": "Down To Earth reports petitioners' analysis: 8,518 ha approved Feb-June 2025.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-09",
+          "kind": "verdict",
+          "text": "Court confines case to constitutionality of the forest definition.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "i-moefcc",
+        "i-supreme-court",
+        "i-parliament"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Forest (Conservation) Amendment Act 2023: States, UTs must act as per definition in TN Godavarman judgement, says SC",
+          "outlet": "Down To Earth",
+          "date": "2024-02-19",
+          "url": "https://www.downtoearth.org.in/news/forests/forest-conservation-amendment-act-2023-states-uts-must-act-as-per-definition-in-tn-godavarman-judgement-says-sc-94543",
+          "type": "news",
+          "supports": "19 Feb 2024 interim order: bench, directions, zoo and safari bar, 1.99 lakh sq km claim, Centre's undertaking and ASG's argument.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Supreme Court restores 1996 definition of forests in recent interim order",
+          "outlet": "Mongabay India",
+          "date": "2024-02",
+          "url": "https://india.mongabay.com/2024/02/supreme-court-restores-1996-definition-of-forests-in-recent-interim-order/",
+          "type": "news",
+          "supports": "What the amendment changed, 100 km border exemption, passage without discussion.",
+          "checked": true,
+          "archiveUrl": "http://web.archive.org/web/20261119143400/https://india.mongabay.com/2024/02/supreme-court-restores-1996-definition-of-forests-in-recent-interim-order/"
+        },
+        {
+          "id": "s3",
+          "title": "Supreme Court refuses to stay 'death knell' amendments to Forest Conservation Act",
+          "outlet": "Scroll.in",
+          "date": "2023-11-30",
+          "url": "https://scroll.in/latest/1059891/supreme-court-refuses-to-stay-death-knell-amendments-to-forest-conservation-act",
+          "type": "news",
+          "supports": "Court declined stay on 30 Nov 2023; 13 retired officials' petition; Centre's guideline assurance.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Despite Supreme Court order, government nod to clear over 8,500 hectares of forest in six months",
+          "outlet": "Down To Earth",
+          "date": "2025-07-11",
+          "url": "https://www.downtoearth.org.in/amp/story/forests/despite-supreme-court-order-government-nod-to-clear-over-8500-hectares-of-forest-in-six-months",
+          "type": "news",
+          "supports": "Petitioners analysis of ministry minutes: 8,518.23 ha approved Feb to June 2025.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Constitutional validity of definition of forest under 2023 Act",
+          "outlet": "Verdictum",
+          "date": "2026-09-16",
+          "url": "https://www.verdictum.in/app-lite/supreme-court/constitutional-validity-of-definition-of-forest-under-2023-act-1622096?hasShare=1",
+          "type": "news",
+          "supports": "Verdictum, 16 Sep 2026: Court confines hearing to constitutional validity of the definition; states to complete Rule 16 record; plot disputes to High Courts.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Ashok Kumar Sharma v. Union of India, W.P.(C) 1164 of 2023 (interim order, 19 February 2024)",
+          "outlet": "Supreme Court of India",
+          "date": "2024-02-19",
+          "url": "https://api.sci.gov.in/supremecourt/2023/40155/40155_2023_1_22_50541_Order_19-Feb-2024.pdf",
+          "type": "court",
+          "supports": "Interim order: pending the Rule 16 exercise and these proceedings, the Godavarman meaning of forest must continue to be observed; states to submit forest records to the ministry by 31 March 2024.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "The Forest (Conservation) Amendment Act, 2023 (Act 15 of 2023), Gazette of India Extraordinary",
+          "outlet": "Gazette of India",
+          "date": "2023",
+          "url": "https://egazette.gov.in/WriteReadData/2023/247866.pdf",
+          "type": "govt",
+          "supports": "Section 4 inserts 1A: notified forests and lands recorded as forest; exemption for strategic linear projects within 100 km of borders; LWE-area exemptions up to 5 ha.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2023/40155/40155_2023_1_22_50541_Order_19-Feb-2024.pdf",
+          "caption": "Supreme Court interim order of 19 February 2024 on the 2023 forest law amendment.",
+          "credit": "Supreme Court of India"
+        },
+        {
+          "type": "document",
+          "url": "https://egazette.gov.in/WriteReadData/2023/247866.pdf",
+          "caption": "The 2023 Forest Conservation Amendment Act as gazetted, with the new section 1A on forest land.",
+          "credit": "Gazette of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "hasdeo-arand-adani-coal-forged-consent",
+          "why": "Gram sabha consent rules weakened in same period"
+        },
+        {
+          "to": "aravalli-100-metre-definition-supreme-court",
+          "why": "Same pattern of narrowing what counts as forest"
+        }
+      ],
+      "tags": [
+        "forest conservation",
+        "godavarman",
+        "forest definition",
+        "supreme court",
+        "safari"
+      ]
+    },
+    {
+      "id": "joshimath-1976-warning-char-dham-road",
+      "chapter": "policy-harm",
+      "headline": "Govt was warned about Joshimath in 1976. Parliament confirmed it in 2023.",
+      "dek": "An official committee flagged gradual sinking at Joshimath in 1976 and advised heavy construction only after evaluating the ground. Parliament confirmed that flag in February 2023. What caused the cracking is disputed.",
+      "dateStart": "1976",
+      "dateEnd": "2023-02",
+      "where": "Uttarakhand",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Cause disputed; Char Dham widening allowed on defence grounds, Dec 2021.",
+      "whatHappened": [
+        {
+          "text": "In 1976 the Mahesh Chandra Mishra committee reported gradual subsidence at Joshimath. It advised heavy construction only after evaluating the ground, as The Tribune reported from the 2023 Parliament reply.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "In September 2020 the Supreme Court capped the Char Dham road at 5.5 metres. In December 2021 it allowed double-lane widening of three strategic stretches after the Defence Ministry asked for it.",
+          "sources": [
+            "s6",
+            "s4"
+          ]
+        },
+        {
+          "text": "By 11 February 2022 Ravi Chopra had resigned as chair of the Court-appointed Char Dham committee, Down To Earth reported. He said its recommendations had been ignored.",
+          "sources": [
+            "s5",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 2 February 2023 Earth Sciences Minister Jitendra Singh told Parliament that gradual subsidence at Joshimath had been flagged in 1976.",
+          "sources": [
+            "s2"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Jitendra Singh told Parliament environment clearance is mandatory before any major construction.",
+        "sources": [
+          "s2"
+        ]
+      },
+      "verdict": "A government committee flagged the subsidence in 1976, and the minister confirmed that in Parliament in 2023. Whether NTPC's tunnel or the Char Dham road contributed is disputed and unproven.",
+      "timeline": [
+        {
+          "date": "1976",
+          "kind": "report",
+          "text": "Mishra committee flags gradual subsidence at Joshimath.",
+          "source": "s2"
+        },
+        {
+          "date": "2020-09",
+          "kind": "verdict",
+          "text": "Supreme Court caps Char Dham road at 5.5 metres.",
+          "source": "s4"
+        },
+        {
+          "date": "2021-12",
+          "kind": "verdict",
+          "text": "Court allows double-lane widening of three strategic stretches.",
+          "source": "s4"
+        },
+        {
+          "date": "2022-02",
+          "kind": "event",
+          "text": "Ravi Chopra resigns as Char Dham committee chair.",
+          "source": "s5"
+        },
+        {
+          "date": "2023-02-02",
+          "kind": "statement",
+          "text": "Minister tells Parliament subsidence was flagged in 1976.",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "p-ravi-chopra",
+        "c-ntpc"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "46 years on, there is a mountain of studies but Joshimath is still sinking",
+          "outlet": "Mongabay India",
+          "date": "2023-01",
+          "url": "https://india.mongabay.com/2023/01/46-years-on-there-is-mountain-of-studies-but-joshimath-is-still-sinking/",
+          "type": "investigation",
+          "supports": "Mongabay, January 2023: studies on Joshimath subsidence since 1976.",
+          "checked": false,
+          "archiveUrl": "https://web.archive.org/web/20260615043708/https://india.mongabay.com/2023/01/46-years-on-there-is-mountain-of-studies-but-joshimath-is-still-sinking/"
+        },
+        {
+          "id": "s2",
+          "title": "Government: Joshimath subsidence was flagged in 1976",
+          "outlet": "The Tribune",
+          "date": "2023-02-02",
+          "url": "https://www.tribuneindia.com/news/nation/government-joshimath-subsidence-was-flagged-in-1976-475986/amp",
+          "type": "news",
+          "supports": "Jitendra Singh told Parliament subsidence was flagged by the 1976 Mishra committee; environment clearance is mandatory.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Activists blame NTPC's Tapovan power plant, govt's Char Dham project for Joshimath sinking",
+          "outlet": "ThePrint",
+          "date": "2023-01-12",
+          "url": "https://theprint.in/india/activists-blame-ntpcs-tapovan-power-plant-govts-char-dham-project-for-joshimath-sinking/1312871",
+          "type": "news",
+          "supports": "Activists' claims that NTPC's tunnel and the Char Dham road caused the sinking.",
+          "checked": false
+        },
+        {
+          "id": "s4",
+          "title": "Engineers assaulting Himalayas: why SC-appointed Char Dham panel's head Ravi Chopra resigned",
+          "outlet": "ThePrint",
+          "date": "2022-02-15",
+          "url": "https://theprint.in/environment/engineers-assaulting-himalayas-why-sc-appointed-char-dham-panels-head-ravi-chopra-resigned/831643",
+          "type": "news",
+          "supports": "Chopra's resignation letter of 27 January 2022; 2020 and 2021 Supreme Court orders on road width; his complaint that advice was ignored.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "'Assault on the Himalayas': Chairman of Char Dham Committee resigns",
+          "outlet": "Down To Earth",
+          "date": "2022-02-11",
+          "url": "https://www.downtoearth.org.in/news/environment/-assault-on-the-himalayas-chairman-of-char-dham-committee-resigns-81533",
+          "type": "news",
+          "supports": "Chopra said the belief the panel could protect the Himalayan ecology had been shattered; experts urged a 5.5 metre road.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Citizens for Green Doon v. Union of India, M.A. 1925 of 2020 in C.A. 10930 of 2018 (Supreme Court judgment, 14 December 2021)",
+          "outlet": "Supreme Court of India",
+          "date": "2021-12-14",
+          "url": "https://api.sci.gov.in/supremecourt/2020/22369/22369_2020_4_1503_32125_Judgement_14-Dec-2021.pdf",
+          "type": "court",
+          "supports": "Records the intermediate-lane 5.5 m standard and the Defence Ministry's application for double-lane strategic roads; the Court permitted the wider standard for strategic border roads.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2020/22369/22369_2020_4_1503_32125_Judgement_14-Dec-2021.pdf",
+          "caption": "Supreme Court judgment of 14 December 2021 on Char Dham road widening (Citizens for Green Doon).",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "c-ntpc",
+          "why": "Builds the Tapovan Vishnugad tunnel near Joshimath"
+        }
+      ],
+      "tags": [
+        "joshimath",
+        "char dham",
+        "subsidence",
+        "uttarakhand",
+        "hydropower"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "c-adani-group",
+      "name": "Adani Group",
+      "type": "company",
+      "role": "Business group; Adani Enterprises is mine developer and operator at Hasdeo coal blocks."
+    },
+    {
+      "id": "p-bhupesh-baghel",
+      "name": "Bhupesh Baghel",
+      "type": "person",
+      "party": "party-inc",
+      "role": "Congress leader, former Chhattisgarh chief minister, opposing Kente Extension clearance."
+    },
+    {
+      "id": "p-bhupender-yadav",
+      "name": "Bhupender Yadav",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Union Environment Minister who defended the 100-metre Aravalli definition."
+    },
+    {
+      "id": "i-moefcc",
+      "name": "Ministry of Environment, Forest and Climate Change",
+      "type": "institution",
+      "role": "Union ministry that issues environmental and forest clearances."
+    },
+    {
+      "id": "i-ngt",
+      "name": "National Green Tribunal",
+      "type": "institution",
+      "role": "Specialist tribunal hearing environmental appeals."
+    },
+    {
+      "id": "i-supreme-court",
+      "name": "Supreme Court of India",
+      "type": "institution",
+      "role": "India's apex court."
+    },
+    {
+      "id": "i-parliament",
+      "name": "Parliament of India",
+      "type": "institution",
+      "role": "Lok Sabha and Rajya Sabha; passed the 2023 forest law amendment."
+    },
+    {
+      "id": "p-ravi-chopra",
+      "name": "Ravi Chopra",
+      "type": "person",
+      "role": "Environmentalist who chaired the Supreme Court's Char Dham committee and resigned in January 2022."
+    },
+    {
+      "id": "c-ntpc",
+      "name": "NTPC",
+      "type": "company",
+      "role": "State-owned power company building the Tapovan Vishnugad hydropower project near Joshimath."
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "Great Nicobar project originally cost Rs 72,000 crore.",
+      "whatWasFound": "No opened source states the Rs 72,000 crore original cost; opened reports give Rs 80,000 or 81,000 crore, which the case uses.",
+      "sources": [
+        "https://india.mongabay.com/2026/01/asked-to-surrender-land-for-the-great-nicobar-project-tribal-leaders-say-no/"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Aravalli 100-metre rule exposes more than 90% of the range to mining.",
+      "whatWasFound": "The claim that the rule exposes over 90% to mining is contested; the case attributes the 90% protected figure to the minister and does not adopt either side.",
+      "sources": [
+        "https://www.downtoearth.org.in/amp/story/forests/uniform-definition-of-aravallis-accepted-by-supreme-court-will-be-catastrophic-for-indias-oldest-mountain-range",
+        "https://www.tribuneindia.com/news/delhi/no-mining-allowed-in-delhi-90-of-aravalli-range-protected-environment-minister-bhupender-yadav/"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Joshimath: that NTPC's tunnel or the Char Dham road caused the subsidence.",
+      "whatWasFound": "No court or official finding of cause was found; activists allege NTPC or the Char Dham road caused it and the case labels cause as disputed.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Parliament answer on Great Nicobar trees (eparlib.sansad.in AU215) and Khaitan law-firm note on Vanashakti.",
+      "whatWasFound": "The Parliament answer link refused connections and the law-firm note was not located, so both were removed; the 964,000 trees figure is attributed to Down To Earth.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Hasdeo: Scroll 2022 says Adani power plants bought reject coal at Rs 450 a tonne",
+      "whatWasFound": "The Rs 450 a tonne price is not in the opened Scroll text, so it is removed from the case.",
+      "sources": [
+        "https://scroll.in/article/1039654/investigation-adani-power-stations-get-coal-from-hasdeo-arand-mine-allocated-to-rajasthan"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Hasdeo: Ghatbarra attendance rose from 132 to 482; mining item added after meetings ended",
+      "whatWasFound": "The attendance rise from 132 to 482 is not in any opened text, so it is not stated.",
+      "sources": [
+        "https://india.mongabay.com/2024/11/chhattisgarh-tribal-body-says-consent-for-mining-in-hasdeo-arand-was-forged/"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Hasdeo: villagers say Parsa 2018 consent was a meeting with signatures of dead people",
+      "whatWasFound": "The dead-signature claim is not in any opened text for Parsa; it is not stated on the site.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Hasdeo: 2016 cancellation of Ghatbarra community forest rights",
+      "whatWasFound": "The 2016 cancellation of Ghatbarra community forest rights is not in any opened text and is not stated on the site.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Hasdeo: RRVUNL rejected the commission findings; Adani says reject coal is washing waste bought from many sources",
+      "whatWasFound": "RRVUNL disputing the findings is reported only in a source not opened; the Adani line is unverified. The case says RRVUNL is reported to dispute the findings.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Forest Act 2023: 28% of forests unrecorded (FSI 2021); Odisha, UP and Haryana had no records",
+      "whatWasFound": "The 28% unrecorded forest figure is not in any opened text; it is removed from the source note.",
+      "sources": [
+        "https://india.mongabay.com/2024/02/supreme-court-restores-1996-definition-of-forests-in-recent-interim-order/"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Forest Act 2023: Supreme Court order of 3 Feb 2025 directing compensatory land first",
+      "whatWasFound": "The 3 February 2025 order is not in the opened text; it is removed from the source note.",
+      "sources": [
+        "https://www.downtoearth.org.in/amp/story/forests/despite-supreme-court-order-government-nod-to-clear-over-8500-hectares-of-forest-in-six-months"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Great Nicobar: de-notification of 130.75 sq km tribal reserve; chairman Manju signed \"in a hurry\"",
+      "whatWasFound": "The Calcutta High Court order of 6 May 2026 records a stage-one forest clearance dated 27 February 2022 for 130.75 sq km, not a de-notification.",
+      "sources": [
+        "https://india.mongabay.com/2026/01/asked-to-surrender-land-for-the-great-nicobar-project-tribal-leaders-say-no/"
+      ],
+      "status": "false"
+    },
+    {
+      "claim": "Great Nicobar: the Wire says the 12 Aug 2022 gram sabha did not meet 50% quorum",
+      "whatWasFound": "The Wire body was unreadable and the court order does not address quorum; the 50% quorum claim is not stated.",
+      "sources": [
+        "https://thewire.in/environment/gram-sabha-that-cleared-great-nicobar-island-project-didnt-meet-50-quorum"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Great Nicobar: A&N administration told Parliament all procedures, including FRA, were followed; Tribal Affairs Ministry said leaders slept over rights",
+      "whatWasFound": "The Parliament answer and Tribal Affairs statement were not found in any opened text; they are not stated.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Great Nicobar: Supreme Court refused to stay Calcutta High Court proceedings on 5 Oct 2026",
+      "whatWasFound": "The 5 October 2026 Supreme Court stay refusal is not in any opened text; the site no longer cites it.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Vanashakti: review order says demolition would waste public money and add pollution; fines wording",
+      "whatWasFound": "The review order wording on demolition waste and remediation was not found, so the unverified sentence is replaced with the SCC Online majority and dissent.",
+      "sources": [
+        "https://indiankanoon.org/doc/5071903/"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Joshimath: 849 houses damaged, 838 people moved out by 18 Jan 2023",
+      "whatWasFound": "Figures of 849 houses and 838 people come only from search snippets and a blocked Mongabay page; they are removed from the case.",
+      "sources": [
+        "https://india.mongabay.com/2023/01/46-years-on-there-is-mountain-of-studies-but-joshimath-is-still-sinking/"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Joshimath: Atul Sati; 12 more hydropower approvals after 2013 Ravi Chopra report; 2021 petition dismissed with Rs 10,000 costs each",
+      "whatWasFound": "The Atul Sati, 12 hydropower approvals and 2021 petition costs claims were found only in a blocked page and are not stated.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Joshimath: 1976 advice not acted on; studies in 2006 and 2022",
+      "whatWasFound": "The claim that the 1976 advice was not acted on, and the 2006 and 2022 studies, rests on a blocked page; the case states only the 1976 flag.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Joshimath: NTPC says Tapovan tunnel is unconnected; central rapid study blamed drainage and sewage",
+      "whatWasFound": "NTPC denial and the central study were not confirmed from an opened page; the denial date is removed from the source note.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Joshimath: Supreme Court referred the Joshimath petition to the High Court on 10 Jan 2023",
+      "whatWasFound": "No opened source confirms a Supreme Court referral on 10 January 2023; the timeline entry is not on site.",
+      "sources": [],
+      "status": "dropped"
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "hasdeo-arand-adani-coal-forged-consent",
+      "lead": "Reject coal sold to Adani plants and Adani's role as mine operator: overlaps with r08 adani-india"
+    },
+    {
+      "from": "aravalli-100-metre-definition-supreme-court",
+      "lead": "Haryana zoo-safari project in the Aravalli region was cited by petitioners in the forest law case"
+    },
+    {
+      "from": "great-nicobar-project-tribal-consent-forest-rights",
+      "lead": "Galathea Bay port and township contracts: who wins them was not researched here; check for crony angle"
+    },
+    {
+      "from": "joshimath-1976-warning-char-dham-road",
+      "lead": "Silkyara tunnel collapse in Uttarakhand (r14 collapse) is another hill infrastructure failure"
+    }
+  ]
+}

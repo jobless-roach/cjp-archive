@@ -1,0 +1,3404 @@
+{
+  "agent": "r18-power-grab",
+  "generatedAt": "2026-12-07",
+  "cases": [
+    {
+      "id": "mlas-switch-sides-182-to-bjp-2016-2020",
+      "chapter": "rigging-referee",
+      "headline": "182 of 405 MLAs who switched parties joined the BJP, ADR found.",
+      "dek": "The Association for Democratic Reforms (ADR) counted 405 MLAs who changed party and contested again between 2016 and 2020. It found 182 joined the BJP and 18 left it. In Goa, Congress legislators went over to the BJP in two big batches, in 2019 and 2022.",
+      "dateStart": "2016",
+      "dateEnd": "2022-09",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "buried",
+      "outcomeText": "Speaker dismissed the 2019 merger pleas; Bombay HC upheld that in 2022.",
+      "whatHappened": [
+        {
+          "text": "In March 2021 the Association for Democratic Reforms (ADR) published an analysis of the sworn affidavits of 433 MPs and MLAs who changed party and contested again between 2016 and 2020.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Of 405 such MLAs, 182 joined the BJP, 38 the Congress and 25 the TRS. 170 left the Congress and 18 left the BJP. Of 16 Rajya Sabha MPs who switched, 10 joined the BJP.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "ADR named Madhya Pradesh, Manipur, Goa, Arunachal Pradesh and Karnataka as states where governments changed hands because of MLA defections.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 10 July 2019, 10 of Goa's 15 Congress MLAs merged with the BJP. Speaker Rajesh Patnekar accepted the letters. BJP strength rose to 27 of 40.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Congress challenged the 2019 merger in court. On 24 February 2022 the Bombay High Court (Goa bench) upheld the Speaker's dismissal of petitions seeking disqualification of 12 MLAs.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "On 14 September 2022, 8 of Goa's 11 Congress MLAs joined the BJP, leaving Congress with 3. Speaker Ramesh Tawadkar accepted the merger on 16 September.",
+          "sources": [
+            "s4",
+            "s7"
+          ]
+        },
+        {
+          "text": "Rajasthan Congress released audio clips in July 2020, alleging a plot to topple its government. On 17 July the Special Operations Group arrested Sanjay Jain on sedition and conspiracy charges. Police also sought a voice sample from Union minister Shekhawat.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Speaker's position, upheld by the Bombay High Court in 2022, was that two-thirds of the Congress legislature party merged, as the Tenth Schedule allows. Chief Minister Pramod Sawant said the 10 MLAs joined the BJP unconditionally. In 2022 Lobo said he and his colleagues joined to strengthen the hands of Modi and Sawant.",
+        "sources": [
+          "s3",
+          "s4",
+          "s6"
+        ]
+      },
+      "verdict": "Of 405 MLAs who changed party and contested again, ADR counts 182 who went to the BJP. Goa's Congress legislators merged into the BJP twice, in 2019 and 2022. The Bombay High Court upheld the Speaker's dismissal of disqualification petitions over the 2019 merger.",
+      "timeline": [
+        {
+          "date": "2019-07-10",
+          "kind": "switch",
+          "text": "10 of 15 Goa Congress MLAs merge with BJP; BJP reaches 27 of 40.",
+          "source": "s3"
+        },
+        {
+          "date": "2020-07-17",
+          "kind": "arrest",
+          "text": "Rajasthan police arrest Sanjay Jain over audio clips about toppling the government.",
+          "source": "s5"
+        },
+        {
+          "date": "2020-07-20",
+          "kind": "probe",
+          "text": "Rajasthan police seek voice sample of Union minister Shekhawat.",
+          "source": "s5"
+        },
+        {
+          "date": "2021-03-12",
+          "kind": "report",
+          "text": "ADR: 182 of 405 switching MLAs joined BJP between 2016 and 2020.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-02-24",
+          "kind": "verdict",
+          "text": "Bombay HC upholds Speaker's dismissal of Goa disqualification pleas.",
+          "source": "s6"
+        },
+        {
+          "date": "2022-09-14",
+          "kind": "switch",
+          "text": "8 of 11 Goa Congress MLAs join BJP; Speaker accepts merger on 16 September.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "party-bjp",
+        "party-inc",
+        "p-michael-lobo",
+        "p-digambar-kamat",
+        "p-gajendra-singh-shekhawat"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Nearly 45% of MLAs who switched parties between 2016 and 2020 joined BJP",
+          "outlet": "Association for Democratic Reforms (ADR)",
+          "date": "2021-03-12",
+          "url": "https://adrindia.org/content/44-mlas-who-switched-parties-between-2016-and-2020-joined-bjp-says-adr-report",
+          "type": "investigation",
+          "supports": "ADR analysis of self-sworn affidavits: 433 MPs and MLAs switched and re-contested; of 405 MLAs, 182 joined BJP, 170 left Congress, 18 left BJP; Rajya Sabha figures.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "182 of 405 MLAs who defected in last five years joined BJP, shows ADR report",
+          "outlet": "Scroll",
+          "date": "2021-03-12",
+          "url": "https://scroll.in/latest/989317/scroll_in",
+          "type": "news",
+          "supports": "Reports the ADR figures and names MP, Manipur, Goa, Arunachal and Karnataka as states where governments fell over defections.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Goa: 10 Congress MLAs resign, chief minister says they have joined BJP unconditionally",
+          "outlet": "Scroll",
+          "date": "2019-07-10",
+          "url": "https://scroll.in/latest/930095/scroll_in",
+          "type": "news",
+          "supports": "10 of 15 Goa Congress MLAs merged with the BJP on 10 July 2019; BJP strength rose to 27 of 40; Lobo said it was under the Tenth Schedule and two-thirds of the Congress party.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Goa: 8 of 11 Congress MLAs join BJP, say party is doing nothing in state",
+          "outlet": "Scroll",
+          "date": "2022-09-14",
+          "url": "https://scroll.in/latest/1032799/scroll_in",
+          "type": "news",
+          "supports": "Eight Goa Congress MLAs joined the BJP on 14 September 2022, taking it to 33 of 40 seats; Lobo and Kamat statements.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Rajasthan political crisis: audio tapes, SOG seeks Union minister Shekhawat's voice sample",
+          "outlet": "The Quint",
+          "date": "2020-07-20",
+          "url": "https://www.thequint.com/news/india/rajasthan-political-crisis-audio-tapes-sog-seeks-union-minister-gajendra-singh-shekhawats-voice-sample",
+          "type": "news",
+          "supports": "SOG FIRs cite audio clips, arrest of Sanjay Jain on 17 July 2020, notice to Shekhawat; authenticity contested.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Bombay High Court (Goa bench) upholds Speaker on disqualification pleas, reported by Scroll",
+          "outlet": "Scroll",
+          "date": "2022-02-24",
+          "url": "https://scroll.in/latest/1018160/scroll_in",
+          "type": "news",
+          "supports": "Bombay HC (Goa bench) upheld the Speaker dismissing two petitions seeking disqualification of 12 MLAs over the 2019 merger. Judgment text not fetched.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Goa Assembly Speaker Accepts Merger of Congress Legislature Party Into BJP",
+          "outlet": "The Quint",
+          "date": "2022-09-16",
+          "url": "https://www.thequint.com/amp/story/news/india/goa-assembly-speaker-merger-congress-legislature-party-bjp-defections",
+          "type": "news",
+          "supports": "Speaker Ramesh Tawadkar accepted the 2022 Congress legislature party merger on 16 September 2022.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "madhya-pradesh-2020-scindia-and-22-mlas",
+          "why": "One of the governments ADR counts"
+        },
+        {
+          "to": "karnataka-2019-17-mlas-disqualified-then-allowed-to-contest",
+          "why": "Another government ADR counts"
+        },
+        {
+          "to": "goa-manipur-2017-congress-won-most-seats-bjp-formed-govt",
+          "why": "Goa 2017 set up the later Goa defections"
+        }
+      ],
+      "tags": [
+        "defection",
+        "anti-defection law",
+        "Goa",
+        "Rajasthan",
+        "ADR",
+        "toppled governments"
+      ]
+    },
+    {
+      "id": "arunachal-uttarakhand-2016-president-rule-reversed-by-courts",
+      "chapter": "rigging-referee",
+      "headline": "Modi government took over two states in 2016. Courts undid both.",
+      "dek": "In January 2016 the Centre imposed President's rule on Arunachal Pradesh. In March it did the same in Uttarakhand. The Uttarakhand High Court quashed that in April. In July the Supreme Court restored Arunachal's pre-crisis position. By September Arunachal's Congress chief minister had led 43 MLAs to a BJP ally.",
+      "dateStart": "2015-12",
+      "dateEnd": "2016-07",
+      "where": "Arunachal Pradesh, Uttarakhand",
+      "evidence": "court",
+      "outcome": "struck-down",
+      "outcomeText": "Judgment voided Arunachal Governor's orders; Uttarakhand floor test let Rawat govern.",
+      "whatHappened": [
+        {
+          "text": "Arunachal: 21 Congress MLAs rebelled against Chief Minister Nabam Tuki in November 2015. The Speaker disqualified 14 on 15 December. Governor J.P. Rajkhowa, without the chief minister's advice, advanced the session to 16 December, when the House removed the Speaker.",
+          "sources": [
+            "s2",
+            "s6"
+          ]
+        },
+        {
+          "text": "In January 2016 the Centre dismissed the Tuki government and imposed President's rule.",
+          "sources": [
+            "s2",
+            "s1"
+          ]
+        },
+        {
+          "text": "On 13 July 2016 a five-judge bench quashed the Governor's 9 December 2015 order advancing the session and his message, set aside what the House did after, and restored the position of 15 December 2015, putting Tuki back.",
+          "sources": [
+            "s6",
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Uttarakhand: in March 2016 the Centre imposed President's rule. On 21 April the Uttarakhand High Court quashed it and ordered a floor test.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "The Centre appealed to the Supreme Court. In May 2016 the Court ordered a floor test supervised by court-appointed officials. Harish Rawat won 33 of 61 votes, with nine disqualified MLAs not counted. The Court then let him take office.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "The Supreme Court left open whether President's rule in Uttarakhand had been justified. It gave the Union liberty to revoke the proclamation.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Arunachal then moved again. On 16 September Khandu led 43 MLAs out of the Congress to the People's Party of Arunachal, a BJP ally. On 31 December he and 32 others joined the BJP.",
+          "sources": [
+            "s7",
+            "s8"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The BJP called the Supreme Court's Arunachal order 'very strange', according to Business Standard. The Centre appealed the Uttarakhand High Court's order to the Supreme Court.",
+        "sources": [
+          "s5",
+          "s4"
+        ]
+      },
+      "verdict": "The Centre dismissed two elected Congress governments in early 2016. The judgment voided Arunachal's Governor orders, and the Uttarakhand High Court struck down President's rule. The Supreme Court then let Rawat take office. By September 2016, 43 Arunachal Congress MLAs had moved to a BJP ally.",
+      "timeline": [
+        {
+          "date": "2015-12-16",
+          "kind": "event",
+          "text": "Arunachal Governor's advanced session removes Speaker; Speaker had disqualified rebels a day earlier.",
+          "source": "s2"
+        },
+        {
+          "date": "2016-01",
+          "kind": "event",
+          "text": "Centre imposes President's rule on Arunachal.",
+          "source": "s2"
+        },
+        {
+          "date": "2016-03",
+          "kind": "event",
+          "text": "President's rule proclaimed in Uttarakhand.",
+          "source": "s4"
+        },
+        {
+          "date": "2016-04-21",
+          "kind": "verdict",
+          "text": "Uttarakhand High Court quashes President's rule; orders floor test.",
+          "source": "s3"
+        },
+        {
+          "date": "2016-05",
+          "kind": "verdict",
+          "text": "Supreme Court lets Harish Rawat take office after floor test.",
+          "source": "s4"
+        },
+        {
+          "date": "2016-07-13",
+          "kind": "verdict",
+          "text": "Supreme Court restores Tuki government, voids Arunachal Governor's orders.",
+          "source": "s1"
+        },
+        {
+          "date": "2016-07-13",
+          "kind": "verdict",
+          "text": "Five-judge bench unanimously quashes Arunachal Governor's orders.",
+          "source": "s10"
+        },
+        {
+          "date": "2016-09-16",
+          "kind": "switch",
+          "text": "Arunachal CM Khandu leads 43 Congress MLAs to BJP ally PPA.",
+          "source": "s7"
+        },
+        {
+          "date": "2016-12-31",
+          "kind": "switch",
+          "text": "Khandu and 32 PPA MLAs join BJP.",
+          "source": "s8"
+        },
+        {
+          "date": "2023-05-11",
+          "kind": "verdict",
+          "text": "Supreme Court refers the 2016 Nabam Rebia ruling to a seven-judge bench.",
+          "source": "s9"
+        }
+      ],
+      "people": [
+        "p-nabam-tuki",
+        "p-harish-rawat",
+        "p-narendra-modi",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "SC says Arunachal Pradesh assembly must go back to status before upheaval, Governor's orders voided",
+          "outlet": "Scroll",
+          "date": "2016-07-13",
+          "url": "http://scroll.in/latest/811672/sc-says-arunachal-pradesh-assembly-must-go-back-to-status-before-upheaval-governors-orders-voided",
+          "type": "news",
+          "supports": "13 July 2016: Governor's discretionary powers and orders after 9 Dec 2015 voided; President's rule void; status quo of 15 Dec 2015 restored.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "President's Rule: Judgment Summary",
+          "outlet": "Supreme Court Observer",
+          "date": "2016-07-13",
+          "url": "https://www.scobserver.in/court-case/arunachal-pradesh-president-s-rule/judgement-of-the-supreme-court-in-plain-english-bfa933c1-3954-4c20-93b3-a350de551422",
+          "type": "news",
+          "supports": "Sequence from the November 2015 rebellion to the July 2016 unanimous bench holding on the Governor's and Speaker's powers.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Uttarakhand HC strikes President's rule, Rawat restored as CM, floor test April 29",
+          "outlet": "LiveLaw",
+          "date": "2016-04-21",
+          "url": "https://www.livelaw.in/uttarakhand-hc-strikes-presidents-rule-rawat-restored-cm-floor-test-april-29",
+          "type": "news",
+          "supports": "High Court bench of CJ K.M. Joseph and Justice Bist set aside President's rule; says it was imposed contrary to Supreme Court law.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Floor test puts an end to the Uttarakhand assembly crisis, President's rule to be revoked",
+          "outlet": "SCC Online",
+          "date": "2016-05-12",
+          "url": "https://www.scconline.com/blog/post/2016/05/12/floor-test-puts-an-end-to-the-uttarakhand-assembly-crisis-presidents-rule-to-be-revoked-harish-rawat-to-assume-the-chief-minister-of-uttarakhands-office/",
+          "type": "news",
+          "supports": "Proclamation on 27 March 2016; Supreme Court floor test; Rawat got 33 of 61 votes; merits of President's rule left open (SLP 11567/2016).",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "SC restores Cong govt in Arunachal, BJP terms the order 'very strange'",
+          "outlet": "Business Standard",
+          "date": "2016-07-13",
+          "url": "https://www.business-standard.com/article/politics/sc-restores-cong-govt-in-arunachal-bjp-terms-the-order-very-strange-116071301439_1.html",
+          "type": "news",
+          "supports": "Headline shows the BJP's reaction to the Supreme Court order restoring the Congress government in Arunachal.",
+          "checked": false
+        },
+        {
+          "id": "s6",
+          "title": "Nabam Rebia and Bamang Felix v. Deputy Speaker and others (Judgment, 13 July 2016)",
+          "outlet": "Supreme Court of India (copy hosted by Supreme Court Observer)",
+          "date": "2016-07-13",
+          "url": "https://www.scobserver.in/wp-content/uploads/2021/10/Nabam-Rebia-judgment.pdf",
+          "type": "court",
+          "supports": "Quashes the Governor's 9 Dec 2015 order and message as violating Articles 163/174/175, sets aside later House steps, restores the status quo of 15 Dec 2015; records 14 MLAs disqualified on 15 Dec.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Congress loses Arunachal Pradesh again as Chief Minister Pema Khandu leads 43-MLA exodus to BJP ally",
+          "outlet": "Scroll",
+          "date": "2016-09-16",
+          "url": "https://scroll.in/latest/816674/scroll_in",
+          "type": "news",
+          "supports": "Headline: Khandu led a 43-MLA exodus from the Congress to a BJP ally. Body: PPA then had 42 MLAs in the 60-member house.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Arunachal Pradesh: 33 People's Party MLAs, including Chief Minister Pema Khandu, join BJP",
+          "outlet": "Scroll",
+          "date": "2016-12-31",
+          "url": "https://scroll.in/latest/825597/scroll_in",
+          "type": "news",
+          "supports": "Body: 33 PPA MLAs, including Khandu, joined the BJP on Saturday 31 December 2016.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Sena vs Sena, Nabam Rebia based on contradictory reasoning, refers ruling to 7-judge bench",
+          "outlet": "Organiser",
+          "date": "2023-05-11",
+          "url": "https://organiser.org/2023/05/11/173588/bharat/sena-vs-sena-nabam-rebia-based-on-contradictory-reasoning-says-supreme-court-refers-ruling-to-7-judge-bench/amp/",
+          "type": "news",
+          "supports": "Reports the May 2023 Supreme Court referral of the 2016 Nabam Rebia ruling to a seven-judge bench.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "After Uttarakhand, BJP bites the dust in Arunachal",
+          "outlet": "Newslaundry",
+          "date": "2016-07-13",
+          "url": "https://www.newslaundry.com/2016/07/13/after-uttarakhand-bjp-bites-the-dust-in-arunachal",
+          "type": "news",
+          "supports": "Reports the five-member Constitution Bench, its unanimity, and that the Governor's decisions were quashed.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.scobserver.in/wp-content/uploads/2021/10/Nabam-Rebia-judgment.pdf",
+          "caption": "Supreme Court's 13 July 2016 judgment in Nabam Rebia, quashing the Arunachal Governor's orders and restoring the 15 December 2015 position.",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-narendra-modi",
+          "why": "Prime Minister when the Centre imposed President's rule"
+        },
+        {
+          "to": "mlas-switch-sides-182-to-bjp-2016-2020",
+          "why": "ADR names Arunachal among governments changed by defections"
+        },
+        {
+          "to": "p-nabam-tuki",
+          "why": "Restored as chief minister by the July ruling"
+        }
+      ],
+      "tags": [
+        "President's rule",
+        "Article 356",
+        "Arunachal Pradesh",
+        "Uttarakhand",
+        "Governor",
+        "Supreme Court"
+      ]
+    },
+    {
+      "id": "goa-manipur-2017-congress-won-most-seats-bjp-formed-govt",
+      "chapter": "rigging-referee",
+      "headline": "Congress won most seats in Goa and Manipur. BJP formed both governments.",
+      "dek": "In March 2017 Congress was the largest party in Goa (17 of 40) and Manipur (28 of 60). Governors invited the BJP, which had 13 and 21 seats, to form governments with small allies. The Supreme Court let Goa's swearing-in proceed.",
+      "dateStart": "2017-03",
+      "dateEnd": "2018-05",
+      "where": "Goa, Manipur",
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "Goa floor test won 16 March 2017; Manipur floor test unconfirmed.",
+      "whatHappened": [
+        {
+          "text": "11 March 2017, Goa: Congress won 17 of 40 seats, the BJP 13. Congress could not find the extra support it needed.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Governor Mridula Sinha invited BJP's Manohar Parrikar. His support came from 3 MGP MLAs, 3 Goa Forward MLAs and 2 independents.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Congress went to the Supreme Court, arguing it should have been invited first. On 14 March the court allowed Parrikar to be sworn in and ordered a floor test. On 16 March he won with 22 votes.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Manipur: Congress won 28 of 60 seats, the BJP 21. On 14 March 2017 Governor Najma Heptulla invited the BJP to form a government under N. Biren Singh. Congress had claimed the NPP's support, which the NPP called fake.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 18 May 2018, during the Karnataka contest, Congress legislators met Manipur's acting governor, Jagdish Mukhi, citing their 28 seats. In Goa, Congress said it would meet the Governor that day to press its claim.",
+          "sources": [
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Parrikar said he would prove his majority on the floor, as the Supreme Court directed. Goa Forward's Vijay Sardesai said he would not \"backstab\" Parrikar by voting against him.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "Congress finished first in both states, and the BJP formed both governments. In Goa the Supreme Court ordered a floor test, which the BJP won with 22 votes, and did not decide whether the largest party must be invited first.",
+      "timeline": [
+        {
+          "date": "2017-03-11",
+          "kind": "event",
+          "text": "Results: Congress 17 of 40 in Goa; 28 of 60 in Manipur.",
+          "source": "s1"
+        },
+        {
+          "date": "2017-03-14",
+          "kind": "verdict",
+          "text": "Supreme Court lets Parrikar be sworn in, orders floor test.",
+          "source": "s1"
+        },
+        {
+          "date": "2017-03-16",
+          "kind": "event",
+          "text": "Goa BJP wins trust vote with 22 votes.",
+          "source": "s1"
+        },
+        {
+          "date": "2018-05-18",
+          "kind": "statement",
+          "text": "Manipur Congress meets acting governor citing 2017 seats; Goa meeting planned.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-manohar-parrikar",
+        "p-najma-heptulla",
+        "p-n-biren-singh",
+        "p-mridula-sinha",
+        "party-bjp",
+        "party-inc"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Explainer: What led to the Goa Assembly floor test and BJP's ultimate victory",
+          "outlet": "Scroll",
+          "date": "2017-03-16",
+          "url": "https://scroll.in/latest/831921/goa-floor-test-begins-soon-bjp-set-to-prove-majority-with-support-from-regional-parties",
+          "type": "news",
+          "supports": "Goa 2017 seat counts, Governor's invitation, Supreme Court order of 14 March, supporters and 22-vote floor test win.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "In Goa, BJP didn't just win the trust vote, the Congress lost an MLA",
+          "outlet": "Scroll",
+          "date": "2017-03-16",
+          "url": "https://scroll.in/article/831964/in-goa-bjp-didnt-just-win-the-trust-vote-the-congress-lost-an-mla",
+          "type": "news",
+          "supports": "Congress largest at 17 seats; coalition partners; Congress petition; Vishwajit Rane abstained and resigned.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Manipur: Governor invites BJP's Biren Singh to form government",
+          "outlet": "Scroll",
+          "date": "2017-03-14",
+          "url": "https://scroll.in/latest/831784/scroll_in",
+          "type": "news",
+          "supports": "Governor Heptulla invited the BJP on 14 March 2017; BJP 21, Congress 28; NPP dismissed Congress's claim of its support as fake.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Congress to meet Goa, Manipur governors, RJD in Bihar (live updates)",
+          "outlet": "The Quint",
+          "date": "2018-05-18",
+          "url": "https://www.thequint.com/news/politics/live-updates-congress-to-meet-goa-manipur-governors-rjd-bihar",
+          "type": "news",
+          "supports": "On 18 May 2018 Congress delegations in Goa and Manipur met Governors citing their 2017 single-largest-party status.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "How Supreme Court Missed An Opportunity to Lay Down Law on Constitutional Options in Case of Hung Electoral Verdicts",
+          "outlet": "LiveLaw",
+          "date": "2017-03-18",
+          "url": "https://www.livelaw.in/amp/supreme-court-missed-opportunity-lay-law-constitutional-options-case-hung-electoral-verdicts",
+          "type": "news",
+          "supports": "Names petitioner Chandrakant Kavlekar and says the Court asked for the floor test on 16 March. Commentary, not an order.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "mlas-switch-sides-182-to-bjp-2016-2020",
+          "why": "Goa's Congress MLAs later merged into BJP in 2019 and 2022"
+        }
+      ],
+      "tags": [
+        "Goa",
+        "Manipur",
+        "Governor",
+        "single largest party",
+        "government formation"
+      ]
+    },
+    {
+      "id": "karnataka-2019-17-mlas-disqualified-then-allowed-to-contest",
+      "chapter": "rigging-referee",
+      "headline": "17 coalition MLAs quit, the government fell, a BJP one took over.",
+      "dek": "In July 2019 MLAs of Karnataka's Congress-JD(S) coalition resigned. Speaker K.R. Ramesh Kumar disqualified 17 of them. Kumaraswamy lost a trust vote and B.S. Yediyurappa formed the BJP government. In November the Supreme Court upheld the disqualification but let the 17 contest bypolls. In December the BJP won 12 of the 15 seats.",
+      "dateStart": "2019-07",
+      "dateEnd": "2019-12",
+      "where": "Karnataka",
+      "evidence": "court",
+      "outcome": "rewarded",
+      "outcomeText": "Disqualifications upheld, contest bar struck; BJP won 12 of 15 bypolls.",
+      "whatHappened": [
+        {
+          "text": "In July 2019, MLAs of the ruling Congress-JD(S) coalition resigned. Speaker K.R. Ramesh Kumar did not accept the resignations and disqualified 17 of them.",
+          "sources": [
+            "s1",
+            "s2",
+            "s6"
+          ]
+        },
+        {
+          "text": "Chief Minister H.D. Kumaraswamy lost the trust vote and resigned. B.S. Yediyurappa of the BJP formed the government.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 13 November 2019 the Supreme Court upheld the 17 disqualifications. It set aside the Speaker's bar on contesting until the Assembly's term ended in 2023, since a Speaker cannot set how long a disqualification lasts.",
+          "sources": [
+            "s6",
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The court held that resigning does not erase a disqualification. It said there was a growing trend of Speakers failing to stay neutral, and that horse trading and defection for lure of office had not abated.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "The disqualified MLAs welcomed the verdict, Business Standard reported. On 14 November, 16 of the 17 joined the BJP, according to The News Minute. Roshan Baig did not join.",
+          "sources": [
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "text": "Bypolls for 15 of the 17 seats were held on 5 December. The BJP won 12 of the 15 seats on 9 December and strengthened its majority.",
+          "sources": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "text": "ADR's 2021 analysis lists Karnataka among states where a government changed hands because of MLA defections.",
+          "sources": [
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The MLAs argued the Speaker should have accepted their resignations rather than disqualify them. The court held that a disqualification survives a resignation, and that the Speaker must test whether resignations were voluntary and genuine. It did not decide whether the Speaker should have accepted them.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "Seventeen coalition MLAs left and the government fell. The Supreme Court upheld their disqualification and struck the bar on contesting, and the BJP won 12 of the 15 bypolls. The court recorded a growing trend of Speakers failing to be neutral. No court has found that the BJP engineered the exits.",
+      "timeline": [
+        {
+          "date": "2019-07",
+          "kind": "event",
+          "text": "Coalition MLAs resign; Speaker disqualifies 17; Kumaraswamy loses trust vote.",
+          "source": "s1"
+        },
+        {
+          "date": "2019-07",
+          "kind": "event",
+          "text": "Yediyurappa forms BJP government.",
+          "source": "s1"
+        },
+        {
+          "date": "2019-11-13",
+          "kind": "verdict",
+          "text": "Supreme Court upholds disqualification, lets the 17 contest bypolls.",
+          "source": "s2"
+        },
+        {
+          "date": "2019-11-14",
+          "kind": "switch",
+          "text": "16 of 17 disqualified MLAs join BJP, a day after verdict.",
+          "source": "s7"
+        },
+        {
+          "date": "2019-12-09",
+          "kind": "event",
+          "text": "BJP wins 12 of the 15 bypoll seats.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-b-s-yediyurappa",
+        "p-ramesh-kumar",
+        "party-bjp",
+        "party-inc",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "SC clears way for 17 disqualified Karnataka MLAs to contest 5 December bypolls",
+          "outlet": "ThePrint",
+          "date": "2019-11-13",
+          "url": "https://theprint.in/judiciary/sc-clears-way-for-17-disqualified-karnataka-mlas-to-contest-5-december-bypolls/320308",
+          "type": "news",
+          "supports": "SC upheld 17 disqualifications, held Speaker cannot bar them from contesting; bypolls on 5 Dec for 15 seats; Kumaraswamy fell, Yediyurappa govt.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Apex court upholds disqualification of 17 Karnataka MLAs",
+          "outlet": "The Tribune",
+          "date": "2019-11-13",
+          "url": "https://www.tribuneindia.com/news/archive/nation/apex-court-upholds-disqualification-of-17-karnataka-mlas-860227",
+          "type": "news",
+          "supports": "Court struck the bar until the 15th Assembly's term ended; if elected they can hold office; criticised direct approach to the court.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "K'taka disqualified MLAs welcome SC verdict, express willingness to back BJP",
+          "outlet": "Business Standard",
+          "date": "2019-11-13",
+          "url": "https://www.business-standard.com/article/news-ani/k-taka-disqualified-mlas-welcome-sc-verdict-express-willingness-to-back-bjp-119111300640_1.html",
+          "type": "news",
+          "supports": "Headline shows the disqualified MLAs welcomed the verdict and expressed willingness to back the BJP.",
+          "checked": false,
+          "archiveUrl": "https://web.archive.org/web/20191121201906/https://www.business-standard.com/article/news-ani/k-taka-disqualified-mlas-welcome-sc-verdict-express-willingness-to-back-bjp-119111300640_1.html"
+        },
+        {
+          "id": "s4",
+          "title": "Nearly 45% of MLAs who switched parties between 2016 and 2020 joined BJP",
+          "outlet": "ADR",
+          "date": "2021-03-12",
+          "url": "https://adrindia.org/content/44-mlas-who-switched-parties-between-2016-and-2020-joined-bjp-says-adr-report",
+          "type": "investigation",
+          "supports": "Names Karnataka among states where governments fell due to MLA defections.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "BJP wins 11 Karnataka seats; Modi and Yediyurappa hail bypoll results",
+          "outlet": "Scroll",
+          "date": "2019-12-09",
+          "url": "https://scroll.in/latest/946245/scroll_in",
+          "type": "news",
+          "supports": "Body text: BJP won 12 of the 15 seats that voted on 5 December 2019; the headline says 11.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Shrimanth Balasaheb Patil v. Hon'ble Speaker, Karnataka Legislative Assembly (Judgment, 13 November 2019)",
+          "outlet": "Supreme Court of India",
+          "date": "2019-11-13",
+          "url": "https://api.sci.gov.in/supremecourt/2019/27353/27353_2019_3_1501_18245_Judgement_13-Nov-2019.pdf",
+          "type": "court",
+          "supports": "Upholds the Speaker's disqualification orders; sets aside the part barring the 17 until the 15th Assembly's term ends (para 153); notes Speakers' non-neutrality and horse trading.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "16 of 17 disqualified Karnataka MLAs join BJP, Cong's Roshan Baig missing",
+          "outlet": "The News Minute",
+          "date": "2019-11-14",
+          "url": "https://www.thenewsminute.com/article/16-17-disqualified-karnataka-mlas-join-bjp-cong-s-roshan-baig-missing-112292",
+          "type": "news",
+          "supports": "Sixteen of the 17 disqualified MLAs joined the BJP the day after the verdict; Roshan Baig did not.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2019/27353/27353_2019_3_1501_18245_Judgement_13-Nov-2019.pdf",
+          "caption": "Supreme Court judgment of 13 November 2019 on the 17 disqualified Karnataka MLAs.",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "mlas-switch-sides-182-to-bjp-2016-2020",
+          "why": "Part of the 2016 to 2020 defection pattern"
+        }
+      ],
+      "tags": [
+        "Karnataka",
+        "anti-defection law",
+        "Speaker",
+        "Supreme Court",
+        "bypolls"
+      ]
+    },
+    {
+      "id": "madhya-pradesh-2020-scindia-and-22-mlas",
+      "chapter": "rigging-referee",
+      "headline": "Kamal Nath resigned before a floor test in March 2020.",
+      "dek": "In March 2020 rebel Congress MLAs broke away, and Chief Minister Kamal Nath resigned on 20 March, before the floor test. The BJP then took power. In May its state chief said the rebels might get bypoll tickets.",
+      "dateStart": "2020-03",
+      "dateEnd": "2020-05",
+      "where": "Madhya Pradesh",
+      "evidence": "investigation",
+      "outcome": "rewarded",
+      "outcomeText": "BJP took power March 2020; won 19 of 28 bypoll seats in November 2020.",
+      "whatHappened": [
+        {
+          "text": "On 20 March 2020 Kamal Nath resigned, before the floor test.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "In May 2020 BJP state chief V.D. Sharma said the party might give bypoll tickets to the ex-Congress MLAs who had helped it take power. Bypolls were pending for 24 seats.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Bypolls for 28 seats were held on 3 November 2020. Counting on 10 November gave the BJP 19 seats and Congress 9.",
+          "sources": [
+            "s3"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "BJP state president V.D. Sharma said the party might field the ex-Congress MLAs who had helped it take power in March, and that the central leadership would decide on tickets.",
+        "sources": [
+          "s2"
+        ]
+      },
+      "verdict": "Kamal Nath resigned on 20 March 2020 before a floor test, and the BJP took power. In May the BJP's state chief said the rebels might get bypoll tickets. The 28 bypoll seats went to polls in November, and the BJP won 19.",
+      "timeline": [
+        {
+          "date": "2020-03-20",
+          "kind": "event",
+          "text": "Kamal Nath resigns before the floor test.",
+          "source": "s1"
+        },
+        {
+          "date": "2020-05-20",
+          "kind": "statement",
+          "text": "BJP state chief says ex-Congress MLAs may get bypoll tickets.",
+          "source": "s2"
+        },
+        {
+          "date": "2020-11-10",
+          "kind": "event",
+          "text": "BJP wins 19 of 28 bypoll seats; Congress wins 9.",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "p-jyotiraditya-scindia",
+        "p-kamal-nath",
+        "p-shivraj-singh-chouhan",
+        "party-bjp",
+        "party-inc",
+        "p-narendra-modi",
+        "p-amit-shah"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Kamal Nath resigns ahead of floor test",
+          "outlet": "The Wire",
+          "date": "2020-03-20",
+          "url": "https://thewire.in/politics/floor-test-mp-resignation-16-rebel-congress-mla",
+          "type": "news",
+          "supports": "Headline and search result: Kamal Nath resigned before the floor test. Body text not retrievable.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Madhya Pradesh: BJP may give Congress rebels bye-poll tickets, says state party chief",
+          "outlet": "Scroll",
+          "date": "2020-05-20",
+          "url": "https://scroll.in/latest/962476/madhya-pradesh-bjp-may-give-congress-rebels-bye-poll-tickets-says-state-party-chief",
+          "type": "news",
+          "supports": "V.D. Sharma said BJP may field ex-Congress MLAs who helped it take power in March; 24 bypolls pending.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "MP bypolls: BJP registers win in 19 out of 28 seats, Congress settles for 9",
+          "outlet": "Business Standard",
+          "date": "2020-11-11",
+          "url": "https://business-standard.com/amp/article/elections/mp-bypolls-bjp-registers-win-in-19-out-of-28-seats-congress-settles-for-9-120111100168_1.html",
+          "type": "news",
+          "supports": "Bypolls for 28 seats on 3 November 2020; counting on 10 November gave the BJP 19 and Congress 9.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "mlas-switch-sides-182-to-bjp-2016-2020",
+          "why": "ADR names Madhya Pradesh among defection-driven changes"
+        }
+      ],
+      "tags": [
+        "Madhya Pradesh",
+        "Scindia",
+        "Kamal Nath",
+        "defection",
+        "floor test"
+      ]
+    },
+    {
+      "id": "maharashtra-2019-dawn-oath-fadnavis-ajit-pawar",
+      "chapter": "rigging-referee",
+      "headline": "President's rule lifted at 5:47 am. By 8 am, Fadnavis was CM.",
+      "dek": "On 23 November 2019 Maharashtra's Governor swore in Devendra Fadnavis and NCP's Ajit Pawar at 8 am, hours after the Centre ended President's rule by a gazette notice at 5:47 am. The Supreme Court ordered a floor test and the government resigned on 26 November.",
+      "dateStart": "2019-11-12",
+      "dateEnd": "2019-11-26",
+      "where": "Maharashtra",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Lasted under four days; resigned hours after the Supreme Court ordered a floor test.",
+      "whatHappened": [
+        {
+          "text": "President's rule was imposed on Maharashtra on 12 November 2019 after no party could form a government.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "A gazette notice at 5:47 am on 23 November revoked it. Asked whether the Cabinet had met, a home ministry official cited Rule 12 of the Transaction of Business Rules, which lets the PM depart from the rules.",
+          "sources": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "text": "At 8 am Governor Bhagat Singh Koshyari swore in Fadnavis as chief minister and Ajit Pawar as deputy chief minister, in a closed-door ceremony at Raj Bhavan.",
+          "sources": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "Two NCP MLAs said Ajit Pawar called them at midnight and asked them to come to Dhananjay Munde's residence at 7 am. They were then taken to Raj Bhavan. Sharad Pawar said the NCP did not back it.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The Supreme Court heard Shiv Sena, NCP and Congress on 24 November. On 26 November it ordered a floor test on 27 November, with oaths by 5 pm and an open ballot. Fadnavis and Ajit Pawar resigned that day.",
+          "sources": [
+            "s2",
+            "s4",
+            "s3"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Fadnavis said Ajit Pawar, the NCP legislature party leader, was unable to continue in the alliance when he resigned. Sharad Pawar presumed Ajit Pawar used the signed list of all 54 NCP MLAs as a letter of support and said the Governor would then have been misled. The Supreme Court order did not find improper conduct by the Governor; it ordered the floor test.",
+        "sources": [
+          "s3",
+          "s1"
+        ]
+      },
+      "verdict": "President's rule was lifted by gazette notice at 5:47 am, under a special provision that gives the prime minister special powers. The government was sworn in at 8 am and resigned within four days, hours after the Supreme Court ordered a floor test.",
+      "timeline": [
+        {
+          "date": "2019-11-12",
+          "kind": "event",
+          "text": "President's rule imposed on Maharashtra.",
+          "source": "s1"
+        },
+        {
+          "date": "2019-11-23",
+          "kind": "event",
+          "text": "5:47 am: President's rule revoked by gazette notice.",
+          "source": "s1"
+        },
+        {
+          "date": "2019-11-23",
+          "kind": "event",
+          "text": "8 am: Fadnavis and Ajit Pawar sworn in at Raj Bhavan.",
+          "source": "s1"
+        },
+        {
+          "date": "2019-11-23",
+          "kind": "statement",
+          "text": "Sharad Pawar: NCP does not endorse Ajit Pawar's decision.",
+          "source": "s2"
+        },
+        {
+          "date": "2019-11-24",
+          "kind": "event",
+          "text": "Supreme Court hears Sena-NCP-Congress petition on Sunday.",
+          "source": "s2"
+        },
+        {
+          "date": "2019-11-26",
+          "kind": "verdict",
+          "text": "Supreme Court orders floor test for 27 November; Fadnavis resigns.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-devendra-fadnavis",
+        "p-ajit-pawar",
+        "p-bhagat-singh-koshyari",
+        "p-sharad-pawar",
+        "party-bjp",
+        "party-ncp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Maha drama: Fadnavis back as CM, Ajit Pawar his deputy",
+          "outlet": "The Tribune",
+          "date": "2019-11-23",
+          "url": "https://www.tribuneindia.com/news/archive/nation/maha-drama-fadnavis-back-as-cm-ajit-pawar-his-deputy-864975",
+          "type": "news",
+          "supports": "Revocation at 5:47 am under Rule 12, 8 am oath, how NCP MLAs were gathered, Sharad Pawar's remarks.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Maharashtra government formation: SC to hear plea of Sena, Congress and NCP at 11.30 am tomorrow",
+          "outlet": "Scroll",
+          "date": "2019-11-23",
+          "url": "https://scroll.in/latest/944623/maharashtra-ncp-does-not-endorse-ajit-pawars-decision-to-support-bjp-says-sharad-pawar",
+          "type": "news",
+          "supports": "Live updates of 23 November: oath, Sharad Pawar's statements, petition, Supreme Court hearing set for 24 November.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Why the lotus failed to bloom in India's richest state",
+          "outlet": "Gulf News",
+          "date": "2019-11-26",
+          "url": "https://gulfnews.com/world/asia/india/why-the-lotus-failed-to-bloom-in-indias-richest-state-1.68096785",
+          "type": "international",
+          "supports": "Gulf News: Fadnavis resigned on 26 Nov hours after the Supreme Court ordered a floor test; quotes Fadnavis on Ajit Pawar.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Shiv Sena v. Union of India, Supreme Court order of 26 November 2019 (W.P.(C) 1393/2019)",
+          "outlet": "Supreme Court of India",
+          "date": "2019-11-26",
+          "url": "https://api.sci.gov.in/supremecourt/2019/42104/42104_2019_2_1501_18695_Judgement_26-Nov-2019.pdf",
+          "type": "court",
+          "supports": "Directs a floor test on 27 November 2019 with oaths before 5 pm, no secret ballot, live telecast.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Maha Twist: President's rule in state was revoked at 5:47 AM!",
+          "outlet": "Free Press Journal",
+          "date": "2019-11-23",
+          "url": "https://www.freepressjournal.in/mumbai/maha-twist-presidents-rule-in-state-was-revoked-at-547-am",
+          "type": "news",
+          "supports": "Mumbai outlet reports the 5.47 am revocation of President's rule on 23 November 2019.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2019/42104/42104_2019_2_1501_18695_Judgement_26-Nov-2019.pdf",
+          "caption": "Supreme Court order of 26 November 2019 directing the Maharashtra floor test on 27 November, with oaths by 5 pm.",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "maharashtra-2022-governor-floor-test-shinde",
+          "why": "Same state, same Governor, three years later"
+        },
+        {
+          "to": "p-ajit-pawar",
+          "why": "Deputy CM for four days in 2019"
+        }
+      ],
+      "tags": [
+        "Maharashtra",
+        "Governor",
+        "President's rule",
+        "Ajit Pawar",
+        "Fadnavis",
+        "Rule 12"
+      ]
+    },
+    {
+      "id": "maharashtra-2022-governor-floor-test-shinde",
+      "chapter": "rigging-referee",
+      "headline": "Supreme Court: Governor's floor test call in 2022 was not justified.",
+      "dek": "In June 2022 Governor Koshyari ordered Uddhav Thackeray to prove his majority on 30 June, after letters from Devendra Fadnavis and seven independents. Thackeray resigned. In May 2023 a five-judge bench said the Governor had no objective material for that call, but could not restore the government.",
+      "dateStart": "2022-06",
+      "dateEnd": "2023-05",
+      "where": "Maharashtra",
+      "evidence": "court",
+      "outcome": "partial-action",
+      "outcomeText": "Court called the floor test wrong in 2023 but could not undo Thackeray's resignation.",
+      "whatHappened": [
+        {
+          "text": "On 21 June 2022 a Shiv Sena whip summoned MLAs to a meeting, and a resolution removed Eknath Shinde as group leader. On 28 June Devendra Fadnavis and seven independents asked Governor Koshyari for a floor test.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The Governor called Chief Minister Thackeray to prove his majority on 30 June. On 29 June the Supreme Court declined to stay the floor test, and Thackeray resigned that day.",
+          "sources": [
+            "s1",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "On 30 June the Governor invited Shinde to form the government.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 11 May 2023 a Constitution Bench held the Governor had no objective material to doubt Thackeray's majority. The 21 June resolution did not say the MLAs wanted to quit, and the opposition could have moved a no-confidence motion.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The court said it could not restore the Thackeray government because he resigned without facing the vote. It held the Speaker's decision recognising the Shinde faction's whip contrary to law, and the Governor's invitation to Shinde justified.",
+          "sources": [
+            "s1"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Governor relied on a 21 June Sena resolution and on letters from Devendra Fadnavis and seven independents. The court held that the resolution showed no wish to leave the government. It accepted that inviting Shinde was justified, because Thackeray had resigned and the BJP, with 106 MLAs, backed Shinde.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "The Supreme Court said the Governor had no objective material to call a floor test, and held the Speaker's whip decision contrary to law. Thackeray's resignation meant the government could not be restored. Shinde became chief minister after the Governor's invitation and held the post until December 2024.",
+      "timeline": [
+        {
+          "date": "2022-06-21",
+          "kind": "event",
+          "text": "Sena whip summons MLAs; Shinde removed as group leader.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-06-28",
+          "kind": "event",
+          "text": "Fadnavis and seven independents ask Governor for floor test.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-06-29",
+          "kind": "event",
+          "text": "Supreme Court refuses to stay floor test; Thackeray resigns.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-06-30",
+          "kind": "event",
+          "text": "Governor invites Shinde to form government.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-05-11",
+          "kind": "verdict",
+          "text": "Constitution Bench: Governor not justified in calling floor test.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "p-eknath-shinde",
+        "p-bhagat-singh-koshyari",
+        "p-devendra-fadnavis",
+        "p-uddhav-thackeray",
+        "party-shiv-sena",
+        "party-bjp",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Subhash Desai v. Principal Secretary, Governor of Maharashtra (Judgment, 11 May 2023)",
+          "outlet": "Supreme Court of India",
+          "date": "2023-05-11",
+          "url": "https://api.sci.gov.in/supremecourt/2022/20234/20234_2022_1_1502_44512_Judgement_11-May-2023.pdf",
+          "type": "court",
+          "supports": "Paras 186, 193, 194 and 206: no objective material for floor test; status quo ante not restorable; Speaker's whip decision contrary to law.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Disqualification Proceedings Against Maharashtra MLAs",
+          "outlet": "Supreme Court Observer",
+          "date": "2023-05-11",
+          "url": "https://www.scobserver.in/cases/challenge-to-mla-disqualification-proceedings-against-eknath-shinde-and-others/",
+          "type": "news",
+          "supports": "June 2022 timeline from 21 to 30 June and the bench's holding on the Governor's floor test call.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Uddhav Thackeray Resigns: फ्लोर टेस्ट से पहले उद्धव ठाकरे ने सीएम और MLC पद से दिया इस्तीफा",
+          "outlet": "Patrika",
+          "date": "2022-06-29",
+          "url": "https://www.patrika.com/mumbai-news/uddhav-thackeray-resigned-as-cm-and-mlc-before-floor-test-7623466/",
+          "type": "news",
+          "supports": "Reports Thackeray resigned as chief minister and MLC on 29 June 2022, before the floor test.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2022/20234/20234_2022_1_1502_44512_Judgement_11-May-2023.pdf",
+          "caption": "Constitution Bench judgment of 11 May 2023 on the Maharashtra Governor's floor test call, with para 186 on 'no objective material'.",
+          "credit": "Supreme Court of India",
+          "sourcePage": "https://www.scobserver.in/cases/challenge-to-mla-disqualification-proceedings-against-eknath-shinde-and-others/"
+        }
+      ],
+      "links": [
+        {
+          "to": "maharashtra-2019-dawn-oath-fadnavis-ajit-pawar",
+          "why": "Same Governor, earlier government formation in 2019"
+        },
+        {
+          "to": "p-eknath-shinde",
+          "why": "Became chief minister after the Governor's invitation"
+        }
+      ],
+      "tags": [
+        "Maharashtra",
+        "Governor",
+        "floor test",
+        "Shiv Sena",
+        "Constitution Bench",
+        "Subhash Desai"
+      ]
+    },
+    {
+      "id": "governors-sat-on-bills-tamil-nadu-punjab-kerala",
+      "chapter": "rigging-referee",
+      "headline": "Governor Ravi sat on Tamil Nadu's bills for years. Court: illegal.",
+      "dek": "Opposition-ruled states had to go to the Supreme Court to get Governors to act on bills. Tamil Nadu's Governor R.N. Ravi sat on 12 bills sent between 2020 and 2023. On 8 April 2025 the court called his conduct illegal and deemed 10 bills assented from 18 November 2023.",
+      "dateStart": "2020-01",
+      "dateEnd": "2025-07",
+      "where": "Tamil Nadu, Punjab, Kerala",
+      "evidence": "court",
+      "outcome": "struck-down",
+      "outcomeText": "Court held Ravi's withholding illegal in 2025; deemed assent later removed in Nov 2025.",
+      "whatHappened": [
+        {
+          "text": "Tamil Nadu sent 12 bills to Governor R.N. Ravi between 13 January 2020 and 28 April 2023. He did nothing on any of them until October 2023. The state went to the Supreme Court on 31 October 2023.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The court issued notice on 10 November 2023. Three days later Ravi withheld assent on 10 bills and reserved two for the President. The Assembly re-passed the 10 on 18 November. On 28 November he reserved them for the President.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Punjab: on 10 November 2023 the Supreme Court held that Governor Banwarilal Purohit had no valid basis to doubt the June 2023 Assembly sittings, and so could not hold the bills on that ground.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "Kerala told the Supreme Court in November 2023 that eight bills were pending with Governor Arif Mohammed Khan, three for over two years. On 24 November the court told the Governor to read the Punjab ruling.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 28 November 2023 the Governor reserved seven of Kerala's bills for the President and signed one. He signed five more in April 2024.",
+          "sources": [
+            "s8",
+            "s7"
+          ]
+        },
+        {
+          "text": "On 8 April 2025 Justices Pardiwala and Mahadevan called the reservation of the 10 bills illegal. Citing unduly long pendency and scant respect for the Court's decisions, they used Article 142 to declare them assented from 18 November 2023.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "In March 2024 Kerala had also gone to the Supreme Court against the President for withholding assent to four of its bills. In July 2025 the court allowed Kerala to withdraw its petitions on the Governor.",
+          "sources": [
+            "s5",
+            "s4",
+            "s7",
+            "s9"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Governor Purohit said he doubted that Punjab's June 2023 Assembly session was valid, and held the bills on that ground. The Tamil Nadu judgment records that Governor Ravi gave no reasons when he withheld assent.",
+        "sources": [
+          "s3",
+          "s2"
+        ]
+      },
+      "verdict": "The Supreme Court rebuked the Punjab Governor in 2023 and held the Tamil Nadu Governor's conduct illegal in 2025. Kerala's Governor held eight bills in November 2023, three of them for over two years, and signed five of them in April 2024.",
+      "timeline": [
+        {
+          "date": "2020-01-13",
+          "kind": "event",
+          "text": "First of 12 Tamil Nadu bills sent to Governor Ravi.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-10-31",
+          "kind": "probe",
+          "text": "Tamil Nadu files petition against Governor's inaction.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-11-10",
+          "kind": "verdict",
+          "text": "Supreme Court rules on Punjab Governor and issues notice in Tamil Nadu.",
+          "source": "s3"
+        },
+        {
+          "date": "2023-11-13",
+          "kind": "event",
+          "text": "Ravi withholds assent on 10 bills, reserves two for President.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-11-28",
+          "kind": "event",
+          "text": "Ravi reserves all 10 re-passed bills for the President.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-04-08",
+          "kind": "verdict",
+          "text": "Supreme Court holds Ravi's action illegal; deems 10 bills assented from 18 Nov 2023.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "p-r-n-ravi",
+        "p-banwarilal-purohit",
+        "p-arif-mohammed-khan",
+        "p-m-k-stalin",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "State of Tamil Nadu v. Governor of Tamil Nadu (Judgment, 8 April 2025)",
+          "outlet": "Supreme Court of India",
+          "date": "2025-04-08",
+          "url": "https://api.sci.gov.in/supremecourt/2023/45314/45314_2023_11_1501_60770_Judgement_08-Apr-2025.pdf",
+          "type": "court",
+          "supports": "Facts and holdings: 12 bills forwarded 2020 to 2023, Governor's actions in Nov 2023, reservation illegal, bills deemed assented.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Pendency of bills before Tamil Nadu Governor | Judgement Summary",
+          "outlet": "Supreme Court Observer",
+          "date": "2025-04-08",
+          "url": "https://www.scobserver.in/reports/pendency-of-bills-before-tamil-nadu-governor-judgement-summary/",
+          "type": "news",
+          "supports": "Summary: withholding illegal, no pocket veto, Article 142 deemed assent, President to decide within three months.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Governor can't doubt validity of assembly session: Supreme Court asks Punjab Governor to decide on pending bills",
+          "outlet": "LiveLaw",
+          "date": "2023-11-10",
+          "url": "https://www.livelaw.in/top-stories/governor-cant-doubt-validity-of-assembly-session-supreme-court-asks-punjab-governor-to-decide-on-pending-bills-242076",
+          "type": "news",
+          "supports": "Punjab ruling of 10 Nov 2023: Governor Purohit cannot doubt session validity; CJI said he was 'playing with fire'.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Pendency of bills before the Governor of Kerala",
+          "outlet": "Supreme Court Observer",
+          "date": "2025-07-29",
+          "url": "https://www.scobserver.in/cases/pendency-of-bills-before-kerala-governor/",
+          "type": "news",
+          "supports": "Kerala's petition of 1 Nov 2023, eight bills pending, 24 Nov 2023 direction, withdrawal in 2025.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Kerala govt moves Supreme Court against President withholding assent to its bills",
+          "outlet": "The Tribune",
+          "date": "2024-03-23",
+          "url": "https://m.tribuneindia.com/news/india/kerala-govt-moves-supreme-court-against-president-withholding-assent-to-its-bills-603674",
+          "type": "news",
+          "supports": "Kerala challenged the President's withholding of assent to four bills in March 2024. Seen in search results; page not opened.",
+          "checked": false
+        },
+        {
+          "id": "s6",
+          "title": "State of Punjab v. Principal Secretary to the Governor of Punjab (Judgment, 10 November 2023)",
+          "outlet": "Supreme Court of India",
+          "date": "2023-11-10",
+          "url": "https://api.sci.gov.in/supremecourt/2023/44896/44896_2023_1_19_48220_Judgement_10-Nov-2023.pdf",
+          "type": "court",
+          "supports": "Para 44: no valid basis to doubt the Punjab Assembly sittings of June and October 2023; directs a decision on the bills.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Kerala to end legal battle with Guv over assent to bills in SC",
+          "outlet": "Onmanorama",
+          "date": "2025-07-25",
+          "url": "https://www.onmanorama.com/news/kerala/2025/07/25/kerala-to-withdraw-petitions-against-governor-in-sc.amp.html",
+          "type": "news",
+          "supports": "Kerala sought withdrawal of its petitions after the Tamil Nadu judgment; the Governor had reserved seven bills and signed five in April 2024.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        },
+        {
+          "id": "s8",
+          "title": "After legal challenge Kerala governor clears one pending bill, reserves seven for president's assent",
+          "outlet": "Scroll",
+          "date": "2023-11-28",
+          "url": "https://scroll.in/latest/1059786/scroll_in",
+          "type": "news",
+          "supports": "Reports the Governor's 28 November 2023 action: one bill cleared, seven reserved for the President.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s9",
+          "title": "Kerala moves Supreme Court against President Droupadi Murmu withholding assent to four bills",
+          "outlet": "Scroll",
+          "date": "2024-03-24",
+          "url": "https://scroll.in/latest/1065710/scroll_in",
+          "type": "news",
+          "supports": "Kerala petition of March 2024: President withheld assent to four of seven bills referred by the Governor.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2023/45314/45314_2023_11_1501_60770_Judgement_08-Apr-2025.pdf",
+          "caption": "The 8 April 2025 Supreme Court judgment on Governor Ravi and the 10 Tamil Nadu bills.",
+          "credit": "Supreme Court of India",
+          "sourcePage": "https://www.scobserver.in/reports/pendency-of-bills-before-tamil-nadu-governor-judgement-summary/"
+        },
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2023/44896/44896_2023_1_19_48220_Judgement_10-Nov-2023.pdf",
+          "caption": "Supreme Court judgment of 10 November 2023 in State of Punjab v. Principal Secretary to the Governor of Punjab.",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "supreme-court-opinion-nov-2025-no-deadlines-for-governors",
+          "why": "The Centre's reference that cut back this ruling"
+        },
+        {
+          "to": "p-r-n-ravi",
+          "why": "The Governor in the Tamil Nadu case"
+        }
+      ],
+      "tags": [
+        "Governor",
+        "Tamil Nadu",
+        "Punjab",
+        "Kerala",
+        "assent",
+        "Article 200",
+        "Supreme Court"
+      ]
+    },
+    {
+      "id": "supreme-court-opinion-nov-2025-no-deadlines-for-governors",
+      "chapter": "rigging-referee",
+      "headline": "President asked, Supreme Court cut back Governor deadlines.",
+      "dek": "After the April 2025 Tamil Nadu ruling set deadlines and deemed assent, President Murmu referred 14 questions to the court on 13 May 2025. On 20 November 2025 a five-judge bench said courts cannot set timelines or deem assent, but can order action on prolonged, unexplained delay.",
+      "dateStart": "2025-05",
+      "dateEnd": "2025-11",
+      "where": "National",
+      "evidence": "court",
+      "outcome": "partial-action",
+      "outcomeText": "Deadlines and deemed assent gone. Court can still order action after prolonged, unexplained delay.",
+      "whatHappened": [
+        {
+          "text": "On 13 May 2025, five weeks after the Tamil Nadu ruling, President Droupadi Murmu sent 14 questions to the Supreme Court under Article 143. They included whether courts can set timelines for Governors and the President.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Opposition-ruled states including Tamil Nadu, West Bengal, Kerala, Karnataka, Telangana, Punjab and Himachal Pradesh opposed the reference. BJP-ruled states such as Maharashtra, Madhya Pradesh, Uttar Pradesh, Odisha and Goa defended the Governors. Solicitor General Tushar Mehta argued for the Union.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 20 November 2025 a five-judge bench led by CJI B.R. Gavai held that courts cannot impose timelines on Governors or the President. Article 142 does not allow deemed assent, it said.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "It held the Tamil Nadu bench had erred in setting timelines. In glaring cases of prolonged, unexplained and indefinite inaction, it said, a court can issue a limited mandamus to act within a reasonable time, without ruling on the merits.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The opinion also said the Governor is not bound by the Council of Ministers and has three options under Article 200. It said Article 361 does not bar limited judicial review of inaction.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The court said the reference did not require it to vacate or modify the final relief in the Tamil Nadu case, only to clarify the law.",
+          "sources": [
+            "s1"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Union and BJP-ruled states argued that Governors and the President hold constitutional discretion over assent and that courts cannot dictate when they use it. The court accepted that it cannot prescribe timelines or create deemed assent.",
+        "sources": [
+          "s3",
+          "s1"
+        ]
+      },
+      "verdict": "Five weeks after the Tamil Nadu ruling set deadlines, the President sent the court 14 questions about it. By November the deadlines and deemed assent were gone. A Governor can now be ordered to act only after delay that is prolonged, unexplained and indefinite.",
+      "timeline": [
+        {
+          "date": "2025-04-08",
+          "kind": "verdict",
+          "text": "Tamil Nadu ruling sets deadlines, deems 10 bills assented.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-05-13",
+          "kind": "statement",
+          "text": "President Murmu refers 14 questions under Article 143.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-11-20",
+          "kind": "verdict",
+          "text": "Five-judge bench: no timelines, no deemed assent; limited mandamus for long delay.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "p-droupadi-murmu",
+        "p-br-gavai",
+        "p-tushar-mehta",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "In Re: Assent, Withholding or Reservation of Bills by the Governor and the President of India (Special Reference No. 1 of 2025), Opinion of 20 November 2025",
+          "outlet": "Supreme Court of India",
+          "date": "2025-11-20",
+          "url": "https://api.sci.gov.in/supremecourt/2025/39157/39157_2025_1_1501_66169_Judgement_20-Nov-2025.pdf",
+          "type": "court",
+          "supports": "The 14 questions, the reference date of 13 May 2025, the answers on timelines, deemed assent, limited mandamus, and para 26 on the Tamil Nadu relief.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Governor and President's powers | Judgement Summary",
+          "outlet": "Supreme Court Observer",
+          "date": "2025-11-20",
+          "url": "https://www.scobserver.in/reports/governor-and-presidents-powers-judgement-summary-special-reference-2025-advisory-opinion/",
+          "type": "news",
+          "supports": "Summary of the bench, holdings on timelines, deemed assent, Governor's options, and limited review of delay.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "No timelines for governors, president to act on bills, says Supreme Court",
+          "outlet": "Scroll",
+          "date": "2025-11-20",
+          "url": "https://scroll.in/latest/1088686/no-timelines-for-governors-president-to-act-on-bills-says-supreme-court",
+          "type": "news",
+          "supports": "Which states opposed and defended the reference; Sibal and Venugopal for states; Tushar Mehta for the Union.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2025/39157/39157_2025_1_1501_66169_Judgement_20-Nov-2025.pdf",
+          "caption": "The Supreme Court's 20 November 2025 opinion on the Presidential Reference about Governors and assent to bills.",
+          "credit": "Supreme Court of India",
+          "sourcePage": "https://www.scobserver.in/reports/governor-and-presidents-powers-judgement-summary-special-reference-2025-advisory-opinion/"
+        }
+      ],
+      "links": [
+        {
+          "to": "governors-sat-on-bills-tamil-nadu-punjab-kerala",
+          "why": "The April 2025 ruling this opinion cut back"
+        }
+      ],
+      "tags": [
+        "Presidential Reference",
+        "Article 143",
+        "Governor",
+        "deemed assent",
+        "Supreme Court",
+        "federalism"
+      ]
+    },
+    {
+      "id": "delhi-services-ordinance-days-after-supreme-court-verdict",
+      "chapter": "rigging-referee",
+      "headline": "Court gave Delhi its officers. Centre took them back in 8 days.",
+      "dek": "On 11 May 2023 a five-judge bench held that Delhi's elected government controls services, except police, public order and land. On 19 May the Centre issued an ordinance taking transfers and postings back. Parliament turned it into law in August 2023.",
+      "dateStart": "2023-05",
+      "dateEnd": "2023-08",
+      "where": "Delhi",
+      "evidence": "court",
+      "outcome": "pending",
+      "outcomeText": "Referred to Constitution Bench July 2023; no 2026 ruling found in searches.",
+      "whatHappened": [
+        {
+          "text": "On 11 May 2023 a Constitution Bench led by CJI D.Y. Chandrachud held Delhi's government controls \"services\" except police, public order and land, including IAS and joint-cadre officers.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 19 May 2023, eight days later, the President promulgated the Government of NCT of Delhi (Amendment) Ordinance, 2023.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 20 July 2023 the Supreme Court refused to stay the ordinance and referred two questions on Parliament's power under Article 239AA(7) to a five-judge Constitution Bench, which was also to dispose of Delhi's petition.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "The Lok Sabha passed the replacement bill on 3 August. The Rajya Sabha passed it on 7 August by 131 votes to 102.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "The law creates a National Capital Civil Service Authority of the chief minister, the chief secretary and the principal secretary (home). It recommends postings and transfers, and the Lieutenant Governor has the final say if they differ.",
+          "sources": [
+            "s3",
+            "s6"
+          ]
+        },
+        {
+          "text": "On 18 October 2023 the Supreme Court recorded that Delhi's main prayer in a related case would await the Constitution Bench judgment on its challenge to the 2023 Act. No such judgment was found.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Home Minister Amit Shah said the bill did not violate the Supreme Court judgment, because the court itself recognised Parliament's power to legislate for Delhi.",
+        "sources": [
+          "s3",
+          "s7"
+        ]
+      },
+      "verdict": "The court held that Delhi's elected government controls services, except police, public order and land. Eight days later the Centre's ordinance gave the Lieutenant Governor the final say in disagreements, and Parliament made it law.",
+      "timeline": [
+        {
+          "date": "2023-05-11",
+          "kind": "verdict",
+          "text": "Supreme Court: Delhi government controls services except police, order, land.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-05-19",
+          "kind": "law",
+          "text": "Centre promulgates ordinance on Delhi services.",
+          "source": "s3"
+        },
+        {
+          "date": "2023-07-20",
+          "kind": "verdict",
+          "text": "Supreme Court refers challenge to Constitution Bench.",
+          "source": "s4"
+        },
+        {
+          "date": "2023-08-03",
+          "kind": "law",
+          "text": "Lok Sabha passes the Delhi services bill.",
+          "source": "s3"
+        },
+        {
+          "date": "2023-08-07",
+          "kind": "law",
+          "text": "Rajya Sabha passes it 131 to 102.",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "p-arvind-kejriwal",
+        "p-amit-shah",
+        "p-dy-chandrachud",
+        "party-aap",
+        "party-bjp",
+        "i-supreme-court",
+        "i-parliament"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Govt. of NCT of Delhi v. Union of India (Judgment, 11 May 2023)",
+          "outlet": "Supreme Court of India",
+          "date": "2023-05-11",
+          "url": "https://api.sci.gov.in/supremecourt/2016/29357/29357_2016_1_1501_44512_Judgement_11-May-2023.pdf",
+          "type": "court",
+          "supports": "Conclusion: NCTD has legislative and executive power over Services under Entry 41; bench of five led by CJI Chandrachud.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Delhi government, not LG, controls bureaucracy: Supreme Court verdict",
+          "outlet": "The Leaflet",
+          "date": "2023-05-11",
+          "url": "https://theleaflet.in/governance-and-policy/delhi-government-not-lg-controls-bureaucracy-supreme-court-verdict",
+          "type": "news",
+          "supports": "Holding on services and the exclusions for police, public order and land.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Parliament passes Delhi Services Bill (GNCTD Amendment Bill)",
+          "outlet": "LiveLaw",
+          "date": "2023-08-07",
+          "url": "https://www.livelaw.in/news-updates/parliament-passes-delhi-services-bill-gnctd-amendment-bill-234627",
+          "type": "news",
+          "supports": "Ordinance of 19 May; Lok Sabha 3 Aug; Rajya Sabha 131-102 on 7 Aug; Authority's structure; LG's final say; Shah's statements; 20 July reference.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Government of NCT of Delhi v. Union of India, Writ Petition (Civil) No. 678 of 2023 (Order, 20 July 2023)",
+          "outlet": "Supreme Court of India",
+          "date": "2023-07-20",
+          "url": "https://api.sci.gov.in/supremecourt/2023/25700/25700_2023_1_1_45250_Judgement_20-Jul-2023.pdf",
+          "type": "court",
+          "supports": "Records the 19 May 2023 ordinance, dismisses the stay application, refers two questions on Article 239-AA(7) to a Constitution Bench (paras 16-17).",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Government of NCT of Delhi v. Union of India, Writ Petition (Civil) No. 669/2023 (Record of proceedings, 18 October 2023)",
+          "outlet": "Supreme Court of India",
+          "date": "2023-10-18",
+          "url": "https://api.sci.gov.in/supremecourt/2023/25097/25097_2023_1_14_47793_Order_18-Oct-2023.pdf",
+          "type": "court",
+          "supports": "Main prayer to await the Constitution Bench judgment on the challenge to the National Capital Territory of Delhi (Amendment) Act, 2023.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "PRS Legislative Brief: Government of National Capital Territory of Delhi (Amendment) Bill, 2023",
+          "outlet": "PRS Legislative Research",
+          "date": "2023-08-01",
+          "url": "https://prsindia.org/files/bills_acts/bills_parliament/2023/Legislative_Brief_GNCTD_(Amednment)_Bill_2023.pdf",
+          "type": "news",
+          "supports": "Ordinance of 19 May 2023; Authority composition; LG final decision in a difference of opinion; retrospective effect.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Rajya Sabha passes Delhi Services Bill with support of 131 MPs",
+          "outlet": "Maktoob",
+          "date": "2023-08-07",
+          "url": "https://maktoobmedia.com/post?id=71026&slug=rajya-sabha-passes-delhi-services-bill-with-support-of-131-mps",
+          "type": "news",
+          "supports": "Reports 131 for and 102 against, and Shah's statement that the bill does not violate the Supreme Court judgment.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2016/29357/29357_2016_1_1501_44512_Judgement_11-May-2023.pdf",
+          "caption": "The 11 May 2023 Constitution Bench judgment on control of services in Delhi.",
+          "credit": "Supreme Court of India"
+        },
+        {
+          "type": "document",
+          "url": "https://prsindia.org/files/bills_acts/bills_parliament/2023/Legislative_Brief_GNCTD_(Amednment)_Bill_2023.pdf",
+          "caption": "PRS legislative brief on the 2023 Delhi services bill: LG final say, Authority composition, retrospective effect.",
+          "credit": "PRS Legislative Research"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-arvind-kejriwal",
+          "why": "Delhi's chief minister who won the case"
+        }
+      ],
+      "tags": [
+        "Delhi",
+        "services",
+        "ordinance",
+        "Lieutenant Governor",
+        "Constitution Bench",
+        "federalism"
+      ]
+    },
+    {
+      "id": "146-mps-suspended-december-2023-criminal-laws-passed",
+      "chapter": "rigging-referee",
+      "headline": "146 opposition MPs suspended. Three criminal law codes passed anyway.",
+      "dek": "After the 13 December 2023 Lok Sabha security breach, opposition MPs demanded a statement from Home Minister Amit Shah. Between 14 and 21 December, 100 Lok Sabha and 46 Rajya Sabha MPs were suspended. All were lifted by early 2024. The bills replacing the IPC, CrPC and Evidence Act passed in the same days.",
+      "dateStart": "2023-12-13",
+      "dateEnd": "2023-12-21",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "Session ended early; all 146 suspensions were lifted by early 2024.",
+      "whatHappened": [
+        {
+          "text": "On 13 December 2023 two people jumped into the Lok Sabha chamber from the public gallery and released yellow gas. The opposition demanded a discussion and a statement from Home Minister Amit Shah.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Suspensions began on 14 December: 13 Lok Sabha MPs that day, 33 on 18 December, 49 on 19 December, 2 on 20 December and 3 on 21 December. That made 100 in the Lok Sabha. The Rajya Sabha suspended 46.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 20 December the Lok Sabha passed the three bills replacing the IPC, CrPC and Evidence Act, with opposition benches nearly empty. The Election Commissioners appointment bill passed on 21 December.",
+          "sources": [
+            "s2",
+            "s1"
+          ]
+        },
+        {
+          "text": "After the 21 December suspensions, only 33 opposition MPs remained eligible to attend the Lok Sabha and 48 INDIA bloc MPs the Rajya Sabha, Newslaundry reported.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Parliament adjourned a day early on 21 December. The Lok Sabha had passed 18 bills and the Rajya Sabha 17.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Most suspensions ended with the session. On 30 January 2024 the Rajya Sabha revoked 11 suspensions, and a Lok Sabha panel lifted 3 more before the Budget session.",
+          "sources": [
+            "s5",
+            "s6",
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Speaker Om Birla said the suspensions were not for raising the breach but for carrying placards and creating a ruckus. Parliamentary Affairs Minister Pralhad Joshi moved the motion, citing placards and entering the Well of the House.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "On the day the Lok Sabha passed the codes that rewrite India's criminal law, 97 of its opposition MPs were already suspended. Speaker Birla said the suspensions were for placards, not for asking about the breach. All 146 were lifted by the Budget session in early 2024.",
+      "timeline": [
+        {
+          "date": "2023-12-13",
+          "kind": "event",
+          "text": "Two men enter Lok Sabha chamber and release gas.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-12-14",
+          "kind": "event",
+          "text": "First suspensions: 13 Lok Sabha MPs.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-12-19",
+          "kind": "event",
+          "text": "49 Lok Sabha MPs suspended in one day.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-12-20",
+          "kind": "law",
+          "text": "Lok Sabha passes the three criminal law bills.",
+          "source": "s2"
+        },
+        {
+          "date": "2023-12-21",
+          "kind": "event",
+          "text": "Suspensions reach 146; Parliament adjourned a day early.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-01-30",
+          "kind": "relief",
+          "text": "Rajya Sabha revokes 11 suspensions; Lok Sabha lifts 3 before Budget session.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-om-birla",
+        "p-amit-shah",
+        "i-parliament",
+        "party-inc"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "From security breach to 146 suspensions: early end to tumultuous winter session of Parliament",
+          "outlet": "The Tribune",
+          "date": "2023-12-21",
+          "url": "https://www.tribuneindia.com/news/india/security-breach-to-146-suspensions-early-end-to-tumultuous-winter-session-of-parliament-574183",
+          "type": "news",
+          "supports": "Timeline of the 13 December breach, day-by-day suspensions, 100 plus 46 total, bills passed, Birla's explanation, session totals.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Three more Opposition MPs suspended from Lok Sabha, total reaches 146",
+          "outlet": "Scroll",
+          "date": "2023-12-21",
+          "url": "https://scroll.in/latest/1060946/three-more-opposition-mps-suspended-from-lok-sabha-total-reaches-146",
+          "type": "news",
+          "supports": "21 December suspensions of DK Suresh, Deepak Baij and Nakul Nath; totals; criminal law bills passed on Wednesday.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Blotch in history: crucial bills passed with no debate, opposition protests 146 MPs' suspension",
+          "outlet": "Newslaundry",
+          "date": "2023-12-21",
+          "url": "https://newslaundry.com/amp/story/2023%2F12%2F21%2Fblotch-in-history-crucial-bills-passed-with-no-debate-opposition-protests-146-mps-suspension",
+          "type": "news",
+          "supports": "Only 33 opposition MPs left eligible for the Lok Sabha and 48 INDIA bloc MPs for the Rajya Sabha after the suspensions.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "सभी विपक्षी सांसदों का निलंबन होगा रद्द, बजट सत्र में ले सकेंगे हिस्सा",
+          "outlet": "NewsBytes Hindi",
+          "date": "2024-01-30",
+          "url": "https://hindi.newsbytesapp.com/news/india/suspension-of-all-opposition-mps-to-be-revoked-ahead-of-budget-session-says-government/story",
+          "type": "news",
+          "supports": "Hindi report that all opposition MP suspensions would be revoked before the Budget session; 132 for the session, 14 referred to privileges committees.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        },
+        {
+          "id": "s5",
+          "title": "11 Rajya Sabha MPs' suspension revoked ahead of Budget session",
+          "outlet": "The Tribune",
+          "date": "2024-01-30",
+          "url": "https://tribuneindia.com/news/11-rajya-sabha-mps-suspension-revoked-ahead-of-budget-session-585856",
+          "type": "news",
+          "supports": "11 Rajya Sabha suspensions revoked on 30 Jan 2024 after the privileges panel.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "14 suspended MPs to return following parliamentary panels' recommendation",
+          "outlet": "Deccan Herald",
+          "date": "2024-01-30",
+          "url": "https://www.deccanherald.com/india/14-suspended-mps-to-return-following-parliamentary-panels-recommendation-2870889",
+          "type": "news",
+          "supports": "146 suspended in total, 100 from Lok Sabha; 132 for the rest of the session; 14 referred to privileges committees and revoked.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "p-amit-shah",
+          "why": "Opposition demanded his statement on the breach"
+        }
+      ],
+      "tags": [
+        "Parliament",
+        "suspension",
+        "criminal laws",
+        "Om Birla",
+        "winter session 2023"
+      ]
+    },
+    {
+      "id": "farm-bills-rajya-sabha-voice-vote-eight-mps-suspended",
+      "chapter": "rigging-referee",
+      "headline": "Farm bills passed by voice vote. Next day, 8 MPs suspended.",
+      "dek": "On 20 September 2020 the Rajya Sabha passed the farm bills by voice vote although opposition parties demanded a division. The next day the House suspended eight opposition MPs for the rest of the monsoon session and Chairman Venkaiah Naidu rejected a no-confidence notice against the Deputy Chairman.",
+      "dateStart": "2020-09-20",
+      "dateEnd": "2020-09-21",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "Bills passed by voice vote; eight MPs suspended next day; footage disputes stated reason.",
+      "whatHappened": [
+        {
+          "text": "On 20 September 2020 two farm bills were passed in the Rajya Sabha by voice vote, not a division, despite demands from several opposition parties.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The opposition's grievance was that physical voting and a division were not allowed. Deputy Chairman Harivansh Singh had said he would allow a division if the protesting members returned to their seats and restored order.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Forty-six members, including Leader of Opposition Ghulam Nabi Azad, gave notice of a no-confidence motion against Harivansh. Naidu rejected it, saying he found no merit in the grievances.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 21 September a government motion, passed by voice vote, suspended eight MPs for the session: Derek O'Brien, Dola Sen (TMC), Rajeev Satav, Ripun Bora, Syed Naseer Hussain (Congress), K.K. Ragesh, Elamaram Kareem (CPM) and Sanjay Singh (AAP).",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "A Wire headline said RSTV footage and MPs' accounts paint a picture of Rajya Sabha rules violations. The article text could not be retrieved.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Harivansh wrote to Naidu that opposition MPs had torn every norm of the House to shreds. He announced a one-day fast, and later met the suspended MPs protesting outside Parliament.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Scroll, citing Indian Express footage, reported that the opposition was in its seats when it demanded a division. That contradicts the deputy chairman's stated reason.",
+          "sources": [
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Naidu said members had thrown papers, wrenched away microphones and physically threatened the Deputy Chairman, and called the previous day's conduct unparliamentary. The stated ground for suspension was unruly behaviour and gross disorderly conduct.",
+        "sources": [
+          "s2"
+        ]
+      },
+      "verdict": "Bills passed without a division, though opposition parties demanded one; footage reported by Scroll shows them in their seats. The next day eight opposition MPs were suspended, and Parliament repealed the bills in November 2021.",
+      "timeline": [
+        {
+          "date": "2020-09-20",
+          "kind": "law",
+          "text": "Rajya Sabha passes farm bills by voice vote.",
+          "source": "s1"
+        },
+        {
+          "date": "2020-09-21",
+          "kind": "event",
+          "text": "Eight opposition MPs suspended for rest of session.",
+          "source": "s2"
+        },
+        {
+          "date": "2020-09-21",
+          "kind": "denial",
+          "text": "Naidu rejects no-confidence notice against Deputy Chairman.",
+          "source": "s2"
+        },
+        {
+          "date": "2021-11-29",
+          "kind": "law",
+          "text": "Parliament repeals the 2020 farm bills.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-harivansh",
+        "p-venkaiah-naidu",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "'Anguished, could not sleep for whole night': RS deputy chairman on MPs' protest over farming bills",
+          "outlet": "Scroll",
+          "date": "2020-09-21",
+          "url": "https://scroll.in/latest/973751/scroll_in",
+          "type": "news",
+          "supports": "Bills passed by voice vote despite division demands; Harivansh's letter, fast, and meeting suspended MPs.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Ruckus as eight MPs suspended",
+          "outlet": "The Tribune",
+          "date": "2020-09-22",
+          "url": "https://www.tribuneindia.com/news/nation/ruckus-as-eight-mps-suspended-144790",
+          "type": "news",
+          "supports": "Eight MPs named and suspended; grievance over no division; no-confidence notice from 46 members; Naidu's response.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "RSTV footage, MPs' accounts of farm bills debate paint picture of RS rules violation",
+          "outlet": "The Wire",
+          "date": "2020-09-22",
+          "url": "https://thewire.in/government/rajya-sabha-farm-bills-rules-violation-speaker",
+          "type": "news",
+          "supports": "Headline only: RSTV footage and MPs' accounts paint a picture of rules violation; article text could not be retrieved.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Rajya Sabha: Video shows Opposition in seats when demanding division of votes, contrary to claims",
+          "outlet": "Scroll (citing Indian Express footage)",
+          "date": "2020-09-21",
+          "url": "https://scroll.in/latest/974216/scroll_in",
+          "type": "news",
+          "supports": "Reports that footage shows the opposition in their seats when it demanded a division, contrary to the deputy chairman's stated reason.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        },
+        {
+          "id": "s5",
+          "title": "Farm Laws Repeal Bill cleared by Parliament",
+          "outlet": "Scroll",
+          "date": "2021-11-29",
+          "url": "https://scroll.in/latest/1011675/scroll_in",
+          "type": "news",
+          "supports": "Farm Laws Repeal Bill, 2021 cleared Lok Sabha and Rajya Sabha on 29 November 2021, repealing the 2020 bills. Seen in search results; page not opened.",
+          "checked": false
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "p-venkaiah-naidu",
+          "why": "Chairman who suspended the eight MPs"
+        }
+      ],
+      "tags": [
+        "Rajya Sabha",
+        "farm laws",
+        "voice vote",
+        "division",
+        "suspension",
+        "Harivansh"
+      ]
+    },
+    {
+      "id": "lok-sabha-deputy-speaker-vacant-since-2019",
+      "chapter": "rigging-referee",
+      "headline": "Lok Sabha has had no Deputy Speaker since 2019, across two terms.",
+      "dek": "The Constitution requires the Lok Sabha to elect a Speaker and a Deputy Speaker. No Deputy Speaker was elected in the 17th Lok Sabha (2019 to 2024) or, as of March 2026, in the 18th. By convention the post goes to the opposition.",
+      "dateStart": "2019",
+      "dateEnd": "2026-03",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "Post still empty in March 2026, the latest report found.",
+      "whatHappened": [
+        {
+          "text": "No Deputy Speaker was elected during the 17th Lok Sabha, which began in June 2019 and sat until 2024.",
+          "sources": [
+            "s1",
+            "s6"
+          ]
+        },
+        {
+          "text": "The 18th Lok Sabha began in 2024 and also had no Deputy Speaker. The Wire's headline put the vacancy at six years.",
+          "sources": [
+            "s2",
+            "s1"
+          ]
+        },
+        {
+          "text": "On 10 June 2025 Congress president Mallikarjun Kharge wrote to Prime Minister Modi asking him to start the process. He called it unprecedented in independent India that the post stayed empty for two consecutive Lok Sabhas.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "In 2021 a Delhi High Court petition sought an election, citing 830 days without one. The bench declined to issue notice, the report says.",
+          "sources": [
+            "s7"
+          ]
+        },
+        {
+          "text": "Kharge cited Article 93, which requires the House to elect a Speaker and a Deputy Speaker. He called the Deputy Speaker the second-highest presiding officer of the House.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 10 March 2026 the Lok Sabha took up the opposition's notice to remove Speaker Om Birla. Panel member Jagdambika Pal chaired the debate. KC Venugopal said the vacancy let the ruling side exploit a gap.",
+          "sources": [
+            "s5",
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "No government explanation for leaving the post empty was found. On 10 March 2026 BJP members said the rules let a member of the Panel of Chairpersons preside over the Speaker's removal motion, and Jagdambika Pal rejected the opposition's objections.",
+        "sources": [
+          "s4"
+        ]
+      },
+      "verdict": "Article 93 says the House shall choose a Deputy Speaker as soon as may be. The Constitution sets no deadline, but for two Lok Sabhas the House has not, and the Speaker has no elected second.",
+      "timeline": [
+        {
+          "date": "2019",
+          "kind": "event",
+          "text": "17th Lok Sabha begins with no Deputy Speaker elected over its term.",
+          "source": "s1"
+        },
+        {
+          "date": "2024",
+          "kind": "event",
+          "text": "18th Lok Sabha begins; the post is still empty.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-06-10",
+          "kind": "statement",
+          "text": "Kharge writes to Modi asking for an election.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-03-10",
+          "kind": "event",
+          "text": "Post still vacant as Lok Sabha debates motion to remove Speaker.",
+          "source": "s3"
+        },
+        {
+          "date": "2026-03-11",
+          "kind": "event",
+          "text": "Motion against Speaker Om Birla defeated by voice vote; deputy post still empty.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-mallikarjun-kharge",
+        "p-om-birla",
+        "p-narendra-modi",
+        "i-parliament"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Start process to elect Deputy Speaker of Lok Sabha: Kharge to PM",
+          "outlet": "The Tribune",
+          "date": "2025-06-10",
+          "url": "https://www.tribuneindia.com/news/india/kharge-to-pm-initiate-process-to-elect-ls-deputy-speaker/amp",
+          "type": "news",
+          "supports": "Kharge's 10 June 2025 letter; vacancy across the 17th and 18th Lok Sabha; Article 93; no government response reported.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "No Deputy Speaker yet in 18th Lok Sabha, post vacant for six years",
+          "outlet": "The Wire",
+          "date": "2025",
+          "url": "https://thewire.in/politics/no-deputy-speaker-yet-in-18th-lok-sabha-post-vacant-since-six-years",
+          "type": "news",
+          "supports": "Headline: no Deputy Speaker in the 18th Lok Sabha and the post vacant for six years. Body text could not be retrieved.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Sparks fly as Lok Sabha takes up oppn resolution to remove Speaker Om Birla in rare move",
+          "outlet": "ThePrint",
+          "date": "2026-03-10",
+          "url": "https://theprint.in/politics/sparks-fly-as-lok-sabha-takes-up-oppn-resolution-to-remove-speaker-om-birla-in-rare-move-who-said-what/2874816",
+          "type": "news",
+          "supports": "Says the Deputy Speaker post has been vacant since June 2019 and remains unoccupied in the 18th Lok Sabha; Jagdambika Pal presided over the debate.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Cong slams BJP for no Deputy Speaker, exploiting 'constitutional vacuum'",
+          "outlet": "Asianet Newsable",
+          "date": "2026-03-11",
+          "url": "https://newsable.asianetnews.com/amp/india/cong-slams-bjp-for-no-deputy-speaker-exploiting-constitutional-vacuum-articleshow-n4y5cge",
+          "type": "news",
+          "supports": "KC Venugopal: no Deputy Speaker for seven years; BJP members said Panel of Chairpersons members can preside; Pal rejected objections.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Lok Sabha takes up Opposition's resolution to remove Speaker Om Birla",
+          "outlet": "Business Standard",
+          "date": "2026-03-10",
+          "url": "https://www.business-standard.com/india-news/lok-sabha-takes-up-opposition-s-resolution-to-remove-speaker-om-birla-126031000526_1.html",
+          "type": "news",
+          "supports": "Debate on 10 March 2026; Jagdambika Pal, who was in the chair, asked members to stick to reasons.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Explained: Electing a Speaker, Deputy Speaker (Chakshu Roy, reprinted by PRS)",
+          "outlet": "PRS Legislative Research",
+          "date": "2021-07-15",
+          "url": "https://prsindia.org/articles-by-prs-team/explained-electing-a-speaker-deputy-speaker",
+          "type": "news",
+          "supports": "Says the post has been vacant since June 2019, the longest period in Lok Sabha history; the Constitution sets no time limit.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "academic"
+        },
+        {
+          "id": "s7",
+          "title": "Delhi High Court Seeks Centre's Reply On PIL Filed For Election Of Deputy Speaker, Lok Sabha",
+          "outlet": "Verdictum",
+          "date": "2021-09-02",
+          "url": "https://www.verdictum.in/amp/court-updates/high-courts/delhi-high-court-lok-sabha-deputy-speaker-pil-1201255",
+          "type": "news",
+          "supports": "2021 Delhi HC PIL sought an election, citing 830 days without one; the bench declined to issue notice.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "p-mallikarjun-kharge",
+          "why": "Wrote to the PM demanding the election"
+        }
+      ],
+      "tags": [
+        "Lok Sabha",
+        "Deputy Speaker",
+        "Article 93",
+        "Parliament",
+        "opposition"
+      ]
+    },
+    {
+      "id": "lokpal-7-prosecution-sanctions-then-bmw-tender",
+      "chapter": "rigging-referee",
+      "headline": "Seven sanctions from 6,955 complaints since 2019. Lokpal tendered for BMWs.",
+      "dek": "Since starting in 2019-20, the Lokpal has received 6,955 complaints, ordered 289 preliminary inquiries and granted seven prosecution sanctions, according to its own website data. On 16 October 2025 it floated a tender for seven BMWs worth about Rs 5 crore.",
+      "dateStart": "2019",
+      "dateEnd": "2026-01",
+      "where": "National",
+      "money": {
+        "crore": 5,
+        "label": "Rs 5 crore tender for seven BMW cars, cancelled January 2026"
+      },
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "BMW tender cancelled 1 January 2026 after criticism. No later sanction count found.",
+      "whatHappened": [
+        {
+          "text": "The Lokpal began functioning in 2019-20. The Hindu reported that 6,955 complaints had reached it by October 2025, 6,264 of them in the first four years to 2023 and 691 in the last three.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The Lokpal's own website data showed preliminary inquiries ordered in 289 cases and prosecution sanction granted in seven.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "In a Lok Sabha reply reported in March 2026, the government said 389 complaints were registered in 2025-26 till February and 336 were disposed of. No sanction count was given.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 16 October 2025 the Lokpal issued a tender for seven BMW 330 Li cars, about Rs 70 lakh each and nearly Rs 5 crore in all, with seven days of driver training.",
+          "sources": [
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "text": "Congress MP Abhishek Manu Singhvi called it a tragic irony, saying the guardians of integrity were chasing luxury over legitimacy.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Officials told PTI the Lokpal cancelled the tender on 1 January 2026, after a full Bench resolution and a corrigendum dated 16 December 2025. Hindi reports said the same.",
+          "sources": [
+            "s4",
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Reports said the Lokpal had not publicly commented on the purchase. It cancelled the tender through a full Bench resolution. No Lokpal statement explaining the low prosecution count was found in searches.",
+        "sources": [
+          "s5",
+          "s4"
+        ]
+      },
+      "verdict": "Seven sanctions against 6,955 complaints, counted cumulatively since 2019, with no set period. The Lokpal floated a Rs 5 crore car tender and cancelled it on 1 January 2026, after criticism that the reports described.",
+      "timeline": [
+        {
+          "date": "2019",
+          "kind": "event",
+          "text": "Lokpal begins functioning (2019-20).",
+          "source": "s1"
+        },
+        {
+          "date": "2025-10-16",
+          "kind": "contract",
+          "text": "Lokpal floats tender for seven BMW cars, about Rs 5 crore.",
+          "source": "s3"
+        },
+        {
+          "date": "2025-10-26",
+          "kind": "report",
+          "text": "6,955 complaints, 289 inquiries, 7 sanctions reported.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-12-16",
+          "kind": "event",
+          "text": "Corrigendum issued after full Bench resolution.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-01-01",
+          "kind": "relief",
+          "text": "Lokpal cancels the BMW tender.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "i-lokpal"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Drastic decrease in complaints received by Lokpal, preliminary inquiries ordered in just 289 cases: report",
+          "outlet": "The Wire",
+          "date": "2025-10-26",
+          "url": "https://m.thewire.in/article/government/drastic-decrease-in-complaints-received-by-lokpal-preliminary-inquires-ordered-in-just-289-cases-report",
+          "type": "news",
+          "supports": "The Wire, citing Lokpal's website: 6,955 complaints, 289 preliminary inquiries, 7 prosecution sanctions; complaint figures from The Hindu. Lokpal's own website page was not opened.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Lokpal registered 389 complaints in 2025-26: govt in Lok Sabha",
+          "outlet": "ThePrint",
+          "date": "2026-03-25",
+          "url": "https://theprint.in/india/lokpal-registered-389-complaints-in-2025-26-govt-in-lok-sabha/2888386",
+          "type": "news",
+          "supports": "Lok Sabha reply by Jitendra Singh with registered and disposed complaint numbers by year. The article's figures for one year conflict.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Lokpal wants 7 high-end BMW cars worth Rs 70 lakh each, floats tender, calls for training of drivers",
+          "outlet": "Business Today",
+          "date": "2025-10-21",
+          "url": "https://www.businesstoday.in/india/story/lokpal-wants-7-high-end-bmw-cars-worth-rs-70-lakh-each-floats-tender-calls-for-training-of-drivers-499002-2025-10-21",
+          "type": "news",
+          "supports": "Tender issued 16 October 2025 for seven BMW 3 Series 330 Li cars, about Rs 70 lakh each, with driver training.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "After facing criticism, Lokpal cancels its tender to procure seven BMW cars worth Rs 70 lakh each",
+          "outlet": "The Wire",
+          "date": "2026-01-01",
+          "url": "https://m.thewire.in/article/government/after-facing-criticism-lokpal-cancels-its-tender-to-procure-seven-bmw-cars-worth-rs-70-lakh-each",
+          "type": "news",
+          "supports": "Cancellation on 1 January 2026 reported via PTI; corrigendum of 16 December 2025; Singhvi's criticism.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Anti-graft watchdog to ride in style, floats tender for 7 snazzy BMWs",
+          "outlet": "The Tribune",
+          "date": "2025-10-22",
+          "url": "https://www.tribuneindia.com/news/india/anti-graft-watchdog-to-ride-in-style-floats-tender-for-7-snazzy-bmws",
+          "type": "news",
+          "supports": "Seven BMW 330Li M Sport sedans at about Rs 70 lakh each, nearly Rs 5 crore; Lokpal had not publicly commented.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Lokpal scraps tender to buy seven BMW cars after public backlash",
+          "outlet": "Amar Ujala",
+          "date": "2026-01-01",
+          "url": "https://www.amarujala.com/automobiles/lokpal-scraps-tender-to-buy-seven-bmw-cars-after-public-backlash-2026-01-01",
+          "type": "news",
+          "supports": "Hindi report of the 1 January 2026 cancellation by full Bench decision, and the 16 December 2025 corrigendum.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "i-lokpal",
+          "why": "The ombudsman in question"
+        }
+      ],
+      "tags": [
+        "Lokpal",
+        "anti-corruption",
+        "prosecution sanction",
+        "BMW tender",
+        "Lok Sabha reply"
+      ]
+    },
+    {
+      "id": "jammu-kashmir-statehood-promise-internet-shutdown",
+      "chapter": "rigging-referee",
+      "headline": "Centre told court statehood would return. In 2025 it cited Pahalgam.",
+      "dek": "On 5 August 2019 the Centre ended Article 370 and split J&K into two Union Territories. J&K then lived through 550 days of partial or no internet. In December 2023 the Supreme Court upheld the move and recorded the Solicitor General's statement that statehood would be restored. The court said restoration \"shall take place at the earliest and as soon as possible\". In October 2025 the Centre said careful assessment was needed first.",
+      "dateStart": "2019-08",
+      "dateEnd": "2025-10",
+      "where": "Jammu and Kashmir",
+      "evidence": "court",
+      "outcome": "pending",
+      "outcomeText": "Last hearing 10 October 2025; no 2026 hearing or restoration found in searches.",
+      "whatHappened": [
+        {
+          "text": "The 5 August 2019 move revoked J&K's special status and divided it into two federal territories, Ladakh and Jammu and Kashmir, both ruled directly by the Centre.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "The shutdown began on 5 August 2019: 213 days with no internet, 550 days of partial or no connectivity. 4G returned on 5 February 2021. The Internet Society calls it the longest shutdown in a democratic country at the time.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "TechCrunch reports that the Supreme Court found an indefinite shutdown of the internet in the state unwarranted.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 11 December 2023 a Constitution Bench upheld the abrogation of Article 370 and Ladakh's Union Territory status. It did not decide whether J&K's reorganisation was valid, relying on the Solicitor General's statehood submission.",
+          "sources": [
+            "s7",
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The court told the Election Commission to hold J&K Assembly elections by 30 September 2024, and said restoration of statehood shall take place 'at the earliest and as soon as possible'.",
+          "sources": [
+            "s7",
+            "s1"
+          ]
+        },
+        {
+          "text": "On 10 October 2025 Mehta told the Supreme Court the Centre was consulting the state government, and that the Pahalgam attack warranted careful assessment before any final decision. The court gave four weeks.",
+          "sources": [
+            "s6",
+            "s8",
+            "s9"
+          ]
+        },
+        {
+          "text": "Mehta said 99.99 per cent of people treat the Government of India as their own. LawBeat reported the figure as 99.9.",
+          "sources": [
+            "s8",
+            "s9"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Solicitor General said the Centre is consulting the J&K administration and that the Pahalgam attack and other concerns needed careful assessment before any final decision. He said petitioners' claims must be taken with a pinch of salt.",
+        "sources": [
+          "s6"
+        ]
+      },
+      "verdict": "The Supreme Court upheld the abrogation and Ladakh's UT status, and recorded the Centre's statehood assurance without deciding the Article 3 question. In October 2025 the Centre told the court a careful assessment was needed before any final decision on statehood.",
+      "timeline": [
+        {
+          "date": "2019-08-05",
+          "kind": "law",
+          "text": "Article 370 revoked; internet shutdown begins.",
+          "source": "s3"
+        },
+        {
+          "date": "2021-02-05",
+          "kind": "event",
+          "text": "4G restored after 550 days of partial or no connectivity.",
+          "source": "s3"
+        },
+        {
+          "date": "2023-12-11",
+          "kind": "verdict",
+          "text": "Supreme Court upholds abrogation; relies on assurance of statehood.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-09-30",
+          "kind": "event",
+          "text": "Court's deadline for J&K Assembly elections.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-10-10",
+          "kind": "statement",
+          "text": "Centre tells Supreme Court careful assessment is needed before statehood decision.",
+          "source": "s6"
+        }
+      ],
+      "people": [
+        "p-tushar-mehta",
+        "p-narendra-modi",
+        "p-amit-shah",
+        "p-omar-abdullah",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Culmination of integration: SC upholds abrogation of Article 370",
+          "outlet": "ThePrint",
+          "date": "2023-12-11",
+          "url": "https://theprint.in/judiciary/culmination-of-integration-sc-upholds-abrogation-of-article-370-that-gave-jk-special-status/1880334",
+          "type": "news",
+          "supports": "Court relied on Solicitor General's statement on statehood; upheld Ladakh UT; ordered elections by 30 September 2024.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Supreme Court upholds abrogation of Article 370 that gave Jammu and Kashmir special status",
+          "outlet": "Scroll",
+          "date": "2023-12-11",
+          "url": "https://scroll.in/latest/1060373/scroll_in",
+          "type": "news",
+          "supports": "Five-judge bench, holdings on Article 370, Ladakh, and that conversion of a state into a UT remains open.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Internet suspended in Jammu and Kashmir, India, 5 August 2019",
+          "outlet": "Internet Society Pulse",
+          "date": "2021-02-05",
+          "url": "https://pulse.internetsociety.org/en/shutdowns/internet-suspended-in-jammu-and-kashmir-india-5-august-2019/",
+          "type": "international",
+          "supports": "Shutdown from 5 August 2019 to 5 February 2021; 213 days no internet; 550 days partial or none; longest in a democracy at the time.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "India is restoring 4G internet in Jammu and Kashmir after 18 months",
+          "outlet": "TechCrunch",
+          "date": "2021-02-05",
+          "url": "https://techcrunch.com/2021/02/05/india-is-restoring-4g-internet-in-jammu-and-kashmir-after-18-months",
+          "type": "international",
+          "supports": "4G restored on 5 February 2021 after roughly 18 months; longest by any democracy; Supreme Court found indefinite shutdown unwarranted.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Indian court confirms end of special status for Kashmir",
+          "outlet": "Al Jazeera",
+          "date": "2023-12-11",
+          "url": "https://www.aljazeera.com/news/2023/12/11/indias-top-court-upholds-end-of-special-status-for-kashmir",
+          "type": "international",
+          "supports": "Verdict upheld the 2019 revocation; the 2019 move split the region into two federal territories ruled directly by the Centre.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Wider concerns to address before restoring J&K statehood, take pleas with pinch of salt: Centre to SC",
+          "outlet": "ThePrint",
+          "date": "2025-10-10",
+          "url": "https://theprint.in/judiciary/wider-concerns-to-address-before-restoring-jk-statehood-take-pleas-with-pinch-of-salt-centre-to-sc/2761288",
+          "type": "news",
+          "supports": "10 October 2025 hearing: Solicitor General's statements, CJI Gavai's remarks, four weeks given to the Centre.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "In Re: Article 370 of the Constitution, Writ Petition (Civil) No. 1099 of 2019 (Judgment, 11 December 2023)",
+          "outlet": "Supreme Court of India (copy hosted by LiveLaw)",
+          "date": "2023-12-11",
+          "url": "https://www.livelaw.in/pdf_upload/inrearticle370oftheconstitutionvsappearedonbehalfoftheon11december2023-597159.pdf",
+          "type": "court",
+          "supports": "Para 503: Solicitor General said statehood will be restored; court need not decide Article 3 question; elections by 30 Sept 2024; statehood at the earliest and as soon as possible.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Supreme Court grants four more weeks to the Centre to reply to pleas seeking restoration of J&K statehood",
+          "outlet": "The Leaflet",
+          "date": "2025-10-12",
+          "url": "https://theleaflet.in/leaflet-reports/supreme-court-grants-four-more-weeks-to-the-centre-to-reply-to-pleas-seeking-restoration-of-jk-statehood",
+          "type": "news",
+          "supports": "Gives Mehta's 10 October 2025 remarks: consultation with the state government, Pahalgam, and the 99.99 per cent remark.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        },
+        {
+          "id": "s9",
+          "title": "99.9% of J&K's people see India as its own Govt: SG Mehta Tells Supreme Court",
+          "outlet": "LawBeat",
+          "date": "2025-10-10",
+          "url": "https://lawbeat.in/top-stories/999-of-jk-people-see-india-as-its-own-govt-sg-mehta-tells-supreme-court-1533813",
+          "type": "news",
+          "supports": "Reports the remark as 99.9 per cent, against The Leaflet's 99.99; includes the \"pinch of salt\" quote in context.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.livelaw.in/pdf_upload/inrearticle370oftheconstitutionvsappearedonbehalfoftheon11december2023-597159.pdf",
+          "caption": "Supreme Court's 11 December 2023 judgment upholding the abrogation of Article 370 and recording the statehood assurance (para 503).",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-omar-abdullah",
+          "why": "Former chief minister who welcomed 4G restoration in 2021"
+        }
+      ],
+      "tags": [
+        "Jammu and Kashmir",
+        "statehood",
+        "Article 370",
+        "internet shutdown",
+        "Supreme Court"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "p-narendra-modi",
+      "name": "Narendra Modi",
+      "type": "person",
+      "role": "Prime Minister of India since May 2014.",
+      "party": "party-bjp",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Narendra_Modi_2021.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Prime Minister's Office, Government of India / GODL-India"
+    },
+    {
+      "id": "p-amit-shah",
+      "name": "Amit Shah",
+      "type": "person",
+      "role": "Union Home Minister since 2019.",
+      "party": "party-bjp"
+    },
+    {
+      "id": "p-devendra-fadnavis",
+      "name": "Devendra Fadnavis",
+      "type": "person",
+      "role": "BJP leader, Maharashtra chief minister 2014-19, four days in 2019, and again from December 2024.",
+      "party": "party-bjp",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Devendra_Fadnavis_%40Vidhan_Sabha_04-03-2021.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Correctinfo86 / CC BY-SA 4.0"
+    },
+    {
+      "id": "p-eknath-shinde",
+      "name": "Eknath Shinde",
+      "type": "person",
+      "role": "Led the 2022 Shiv Sena revolt and became Maharashtra chief minister with BJP support.",
+      "party": "party-shiv-sena",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Eknath_Shinde_SS.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Real96kmaratha / CC BY-SA 4.0"
+    },
+    {
+      "id": "p-ajit-pawar",
+      "name": "Ajit Pawar",
+      "type": "person",
+      "role": "NCP leader; deputy chief minister of Maharashtra for four days in November 2019.",
+      "party": "party-ncp",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Ajit_Pawar.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Bollywood Hungama / CC BY 3.0"
+    },
+    {
+      "id": "p-sharad-pawar",
+      "name": "Sharad Pawar",
+      "type": "person",
+      "role": "NCP founder; said the party did not back Ajit Pawar in November 2019.",
+      "party": "party-ncp-sp",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Sharad_Govindrao_Pawar.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Ministry of Agriculture and Farmers' Welfare, Government of India / GODL-India"
+    },
+    {
+      "id": "p-uddhav-thackeray",
+      "name": "Uddhav Thackeray",
+      "type": "person",
+      "role": "Shiv Sena leader; Maharashtra chief minister from November 2019 to June 2022.",
+      "party": "party-shiv-sena-ubt"
+    },
+    {
+      "id": "p-bhagat-singh-koshyari",
+      "name": "Bhagat Singh Koshyari",
+      "type": "person",
+      "role": "Governor of Maharashtra 2019-2023; swore in Fadnavis in 2019 and called the 2022 floor test.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Bhagat_Singh_Koshyari.png?width=640",
+      "photoCredit": "Wikimedia Commons / Saurabh s masal / CC BY-SA 4.0"
+    },
+    {
+      "id": "p-arvind-kejriwal",
+      "name": "Arvind Kejriwal",
+      "type": "person",
+      "role": "AAP leader and Delhi chief minister who won the 2023 services case.",
+      "party": "party-aap",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Arvind_Kejriwal_2022_Official_Portrait.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Vice President's Secretariat, Government of India / GODL-India"
+    },
+    {
+      "id": "p-jyotiraditya-scindia",
+      "name": "Jyotiraditya Scindia",
+      "type": "person",
+      "role": "Left the Congress in March 2020 and joined the BJP; now a Union minister.",
+      "party": "party-bjp",
+      "partyHistory": [
+        {
+          "party": "party-inc",
+          "from": "2001",
+          "to": "2020-03"
+        },
+        {
+          "party": "party-bjp",
+          "from": "2020-03"
+        }
+      ],
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Jyotiraditya_Scindia_(cropped).jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Prime Minister's Office, Government of India / GODL-India"
+    },
+    {
+      "id": "p-kamal-nath",
+      "name": "Kamal Nath",
+      "type": "person",
+      "role": "Congress leader; Madhya Pradesh chief minister December 2018 to March 2020.",
+      "party": "party-inc",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Union_Minister_of_Commerce_and_Industry,_Shri_Kamal_Nath_(cropped).jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Ministry of Commerce and Industry, Government of India / GODL-India"
+    },
+    {
+      "id": "p-shivraj-singh-chouhan",
+      "name": "Shivraj Singh Chouhan",
+      "type": "person",
+      "role": "BJP leader; became Madhya Pradesh chief minister again on 23 March 2020.",
+      "party": "party-bjp"
+    },
+    {
+      "id": "p-b-s-yediyurappa",
+      "name": "B.S. Yediyurappa",
+      "type": "person",
+      "role": "BJP leader; formed Karnataka government in July 2019.",
+      "party": "party-bjp",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Chief_Minister_of_Karnataka,_Shri_B.S._Yediyurappa.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Ministry of Home Affairs, Government of India / GODL-India"
+    },
+    {
+      "id": "p-ramesh-kumar",
+      "name": "K.R. Ramesh Kumar",
+      "type": "person",
+      "role": "Karnataka Assembly Speaker in 2019 who disqualified 17 MLAs.",
+      "party": "party-inc"
+    },
+    {
+      "id": "p-manohar-parrikar",
+      "name": "Manohar Parrikar",
+      "type": "person",
+      "role": "BJP leader; Goa chief minister sworn in on 14 March 2017.",
+      "party": "party-bjp",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Manohar_Parrikar_(cropped).jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Joel's Goa Pics / CC BY-SA 2.0"
+    },
+    {
+      "id": "p-mridula-sinha",
+      "name": "Mridula Sinha",
+      "type": "person",
+      "role": "Governor of Goa in 2017 who invited the BJP to form the government."
+    },
+    {
+      "id": "p-najma-heptulla",
+      "name": "Najma Heptulla",
+      "type": "person",
+      "role": "Governor of Manipur in 2017 who invited the BJP-led combine."
+    },
+    {
+      "id": "p-n-biren-singh",
+      "name": "N. Biren Singh",
+      "type": "person",
+      "role": "BJP leader chosen to lead Manipur government in March 2017.",
+      "party": "party-bjp"
+    },
+    {
+      "id": "p-nabam-tuki",
+      "name": "Nabam Tuki",
+      "type": "person",
+      "role": "Congress chief minister of Arunachal Pradesh restored by Supreme Court in July 2016.",
+      "party": "party-inc"
+    },
+    {
+      "id": "p-harish-rawat",
+      "name": "Harish Rawat",
+      "type": "person",
+      "role": "Congress chief minister of Uttarakhand; won court-run floor test in May 2016.",
+      "party": "party-inc",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Uttarakhand_CM_Harish_Rawat_2.png?width=640",
+      "photoCredit": "Wikimedia Commons / Reenun / CC BY-SA 4.0"
+    },
+    {
+      "id": "p-michael-lobo",
+      "name": "Michael Lobo",
+      "type": "person",
+      "role": "Goa MLA; Deputy Speaker in July 2019; as Leader of Opposition in September 2022 moved the merger resolution that took eight Congress MLAs into the BJP.",
+      "party": "party-bjp"
+    },
+    {
+      "id": "p-digambar-kamat",
+      "name": "Digambar Kamat",
+      "type": "person",
+      "role": "Former Goa chief minister; among the eight Congress MLAs who joined the BJP in 2022.",
+      "party": "party-bjp"
+    },
+    {
+      "id": "p-gajendra-singh-shekhawat",
+      "name": "Gajendra Singh Shekhawat",
+      "type": "person",
+      "role": "Union minister named in Rajasthan police FIRs over 2020 audio clips; authenticity disputed.",
+      "party": "party-bjp"
+    },
+    {
+      "id": "p-r-n-ravi",
+      "name": "R.N. Ravi",
+      "type": "person",
+      "role": "Governor of Tamil Nadu from November 2021 whose conduct on bills the Supreme Court held illegal.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/R.N._Ravi.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Prime Minister's Office, Government of India / GODL-India"
+    },
+    {
+      "id": "p-banwarilal-purohit",
+      "name": "Banwarilal Purohit",
+      "type": "person",
+      "role": "Governor of Punjab who held bills in 2023 by doubting the validity of a session."
+    },
+    {
+      "id": "p-arif-mohammed-khan",
+      "name": "Arif Mohammed Khan",
+      "type": "person",
+      "role": "Governor of Kerala who held eight bills; later Governor of Bihar."
+    },
+    {
+      "id": "p-m-k-stalin",
+      "name": "M.K. Stalin",
+      "type": "person",
+      "role": "DMK leader and Tamil Nadu chief minister whose government sued over the Governor.",
+      "party": "party-dmk"
+    },
+    {
+      "id": "p-droupadi-murmu",
+      "name": "Droupadi Murmu",
+      "type": "person",
+      "role": "President of India who made the May 2025 Article 143 reference."
+    },
+    {
+      "id": "p-br-gavai",
+      "name": "B.R. Gavai",
+      "type": "person",
+      "role": "Chief Justice of India who led the bench on the November 2025 Presidential Reference opinion."
+    },
+    {
+      "id": "p-tushar-mehta",
+      "name": "Tushar Mehta",
+      "type": "person",
+      "role": "Solicitor General of India; argued for the Union in the reference and J&K statehood hearings.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Tushar_Mehta.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Inter-Pacific Bar Association / GODL-India"
+    },
+    {
+      "id": "p-dy-chandrachud",
+      "name": "D.Y. Chandrachud",
+      "type": "person",
+      "role": "Chief Justice of India who led the benches on Delhi services and Maharashtra 2022."
+    },
+    {
+      "id": "p-om-birla",
+      "name": "Om Birla",
+      "type": "person",
+      "role": "BJP MP and Speaker of the Lok Sabha since 2019.",
+      "party": "party-bjp",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Om_Birla_(2021)_(cropped).jpg?width=640",
+      "photoCredit": "Wikimedia Commons / IAEA Imagebank / CC BY 2.0"
+    },
+    {
+      "id": "p-harivansh",
+      "name": "Harivansh Narayan Singh",
+      "type": "person",
+      "role": "Deputy Chairman of the Rajya Sabha who put the farm bills to a voice vote."
+    },
+    {
+      "id": "p-venkaiah-naidu",
+      "name": "M. Venkaiah Naidu",
+      "type": "person",
+      "role": "Vice President and Rajya Sabha Chairman in 2020.",
+      "party": "party-bjp"
+    },
+    {
+      "id": "p-mallikarjun-kharge",
+      "name": "Mallikarjun Kharge",
+      "type": "person",
+      "role": "Congress president and Leader of Opposition in the Rajya Sabha.",
+      "party": "party-inc",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/MallikarjunKharge.png?width=640",
+      "photoCredit": "Wikimedia Commons / Ajay Kumar Koli / CC BY 3.0"
+    },
+    {
+      "id": "p-omar-abdullah",
+      "name": "Omar Abdullah",
+      "type": "person",
+      "role": "National Conference leader; former J&K chief minister.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Omar_Abdullah.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Joel's Goa Pics / CC BY-SA 2.0"
+    },
+    {
+      "id": "party-bjp",
+      "name": "Bharatiya Janata Party",
+      "type": "party",
+      "role": "Ruling party at the Centre since 2014."
+    },
+    {
+      "id": "party-inc",
+      "name": "Indian National Congress",
+      "type": "party",
+      "role": "Main opposition party."
+    },
+    {
+      "id": "party-ncp",
+      "name": "Nationalist Congress Party",
+      "type": "party",
+      "role": "Maharashtra party led by Sharad Pawar until its 2023 split."
+    },
+    {
+      "id": "party-shiv-sena",
+      "name": "Shiv Sena",
+      "type": "party",
+      "role": "Maharashtra party that split in 2022."
+    },
+    {
+      "id": "party-aap",
+      "name": "Aam Aadmi Party",
+      "type": "party",
+      "role": "Delhi-based party led by Arvind Kejriwal."
+    },
+    {
+      "id": "i-supreme-court",
+      "name": "Supreme Court of India",
+      "type": "institution",
+      "role": "India's top court."
+    },
+    {
+      "id": "i-parliament",
+      "name": "Parliament of India",
+      "type": "institution",
+      "role": "Lok Sabha and Rajya Sabha."
+    },
+    {
+      "id": "i-lokpal",
+      "name": "Lokpal of India",
+      "type": "institution",
+      "role": "Anti-corruption ombudsman, functioning since 2019-20."
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "Karnataka 2019: rebel Congress and JD(S) MLAs went to Mumbai while the Speaker sat on their resignations.",
+      "whatWasFound": "Only a Wikipedia summary mentioned the Mumbai trip; no opened news or court source confirmed it, so the case does not state it.",
+      "status": "dropped"
+    },
+    {
+      "claim": "Madhya Pradesh 2020: Chouhan was sworn in as the COVID lockdown began.",
+      "whatWasFound": "The 23 March oath rests on an unopened headline and no opened source ties it to the lockdown, so the case does not make the link.",
+      "status": "dropped"
+    },
+    {
+      "claim": "Madhya Pradesh 2020: Scindia joined the BJP on 11 March, and 18 of 25 rebels won the 3 November 2020 bypolls as BJP candidates.",
+      "whatWasFound": "The 11 March join date and 18-of-25 bypoll figure rest on Wikipedia and unopened pages; the ECI page returned 404, so the case does not state them.",
+      "status": "dropped"
+    },
+    {
+      "claim": "Maharashtra 2019: Ajit Pawar's irrigation cases were closed within days of the dawn oath.",
+      "whatWasFound": "Not checked here; the claim is off the site and passed to the washing-machine research.",
+      "status": "dropped"
+    },
+    {
+      "claim": "Arunachal 2016: exact date of President's rule imposition.",
+      "whatWasFound": "Sources disagree (6 January 2016 in Supreme Court Observer, 26 January in Scroll), so the site keeps \"January 2016\".",
+      "status": "dropped"
+    },
+    {
+      "claim": "Uttarakhand 2016: the Supreme Court gave a final merits ruling against President's rule.",
+      "whatWasFound": "The Supreme Court left the merits of President's rule open in its May 2016 order, so no final merits ruling against it was given.",
+      "status": "false",
+      "sources": [
+        "https://www.scconline.com/blog/post/2016/05/12/floor-test-puts-an-end-to-the-uttarakhand-assembly-crisis-presidents-rule-to-be-revoked-harish-rawat-to-assume-the-chief-minister-of-uttarakhands-office/"
+      ]
+    },
+    {
+      "claim": "Goa 2017: BJP ally MGP had been a BJP rival in the election.",
+      "whatWasFound": "No opened source says MGP was a BJP rival in the 2017 election, so the claim is not made.",
+      "status": "dropped"
+    },
+    {
+      "claim": "West Bengal Governor sitting on bills.",
+      "whatWasFound": "No opened source covers bills pending with the West Bengal Governor, so the case covers Tamil Nadu, Punjab and Kerala only.",
+      "status": "dropped"
+    },
+    {
+      "claim": "Aadhaar Act passed as a Money Bill to avoid the Rajya Sabha (2016); Rajya Sabha amendments rejected.",
+      "whatWasFound": "No opened source confirms the Rajya Sabha amendments were rejected, and no case states the Money Bill claim.",
+      "status": "dropped"
+    },
+    {
+      "claim": "Delhi services law: outcome of the Constitution Bench challenge.",
+      "whatWasFound": "No Constitution Bench ruling or hearing was found in searches to December 2026; the site attributes the status to those searches.",
+      "status": "dropped"
+    },
+    {
+      "claim": "J&K statehood: status after October 2025.",
+      "whatWasFound": "The last confirmed hearing is 10 October 2025; no later hearing or restoration was found, so the status is not stated as fact.",
+      "status": "dropped"
+    },
+    {
+      "claim": "J&K shutdown was 552 days and Access Now called it the longest.",
+      "whatWasFound": "Sources give 550 days of partial or no connectivity and 213 days with no internet; 552 days and an Access Now attribution could not be confirmed.",
+      "status": "dropped"
+    },
+    {
+      "claim": "146 MPs suspended was the largest mass suspension in India's parliamentary history.",
+      "whatWasFound": "Only a search summary (The Diplomat) said so and was not opened, so the case gives the count only.",
+      "status": "dropped"
+    },
+    {
+      "claim": "Number of MPs present when the Lok Sabha passed the criminal law bills, and length of debate.",
+      "whatWasFound": "No opened source gives the attendance or debate length, so the case states only Scroll's description of empty benches.",
+      "status": "dropped"
+    },
+    {
+      "claim": "Farm bills: Deputy Chairman Harivansh said no member asked for a division.",
+      "whatWasFound": "Tribune reports Harivansh would allow a division if members returned; the claim that no member asked for one is not confirmed.",
+      "status": "dropped"
+    },
+    {
+      "claim": "Deputy Speaker still vacant in December 2026.",
+      "whatWasFound": "The latest confirmed report is from March 2026; no later source confirms the post was still vacant in December 2026.",
+      "status": "dropped"
+    },
+    {
+      "claim": "Lokpal complaint and disposal numbers by year.",
+      "whatWasFound": "Lokpal yearly figures conflict across ThePrint and search snippets and the status PDF would not open, so only cumulative figures are used.",
+      "status": "dropped"
+    },
+    {
+      "claim": "Lokpal's annual budget was Rs 44.32 crore (stated by a TMC MP).",
+      "whatWasFound": "The Rs 44.32 crore budget appeared only in a search summary and was not opened, so it is not used.",
+      "status": "dropped"
+    },
+    {
+      "claim": "The Wire and some other pages (Kamal Nath resigns, Karnataka verdict, Deputy Speaker, Rajya Sabha rules violation) returned only a headline.",
+      "whatWasFound": "Process note on source access, not a checkable fact; the site supports lines already say where only headlines were seen.",
+      "status": "dropped"
+    },
+    {
+      "claim": "Madhya Pradesh 2020: Scindia resigned after meeting Modi and Shah.",
+      "whatWasFound": "No opened source states that Scindia met Modi and Shah before resigning; the claim was removed from the case.",
+      "status": "dropped"
+    },
+    {
+      "claim": "Madhya Pradesh 2020: Scindia resigned from Congress on 10 March 2020; 22 MLAs resigned; Chouhan sworn in on 23 March; BJP won 19 of 28 bypolls.",
+      "whatWasFound": "Only the 19-of-28 bypoll result is confirmed (Business Standard, already cited); the resignation, 22-MLA and 23 March oath details have no opened source.",
+      "status": "dropped"
+    },
+    {
+      "claim": "Uttarakhand President's rule proclaimed on 27 March 2016",
+      "whatWasFound": "Only search results give 27 March 2016 for the proclamation and no opened source states it, so the site keeps \"March 2016\".",
+      "sources": [
+        "s4"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Arunachal President's rule imposed 26 January 2016 while Supreme Court was hearing the case",
+      "whatWasFound": "Search results give 26 January 2016 for the proclamation, but no source ties it to a pending Supreme Court hearing, so the site keeps \"January 2016\".",
+      "sources": [
+        "s1",
+        "s2"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Harish Rawat took charge on 11 May 2016",
+      "whatWasFound": "Sources differ (11 May in a search summary, 12 May in SCC Online), so the site gives no day.",
+      "sources": [
+        "s4"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Manipur floor test held 20 March 2017 with 32 MLAs; BJP support of 4 NPP and 1 LJP MLAs",
+      "whatWasFound": "The trust vote win on 20 March 2017 is confirmed by Business Standard, but the 32-MLA count and NPP and LJP figures are not in opened text, so the site drops them.",
+      "sources": [
+        "s3"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Madhya Pradesh Supreme Court floor-test order of 19 March 2020",
+      "whatWasFound": "The 19 March order is only in unopened search results, so the site relies on press reports and does not state the date.",
+      "sources": [
+        "s1"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "146 MPs suspensions: Lok Sabha debate record for 21 December 2023",
+      "whatWasFound": "The Lok Sabha debate record for 21 December 2023 could not be opened (host not found), so the site relies on press reports.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Farm bills: Rajya Sabha debate record of 20 September 2020",
+      "whatWasFound": "No Rajya Sabha transcript for 20 September 2020 was opened, so the case relies on news reports.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Delhi services: no Supreme Court Constitution Bench ruling on the 2023 Act as of December 2026",
+      "whatWasFound": "No Constitution Bench hearing or judgment was found in two searches and the cause list was not checked, so the site attributes the status to searches.",
+      "sources": [
+        "s5"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "J&K statehood: no restoration or 2026 hearing as of December 2026",
+      "whatWasFound": "No 2026 hearing or restoration was found in searches; the site attributes the statehood status to those searches.",
+      "sources": [
+        "s6"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Supreme Court opinion Nov 2025: Leaflet \"overruled\" wording and Business Standard advocate quote",
+      "whatWasFound": "\"Overruled\" appears only in The Leaflet and conflicts with para 26 of the opinion, so it is not used on the site.",
+      "sources": [
+        "s1"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Deputy Speaker: ThePrint \"vacant since June 2019\" and Wire \"six years\" headlines",
+      "whatWasFound": "ThePrint was blocked and the Wire body was not retrieved, so \"since June 2019\" is not confirmed; the site says only \"since 2019\".",
+      "sources": [
+        "s3",
+        "s2"
+      ],
+      "status": "dropped"
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "maharashtra-2019-dawn-oath-fadnavis-ajit-pawar",
+      "lead": "Ajit Pawar's irrigation scam cases and later relief; Modi's 'Rs 70,000 crore' speech. Belongs to washing-maharashtra (r01)."
+    },
+    {
+      "from": "maharashtra-2022-governor-floor-test-shinde",
+      "lead": "Shiv Sena split, Election Commission symbol award to Shinde and NCP split in 2023. Belongs to deals (r03) and elections (r17)."
+    },
+    {
+      "from": "146-mps-suspended-december-2023-criminal-laws-passed",
+      "lead": "The Election Commissioner appointment bill (which removed the CJI from the selection panel) passed in the same suspended session. Belongs to elections (r17)."
+    },
+    {
+      "from": "farm-bills-rajya-sabha-voice-vote-eight-mps-suspended",
+      "lead": "Farm laws, deaths during the protest and repeal in November 2021. Belongs to policy-econ (r24)."
+    },
+    {
+      "from": "farm-bills-rajya-sabha-voice-vote-eight-mps-suspended",
+      "lead": "Rajya Sabha TV feed cut during the farm bills vote, per The Wire headline on RSTV footage. Check muzzled (r20)."
+    },
+    {
+      "from": "mlas-switch-sides-182-to-bjp-2016-2020",
+      "lead": "Goa defectors such as Digambar Kamat and Michael Lobo had pending cases. Check washing-rest (r02)."
+    },
+    {
+      "from": "madhya-pradesh-2020-scindia-and-22-mlas",
+      "lead": "Scindia joined the BJP in 2020 while facing a case on land deals. Check washing-rest (r02) for a Scindia entry."
+    },
+    {
+      "from": "governors-sat-on-bills-tamil-nadu-punjab-kerala",
+      "lead": "Governors in West Bengal and Telangana also sat on bills; the Supreme Court Telangana ruling was not covered here."
+    },
+    {
+      "from": "jammu-kashmir-statehood-promise-internet-shutdown",
+      "lead": "Internet shutdown count, Section 144 and blocked accounts: muzzled (r20). Pahalgam and Pulwama security questions: security-coverup (r22)."
+    },
+    {
+      "from": "lokpal-7-prosecution-sanctions-then-bmw-tender",
+      "lead": "Lokpal complaint against SEBI chief Madhabi Puri Buch and Mahua Moitra case: check adani-india (r08) and agency-others (r05)."
+    }
+  ]
+}

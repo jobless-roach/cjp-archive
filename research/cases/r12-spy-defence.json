@@ -1,0 +1,2109 @@
+{
+  "agent": "r12-spy-defence",
+  "generatedAt": "2026-12-07",
+  "cases": [
+    {
+      "id": "rafale-pmo-parallel-talks-anti-corruption-clauses-waived",
+      "chapter": "spy-deals",
+      "headline": "Rafale: MoD protested PMO side-talks, then anti-corruption clauses were dropped",
+      "dek": "In April 2015 India and France announced a 36-jet government-to-government Rafale buy. The 126-jet tender had been withdrawn in June 2015. The Hindu later reported that the Defence Ministry objected to PMO side-talks, and that anti-bribery and escrow safeguards were waived days before the 2016 signing.",
+      "dateStart": "2015-04",
+      "dateEnd": "2019-02",
+      "where": "National",
+      "money": {
+        "crore": 59000,
+        "label": "Rs 59,000 crore (about EUR 7.8 billion) for 36 Rafale jets, as reported by Newslaundry"
+      },
+      "evidence": "investigation",
+      "outcome": "buried",
+      "outcomeText": "Supreme Court refused a probe in 2018 and 2019. The deal stands.",
+      "whatHappened": [
+        {
+          "text": "An India-France joint statement of 10 April 2015 announced the purchase of 36 Rafale jets. The 126-jet tender was withdrawn in June 2015. The Supreme Court records that the remaining 108 were to be manufactured by state-owned HAL.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The Hindu reported in February 2019 that the Ministry of Defence objected in 2015 to PMO parallel talks with France.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "The Hindu reported that a 2016 Defence Acquisition Council decision, under Manohar Parrikar, waived critical anti-corruption penalties and overruled the escrow account.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "The waiver came days before the 2016 signing. The CAG found a Letter of Comfort instead of a bank guarantee, no escrow account, and a price 2.86 per cent below the audit-aligned 2007 price.",
+          "sources": [
+            "s4",
+            "s5",
+            "s8"
+          ]
+        },
+        {
+          "text": "In April 2021 Mediapart reported that Dassault and MBDA fought to remove the anti-corruption clauses, and that French drafts marked them \"non applicable\".",
+          "sources": [
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Defence Ministry told the CAG that the deal was between two sovereign partners.",
+        "sources": [
+          "s5"
+        ]
+      },
+      "verdict": "The Hindu reported that the Defence Ministry objected to PMO side-talks, and that anti-bribery clauses were waived before the 2016 signing. The CAG found the price 2.86 per cent below the 2007 offer, and the Supreme Court refused a probe.",
+      "timeline": [
+        {
+          "date": "2015-04-10",
+          "kind": "statement",
+          "text": "India-France joint statement announces 36 ready-built Rafale jets.",
+          "source": "s1"
+        },
+        {
+          "date": "2015-06",
+          "kind": "event",
+          "text": "126-jet MMRCA tender formally withdrawn.",
+          "source": "s1"
+        },
+        {
+          "date": "2016",
+          "kind": "contract",
+          "text": "Defence Acquisition Council approves changes waiving anti-corruption clauses.",
+          "source": "s4"
+        },
+        {
+          "date": "2016",
+          "kind": "contract",
+          "text": "India and France sign the 36-jet agreement.",
+          "source": "s4"
+        },
+        {
+          "date": "2019-02-08",
+          "kind": "report",
+          "text": "The Hindu reports the Defence Ministry objected to PMO parallel talks.",
+          "source": "s3"
+        },
+        {
+          "date": "2019-02-11",
+          "kind": "report",
+          "text": "The Hindu reports the waiver of anti-corruption clauses.",
+          "source": "s4"
+        },
+        {
+          "date": "2019-02-13",
+          "kind": "report",
+          "text": "CAG report on Rafale tabled.",
+          "source": "s8"
+        },
+        {
+          "date": "2021-04-09",
+          "kind": "report",
+          "text": "Mediapart says Dassault and MBDA lobbied to remove the clauses.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "p-narendra-modi",
+        "p-manohar-parrikar",
+        "p-nirmala-sitharaman",
+        "c-dassault",
+        "c-hal",
+        "i-pmo",
+        "i-defence-ministry",
+        "i-cag",
+        "i-supreme-court",
+        "m-the-hindu"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Manohar Lal Sharma vs Narendra Damodardas Modi, 14 December 2018",
+          "outlet": "Supreme Court of India (via Indian Kanoon)",
+          "date": "2018-12-14",
+          "url": "https://indiankanoon.org/doc/95183857/",
+          "type": "court",
+          "supports": "Judgment dismissing Rafale petitions: records April 2015 announcement, June 2015 RFP withdrawal, para 25 on CAG and PAC, and \"no reason for any intervention\".",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Yashwant Sinha vs CBI, review judgment and correction order, 14 November 2019",
+          "outlet": "Supreme Court of India",
+          "date": "2019-11-14",
+          "url": "https://api.sci.gov.in/supremecourt/2019/58/58_2019_1_1502_18275_Judgement_14-Nov-2019.pdf",
+          "type": "court",
+          "supports": "Corrects para 25 (CAG/PAC); dismisses reviews; Justice Joseph says Section 17A approval, not the judgment, blocks a CBI inquiry.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Rafale deal: Defence ministry objected to parallel talks held by PMO in 2015, reports The Hindu",
+          "outlet": "Scroll.in",
+          "date": "2019-02-08",
+          "url": "https://scroll.in/latest/912462/scroll_in",
+          "type": "news",
+          "supports": "Summarises The Hindu's report on the 24 November 2015 MoD note, the French negotiator's letter, and the replies of Parrikar, Mohan Kumar and Sitharaman.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Rafale deal: Centre dropped anti-corruption clauses in agreement, reports The Hindu",
+          "outlet": "Scroll.in",
+          "date": "2019-02-11",
+          "url": "https://scroll.in/latest/912799/scroll_in",
+          "type": "news",
+          "supports": "Summarises The Hindu's report on waived clauses, dropped escrow, letter of comfort, three dissenting negotiators and the September 2016 DAC approval.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Report No. 3 of 2019: Capital Acquisition in Indian Air Force (Performance Audit)",
+          "outlet": "CAG of India (copy hosted by Commonwealth Human Rights Initiative)",
+          "date": "2019-02-13",
+          "url": "https://www.humanrightsinitiative.org/download/C&AG-AirForce-CapitalAcq-PerfAudit-Report3-2019.pdf",
+          "type": "cag",
+          "supports": "Price 2.86 per cent below audit-aligned 2007 price; Letter of Comfort replaced bank guarantee; France refused escrow; MoD pushed CAG to redact prices.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Bogus receipts and middleman commissions: Mediapart's latest revelations on the controversial Rafale deal",
+          "outlet": "Newslaundry",
+          "date": "2021-11-09",
+          "url": "https://www.newslaundry.com/2021/11/09/bogus-receipts-and-middleman-commissions-mediaparts-latest-revelations-on-the-controversial-rafale-deal",
+          "type": "news",
+          "supports": "Gives the deal value as Rs 59,000 crore and summarises Mediapart's November 2021 report.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Rafale Papers: les documents qui font trembler l'Inde et la France",
+          "outlet": "Mediapart (copy hosted by Transparency International France)",
+          "date": "2021-04-09",
+          "url": "https://transparency-france.org/wp-content/uploads/2021/04/Mediapart-rafale-papers-3.pdf",
+          "type": "investigation",
+          "supports": "Dassault and MBDA pushed to remove anti-corruption annexes; India reinstated them in drafts, then removed them in September 2016; Hollande said he was not told.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Final Rafale deal was 2.9% cheaper than offer negotiated by UPA government, says CAG report",
+          "outlet": "Scroll.in",
+          "date": "2019-02-13",
+          "url": "https://scroll.in/latest/913094/scroll_in",
+          "type": "news",
+          "supports": "CAG report on Rafale tabled in Rajya Sabha on 13 February 2019; 2.86 per cent saving and 17.08 per cent on India-specific items.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Govt waived anti-corruption clauses in Rafale deal, The Hindu reports",
+          "outlet": "Newslaundry",
+          "date": "2019-02-11",
+          "url": "https://www.newslaundry.com/2019/02/11/govt-waived-anti-corruption-clauses-in-rafale-deal-the-hindu-reports",
+          "type": "news",
+          "supports": "\"waived off anti-corruption penalties days before signing the Rafale deal with France, The Hindu reported on Monday\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/RB005_-_Dassault_Rafale_-_Indian_Air_Force_-_50976863128.jpg?width=640",
+          "caption": "An Indian Air Force Rafale (RB-005) at Bordeaux-Merignac before delivery, February 2021.",
+          "credit": "Wikimedia Commons / Dylan Agbagni / CC0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:RB005_-_Dassault_Rafale_-_Indian_Air_Force_-_50976863128.jpg"
+        },
+        {
+          "type": "document",
+          "url": "https://www.humanrightsinitiative.org/download/C&AG-AirForce-CapitalAcq-PerfAudit-Report3-2019.pdf",
+          "caption": "CAG Report No. 3 of 2019. Volume II covers the 36 Rafale deal, with prices redacted at the Defence Ministry's insistence.",
+          "credit": "CAG of India (copy hosted by CHRI)"
+        },
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=doPdOa_OkZc",
+          "thumb": "https://i.ytimg.com/vi/doPdOa_OkZc/hqdefault.jpg",
+          "caption": "Sansad TV panel discussion on the Rafale deal and the CAG report, February 2019.",
+          "credit": "Sansad TV",
+          "sourcePage": "https://www.youtube.com/watch?v=doPdOa_OkZc"
+        }
+      ],
+      "links": [
+        {
+          "to": "rafale-supreme-court-cag-report-sealed-cover-error",
+          "why": "Same deal: how the Supreme Court cleared it."
+        },
+        {
+          "to": "rafale-mediapart-sushen-gupta-french-probe",
+          "why": "Same deal: middleman payments and the French probe."
+        },
+        {
+          "to": "c-dassault",
+          "why": "Maker of the Rafale."
+        }
+      ],
+      "tags": [
+        "rafale",
+        "defence-deal",
+        "pmo",
+        "anti-corruption-clauses",
+        "escrow",
+        "cag",
+        "hal"
+      ]
+    },
+    {
+      "id": "rafale-supreme-court-cag-report-sealed-cover-error",
+      "chapter": "spy-deals",
+      "headline": "Rafale judgment wrongly said Parliament saw a CAG report. Court corrected it.",
+      "dek": "The 14 December 2018 judgment that dismissed the Rafale petitions said the CAG's report had been examined by Parliament's Public Accounts Committee. The government said the court misread its sealed note. The court corrected the line in November 2019 and still refused to reopen the case.",
+      "dateStart": "2018-10",
+      "dateEnd": "2019-11",
+      "where": "National",
+      "evidence": "court",
+      "outcome": "buried",
+      "outcomeText": "Court fixed the sentence in November 2019 but dismissed the review petitions.",
+      "whatHappened": [
+        {
+          "text": "On 31 October 2018 the court asked to be apprised of the matter. The government's sealed note said: \"The report of the CAG is examined by the PAC\". The tense was the whole dispute.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 14 December 2018 the court dismissed the petitions, finding \"no reason for any intervention\". Para 25 said the CAG report \"has been examined\" by the PAC, and only a redacted portion was before Parliament.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The government said the court misread its sealed note. On 15 December 2018 the Centre asked the court to correct para 25, saying it had read the present tense as past.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "The CAG's Rafale report was tabled on 13 February 2019. The CAG wrote that the Defence Ministry asked on 15 January 2019 for commercial details to be redacted, that the CAG was reluctant, and that the ministry insisted.",
+          "sources": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "text": "On 14 November 2019 the court rewrote para 25, saying it was not \"the rationale for our conclusion\", and dismissed the reviews. Justice K M Joseph added that Section 17A, not the judgment, blocks a CBI inquiry without government approval.",
+          "sources": [
+            "s2"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The government said the court misread its sealed note and sought a correction of para 25 in December 2018.",
+        "sources": [
+          "s3",
+          "s4"
+        ]
+      },
+      "verdict": "The judgment said the CAG report had been examined by the PAC. The court later called that a sentence error and corrected it, while dismissing the reviews after the government blamed its own sealed note being misread.",
+      "timeline": [
+        {
+          "date": "2018-10-31",
+          "kind": "event",
+          "text": "Supreme Court asks for Rafale pricing details in a sealed cover.",
+          "source": "s2"
+        },
+        {
+          "date": "2018-12-14",
+          "kind": "verdict",
+          "text": "Court dismisses petitions; para 25 says PAC examined the CAG report.",
+          "source": "s1"
+        },
+        {
+          "date": "2018-12-15",
+          "kind": "statement",
+          "text": "Centre asks court to correct para 25, citing tense.",
+          "source": "s4"
+        },
+        {
+          "date": "2019-02-13",
+          "kind": "report",
+          "text": "CAG Rafale report tabled with prices redacted.",
+          "source": "s5"
+        },
+        {
+          "date": "2019-11-14",
+          "kind": "verdict",
+          "text": "Court corrects para 25 and dismisses review petitions.",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "i-supreme-court",
+        "i-cag",
+        "i-defence-ministry",
+        "p-narendra-modi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Manohar Lal Sharma vs Narendra Damodardas Modi, 14 December 2018",
+          "outlet": "Supreme Court of India (via Indian Kanoon)",
+          "date": "2018-12-14",
+          "url": "https://indiankanoon.org/doc/95183857/",
+          "type": "court",
+          "supports": "Judgment dismissing Rafale petitions: records April 2015 announcement, June 2015 RFP withdrawal, para 25 on CAG and PAC, and \"no reason for any intervention\".",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Yashwant Sinha vs CBI, review judgment and correction order, 14 November 2019",
+          "outlet": "Supreme Court of India",
+          "date": "2019-11-14",
+          "url": "https://api.sci.gov.in/supremecourt/2019/58/58_2019_1_1502_18275_Judgement_14-Nov-2019.pdf",
+          "type": "court",
+          "supports": "Corrects para 25 (CAG/PAC); dismisses reviews; Justice Joseph says Section 17A approval, not the judgment, blocks a CBI inquiry.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Rafale Verdict: CAG Report Row Caused by 'Misinterpreted' Grammar?",
+          "outlet": "The Quint",
+          "date": "2018-12-15",
+          "url": "https://www.thequint.com/news/law/centre-correction-application-supreme-court-cag-report-pac",
+          "type": "news",
+          "supports": "Kharge said on 14 December 2018 that the CAG had not given the PAC its report; govt says court misread its sealed note.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Rafale: Centre seeks correction in para 25 of the judgment, says court misinterpreted present for past tense",
+          "outlet": "Bar & Bench",
+          "date": "2018-12-15",
+          "url": "https://www.barandbench.com/news/rafale-centre-application-seeking-corrections-supreme-courts-judgment",
+          "type": "news",
+          "supports": "Centre filed an application on 15 December 2018 seeking correction of para 25 on the tense used.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Report No. 3 of 2019: Capital Acquisition in Indian Air Force (Performance Audit)",
+          "outlet": "CAG of India (copy hosted by Commonwealth Human Rights Initiative)",
+          "date": "2019-02-13",
+          "url": "https://www.humanrightsinitiative.org/download/C&AG-AirForce-CapitalAcq-PerfAudit-Report3-2019.pdf",
+          "type": "cag",
+          "supports": "Preface says MoD asked on 15 January 2019 for redaction of prices, CAG was reluctant, and MoD insisted on 6 February 2019.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Final Rafale deal was 2.9% cheaper than offer negotiated by UPA government, says CAG report",
+          "outlet": "Scroll.in",
+          "date": "2019-02-13",
+          "url": "https://scroll.in/latest/913094/scroll_in",
+          "type": "news",
+          "supports": "CAG report tabled in the Rajya Sabha on 13 February 2019.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2019/58/58_2019_1_1502_18275_Judgement_14-Nov-2019.pdf",
+          "caption": "The 14 November 2019 order correcting para 25 and dismissing the review petitions, with Justice Joseph's separate opinion on Section 17A.",
+          "credit": "Supreme Court of India"
+        },
+        {
+          "type": "document",
+          "url": "https://indiankanoon.org/doc/95183857/",
+          "caption": "The 14 December 2018 judgment that dismissed the Rafale petitions.",
+          "credit": "Supreme Court of India (Indian Kanoon copy)"
+        },
+        {
+          "type": "document",
+          "url": "https://www.humanrightsinitiative.org/download/C&AG-AirForce-CapitalAcq-PerfAudit-Report3-2019.pdf",
+          "caption": "CAG Report No. 3 of 2019 on Air Force capital acquisition, with the Defence Ministry request to redact prices",
+          "credit": "Comptroller and Auditor General of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "rafale-pmo-parallel-talks-anti-corruption-clauses-waived",
+          "why": "The deal this judgment cleared."
+        },
+        {
+          "to": "i-supreme-court",
+          "why": "Court that wrote and then corrected para 25."
+        }
+      ],
+      "tags": [
+        "rafale",
+        "supreme-court",
+        "sealed-cover",
+        "cag",
+        "pac",
+        "section-17a"
+      ]
+    },
+    {
+      "id": "rafale-mediapart-sushen-gupta-french-probe",
+      "chapter": "spy-deals",
+      "headline": "Mediapart alleged agencies held Dassault middleman papers from 2018",
+      "dek": "Mediapart reported in 2021, citing ED documents, that Dassault paid middleman Sushen Gupta millions in commissions, which his counsel calls baseless. France opened a judicial probe in June 2021, and The Wire reported in February 2026 that it continues.",
+      "dateStart": "2019-03",
+      "dateEnd": "2026-02",
+      "where": "National",
+      "money": {
+        "crore": 64,
+        "label": "About EUR 7.5 million (roughly Rs 64 crore) in alleged commissions, per Mediapart as reported by Scroll"
+      },
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "French probe still open in February 2026, per The Wire. No public result.",
+      "whatHappened": [
+        {
+          "text": "Mediapart's documents include the ED's 20 May 2019 chargesheet in the AgustaWestland helicopter case. Mediapart alleges no Rafale probe followed.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 9 April 2021 Mediapart reported, from the ED's own file, that Dassault paid Gupta millions in commissions. The ED chargesheet says Gupta held confidential MoD papers in 2015.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "In June 2021 France opened a judicial investigation into the 36-jet deal after a complaint by the anti-corruption group Sherpa. The Wire says its scope covers suspected corruption, influence peddling and favouritism.",
+          "sources": [
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "text": "On 7 November 2021 Mediapart reported that at least EUR 7.5 million went to Gupta's Mauritius shell firm in 2007-12 on false invoices. Mediapart alleged the CBI and ED had been alerted and opened no probe.",
+          "sources": [
+            "s3",
+            "s4",
+            "s6",
+            "s8"
+          ]
+        },
+        {
+          "text": "In December 2023 Mediapart reported that French judges made a formal cooperation request to India in November 2022. Mediapart said India had de facto refused to comply.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "On 23 February 2026 The Wire reported, citing an unnamed source familiar with the French financial prosecutor, that the probe continues.",
+          "sources": [
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Gupta's counsel called the reports \"false, baseless and mischievous\" and said he and his companies were not involved in the Rafale transaction. Dassault said there were no violations in the deal. Both had declined to comment to Mediapart before publication.",
+        "sources": [
+          "s9",
+          "s10"
+        ]
+      },
+      "verdict": "Mediapart published documents it said show Dassault payments to Gupta, and French judges opened a case in June 2021. Mediapart alleges Indian agencies held the papers and opened no inquiry, while Gupta's counsel calls the reports baseless and Dassault says there were no violations.",
+      "timeline": [
+        {
+          "date": "2019-05-20",
+          "kind": "chargesheet",
+          "text": "ED chargesheet dated 20 May 2019 in the AgustaWestland case.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-04-09",
+          "kind": "report",
+          "text": "Mediapart reports Dassault paid Gupta millions in commissions.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-06",
+          "kind": "probe",
+          "text": "France opens judicial investigation into the 36-jet deal.",
+          "source": "s2"
+        },
+        {
+          "date": "2021-11-07",
+          "kind": "report",
+          "text": "Mediapart reports Rs 64 crore of alleged commissions via Mauritius.",
+          "source": "s3"
+        },
+        {
+          "date": "2022-11",
+          "kind": "probe",
+          "text": "French judges make formal cooperation request to India's Home Ministry.",
+          "source": "s5"
+        },
+        {
+          "date": "2023-12-14",
+          "kind": "report",
+          "text": "Mediapart reports India stalled the French request.",
+          "source": "s5"
+        },
+        {
+          "date": "2026-02-23",
+          "kind": "report",
+          "text": "The Wire reports French prosecutors continue the probe.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "p-sushen-gupta",
+        "c-dassault",
+        "c-thales",
+        "i-cbi",
+        "i-ed",
+        "m-mediapart",
+        "p-francois-hollande"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Rafale Papers: les documents qui font trembler l'Inde et la France",
+          "outlet": "Mediapart (copy hosted by Transparency International France)",
+          "date": "2021-04-09",
+          "url": "https://transparency-france.org/wp-content/uploads/2021/04/Mediapart-rafale-papers-3.pdf",
+          "type": "investigation",
+          "supports": "ED-file documents on Dassault and Thales payments to Gupta, the 20 May 2019 chargesheet, and Gupta's 2015 access to MoD papers.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "In Rafale deal, France opens investigation into corruption allegations",
+          "outlet": "Scroll.in",
+          "date": "2021-07-03",
+          "url": "https://scroll.in/latest/999193/scroll_in",
+          "type": "news",
+          "supports": "Reports France's judicial investigation into the 36-jet deal after a Sherpa complaint.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Rafale: French publication Mediapart alleges new evidence of kickbacks in jet deal",
+          "outlet": "Scroll.in",
+          "date": "2021-11-08",
+          "url": "https://scroll.in/latest/1010034/scroll_in",
+          "type": "news",
+          "supports": "Mediapart's 7 November 2021 report: EUR 7.5 million via Mauritius shell firm; CBI and ED aware since October 2018; no response from agencies.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Bogus receipts and middleman commissions: Mediapart's latest revelations on the controversial Rafale deal",
+          "outlet": "Newslaundry",
+          "date": "2021-11-09",
+          "url": "https://www.newslaundry.com/2021/11/09/bogus-receipts-and-middleman-commissions-mediaparts-latest-revelations-on-the-controversial-rafale-deal",
+          "type": "news",
+          "supports": "Payments allegedly made between 2007 and 2012; agencies said to have held proof since October 2018; no official response reported.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Modi Govt Stonewalls Rafale Deal Corruption Probe By French Judges: Report",
+          "outlet": "The Wire (summarising Mediapart)",
+          "date": "2023-12-14",
+          "url": "https://m.thewire.in/article/government/modi-govt-stonewalls-rafale-deal-corruption-probe-by-french-judges-report",
+          "type": "news",
+          "supports": "French judges' November 2022 request, ambassador's July 2023 note on Indian delays, and Mediapart's account of India's silence.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Docs show agencies were told of possible Rafale kickbacks, didn't act: report",
+          "outlet": "The Quint",
+          "date": "2021-11-09",
+          "url": "https://www.thequint.com/news/india/docs-show-agencies-were-told-of-possible-rafale-kickbacks-didnt-act-report",
+          "type": "news",
+          "supports": "NDTV and Mediapart reports that CBI and ED were alerted; a CBI chargesheet statement on money routed via IDS to Gupta's Interstellar.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Exclusive: As India Looks to Buy 114 Rafales, French Prosecutors Continue Probe Into Earlier Deal",
+          "outlet": "The Wire",
+          "date": "2026-02-23",
+          "url": "https://m.thewire.in/article/security/exclusive-as-india-looks-to-buy-114-rafales-french-prosectors-continue-probe-into-earlier-deal",
+          "type": "news",
+          "supports": "Citing an unnamed source familiar with the French financial prosecutor, the probe continues; dispute over classified Dassault documents unresolved; India has not cooperated, per the report.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Dassault Paid 7.5 Mn Euros To Middleman To Secure Rafale Deal Report Claims",
+          "outlet": "BOOM",
+          "date": "2021-11-09",
+          "url": "https://www.boomlive.in/news/rafale-deal-dassault-sushen-gupta-75-million-euros-ed-cbi-mauritius-mediapart-15493",
+          "type": "news",
+          "supports": "Says the payments were made from 2007 to 2012 through a Mauritius shell company, using fake invoices.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s9",
+          "title": "Rafale deal: Sushen Gupta denies involvement in aircraft deal, Dassault",
+          "outlet": "The Wire",
+          "date": "2021-04-01",
+          "url": "https://thewire.in/business/rafale-deal-sushen-gupta-denies-involvement-aircraft-dassault-mediapart",
+          "type": "news",
+          "supports": "Gupta's counsel called the reports false and baseless and said Gupta and his companies were not involved in the deal.",
+          "checked": false
+        },
+        {
+          "id": "s10",
+          "title": "No violations in Rafale deal, says Dassault Aviation after report claims payments to middleman",
+          "outlet": "Scroll.in",
+          "date": "2021-04-09",
+          "url": "https://scroll.in/latest/991802/scroll_in",
+          "type": "news",
+          "supports": "Dassault said there were no violations in the Rafale deal. Its statement did not address Gupta.",
+          "checked": false
+        },
+        {
+          "id": "s20",
+          "title": "Rafale deal: Dassault paid 1 million euros to Indian middleman as 'gift', claims report",
+          "outlet": "Scroll",
+          "date": "2021-04-05",
+          "url": "https://scroll.in/latest/991392/rafale-deal-dassault-paid-1-million-euros-to-indian-middleman-as-gift-says-report",
+          "type": "news",
+          "supports": "\"which plane maker Dassault has not been able to explain to the French anti-corruption authorities\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://transparency-france.org/wp-content/uploads/2021/04/Mediapart-rafale-papers-3.pdf",
+          "caption": "Mediapart's 9 April 2021 investigation in French, with documents from the ED file on Sushen Gupta.",
+          "credit": "Mediapart (copy hosted by Transparency International France)"
+        }
+      ],
+      "links": [
+        {
+          "to": "rafale-pmo-parallel-talks-anti-corruption-clauses-waived",
+          "why": "Same deal: waived safeguards."
+        },
+        {
+          "to": "i-ed",
+          "why": "Held the Gupta file."
+        },
+        {
+          "to": "i-cbi",
+          "why": "Reportedly given Mauritian documents in 2018."
+        }
+      ],
+      "tags": [
+        "rafale",
+        "dassault",
+        "mediapart",
+        "sushen-gupta",
+        "french-probe",
+        "middleman"
+      ]
+    },
+    {
+      "id": "pegasus-indian-targets-govt-never-said-if-bought",
+      "chapter": "spy-deals",
+      "headline": "Pegasus hit Indian journalists' phones. Govt won't say if it bought it.",
+      "dek": "In July 2021 the Pegasus Project reported Indian numbers on a leaked list linked to NSO Group's spyware, and Amnesty's lab found traces on journalists' phones. The government's statement did not categorically address the questions, and it never said whether it bought Pegasus. The New York Times reported in January 2022 that India bought it in a 2017 Israel deal.",
+      "dateStart": "2017-07",
+      "dateEnd": "2022-01",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "Govt never said if it bought Pegasus. It offered its own panel; the court refused.",
+      "whatHappened": [
+        {
+          "text": "In July 2021 the Pegasus Project (Forbidden Stories, Amnesty, The Wire and others) reported a leaked list. The Wire said Indian numbers included over 40 journalists, three major opposition figures, two serving ministers and one constitutional authority.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Amnesty's forensic lab found a tight correlation with Pegasus activity on 37 smartphones. Several of the phones belonged to Indian journalists.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 19 July 2021 Ashwini Vaishnaw told Parliament that illegal surveillance is not possible in India. The statement did not say whether any agency used Pegasus.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "In August 2021 Solicitor General Tushar Mehta filed a \"limited affidavit\" in the Supreme Court. The court called it an \"omnibus and vague denial\". The Union declined to say whether it had used Pegasus, citing national security.",
+          "sources": [
+            "s6",
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 28 January 2022 the New York Times reported that Pegasus and a missile system were the centrepieces of a $2 billion 2017 defence package. India has not said whether it bought Pegasus.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The government's statement did not categorically address the questions. Vaishnaw told Parliament on 19 July 2021 that illegal surveillance is not possible in India.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "Amnesty found Pegasus traces on Indian journalists' phones. The Supreme Court called the Union's affidavit an \"omnibus and vague denial\", and the government has not said whether it bought the tool.",
+      "timeline": [
+        {
+          "date": "2021-07",
+          "kind": "report",
+          "text": "Pegasus Project publishes leaked list with Indian numbers.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-07-19",
+          "kind": "denial",
+          "text": "Vaishnaw tells Parliament illegal surveillance is not possible.",
+          "source": "s2"
+        },
+        {
+          "date": "2021-08",
+          "kind": "denial",
+          "text": "Govt files limited affidavit; will not say if Pegasus was used.",
+          "source": "s3"
+        },
+        {
+          "date": "2021-10-27",
+          "kind": "verdict",
+          "text": "Supreme Court calls the denial vague and appoints a technical committee.",
+          "source": "s3"
+        },
+        {
+          "date": "2022-01-28",
+          "kind": "report",
+          "text": "NYT says India bought Pegasus in a $2 billion 2017 deal.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "c-nso-group",
+        "p-ashwini-vaishnaw",
+        "p-tushar-mehta",
+        "p-siddharth-varadarajan",
+        "p-narendra-modi",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Pegasus: Indian politicians and reporters on list of targets for spyware 'sold only to governments'",
+          "outlet": "Scroll.in",
+          "date": "2021-07-19",
+          "url": "https://scroll.in/latest/1000508/pegasus-indian-politicians-and-reporters-on-list-of-targets-for-spyware-sold-only-to-governments",
+          "type": "news",
+          "supports": "Who was on the list, Amnesty's forensic findings on named journalists' phones, NSO's denial, and the government's response.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Pegasus: Illegal surveillance not possible in India, says IT minister in Parliament",
+          "outlet": "Scroll.in",
+          "date": "2021-07-19",
+          "url": "https://scroll.in/latest/1000571/scroll_in",
+          "type": "news",
+          "supports": "Vaishnaw's 19 July 2021 statement; seen in search results, page not opened.",
+          "checked": false
+        },
+        {
+          "id": "s3",
+          "title": "Supreme Court constitutes independent expert committee to probe Pegasus snooping allegations",
+          "outlet": "LiveLaw",
+          "date": "2021-10-27",
+          "url": "https://www.livelaw.in/amp/top-stories/pegasus-spyware-supreme-court-judgment-technical-committee-184404",
+          "type": "news",
+          "supports": "Court called the Union's limited affidavit an omnibus and vague denial; Union declined to say if it used Pegasus; national security is no free pass.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Manohar Lal Sharma v. Union of India: Pegasus spyware probe case background",
+          "outlet": "Supreme Court Observer",
+          "date": "2021-10-27",
+          "url": "https://www.scobserver.in/cases/manohar-lal-sharma-v-union-of-india-pegasus-spyware-probe-case-background/",
+          "type": "news",
+          "supports": "August 2021 limited affidavit by the Solicitor General, offer of a government expert panel, and the committee's composition.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "India bought Pegasus spyware from Israel in 2017: New York Times",
+          "outlet": "Scroll.in",
+          "date": "2022-01-29",
+          "url": "https://scroll.in/latest/1016187/india-bought-pegasus-spyware-from-israel-in-2017-new-york-times",
+          "type": "news",
+          "supports": "Summary of the NYT report on a $2 billion package; government has not said if it bought Pegasus and called earlier reports conspiracies.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Manohar Lal Sharma vs Union of India (Pegasus judgment, 27 October 2021)",
+          "outlet": "Supreme Court of India (via Indian Kanoon)",
+          "date": "2021-10-27",
+          "url": "https://indiankanoon.org/doc/39021018/",
+          "type": "court",
+          "supports": "Records the Union's 16 August 2021 limited affidavit; calls its denial omnibus and vague; says national security gives the State no free pass; appoints a committee under Justice R V Raveendran.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Pegasus case: Defence ministry has 'not had any transaction with NSO Group', says Centre",
+          "outlet": "Scroll",
+          "date": "2021-08-09",
+          "url": "https://scroll.in/latest/1002445/scroll_in",
+          "type": "news",
+          "supports": "\"not had any transaction with NSO Group Technologies\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=RXlc_uFxVZY",
+          "thumb": "https://i.ytimg.com/vi/RXlc_uFxVZY/hqdefault.jpg",
+          "caption": "The Wire explainer on how ministers, politicians and journalists in India were spied on, July 2021.",
+          "credit": "The Wire",
+          "sourcePage": "https://www.youtube.com/watch?v=RXlc_uFxVZY"
+        },
+        {
+          "type": "document",
+          "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1736803",
+          "caption": "IT Minister's statement in the Lok Sabha on the Pegasus reports, 19 July 2021.",
+          "credit": "Press Information Bureau / Ministry of Electronics and IT"
+        }
+      ],
+      "links": [
+        {
+          "to": "pegasus-supreme-court-committee-no-cooperation",
+          "why": "What the Supreme Court's committee then found."
+        },
+        {
+          "to": "apple-threat-notifications-2023-opposition-journalists",
+          "why": "Later wave of warnings to the same kind of targets."
+        },
+        {
+          "to": "c-nso-group",
+          "why": "Maker of Pegasus."
+        }
+      ],
+      "tags": [
+        "pegasus",
+        "nso",
+        "surveillance",
+        "journalists",
+        "israel",
+        "new-york-times"
+      ]
+    },
+    {
+      "id": "pegasus-supreme-court-committee-no-cooperation",
+      "chapter": "spy-deals",
+      "headline": "Pegasus panel: malware on 5 of 29 phones, Centre did not cooperate",
+      "dek": "The Supreme Court appointed a technical committee in October 2021, rejecting the Union's offer of its own expert committee and saying the State gets no \"free pass\" on national security. In August 2022 the committee reported malware on five of 29 phones and said it was not clear whether it was Pegasus. In April 2025 the court said security parts of the report will not be disclosed.",
+      "dateStart": "2021-10",
+      "dateEnd": "2025-04",
+      "where": "National",
+      "evidence": "court",
+      "outcome": "buried",
+      "outcomeText": "Sealed under a 2022 order. No later court order found in sources checked.",
+      "whatHappened": [
+        {
+          "text": "On 27 October 2021 a bench led by CJI N V Ramana held that the State gets no free pass by invoking national security. It named a committee under Justice R V Raveendran, rejecting the Centre's offer to pick experts.",
+          "sources": [
+            "s5",
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The committee heard evidence and reported to the court in 2022. Scroll reported the report at the 25 August 2022 hearing.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "On 25 August 2022 the court-appointed committee told the court that malware was found on five of 29 phones it examined. It said it was not clear whether the malware was Pegasus. It also said the Centre did not cooperate.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "CJI N V Ramana said in open court that the reports would be uploaded, with the committee's report redacted. The order that was uploaded kept both in sealed covers.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "On 29 April 2025 a bench led by Justice Surya Kant said security details of the sealed report will not be disclosed. Parts on individuals may be shared. Justice Kant said the issue is against whom spyware is used.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Solicitor General Tushar Mehta told the court that portions affecting national security cannot be disclosed. He also said \"Terrorists cannot claim privacy rights.\"",
+          "sources": [
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Union argued that disclosing facts would harm national security and offered to appoint its own expert panel. In April 2025 Solicitor General Tushar Mehta said security portions cannot be disclosed and it was unclear whether people asked to submit devices had done so.",
+        "sources": [
+          "s2",
+          "s4"
+        ]
+      },
+      "verdict": "The committee found malware on five of 29 phones and could not say it was Pegasus. The Centre has not said whether it owns Pegasus, and the report stays sealed.",
+      "timeline": [
+        {
+          "date": "2021-10-27",
+          "kind": "verdict",
+          "text": "Supreme Court appoints Justice Raveendran's technical committee.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-08-25",
+          "kind": "report",
+          "text": "Committee reports malware on 5 of 29 phones; Centre did not cooperate.",
+          "source": "s3"
+        },
+        {
+          "date": "2025-04-29",
+          "kind": "verdict",
+          "text": "Court says security parts of the sealed report stay secret.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "i-supreme-court",
+        "p-tushar-mehta",
+        "c-nso-group"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Supreme Court constitutes independent expert committee to probe Pegasus snooping allegations",
+          "outlet": "LiveLaw",
+          "date": "2021-10-27",
+          "url": "https://www.livelaw.in/amp/top-stories/pegasus-spyware-supreme-court-judgment-technical-committee-184404",
+          "type": "news",
+          "supports": "27 October 2021 order: national security is no blanket shield; committee under Justice Raveendran.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Manohar Lal Sharma v. Union of India: Pegasus spyware probe case background",
+          "outlet": "Supreme Court Observer",
+          "date": "2021-10-27",
+          "url": "https://www.scobserver.in/cases/manohar-lal-sharma-v-union-of-india-pegasus-spyware-probe-case-background/",
+          "type": "news",
+          "supports": "Committee's members, timeline of hearings and the Union's offer of its own panel.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Pegasus: Malware found on five phones but evidence is inconclusive, says SC-appointed panel",
+          "outlet": "Scroll.in",
+          "date": "2022-08-25",
+          "url": "https://scroll.in/latest/1031257/pegasus-not-found-on-29-mobile-phones-examined-during-inquiry-says-sc-appointed-panel",
+          "type": "news",
+          "supports": "Malware on 5 of 29 phones, Pegasus not established, Centre did not cooperate, as noted by CJI Ramana's bench.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Nothing wrong in country using spyware for security; question is against whom it's used: Supreme Court in Pegasus case",
+          "outlet": "LiveLaw",
+          "date": "2025-04-29",
+          "url": "https://www.livelaw.in/amp/top-stories/supreme-court-pegasus-spyware-judicial-probe-into-illegal-surveillance-290684",
+          "type": "news",
+          "supports": "29 April 2025 hearing: report sealed, security parts not to be disclosed, Mehta's submissions, next date 30 July 2025.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Manohar Lal Sharma vs Union of India (Pegasus judgment, 27 October 2021)",
+          "outlet": "Supreme Court of India (via Indian Kanoon)",
+          "date": "2021-10-27",
+          "url": "https://indiankanoon.org/doc/39021018/",
+          "type": "court",
+          "supports": "Court appoints technical committee overseen by Justice R V Raveendran; rejects the Centre's offer to pick experts; says the State gets no free pass on national security.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "SC keeps Pegasus report in sealed cover despite CJI's oral note on uploading parts of it",
+          "outlet": "The Wire",
+          "date": "2022-08-26",
+          "url": "https://m.thewire.in/article/law/pegasus-technical-committee-supreme-court-ramana",
+          "type": "news",
+          "supports": "CJI said in open court the reports would be uploaded; the order that was uploaded kept both sealed.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s20",
+          "title": "Nothing wrong in country using spyware: Supreme Court on Pegasus row",
+          "outlet": "Business Standard",
+          "date": "2025-04-29",
+          "url": "https://www.business-standard.com/india-news/supreme-court-says-technical-report-on-pegasus-will-not-be-made-public-125042900434_1.html",
+          "type": "news",
+          "supports": "\"The Supreme Court on Tuesday said the report of the technical panel on the Pegasus case will not be made public\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=RXlc_uFxVZY",
+          "thumb": "https://i.ytimg.com/vi/RXlc_uFxVZY/hqdefault.jpg",
+          "caption": "The Wire explainer on the Pegasus revelations that led to the Supreme Court case.",
+          "credit": "The Wire",
+          "sourcePage": "https://www.youtube.com/watch?v=RXlc_uFxVZY"
+        },
+        {
+          "type": "document",
+          "url": "https://indiankanoon.org/doc/39021018/",
+          "caption": "Supreme Court judgment of 27 October 2021 appointing the Pegasus technical committee.",
+          "credit": "Supreme Court of India via Indian Kanoon",
+          "sourcePage": "https://indiankanoon.org/doc/39021018/"
+        }
+      ],
+      "links": [
+        {
+          "to": "pegasus-indian-targets-govt-never-said-if-bought",
+          "why": "The revelations that led to this case."
+        },
+        {
+          "to": "i-supreme-court",
+          "why": "Appointed the committee and holds its report."
+        }
+      ],
+      "tags": [
+        "pegasus",
+        "supreme-court",
+        "technical-committee",
+        "sealed-cover",
+        "surveillance"
+      ]
+    },
+    {
+      "id": "apple-threat-notifications-2023-opposition-journalists",
+      "chapter": "spy-deals",
+      "headline": "Apple warned Indian opposition MPs of 'state-sponsored' attacks; officials reportedly pressed Apple",
+      "dek": "On 31 October 2023 Apple sent threat notifications to opposition MPs and journalists in India. The IT Minister called Apple's information vague. The Washington Post reported in December 2023 that officials pushed Apple to soften the political impact.",
+      "dateStart": "2023-10",
+      "dateEnd": "2023-12",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Govt said it would investigate. No public result found.",
+      "whatHappened": [
+        {
+          "text": "Apple notified Shashi Tharoor, Sitaram Yechury, Mahua Moitra, Asaduddin Owaisi, Priyanka Chaturvedi, Akhilesh Yadav, Raghav Chadha, Pawan Khera and others. Journalists including Siddharth Varadarajan also received alerts. The BJP's Piyush Goyal reportedly got one too.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The alert said a \"state-sponsored attacker\" may be targeting the device, and could be a false alarm. Apple later said it does not attribute the alerts to any specific attacker. It did not rule out Indian government involvement.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "IT Minister Ashwini Vaishnaw called Apple's information \"vague and non-specific\", blamed \"compulsive critics\", and said the government would investigate and had asked Apple to join.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "CERT-In, India's cyber emergency agency, was reported to be probing the alerts, and Apple was sent a notice to cooperate. Apple's security team met CERT-In in early December, with no outcome reported.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "The Washington Post reported in December 2023 that Indian officials asked Apple to soften the political impact of the alerts and to offer alternative explanations. Officials reportedly summoned an Apple security expert from outside India to Delhi.",
+          "sources": [
+            "s2"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Vaishnaw said Apple's information was vague and non-specific, that Apple itself said some alerts may be false alarms, and that alerts went to people in 150 countries. He said the government would investigate and asked Apple to join with accurate information. The BJP noted that one of its own MPs, Piyush Goyal, also reportedly got an alert. Apple said it does not attribute the notifications to any specific state-sponsored attacker.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "Apple warned opposition leaders and journalists of \"state-sponsored attackers\", then said it did not attribute the alerts to any attacker and did not rule out Indian government involvement. The Washington Post reported that officials asked Apple to soften the impact.",
+      "timeline": [
+        {
+          "date": "2023-10-31",
+          "kind": "event",
+          "text": "Opposition MPs and journalists post Apple threat notifications.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-10-31",
+          "kind": "denial",
+          "text": "Vaishnaw calls Apple's information vague, says government will investigate.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-11-02",
+          "kind": "probe",
+          "text": "CERT-In probe reported; Apple asked to cooperate.",
+          "source": "s3"
+        },
+        {
+          "date": "2023-12-08",
+          "kind": "probe",
+          "text": "Apple's security team meets CERT-In; no outcome reported.",
+          "source": "s4"
+        },
+        {
+          "date": "2023-12-27",
+          "kind": "report",
+          "text": "Washington Post reports officials pressed Apple to soften alerts' impact.",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "p-ashwini-vaishnaw",
+        "c-apple",
+        "p-siddharth-varadarajan"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Apple warns several Opposition leaders 'state-sponsored attackers' may have targeted their phones",
+          "outlet": "Scroll.in",
+          "date": "2023-10-31",
+          "url": "https://scroll.in/latest/1058375/apple-warns-5-opposition-leaders-that-state-sponsored-attackers-may-have-targeted-their-iphones",
+          "type": "news",
+          "supports": "Who got Apple's alerts, Apple's wording and later clarification, and Vaishnaw's response.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Indian officials told Apple to help soften political impact of security alerts, says Washington Post",
+          "outlet": "Scroll.in (summarising The Washington Post)",
+          "date": "2023-12-28",
+          "url": "https://scroll.in/latest/1061294/scroll_in",
+          "type": "news",
+          "supports": "Washington Post report that officials asked Apple for alternative explanations and summoned an Apple security expert to Delhi.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "CERT-In to probe security alert by Apple to politicians, journalists",
+          "outlet": "Medianama",
+          "date": "2023-11-03",
+          "url": "https://www.medianama.com/2023/11/223-cert-in-probe-apple-security-alert-india/",
+          "type": "news",
+          "supports": "CERT-In will probe the alert, and Apple was sent a notice to cooperate (MoneyControl, 2 November).",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        },
+        {
+          "id": "s4",
+          "title": "Apple's cyber security team meets Indian agency over matter of iPhone threat notifications",
+          "outlet": "Business Today",
+          "date": "2023-12-08",
+          "url": "https://www.businesstoday.in/amp/technology/news/story/apples-cyber-security-team-meets-indian-agency-over-matter-of-iphone-threat-notifications-408670-2023-12-08",
+          "type": "news",
+          "supports": "Apple's security team met CERT-In in early December 2023. No outcome reported.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Apple alerts to Opposition MPs: Union government agency begins probe",
+          "outlet": "Scroll",
+          "date": "2023-11-02",
+          "url": "https://scroll.in/latest/1058530/scroll_in",
+          "type": "news",
+          "supports": "\"The Indian Computer Emergency Response Team, or CERT-In, has launched the investigation\"",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "pegasus-indian-targets-govt-never-said-if-bought",
+          "why": "Earlier spyware revelations on similar targets."
+        },
+        {
+          "to": "c-apple",
+          "why": "Sent the notifications."
+        }
+      ],
+      "tags": [
+        "apple",
+        "threat-notification",
+        "surveillance",
+        "opposition",
+        "journalists",
+        "washington-post"
+      ]
+    },
+    {
+      "id": "bhima-koregaon-arsenal-planted-evidence-laptops",
+      "chapter": "spy-deals",
+      "headline": "Arsenal: hacker planted letters on Wilson, Gadling laptops. NIA: 'distortion of facts'.",
+      "dek": "A US forensics firm, Arsenal Consulting, found that the same attacker used NetWire malware to plant incriminating letters on the laptops of Bhima Koregaon accused Rona Wilson and Surendra Gadling, and planted files on Stan Swamy's computer. The NIA rejected the first report. By May 2026 the trial had still not begun.",
+      "dateStart": "2021-02",
+      "dateEnd": "2026-05",
+      "where": "Maharashtra",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Charges not framed as of November 2026. Planting claims untested.",
+      "whatHappened": [
+        {
+          "text": "The Pune Police used letters it found on Rona Wilson's laptop as primary evidence in the chargesheet.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 10 February 2021 Arsenal reported that NetWire malware let an attacker plant at least 10 letters in a hidden folder on Wilson's laptop. ThePrint said this lasted nearly two years. Wilson petitioned the Bombay High Court.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The NIA called the report a \"distortion of facts\". It said the forensic reports cited in the charge sheet came from an accredited laboratory.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 6 July 2021 Arsenal reported that Gadling's laptop was infected from February 2016 and that 14 letters were planted by the same attacker.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 13 December 2022 Scroll reported Arsenal's finding that dozens of files were placed in a hidden folder on Stan Swamy's computer, which police seized in June 2019. The Leaflet said the hacking campaigns began on 19 October 2014.",
+          "sources": [
+            "s6",
+            "s9"
+          ]
+        },
+        {
+          "text": "On 4 May 2026 the Bombay High Court granted Gadling bail after over eight years in custody, noting the trial had not begun. He remains in custody in another case. In November 2026 The Wire reported charges were not framed.",
+          "sources": [
+            "s7",
+            "s8"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The NIA said Arsenal's report was a \"distortion of facts\". It said the forensic reports cited in the charge sheet came from an accredited laboratory.",
+        "sources": [
+          "s2"
+        ]
+      },
+      "verdict": "A US firm reported a hacker's trail on three accused's computers, and the NIA called it a distortion of facts. No trial has tested the findings, and Gadling spent over eight years in custody before his bail.",
+      "timeline": [
+        {
+          "date": "2021-02-10",
+          "kind": "report",
+          "text": "Arsenal says evidence was planted on Rona Wilson's laptop.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-02-10",
+          "kind": "denial",
+          "text": "NIA calls the report a 'distortion of facts'.",
+          "source": "s2"
+        },
+        {
+          "date": "2021-07-06",
+          "kind": "report",
+          "text": "Arsenal reports planted letters on Surendra Gadling's laptop.",
+          "source": "s3"
+        },
+        {
+          "date": "2022-12-13",
+          "kind": "report",
+          "text": "Arsenal reports planted files on Stan Swamy's computer.",
+          "source": "s6"
+        },
+        {
+          "date": "2026-05-04",
+          "kind": "relief",
+          "text": "Bombay High Court grants Gadling bail; trial not begun.",
+          "source": "s7"
+        },
+        {
+          "date": "2026-11-18",
+          "kind": "event",
+          "text": "The Wire: charges still not framed; all 15 co-accused on bail.",
+          "source": "s8"
+        }
+      ],
+      "people": [
+        "p-rona-wilson",
+        "p-surendra-gadling",
+        "p-stan-swamy",
+        "i-nia"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Bhima Koregaon: Key evidence against jailed activists planted using malware, says forensic report",
+          "outlet": "Scroll.in",
+          "date": "2021-02-10",
+          "url": "https://scroll.in/latest/986517/bhima-koregaon-key-evidence-against-accused-activists-was-planted-using-malware-says-report",
+          "type": "news",
+          "supports": "Arsenal's findings on Wilson's laptop: NetWire malware and at least 10 letters in a hidden folder.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Bhima Koregaon suspect's laptop was hacked to plant evidence, US firm claims; NIA rejects it",
+          "outlet": "ThePrint",
+          "date": "2021-02-10",
+          "url": "https://theprint.in/india/bhima-koregaon-suspects-laptop-was-hacked-to-plant-evidence-us-firm-claims-nia-rejects-it/602847",
+          "type": "news",
+          "supports": "NIA spokesperson called the report a distortion of facts; Pune forensic lab found no malware; Wilson petitioned the Bombay High Court.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Bhima Koregaon: Evidence was planted on a second detainee's computer, says forensic report",
+          "outlet": "Scroll.in",
+          "date": "2021-07-06",
+          "url": "https://scroll.in/latest/999459/scroll_in",
+          "type": "news",
+          "supports": "Arsenal found Gadling's device infected with NetWire for nearly two years; same attacker as on Wilson's laptop.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Like Rona Wilson, evidence planted in Bhima Koregaon accused Surendra Gadling's laptop: US firm",
+          "outlet": "ThePrint",
+          "date": "2021-07-06",
+          "url": "https://theprint.in/india/like-rona-wilson-evidence-planted-in-bhima-koregaon-accused-surendra-gadlings-laptop-us-firm/691034/",
+          "type": "news",
+          "supports": "Reports 14 letters planted on Gadling's laptop after a February 2016 infection. Partly blocked copy.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Bhima Koregaon: Hacker planted evidence on Stan Swamy's computer, says forensic report",
+          "outlet": "Scroll.in",
+          "date": "2022-12-13",
+          "url": "https://scroll.in/latest/1039689/scroll_in",
+          "type": "news",
+          "supports": "Arsenal report on Swamy's computer: 24,000 files copied, files planted from July 2017, malware removed on 11 June 2019 before seizure.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Bhima Koregaon trial yet to start: Bombay High Court grants bail to Surendra Gadling after 8 years in jail",
+          "outlet": "Bar & Bench",
+          "date": "2026-05-04",
+          "url": "https://www.barandbench.com/amp/story/news/bhima-koregaon-trial-yet-to-start-bombay-hc-grants-bail-to-surendra-gadling-after-8-years-in-jail",
+          "type": "news",
+          "supports": "Bombay High Court granted Gadling bail on 4 May 2026, noting over eight years in custody and that the trial had not begun.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Five years after Stan Swamy died in custody, Bombay HC disposes of his Elgar Parishad bail plea",
+          "outlet": "The Wire",
+          "date": "2026-11-18",
+          "url": "https://m.thewire.in/article/law/five-years-after-stan-swamy-died-in-custody-bombay-hc-disposes-of-his-elgar-parishad-bail-plea",
+          "type": "news",
+          "supports": "All 15 co-accused out on bail; charges not framed; case at pre-trial stage before the special NIA court in Mumbai.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Incriminating document found in Fr. Stan Swamy's computer 'planted'; similar tampering found in other Bhima Koregaon accused",
+          "outlet": "The Leaflet",
+          "date": "2022-12-14",
+          "url": "https://theleaflet.in/bhima-koregaon/incriminating-document-found-in-fr-stan-swamys-computer-planted-similar-tampering-found-in-other-bhima-koregaon-accused-reports-american-forensic-firm",
+          "type": "news",
+          "supports": "Reports that the hacking campaigns on Swamy's computer began on 19 October 2014, per Arsenal.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "stan-swamy-death-in-custody-sipper",
+          "why": "Swamy's computer was also found to hold planted files."
+        },
+        {
+          "to": "pegasus-indian-targets-govt-never-said-if-bought",
+          "why": "Bhima Koregaon accused also appear on the Pegasus list."
+        },
+        {
+          "to": "i-nia",
+          "why": "Investigating agency."
+        }
+      ],
+      "tags": [
+        "bhima-koregaon",
+        "elgar-parishad",
+        "arsenal-consulting",
+        "planted-evidence",
+        "uapa",
+        "nia"
+      ]
+    },
+    {
+      "id": "stan-swamy-death-in-custody-sipper",
+      "chapter": "spy-deals",
+      "headline": "Stan Swamy waited nearly 50 days for a sipper, died awaiting bail",
+      "dek": "Stan Swamy, an 84-year-old Jesuit priest with Parkinson's disease, was arrested by the NIA on 8 October 2020 in the Bhima Koregaon case. He got a straw and sipper only after almost 50 days. He died on 5 July 2021 with his bail plea pending.",
+      "dateStart": "2020-10",
+      "dateEnd": "2026-11",
+      "where": "Maharashtra",
+      "evidence": "investigation",
+      "outcome": "buried",
+      "outcomeText": "Natural-causes findings stand. NIA says allegations remain. Case pre-trial.",
+      "whatHappened": [
+        {
+          "text": "The NIA arrested Swamy in Ranchi on 8 October 2020 under the UAPA. He was the 16th person arrested in the Bhima Koregaon case.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Swamy asked for a straw and sipper because Parkinson's made holding a glass hard. About 20 days later the NIA said it did not have one. Supporters sent sippers to Taloja jail. It took almost 50 days.",
+          "sources": [
+            "s1",
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "text": "After Bombay High Court intervention, Swamy was admitted to Holy Family Hospital, where he spent over a month. He died there on 5 July 2021, before his bail plea was decided.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "After his death Justice S S Shinde praised Swamy's service in court.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "A magistrate's inquiry and the Maharashtra State Human Rights Commission put the death down to natural causes and found he got timely care. The NIA says charges abate on death and a court cannot declare him innocent.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Reported on 13 December 2025, the Bombay High Court disposed of a plea to expunge an NIA court's observations against Swamy. The NIA said the allegations remain and cannot be expunged.",
+          "sources": [
+            "s3"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The NIA said it had not seized Swamy's straw and sipper. It argued that charges abate on death, that a court cannot declare a dead accused innocent, and that the trial court had already found evidence against him. A magistrate's inquiry and the state rights commission found natural causes and proper medical care.",
+        "sources": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      },
+      "verdict": "An 84-year-old man with Parkinson's spent under nine months in custody, almost 50 days of it without a sipper, and died before his bail plea was decided. A magistrate's inquiry and the state rights commission found natural causes, while the NIA says the allegations remain.",
+      "timeline": [
+        {
+          "date": "2020-10-08",
+          "kind": "arrest",
+          "text": "NIA arrests Stan Swamy in Ranchi under the UAPA.",
+          "source": "s2"
+        },
+        {
+          "date": "2020-11",
+          "kind": "event",
+          "text": "Swamy asks for a straw and sipper; NIA later says it has none.",
+          "source": "s1"
+        },
+        {
+          "date": "2021",
+          "kind": "event",
+          "text": "Admitted to Holy Family Hospital after Bombay HC intervention.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-07-05",
+          "kind": "event",
+          "text": "Stan Swamy dies in hospital, bail plea pending.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-12-13",
+          "kind": "verdict",
+          "text": "Organiser reports High Court disposed of plea to expunge NIA observations.",
+          "source": "s3"
+        },
+        {
+          "date": "2026-11-18",
+          "kind": "verdict",
+          "text": "Bombay HC formally closes Swamy's bail writ petition.",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "p-stan-swamy",
+        "i-nia",
+        "i-bombay-high-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "No straws, no bail, no justice: remembering Stan Swamy who died in custody",
+          "outlet": "LiveLaw",
+          "date": "2021-07-06",
+          "url": "https://www.livelaw.in/amp/columns/no-straws-no-bail-no-justice-remembering-stan-swamy-who-died-in-custody-203028",
+          "type": "news",
+          "supports": "Arrest, the straw and sipper plea, NIA reply, hospital admission, death on 5 July 2021, and Justice Shinde's praise after death.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Five years after Stan Swamy died in custody, Bombay HC disposes of his Elgar Parishad bail plea",
+          "outlet": "The Wire",
+          "date": "2026-11-18",
+          "url": "https://m.thewire.in/article/law/five-years-after-stan-swamy-died-in-custody-bombay-hc-disposes-of-his-elgar-parishad-bail-plea",
+          "type": "news",
+          "supports": "Magistrate inquiry and state rights commission found natural causes; NIA's stance on abatement; almost 50 days for a sipper; 16th arrest.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Bhima Koregaon case: Bombay HC disposes petition seeking to expunge NIA court observation against Stan Swamy",
+          "outlet": "Organiser",
+          "date": "2025-12-13",
+          "url": "https://organiser.org/2025/12/13/330105/bharat/bombay-high-court-disposes-petition-seeking-to-expunge-nia-court-observation-against-stan-swamy-in-bhima-koregaon-case/",
+          "type": "news",
+          "supports": "11 December 2025 Bombay High Court order on the Mascarenhas plea; liberty to challenge the magisterial inquiry report. Outlet is pro-government; facts match court order.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "After 20 Days, NIA Says It Doesn't Have Stan Swamy's Sipper and Straw",
+          "outlet": "The Wire",
+          "date": "2020-11-26",
+          "url": "https://thewire.in/rights/stan-swamy-straw-sipper-nia-elgar-parishad",
+          "type": "news",
+          "supports": "Dates the NIA's reply that it did not have the sipper and straw to about 20 days after the request.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Stan_Swamy_(2010).jpg?width=640",
+          "caption": "Stan Swamy in 2010.",
+          "credit": "Wikimedia Commons / Khetfield59 / CC BY-SA 4.0",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Stan_Swamy_(2010).jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "bhima-koregaon-arsenal-planted-evidence-laptops",
+          "why": "Forensic report says files were planted on his computer."
+        },
+        {
+          "to": "i-nia",
+          "why": "Arrested him and opposed bail."
+        }
+      ],
+      "tags": [
+        "stan-swamy",
+        "bhima-koregaon",
+        "custodial-death",
+        "uapa",
+        "nia",
+        "parkinsons"
+      ]
+    },
+    {
+      "id": "sanchar-saathi-preinstall-order-withdrawn",
+      "chapter": "spy-deals",
+      "headline": "Govt ordered Sanchar Saathi on every new phone, withdrew it in days",
+      "dek": "On 28 November 2025 the Department of Telecommunications told phone makers to pre-install its Sanchar Saathi app on all new phones, with functions that could not be disabled. After criticism and Apple's reported refusal, the government withdrew the order on 3 December 2025.",
+      "dateStart": "2025-11-28",
+      "dateEnd": "2025-12-03",
+      "where": "National",
+      "evidence": "official-data",
+      "outcome": "partial-action",
+      "outcomeText": "Order withdrawn on 3 December 2025. Government says the app stays voluntary.",
+      "whatHappened": [
+        {
+          "text": "On 28 November 2025 the Department of Telecommunications ordered pre-installation within 90 days on new phones made or imported for India. Makers were asked to make an endeavour to push it to phones already on sale through software updates.",
+          "sources": [
+            "s1",
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "text": "Reuters first reported the order on 1 December. The Wire reported on 2 December that the official notification had not been withdrawn.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "The order said the app's functions must not be \"disabled or restricted\". The Internet Freedom Foundation called it a deeply worrying expansion of executive control. Priyanka Gandhi called it a \"snooping\" app.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 2 December Telecom Minister Jyotiraditya Scindia said users could delete the app, which conflicted with the order's text. He told Parliament that snooping was neither possible nor would happen through the app.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Apple reportedly said it would not comply, citing privacy and security. On 3 December the ministry withdrew the order, citing the app's \"increasing acceptance\". TechCrunch reported that no formal notice reflecting the withdrawal had yet been issued.",
+          "sources": [
+            "s1",
+            "s2",
+            "s3",
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The government said Sanchar Saathi protects citizens from cyber fraud and misuse of phone IMEI numbers, that the Telecom Cyber Security Rules allow such mechanisms, and that snooping was not possible through it. After the reversal it said the app's acceptance was rising, pre-installation was no longer needed, and citizens can remove the app whenever they want.",
+        "sources": [
+          "s1",
+          "s2",
+          "s4"
+        ]
+      },
+      "verdict": "The government tried to put an app on every new phone with an order that said it could not be disabled. It dropped the order within five days after criticism and a reported refusal by Apple.",
+      "timeline": [
+        {
+          "date": "2025-11-28",
+          "kind": "law",
+          "text": "DoT orders pre-installation of Sanchar Saathi within 90 days.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-12-01",
+          "kind": "event",
+          "text": "Order circulates publicly; ministry says users cannot disable the app.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-12-02",
+          "kind": "statement",
+          "text": "Scindia says users can delete the app.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-12-03",
+          "kind": "relief",
+          "text": "Government withdraws the pre-installation mandate.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "p-jyotiraditya-scindia",
+        "c-apple",
+        "i-dot"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Centre revokes order on mandatory preloading of state-owned web safety app after pushback",
+          "outlet": "Scroll.in",
+          "date": "2025-12-03",
+          "url": "https://scroll.in/latest/1088981/scroll_in",
+          "type": "news",
+          "supports": "Order of 28 November, 'cannot be disabled or restricted', Scindia's statements, and the 3 December revocation.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Why did India order smartphone makers to install a government app?",
+          "outlet": "Al Jazeera",
+          "date": "2025-12-03",
+          "url": "https://www.aljazeera.com/news/2025/12/3/why-did-india-order-smartphone-makers-to-install-a-government-app",
+          "type": "international",
+          "supports": "90-day deadline, criticism by IFF, Priyanka Gandhi and SFLC, Apple's reported refusal, and the government's defence.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "After intense backlash, India pulls mandate to pre-install government app on smartphones",
+          "outlet": "TechCrunch",
+          "date": "2025-12-03",
+          "url": "https://techcrunch.com/2025/12/03/after-intense-backlash-india-pulls-mandate-to-pre-install-government-app-on-smartphones/",
+          "type": "news",
+          "supports": "Ministry cited the app's 'increasing acceptance'; app voluntary; IFF awaits the legal order; Apple did not join the working group.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Govt drops plan for mandatory pre-installation of Sanchar Saathi app",
+          "outlet": "All India Radio News (Prasar Bharati), carrying a Ministry of Communications statement",
+          "date": "2025-12-03",
+          "url": "https://www.newsonair.gov.in/govt-drops-plan-for-mandatory-pre-installation-of-sanchar-saathi-app",
+          "type": "govt",
+          "supports": "Government will no longer require manufacturers to pre-install the app; ministry cites 1.4 crore downloads and rising acceptance; app stays voluntary.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "DoT directions for pre-installation of Sanchar Saathi app (dated 28.11.2025)",
+          "outlet": "Department of Telecommunications",
+          "date": "2025-11-28",
+          "url": "https://www.dot.gov.in/static/uploads/2025/12/4ab04bf524b6c4ab3b7637fc3e1b4902.pdf",
+          "type": "govt",
+          "supports": "The 90-day pre-install direction, the not disabled or restricted wording, and the endeavour-based software update clause.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Govt directs phone makers to install its cybersecurity app, ensure no removal",
+          "outlet": "The Wire",
+          "date": "2025-12-02",
+          "url": "https://m.thewire.in/article/government/smartphone-sanchar-saathi-cybersecurity-app-mandatory-telecom-cyber-fraud",
+          "type": "news",
+          "supports": "Reuters first reported the order on 1 December. The official notification had not been withdrawn as of 2 December.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.dot.gov.in/static/uploads/2025/12/4ab04bf524b6c4ab3b7637fc3e1b4902.pdf",
+          "caption": "DoT directions of 28 November 2025 ordering pre-installation of the Sanchar Saathi app",
+          "credit": "Department of Telecommunications"
+        }
+      ],
+      "links": [
+        {
+          "to": "apple-threat-notifications-2023-opposition-journalists",
+          "why": "Another clash between the government and Apple over phone privacy."
+        },
+        {
+          "to": "c-apple",
+          "why": "Reportedly refused to comply."
+        }
+      ],
+      "tags": [
+        "sanchar-saathi",
+        "preinstall",
+        "surveillance-fears",
+        "apple",
+        "dot",
+        "privacy"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "p-narendra-modi",
+      "name": "Narendra Modi",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Prime Minister of India since May 2014 and BJP leader.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/The_official_portrait_of_Shri_Narendra_Modi,_the_Prime_Minister_of_the_Republic_of_India.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Prime Minister's Office / GODL-India"
+    },
+    {
+      "id": "p-manohar-parrikar",
+      "name": "Manohar Parrikar",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Defence Minister from November 2014 to March 2017; chaired the DAC that approved the Rafale changes. Died in 2019.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Manohar_Parrikar_(cropped).jpg?width=640",
+      "photoCredit": "Wikimedia Commons"
+    },
+    {
+      "id": "p-nirmala-sitharaman",
+      "name": "Nirmala Sitharaman",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Defence Minister 2017 to 2019 and later Finance Minister; defended the Rafale deal."
+    },
+    {
+      "id": "p-ashwini-vaishnaw",
+      "name": "Ashwini Vaishnaw",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Union IT Minister since July 2021; rejected the Pegasus and Apple alert reports."
+    },
+    {
+      "id": "p-jyotiraditya-scindia",
+      "name": "Jyotiraditya Scindia",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Union Communications Minister; defended then withdrew the Sanchar Saathi order."
+    },
+    {
+      "id": "p-tushar-mehta",
+      "name": "Tushar Mehta",
+      "type": "person",
+      "role": "Solicitor General of India; argued for the Centre in the Pegasus case."
+    },
+    {
+      "id": "p-sushen-gupta",
+      "name": "Sushen Gupta",
+      "type": "person",
+      "role": "Defence middleman; accused in the AgustaWestland case; named by Mediapart as a Dassault and Thales agent."
+    },
+    {
+      "id": "p-francois-hollande",
+      "name": "Francois Hollande",
+      "type": "person",
+      "role": "French President when the Rafale deal was signed in 2016."
+    },
+    {
+      "id": "p-siddharth-varadarajan",
+      "name": "Siddharth Varadarajan",
+      "type": "person",
+      "role": "Founding editor of The Wire; his phone was found hacked with Pegasus and he got an Apple alert."
+    },
+    {
+      "id": "p-stan-swamy",
+      "name": "Stan Swamy",
+      "type": "person",
+      "role": "Jesuit priest and tribal rights activist; arrested in October 2020; died in custody in July 2021.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Stan_Swamy_(2010).jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Khetfield59 / CC BY-SA 4.0"
+    },
+    {
+      "id": "p-rona-wilson",
+      "name": "Rona Wilson",
+      "type": "person",
+      "role": "Bhima Koregaon accused; Arsenal says evidence was planted on his laptop. Granted bail in January 2025."
+    },
+    {
+      "id": "p-surendra-gadling",
+      "name": "Surendra Gadling",
+      "type": "person",
+      "role": "Lawyer and Bhima Koregaon accused; Arsenal says evidence was planted on his laptop. Bail granted in May 2026."
+    },
+    {
+      "id": "c-dassault",
+      "name": "Dassault Aviation",
+      "type": "company",
+      "role": "French maker of the Rafale; seller of 36 jets to India in 2016."
+    },
+    {
+      "id": "c-thales",
+      "name": "Thales",
+      "type": "company",
+      "role": "French defence group, co-owned with the French state; named by Mediapart as a payer of Sushen Gupta."
+    },
+    {
+      "id": "c-hal",
+      "name": "Hindustan Aeronautics Limited (HAL)",
+      "type": "company",
+      "role": "State-owned aircraft maker that was to build most of the 126 Rafales."
+    },
+    {
+      "id": "c-nso-group",
+      "name": "NSO Group",
+      "type": "company",
+      "role": "Israeli maker of Pegasus spyware."
+    },
+    {
+      "id": "c-apple",
+      "name": "Apple",
+      "type": "company",
+      "role": "US phone maker that sent threat notifications in 2023 and reportedly refused the Sanchar Saathi mandate."
+    },
+    {
+      "id": "i-pmo",
+      "name": "Prime Minister's Office",
+      "type": "institution",
+      "role": "Office of the Prime Minister; held parallel Rafale talks with France per MoD note."
+    },
+    {
+      "id": "i-defence-ministry",
+      "name": "Ministry of Defence",
+      "type": "institution",
+      "role": "Union ministry that negotiated and signed the Rafale deal."
+    },
+    {
+      "id": "i-cag",
+      "name": "Comptroller and Auditor General",
+      "type": "institution",
+      "role": "India's national auditor; audited the Rafale deal in 2019."
+    },
+    {
+      "id": "i-supreme-court",
+      "name": "Supreme Court of India",
+      "type": "institution",
+      "role": "Top court; heard the Rafale and Pegasus petitions."
+    },
+    {
+      "id": "i-bombay-high-court",
+      "name": "Bombay High Court",
+      "type": "institution",
+      "role": "High court handling Bhima Koregaon bail and Stan Swamy matters."
+    },
+    {
+      "id": "i-cbi",
+      "name": "Central Bureau of Investigation",
+      "type": "agency",
+      "role": "Federal police agency."
+    },
+    {
+      "id": "i-ed",
+      "name": "Enforcement Directorate",
+      "type": "agency",
+      "role": "Financial crime agency; arrested Sushen Gupta in March 2019."
+    },
+    {
+      "id": "i-nia",
+      "name": "National Investigation Agency",
+      "type": "agency",
+      "role": "Counter-terror agency that took over the Bhima Koregaon case in January 2020."
+    },
+    {
+      "id": "i-dot",
+      "name": "Department of Telecommunications",
+      "type": "agency",
+      "role": "Union department that issued the Sanchar Saathi pre-installation order."
+    },
+    {
+      "id": "m-the-hindu",
+      "name": "The Hindu",
+      "type": "media",
+      "role": "Newspaper that published N. Ram's 2019 Rafale reports."
+    },
+    {
+      "id": "m-mediapart",
+      "name": "Mediapart",
+      "type": "media",
+      "role": "French investigative outlet behind the 2021 Rafale Papers."
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "The 36-jet price per aircraft was far higher than the 126-jet offer (per-aircraft price questions).",
+      "whatWasFound": "The opened CAG coverage says the 36-jet deal was 2.86 per cent cheaper than the 2007 offer and prices were redacted; no per-aircraft figure is confirmed.",
+      "sources": [
+        "https://www.humanrightsinitiative.org/download/C&AG-AirForce-CapitalAcq-PerfAudit-Report3-2019.pdf"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "The Bombay High Court's ruling on Rona Wilson's 2021 petition to quash proceedings using the Arsenal report.",
+      "whatWasFound": "No ruling on the quashing petition was found; the opened Bar and Bench report covers only the NIA's 2021 argument that the Arsenal report cannot be used to quash.",
+      "sources": [
+        "https://theprint.in/india/bhima-koregaon-suspects-laptop-was-hacked-to-plant-evidence-us-firm-claims-nia-rejects-it/602847"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Pegasus SC committee hearing dates (Dec 2021 to Feb 2022) and July 2022 report submission",
+      "whatWasFound": "The opened SC Observer page did not state the hearing dates or the report submission date; search snippets alone do not count.",
+      "sources": [
+        "https://scroll.in/latest/1031257/pegasus-not-found-on-29-mobile-phones-examined-during-inquiry-says-sc-appointed-panel"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Bhima Koregaon NIA takeover in January 2020; 22-month compromise; 24,000 files; 11 June 2019 malware removal; lab found no malware; 22 July 2017 simultaneous access",
+      "whatWasFound": "The opened Register article covers the Arsenal planted-evidence findings only; it has none of the NIA takeover, compromise, file-count or malware-removal dates.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Stan Swamy 6 Nov 2020 sipper request date; 29 May 2021 HC transfer order; NIA objection and withdrawal of Justice Shinde remarks; 11 Dec 2025 order as infructuous",
+      "whatWasFound": "The ThePrint page was blocked by a bot check and returned no text, and no fetched page confirmed these dates or orders.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Mediapart: Thales payments, inflated IT contracts, 14 June 2021 probe date, 28 Nov 2022 request date, eight-month stall, Oct 2018 agency knowledge, 26 Mar 2019 arrest",
+      "whatWasFound": "The opened PTI copy of the Mediapart story confirms payments and no probe, but none of the listed dates, inflated contracts or arrest date appear in it.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Pegasus: NSO and government denial quotes, five named journalists, Supreme Court judge target, 2017 Modi visit date",
+      "whatWasFound": "The opened CJR article has no NSO denial quote, no five-journalist list, no judge target and no 2017 visit date.",
+      "sources": [],
+      "status": "dropped"
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "rafale-mediapart-sushen-gupta-french-probe",
+      "lead": "French judges asked to attend a search at Dassault Reliance Aerospace Limited, the Dassault-Anil Ambani offset joint venture (r10 ambani-cronies)."
+    },
+    {
+      "from": "rafale-pmo-parallel-talks-anti-corruption-clauses-waived",
+      "lead": "Offset partner selection: the Supreme Court judgment records the Reliance offset dispute; Anil Ambani angle belongs to r10."
+    },
+    {
+      "from": "pegasus-indian-targets-govt-never-said-if-bought",
+      "lead": "Pegasus list names Ashok Lavasa, Alok Verma, Abhishek Banerjee and Prashant Kishor (r17 elections, r05 agency-others)."
+    },
+    {
+      "from": "apple-threat-notifications-2023-opposition-journalists",
+      "lead": "Alerts went to journalists including The Wire's Siddharth Varadarajan (r20 muzzled)."
+    },
+    {
+      "from": "bhima-koregaon-arsenal-planted-evidence-laptops",
+      "lead": "UAPA and NIA use against activists and critics, bail denied for years (r04/r05 agency-raj)."
+    },
+    {
+      "from": "stan-swamy-death-in-custody-sipper",
+      "lead": "Custodial deaths and long UAPA detention without trial (agency-raj chapter)."
+    },
+    {
+      "from": "sanchar-saathi-preinstall-order-withdrawn",
+      "lead": "Digital privacy and DPDP Act exemptions for the state (r20 muzzled / surveillance)."
+    }
+  ]
+}

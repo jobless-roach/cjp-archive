@@ -1,0 +1,2173 @@
+{
+  "agent": "r03-deals",
+  "generatedAt": "2026-12-08",
+  "cases": [
+    {
+      "id": "rjd-mps-delimitation-vote-lalu-cases",
+      "chapter": "deals",
+      "headline": "Three RJD MPs backed delimitation Bill. Lalu's charge framing was deferred.",
+      "dek": "On 1 December 2026, Lok Sabha records showed three of RJD's four MPs voting for the Delimitation Bill against the party whip. Prashant Kishor alleges a deal with the BJP, and no record shows one. On 4 December a court deferred Lalu's money-laundering charge framing at his lawyers' request, a procedural delay.",
+      "dateStart": "2026-11-26",
+      "dateEnd": "2026-12-07",
+      "where": "National, Bihar",
+      "evidence": "allegation",
+      "outcome": "pending",
+      "outcomeText": "Deal claim unproven. Court deferred Lalu's charge framing to 21 December, at his request.",
+      "whatHappened": [
+        {
+          "text": "The government introduced the Delimitation (Second) Bill on 30 November 2026. The Lok Sabha passed it on 1 December, 363 to 166. It creates a new commission to redraw seats and raises House strength by 50 percent.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Records released on 2 December list RJD's Misa Bharti, Surendra Prasad Yadav and Abhay Kumar Sinha as voting Aye, against the party whip. Sudhakar Singh voted No. Tejashwi Yadav said all four opposed it. Bharti denied backing it.",
+          "sources": [
+            "s2",
+            "s3",
+            "s11"
+          ]
+        },
+        {
+          "text": "The Rajya Sabha passed the Bill on 3 December, 177 to 65. Open magazine reports all three RJD Rajya Sabha members voted against. Two unnamed Patna party leaders told Open that leaders told all MPs except Manoj Jha to vote for it.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 30 November, before the vote, Prashant Kishor alleged many parties stay silent for fear of the ED or CBI, and that money may have changed hands. On 3 December he alleged Tejashwi Yadav struck a deal with Amit Shah. The reports cited here give no documents for either claim.",
+          "sources": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "text": "Hindustan Times, cited by Business Today, reported Lalu Prasad was upset with Tejashwi over the vote and hinted at strict action against the three MPs, including his daughter Misa Bharti.",
+          "sources": [
+            "s7"
+          ]
+        },
+        {
+          "text": "On 26 November, five days before the vote, the Delhi High Court upheld charges against Lalu, Rabri Devi and Tejashwi in the IRCTC hotels case. On 4 December the Rouse Avenue court deferred PMLA charge framing at Lalu's lawyers' request, citing his pending High Court challenge.",
+          "sources": [
+            "s12",
+            "s8"
+          ]
+        },
+        {
+          "text": "On 14 July 2026, months before the Bill, the Supreme Court declined to disturb the suspension of Lalu's Deoghar fodder-scam sentence. The petition was Jharkhand's, filed against a 2019 High Court order.",
+          "sources": [
+            "s10"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Tejashwi Yadav said all four Lok Sabha MPs opposed the Bill and the party opposed it in both Houses. He said: \"When the truth is on our side, what is there to worry about?\" Misa Bharti shared a ballot photo to back her denial and later deleted the post.",
+        "sources": [
+          "s3",
+          "s6",
+          "s11",
+          "s2"
+        ]
+      },
+      "verdict": "Three RJD MPs are on the Lok Sabha record voting for a Bill their party had whipped against, and the party denies it. A deal is Prashant Kishor's allegation. Lalu's charges stand in the IRCTC case, and his PMLA charge framing was deferred to 21 December.",
+      "timeline": [
+        {
+          "date": "2026-04-17",
+          "kind": "event",
+          "text": "Lok Sabha defeats the earlier delimitation amendment, 298 to 230.",
+          "source": "s9"
+        },
+        {
+          "date": "2026-07-14",
+          "kind": "verdict",
+          "text": "Supreme Court leaves Lalu's Deoghar fodder-scam sentence suspension undisturbed.",
+          "source": "s10"
+        },
+        {
+          "date": "2026-11-26",
+          "kind": "verdict",
+          "text": "Delhi High Court upholds charges against Lalu family in IRCTC hotels case.",
+          "source": "s12"
+        },
+        {
+          "date": "2026-11-30",
+          "kind": "statement",
+          "text": "Kishor alleges parties fear ED or CBI; says money may have moved.",
+          "source": "s5"
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "law",
+          "text": "Lok Sabha passes Delimitation Bill 363 to 166; three RJD MPs recorded Aye.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "law",
+          "text": "Rajya Sabha passes the Bill, 177 to 65.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "statement",
+          "text": "Kishor alleges Tejashwi Yadav made a deal with Amit Shah.",
+          "source": "s6"
+        },
+        {
+          "date": "2026-12-04",
+          "kind": "event",
+          "text": "Court defers PMLA charge framing on Lalu's request; next date 21 December.",
+          "source": "s8"
+        }
+      ],
+      "people": [
+        "p-lalu-prasad-yadav",
+        "p-tejashwi-yadav",
+        "p-misa-bharti",
+        "p-prashant-kishor",
+        "p-amit-shah",
+        "party-rjd",
+        "party-bjp",
+        "i-ed",
+        "i-cbi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Top Legal Developments [30 Nov - 6 Dec 2026]",
+          "outlet": "SCC Online",
+          "date": "2026-12-07",
+          "url": "https://www.scconline.com/blog/post/2026/12/07/weekly-legal-developments-india-30-nov-6-dec-2026/",
+          "type": "news",
+          "supports": "Bill introduced 30 November, passed Lok Sabha 1 December 363-166; Delhi High Court upheld IRCTC charges against Lalu family on 26 November 2026.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "RJD's Misa Bharati, TMC's Kirti Azad among opposition MPs who backed Delimitation Bill, Lok Sabha records show",
+          "outlet": "Onmanorama",
+          "date": "2026-12-02",
+          "url": "https://www.onmanorama.com/news/india/2026/12/02/tmc-kirti-azad-rjd-misa-bharati-among-opposition-mps-who-backed-delimitation-bill.html",
+          "type": "news",
+          "supports": "Lok Sabha Secretariat records name three RJD MPs among nine non-NDA MPs voting Aye on the Constitution Amendment Bill.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Delimitation vote exposes cracks in RJD's anti-BJP unity, Yadav family",
+          "outlet": "National Herald",
+          "date": "2026-12-02",
+          "url": "https://www.nationalheraldindia.com/politics/rjd-mps-vote-for-delimitation-bill-yadav-family-rift-tejashwi-misa-bharti-rohini-acharya",
+          "type": "news",
+          "supports": "RJD issued a whip to vote against; Sudhakar Singh voted No; Tejashwi and Misa Bharti denied cross-voting.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "RJD leadership 'instructed' six of 7 MPs in two Houses to vote for delimitation Bill",
+          "outlet": "Open Magazine",
+          "date": "2026-12-04",
+          "url": "https://openthemagazine.com/politics/rjd-leadership-instructed-six-of-7-mps-in-two-houses-to-vote-for-delimitation-bill",
+          "type": "news",
+          "supports": "Rajya Sabha passed Bill 3 December, 177-65; RJD Rajya Sabha MPs voted against; unnamed leaders claim leadership instructed a Yes vote.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Many parties are not speaking out of fear: what Prashant Kishor said about the delimitation Bill",
+          "outlet": "Business Today",
+          "date": "2026-11-30",
+          "url": "https://www.businesstoday.in/india/story/many-parties-are-not-speaking-out-of-fear-what-prashant-kishor-said-about-the-delimitation-bill-570279-2026-11-30",
+          "type": "news",
+          "supports": "Kishor alleged parties fear ED or CBI action at Amit Shah's instance and that money may have changed hands.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Did Tejashwi Yadav strike a deal with Amit Shah? Prashant Kishor alleges",
+          "outlet": "Outlook India",
+          "date": "2026-12-03",
+          "url": "https://www.outlookindia.com/national/prashant-kishor-tejashwi-yadav-amit-shah-bjp-deal-rjd-cross-voting-delimitation-womens-reservation-bill-2026",
+          "type": "news",
+          "supports": "Kishor alleged on 3 December that Tejashwi made a deal; Tejashwi said RJD opposed the Bill; allegation not substantiated.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Lalu miffed with Tejashwi over RJD MPs' delimitation cross-voting",
+          "outlet": "Business Today",
+          "date": "2026-12-03",
+          "url": "https://www.businesstoday.in/india/story/lalu-miffed-with-tejashwi-over-rjd-mps-delimitation-cross-voting-prashant-kishor-alleges-deal-with-bjp-570935-2026-12-03",
+          "type": "news",
+          "supports": "Lalu reportedly upset with Tejashwi, hinted at action against the three MPs; article mentions no relief in any case.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "IRCTC Money Laundering Case: Delhi court defers charges against Lalu, Rabri, Tejashwi to December 21",
+          "outlet": "LawChakra",
+          "date": "2026-12-04",
+          "url": "https://lawchakra.in/other-courts/irctc-money-laundering-lalu/",
+          "type": "news",
+          "supports": "Court deferred PMLA charge framing on 4 December at Lalu's request; High Court petition pending; charge order not stayed.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Parliament updates: Centre's amendment bill for delimitation defeated in Lok Sabha",
+          "outlet": "Scroll",
+          "date": "2026-04-17",
+          "url": "https://scroll.in/latest/1092187/scroll_in",
+          "type": "news",
+          "supports": "Constitution 131st Amendment Bill fell short on 17 April 2026, 298 to 230; two linked bills withdrawn.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "Supreme Court upholds Lalu Prasad Yadav's sentence suspension in Deoghar fodder scam, urges HC to decide appeal in 6 months",
+          "outlet": "LiveLaw",
+          "date": "2026-07-14",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-upholds-lalu-prasad-yadavs-sentence-suspension-in-deoghar-fodder-scam-urges-hc-to-decide-appeal-in-6-months-541104",
+          "type": "news",
+          "supports": "On 14 July 2026 the Supreme Court declined to interfere with the 2019 suspension of Lalu's sentence on Jharkhand's petition.",
+          "checked": true
+        },
+        {
+          "id": "s11",
+          "title": "RJD MPs cross-vote in favour of delimitation Bill despite public opposition",
+          "outlet": "The Quint",
+          "date": "2026-12-03",
+          "url": "https://www.thequint.com/news/politics/rjd-mps-cross-vote-in-favour-of-delimitation-bill-despite-public-opposition",
+          "type": "news",
+          "supports": "Division list shows three RJD Ayes; Misa Bharti's ballot photo post was later deleted; article links no cases or agencies.",
+          "checked": true
+        },
+        {
+          "id": "s12",
+          "title": "IRCTC hotel scam: Delhi HC upholds framing of corruption charges against Lalu Prasad, family",
+          "outlet": "Hans India",
+          "date": "2026-11-26",
+          "url": "https://www.thehansindia.com/news/cities/new-delhi/irctc-hotel-scam-delhi-hc-upholds-framing-of-corruption-charges-against-lalu-prasad-family-1145959",
+          "type": "news",
+          "supports": "Delhi High Court on 26 Nov 2026 dismissed Lalu, Rabri Devi and Tejashwi petitions and upheld the trial court charge order.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "delimitation-bill-defeated-april-passed-december",
+          "why": "Full list of opposition MPs who voted Aye"
+        },
+        {
+          "to": "cbi-raids-rjd-leaders-nitish-floor-test-2022",
+          "why": "Earlier CBI moves against Lalu's party"
+        },
+        {
+          "to": "p-lalu-prasad-yadav",
+          "why": "Subject of the relief claim"
+        }
+      ],
+      "tags": [
+        "delimitation",
+        "RJD",
+        "Lalu Prasad",
+        "cross-voting",
+        "IRCTC",
+        "fodder scam",
+        "claim checked"
+      ]
+    },
+    {
+      "id": "delimitation-bill-defeated-april-passed-december",
+      "chapter": "deals",
+      "headline": "Delimitation Bill failed in April, passed in December with opposition crossovers.",
+      "dek": "A constitutional amendment on delimitation fell short in the Lok Sabha on 17 April 2026, 298 to 230. A new package passed on 1 December, 363 to 166, with at least nine opposition and independent MPs recorded as voting Aye.",
+      "dateStart": "2026-04-17",
+      "dateEnd": "2026-12-03",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Passed both Houses. Opposition alleges intimidation. Rashid's bail order deferred to 17 December.",
+      "whatHappened": [
+        {
+          "text": "On 17 April 2026 the Lok Sabha rejected the Constitution 131st Amendment Bill, 298 to 230, short of the 352 needed. The government withdrew two linked bills. The INDIA bloc backed women's quota but opposed delimitation.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 1 December the Lok Sabha passed the Constitution 132nd Amendment Bill, 363 to 166, above the 353 threshold, along with the Delimitation (Second) Bill and a Union Territories bill.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Records released on 2 December list nine non-NDA Ayes: three RJD, one TMC, one AAP and four independents, including Pappu Yadav and Engineer Rashid. RJD and AAP had opposed the Bill.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Engineer Rashid has been jailed since a 2019 NIA arrest and is chargesheeted in a terror-funding case. His Aye came by correction slip; his brother says he voted against. Moitra posted he would get bail on 8 December.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The opposition accused the BJP of threatening and intimidating its MPs to reach the numbers. The Rajya Sabha passed the Bill on 3 December, 177 to 65.",
+          "sources": [
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "text": "On 8 December the Delhi High Court deferred its order on Rashid's regular bail plea to 17 December. The NIA asked for further arguments on parity with co-accused Nayeem Mohd Khan.",
+          "sources": [
+            "s6",
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The government presents the package as a way to give one-third of Lok Sabha and Assembly seats to women and raise House strength by 50 percent through a new Delimitation Commission using the latest census. The sources opened carry no BJP reply to the intimidation charge.",
+        "sources": [
+          "s4"
+        ]
+      },
+      "verdict": "The first Bill died in April. The second passed in December after nine MPs outside the NDA were recorded voting Aye. The opposition says it was pressure. That is its allegation, and no record found so far documents it.",
+      "timeline": [
+        {
+          "date": "2026-04-17",
+          "kind": "law",
+          "text": "131st Amendment Bill defeated 298 to 230; linked bills withdrawn.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-11-30",
+          "kind": "law",
+          "text": "Delimitation (Second) Bill introduced in Lok Sabha.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-12-01",
+          "kind": "law",
+          "text": "Lok Sabha passes the 132nd Amendment package, 363 to 166.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-12-02",
+          "kind": "report",
+          "text": "Secretariat releases names; nine non-NDA MPs recorded Aye.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-12-03",
+          "kind": "law",
+          "text": "Rajya Sabha passes the Bill, 177 to 65.",
+          "source": "s5"
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "event",
+          "text": "Rashid's bail hearing held; Delhi HC defers order to 17 December.",
+          "source": "s6"
+        }
+      ],
+      "people": [
+        "p-mahua-moitra",
+        "p-engineer-rashid",
+        "p-misa-bharti",
+        "party-rjd",
+        "party-tmc",
+        "party-aap",
+        "party-bjp",
+        "i-parliament"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Parliament updates: Centre's amendment bill for delimitation defeated in Lok Sabha",
+          "outlet": "Scroll",
+          "date": "2026-04-17",
+          "url": "https://scroll.in/latest/1092187/scroll_in",
+          "type": "news",
+          "supports": "131st Amendment Bill defeated 298-230 on 17 April 2026; two linked bills withdrawn; opposition backed quota, opposed delimitation.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "RJD's Misa Bharati, TMC's Kirti Azad among opposition MPs who backed Delimitation Bill, Lok Sabha records show",
+          "outlet": "Onmanorama",
+          "date": "2026-12-02",
+          "url": "https://www.onmanorama.com/news/india/2026/12/02/tmc-kirti-azad-rjd-misa-bharati-among-opposition-mps-who-backed-delimitation-bill.html",
+          "type": "news",
+          "supports": "Names the nine non-NDA MPs recorded Aye, vote count, Engineer Rashid details and the opposition's intimidation charge.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "RJD leadership 'instructed' six of 7 MPs in two Houses to vote for delimitation Bill",
+          "outlet": "Open Magazine",
+          "date": "2026-12-04",
+          "url": "https://openthemagazine.com/politics/rjd-leadership-instructed-six-of-7-mps-in-two-houses-to-vote-for-delimitation-bill",
+          "type": "news",
+          "supports": "Rajya Sabha passage on 3 December, 177 to 65.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Top Legal Developments [30 Nov - 6 Dec 2026]",
+          "outlet": "SCC Online",
+          "date": "2026-12-07",
+          "url": "https://www.scconline.com/blog/post/2026/12/07/weekly-legal-developments-india-30-nov-6-dec-2026/",
+          "type": "news",
+          "supports": "Provisions of the Delimitation (Second) Bill, 2026; introduced 30 November; Lok Sabha passage 1 December.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Delimitation (Second) Bill 2026 passed in Rajya Sabha; 177 vote in favour, 65 against",
+          "outlet": "Business Today",
+          "date": "2026-12-03",
+          "url": "https://www.businesstoday.in/india/story/delimitation-second-bill-2026-passed-in-rajya-sabha-177-vote-in-favour-65-against-571001-2026-12-03",
+          "type": "news",
+          "supports": "Rajya Sabha passed the Delimitation (Second) Bill on 3 December 2026, 177 in favour and 65 against.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Terror funding case: Delhi HC defers order on Engineer Rashid's bail plea",
+          "outlet": "ThePrint (PTI)",
+          "date": "2026-12-08",
+          "url": "https://theprint.in/india/terror-funding-case-delhi-hc-defers-order-on-engineer-rashids-bail-plea/3121012/",
+          "type": "news",
+          "supports": "On 8 Dec 2026 the Delhi HC deferred its order on Rashid's bail plea and listed it for 17 December at the NIA's request.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Delhi HC defers Er Rashid's regular bail judgment again after NIA seeks further arguments",
+          "outlet": "Greater Kashmir",
+          "date": "2026-12-08",
+          "url": "https://www.greaterkashmir.com/national/delhi-hc-defers-er-rashids-regular-bail-judgment-again-after-nia-seeks-further-arguments-12877550",
+          "type": "news",
+          "supports": "Judgment expected 8 Dec deferred to 17 Dec; Rashid has been in Tihar under UAPA for more than seven years.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "rjd-mps-delimitation-vote-lalu-cases",
+          "why": "The RJD crossover and the Lalu relief claim"
+        }
+      ],
+      "tags": [
+        "delimitation",
+        "women's reservation",
+        "cross-voting",
+        "Parliament",
+        "Engineer Rashid"
+      ],
+      "badge": {
+        "current": "investigation",
+        "earned": true,
+        "note": "'investigation' fits the documented vote record, reported from Lok Sabha records by named outlets. The intimidation and pressure charges are opposition allegations with no finding."
+      }
+    },
+    {
+      "id": "cbi-raids-rjd-leaders-nitish-floor-test-2022",
+      "chapter": "agency-raj",
+      "headline": "CBI raided RJD leaders hours before Nitish's August 2022 floor test.",
+      "dek": "On 24 August 2022, hours before Nitish Kumar's new RJD-backed government faced its trust vote, the CBI searched homes of RJD MPs and an MLC in the land-for-jobs case. The FIR itself dates from May 2022, when Nitish was still the BJP's ally.",
+      "dateStart": "2022-05-18",
+      "dateEnd": "2026-04-13",
+      "where": "Bihar, Delhi",
+      "money": {
+        "crore": 4.39,
+        "label": "Rs 4.39 crore: CBI's current value of seven Patna land parcels"
+      },
+      "evidence": "allegation",
+      "outcome": "pending",
+      "outcomeText": "Charges framed 16 February 2026; Lalu and Rabri Devi plead not guilty.",
+      "whatHappened": [
+        {
+          "text": "The CBI opened a preliminary enquiry on 23 September 2021 into Group D railway jobs given in 2004-09 under Lalu. It registered an FIR on 18 May 2022 against Lalu, Rabri Devi, Misa Bharti and Hema Yadav.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The CBI alleges substitute Group D appointments were approved within three days, and that the family got about 1.05 lakh sq ft of Patna land, paid for in cash below circle rates.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 24 August 2022 the CBI searched RJD MPs Ashfaque Karim and Faiyaz Ahmad, MLC Sunil Singh and former MLC Subodh Roy, hours before the floor test. Media reports linked a Gurugram mall to Tejashwi, who denied owning it.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "Nitish's government won the vote with 165 of 243 MLAs. The BJP walked out. Tejashwi called the ED, CBI and Income Tax Department the BJP's three sons-in-law.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Chargesheets followed in 2022, 2023 and 2024. On 13 January 2026 the CBI told the High Court that Lalu had no role in the appointments and that his conduct was outside his official functions, so prior sanction was not needed.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "The Delhi High Court refused to quash the FIR on 24 March 2026. Justice Ravinder Dudeja held Section 17A prospective: it was introduced in 2018, and the allegations date to 2004-09.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "On 13 April the Supreme Court also refused to quash. It left the Section 17A question open for trial and excused Lalu from personal appearance before the trial court.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The CBI says railway officials processed substitute Group D appointments in undue haste and the Yadav family received land in return. Its counsel told the court Lalu's conduct was outside official functions, so prior sanction under Section 17A was not required.",
+        "sources": [
+          "s1",
+          "s4"
+        ]
+      },
+      "verdict": "The FIR is from May 2022, so the case was not invented after Nitish switched. The raids on floor-test day still fell hours after the BJP lost its ally. Courts refused to quash the FIR, and charges were framed in February 2026.",
+      "timeline": [
+        {
+          "date": "2021-09-23",
+          "kind": "probe",
+          "text": "CBI registers preliminary enquiry into railway land-for-jobs.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-05-18",
+          "kind": "probe",
+          "text": "CBI files FIR against Lalu, Rabri Devi, Misa Bharti, Hema Yadav.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-08-24",
+          "kind": "raid",
+          "text": "CBI searches RJD leaders hours before Nitish Kumar's floor test.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-08-24",
+          "kind": "event",
+          "text": "Nitish government wins trust vote, 165 of 243; BJP walks out.",
+          "source": "s3"
+        },
+        {
+          "date": "2026-01-13",
+          "kind": "statement",
+          "text": "CBI tells High Court Lalu had no role in the appointments.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-02-16",
+          "kind": "event",
+          "text": "Delhi court frames charges against Lalu and Rabri Devi; both plead not guilty.",
+          "source": "s6"
+        },
+        {
+          "date": "2026-03-24",
+          "kind": "verdict",
+          "text": "Delhi High Court refuses to quash the FIR.",
+          "source": "s5"
+        },
+        {
+          "date": "2026-04-13",
+          "kind": "verdict",
+          "text": "Supreme Court refuses to quash FIR and chargesheet; legal issue left for trial.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-lalu-prasad-yadav",
+        "p-tejashwi-yadav",
+        "p-nitish-kumar",
+        "p-misa-bharti",
+        "p-rabri-devi",
+        "party-rjd",
+        "party-jdu",
+        "party-bjp",
+        "i-cbi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Land-for-jobs scam in Railways: CBI files fresh case against Lalu Prasad",
+          "outlet": "The Tribune",
+          "date": "2022-05",
+          "url": "https://www.tribuneindia.com/news/nation/land-for-jobs-scam-in-railways-cbi-files-fresh-case-against-lalu-prasad-396510/amp",
+          "type": "news",
+          "supports": "Preliminary enquiry 23 September 2021, FIR 18 May 2022, 16 locations searched, CBI's land and jobs allegations and the Rs 4.39 crore valuation.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "CBI raids residences of four RJD leaders hours before floor test in Bihar Assembly",
+          "outlet": "Scroll",
+          "date": "2022-08-24",
+          "url": "https://scroll.in/latest/1031166/scroll_in",
+          "type": "news",
+          "supports": "Four RJD leaders searched on 24 August 2022 hours before the floor test; reactions from Sunil Singh, Manoj Jha, Tejashwi and Rabri Devi.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Nitish wins trust vote as CBI turns heat on RJD in rail scam",
+          "outlet": "The Tribune",
+          "date": "2022-08-25",
+          "url": "https://www.tribuneindia.com/news/nation/nitish-wins-trust-vote-as-cbi-turns-heat-on-rjd-in-rail-scam-424964/amp",
+          "type": "news",
+          "supports": "Government won with 165 MLAs, BJP walked out; raid locations; Gurugram mall linked to Tejashwi, which he denied owning.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Land-for-jobs: Lalu had no role in appointments as minister, CBI to HC",
+          "outlet": "ThePrint",
+          "date": "2026-01-13",
+          "url": "https://theprint.in/india/land-for-jobs-lalu-had-no-role-in-appointments-as-minister-cbi-to-hc/2826095",
+          "type": "news",
+          "supports": "CBI's 13 January 2026 position on Section 17A; chargesheets in 2022, 2023, 2024; Lalu's vendetta and closure argument.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Supreme Court refuses to quash CBI case against Lalu Prasad Yadav in land-for-jobs row",
+          "outlet": "Telangana Today",
+          "date": "2026-04-13",
+          "url": "https://telanganatoday.com/supreme-court-refuses-to-quash-cbi-case-against-lalu-prasad-yadav-in-land-for-jobs-row",
+          "type": "news",
+          "supports": "Supreme Court on 13 April 2026 refused to quash FIR and chargesheet; Delhi High Court had refused on 24 March.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Charges framed against Lalu Yadav and his wife in land-for-jobs scam in Delhi Court",
+          "outlet": "All India Radio (Akashvani News)",
+          "date": "2026-02-16",
+          "url": "https://newsonair.gov.in/charges-framed-against-lalu-yadav-and-his-wife-in-land-for-jobs-scam-in-delhi-court/",
+          "type": "news",
+          "supports": "Delhi court (Special Judge Vishal Gogne) framed charges against Lalu and Rabri Devi on 16 Feb 2026; both pleaded not guilty and claimed trial.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "cbi-reopens-closed-lalu-railway-case-after-rjd-jdu-alliance",
+          "why": "Second CBI move against Lalu family after Nitish left BJP"
+        },
+        {
+          "to": "rjd-mps-delimitation-vote-lalu-cases",
+          "why": "Same family, 2026 delimitation vote"
+        },
+        {
+          "to": "p-nitish-kumar",
+          "why": "Government whose floor test was the raid date"
+        }
+      ],
+      "tags": [
+        "Bihar",
+        "land for jobs",
+        "CBI",
+        "Nitish Kumar",
+        "floor test",
+        "RJD"
+      ]
+    },
+    {
+      "id": "cbi-reopens-closed-lalu-railway-case-after-rjd-jdu-alliance",
+      "chapter": "agency-raj",
+      "headline": "Reports said CBI reopened Lalu's railway case months after Nitish left BJP.",
+      "dek": "In December 2022, four months after Nitish Kumar broke with the BJP, reports said the CBI reopened a 2018 case over railway projects awarded in Lalu's time as minister. Tejashwi said the case had closed in 2021. Nitish said it was happening because RJD and JDU were together again.",
+      "dateStart": "2021",
+      "dateEnd": "2022-12",
+      "where": "Bihar, Delhi",
+      "evidence": "allegation",
+      "outcome": "pending",
+      "outcomeText": "Reported reopened December 2022. No 2025-2026 status found.",
+      "whatHappened": [
+        {
+          "text": "The CBI probed alleged irregularities in railway projects given out while Lalu was Union Railways Minister in UPA-1. It filed the case in 2018. Tejashwi says the CBI found nothing and closed the probe in 2021.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 24 August 2022 Nitish Kumar's Mahagathbandhan government, with RJD, won a trust vote in Bihar after he left the BJP.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 26 December 2022 reports said the CBI had reopened the case, naming Lalu, Tejashwi and daughters Chanda and Ragini Yadav. The Quint reported the allegation that DLF gave the Yadavs a South Delhi property in return for railway projects.",
+          "sources": [
+            "s4",
+            "s2"
+          ]
+        },
+        {
+          "text": "Tejashwi said, 'Let them investigate,' and that the family had received no communication from the CBI. RJD leader Vijay Prakash alleged political vendetta.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Nitish said, in Hindi, that it was happening because the two parties had come together again. Editorji's page carries a conflicting date stamp, so the exact day of the remark is unclear.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 9 August 2022 Nitish broke the alliance with BJP, alleging a BJP conspiracy to break JD(U), and resigned as chief minister.",
+          "sources": [
+            "s20"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The CBI has not explained the reopening in the reports opened. Its allegation, as The Quint reports it, is that DLF transferred a South Delhi property to the Yadavs in return for a Mumbai rail land lease project and the New Delhi station upgrade.",
+        "sources": [
+          "s4"
+        ]
+      },
+      "verdict": "Tejashwi says a probe closed in 2021 was reopened in December 2022, after RJD and JD(U) formed government together. The timing is in press reports. Nitish, then chief minister in that government, linked the reopening to the reunion.",
+      "timeline": [
+        {
+          "date": "2018",
+          "kind": "probe",
+          "text": "CBI case opened on railway project allotments during Lalu's tenure.",
+          "source": "s1"
+        },
+        {
+          "date": "2021",
+          "kind": "relief",
+          "text": "Probe closed, per Tejashwi Yadav.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-08-24",
+          "kind": "event",
+          "text": "Nitish government with RJD wins floor test after BJP exit.",
+          "source": "s3"
+        },
+        {
+          "date": "2022-12-26",
+          "kind": "probe",
+          "text": "Reports say CBI reopened the case, naming Lalu, Tejashwi and two daughters.",
+          "source": "s4"
+        },
+        {
+          "date": "2022-12-26",
+          "kind": "statement",
+          "text": "Tejashwi: 'Let them investigate.' RJD alleges vendetta.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-12",
+          "kind": "statement",
+          "text": "Reported Dec 2022 (page also stamped Sep 2022): Nitish cites the RJD-JDU reunion.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "p-lalu-prasad-yadav",
+        "p-tejashwi-yadav",
+        "p-nitish-kumar",
+        "party-rjd",
+        "party-jdu",
+        "party-bjp",
+        "i-cbi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Nitish Kumar's veiled jibe at BJP after CBI re-opens corruption case against Lalu",
+          "outlet": "Editorji",
+          "date": "2022-12",
+          "url": "https://www.editorji.com/india-news/nitish-kumar-s-veiled-jibe-at-bjp-after-cbi-re-opens-corruption-case-against-lalu-1672220720413",
+          "type": "news",
+          "supports": "Case on two railway projects probed in 2018, shut in 2021, reopened; Nitish linked it to RJD and JDU reuniting.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "'Let them investigate,' says Tejashwi Yadav on reports of CBI reopening 2018 case against his family",
+          "outlet": "Scroll",
+          "date": "2022-12-26",
+          "url": "https://scroll.in/latest/1040656/scroll_in",
+          "type": "news",
+          "supports": "Tejashwi's response, closure in 2021 claim, daughters named, RJD vendetta allegation, no CBI communication to the family.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Nitish wins trust vote as CBI turns heat on RJD in rail scam",
+          "outlet": "The Tribune",
+          "date": "2022-08-25",
+          "url": "https://www.tribuneindia.com/news/nation/nitish-wins-trust-vote-as-cbi-turns-heat-on-rjd-in-rail-scam-424964/amp",
+          "type": "news",
+          "supports": "Nitish's Mahagathbandhan government won floor test on 24 August 2022 with 165 MLAs after the BJP exit.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "CBI Reopens Old Corruption Case Against Lalu, Tejashwi After Clean Chit in 2021",
+          "outlet": "The Quint",
+          "date": "2022-12-26",
+          "url": "https://www.thequint.com/news/politics/cbi-reopens-old-corruption-case-lalu-prasad-yadav-tejashwi-dlf",
+          "type": "news",
+          "supports": "Case reopened per reports of 26 December 2022; DLF property allegation tied to rail projects; accused named.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Bihar political crisis: Nitish Kumar quits NDA, joins Grand Alliance",
+          "outlet": "Business Standard",
+          "date": "2022-08-09",
+          "url": "https://business-standard.com/amp/article/politics/bihar-political-crisis-nitish-kumar-quits-nda-joins-grand-alliance-122080901436_1.html",
+          "type": "news",
+          "supports": "\"pre-empted a conspiracy by the BJP to break his party\"",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "cbi-raids-rjd-leaders-nitish-floor-test-2022",
+          "why": "Raids on floor-test day, same four months"
+        },
+        {
+          "to": "p-nitish-kumar",
+          "why": "Said the reopening followed his reunion with RJD"
+        }
+      ],
+      "tags": [
+        "Bihar",
+        "CBI",
+        "case reopened",
+        "Nitish Kumar",
+        "railways",
+        "DLF"
+      ]
+    },
+    {
+      "id": "ncp-sena-splits-ed-probes-ec-symbols",
+      "chapter": "deals",
+      "headline": "Three ED-probed leaders joined Pawar. The EC gave his faction the NCP.",
+      "dek": "In June 2022 Eknath Shinde and 40 Sena MLAs broke away, and on 17 February 2023 the Election Commission gave his faction the Shiv Sena name and bow-and-arrow symbol. In July 2023 Ajit Pawar and eight NCP colleagues joined the Maharashtra government. The Free Press Journal reported that at least three were under ED probes. On 6 February 2024 the Commission gave Ajit Pawar's faction the NCP name and clock symbol.",
+      "dateStart": "2022-06",
+      "dateEnd": "2024-02-06",
+      "where": "Maharashtra",
+      "evidence": "investigation",
+      "outcome": "rewarded",
+      "outcomeText": "Ajit Pawar died January 2026. ECI gave factions the Sena and NCP names.",
+      "whatHappened": [
+        {
+          "text": "In June 2022 Eknath Shinde led about 40 Shiv Sena MLAs in a rebellion that brought down the Maha Vikas Aghadi government. Shinde became chief minister with Devendra Fadnavis as his deputy.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "In August 2022 BJP's Sushil Modi said the BJP had never broken an ally and that the Shiv Sena was not its ally. Sena MLAs called it an admission. BJP's Ashish Shelar denied the BJP orchestrated the split.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 17 February 2023 the Election Commission let Shinde's group keep the Shiv Sena name and bow-and-arrow symbol. It decided the dispute on the legislators and votes each side commanded, per ThePrint.",
+          "sources": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "text": "In July 2023 nine NCP leaders led by Ajit Pawar were sworn in as ministers. The Free Press Journal reported at least three of those who joined were under ED money-laundering investigation.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The Free Press Journal reported ED cases against Hasan Mushrif and Chhagan Bhujbal (bailed 2018). The ED has not named Ajit Pawar in the Jarandeshwar sale, though an alleged firm link is being verified.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 6 February 2024 the Election Commission ruled Ajit Pawar's faction is the NCP and gave it the clock symbol, on the legislative majority test. Anil Deshmukh of the Sharad Pawar camp said it was decided under pressure.",
+          "sources": [
+            "s6",
+            "s7"
+          ]
+        },
+        {
+          "text": "On 28 January 2026 Ajit Pawar died when a private plane en route to Baramati crash-landed, killing him and four others on board.",
+          "sources": [
+            "s8"
+          ]
+        },
+        {
+          "text": "The 78-page ECI order counted 40 MLAs and 13 MPs for Shinde's faction, and 15 MLAs for the Thackeray faction. The 5 MPs figure is not stated in the source.",
+          "sources": [
+            "s20"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "BJP's Sushil Modi said in August 2022 that the BJP never broke any ally, and Ashish Shelar said the party did not orchestrate Shinde's rebellion. The Election Commission applied a legislative-majority test to the NCP in February 2024. The sources opened carry no statement from Ajit Pawar's group explaining why it left.",
+        "sources": [
+          "s1",
+          "s7"
+        ]
+      },
+      "verdict": "At least three leaders who joined the government were under ED investigation when they did. The Election Commission gave the Shinde faction the Sena name in 2023 and the Ajit Pawar faction the NCP in 2024. The sources show the sequence. They do not show that the ED cases bought the support. Pawar died in January 2026.",
+      "timeline": [
+        {
+          "date": "2022-06",
+          "kind": "switch",
+          "text": "Shinde and about 40 Sena MLAs rebel; MVA government falls.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-08-17",
+          "kind": "statement",
+          "text": "Sushil Modi: BJP never broke an ally; Shiv Sena was not our ally.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-02-17",
+          "kind": "verdict",
+          "text": "Election Commission gives Shinde faction the Shiv Sena name and symbol.",
+          "source": "s4"
+        },
+        {
+          "date": "2023-07-02",
+          "kind": "switch",
+          "text": "Ajit Pawar and eight NCP leaders join the Maharashtra government.",
+          "source": "s2"
+        },
+        {
+          "date": "2023-07-03",
+          "kind": "report",
+          "text": "Free Press Journal lists ED probes against NCP leaders who joined.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-02-06",
+          "kind": "verdict",
+          "text": "Election Commission gives Ajit Pawar faction the NCP name and clock symbol.",
+          "source": "s6"
+        },
+        {
+          "date": "2026-01-28",
+          "kind": "event",
+          "text": "Ajit Pawar dies when a private plane crashes en route to Baramati.",
+          "source": "s8"
+        }
+      ],
+      "people": [
+        "p-ajit-pawar",
+        "p-praful-patel",
+        "p-hasan-mushrif",
+        "p-sharad-pawar",
+        "p-eknath-shinde",
+        "p-sushil-modi",
+        "party-ncp",
+        "party-ncp-sp",
+        "party-shiv-sena",
+        "party-bjp",
+        "i-ed",
+        "i-eci"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Sushil Modi's 'BJP breaking Sena' remark likely to cause storm in Maharashtra monsoon session",
+          "outlet": "ThePrint",
+          "date": "2022-08-17",
+          "url": "https://theprint.in/politics/sushil-modis-bjp-breaking-sena-remark-likely-to-cause-storm-in-maharashtra-monsoon-session/1084719/",
+          "type": "news",
+          "supports": "Shinde's June 2022 rebellion with 40 MLAs; Sushil Modi's remark; Sena's reaction and Ashish Shelar's denial.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "ED investigating prominent NCP leaders who switched sides with Ajit Pawar",
+          "outlet": "Free Press Journal",
+          "date": "2023-07-03",
+          "url": "https://www.freepressjournal.in/mumbai/ed-investigating-prominent-ncp-leaders-who-switched-sides-with-ajit-pawar",
+          "type": "news",
+          "supports": "At least three NCP leaders who joined the government were under ED probes: sugar mill cases and Maharashtra Sadan.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "EC says Ajit Pawar faction is 'real' NCP, gives it party symbol",
+          "outlet": "The Wire",
+          "date": "2024-02",
+          "url": "https://thewire.in/politics/eci-ajit-pawar-ncp-name-symbol",
+          "type": "news",
+          "supports": "Headline only was readable: Election Commission recognised Ajit Pawar's faction as the real NCP and gave it the symbol.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "ECI final order in the Shiv Sena dispute (Eknath Rao Sambhaji Shinde v. Uddhavji Thackeray), 17 February 2023",
+          "outlet": "Election Commission of India (copy hosted by LiveLaw)",
+          "date": "2023-02-17",
+          "url": "https://www.livelaw.in/pdf_upload/shivsena-dispute-final-order-17022023-459533.pdf",
+          "type": "govt",
+          "supports": "ECI order of 17 February 2023 letting the Shinde faction keep the Shiv Sena name and bow-and-arrow symbol. Scanned image, opened but not text-searched.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Shiv Sena party name, bow and arrow symbol to be retained by Eknath Shinde faction: ECI",
+          "outlet": "ThePrint",
+          "date": "2023-02-17",
+          "url": "https://theprint.in/india/shiv-sena-party-name-bow-and-arrow-symbol-to-be-retained-by-eknath-shinde-faction-eci/1379600",
+          "type": "news",
+          "supports": "ECI compared legislators and votes: 40 MLAs and 13 MPs backed Shinde, 15 MLAs and 5 MPs backed Thackeray. It called the 2018 party constitution undemocratic.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "ECI order recognising the Ajit Pawar faction as the Nationalist Congress Party, February 2024",
+          "outlet": "Election Commission of India (link from LiveLaw report)",
+          "date": "2024-02-06",
+          "url": "https://www.eci.gov.in/eci-backend/public/api/download?url=LMAhAK6sOPBp/NFF0iRfXbEB1EVSLT41NNLRjYNJJP1KivrUxbfqkDatmHy12e/zk1vx4ptJpQsKYHA87guoLkw/TOoskHr0MbsoHXvFiNke8M1BSg5CGi5CUgtxI2xtQzDR8m6kvzoTwjiNhGhe4g==",
+          "type": "govt",
+          "supports": "ECI order giving the Ajit Pawar faction the NCP name and clock symbol on the legislative-majority test. Scanned image, opened but not text-searched.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "EC recognises Ajit Pawar faction as official NCP on basis of legislative majority, allots symbol",
+          "outlet": "ThePrint",
+          "date": "2024-02-06",
+          "url": "https://theprint.in/politics/ec-recognises-ajit-pawar-faction-as-official-ncp-on-basis-of-legislative-majority-allots-symbol/1956360",
+          "type": "news",
+          "supports": "ECI applied the legislative majority test on 6 February 2024. Anil Deshmukh of the Sharad Pawar camp said the decision was taken under pressure.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Who was Ajit Pawar, the Indian politician killed in plane crash?",
+          "outlet": "Al Jazeera",
+          "date": "2026-01-28",
+          "url": "https://www.aljazeera.com/news/2026/1/28/who-was-ajit-pawar-the-indian-politician-killed-in-plane-crash",
+          "type": "news",
+          "supports": "Ajit Pawar died on 28 Jan 2026 when a private plane en route to Baramati crashed, killing him and four others on board.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Eknath Shinde faction recognised as real Shiv Sena, gets bow and arrow symbol",
+          "outlet": "Scroll.in",
+          "date": "2023-02-17",
+          "url": "https://scroll.in/latest/1044116/scroll_in",
+          "type": "news",
+          "supports": "\"40 MLAs backing Shinde got nearly 76% of the votes polled\"",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.livelaw.in/pdf_upload/shivsena-dispute-final-order-17022023-459533.pdf",
+          "caption": "Election Commission letter forwarding its 17 Feb 2023 final order on the Shiv Sena name and symbol.",
+          "credit": "Election Commission of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-ajit-pawar",
+          "why": "Led the NCP split; ED probe pending when he left"
+        }
+      ],
+      "tags": [
+        "Maharashtra",
+        "NCP",
+        "Shiv Sena",
+        "ED",
+        "Election Commission",
+        "party symbol"
+      ],
+      "badge": {
+        "current": "investigation",
+        "earned": true,
+        "note": "'investigation' fits: named outlets (Free Press Journal, ThePrint) report the ED probes and the ECI orders. No ED record or finding links the probes to the switch, and the case does not claim one."
+      }
+    },
+    {
+      "id": "naidu-polavaram-atm-to-nda-skill-case-closed",
+      "chapter": "deals",
+      "headline": "Modi called Naidu's Polavaram an ATM. His skill-development case was closed.",
+      "dek": "In 2019 Narendra Modi said Chandrababu Naidu used the Polavaram project as an ATM. Naidu's TDP rejoined the NDA on 9 March 2024. A Vijayawada court accepted the state CID's closure of the skill development case. Reports date that acceptance to December 2025 or January 2026, and the ED's supplementary complaint does not name him.",
+      "dateStart": "2019-04-01",
+      "dateEnd": "2026-02-01",
+      "where": "Andhra Pradesh",
+      "money": {
+        "crore": 550,
+        "label": "Rs 550 crore fraud alleged by the CID in the skill development case"
+      },
+      "evidence": "investigation",
+      "outcome": "buried",
+      "outcomeText": "CID closure reported Jan 2026 (date disputed). ED does not name Naidu.",
+      "whatHappened": [
+        {
+          "text": "In 2019 Modi said Naidu used the Polavaram irrigation project as an ATM, the Deccan Chronicle reported.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "TDP quit the NDA in March 2018 over special status for Andhra Pradesh. On 9 March 2024 BJP president JP Nadda welcomed Naidu and Pawan Kalyan into the NDA.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Jagan Reddy's state CID arrested Naidu on 9 September 2023, calling him principal conspirator in a skill development fraud of about Rs 550 crore.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 19 December 2025 the CID gave notice it would close the skill case, citing \"mistake of fact\". Reports differ on when a Vijayawada court accepted the closure: December 2025 or 12 January 2026.",
+          "sources": [
+            "s6",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 28 January 2026 a court took cognisance of the ED's supplementary complaint in the APSSDC-Siemens skill case. The complaint does not name Naidu and focuses on private firms.",
+          "sources": [
+            "s7",
+            "s5"
+          ]
+        },
+        {
+          "text": "YSRCP called the closure a misuse of power, said it would challenge the ruling, and alleged the TDP-led government influenced investigators.",
+          "sources": [
+            "s8",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 31 October 2023 the Andhra Pradesh High Court granted Naidu four weeks of interim bail on health grounds in the skill development case.",
+          "sources": [
+            "s20"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The ED did not name Naidu in its supplementary complaint. The CID's closure report cited lack of evidence, and its notice cited \"mistake of fact\". The case began under Jagan Reddy's government, when the CID arrested Naidu.",
+        "sources": [
+          "s7",
+          "s6",
+          "s3"
+        ]
+      },
+      "verdict": "Modi accused Naidu of graft in 2019. Naidu's party rejoined the NDA in 2024. The CID closed the skill case, and the ED complaint does not name him. No document shows a deal with the BJP. YSRCP says investigators were influenced.",
+      "timeline": [
+        {
+          "date": "2018-03",
+          "kind": "event",
+          "text": "TDP quits the NDA over special status for Andhra Pradesh.",
+          "source": "s2"
+        },
+        {
+          "date": "2019",
+          "kind": "statement",
+          "text": "Modi says Naidu used Polavaram as an ATM.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-09-09",
+          "kind": "arrest",
+          "text": "State CID arrests Naidu in the skill development case.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-03-09",
+          "kind": "switch",
+          "text": "TDP rejoins the NDA; Nadda welcomes Naidu.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-12-19",
+          "kind": "probe",
+          "text": "CID issues notice to close skill case on \"mistake of fact\".",
+          "source": "s6"
+        },
+        {
+          "date": "2026-01",
+          "kind": "relief",
+          "text": "Vijayawada court accepts CID closure report; date disputed.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-01-28",
+          "kind": "relief",
+          "text": "Court takes cognisance of ED complaint that does not name Naidu.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-chandrababu-naidu",
+        "p-narendra-modi",
+        "p-amit-shah",
+        "p-jagan-mohan-reddy",
+        "party-tdp",
+        "party-bjp",
+        "party-ysrcp",
+        "i-ed"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Polavaram is an ATM for Chandrababu Naidu, alleges PM Modi",
+          "outlet": "Deccan Chronicle",
+          "date": "2019-04-01",
+          "url": "https://www.deccanchronicle.com/amp/nation/politics/020419/polavaram-is-an-atm-for-chandrababu-naidu-alleges-pm-modi.html",
+          "type": "news",
+          "supports": "Reports Modi at Rajahmundry on 1 April 2019 calling Naidu \"U-Turn Babu\" and saying he used Polavaram as an ATM.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Andhra Pradesh: Telugu Desam Party joins BJP-led National Democratic Alliance",
+          "outlet": "Scroll.in",
+          "date": "2024-03-09",
+          "url": "https://scroll.in/latest/1064961/scroll_in",
+          "type": "news",
+          "supports": "JP Nadda welcomed Naidu and Pawan Kalyan into the NDA on 9 March 2024. TDP had quit the NDA in March 2018.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Ex-AP CM Chandrababu Naidu held in skill development corporation fraud case: AP police",
+          "outlet": "ThePrint",
+          "date": "2023-09-09",
+          "url": "https://theprint.in/india/ex-ap-cm-chandrababu-naidu-held-in-skill-development-corporation-fraud-case-ap-police/1753907/",
+          "type": "news",
+          "supports": "CID arrested Naidu on 9 September 2023 and called him principal conspirator in an alleged Rs 550 crore fraud.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Andhra CID gives clean chit to CM Naidu in skill development scam case, court accepts agency report",
+          "outlet": "ThePrint (PTI)",
+          "date": "2026-01-13",
+          "url": "https://theprint.in/india/andhra-cid-gives-clean-chit-to-cm-naidu-in-skill-development-scam-case-court-accepts-agency-report/2825993",
+          "type": "news",
+          "supports": "Vijayawada court accepted the CID closure report. Bail on 31 October 2023. YSRCP alleged influence on investigators.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "ED files fresh chargesheet in AP skills development case, finds no role of CM Naidu",
+          "outlet": "ThePrint (PTI)",
+          "date": "2026-02-01",
+          "url": "https://theprint.in/india/ed-files-fresh-chargesheet-in-ap-skills-development-case-finds-no-role-of-cm-naidu/2842484",
+          "type": "news",
+          "supports": "ED supplementary complaint (cognisance 28 January 2026) names Designtech and others but not Naidu.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Another corruption case against Andhra CM Naidu winds down; CID cites mistake of fact",
+          "outlet": "The South First",
+          "date": "2025-12-29",
+          "url": "https://thesouthfirst.com/topstory/another-corruption-case-against-andhra-cm-naidu-winds-down-cid-cites-mistake-of-fact/",
+          "type": "news",
+          "supports": "CID notice of 19 December 2025 to close the skill case; the complainant did not object. The distillery case was closed earlier that month.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Andhra CM Chandrababu Naidu is no longer an accused in skill development case",
+          "outlet": "The South First",
+          "date": "2026-02-01",
+          "url": "https://thesouthfirst.com/andhrapradesh/andhra-cm-chandrababu-naidu-is-no-longer-an-accused-in-skill-development-case/",
+          "type": "news",
+          "supports": "ED supplementary complaint (cognisance 28 Jan 2026, statement 31 Jan) does not name Naidu; a closure report was accepted \"in December last year\" for lack of evidence.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Chandrababu Naidu gets clean chit by court in skill development scam case; YSRCP fumes",
+          "outlet": "India TV",
+          "date": "2026-01-13",
+          "url": "https://www.indiatvnews.com/news/india/chandrababu-naidu-gets-clean-chit-by-court-in-skill-development-scam-case-ysrcp-fumes-2026-01-13-1025730",
+          "type": "news",
+          "supports": "Vijayawada court formally accepted the CID petition to close the case; YSRCP called the closure a misuse of power and said it would go to court.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Skill development case: Chandrababu Naidu gets interim bail till Nov 24",
+          "outlet": "Business Standard",
+          "date": "2023-10-31",
+          "url": "https://www.business-standard.com/india-news/skill-development-case-chandrababu-naidu-gets-interim-bail-till-nov-24-123103100348_1.html",
+          "type": "news",
+          "supports": "\"Andhra Pradesh High Court on Tuesday granted interim bail to former state Chief Minister\"",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "p-chandrababu-naidu",
+          "why": "Accused in the skill case, TDP chief"
+        },
+        {
+          "to": "jagan-ysrcp-cbi-cases-no-trial-modi-bills",
+          "why": "Andhra's other party with cases and BJP ties"
+        }
+      ],
+      "tags": [
+        "Chandrababu Naidu",
+        "TDP",
+        "NDA",
+        "skill development case",
+        "Polavaram",
+        "CID",
+        "ED"
+      ]
+    },
+    {
+      "id": "jagan-ysrcp-cbi-cases-no-trial-modi-bills",
+      "chapter": "deals",
+      "headline": "Jagan's CBI cases: arrested 2012, 11 chargesheets, trial set to resume.",
+      "dek": "The CBI arrested Jagan Mohan Reddy in May 2012 and has filed 11 chargesheets, yet no trial had started by August 2024. YSRCP supported the CAA, the end of Article 370, the farm laws and the 2023 election commissioners law. Congress MP Manickam Tagore alleged the party's delimitation stance was aimed at relief in the CBI cases. No record shows it.",
+      "dateStart": "2012-05",
+      "dateEnd": "2026-10",
+      "where": "Andhra Pradesh, National",
+      "evidence": "allegation",
+      "outcome": "pending",
+      "outcomeText": "Discharge petitions cleared October 2026; regular hearings set to resume. ED sought daily hearings.",
+      "whatHappened": [
+        {
+          "text": "The CBI registered its case in August 2011 against Jagan and 73 others and arrested him on 27 May 2012. He has been on bail since September 2013. The CBI filed 11 chargesheets and the ED 9 complaints.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "No trial started in any case. The CBI blamed an understaffed Hyderabad court, 911 witnesses and many discharge petitions by the accused. The Supreme Court asked for reasons in November 2023 and showed displeasure in August 2024.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 3 July 2024 the Telangana High Court said there was no progress, directed day-to-day trial and asked for a progress report.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Jagan claimed exemption from personal appearance in the Hyderabad trial court, citing his move to Tadepalli.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "NE Now reported in October 2026 that YSRCP supported the CAA, the end of Article 370, the farm laws and the 2023 election commissioners Act. It has eight MPs and sits outside the NDA.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "TDP's Raghu Rama Krishna Raju alleged in a petition that the CBI was \"playing a friendly match\" with the accused. On 16 April 2026 Congress MP Manickam Tagore alleged Jagan's delimitation stance was aimed at relief in the CBI cases.",
+          "sources": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 23 September 2026 the ED asked the Telangana High Court for day-to-day hearings in the CBI cases. On 15 October Hans India reported the discharge petitions were cleared and the court set to resume regular hearings.",
+          "sources": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "text": "On 26 August 2022 the Telangana High Court exempted Jagan from personal appearance on every trial day, citing his duties as Chief Minister.",
+          "sources": [
+            "s20"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The CBI told the Supreme Court the delay came from an understaffed court, 911 witnesses and discharge petitions filed by the accused. Jagan cited his move to Tadepalli when asking for exemption. The sources opened carry no YSRCP reply to Tagore's allegation.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "The delay is documented, including the Supreme Court's complaints. The link to YSRCP's votes is only Congress MP Manickam Tagore's claim. The CBI blames the accused's discharge petitions. In October 2026 those petitions were cleared and the trial was set to resume.",
+      "timeline": [
+        {
+          "date": "2012-05-27",
+          "kind": "arrest",
+          "text": "CBI arrests Jagan Mohan Reddy in the disproportionate assets case.",
+          "source": "s1"
+        },
+        {
+          "date": "2013-09",
+          "kind": "relief",
+          "text": "Jagan out on bail after about 16 months.",
+          "source": "s1"
+        },
+        {
+          "date": "2013-09",
+          "kind": "chargesheet",
+          "text": "CBI files completion report; 11 chargesheets follow over the next years.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-07-03",
+          "kind": "verdict",
+          "text": "Telangana High Court says there is no progress; orders day-to-day trial.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-08",
+          "kind": "report",
+          "text": "Supreme Court bench shows displeasure at no trial.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-04-16",
+          "kind": "statement",
+          "text": "Congress MP Tagore alleges Jagan is seeking relief in CBI cases.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-09-23",
+          "kind": "probe",
+          "text": "ED asks the Telangana High Court for day-to-day hearings in the CBI cases against Jagan.",
+          "source": "s5"
+        },
+        {
+          "date": "2026-10-15",
+          "kind": "report",
+          "text": "Discharge petitions cleared; CBI court set to resume hearings.",
+          "source": "s6"
+        }
+      ],
+      "people": [
+        "p-jagan-mohan-reddy",
+        "p-narendra-modi",
+        "party-ysrcp",
+        "party-bjp",
+        "party-tdp",
+        "party-inc",
+        "i-cbi",
+        "i-ed",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "11 CBI chargesheets, 9 ED complaints but no trial: cases against Jagan Reddy, what is delaying the trial",
+          "outlet": "ThePrint",
+          "date": "2024-08-19",
+          "url": "https://theprint.in/india/11-cbi-chargesheets-9-ed-complaints-but-no-trial-cases-against-jagan-reddy-whats-delaying-trial/2226165",
+          "type": "news",
+          "supports": "Arrest, bail, 11 chargesheets, 9 ED complaints, no trial, CBI reasons for delay, Supreme Court and High Court remarks.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Telangana HC expresses dissatisfaction over progress of YS Jagan's case",
+          "outlet": "Telangana Today",
+          "date": "2024-07-03",
+          "url": "https://telanganatoday.com/telangana-hc-expresses-dissatisfaction-over-progress-of-ys-jagans-case",
+          "type": "news",
+          "supports": "High Court said there was no progress, ordered day-to-day trial, noted 129 discharge petitions.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Jagan Reddy's electoral reform remarks fuel speculation over YSRCP's possible shift towards INDIA bloc",
+          "outlet": "NE Now",
+          "date": "2026-10-19",
+          "url": "https://nenow.in/national/jagan-reddys-electoral-reform-remarks-fuel-speculation-over-ysrcps-possible-shift-towards-india-bloc.html",
+          "type": "news",
+          "supports": "YSRCP backed the CAA, Article 370 abrogation, farm laws and the 2023 election commissioners Act; eight MPs; outside the NDA.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Jagan compromising AP's future on delimitation for personal gain: Tagore",
+          "outlet": "Asianet Newsable",
+          "date": "2026-04-16",
+          "url": "https://newsable.asianetnews.com/india/jagan-compromising-aps-future-on-delimitation-for-personal-gain-tagore-articleshow-h8zrg7g",
+          "type": "news",
+          "supports": "Congress MP Manickam Tagore alleged Jagan sought relief in CBI cases. The page carries no YSRCP reply.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "ED's plea for day-to-day hearings in Jagan cases should have been filed long ago: TDP MLA",
+          "outlet": "The Hans India",
+          "date": "2026-10-12",
+          "url": "https://www.thehansindia.com/news/cities/amaravati/eds-plea-for-day-to-day-hearings-in-jagan-cases-should-have-been-filed-long-ago-tdp-mla-1131433",
+          "type": "news",
+          "supports": "ED approached the Telangana High Court for day-to-day hearings in the CBI special court cases against Jagan.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "ED heat up as Jagan DA trial resumes, Avinash grilled",
+          "outlet": "The Hans India",
+          "date": "2026-10-15",
+          "url": "https://www.thehansindia.com/andhra-pradesh/ed-heat-up-as-jagan-da-trial-resumes-avinash-grilled-1132584",
+          "type": "news",
+          "supports": "Discharge petitions cleared; CBI court in Hyderabad set to resume regular hearings and directed the accused to appear.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "HC vetoes CBI court order, exempts Jagan from personal appearance",
+          "outlet": "Deccan Chronicle",
+          "date": "2022-08-26",
+          "url": "https://www.deccanchronicle.com/nation/crime/270822/hc-vetoes-cbi-court-order-exempts-jagan-from-personal-appearance.html",
+          "type": "news",
+          "supports": "\"allowing his plea for exemption from personal appearance before the CBI court on every trial day\"",
+          "checked": true
+        },
+        {
+          "id": "s21",
+          "title": "ED moves Telangana HC seeking speedy, daily trial against Jagan Mohan Reddy, others",
+          "outlet": "The Hans India",
+          "date": "2026-10-10",
+          "url": "https://www.thehansindia.com/news/national/ed-moves-telangana-hc-seeking-speedy-daily-trial-against-jagan-mohan-reddy-others-1131021",
+          "type": "news",
+          "supports": "\"The petition filed by the ED before the High Court on September 23\"",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "p-jagan-mohan-reddy",
+          "why": "YSRCP chief and accused in the CBI cases"
+        },
+        {
+          "to": "naidu-polavaram-atm-to-nda-skill-case-closed",
+          "why": "Andhra's other party with cases and BJP ties"
+        }
+      ],
+      "tags": [
+        "Jagan Mohan Reddy",
+        "YSRCP",
+        "CBI",
+        "disproportionate assets",
+        "trial delay",
+        "Parliament votes"
+      ]
+    },
+    {
+      "id": "nitish-quit-rjd-cbi-case-shah-never-then-nda-2024",
+      "chapter": "deals",
+      "headline": "Shah: Nitish will \"never\" rejoin NDA. Within a year he was back.",
+      "dek": "Nitish Kumar left the RJD alliance on 26 July 2017, weeks after a CBI case on Tejashwi Yadav, and Modi praised him. He quit the NDA in August 2022. Amit Shah said at a Patna event that Nitish would never be admitted to the NDA again. On 28 January 2024 he was back in power with BJP support.",
+      "dateStart": "2017-07-07",
+      "dateEnd": "2026-04-15",
+      "where": "Bihar",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "No deal document found. Nitish resigned April 2026; BJP's Samrat Choudhary became CM.",
+      "whatHappened": [
+        {
+          "text": "The CBI filed a corruption case against Tejashwi Yadav on 7 July 2017. On 26 July Nitish resigned as chief minister, saying \"my conscience told me to quit\". Modi congratulated him for joining the fight against corruption.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The Mahagathbandhan effectively ended on 26 July 2017 when Nitish resigned. The National lists his return to the NDA that year.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "In August 2022 Nitish broke with the BJP and rejoined the RJD and Congress. On 24 August the CBI searched homes of RJD leaders hours before his floor test.",
+          "sources": [
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "text": "Amit Shah said at a Patna conclave: \"Nitish babu, now you shall never be admitted into the NDA.\" Outlook dates the remark 25 February 2023, but its page dates conflict.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 28 January 2024 Nitish resigned to end his alliance with the RJD and Congress. That evening he was reappointed chief minister with BJP support.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 14 April 2026 Nitish resigned as chief minister. On 15 April BJP's Samrat Choudhary was sworn in, the first BJP chief minister of Bihar, with two JD(U) deputies.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Nitish said in July 2017 he had not asked anyone to resign and that his conscience told him to quit. The sources opened carry no BJP explanation for the reversal of the February 2023 statement.",
+        "sources": [
+          "s1",
+          "s3"
+        ]
+      },
+      "verdict": "The BJP praised Nitish for fighting corruption in 2017, Shah said he was shut out, and the BJP took him back in 2024. The record shows the sequence and the words. It does not show a deal.",
+      "timeline": [
+        {
+          "date": "2017-07-07",
+          "kind": "probe",
+          "text": "CBI files corruption case against Tejashwi Yadav.",
+          "source": "s1"
+        },
+        {
+          "date": "2017-07-26",
+          "kind": "switch",
+          "text": "Nitish quits as CM and leaves the RJD alliance.",
+          "source": "s1"
+        },
+        {
+          "date": "2017-07-26",
+          "kind": "statement",
+          "text": "Modi congratulates Nitish for joining the fight against corruption.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-08",
+          "kind": "event",
+          "text": "Nitish breaks with BJP, rejoins RJD and Congress.",
+          "source": "s3"
+        },
+        {
+          "date": "2022-08-24",
+          "kind": "raid",
+          "text": "CBI searches RJD leaders hours before his floor test.",
+          "source": "s7"
+        },
+        {
+          "date": "2023-02",
+          "kind": "statement",
+          "text": "Shah in Patna: Nitish will never be admitted into NDA (date disputed).",
+          "source": "s4"
+        },
+        {
+          "date": "2024-01-28",
+          "kind": "switch",
+          "text": "Nitish resigns, rejoins NDA, sworn in again with BJP support.",
+          "source": "s3"
+        },
+        {
+          "date": "2026-04-10",
+          "kind": "event",
+          "text": "Nitish Kumar took oath as a Rajya Sabha member on 10 April 2026.",
+          "source": "s21"
+        },
+        {
+          "date": "2026-04-15",
+          "kind": "event",
+          "text": "BJP's Samrat Choudhary sworn in as Bihar CM after Nitish resigns.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-nitish-kumar",
+        "p-narendra-modi",
+        "p-amit-shah",
+        "p-tejashwi-yadav",
+        "p-lalu-prasad-yadav",
+        "p-samrat-choudhary",
+        "party-jdu",
+        "party-rjd",
+        "party-bjp",
+        "i-cbi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "After Nitish Kumar resigns, Modi congratulates him for joining the fight against corruption",
+          "outlet": "Scroll.in",
+          "date": "2017-07-26",
+          "url": "https://scroll.in/latest/845116/scroll_in",
+          "type": "news",
+          "supports": "CBI charged Tejashwi Yadav on 7 July 2017; Nitish resigned 26 July 2017; Modi congratulated him.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Lalu Prasad, Nitish Kumar timeline",
+          "outlet": "The Quint",
+          "date": "2017-07-26",
+          "url": "https://www.thequint.com/news/politics/lalu-prasad-nitish-kumar-timeline",
+          "type": "news",
+          "supports": "The Mahagathbandhan in Bihar effectively ended on 26 July 2017 when Nitish resigned over charges against Tejashwi Yadav.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Nitish Kumar returns to Bihar government with BJP backing",
+          "outlet": "The National",
+          "date": "2024-01-29",
+          "url": "https://www.thenationalnews.com/world/asia/2024/01/29/nitish-kumar-bihar-bjp-yadav",
+          "type": "news",
+          "supports": "Resigned 28 January 2024 and reappointed that evening with BJP support. Lists the 2017 return to NDA and the 2022 exit over BJP trying to split JD(U).",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Nitish joined hands with Cong, RJD for his PM ambitions: BJP's doors forever closed for him, Shah",
+          "outlet": "Outlook India",
+          "date": "2023-02-25",
+          "url": "https://www.outlookindia.com/amp/story/national/nitish-joined-hands-with-cong-rjd-for-his-pm-ambitions-bjp-s-doors-forever-closed-for-him-shah-news-265349",
+          "type": "news",
+          "supports": "Shah at a Patna conclave: \"Nitish babu, now you shall never be admitted into the NDA\". The page dates conflict (25 Feb 2023 and 18 Jan 2024).",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Samrat Choudhary takes oath as Bihar CM, first BJP leader to hold post",
+          "outlet": "Scroll.in",
+          "date": "2026-04-15",
+          "url": "https://scroll.in/latest/1092121/scroll_in",
+          "type": "news",
+          "supports": "Samrat Choudhary sworn in on 15 April 2026 a day after Nitish resigned; two JD(U) deputies.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "CBI raids residences of four RJD leaders hours before floor test in Bihar Assembly",
+          "outlet": "Scroll.in",
+          "date": "2022-08-24",
+          "url": "https://scroll.in/latest/1031166/scroll_in",
+          "type": "news",
+          "supports": "CBI searched four RJD leaders on 24 August 2022, hours before Nitish's trust vote.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Nitish Joined Hands With Cong, RJD For His PM Ambitions; BJP's Doors Forever Closed For Him: Shah",
+          "outlet": "Outlook",
+          "date": "2023-02-25",
+          "url": "https://www.outlookindia.com/national/nitish-joined-hands-with-cong-rjd-for-his-pm-ambitions-bjp-s-doors-forever-closed-for-him-shah-news-265349",
+          "type": "news",
+          "supports": "\"now you shall never be admitted into the NDA\"",
+          "checked": true
+        },
+        {
+          "id": "s21",
+          "title": "Bihar Chief Minister Nitish Kumar takes oath as Rajya Sabha member",
+          "outlet": "All India Radio (newsonair)",
+          "date": "2026-04-10",
+          "url": "https://newsonair.gov.in/bihar-chief-minister-nitish-kumar-takes-oath-as-rajya-sabha-member/",
+          "type": "govt",
+          "supports": "\"took oath as Rajya Sabha member\"",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "cbi-raids-rjd-leaders-nitish-floor-test-2022",
+          "why": "Raids on floor-test day, August 2022"
+        },
+        {
+          "to": "cbi-reopens-closed-lalu-railway-case-after-rjd-jdu-alliance",
+          "why": "Lalu case reopened under the 2022 alliance"
+        }
+      ],
+      "tags": [
+        "Nitish Kumar",
+        "JD(U)",
+        "NDA",
+        "Amit Shah",
+        "Tejashwi Yadav",
+        "CBI",
+        "alliance switch"
+      ],
+      "badge": {
+        "current": "investigation",
+        "earned": true,
+        "note": "'investigation' fits: named outlets document the 2017, 2022 and 2024 switches and Shah's remark. No document or investigation of a deal is cited, and the case does not claim one."
+      }
+    }
+  ],
+  "entities": [
+    {
+      "id": "p-lalu-prasad-yadav",
+      "name": "Lalu Prasad Yadav",
+      "type": "person",
+      "party": "party-rjd",
+      "role": "RJD president, former Bihar chief minister and Union Railway Minister, accused in fodder, IRCTC and land-for-jobs cases."
+    },
+    {
+      "id": "p-tejashwi-yadav",
+      "name": "Tejashwi Yadav",
+      "type": "person",
+      "party": "party-rjd",
+      "role": "Lalu's son, RJD leader, Leader of the Opposition in Bihar, accused in the IRCTC case."
+    },
+    {
+      "id": "p-misa-bharti",
+      "name": "Misa Bharti",
+      "type": "person",
+      "party": "party-rjd",
+      "role": "Lalu's daughter, RJD MP for Pataliputra, recorded as voting Aye on the 2026 Delimitation Bill."
+    },
+    {
+      "id": "p-rabri-devi",
+      "name": "Rabri Devi",
+      "type": "person",
+      "party": "party-rjd",
+      "role": "Former Bihar chief minister, Lalu's wife, named in the land-for-jobs and IRCTC cases."
+    },
+    {
+      "id": "p-prashant-kishor",
+      "name": "Prashant Kishor",
+      "type": "person",
+      "party": "party-jan-suraaj",
+      "role": "Jan Suraaj founder and former poll strategist who alleges an RJD-BJP deal over the Delimitation Bill."
+    },
+    {
+      "id": "p-nitish-kumar",
+      "name": "Nitish Kumar",
+      "type": "person",
+      "party": "party-jdu",
+      "role": "Bihar chief minister and JD(U) leader who has switched between BJP and RJD alliances."
+    },
+    {
+      "id": "p-amit-shah",
+      "name": "Amit Shah",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Union Home Minister, BJP leader."
+    },
+    {
+      "id": "p-mahua-moitra",
+      "name": "Mahua Moitra",
+      "type": "person",
+      "party": "party-tmc",
+      "role": "TMC MP who posted that Engineer Rashid would get bail on 8 December 2026."
+    },
+    {
+      "id": "p-engineer-rashid",
+      "name": "Abdul Rashid Sheikh (Engineer Rashid)",
+      "type": "person",
+      "role": "Independent MP for Baramulla, jailed since a 2019 NIA arrest, recorded as voting Aye on the 2026 Bill."
+    },
+    {
+      "id": "p-ajit-pawar",
+      "name": "Ajit Pawar",
+      "type": "person",
+      "party": "party-ncp",
+      "role": "NCP leader who split the party in July 2023 and became Maharashtra deputy chief minister.",
+      "partyHistory": [
+        {
+          "party": "party-inc",
+          "from": "1982",
+          "to": "1999"
+        },
+        {
+          "party": "party-ncp",
+          "from": "1999"
+        }
+      ]
+    },
+    {
+      "id": "p-praful-patel",
+      "name": "Praful Patel",
+      "type": "person",
+      "party": "party-ncp",
+      "role": "NCP leader with Ajit Pawar, ED attached Ceejay House floors in the Iqbal Mirchi case.",
+      "partyHistory": [
+        {
+          "party": "party-ncp",
+          "from": "1999"
+        }
+      ]
+    },
+    {
+      "id": "p-hasan-mushrif",
+      "name": "Hasan Mushrif",
+      "type": "person",
+      "party": "party-ncp",
+      "role": "NCP minister under ED probe over a Kolhapur sugar factory when he joined the government.",
+      "partyHistory": [
+        {
+          "party": "party-ncp",
+          "from": "1999"
+        }
+      ]
+    },
+    {
+      "id": "p-sharad-pawar",
+      "name": "Sharad Pawar",
+      "type": "person",
+      "party": "party-ncp-sp",
+      "role": "NCP founder whose faction lost the party name and symbol in February 2024."
+    },
+    {
+      "id": "p-eknath-shinde",
+      "name": "Eknath Shinde",
+      "type": "person",
+      "party": "party-shiv-sena",
+      "role": "Led the June 2022 Shiv Sena rebellion, became Maharashtra chief minister with BJP."
+    },
+    {
+      "id": "p-sushil-modi",
+      "name": "Sushil Modi",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP Rajya Sabha MP and former Bihar deputy chief minister."
+    },
+    {
+      "id": "party-jan-suraaj",
+      "name": "Jan Suraaj Party",
+      "type": "party",
+      "role": "Bihar party founded by Prashant Kishor."
+    },
+    {
+      "id": "party-rjd",
+      "name": "Rashtriya Janata Dal",
+      "type": "party",
+      "role": "Bihar party led by Lalu Prasad Yadav."
+    },
+    {
+      "id": "party-jdu",
+      "name": "Janata Dal (United)",
+      "type": "party",
+      "role": "Bihar party led by Nitish Kumar."
+    },
+    {
+      "id": "party-bjp",
+      "name": "Bharatiya Janata Party",
+      "type": "party",
+      "role": "Ruling party at the Centre since 2014."
+    },
+    {
+      "id": "party-tmc",
+      "name": "Trinamool Congress",
+      "type": "party",
+      "role": "West Bengal ruling party."
+    },
+    {
+      "id": "party-aap",
+      "name": "Aam Aadmi Party",
+      "type": "party",
+      "role": "Delhi and Punjab party."
+    },
+    {
+      "id": "party-ncp",
+      "name": "Nationalist Congress Party",
+      "type": "party",
+      "role": "Party now led by Ajit Pawar after the 2023 split."
+    },
+    {
+      "id": "party-ncp-sp",
+      "name": "NCP (Sharadchandra Pawar)",
+      "type": "party",
+      "role": "Sharad Pawar's faction after losing the NCP name."
+    },
+    {
+      "id": "party-shiv-sena",
+      "name": "Shiv Sena",
+      "type": "party",
+      "role": "Party led by Eknath Shinde after the 2022 split."
+    },
+    {
+      "id": "i-cbi",
+      "name": "Central Bureau of Investigation",
+      "type": "agency",
+      "role": "India's federal police agency, under the Centre."
+    },
+    {
+      "id": "i-ed",
+      "name": "Enforcement Directorate",
+      "type": "agency",
+      "role": "Federal money-laundering agency, under the Finance Ministry."
+    },
+    {
+      "id": "i-eci",
+      "name": "Election Commission of India",
+      "type": "institution",
+      "role": "Constitutional body that runs elections and rules on party names and symbols."
+    },
+    {
+      "id": "i-parliament",
+      "name": "Parliament of India",
+      "type": "institution",
+      "role": "Lok Sabha and Rajya Sabha."
+    },
+    {
+      "id": "p-chandrababu-naidu",
+      "name": "N. Chandrababu Naidu",
+      "type": "person",
+      "party": "party-tdp",
+      "partyHistory": [
+        {
+          "party": "party-inc",
+          "from": "1978",
+          "to": "1983"
+        },
+        {
+          "party": "party-tdp",
+          "from": "1983"
+        }
+      ],
+      "role": "TDP chief and Andhra Pradesh Chief Minister. Arrested in September 2023. TDP rejoined the NDA in March 2024."
+    },
+    {
+      "id": "p-jagan-mohan-reddy",
+      "name": "Y. S. Jagan Mohan Reddy",
+      "type": "person",
+      "party": "party-ysrcp",
+      "partyHistory": [
+        {
+          "party": "party-inc",
+          "from": "2009",
+          "to": "2010-11"
+        },
+        {
+          "party": "party-ysrcp",
+          "from": "2011-03"
+        }
+      ],
+      "role": "YSRCP chief and Andhra Pradesh Chief Minister 2019 to 2024. Accused in CBI and ED disproportionate assets cases since 2011."
+    },
+    {
+      "id": "p-samrat-choudhary",
+      "name": "Samrat Choudhary",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP leader. Sworn in as Bihar Chief Minister on 15 April 2026, the first BJP chief minister of the state."
+    },
+    {
+      "id": "party-ysrcp",
+      "name": "YSR Congress Party",
+      "type": "party",
+      "role": "Party led by Jagan Mohan Reddy. Outside the NDA but backed several Modi government bills."
+    },
+    {
+      "id": "party-tdp",
+      "name": "Telugu Desam Party",
+      "type": "party",
+      "role": "Andhra Pradesh party led by Chandrababu Naidu. Quit the NDA in March 2018 and rejoined on 9 March 2024."
+    },
+    {
+      "id": "party-inc",
+      "name": "Indian National Congress",
+      "type": "party",
+      "role": "Opposition party."
+    },
+    {
+      "id": "i-supreme-court",
+      "name": "Supreme Court of India",
+      "type": "institution",
+      "role": "Highest court of India."
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "Lalu Prasad or his family got legal relief (bail, discharge, closure, softer agency stance) in return for RJD MPs backing the 2026 delimitation Bill.",
+      "whatWasFound": "On 26 November 2026 the Delhi High Court dismissed the Lalu family's pleas and upheld the IRCTC charge order, giving no relief.",
+      "sources": [
+        "https://www.livelaw.in/high-court/delhi-high-court/irctc-scam-delhi-high-court-upholds-framing-of-corruption-charges-against-lalu-prasad-yadav-rabri-devi-tejashwi-yadav-ors-560089"
+      ],
+      "status": "false"
+    },
+    {
+      "claim": "CBI's land-for-jobs probe was closed in 2021 and reopened after the RJD-JDU government formed in 2022.",
+      "whatWasFound": "The CBI opened a preliminary enquiry on 23 September 2021 and filed the FIR on 18 May 2022, while Nitish was still with the BJP.",
+      "sources": [
+        "https://www.tribuneindia.com/news/nation/land-for-jobs-scam-in-railways-cbi-files-fresh-case-against-lalu-prasad-396510/amp"
+      ],
+      "status": "false"
+    },
+    {
+      "claim": "BRS, BSP, AIADMK, JD(S) agency action tracking alliances.",
+      "whatWasFound": "Searches and the opened Outlook article name no BRS, BSP, AIADMK or JD(S) leader, so the claim could not be tied to any agency action.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Naidu: the skill case was a BJP-directed matter.",
+      "whatWasFound": "The opened report says the case was registered under the YSRCP government in 2019 and closed after the court accepted the CID's findings; it links no step to the BJP.",
+      "sources": [],
+      "status": "dropped"
+    },
+    {
+      "claim": "Tejashwi said 'the truth will come to light'.",
+      "whatWasFound": "Coordinator search found Tejashwi saying \"All answers will be given on the floor of the assembly\" and calling the agencies the BJP's three jamai, but not these words. The Quint quote the agent found is from a different event.",
+      "sources": [
+        "s11"
+      ],
+      "status": "dropped"
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "ncp-sena-splits-ed-probes-ec-symbols",
+      "lead": "Ajit Pawar, Praful Patel, Hasan Mushrif and Bhujbal ED cases belong to R01 washing-maharashtra; check what happened to each probe after July 2023."
+    },
+    {
+      "from": "cbi-raids-rjd-leaders-nitish-floor-test-2022",
+      "lead": "R05 agency-others covers Lalu land-for-jobs history; align charge-framing dates (reports conflict between January and February 2026)."
+    },
+    {
+      "from": "rjd-mps-delimitation-vote-lalu-cases",
+      "lead": "Watch 8 December (Engineer Rashid bail plea), 16 December (Delhi High Court on Lalu's PMLA challenge) and 21 December (trial court). Update this case if relief follows."
+    },
+    {
+      "from": "delimitation-bill-defeated-april-passed-december",
+      "lead": "R18 power-grab and R17 elections may want the intimidation allegation and Abhishek Banerjee's claim of 8-9 TMC-side crossovers; not verified here."
+    },
+    {
+      "from": "cbi-reopens-closed-lalu-railway-case-after-rjd-jdu-alliance",
+      "lead": "Misa Bharti's own ED money-laundering case status in 2026 was not checked; relevant to any RJD relief claim."
+    },
+    {
+      "from": "naidu-polavaram-atm-to-nda-skill-case-closed",
+      "lead": "The Andhra distillery case against Naidu was also closed in December 2025 (South First); not written up. Link to R04 Magunta Reddy approver and TDP."
+    },
+    {
+      "from": "jagan-ysrcp-cbi-cases-no-trial-modi-bills",
+      "lead": "Adani bribery allegation naming Jagan in the November 2024 US indictment (R09) was not checked here."
+    }
+  ]
+}

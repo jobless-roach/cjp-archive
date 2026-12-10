@@ -1,0 +1,1397 @@
+{
+  "agent": "r27-leads",
+  "generatedAt": "2026-12-09",
+  "cases": [
+    {
+      "id": "prafulla-samal-family-bjp-ed-deal-allegation",
+      "chapter": "deals",
+      "headline": "Sons and sister of BJD veteran join BJP. MLA alleges ED deal.",
+      "dek": "On 6 December 2025 two sons and a sister of former BJD minister Prafulla Samal joined the BJP in Odisha. A BJD MLA said the move was a deal to escape an ED case.",
+      "dateStart": "2025-12-06",
+      "where": "Odisha",
+      "evidence": "allegation",
+      "outcome": "pending",
+      "outcomeText": "Joining documented. ED case status and any link not verified.",
+      "whatHappened": [
+        {
+          "text": "On 6 December 2025, two sons and a sister of former BJD minister Prafulla Samal joined the BJP in Bhadrak, Odisha.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "A BJD MLA alleged the joining was part of a deal to escape an ED case linked to the family's engineering college.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The sons, Prayaskanti and Pranitkanti, and sister Urmila Nayak joined at the BJP state headquarters, PTI reported.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Sources read do not confirm the ED case's current stage or any link between the joining and that case.",
+          "sources": [
+            "s1"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Prafulla Samal was not available for comment. The reports read carry no BJP response to the deal allegation.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "The joining is on record. The deal is one opposition legislator's claim, and no finding backs it yet.",
+      "timeline": [
+        {
+          "date": "2025-12-06",
+          "kind": "switch",
+          "text": "Samal's sons and sister join the BJP in Bhadrak.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-12-06",
+          "kind": "statement",
+          "text": "BJD MLA alleges the joining was a deal to escape an ED case.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-12-06",
+          "kind": "event",
+          "text": "Prafulla Samal not available for comment.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "p-prafulla-samal",
+        "party-bjd",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Odisha: Veteran BJD leader Prafulla Samal's two sons, sister join BJP",
+          "outlet": "OrissaPOST",
+          "date": "2025-12-06",
+          "url": "https://www.orissapost.com/odisha-veteran-bjd-leader-prafulla-samals-two-sons-sister-join-bjp/amp",
+          "type": "news",
+          "supports": "Family joined the BJP. A BJD MLA called it a deal to escape an ED case. Samal did not comment.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        },
+        {
+          "id": "s2",
+          "title": "PTI: Samal's sons and sister join BJP in Odisha",
+          "outlet": "The Week (PTI)",
+          "date": "2025-12-06",
+          "url": "https://www.theweek.in/wire-updates/national/2025/12/06/ces33-od-bjd-bjp-join.html",
+          "type": "news",
+          "supports": "PTI report of the joining at the BJP's Odisha state headquarters.",
+          "checked": false
+        }
+      ],
+      "media": [],
+      "links": [],
+      "tags": [
+        "odisha",
+        "bjd",
+        "bjp",
+        "ed-case",
+        "defection"
+      ]
+    },
+    {
+      "id": "bhupen-borah-case-ordered-then-joined-bjp-2026",
+      "chapter": "washing-machine",
+      "headline": "Case ordered against former Congress chief. He joined BJP 15 days later.",
+      "dek": "On 7 February 2026 Assam's chief minister directed police to register a case against Bhupen Borah. Borah joined the BJP on 22 February 2026.",
+      "dateStart": "2026-02-07",
+      "dateEnd": "2026-02-22",
+      "where": "Assam",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "No FIR outcome, closure or court order found through December 2026.",
+      "whatHappened": [
+        {
+          "text": "On 7 February 2026 Assam Chief Minister Himanta Biswa Sarma directed the DGP to register a case against Borah over alleged indecent behaviour in public.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The complaint concerned an alleged obscene gesture at a public place, according to the report.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Borah joined the BJP in Guwahati on 22 February 2026, in the presence of the chief minister.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Sources read report no FIR outcome, withdrawal or court order. The status can be checked against Assam police or court records.",
+          "sources": [
+            "s1"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Sarma ordered the case. No statement from Borah or the police on the FIR was found in the sources checked.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "The order and the switch are both documented. Whether the case was pursued is not on any record found here.",
+      "timeline": [
+        {
+          "date": "2026-02-07",
+          "kind": "probe",
+          "text": "Assam CM directs DGP to register case against Borah.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-02-22",
+          "kind": "switch",
+          "text": "Borah joins the BJP in Guwahati in the CM's presence.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-12-09",
+          "kind": "event",
+          "text": "No FIR outcome found in sources to December 2026.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "p-bhupen-borah",
+        "p-himanta-biswa-sarma",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Assam CM directs DGP to register case against Bhupen Borah over alleged 'obscene gesture' in public place",
+          "outlet": "India Today NE",
+          "date": "2026-02-07",
+          "url": "https://www.indiatodayne.in/assam/story/assam-cm-directs-dgp-to-register-case-against-bhupen-borah-over-alleged-obscene-gesture-in-public-place-1342841-2026-02-07",
+          "type": "news",
+          "supports": "The CM directed police to register a case over alleged indecent behaviour in public.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s2",
+          "title": "Former Assam Congress chief Bhupen Kumar Borah joins BJP",
+          "outlet": "All India Radio (Akashvani News)",
+          "date": "2026-02-22",
+          "url": "https://newsonair.gov.in/former-assam-congress-chief-bhupen-kumar-borah-joins-bjp/",
+          "type": "govt",
+          "supports": "Borah joined the BJP in Guwahati in the presence of the Assam CM.",
+          "checked": false
+        }
+      ],
+      "media": [],
+      "links": [],
+      "tags": [
+        "assam",
+        "congress",
+        "defection",
+        "fir"
+      ]
+    },
+    {
+      "id": "amira-foods-promoters-fugitive-declared-2026",
+      "chapter": "fled",
+      "headline": "Amira Foods promoters declared fugitives over Rs 1,201.85 crore loss.",
+      "dek": "A special PMLA court declared promoters Karan Chanana and Anita Daing fugitive economic offenders on 6 February 2026. The ED says both live abroad.",
+      "dateStart": "2017",
+      "dateEnd": "2026-02-06",
+      "where": "Haryana",
+      "money": {
+        "crore": 1201.85,
+        "label": "Rs 1,201.85 crore wrongful loss to a bank consortium, per ED"
+      },
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Declared fugitives Feb 2026. Prosecution complaint pending. No conviction.",
+      "whatHappened": [
+        {
+          "text": "Loans to Amira Pure Foods became NPA during 2017, the ED says, causing a wrongful loss of about Rs 1,201.85 crore to a bank consortium led by Canara Bank.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The ED says promoters Karan Chanana and Anita Daing were residing in the United Kingdom and the United Arab Emirates.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 6 February 2026 the court declared both fugitive economic offenders and ordered confiscation of 46 properties worth about Rs 123 crore in Karnal and Faridabad.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The ED says its prosecution complaint is pending and further investigation is in progress. The accused have not been tried.",
+          "sources": [
+            "s1"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "No response from Amira Foods or the promoters was found in the sources checked. The release gives only the ED's account.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "A court has declared the promoters fugitives on the ED's account of the loss. The loss itself is untried.",
+      "timeline": [
+        {
+          "date": "2017",
+          "kind": "event",
+          "text": "Loans turn NPA, according to the ED.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-02-06",
+          "kind": "verdict",
+          "text": "Court declares promoters fugitive economic offenders and orders confiscation.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-07-30",
+          "kind": "event",
+          "text": "ED publishes release on the fugitive declaration and property attachments.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "p-karan-chanana",
+        "p-anita-daing",
+        "c-amira-pure-foods",
+        "i-ed"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "ED press release on Amira Pure Foods promoters declared fugitive economic offenders",
+          "outlet": "Directorate of Enforcement (ED), Government of India",
+          "date": "2026-07-30",
+          "url": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/e03804ed-3215-47c4-9383-0240611d1d75_Press%20Release_Amira_PAO%20GNZO%203072026_1.pdf",
+          "type": "govt",
+          "supports": "ED says a court declared two promoters fugitive economic offenders on 6 February 2026.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.enforcementdirectorate.gov.in/media/press-release-documents/e03804ed-3215-47c4-9383-0240611d1d75_Press%20Release_Amira_PAO%20GNZO%203072026_1.pdf",
+          "caption": "ED release on the fugitive declaration and confiscation of 46 properties in Haryana.",
+          "credit": "Directorate of Enforcement, Government of India"
+        }
+      ],
+      "links": [],
+      "tags": [
+        "bank-fraud",
+        "fugitive",
+        "haryana"
+      ]
+    },
+    {
+      "id": "idfc-first-bank-haryana-chandigarh-public-funds-diverted",
+      "chapter": "public-loot",
+      "headline": "Rs 645 crore of Haryana and Chandigarh public money diverted, ED says.",
+      "dek": "The ED says about Rs 645 crore of public funds was diverted through IDFC FIRST Bank accounts to shell entities. It filed a complaint against 14 accused on 31 July 2026.",
+      "dateStart": "2026-07-31",
+      "where": "Haryana, Chandigarh",
+      "money": {
+        "crore": 645,
+        "label": "Rs 645 crore of public funds diverted, per ED"
+      },
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Prosecution complaint July 2026. Investigation continues. No conviction.",
+      "whatHappened": [
+        {
+          "text": "The ED says about Rs 645 crore of public funds was fraudulently diverted from IDFC FIRST Bank accounts of government bodies to shell entities.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The ED says the scheme used forged fixed deposit receipts, forged RTGS and NEFT requests and other forged bank papers.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The ED's Chandigarh office filed a prosecution complaint against 14 accused on 31 July 2026, and attached Rs 200.84 crore of assets.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "FIRs were registered by Haryana's Anti-Corruption Bureau and Chandigarh's Economic Offences Wing. The ED says certain public servants' role is under further probe.",
+          "sources": [
+            "s1"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "No response from IDFC FIRST Bank, the Haryana government or the accused was found in the sources checked.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "This is the ED's account in a prosecution complaint. The release names no politician, so no party or minister is linked here.",
+      "timeline": [
+        {
+          "date": "2026-07-31",
+          "kind": "chargesheet",
+          "text": "ED files prosecution complaint against 14 accused in PMLA court.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-07-31",
+          "kind": "event",
+          "text": "ED attaches Rs 200.84 crore of assets in the case.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-07-31",
+          "kind": "probe",
+          "text": "ED says the role of certain public servants is under probe.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "i-ed",
+        "c-idfc-first-bank"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "ED press release on Rs 645 crore diverted through IDFC First Bank accounts",
+          "outlet": "Directorate of Enforcement (ED), Government of India",
+          "date": "2026-07-31",
+          "url": "https://enforcementdirectorate.gov.in/media/press-release-documents/786282bf-a842-420d-9657-66aec7044d90_Press%20Release%20IDFC%20First%20Bank%20Case%20%20PAO%203172026.pdf",
+          "type": "govt",
+          "supports": "ED says Rs 645 crore of public funds was diverted to shell entities; 14 accused named.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [],
+      "tags": [
+        "bank-fraud",
+        "haryana",
+        "chandigarh",
+        "public-funds"
+      ]
+    },
+    {
+      "id": "ghatkopar-hoarding-criminal-conspiracy-inquiry-2026",
+      "chapter": "collapse",
+      "headline": "Ghatkopar hoarding killed 17. Inquiry calls it criminal conspiracy.",
+      "dek": "A hoarding fell in Ghatkopar, Mumbai, in May 2024 and killed 17 people. A committee led by retired Chief Justice Dilip Bhosale recommended FIRs against police and BMC officials in March 2026.",
+      "dateStart": "2024-05",
+      "dateEnd": "2026-03-25",
+      "where": "Maharashtra",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Committee urged FIRs in March 2026. Registration not confirmed.",
+      "whatHappened": [
+        {
+          "text": "The Ghatkopar hoarding collapse in Mumbai left 17 people dead and 74 injured, the inquiry report notes.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The Wire reported in 2024 that the collapsed billboard was illegal, citing reports.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "A five-member committee headed by former Chief Justice Dilip Bhosale called it a criminal conspiracy and regulatory failure.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The report says the sequence of events showed collusion between private parties and officials to bypass BMC norms.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The report, tabled in the Maharashtra Assembly in March 2026, recommends FIRs, prosecution and recovery of costs from those responsible.",
+          "sources": [
+            "s1"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "No official reply to the March 2026 recommendations was found in the sources checked.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "A state inquiry calls the collapse a criminal conspiracy and recommends FIRs against officials. No registered FIR appears in these sources.",
+      "timeline": [
+        {
+          "date": "2024-05",
+          "kind": "event",
+          "text": "Hoarding collapses in Ghatkopar, killing 17 people.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-03",
+          "kind": "report",
+          "text": "Bhosale committee report tabled in Maharashtra Assembly.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-03-25",
+          "kind": "event",
+          "text": "Report recommends FIRs against police and BMC officials.",
+          "source": "s1"
+        }
+      ],
+      "people": [],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Ghatkopar Hoarding Collapse Was Criminal Conspiracy, Regulatory Failure: Inquiry Committee Recommends FIRs Against Police, BMC Officials",
+          "outlet": "Free Press Journal",
+          "date": "2026-03-25",
+          "url": "https://www.freepressjournal.in/mumbai/ghatkopar-hoarding-collapse-was-criminal-conspiracy-regulatory-failure-inquiry-committee-recommends-firs-against-police-bmc-officials",
+          "type": "news",
+          "supports": "Inquiry committee calls the collapse criminal conspiracy and recommends FIRs against officials.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s2",
+          "title": "Fourteen Dead, Over 70 Hurt, Collapsed Mumbai Billboard Was 'Illegal': Reports",
+          "outlet": "The Wire",
+          "date": "2024-05-14",
+          "url": "https://thewire.in/urban/fourteen-dead-over-70-hurt-collapsed-mumbai-billboard-was-illegal-say-reports",
+          "type": "news",
+          "supports": "Headline says the collapsed billboard was illegal, citing reports, in 2024.",
+          "checked": false
+        }
+      ],
+      "media": [],
+      "links": [],
+      "tags": [
+        "mumbai",
+        "hoarding",
+        "inquiry",
+        "bmc"
+      ]
+    },
+    {
+      "id": "kundmala-bridge-pune-declared-unsafe-collapse-2025",
+      "chapter": "collapse",
+      "headline": "Pune bridge had been declared unsafe. Four died when it fell.",
+      "dek": "The Kundmala bridge over the Indrayani River in Maval, Pune district, collapsed in 2025, killing four people. The PWD minister told the Assembly it had already been declared unsafe.",
+      "dateStart": "2025",
+      "dateEnd": "2025-07-22",
+      "where": "Maharashtra (Pune district)",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "State committee appointed 2025. No report or accountability found.",
+      "whatHappened": [
+        {
+          "text": "The Kundmala bridge over the Indrayani River, in Maval taluka of Pune district, collapsed. Four people died.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "PWD Minister Shivrendra Singhraje Bhosale told the Assembly the bridge had already been declared unsafe, and warning signs had been posted.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "A probe found that neither the Zilla Parishad nor the PWD took full responsibility for the bridge's upkeep.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The state appointed a three-member committee to investigate. Its findings and any action were not found in the sources checked.",
+          "sources": [
+            "s1"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The minister told the Assembly strict action would be taken against those found responsible once the three-member committee reports.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "The bridge had been flagged unsafe before it fell. The probe describes a gap in upkeep between two bodies, and no accountability is on record.",
+      "timeline": [
+        {
+          "date": "2025-07-02",
+          "kind": "probe",
+          "text": "State orders probe; PWD confirms the bridge was declared unsafe.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-07-22",
+          "kind": "report",
+          "text": "Probe finds the ZP and PWD each left upkeep unclaimed.",
+          "source": "s2"
+        },
+        {
+          "date": "2025",
+          "kind": "event",
+          "text": "Three-member committee appointed to investigate the collapse.",
+          "source": "s1"
+        }
+      ],
+      "people": [],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Maharashtra Government Orders Probe Into Kundmala Bridge Tragedy; Four Dead, PWD Confirms Bridge Was Declared Unsafe",
+          "outlet": "Free Press Journal",
+          "date": "2025-07-02",
+          "url": "https://www.freepressjournal.in/amp/mumbai/maharashtra-government-orders-probe-into-kundmala-bridge-tragedy-four-dead-pwd-confirms-bridge-was-declared-unsafe",
+          "type": "news",
+          "supports": "Four dead. The minister told the Assembly the bridge was already declared unsafe.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s2",
+          "title": "Probe reveals Kund Mala bridge collapse due to Pune ZP, PWD apathy",
+          "outlet": "Punekar News",
+          "date": "2025-07-22",
+          "url": "https://www.punekarnews.in/probe-reveals-kund-mala-bridge-collapse-due-to-pune-zp-pwd-apathy-63-unsafe-bridges-to-be-demolished/",
+          "type": "news",
+          "supports": "Probe finds neither the ZP nor the PWD assumed full upkeep responsibility.",
+          "checked": false,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [],
+      "tags": [
+        "pune",
+        "bridge",
+        "pwd",
+        "maharashtra"
+      ]
+    },
+    {
+      "id": "chinmayanand-shahjahanpur-case-withdrawal-refused-2018",
+      "chapter": "protected",
+      "headline": "UP sought to drop rape case against former Union minister.",
+      "dek": "In 2018 the Uttar Pradesh government tried to withdraw a rape and kidnapping case against former Union minister Swami Chinmayanand. A magistrate and the High Court refused.",
+      "dateStart": "2018-04",
+      "dateEnd": "2022-09-30",
+      "where": "Uttar Pradesh",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Withdrawal refused, upheld 2022. 2026 trial status not verified.",
+      "whatHappened": [
+        {
+          "text": "In April 2018 the Yogi Adityanath government decided to withdraw a rape and kidnapping case against former Union minister Chinmayanand.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The state applied to withdraw the prosecution. The chief judicial magistrate in Shahjahanpur declined to allow the withdrawal.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "In September 2022 the Allahabad High Court upheld that refusal. Justice Rahul Chaturvedi said the district magistrate gave no good reason for withdrawal.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The High Court also slammed the Uttar Pradesh government for its decision.",
+          "sources": [
+            "s1"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "No statement from the accused or the state on the 2022 ruling was found in the sources checked.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "The state tried to drop a rape case against a former Union minister. The courts refused, and the trial's 2026 position is not on record here.",
+      "timeline": [
+        {
+          "date": "2018-04-10",
+          "kind": "statement",
+          "text": "UP government decides to withdraw rape and kidnapping case.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-09-30",
+          "kind": "verdict",
+          "text": "Allahabad High Court upholds refusal to withdraw the case.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-12-09",
+          "kind": "event",
+          "text": "Current trial status not verified in these sources.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "p-swami-chinmayanand",
+        "p-yogi-adityanath"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Allahabad High Court Upholds Rejection Of State's Plea To Withdraw Rape Case Against Swami Chinmayanand, Slams UP Govt",
+          "outlet": "LiveLaw",
+          "date": "2022-09-30",
+          "url": "https://www.livelaw.in/amp/news-updates/allahabad-high-court-upholds-rejection-state-plea-withdraw-rape-case-swami-chinmayanand-slams-up-govt-210712",
+          "type": "news",
+          "supports": "High Court upheld refusal of the state's plea to withdraw the rape case in 2022.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        },
+        {
+          "id": "s2",
+          "title": "UP government decides to withdraw rape case against former Union minister Chinmayananda",
+          "outlet": "Scroll.in",
+          "date": "2018-04-10",
+          "url": "https://scroll.in/latest/875190/scroll_in",
+          "type": "news",
+          "supports": "Reported the UP government's 2018 decision to withdraw the rape and kidnapping case.",
+          "checked": false
+        }
+      ],
+      "media": [],
+      "links": [],
+      "tags": [
+        "uttar-pradesh",
+        "case-withdrawal",
+        "high-court"
+      ]
+    },
+    {
+      "id": "indore-bhagirathpura-water-deaths-judicial-panel-2026",
+      "chapter": "state-scams",
+      "headline": "Indore water deaths: judicial panel blames six officials.",
+      "dek": "Deaths in Indore's Bhagirathpura area in early 2026 were linked to contaminated drinking water. A committee on High Court directions linked 24 of 36 recorded deaths to it.",
+      "dateStart": "2026-01",
+      "dateEnd": "2026-10-01",
+      "where": "Madhya Pradesh",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Six officials blamed. Full report unpublished. Action not confirmed.",
+      "whatHappened": [
+        {
+          "text": "Contaminated drinking water in Bhagirathpura, Indore, was linked to deaths in early 2026.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "A committee led by Justice Sushil Gupta, formed on Madhya Pradesh High Court directions, produced a 150-page report.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The committee linked 24 of 36 recorded deaths to contaminated water and found pipeline tender delays.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "It held six civic officials responsible, including a former municipal commissioner. Some former commissioners reportedly received a clean chit.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "ThePrint reported the panel's finding that the deaths could have been prevented had pipeline replacement been completed on time.",
+          "sources": [
+            "s2"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The state's response to the full report was not found in the sources checked. Sources read report its findings from extracts only.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "A court-directed panel says late pipeline work made the deaths preventable. It blamed civic officials, and the state's answer is not on record here.",
+      "timeline": [
+        {
+          "date": "2026-01",
+          "kind": "event",
+          "text": "Contaminated water deaths reported in Bhagirathpura, Indore.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-08-30",
+          "kind": "report",
+          "text": "Committee links 24 of 36 deaths to contaminated water, blames six officials.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-10-01",
+          "kind": "report",
+          "text": "ThePrint reports the finding that the deaths were preventable.",
+          "source": "s2"
+        }
+      ],
+      "people": [],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Indore Bhagirathpura Water Tragedy: 6 Officials Blamed, Politicians Cleared; 24 Deaths Linked To Contaminated Water",
+          "outlet": "Free Press Journal",
+          "date": "2026-08-30",
+          "url": "https://www.freepressjournal.in/indore/indore-bhagirathpura-water-tragedy-6-officials-blamed-politicians-cleared-24-deaths-linked-to-contaminated-water",
+          "type": "news",
+          "supports": "Panel links 24 of 36 deaths to contaminated water and holds six civic officials responsible.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s2",
+          "title": "Indore water-linked deaths preventable, pipeline tender delays contributed to tragedy: Judicial panel",
+          "outlet": "ThePrint (PTI)",
+          "date": "2026-10-01",
+          "url": "https://theprint.in/india/indore-water-linked-deaths-preventable-pipeline-tender-delays-contributed-to-tragedy-judicial-panel/3059193/",
+          "type": "news",
+          "supports": "PTI report: deaths preventable and pipeline tender delays contributed.",
+          "checked": false
+        }
+      ],
+      "media": [],
+      "links": [],
+      "tags": [
+        "indore",
+        "water",
+        "madhya-pradesh",
+        "pipeline"
+      ]
+    },
+    {
+      "id": "up-ayushman-bharat-6239-claims-officials-logins-2025",
+      "chapter": "state-scams",
+      "headline": "Rs 10 crore in Ayushman Bharat claims approved on officials' logins.",
+      "dek": "A Lucknow police FIR says 6,239 high-value claims from 39 private hospitals were approved in May 2025 using officials' logins. Reports put the amount at about Rs 10 crore.",
+      "dateStart": "2025-05-01",
+      "dateEnd": "2025-06-11",
+      "where": "Uttar Pradesh",
+      "money": {
+        "crore": 10,
+        "label": "About Rs 10 crore in disputed Ayushman Bharat claims, per FIR reports"
+      },
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "FIR filed June 2025. No arrest, chargesheet or court update found.",
+      "whatHappened": [
+        {
+          "text": "Between 1 and 22 May 2025, 6,239 high-value claims from 39 private hospitals were approved and paid, according to the FIR.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The claims went through the National Health Authority's online portal, mostly at odd hours, the FIR says.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Login credentials of officials, including staff of the implementation agency and the SACHIS CEO, were misused, the FIR says.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "An FIR was registered at Hazratganj police station after an audit flagged irregularities.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Reports put the amount at about Rs 10 crore. The Free Press Journal said several officials from a state agency were involved.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The sources read do not record a reply from the implementing agency or the accused. The FIR is the official record cited.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "A police FIR alleges officials' logins approved 6,239 claims. These are allegations, and no one has been found guilty.",
+      "timeline": [
+        {
+          "date": "2025-05-22",
+          "kind": "event",
+          "text": "Disputed claims approved between 1 and 22 May 2025.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-06-09",
+          "kind": "probe",
+          "text": "FIR registered at Hazratganj police station after audit.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-06-11",
+          "kind": "event",
+          "text": "Medical Dialogues and FPJ report the FIR and the Rs 10 crore figure.",
+          "source": "s1"
+        }
+      ],
+      "people": [],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Rs 10 Crore Ayushman Bharat Fraud in UP: Over 6000 fake claims approved",
+          "outlet": "Medical Dialogues",
+          "date": "2025-06-11",
+          "url": "https://medicaldialogues.in/amp/news/health/hospital-diagnostics/rs-10-crore-ayushman-bharat-fraud-in-up-over-6000-fake-claims-approved-149837",
+          "type": "news",
+          "supports": "FIR at Hazratganj police station on 6,239 claims approved through officials' credentials.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s2",
+          "title": "Rs 9.94 crore Ayushman Bharat scam in UP: fraudsters used stolen IDs to fake 6,239 beneficiaries",
+          "outlet": "Free Press Journal",
+          "date": "2025-06-11",
+          "url": "https://www.freepressjournal.in/india/994-crore-ayushman-bharat-scam-in-up-fraudsters-used-stolen-ids-to-fake-6239-beneficiaries",
+          "type": "news",
+          "supports": "Reports the alleged scam involved several officials from a state agency.",
+          "checked": false,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [],
+      "tags": [
+        "ayushman-bharat",
+        "health-insurance",
+        "fraud",
+        "uttar-pradesh"
+      ]
+    },
+    {
+      "id": "ratna-bhandar-missing-keys-report-withheld-odisha",
+      "chapter": "cover-up",
+      "headline": "Odisha kept Ratna Bhandar missing-keys report from Assembly for years.",
+      "dek": "Keys to the inner chamber of the Ratna Bhandar at the Puri Jagannath temple went missing in 2018. The inquiry report was never tabled, and the High Court ordered it tabled in February 2026.",
+      "dateStart": "2018-06",
+      "dateEnd": "2026-02-13",
+      "where": "Odisha",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "High Court ordered tabling Feb 2026. Tabling not confirmed.",
+      "whatHappened": [
+        {
+          "text": "The then BJD government ordered a judicial inquiry in June 2018, after the keys to the Ratna Bhandar went missing.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The Justice Raghubir Dash Commission submitted its report to the state government.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The government did not table the report in the Assembly, though the norms required it.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Years later the BJD government decided to place the report before a Cabinet to be formed after the 2024 Assembly election.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "In February 2026 the Orissa High Court directed the state to place the inquiry report before the Assembly.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "No government statement on the delay was found in the sources checked. The High Court order is the latest step found.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "The report stayed off the Assembly floor for years. A court has now ordered it tabled, and tabling is unconfirmed.",
+      "timeline": [
+        {
+          "date": "2018-06",
+          "kind": "probe",
+          "text": "BJD government orders judicial inquiry into missing Ratna Bhandar keys.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-02-12",
+          "kind": "verdict",
+          "text": "High Court directs Odisha to place the inquiry report before the Assembly.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-02-13",
+          "kind": "event",
+          "text": "OrissaPOST reports the report was not tabled as norms require.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "party-bjd"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Table missing key report in House: HC",
+          "outlet": "OrissaPOST",
+          "date": "2026-02-13",
+          "url": "https://www.orissapost.com/table-missing-key-report-in-house-hc/",
+          "type": "news",
+          "supports": "Government failed to table the inquiry report; High Court order to table it in the Assembly.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s2",
+          "title": "Place report on missing Ratna Bhandar keys before Odisha Assembly, HC tells govt",
+          "outlet": "Sambad English",
+          "date": "2026-02-12",
+          "url": "https://sambadenglish.com/latest-news/place-report-on-missing-ratna-bhandar-keys-before-odisha-assembly-hc-tells-govt-11099975",
+          "type": "news",
+          "supports": "High Court directs the Odisha government to place the inquiry report on the missing keys.",
+          "checked": false,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [],
+      "tags": [
+        "odisha",
+        "temple",
+        "inquiry-report"
+      ]
+    },
+    {
+      "id": "nbwl-standing-committee-approved-protected-area-projects",
+      "chapter": "policy-harm",
+      "headline": "Wildlife board panel approved 2,121 of 2,186 protected-area projects.",
+      "dek": "Article 14 analysed 58 meetings of the National Board for Wildlife's Standing Committee from 2014 to 2026. Petitioners say the approvals diverted at least 95,724 hectares of forest land.",
+      "dateStart": "2014",
+      "dateEnd": "2026-07-11",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Delhi High Court PIL pending. Petitioners' figures not yet tested in court.",
+      "whatHappened": [
+        {
+          "text": "Article 14 analysed 58 Standing Committee meetings between 2014 and 2026. It found 2,121 of 2,186 proposals approved and 52 formally rejected.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Article 14 says the committee approved about 97% of projects inside or near protected areas, including mines, dams and highways.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Former forest officials, conservationists and researchers filed a public interest petition in the Delhi High Court in July 2026.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The petition says the approvals diverted at least 95,724 hectares of forest land, with little ecological scrutiny.",
+          "sources": [
+            "s2"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "No response from the Environment Ministry or the board to the petition was found in the sources checked.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "The approval count and the petitioners' hectare figure are not checked against official minutes. The court has not ruled on either.",
+      "timeline": [
+        {
+          "date": "2014",
+          "kind": "event",
+          "text": "Analysis period begins with Standing Committee approvals from 2014.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-04",
+          "kind": "report",
+          "text": "Article 14 publishes analysis of 58 Standing Committee meetings.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-07-11",
+          "kind": "event",
+          "text": "Petition against board approvals reported as filed in Delhi High Court.",
+          "source": "s2"
+        }
+      ],
+      "people": [],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Defying Courts, Ignoring Science: How India's Wildlife Board Became A Rubber Stamp For Projects In Protected Areas",
+          "outlet": "Article 14",
+          "date": "2026-04",
+          "url": "https://tribe.article-14.com/post/defying-courts-ignoring-science-how-india-s-wildlife-board-became-a-rubber-stamp-for-projects-in-protected-areas-69dc5ec8efdb8",
+          "type": "investigation",
+          "supports": "Analysis of 58 meetings: 2,121 of 2,186 proposals approved, 52 rejected, 2014 to 2026.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        },
+        {
+          "id": "s2",
+          "title": "PIL in Delhi HC challenges NBWL over 97% project approvals in protected forests",
+          "outlet": "NorthEast Now",
+          "date": "2026-07-11",
+          "url": "https://nenow.in/environment/pil-in-delhi-hc-challenges-nbwl-over-97-project-approvals-in-protected-forests.html",
+          "type": "news",
+          "supports": "Petition by former forest officials says approvals diverted at least 95,724 hectares.",
+          "checked": false,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [],
+      "tags": [
+        "wildlife",
+        "forest",
+        "environment",
+        "protected-areas"
+      ]
+    },
+    {
+      "id": "majid-hyderi-psa-detention-quashed-2025",
+      "chapter": "muzzled",
+      "headline": "Kashmir journalist held 17 months under PSA. Court called grounds vague.",
+      "dek": "Journalist Majid Hyderi was held in Srinagar under the Public Safety Act from September 2023. The Jammu and Kashmir and Ladakh High Court quashed the detention in February 2025.",
+      "dateStart": "2023-09-14",
+      "dateEnd": "2025-02-20",
+      "where": "Jammu and Kashmir",
+      "evidence": "investigation",
+      "outcome": "punished-messenger",
+      "outcomeText": "PSA detention quashed Feb 2025 as vague. Later status not confirmed.",
+      "whatHappened": [
+        {
+          "text": "Police took independent journalist Majid Hyderi into custody in Srinagar on 14 September 2023 and booked him under the Public Safety Act.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Police and the Srinagar district administration alleged he spread false information in the guise of journalism and promoted secessionism.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "He had been in jail for over 17 months when the High Court ruled.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The High Court quashed the detention. It said the grounds were vague and did not state the dates of the activities attributed to him.",
+          "sources": [
+            "s1"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Police and the district administration made the allegations. Their reply to the High Court was not found in the sources checked.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "Police held a journalist under a preventive detention law over allegations about his journalism. The High Court found the grounds too vague to stand.",
+      "timeline": [
+        {
+          "date": "2023-09-14",
+          "kind": "arrest",
+          "text": "Hyderi taken into custody in Srinagar and booked under the PSA.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-02",
+          "kind": "verdict",
+          "text": "High Court quashes the PSA detention as vague.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-02-20",
+          "kind": "event",
+          "text": "Newslaundry reports the court's view that the grounds gave no dates.",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "p-majid-hyderi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "J&K High Court quashes journalist Majid Hyderi's detention under Public Safety Act",
+          "outlet": "Scroll.in",
+          "date": "2025-02-20",
+          "url": "https://scroll.in/latest/1079400/scroll_in",
+          "type": "news",
+          "supports": "High Court quashed the PSA detention, holding the grounds vague and undated.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Vague grounds: J&K High Court quashes Kashmiri journalist's detention under PSA",
+          "outlet": "Newslaundry",
+          "date": "2025-02-20",
+          "url": "https://www.newslaundry.com/2025/02/20/vague-grounds-jk-high-court-quashes-kashmiri-journalists-detention-under-psa",
+          "type": "news",
+          "supports": "Reports Hyderi held over 17 months and the court's ruling on vague grounds.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        }
+      ],
+      "media": [],
+      "links": [],
+      "tags": [
+        "kashmir",
+        "psa",
+        "journalist"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "p-prafulla-samal",
+      "name": "Prafulla Samal",
+      "type": "person",
+      "party": "party-bjd",
+      "role": "Former Odisha minister and BJD MLA. His two sons and sister joined the BJP in December 2025."
+    },
+    {
+      "id": "p-bhupen-borah",
+      "name": "Bhupen Borah",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Former Assam Pradesh Congress chief who joined the BJP in February 2026."
+    },
+    {
+      "id": "p-satya-narayan-jhunjhunwala",
+      "name": "Satya Narayan Jhunjhunwala",
+      "type": "person",
+      "role": "Promoter of JVL Agro Industries, named by the ED in a bank fraud case."
+    },
+    {
+      "id": "p-karan-chanana",
+      "name": "Karan Chanana",
+      "type": "person",
+      "role": "Promoter of Amira Pure Foods, declared a fugitive economic offender per the ED."
+    },
+    {
+      "id": "p-anita-daing",
+      "name": "Anita Daing",
+      "type": "person",
+      "role": "Promoter of Amira Pure Foods, declared a fugitive economic offender per the ED."
+    },
+    {
+      "id": "p-swami-chinmayanand",
+      "name": "Swami Chinmayanand",
+      "type": "person",
+      "role": "Former Union minister accused in a Shahjahanpur rape and kidnapping case."
+    },
+    {
+      "id": "p-majid-hyderi",
+      "name": "Majid Hyderi",
+      "type": "person",
+      "role": "Kashmiri independent journalist held under the Public Safety Act until the 2025 ruling."
+    },
+    {
+      "id": "c-jvl-agro-industries",
+      "name": "JVL Agro Industries Ltd",
+      "type": "company",
+      "role": "Agro company; the ED says it caused Rs 1,992 crore wrongful loss to lending banks."
+    },
+    {
+      "id": "c-amira-pure-foods",
+      "name": "Amira Pure Foods",
+      "type": "company",
+      "role": "Food company; the ED says loans of about Rs 1,201.85 crore turned NPA in 2017."
+    },
+    {
+      "id": "c-idfc-first-bank",
+      "name": "IDFC FIRST Bank",
+      "type": "company",
+      "role": "Private bank whose accounts the ED says received diverted Haryana and Chandigarh public funds."
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "Delhi e-procurement CAG audit: 45 tenders with a common PAN, 14,527 bids from one IP",
+      "whatWasFound": "Audit covers mostly 2018-19 to 2022-23 under the AAP government. Skipped as outside BJP scope.",
+      "sources": [
+        "https://cag.gov.in/webroot/uploads/download_audit_report/2026/GNCTD---Report-No.-1-of-2026---English---PDFA-06a7718ff3272c6.63402563.pdf"
+      ]
+    },
+    {
+      "claim": "Bank of Baroda wrote off Rs 35,715 crore of big loans, names withheld",
+      "whatWasFound": "Quote check failed for The Wire source (quote not found on the page). Not used."
+    },
+    {
+      "claim": "Central Bank of India recovered 14.5% of Rs 26,701 crore written off from big borrowers",
+      "whatWasFound": "Quote check failed for The Wire source. Not used."
+    },
+    {
+      "claim": "West Bengal SIR tribunals decided 2.17% of 38 lakh appeals",
+      "whatWasFound": "Out of scope: West Bengal is not BJP-run and the Election Commission is not a government."
+    },
+    {
+      "claim": "Delhi SIR draft kept one name of 729 voters in a Bela Estate booth",
+      "whatWasFound": "Out of scope: Delhi is AAP-run and the SIR is an Election Commission exercise. Both sources are Newslaundry, one outlet."
+    },
+    {
+      "claim": "UP government spent Rs 6,812 crore on advertising since 2017-18",
+      "whatWasFound": "Single outlet (Newslaundry) with no primary budget record fetched. Skipped until a second source."
+    },
+    {
+      "claim": "MP High Court quashed BNS 196 FIR against YouTube journalist Uvesh Khan",
+      "whatWasFound": "Single source (LawBeat). Order not obtained. Skipped until a primary or second source is found."
+    },
+    {
+      "claim": "Majid Hyderi: 2 March 2026 High Court direction against harassment",
+      "whatWasFound": "Seen only in a search snippet, not opened. Not used."
+    },
+    {
+      "claim": "Bhupen Borah FIR outcome",
+      "whatWasFound": "No FIR, closure or court order found in sources. Left as pending."
+    },
+    {
+      "claim": "Prafulla Samal ED case status after December 2025",
+      "whatWasFound": "Not verified in sources read."
+    },
+    {
+      "claim": "Chinmayanand 2022 anticipatory bail and 2026 trial status",
+      "whatWasFound": "From search summaries, not fetched pages. Not used."
+    },
+    {
+      "claim": "Indore water: suspension of senior civic officials in January 2026",
+      "whatWasFound": "Not confirmed in the fetched Free Press Journal or ThePrint pages. Not used."
+    },
+    {
+      "claim": "Ratna Bhandar: minister's April 2026 claim that the BJD government forged the keys",
+      "whatWasFound": "From a search summary only and disputed. Not used."
+    },
+    {
+      "claim": "Samruddhi Shahapur girder collapse: contractor prosecution outcome",
+      "whatWasFound": "No inquiry findings or court outcome found in sources checked."
+    },
+    {
+      "claim": "Kundmala bridge: three-member committee report",
+      "whatWasFound": "Report not found in sources checked."
+    },
+    {
+      "claim": "JVL Agro Rs 1,992 crore bank fraud (ED press release)",
+      "whatWasFound": "Removed by coordinator: an ED enforcement step against a private firm, no government wrongdoing shown; outside the site scope."
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "digambar-kamat-louis-berger-bjp-accused-to-minister",
+      "lead": "Goa court discharged Kamat and 16 others in a 2007-12 mining lease case, reported February 2025 by Goemkarponn and Scroll."
+    },
+    {
+      "from": "trusts-replace-bonds-bjp-rs-3157-crore-2024-25",
+      "lead": "ADR (Feb 2026): 15 of 20 CBDT-registered electoral trusts filed FY 2024-25 contribution reports, so five did not."
+    },
+    {
+      "from": "trusts-replace-bonds-bjp-rs-3157-crore-2024-25",
+      "lead": "ADR: Elevated Avenue Realty LLP gave electoral trusts Rs 500 crore in FY 2024-25, the largest single donor."
+    },
+    {
+      "from": "joshimath-1976-warning-char-dham-road",
+      "lead": "Uttarakhand HC (Sept 2023) said no reason to keep Joshimath expert reports secret; they were in sealed covers."
+    },
+    {
+      "from": "silkyara-tunnel-collapse-navayuga-41-trapped",
+      "lead": "Navayuga was also the contractor on the Aug 2023 Samruddhi Shahapur girder collapse; Thane police booked two contractors."
+    },
+    {
+      "from": "x-twitter-blocking-orders-farm-protest-to-8000-accounts-2025",
+      "lead": "Delhi HC (6 Apr 2026) held flagged tweets of satirist Nimo Yadav pending committee review; MIB blocked Kumar Nayan's account in July 2026."
+    },
+    {
+      "from": "aravalli-100-metre-definition-supreme-court",
+      "lead": "Rajasthan told the NGT it registered 3,199 FIRs and levied Rs 245.28 crore penalty for Aravalli illegal mining, 2020-21 to July 2025."
+    }
+  ]
+}

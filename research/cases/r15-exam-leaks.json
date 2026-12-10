@@ -1,0 +1,2512 @@
+{
+  "agent": "r15-exam-leaks",
+  "generatedAt": "2026-12-07",
+  "cases": [
+    {
+      "id": "neet-ug-2024-leak-pradhan-denial",
+      "chapter": "state-scams",
+      "headline": "Minister said no proof of leak yet. CBI has charged 45.",
+      "dek": "The National Testing Agency ran NEET-UG on 5 May 2024 for over 23 lakh candidates. On 13 June Education Minister Dharmendra Pradhan said there was no paper leak and no proof had been found yet. The CBI has since chargesheeted 45 people, including two school officials who worked for the NTA.",
+      "dateStart": "2024-05",
+      "dateEnd": "2026",
+      "where": "National (Bihar, Jharkhand)",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "45 chargesheeted. NTA re-test set for 1,563 grace-mark candidates. No full re-test. Mukhiya not charged.",
+      "whatHappened": [
+        {
+          "text": "NEET-UG was held on 5 May 2024 at 4,750 centres. Results on 4 June showed 67 candidates with 720 out of 720. NTA said 1,563 got grace marks for lost time, and 44 toppers gained from a revised physics answer.",
+          "sources": [
+            "s4",
+            "s6"
+          ]
+        },
+        {
+          "text": "Pradhan said on 13 June there was no paper leak and no proof yet. Careers360 reported a Bihar Police report with confessions of an advance leak. That day the Centre told the Supreme Court it would cancel 1,563 grace-mark scorecards.",
+          "sources": [
+            "s3",
+            "s5",
+            "s23"
+          ]
+        },
+        {
+          "text": "The case went to the CBI on 23 June 2024. The NTA director general, Subodh Kumar Singh, was later removed, the Tribune reports, after the UGC-NET exam was cancelled.",
+          "sources": [
+            "s7",
+            "s10"
+          ]
+        },
+        {
+          "text": "On 23 July the Supreme Court refused a re-test for over 23 lakh candidates. It saw no systemic leak and limited the leak to Patna and Hazaribagh. Its detailed reasons faulted the NTA for flip-flops.",
+          "sources": [
+            "s1",
+            "s2",
+            "s8",
+            "s21",
+            "s22"
+          ]
+        },
+        {
+          "text": "The CBI chargesheeted 13 on 1 August and 21 more by 5 October. A man took the paper from an NTA trunk in Hazaribagh, it says. A Hazaribagh journalist was arrested on 29 June. Oasis School officials are accused.",
+          "sources": [
+            "s6",
+            "s20",
+            "s24"
+          ]
+        },
+        {
+          "text": "The CBI later said 45 people were chargesheeted. It found no evidence against Sanjeev Mukhiya, the Bihar Police suspect, and did not charge him.",
+          "sources": [
+            "s7"
+          ]
+        },
+        {
+          "text": "Before the exam, the Lok Sabha passed an anti-leak Bill on 6 February 2024, covering NTA exams. Individual leaks carry 3 to 5 years and Rs 10 lakh. Organised crime carries up to 10 years and Rs 1 crore.",
+          "sources": [
+            "s11"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Pradhan told reporters on 13 June 2024 that there was no paper leak and no proof had been found yet. He welcomed the Supreme Court verdict, reiterating a commitment to a \"tamper-free, transparent, and zero-error examination system.\" NTA said the rise in toppers came from more candidates, about 24 lakh against 20.38 lakh a year earlier.",
+        "sources": [
+          "s3",
+          "s9",
+          "s4"
+        ]
+      },
+      "verdict": "Pradhan said there was no paper leak and no proof had been found yet. The CBI then charged 45 people, including two Hazaribagh school officials who were the NTA's own local staff. The Supreme Court treated the leak at Patna and Hazaribagh as undisputed, found no systemic breach, and left 23 lakh candidates with the result.",
+      "timeline": [
+        {
+          "date": "2024-05-05",
+          "kind": "event",
+          "text": "NEET-UG held at 4,750 centres in 571 cities.",
+          "source": "s6"
+        },
+        {
+          "date": "2024-06-04",
+          "kind": "report",
+          "text": "Results show 67 candidates with 720 marks; grace marks for 1,563.",
+          "source": "s4"
+        },
+        {
+          "date": "2024-06-13",
+          "kind": "denial",
+          "text": "Pradhan: \"There is no paper leak, no proof has been found yet.\"",
+          "source": "s3"
+        },
+        {
+          "date": "2024-06-23",
+          "kind": "probe",
+          "text": "Case transferred to the CBI.",
+          "source": "s7"
+        },
+        {
+          "date": "2024-07-23",
+          "kind": "verdict",
+          "text": "Supreme Court refuses re-test; leak limited to Patna and Hazaribagh.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-08-01",
+          "kind": "chargesheet",
+          "text": "CBI files first chargesheet against 13.",
+          "source": "s6"
+        },
+        {
+          "date": "2024-10-05",
+          "kind": "chargesheet",
+          "text": "Third chargesheet names 21; total charged reaches 40.",
+          "source": "s6"
+        },
+        {
+          "date": "2026",
+          "kind": "report",
+          "text": "CBI says no evidence against Mukhiya; 45 chargesheeted in all.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "p-dharmendra-pradhan",
+        "p-subodh-kumar-singh",
+        "p-sanjeev-mukhiya",
+        "i-nta",
+        "i-cbi",
+        "i-supreme-court",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "SC rules out re-examination of 2024 NEET-UG, says not enough evidence to show widespread paper leak",
+          "outlet": "Scroll",
+          "date": "2024-07-23",
+          "url": "https://scroll.in/latest/1071099/sc-rules-out-re-examination-of-2024-neet-ug-says-not-enough-evidence-to-show-widespread-paper-leak",
+          "type": "news",
+          "supports": "Supreme Court refused re-test; leak localised to Patna and Hazaribagh; re-test would hit over 23 lakh students; 21 arrested then.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "SC refuses to order NEET-UG retest, says data on record does not indicate systemic leak",
+          "outlet": "ThePrint",
+          "date": "2024-07-23",
+          "url": "https://theprint.in/judiciary/sc-refuses-to-order-neet-ug-retest-says-data-on-record-doesnt-indicate-systemic-leak/2187513",
+          "type": "news",
+          "supports": "CJI Chandrachud quoted: data not indicative of systemic leak; leak acknowledged at Hazaribagh and Patna centres.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "No paper leak in NEET-UG, no proof found, says Education Minister Dharmendra Pradhan",
+          "outlet": "ThePrint",
+          "date": "2024-06-13",
+          "url": "https://theprint.in/india/there-has-been-no-paper-leak-in-neet-ug-paper-no-proof-found-says-education-minister-dharmendra-pradhan/2129706",
+          "type": "news",
+          "supports": "Pradhan denied a leak on 13 June 2024; NTA told SC it would cancel 1,563 grace-mark scorecards, re-test 23 June.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "1,563 NEET 2024 candidates got grace marks, 44 in AIR 1 due to physics question, clarifies NTA",
+          "outlet": "Careers360",
+          "date": "2024-06-06",
+          "url": "https://news.careers360.com/neet-2024-result-1563-candidates-compensated-44-got-all-india-rank-air-1-due-physics-question-clarifies-nta/amp",
+          "type": "news",
+          "supports": "Grace marks to 1,563, 67 full-mark scorers, 44 helped by physics key change, NTA denial of leak.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Whom to trust, NTA or police? Dharmendra Pradhan's NEET paper leak denial irks opposition, advocates",
+          "outlet": "Careers360",
+          "date": "2024-06-13",
+          "url": "https://news.careers360.com/neet-2024-row-whom-trust-nta-or-police-dharmendra-pradhan-paper-leak-denial-irks-opposition-advocates/amp",
+          "type": "news",
+          "supports": "Bihar Police report reportedly had culprits confessing to advance leak, while Pradhan and NTA denied any leak.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "NEET-UG row: CBI files third chargesheet against 21 in paper leak case",
+          "outlet": "ThePrint",
+          "date": "2024-10-05",
+          "url": "https://theprint.in/india/cbi-files-final-charge-sheet-in-neet-ug-paper-leak-case-number-of-charged-accused-reaches-40/2299077",
+          "type": "news",
+          "supports": "CBI chargesheets: 13 on 1 Aug, 21 more, total 40; paper taken from NTA trunk in Hazaribagh; Oasis School officials accused.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "2024 NEET-UG paper leak: CBI says no evidence to show main suspect Sanjeev Mukhiya's role",
+          "outlet": "Scroll",
+          "date": "2026",
+          "url": "https://scroll.in/latest/1094493/2024-neet-ug-paper-leak-cbi-says-no-evidence-to-show-main-suspect-sanjeev-mukhiyas-role",
+          "type": "news",
+          "supports": "CBI chargesheeted 45 in Patna court, said conspiracy identified, found no evidence against Mukhiya; case moved to CBI on 23 June 2024.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "NEET-UG 2024 paper leak was limited to Patna and Hazaribagh, rules Supreme Court",
+          "outlet": "WION",
+          "date": "2024-08-02",
+          "url": "https://www.wionews.com/india-news/india-neet-ug-2024-paper-leak-was-limited-to-patna-and-hazaribagh-rules-supreme-court-746481",
+          "type": "news",
+          "supports": "Detailed SC reasons: leak limited to two places, no re-test; NTA criticised for flip-flops.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "NEET verdict clears govt's stand on tamper-free, transparent, zero-error exam system: Dharmendra Pradhan",
+          "outlet": "Careers360",
+          "date": "2024-07-23",
+          "url": "https://news.careers360.com/neet-ug-2024-supreme-court-verdict-clears-govts-tamper-free-transparent-zero-error-exam-system-dharmendra-pradhan/amp",
+          "type": "news",
+          "supports": "Headline shows Pradhan said the SC verdict cleared the government's stand on a tamper-free exam system.",
+          "checked": false
+        },
+        {
+          "id": "s10",
+          "title": "Not just 2026 NEET: over 90 exam leaks, irregularities reported in two decades",
+          "outlet": "The Tribune",
+          "date": "2026",
+          "url": "https://www.tribuneindia.com/news/india/not-just-2026-neet-over-90-exam-leaks-irregularities-reported-in-two-decades/",
+          "type": "news",
+          "supports": "Lists NEET-UG 2024 arrests, UGC-NET 2024 cancellation then NTA DG Subodh Kumar Singh removed, and an alleged NEET-UG 2026 leak with re-test.",
+          "checked": true
+        },
+        {
+          "id": "s11",
+          "title": "The Public Examinations (Prevention of Unfair Means) Bill: Lok Sabha passes anti-cheating Bill",
+          "outlet": "The Quint",
+          "date": "2024-02-06",
+          "url": "https://www.thequint.com/news/education/lok-sabha-passes-bill-unfair-means-public-exams-paper-leaks-govt-jobs-news",
+          "type": "news",
+          "supports": "Lok Sabha passed the anti-leak Bill on 6 Feb 2024, three months before NEET-UG; it covers NTA and central exams.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Two Hazaribagh officials, principal and vice-principal, named in second NEET chargesheet",
+          "outlet": "The Tribune",
+          "date": "",
+          "url": "https://www.tribuneindia.com/news/india/neet-ug-paper-leak-hazaribagh-principal-vice-principal-named-in-second-chargesheet",
+          "type": "news",
+          "supports": "Principal Ahsanul Haque (NTA city coordinator) and vice-principal Imtiyaz Alam (centre superintendent) named in second chargesheet.",
+          "checked": true
+        },
+        {
+          "id": "s21",
+          "title": "Supreme Court judgment, 2 August 2024: reasons for NEET-UG 2024 order",
+          "outlet": "Supreme Court of India",
+          "date": "2024-08-02",
+          "url": "https://api.sci.gov.in/supremecourt/2024/22797/22797_2024_1_1501_54391_Judgement_02-Aug-2024.pdf",
+          "type": "court",
+          "supports": "No systemic leak found; Patna and Hazaribagh leak not disputed; 23 lakh students; NTA flip-flops.",
+          "checked": true
+        },
+        {
+          "id": "s22",
+          "title": "Supreme Court judgment, 23 July 2024: NEET-UG 2024 re-test refused",
+          "outlet": "Supreme Court of India",
+          "date": "2024-07-23",
+          "url": "https://api.sci.gov.in/supremecourt/2024/22797/22797_2024_1_21_53928_Judgement_23-Jul-2024.pdf",
+          "type": "court",
+          "supports": "Leak at Hazaribagh and Patna not in dispute; no conclusive material for a systemic breach.",
+          "checked": true
+        },
+        {
+          "id": "s23",
+          "title": "NEET 2024 controversy: NTA, school, courier agency or bank - where did things go wrong?",
+          "outlet": "The Quint (Hindi)",
+          "date": "2024-06-25",
+          "url": "https://www.thequint.com/hindi/news/neet-2024-alleged-paper-leak-linked-to-patna-hazaribagh-oasis-school-chain-of-custody-eou-cbi",
+          "type": "news",
+          "supports": "Bihar EOU report dated 22 June 2024 says the leak was clear; 18 arrests by then.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        },
+        {
+          "id": "s24",
+          "title": "CBI arrests Jharkhand journalist in connection with NEET paper leak",
+          "outlet": "Newslaundry",
+          "date": "2024-06-29",
+          "url": "https://newslaundry.com/amp/story/2024%2F06%2F29%2Fcbi-arrests-jharkhand-journalist-in-connection-with-neet-paper-leak",
+          "type": "news",
+          "supports": "A Hazaribagh journalist was arrested by the CBI on 29 June 2024.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2024/22797/22797_2024_1_1501_54391_Judgement_02-Aug-2024.pdf",
+          "caption": "Supreme Court reasons, 2 August 2024: no systemic leak, NTA flip-flops, no re-test.",
+          "credit": "Supreme Court of India"
+        },
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2024/22797/22797_2024_1_21_53928_Judgement_23-Jul-2024.pdf",
+          "caption": "Supreme Court judgment, 23 July 2024: refused NEET-UG 2024 re-test.",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "paper-leaks-41-in-15-states-pattern",
+          "why": "NEET sits inside a national run of leaks"
+        },
+        {
+          "to": "p-dharmendra-pradhan",
+          "why": "Education Minister who denied the leak"
+        },
+        {
+          "to": "i-nta",
+          "why": "Agency that ran the exam"
+        }
+      ],
+      "tags": [
+        "NEET",
+        "NTA",
+        "paper leak",
+        "CBI",
+        "Supreme Court",
+        "Hazaribagh",
+        "Patna",
+        "education"
+      ]
+    },
+    {
+      "id": "up-police-constable-exam-2024-cancelled-48-lakh",
+      "chapter": "state-scams",
+      "headline": "48 lakh sat the UP police constable exam. The paper had leaked.",
+      "dek": "Uttar Pradesh held its constable exam on 17 and 18 February 2024 for 60,244 posts. After candidates protested in Lucknow, the Yogi Adityanath government cancelled it on 24 February. The recruitment board chair was removed on 5 March.",
+      "dateStart": "2024-02",
+      "dateEnd": "2024-08",
+      "where": "Uttar Pradesh",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Re-exam held August 2024. ED chargesheeted alleged mastermind, January 2026. No court verdict yet.",
+      "whatHappened": [
+        {
+          "text": "About 48 lakh candidates, including about 16 lakh women, sat the UP Police constable exam for 60,244 posts on 17 and 18 February 2024, in all 75 districts.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Hundreds of candidates marched in Lucknow alleging the paper was sold for Rs 50,000 to Rs 2 lakh and reached some candidates 8 to 12 hours before the exam. The recruitment board set up its own committee.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 24 February the government cancelled the exam, promised a re-test within six months and ordered a Special Task Force probe. State police arrested two men, a candidate and an alleged supplier of the paper.",
+          "sources": [
+            "s1",
+            "s5"
+          ]
+        },
+        {
+          "text": "On 5 March the government removed Renuka Mishra as chair of the UP Police Recruitment and Promotion Board and gave the post to the vigilance director.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Uttar Pradesh passed an anti-unfair-means ordinance on 25 June 2024. The Assembly passed the Bill on 30 July. Penalties run from two years to life imprisonment, per ETV Bharat. Re-exam dates for August were announced around 25 July.",
+          "sources": [
+            "s24",
+            "s23",
+            "s22"
+          ]
+        },
+        {
+          "text": "The re-exam began on 23 August 2024 under heavy security. Aaj Tak reported that many candidates walked out on the first day.",
+          "sources": [
+            "s21"
+          ]
+        },
+        {
+          "text": "In January 2026 the ED filed a supplementary chargesheet naming Rajiv Nayan Mishra as the alleged mastermind.",
+          "sources": [
+            "s20"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Chief Minister Yogi Adityanath wrote on X that there can be no compromise with the sanctity of examinations and promised strict action against those responsible. The government said it would hold a fresh exam within six months, and ordered an STF probe.",
+        "sources": [
+          "s1",
+          "s5"
+        ]
+      },
+      "verdict": "The government cancelled only after candidates marched in Lucknow, and 48 lakh people had already sat the exam. The board chair went 10 days later. The ordinance came in June 2024, and the January 2026 ED chargesheet moved the case into prosecution.",
+      "timeline": [
+        {
+          "date": "2024-02-17",
+          "kind": "event",
+          "text": "Constable exam begins; 48 lakh candidates, 60,244 posts.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-02-23",
+          "kind": "event",
+          "text": "Candidates protest in Lucknow, alleging the paper was sold.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-02-24",
+          "kind": "event",
+          "text": "Government cancels exam, promises re-test and STF probe.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-03-05",
+          "kind": "statement",
+          "text": "Board chair Renuka Mishra removed.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-06-25",
+          "kind": "law",
+          "text": "UP anti-unfair-means ordinance passed.",
+          "source": "s4"
+        },
+        {
+          "date": "2024-07-25",
+          "kind": "statement",
+          "text": "Re-exam dates announced for August 2024.",
+          "source": "s4"
+        },
+        {
+          "date": "2024-08-23",
+          "kind": "event",
+          "text": "Re-exam held under heavy security; many candidates walk out.",
+          "source": "s21"
+        },
+        {
+          "date": "2026-01-14",
+          "kind": "chargesheet",
+          "text": "ED files supplementary chargesheet naming alleged mastermind.",
+          "source": "s20"
+        }
+      ],
+      "people": [
+        "p-yogi-adityanath",
+        "p-renuka-mishra",
+        "i-up-police-recruitment-board",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Uttar Pradesh cancels constable exam as candidates protest against question paper leak",
+          "outlet": "Scroll",
+          "date": "2024-02-24",
+          "url": "https://scroll.in/latest/1064246/scroll_in",
+          "type": "news",
+          "supports": "About 48 lakh candidates, 60,244 posts; protest in Lucknow; paper allegedly sold for Rs 50,000 to Rs 2 lakh; cancellation and two arrests.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "UP Police constable exam 2024 rescheduled due to paper leak: CM Yogi Adityanath",
+          "outlet": "Business Today",
+          "date": "2024-02-24",
+          "url": "https://www.businesstoday.in/india/story/up-police-constable-exam-2024-rescheduled-due-to-paper-leak-cm-yogi-adityanath-418824-2024-02-24",
+          "type": "news",
+          "supports": "Over 48 lakh participants, 60,244 posts, 17 and 18 February, Yogi quote, board committee, FIR in Lucknow.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "UP constable paper leak case: govt removes state police recruitment board chairperson",
+          "outlet": "Careers360",
+          "date": "2024-03-05",
+          "url": "https://news.careers360.com/up-constable-paper-leak-case-police-govt-removes-state-police-recruitment-board-chairperson",
+          "type": "news",
+          "supports": "Renuka Mishra removed as board chair on 5 March 2024; vigilance director given charge.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Cancelled over paper leak, UP police constable re-exam now in August",
+          "outlet": "ThePrint",
+          "date": "2024-07-25",
+          "url": "https://theprint.in/india/cancelled-over-paper-leak-up-police-constable-re-exam-now-in-august/2190854",
+          "type": "news",
+          "supports": "Re-exam on 23 to 31 August; UP ordinance notified 1 July 2024 with fines up to Rs 1 crore and life imprisonment.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "UP Police Constable exam 2024 cancelled after paper leak allegation; re-exam in 6 months",
+          "outlet": "Careers360",
+          "date": "2024-02-24",
+          "url": "https://news.careers360.com/up-police-constable-exam-2024-cancelled-paper-leak-allegation-re-exam-6-months-stf-probe",
+          "type": "news",
+          "supports": "Exam cancelled after leak allegations; Yogi quote; STF probe ordered; re-exam within six months.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "UP Police constable paper leak: ED names mastermind Rajiv Nayan Mishra, files supplementary chargesheet",
+          "outlet": "Lokmat Times",
+          "date": "2026-01-14",
+          "url": "https://www.lokmattimes.com/national/up-police-constable-paper-leak-ed-names-mastermind-rajiv-nayan-mishra-files-supplementary-chargesheet",
+          "type": "news",
+          "supports": "ED supplementary chargesheet names Rajiv Nayan Mishra as alleged mastermind, January 2026.",
+          "checked": true
+        },
+        {
+          "id": "s21",
+          "title": "UP Police exam going on under strict surveillance; instructions for candidates",
+          "outlet": "Aaj Tak",
+          "date": "2024-08-23",
+          "url": "https://www.aajtak.in/education/news/story/up-police-constable-exam-is-going-on-under-strict-surveillance-these-instructions-for-candidates-and-their-families-2018991-2024-08-23",
+          "type": "news",
+          "supports": "Re-exam under way on 23 August 2024; many candidates walked out on day one.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        },
+        {
+          "id": "s22",
+          "title": "UP Police Re-Exam Date 2024: re-exam for 60,244 posts announced for August",
+          "outlet": "Amar Ujala",
+          "date": "2024-07-25",
+          "url": "https://www.amarujala.com/lucknow/dates-declared-for-sipahi-bharti-exam-for-60244-posts-2024-07-25",
+          "type": "news",
+          "supports": "Re-exam dates for 60,244 posts announced for August 2024, around 25 July.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        },
+        {
+          "id": "s23",
+          "title": "UP Assembly passes anti-cheating bill, maximum penalty life imprisonment",
+          "outlet": "ETV Bharat",
+          "date": "2024-07-30",
+          "url": "https://etvbharat.com/en/!bharat/up-assembly-passes-anti-cheating-bill-maximum-penalty-life-imprisonment-enn24073008303",
+          "type": "news",
+          "supports": "UP Assembly passed the anti-cheating Bill on 30 July 2024; penalties from two years to life.",
+          "checked": true
+        },
+        {
+          "id": "s24",
+          "title": "Uttar Pradesh passes ordinance to curb paper leaks and unfair means in exams",
+          "outlet": "Scroll",
+          "date": "2024-06-26",
+          "url": "https://scroll.in/latest/1069808/scroll_in",
+          "type": "news",
+          "supports": "UP government passed an anti-unfair-means ordinance on Tuesday, 25 June 2024.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "paper-leaks-41-in-15-states-pattern",
+          "why": "Uttar Pradesh leads the count of state leaks"
+        },
+        {
+          "to": "p-yogi-adityanath",
+          "why": "Chief Minister who cancelled the exam"
+        }
+      ],
+      "tags": [
+        "UP police",
+        "constable exam",
+        "paper leak",
+        "Uttar Pradesh",
+        "STF",
+        "recruitment"
+      ]
+    },
+    {
+      "id": "uttarakhand-uksssc-leaks-2021-2025",
+      "chapter": "state-scams",
+      "headline": "Uttarakhand passed a tough anti-leak law in 2023. Its 2025 exam leaked.",
+      "dek": "In September 2025 pages of the commission's graduate-level exam leaked again, and it was cancelled on 11 October. The CBI took over on 28 October; in 2022 the STF had arrested the brother of a Lucknow company owner in the earlier case.",
+      "dateStart": "2021-12",
+      "dateEnd": "2025-10",
+      "where": "Uttarakhand",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "CBI probing the 2025 leak. No conviction found in sources checked.",
+      "whatHappened": [
+        {
+          "text": "In August 2022 the STF arrested the brother of the owner of Lucknow-based RMS TechnoSolutions Pvt Ltd in the UKSSSC case. Police later arrested Hakam Singh Rawat, a district panchayat member.",
+          "sources": [
+            "s9",
+            "s20"
+          ]
+        },
+        {
+          "text": "In August 2022 police arrested Hakam Singh, a district panchayat member, in the earlier UKSSSC leak. The FPJ count made him the 18th arrest in the case.",
+          "sources": [
+            "s20",
+            "s8"
+          ]
+        },
+        {
+          "text": "In February 2023 the governor gave consent to an anti-cheating ordinance. The Act was assented on 26 April 2023, with life imprisonment as the top penalty and a minimum term of 10 years.",
+          "sources": [
+            "s21",
+            "s22"
+          ]
+        },
+        {
+          "text": "On 20 September 2025 police arrested Hakam Singh and an associate for allegedly demanding Rs 12 to 15 lakh for exam passes. The exam followed on 21 September. Commission chairman Ganesh Singh Martolia admitted three pages had leaked.",
+          "sources": [
+            "s23",
+            "s7"
+          ]
+        },
+        {
+          "text": "Three pages left a Haridwar centre. The SIT said a candidate photographed and forwarded them. Students protested statewide. A one-man commission under retired judge UC Dhyani reported, and the exam was cancelled on 11 October 2025.",
+          "sources": [
+            "s5",
+            "s6",
+            "s4"
+          ]
+        },
+        {
+          "text": "Dhami recommended a CBI probe. The CBI registered the case on 28 October 2025.",
+          "sources": [
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The commission chairman admitted three pages leaked from one centre. Police said no organised gang's involvement had been found so far.",
+        "sources": [
+          "s7"
+        ]
+      },
+      "verdict": "The state passed its 2023 law after an earlier UKSSSC leak. In 2025 Hakam Singh, arrested in 2022 for that leak, was arrested again a day before the next exam, and the exam leaked anyway.",
+      "timeline": [
+        {
+          "date": "2022-08-14",
+          "kind": "arrest",
+          "text": "Hakam Singh arrested; 18th arrest in the UKSSSC case.",
+          "source": "s20"
+        },
+        {
+          "date": "2022-09-14",
+          "kind": "arrest",
+          "text": "STF arrests brother of Lucknow-based RMS TechnoSolutions owner.",
+          "source": "s9"
+        },
+        {
+          "date": "2023-02",
+          "kind": "law",
+          "text": "Governor gives consent to anti-cheating ordinance with life term.",
+          "source": "s21"
+        },
+        {
+          "date": "2023-04-26",
+          "kind": "law",
+          "text": "Act assented; life term with minimum 10 years.",
+          "source": "s22"
+        },
+        {
+          "date": "2025-09-20",
+          "kind": "arrest",
+          "text": "Hakam Singh arrested a day before the exam.",
+          "source": "s23"
+        },
+        {
+          "date": "2025-09-21",
+          "kind": "event",
+          "text": "Graduate-level exam held; three pages leak from Haridwar.",
+          "source": "s6"
+        },
+        {
+          "date": "2025-10-11",
+          "kind": "event",
+          "text": "Exam cancelled after inquiry commission report.",
+          "source": "s4"
+        },
+        {
+          "date": "2025-10-28",
+          "kind": "probe",
+          "text": "CBI registers case into the leak.",
+          "source": "s6"
+        }
+      ],
+      "people": [
+        "p-pushkar-singh-dhami",
+        "p-hakam-singh-rawat",
+        "i-uksssc",
+        "i-cbi",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Task force arrests secretariat official in connection with Uttarakhand SSSC exam rigging",
+          "outlet": "ThePrint",
+          "date": "2022-08-11",
+          "url": "https://theprint.in/india/task-force-arrests-secretariat-official-in-connection-with-uttarakhand-sssc-exam-rigging/1078170",
+          "type": "news",
+          "supports": "ThePrint report on the December 2021 UKSSSC exam and a secretariat official arrest. The page could not be reopened for checking.",
+          "checked": false
+        },
+        {
+          "id": "s2",
+          "title": "Another exam, another leak: Uttarakhand can't plug gaps despite anti-cheating law",
+          "outlet": "ThePrint",
+          "date": "2025-09",
+          "url": "https://theprint.in/india/another-exam-another-leak-uttarakhand-cant-plug-gaps-despite-anti-cheating-law-uksssc-stir-spills-over/2750820",
+          "type": "news",
+          "supports": "ThePrint on the 2023 anti-cheating ordinance and the 2025 protests. The page could not be reopened for checking.",
+          "checked": false
+        },
+        {
+          "id": "s3",
+          "title": "Uttarakhand service selection board seeks police probe into exam paper leak",
+          "outlet": "ThePrint",
+          "date": "2025-09-22",
+          "url": "https://theprint.in/india/uttarakand-service-selection-board-seeks-police-probe-into-exam-paper-leak/2748120",
+          "type": "news",
+          "supports": "Chair said \"not a case of paper leak\"; Hakam Singh and Pankaj Gaur arrested 20 Sept; Singh arrested earlier on similar charges.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "UKSSSC Paper Leak: Uttarakhand government cancels graduate-level examination",
+          "outlet": "Careers360",
+          "date": "2025-10-11",
+          "url": "https://news.careers360.com/uksssc-paper-leak-uttarakhand-government-cancels-graduate-level-examination-to-be-held-within-3-months",
+          "type": "news",
+          "supports": "Exam on 21 Sept 2025, over a lakh candidates, 416 posts, cancelled 11 Oct; three pages leaked from Haridwar centre.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "UKSSSC paper leak case: inquiry commission submitted its report to government",
+          "outlet": "ETV Bharat",
+          "date": "2025-10-11",
+          "url": "https://www.etvbharat.com/en/!state/uksssc-paper-leak-case-inquiry-commission-submitted-its-report-to-government-enn25101102707",
+          "type": "news",
+          "supports": "One-man commission under retired judge UC Dhyani reported; exam cancelled; CBI probe recommended.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "CBI launches probe into Uttarakhand Subordinate Services Selection Commission paper leak case",
+          "outlet": "The Tribune",
+          "date": "2025-10-28",
+          "url": "https://www.tribuneindia.com/news/uttarakhand/cbi-launches-probe-into-uttarakhand-subordinate-services-selection-commission-paper-leak-case",
+          "type": "news",
+          "supports": "CBI registered case 28 Oct 2025; SIT says candidate photographed pages; two arrested, four suspended; Dhami recommended CBI.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "UKSSSC Paper Leak: Police find no organised gang role; Congress says anti-cheating law ineffective",
+          "outlet": "Careers360",
+          "date": "2025-09",
+          "url": "https://news.careers360.com/uksssc-paper-leak-police-find-no-organised-gang-role-congress-says-anti-cheating-law-ineffective",
+          "type": "news",
+          "supports": "Police found no organised gang so far; Congress state chief called the law hollow.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "BJP leader arrested for paper leak case",
+          "outlet": "Hindustan Times",
+          "date": "2022-08-15",
+          "url": "https://www.pressreader.com/india/hindustan-times-jammu/20220815/281616719152468",
+          "type": "news",
+          "supports": "Headline describes an arrested BJP leader in the UKSSSC paper leak case; appeared in search results, page not opened.",
+          "checked": false
+        },
+        {
+          "id": "s9",
+          "title": "STF arrests brother of Lucknow-based private company's owner in UKSSSC paper leak case",
+          "outlet": "Careers360 (PTI)",
+          "date": "2022-09-14",
+          "url": "https://news.careers360.com/uksssc-paper-leak-case-stf-arrests-brother-of-lucknow-based-private-companys-owner/amp",
+          "type": "news",
+          "supports": "STF arrested the brother of the owner of Lucknow-based RMS TechnoSolutions Pvt Ltd in the UKSSSC case.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "18 held in UKSSSC paper leak case so far: Uttarakhand Police",
+          "outlet": "Free Press Journal",
+          "date": "2022-08-14",
+          "url": "https://www.freepressjournal.in/amp/education/18-held-in-uksssc-paper-leak-case-so-far-uttarakhand-police",
+          "type": "news",
+          "supports": "Arrest of district panchayat member Hakam Singh was the 18th arrest in the UKSSSC case by 14 Aug 2022.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s21",
+          "title": "Uttarakhand governor gives consent to ordinance to curb unfair practices in recruitment exams",
+          "outlet": "India TV",
+          "date": "2023-02-11",
+          "url": "https://www.indiatvnews.com/news/india/uttarakhand-governor-gives-consent-to-ordinance-to-curb-use-of-unfair-practices-in-recruitment-exams-2023-02-11-846347",
+          "type": "news",
+          "supports": "Governor consented to the anti-unfair-means ordinance in February 2023; maximum punishment life imprisonment.",
+          "checked": true
+        },
+        {
+          "id": "s22",
+          "title": "The Uttarakhand Competitive Examination (Measures for Prevention of Unfair Means in Recruitment) Act, 2023, English translation",
+          "outlet": "PRS Legislative Research",
+          "date": "2023-04-26",
+          "url": "https://PRSINDIA.org/files/bills_acts/acts_states/uttarakhand/2023/ActNo13of2023UKD.pdf",
+          "type": "govt",
+          "supports": "Act No. 13 of 2023, assented 26 April 2023; life imprisonment (minimum 10 years); fines Rs 1 crore to Rs 10 crore.",
+          "checked": true
+        },
+        {
+          "id": "s23",
+          "title": "Uttarakhand police arrest two in Rs 12-15 lakh recruitment exam paper leak case",
+          "outlet": "Careers360",
+          "date": "2025-09-20",
+          "url": "https://news.careers360.com/uttarakhand-police-arrest-two-in-rs-12-15-lakh-recruitment-exam-paper-leak-case/amp",
+          "type": "news",
+          "supports": "Mastermind and an associate arrested for allegedly demanding Rs 12-15 lakh from students.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://PRSINDIA.org/files/bills_acts/acts_states/uttarakhand/2023/ActNo13of2023UKD.pdf",
+          "caption": "Uttarakhand Act No. 13 of 2023 on unfair means in recruitment exams: life term and fines in English.",
+          "credit": "Uttarakhand Government (English translation via PRS Legislative Research)"
+        }
+      ],
+      "links": [
+        {
+          "to": "paper-leaks-41-in-15-states-pattern",
+          "why": "Uttarakhand has repeated leaks despite a strict law"
+        },
+        {
+          "to": "p-pushkar-singh-dhami",
+          "why": "Chief Minister in office for both leaks"
+        }
+      ],
+      "tags": [
+        "Uttarakhand",
+        "UKSSSC",
+        "paper leak",
+        "Dhami",
+        "CBI",
+        "anti-cheating law"
+      ]
+    },
+    {
+      "id": "gujarat-recruitment-paper-leaks-since-2014",
+      "chapter": "state-scams",
+      "headline": "13 Gujarat paper leaks since 2014 by one count. 9.5 lakh hit.",
+      "dek": "Gujarat's recruitment exams leaked again and again under BJP governments. The panchayat junior clerk exam of 29 January 2023 for about 9.5 lakh candidates was cancelled hours before it began, though some reports say postponed. The state passed an anti-leak law in February 2023.",
+      "dateStart": "2014",
+      "dateEnd": "2023-04",
+      "where": "Gujarat",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "49 accused arrested by April 2023. No conviction found in sources checked.",
+      "whatHappened": [
+        {
+          "text": "By December 2021 The Wire counted nine leaks in seven years, from the GPSC Chief Officer exam in 2014 and Talati in 2015 and 2016 to Lok Rakshak Dal in 2018 and the head clerk exam of 12 December 2021.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The panchayat junior clerk exam of 29 January 2023 was for about 9.5 lakh candidates. Police caught a copy of the paper early that morning, and the exam was cancelled or postponed hours before the start.",
+          "sources": [
+            "s2",
+            "s21"
+          ]
+        },
+        {
+          "text": "The Anti-Terrorism Squad arrested 15 in the case. The total reached 19 by 3 February 2023, after two more were held in Kolkata.",
+          "sources": [
+            "s21",
+            "s22"
+          ]
+        },
+        {
+          "text": "By February the ATS had 19 accused. It later arrested 30 more candidates who allegedly bought the paper, 49 accused in all.",
+          "sources": [
+            "s2",
+            "s20"
+          ]
+        },
+        {
+          "text": "The Gujarat Assembly passed an anti-leak Bill in February 2023. The governor assented on 2 March 2023. The leak offence carries up to 10 years and a fine of Rs 10 lakh to Rs 1 crore.",
+          "sources": [
+            "s3",
+            "s23"
+          ]
+        },
+        {
+          "text": "The Tribune counted 14 Gujarat cases since 2015 in February 2024.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The state answered with a new law, tabled by Minister of State for Home Harsh Sanghavi. ThePrint reported that the ATS said all accused were arrested and the recovered papers matched the original.",
+        "sources": [
+          "s3",
+          "s4"
+        ]
+      },
+      "verdict": "The Wire counted at least nine leaks in seven years before the 2023 clerk exam. The Act was assented on 2 March 2023, after the 29 January exam hit about 9.5 lakh candidates.",
+      "timeline": [
+        {
+          "date": "2014",
+          "kind": "event",
+          "text": "GPSC Chief Officer exam leaks, first in the later count.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-12-12",
+          "kind": "event",
+          "text": "Head clerk exam for 186 vacancies leaks; ninth in seven years.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-01-29",
+          "kind": "arrest",
+          "text": "ATS catches paper; junior clerk exam postponed or cancelled hours before start.",
+          "source": "s21"
+        },
+        {
+          "date": "2023-02",
+          "kind": "law",
+          "text": "Assembly passes anti-leak Bill.",
+          "source": "s3"
+        },
+        {
+          "date": "2023-03-02",
+          "kind": "law",
+          "text": "Governor assents to the Act; gazette published 3 March.",
+          "source": "s23"
+        },
+        {
+          "date": "2023-04",
+          "kind": "arrest",
+          "text": "ATS arrests 30 candidates for allegedly buying the paper.",
+          "source": "s6"
+        }
+      ],
+      "people": [
+        "p-harsh-sanghavi",
+        "i-gujarat-ats",
+        "i-gpssb",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Gujarat police finally orders probe after ninth exam paper leak in seven years",
+          "outlet": "The Wire",
+          "date": "2021-12-16",
+          "url": "https://m.thewire.in/article/government/gujarat-police-finally-orders-probe-after-ninth-exam-paper-leak-in-seven-years",
+          "type": "news",
+          "supports": "List of nine Gujarat exam leaks 2014 to 2021; head clerk exam 12 Dec 2021 for 186 vacancies; police inquiry ordered 15 Dec.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "In Gujarat, paper leaks an organised crime: new law has to crack inter-state criminal nexus",
+          "outlet": "ThePrint",
+          "date": "2023-03-15",
+          "url": "https://theprint.in/feature/in-gujarat-paper-leaks-an-organised-crime-new-law-has-to-crack-inter-state-criminal-nexus/1443079",
+          "type": "news",
+          "supports": "ThePrint feature on Gujarat leaks and the 2023 law. The page could not be reopened for checking.",
+          "checked": false
+        },
+        {
+          "id": "s3",
+          "title": "10 years behind bars, Rs 1 crore fine: After 13 episodes, Gujarat proposes new law to prevent paper leak",
+          "outlet": "OneIndia",
+          "date": "2023-02",
+          "url": "https://oneindia.com/india/10-years-behind-bars-1-crore-fine-after-13-episodes-guj-proposes-new-law-to-prevent-paper-leak-gen-3527685.html",
+          "type": "news",
+          "supports": "Assembly passed the Bill after 13 paper leaks since 2014; tabled by Harsh Sanghavi; penalties.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Gujarat paper leak: all accused arrested, recovered papers match original, says ATS",
+          "outlet": "ThePrint",
+          "date": "2023-01-29",
+          "url": "https://theprint.in/india/gujarat-paper-leak-all-accused-arrested-recovered-papers-match-original-says-ats/1342123",
+          "type": "news",
+          "supports": "ATS arrested 15; exam cancelled hours before start; board chair blamed organised gang; Hyderabad printing link; over 9.5 lakh registered.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "50 cases of public exam paper leak since 2015",
+          "outlet": "The Tribune",
+          "date": "2024-02-06",
+          "url": "https://www.tribuneindia.com/news/india/50-cases-of-public-exam-paper-leak-since-2015-588102",
+          "type": "news",
+          "supports": "Counts 14 Gujarat cases since 2015 among over 50 leaks in eight states.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Gujarat ATS arrests 30 candidates allegedly for buying papers",
+          "outlet": "Deccan Herald",
+          "date": "2023-04",
+          "url": "https://www.deccanherald.com/india/gujarat-ats-arrests-30-candidates-allegedly-for-buying-papers-1207339.html",
+          "type": "news",
+          "supports": "Headline: ATS arrested 30 candidates who allegedly bought the leaked paper; page not opened.",
+          "checked": false
+        },
+        {
+          "id": "s20",
+          "title": "Gujarat ATS arrests 30 in Junior Clerk Paper Leak Case",
+          "outlet": "DeshGujarat",
+          "date": "2023-04-07",
+          "url": "https://www.deshgujarat.com/2023/04/07/gujarat-ats-arrests-30-in-junior-clerk-paper-leak-case",
+          "type": "news",
+          "supports": "ATS arrested 30 for buying the paper, total accused 49; 19 earlier arrests; call letters and blank cheques seized.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        },
+        {
+          "id": "s21",
+          "title": "Gujarat postpones junior clerk exam after question paper leak, 15 arrested",
+          "outlet": "Deccan Herald",
+          "date": "2023-01-29",
+          "url": "https://www.deccanherald.com/india/gujarat-postpones-junior-clerk-exam-after-question-paper-leak-15-arrested-1185643.html",
+          "type": "news",
+          "supports": "Exam postponed after reports of a leak a few hours before the Sunday morning exam; 15 arrested.",
+          "checked": true
+        },
+        {
+          "id": "s22",
+          "title": "Gujarat Exam Paper Leak: Two held from Kolkata, number of arrests rises to 19",
+          "outlet": "Careers360 (PTI)",
+          "date": "2023-02-03",
+          "url": "https://news.careers360.com/gujarat-exam-paper-leak-news-two-held-from-kolkata-number-of-arrests-rises-19/amp",
+          "type": "news",
+          "supports": "Two more held in Kolkata; total arrests 19 by 3 February 2023.",
+          "checked": true
+        },
+        {
+          "id": "s23",
+          "title": "The Gujarat Public Examination (Prevention of Unfair Means) Act, 2023 (Act No. 2 of 2023), gazette text",
+          "outlet": "Government of Gujarat (gazette copy)",
+          "date": "2023-03-03",
+          "url": "https://nlcbharat.org/wp-content/uploads/2024/04/2-The-Gujarat-Public-Examination-Prevention-of-Unfair-Means-Act-2023.pdf",
+          "type": "govt",
+          "supports": "Assented by the Governor on 2 March 2023; gazette 3 March 2023; leak offence up to 10 years.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://nlcbharat.org/wp-content/uploads/2024/04/2-The-Gujarat-Public-Examination-Prevention-of-Unfair-Means-Act-2023.pdf",
+          "caption": "Gujarat Act No. 2 of 2023 on unfair means in public exams, gazette text.",
+          "credit": "Government of Gujarat (gazette copy)"
+        }
+      ],
+      "links": [
+        {
+          "to": "paper-leaks-41-in-15-states-pattern",
+          "why": "Gujarat is one of the most repeated cases"
+        }
+      ],
+      "tags": [
+        "Gujarat",
+        "paper leak",
+        "junior clerk",
+        "GPSSB",
+        "ATS",
+        "anti-leak law"
+      ]
+    },
+    {
+      "id": "karnataka-psi-recruitment-scam-adgp-amrit-paul",
+      "chapter": "state-scams",
+      "headline": "ADGP who ran Karnataka police recruitment arrested in 545-post SI exam scam",
+      "dek": "Candidates allegedly paid to have blank answer sheets filled in after the October 2021 sub-inspector exam. The CID arrested BJP leader Divya Hagaragi in April 2022 and ADGP Amrit Paul on 4 July 2022. The government cancelled the recruitment.",
+      "dateStart": "2021-10",
+      "dateEnd": "2026-07",
+      "where": "Karnataka",
+      "money": {
+        "crore": 5,
+        "label": "Over Rs 5 crore allegedly collected, per the prosecution case recorded in the High Court bail order"
+      },
+      "evidence": "court",
+      "outcome": "pending",
+      "outcomeText": "Trial pending. Paul on bail since 25 September 2023; departmental chargesheet July 2026.",
+      "whatHappened": [
+        {
+          "text": "Karnataka notified 545 sub-inspector posts on 21 January 2021. The test was on 3 October 2021 at 91 centres. The prosecution says blank OMR sheets of paying candidates were filled in later, with CCTV switched off on 5 October.",
+          "sources": [
+            "s20",
+            "s1"
+          ]
+        },
+        {
+          "text": "On 29 April 2022 the CID arrested Divya Hagaragi, a BJP leader, after 18 days on the run. The government cancelled all PSI recruitments from that exam.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "He was transferred from the recruitment wing on 27 April 2022. The CID arrested ADGP Amrit Paul, its head, on 4 July 2022. A supplementary chargesheet later named him accused no. 35.",
+          "sources": [
+            "s21",
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 25 September 2023 the High Court granted Paul bail. Being ADGP alone, the court said, could not show at this stage that the act was his. It noted he \"was not the only custodian of the key\".",
+          "sources": [
+            "s20",
+            "s1"
+          ]
+        },
+        {
+          "text": "On 24 January 2026 the ED attached Rs 1.5 crore of property linked to Paul and a head constable, alleging bribes of Rs 30 to 70 lakh per candidate. In July 2026 the state formally issued Paul a departmental chargesheet.",
+          "sources": [
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Paul denies any role, and the bail order records his plea of no role. The Rs 5 crore figure is the prosecution's allegation.",
+        "sources": [
+          "s20"
+        ]
+      },
+      "verdict": "The main accused was a BJP leader, and the police officer in charge of recruitment was arrested. Paul is out on bail, and four years after the criminal chargesheet the state has only now issued him a departmental one.",
+      "timeline": [
+        {
+          "date": "2021-10-03",
+          "kind": "event",
+          "text": "PSI written test held for 545 posts at 91 centres.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-04-29",
+          "kind": "arrest",
+          "text": "CID arrests BJP leader Divya Hagaragi; all PSI recruitments cancelled.",
+          "source": "s3"
+        },
+        {
+          "date": "2022-07-04",
+          "kind": "arrest",
+          "text": "ADGP Amrit Paul arrested.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-09-29",
+          "kind": "chargesheet",
+          "text": "CID files 1,406-page chargesheet naming Paul.",
+          "source": "s6"
+        },
+        {
+          "date": "2023-09-25",
+          "kind": "relief",
+          "text": "Karnataka High Court grants Paul bail.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-01-24",
+          "kind": "raid",
+          "text": "ED attaches Rs 1.5 crore of assets linked to Paul.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-07",
+          "kind": "chargesheet",
+          "text": "Departmental chargesheet issued against suspended Paul.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-amrit-paul",
+        "p-divya-hagaragi",
+        "p-araga-jnanendra",
+        "p-basavaraj-bommai",
+        "i-ed",
+        "party-bjp",
+        "party-inc"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Karnataka High Court grants bail to IPS officer Amirt Paul in police sub-inspector recruitment scam case",
+          "outlet": "LiveLaw",
+          "date": "2023-09-27",
+          "url": "https://www.livelaw.in/high-court/karnataka-high-court/karnataka-high-court-grants-bail-ips-officer-amirt-paul-in-police-sub-inspector-recruitment-scam-case-238867",
+          "type": "court",
+          "supports": "HC bail order: 545 posts, exam 3 Oct 2021, allegations of OMR tampering, Rs 5 crore claim, arrest on 4 July 2022, reasons for bail.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Karnataka police recruitment scam: BJP leader Divya Hagaragi, 4 others arrested",
+          "outlet": "ThePrint",
+          "date": "2022-04-29",
+          "url": "https://theprint.in/politics/karnataka-police-recruitment-scam-bjp-leader-divya-hagaragi-4-others-arrested/935875/",
+          "type": "news",
+          "supports": "CID arrested BJP leader Hagaragi in Pune; Kharge alleged shielding; Jnanendra and Bommai responses.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "PSI scam: Karnataka cancels all recruitments, main accused BJP leader arrested",
+          "outlet": "The News Minute",
+          "date": "2022-04-29",
+          "url": "https://www.thenewsminute.com/amp/story/karnataka/psi-scam-karnataka-cancels-all-recruitments-main-accused-bjp-leader-arrested-163407",
+          "type": "news",
+          "supports": "Government cancelled all PSI recruitments for the October 2021 exam; Hagaragi arrested after 18 days absconding.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "PSI recruitment scam: ED attaches assets of accused IPS officer Amrit Paul",
+          "outlet": "The News Minute",
+          "date": "2026-01-25",
+          "url": "https://www.thenewsminute.com/amp/story/karnataka/psi-recruitment-scam-ed-attaches-assets-of-accused-ips-officer-amrit-paul",
+          "type": "news",
+          "supports": "ED attached Rs 1.5 crore; alleged Rs 30 to 70 lakh bribes; over 75 arrested per CID; 17 chargesheets.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Four years after chargesheet, DPAR begins departmental inquiry against suspended ADGP Amrit Paul in PSI scam",
+          "outlet": "The Hans India",
+          "date": "2026-07-11",
+          "url": "https://www.thehansindia.com/karnataka/four-years-after-chargesheet-dpar-begins-departmental-inquiry-against-suspended-adgp-amrit-paul-in-psi-scam-1096353",
+          "type": "news",
+          "supports": "Departmental chargesheet against suspended ADGP Paul; he is out on bail.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Karnataka PSI scam: CID submits 1,406-page chargesheet against ADGP Paul",
+          "outlet": "Business Standard",
+          "date": "2022-09-29",
+          "url": "https://business-standard.com/amp/article/current-affairs/karnataka-psi-scam-cid-submits-1-406-page-chargesheet-against-adgp-paul-122092900256_1.html",
+          "type": "news",
+          "supports": "Headline: CID filed a 1,406-page chargesheet against ADGP Paul; page not opened.",
+          "checked": false
+        },
+        {
+          "id": "s7",
+          "title": "PSI scam: CID submits charge sheet, arrested ADGP denies role",
+          "outlet": "The Hans India",
+          "date": "2022-09-29",
+          "url": "https://thehansindia.com/karnataka/psi-scam-cid-submits-charge-sheet-arrested-adgp-denies-role-752246",
+          "type": "news",
+          "supports": "Headline: arrested ADGP denies role; page not opened.",
+          "checked": false
+        },
+        {
+          "id": "s20",
+          "title": "Karnataka High Court bail order, Criminal Petition No. 3696 of 2023 (Amrit Paul), dated 25 September 2023",
+          "outlet": "Karnataka High Court (via LiveLaw)",
+          "date": "2023-09-25",
+          "url": "https://www.livelaw.in/pdf_upload/adgp-bail-495003.pdf",
+          "type": "court",
+          "supports": "Bail order: notification of 545 posts; exam 3 Oct 2021 at 91 centres; CCTV off 5 Oct; Paul arrested 4 July 2022; prosecution says over Rs 5 crore.",
+          "checked": true
+        },
+        {
+          "id": "s21",
+          "title": "Karnataka PSI exam scam: Govt transfers ADGP Amrit Paul",
+          "outlet": "The News Minute",
+          "date": "2022-04-27",
+          "url": "https://www.thenewsminute.com/article/karnataka-psi-exam-scam-govt-transfers-adgp-amrit-paul-163338",
+          "type": "news",
+          "supports": "Paul transferred from ADGP, Recruitment on 27 April 2022, after CID officials visited his office.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.livelaw.in/pdf_upload/adgp-bail-495003.pdf",
+          "caption": "High Court bail order for ADGP Amrit Paul, 25 September 2023, with prosecution and defence arguments.",
+          "credit": "Karnataka High Court (via LiveLaw)"
+        }
+      ],
+      "links": [
+        {
+          "to": "paper-leaks-41-in-15-states-pattern",
+          "why": "Recruitment fraud inside a BJP-ruled state"
+        }
+      ],
+      "tags": [
+        "Karnataka",
+        "PSI scam",
+        "Amrit Paul",
+        "Divya Hagaragi",
+        "OMR tampering",
+        "recruitment"
+      ]
+    },
+    {
+      "id": "mp-nursing-college-scam-cbi-officers-bribed",
+      "chapter": "state-scams",
+      "headline": "MP nursing college scam: CBI inspectors allegedly took bribes to pass colleges",
+      "dek": "The High Court ordered CBI inspections of Madhya Pradesh nursing colleges recognised by the state. In May 2024 the CBI arrested 13 people, including two of its own inspectors, allegedly for taking Rs 2 lakh to Rs 10 lakh per college. On 30 May 2024 the High Court ordered a re-investigation of 169 colleges.",
+      "dateStart": "2022",
+      "dateEnd": "2025",
+      "where": "Madhya Pradesh",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Re-investigation of 169 colleges ordered. Council chair and registrar removal ordered December 2024.",
+      "whatHappened": [
+        {
+          "text": "In April 2023 a Gwalior High Court bench ordered the CBI to probe 364 nursing colleges. The CBI inspected 25 colleges in September 2022. Eleven are on the 364 list; six of those fail the 2018 Rules.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "In May 2024 the CBI booked 22 people and arrested 13. Inspector Rahul Raj was caught taking Rs 10 lakh. Colleges allegedly paid Rs 2 to 10 lakh each for favourable reports. Eight institutions are named in the FIR.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The CBI dismissed arrested inspector Rahul Raj from service.",
+          "sources": [
+            "s7"
+          ]
+        },
+        {
+          "text": "On 30 May 2024 the High Court ordered a re-investigation of 169 suspected colleges. The Supreme Court declined to interfere on 14 June 2024.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "In December 2024 a High Court bench ordered the removal of Jiten Chandra Shukla, state nursing council director, and registrar Chand. The court said officers could tamper evidence. A CBI report on 140 of 271 colleges found about half fraudulent.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "In April 2025 departmental chargesheets were served on 70 officials, including nursing officers and doctors.",
+          "sources": [
+            "s20"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The CBI says it registered the case and arrested its inspectors, and it dismissed inspector Rahul Raj. The state nursing council says it cancelled the affiliation of 19 colleges over irregularities such as fake teachers.",
+        "sources": [
+          "s7",
+          "s5"
+        ]
+      },
+      "verdict": "The state council cancelled affiliation of 19 colleges for fake teachers. CBI inspectors were arrested for allegedly taking cash to pass colleges. The High Court ordered a re-investigation of 169 colleges, and a CBI report found about half of 140 checked colleges fraudulent.",
+      "timeline": [
+        {
+          "date": "2022-09-27",
+          "kind": "probe",
+          "text": "CBI inspects 25 colleges; 11 on 364 list, six fail 2018 Rules.",
+          "source": "s4"
+        },
+        {
+          "date": "2024-05",
+          "kind": "arrest",
+          "text": "CBI inspector Rahul Raj caught taking Rs 10 lakh; 13 arrested.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-05-30",
+          "kind": "probe",
+          "text": "High Court orders re-investigation of 169 suspected colleges.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-06-14",
+          "kind": "verdict",
+          "text": "Supreme Court declines to interfere with High Court order.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-12",
+          "kind": "verdict",
+          "text": "High Court orders removal of nursing council chair and registrar.",
+          "source": "s5"
+        },
+        {
+          "date": "2025-04-17",
+          "kind": "chargesheet",
+          "text": "Departmental chargesheets served on 70 officials.",
+          "source": "s20"
+        }
+      ],
+      "people": [
+        "i-cbi",
+        "i-mp-high-court",
+        "i-mp-nursing-registration-council",
+        "party-bjp"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "MP Nursing College Scam: CBI teams took bribes of Rs 2 to 10 lakh from each institute",
+          "outlet": "Careers360 (PTI)",
+          "date": "2024-05-21",
+          "url": "https://news.careers360.com/mp-nursing-college-scam-cbi-teams-took-bribes-of-rs-2-10-lakh-from-each-institute",
+          "type": "news",
+          "supports": "22 booked, 13 arrested, inspector Rahul Raj caught with Rs 10 lakh; Rs 2 to 10 lakh per college; teams formed on High Court orders.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "13 persons, including 2 CBI inspectors, arrested in alleged Madhya Pradesh nursing scam",
+          "outlet": "Scroll",
+          "date": "2024-05-22",
+          "url": "https://scroll.in/latest/1068199/scroll_in",
+          "type": "news",
+          "supports": "Two CBI inspectors among 13 arrested; eight institutions named in FIR; Raj caught on a Saturday taking Rs 10 lakh.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Nursing college scam: Supreme Court upholds MP High Court order for CBI reinvestigation into 169 colleges",
+          "outlet": "Bar & Bench",
+          "date": "2024-06-14",
+          "url": "https://www.barandbench.com/news/nursing-college-scam-supreme-court-upholds-mp-high-court-order-cbi-reinvestigation-169-colleges",
+          "type": "court",
+          "supports": "HC ordered re-investigation on 30 May 2024 after bribery allegations; Supreme Court declined to interfere on 14 June.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Madhya Pradesh: High Court orders CBI probe into 364 nursing colleges",
+          "outlet": "Free Press Journal",
+          "date": "2023-04-28",
+          "url": "https://www.freepressjournal.in/amp/bhopal/madhya-pradesh-high-court-orders-cbi-probe-into-364-nursing-colleges",
+          "type": "news",
+          "supports": "Gwalior bench ordered CBI probe into 364 colleges; six of 11 inspected in Sept 2022 failed the 2018 rules. Page date unclear.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Nursing college scam: MP High Court orders removal of nursing council chairman, registrar",
+          "outlet": "Medical Dialogues",
+          "date": "2024-12-15",
+          "url": "https://medicaldialogues.in/news/education/nursing/nursing-college-scam-mp-high-court-orders-removal-of-nursing-council-chairman-registrar-139848",
+          "type": "news",
+          "supports": "Division bench ordered removal of council chair and registrar; CBI report found about half of 140 colleges fraudulent; 19 affiliations cancelled.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "MP nursing college bribery scam: Arrested CBI inspector terminated from service",
+          "outlet": "Careers360",
+          "date": "2024-05",
+          "url": "https://news.careers360.com/mp-nursing-college-bribery-scam-arrested-cbi-inspector-terminated-from-service/amp",
+          "type": "news",
+          "supports": "Headline: arrested CBI inspector terminated from service; page not opened.",
+          "checked": false
+        },
+        {
+          "id": "s20",
+          "title": "Departmental chargesheets served on 70 officials in MP nursing college scam",
+          "outlet": "Free Press Journal",
+          "date": "2025-04-17",
+          "url": "https://www.freepressjournal.in/bhopal/mp-nursing-college-scam-nursing-officers-doctors-among-70-served-charge-sheet",
+          "type": "news",
+          "supports": "Departmental chargesheets to 70 officials, nursing officers and doctors; GMC nursing principal removed.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "mp-vyapam-deaths-cbi-chargesheet-clean-chit",
+          "why": "Same state, same pattern of rigged admissions"
+        }
+      ],
+      "tags": [
+        "Madhya Pradesh",
+        "nursing colleges",
+        "CBI",
+        "bribery",
+        "High Court",
+        "education"
+      ]
+    },
+    {
+      "id": "mp-vyapam-deaths-cbi-chargesheet-clean-chit",
+      "chapter": "state-scams",
+      "headline": "Dozens linked to Vyapam died. The CM got a \"virtual clean chit\".",
+      "dek": "Madhya Pradesh's Vyapam board rigged selection to government colleges and jobs, a scam that surfaced in 2013. Death counts vary: the Tribune said about 26 and Congress said 45. The Supreme Court gave the case to the CBI in July 2015. In 2017 the CBI said no CM file was on the hard disk, which media called a \"virtual clean chit\" for Chief Minister Shivraj Singh Chouhan.",
+      "dateStart": "2013",
+      "dateEnd": "2025-12",
+      "where": "Madhya Pradesh",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Low-level convicts sentenced 2024, 2025. CBI found no CM file on disk.",
+      "whatHappened": [
+        {
+          "text": "Vyapam, the state exam board, was accused of impersonation, copying, blank answer sheets and fake marks in selection for government colleges and jobs. It came to light in 2013.",
+          "sources": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "Death counts are disputed. The Tribune said about 26, mostly witnesses; Congress said 45. The Deccan Chronicle wrote that 44 accused had died, and that the task force told the High Court most deaths preceded its takeover.",
+          "sources": [
+            "s3",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 5 July 2015 Dr Arun Sharma, dean of the Jabalpur medical college assisting the task force, died, a day after a TV journalist died in Jhabua. On 9 July the Supreme Court ordered a CBI probe.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "In October 2017 the CBI chargesheeted 490 in the 2013 medical entrance case. It said the seized hard disk held no file with \"CM\" and called the whistleblower's pen-drive files false. Digvijay Singh and Prashant Pandey alleged tampering.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Courts have convicted low-level accused. A Bhopal CBI court gave 11 people seven years in May 2024. An Indore CBI court gave 10 people five years in December 2025 for cheating, impersonation and forged documents.",
+          "sources": [
+            "s5",
+            "s20",
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The CBI says forensic analysis shows the disk was last switched off on 15 July 2013 and no file was accessed afterwards. It called the pen-drive files false documents. The chargesheet did not name Chouhan among the 490 accused, Rediff reported. The state task force told the High Court most deaths came before it took over the probe.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "Dozens linked to a state recruitment racket died by various counts, and the Supreme Court gave the case to the CBI. Courts have convicted low-level accused, including for impersonation and forged documents. The CBI said no CM file was on the hard disk, which media called a virtual clean chit.",
+      "timeline": [
+        {
+          "date": "2014-11",
+          "kind": "verdict",
+          "text": "Supreme Court declines CBI transfer, asks the SIT to finish.",
+          "source": "s2"
+        },
+        {
+          "date": "2015-07-05",
+          "kind": "event",
+          "text": "Jabalpur medical college dean Arun Sharma dies.",
+          "source": "s3"
+        },
+        {
+          "date": "2015-07-09",
+          "kind": "verdict",
+          "text": "Supreme Court hands Vyapam cases and deaths to CBI.",
+          "source": "s4"
+        },
+        {
+          "date": "2017-10-31",
+          "kind": "chargesheet",
+          "text": "CBI chargesheets 490; said no CM file on hard disk.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-05-27",
+          "kind": "verdict",
+          "text": "Bhopal CBI court sentences 11 to seven years.",
+          "source": "s5"
+        },
+        {
+          "date": "2025-12-16",
+          "kind": "verdict",
+          "text": "Indore CBI court sentences 10 to five years in patwari case.",
+          "source": "s6"
+        }
+      ],
+      "people": [
+        "p-shivraj-singh-chouhan",
+        "i-cbi",
+        "i-supreme-court",
+        "i-vyapam-mppeb",
+        "party-bjp",
+        "party-inc"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Vyapam scam: CBI files chargesheet, gives virtual clean chit to MP CM",
+          "outlet": "Rediff",
+          "date": "2017-10-31",
+          "url": "https://m.rediff.com/news/report/vyapam-scam-cbi-files-chargesheet-gives-virtual-clean-chit-to-mp-cm/20171031.htm",
+          "type": "news",
+          "supports": "CBI chargesheet naming 490; hard disk untouched after 15 July 2013; no \"CM\" file; Pandey pen-drive files false; Digvijay and Pandey allegations.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Vyapam scam reaches Supreme Court again",
+          "outlet": "Deccan Chronicle",
+          "date": "2015-07-01",
+          "url": "https://www.deccanchronicle.com/150701/nation-current-affairs/article/vyapam-scam-reaches-supreme-court-again",
+          "type": "news",
+          "supports": "Report that 44 accused had died; STF said most deaths preceded its takeover; SC declined CBI in Nov 2014 and relied on SIT.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Death of a dean stuns Delhi, MP govt in dock",
+          "outlet": "The Tribune",
+          "date": "2015-07-06",
+          "url": "https://www.tribuneindia.com/news/archive/nation/death-of-a-dean-stuns-delhi-mp-govt-in-dock-102916",
+          "type": "news",
+          "supports": "Dean Arun Sharma died 5 July 2015; about 26 dead per report, Congress says 45; scam from 2007, surfaced 2013.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "India's top court orders federal investigation into exam scam",
+          "outlet": "NPR",
+          "date": "2015-07-09",
+          "url": "https://www.npr.org/sections/thetwo-way/2015/07/09/421453926/indias-top-court-orders-federal-investigation-into-exam-scam",
+          "type": "international",
+          "supports": "Headline and date: Supreme Court ordered a federal (CBI) investigation of the exam scam on 9 July 2015; page not opened.",
+          "checked": false
+        },
+        {
+          "id": "s5",
+          "title": "Vyapam case: special CBI court sentences 11 to 7 years",
+          "outlet": "India TV",
+          "date": "2024-05-27",
+          "url": "https://www.indiatvnews.com/madhya-pradesh/vyapam-case-special-cbi-court-sentences-11-to-7-years-mpesb-case-madhya-pradesh-police-constable-recruitment-examination-mpre-act-2024-05-27-933724",
+          "type": "news",
+          "supports": "Headline: special CBI court sentences 11 to seven years in a Vyapam case, May 2024; page not opened.",
+          "checked": false
+        },
+        {
+          "id": "s6",
+          "title": "Vyapam case: Indore court sentences 10 to five years in jail",
+          "outlet": "Lokmat Times",
+          "date": "2025-12-16",
+          "url": "https://www.lokmattimes.com/national/vyapam-case-indore-court-sentences-10-to-five-years-in-jail",
+          "type": "news",
+          "supports": "Headline: Indore court sentences 10 to five years in a Vyapam case; patwari exam 2008 per search summary; page not opened.",
+          "checked": false
+        },
+        {
+          "id": "s20",
+          "title": "Indore CBI court sentences 10 to five years in Vyapam Patwari exam scam",
+          "outlet": "Dainik Jagran English",
+          "date": "2025-12-17",
+          "url": "https://english.dainikjagranmpcg.com/states/madhya-pradesh/indore-cbi-court-sentences-10-to-five-years-in-vyapam/article-10429",
+          "type": "news",
+          "supports": "Indore convicts found guilty of cheating, impersonation and forged documents; Rs 3,000 fine each; linked to 2008 Patwari exam.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "mp-patwari-exam-2023-nri-college-clean-chit",
+          "why": "Congress called the 2023 exam \"Vyapam Part III\""
+        },
+        {
+          "to": "p-shivraj-singh-chouhan",
+          "why": "Chief Minister during Vyapam"
+        }
+      ],
+      "tags": [
+        "Vyapam",
+        "Madhya Pradesh",
+        "CBI",
+        "Supreme Court",
+        "Shivraj Singh Chouhan",
+        "deaths",
+        "recruitment"
+      ]
+    },
+    {
+      "id": "mp-patwari-exam-2023-nri-college-clean-chit",
+      "chapter": "state-scams",
+      "headline": "Newslaundry: 7 of top 10 patwari rankers at BJP MLA's college",
+      "dek": "Newslaundry reported in July 2023 that seven of the top 10 in the MP patwari exam took it at the Gwalior NRI College, owned by BJP MLA Sanjeev Kushwaha. The Chouhan government paused the process and named a retired judge. Appointment orders were issued on 15 February 2024.",
+      "dateStart": "2023-06",
+      "dateEnd": "2024-02",
+      "where": "Madhya Pradesh",
+      "evidence": "investigation",
+      "outcome": "buried",
+      "outcomeText": "Reportedly cleared by unnamed sources; no published report found. Orders issued 15 February 2024.",
+      "whatHappened": [
+        {
+          "text": "The MP Employees Selection Board held the patwari exam between 15 March and 26 April 2023 for more than 9 lakh applicants. Results for 8,617 posts came out on 30 June 2023.",
+          "sources": [
+            "s3",
+            "s21"
+          ]
+        },
+        {
+          "text": "Newslaundry reported on 20 July 2023 that seven of the top 10 sat at NRI College in Gwalior, which it said belongs to BJP Bhind MLA Sanjeev Kumar Kushwaha. It also reported 30 false disability claims and 217 age-rule breaches.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Newslaundry said 16 of 21 selected candidates in Joura tehsil shared a surname and claimed disability, but only one was found disabled. Minister Inder Singh Parmar did not answer its queries.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Chouhan paused the process and named retired High Court judge Rajendra Kumar Verma to probe it, with a report due by 31 August. Congress AICC member Arun Yadav demanded a CBI probe and called it \"Vyapam Part III\".",
+          "sources": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 15 February 2024 appointment orders were issued after the exam was given a clean chit by the examination committee. The findings were not described in the report on the orders.",
+          "sources": [
+            "s3"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The BJP rejected the Congress allegations, and the state's home minister denied any irregularities. The Chouhan government paused the process and appointed a retired judge. After the clean chit, the state issued appointment orders so that selected candidates could take up their posts.",
+        "sources": [
+          "s5",
+          "s1",
+          "s3"
+        ]
+      },
+      "verdict": "Newslaundry reported that seven of the top 10 sat at one centre linked to a BJP MLA, and that 30 candidates were reported to have falsely claimed disability. Unnamed sources say a one-member commission found no irregularities. No published report was found. In July 2023 the MP High Court dismissed a PIL on the exam and fined the petitioner Rs 10,000.",
+      "timeline": [
+        {
+          "date": "2023-06-30",
+          "kind": "report",
+          "text": "Patwari results declared for 8,617 posts.",
+          "source": "s3"
+        },
+        {
+          "date": "2023-07",
+          "kind": "probe",
+          "text": "Chouhan pauses process, names retired Justice Verma.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-07-20",
+          "kind": "report",
+          "text": "Newslaundry: 7 of top 10 from one BJP MLA's centre.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-07-22",
+          "kind": "verdict",
+          "text": "MP High Court dismisses PIL on patwari exam; fines petitioner Rs 10,000.",
+          "source": "s20"
+        },
+        {
+          "date": "2024-02-15",
+          "kind": "relief",
+          "text": "Clean chit; appointment orders issued.",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "p-shivraj-singh-chouhan",
+        "p-sanjeev-kushwaha",
+        "p-rajendra-kumar-verma",
+        "party-bjp",
+        "party-inc"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "MP's new Vyapam scam: 30 with fake disability, 217 below age, 7 toppers from BJP MLA's centre",
+          "outlet": "Newslaundry",
+          "date": "2023-07-20",
+          "url": "https://www.newslaundry.com/2023/07/20/30-with-fake-disability-217-below-age-7-toppers-from-bjp-mlas-centre-mps-new-vyapam-scam",
+          "type": "investigation",
+          "supports": "7 of top 10 at NRI College Gwalior owned by BJP MLA; 30 false disability claims; 217 under age; process paused; Verma probe.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "MP: Controversial Patwari Recruitment 2023 gets clean chit; appointment orders issued",
+          "outlet": "Free Press Journal",
+          "date": "2024-02-15",
+          "url": "https://www.freepressjournal.in/bhopal/mp-controversial-patwari-recruitment-2023-gets-clean-chit-appointment-orders-issued-for-group-2-sub-group-4",
+          "type": "news",
+          "supports": "Exam given clean chit by examination committee; appointment orders on 15 Feb 2024; results for 8,617 posts on 30 June 2023.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Bhopal: Congress seeks CBI inquiry in Patwari exam, terms it \"Vyapam Part III\"",
+          "outlet": "Free Press Journal",
+          "date": "2023-07",
+          "url": "https://www.freepressjournal.in/amp/bhopal/bhopal-congress-seeks-cbi-inquiry-in-patwari-exam-terms-it-vyapam-part-iii",
+          "type": "news",
+          "supports": "Headline: Congress sought a CBI inquiry and called the exam Vyapam Part III; page not opened.",
+          "checked": false
+        },
+        {
+          "id": "s5",
+          "title": "MP: Congress alleges irregularities in Patwari recruitment exam; BJP rejects claim",
+          "outlet": "Free Press Journal",
+          "date": "2023-07",
+          "url": "https://www.freepressjournal.in/amp/bhopal/mp-congress-alleges-irregularities-in-patwari-recruitment-exam-bjp-rejects-claim",
+          "type": "news",
+          "supports": "Headline: BJP rejected Congress allegations on the patwari exam; page not opened.",
+          "checked": false
+        },
+        {
+          "id": "s20",
+          "title": "MP HC dismisses PIL on Patwari exam 'Scam', imposes fine on petitioner",
+          "outlet": "Telangana Today",
+          "date": "2023-07-22",
+          "url": "https://telanganatoday.com/mp-hc-dismisses-pil-on-patwari-exam-scam-imposes-fine-on-petitioner",
+          "type": "news",
+          "supports": "MP High Court dismissed a PIL on the patwari exam as based on unverified news reports; fined petitioner Rs 10,000.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s21",
+          "title": "MP Staff Selection Board orders appointment for Group-2 Sub-Group-4 and Patwari recruitment",
+          "outlet": "Careers360 Hindi",
+          "date": "2024-02-15",
+          "url": "https://hindinews.careers360.com/mp-staff-selection-board-orders-for-appointment-of-group-2-sub-group-4-and-patwari-recruitment/amp",
+          "type": "news",
+          "supports": "Patwari exam held 15 March to 26 April 2023; appointment orders issued 15 February 2024.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "mp-vyapam-deaths-cbi-chargesheet-clean-chit",
+          "why": "Congress called this the third Vyapam"
+        }
+      ],
+      "tags": [
+        "Madhya Pradesh",
+        "patwari exam",
+        "NRI College",
+        "Gwalior",
+        "clean chit",
+        "recruitment"
+      ]
+    },
+    {
+      "id": "paper-leaks-41-in-15-states-pattern",
+      "chapter": "state-scams",
+      "headline": "Indian Express counted 41 leaks in 15 states. 1.4 crore hit.",
+      "dek": "An Indian Express investigation found 41 documented leaks in government job exams across 15 states in five years, hitting 1.4 crore applicants for about 1.04 lakh posts. Newslaundry counted 89 suspected leaks in a decade, and 41 of its 68 state cases were in NDA-ruled states. A 2026 Indian Express review found two convictions in 45 major cases.",
+      "dateStart": "2014",
+      "dateEnd": "2026",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Laws passed in 2023 and 2024. Leaks continued in 2024, 2025 and, reportedly, 2026.",
+      "whatHappened": [
+        {
+          "text": "The Indian Express documented government-job exam leaks across 15 states over five years, The Quint reported on 7 February 2024. About 1.4 crore applicants were hit for just over 1.04 lakh posts. Business Today cites 41 leaks.",
+          "sources": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "text": "The Tribune the same day counted over 50 instances in eight states in eight years, including Rajasthan 14, Gujarat 14, UP six and Uttarakhand four. Counts differ by method.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 31 July 2024 Newslaundry counted 89 suspected leaks in ten years, hitting at least 6.5 crore candidates, with 48 re-tests. Of these, 21 were in central bodies, and 41 of 68 state cases were where the NDA ruled.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Opposition-ruled states are in the same count. Newslaundry put Congress governments at 11 cases, 7 in Rajasthan under Ashok Gehlot. UP had the most state cases, 11, followed by MP and Rajasthan with nine each.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "The Lok Sabha passed the central anti-leak Bill on 6 February 2024. It covers NTA, UPSC and SSC, not state recruitment exams. Organised crime carries up to 10 years and Rs 1 crore.",
+          "sources": [
+            "s1",
+            "s20"
+          ]
+        },
+        {
+          "text": "A 2026 Indian Express review of 45 major cases over two decades found only two convictions, according to Business Today. The Tribune reported an alleged NEET-UG 2026 paper leak.",
+          "sources": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "text": "NewsBytes Hindi counted 65 exams with leaks since 2019 across 19 states, UP highest, by a different method.",
+          "sources": [
+            "s22"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Centre's answer was the Public Examinations (Prevention of Unfair Means) Act. State governments passed their own: Gujarat in 2023, Uttarakhand in 2023, UP by ordinance on 25 June 2024. Newslaundry counted at least eight states with anti-leak laws by mid-2024.",
+        "sources": [
+          "s1",
+          "s3",
+          "s21"
+        ]
+      },
+      "verdict": "Leaks hit exams in states run by different parties. By Newslaundry's count 41 of 68 state cases were in NDA-ruled states, and UP had the most. A 2026 review still found only two convictions in 45 major cases.",
+      "timeline": [
+        {
+          "date": "2024-02-06",
+          "kind": "law",
+          "text": "Lok Sabha passes central anti-leak Bill; state exams excluded.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-02-24",
+          "kind": "event",
+          "text": "UP cancels constable exam; 48 lakh candidates.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-07-31",
+          "kind": "report",
+          "text": "Newslaundry: 89 suspected leaks, 6.5 crore candidates in ten years.",
+          "source": "s3"
+        },
+        {
+          "date": "2026",
+          "kind": "event",
+          "text": "Alleged NEET-UG 2026 paper leak, reported by The Tribune.",
+          "source": "s5"
+        },
+        {
+          "date": "2026-08-05",
+          "kind": "report",
+          "text": "Business Today cites Indian Express review: two convictions in 45 cases.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "party-bjp",
+        "party-inc",
+        "i-nta"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Explained: Lok Sabha passes anti-cheating Bill: will it curtail paper leaks in govt job exams?",
+          "outlet": "The Quint",
+          "date": "2024-02-07",
+          "url": "https://www.thequint.com/news/education/lok-sabha-passes-bill-unfair-means-public-exams-paper-leaks-govt-jobs-news",
+          "type": "news",
+          "supports": "Credits Indian Express: 41 leaks, 15 states, 1.4 crore applicants, 1.04 lakh posts; Bill provisions; state exams excluded.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "50 cases of public exam paper leak since 2015",
+          "outlet": "The Tribune",
+          "date": "2024-02-06",
+          "url": "https://www.tribuneindia.com/news/india/50-cases-of-public-exam-paper-leak-since-2015-588102",
+          "type": "news",
+          "supports": "Over 50 leaks in eight states in eight years; Rajasthan 14, Gujarat 14, UP six, Uttarakhand four; 1.4 crore aspirants.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "10 years, 89 paper leak cases, 48 retests: from centre to states, few plugs for a leaky record",
+          "outlet": "Newslaundry",
+          "date": "2024-07-31",
+          "url": "https://www.newslaundry.com/amp/story/2024/07/31/10-years-89-paper-leak-cases-48-retests-from-centre-to-states-few-plugs-for-a-leaky-record",
+          "type": "investigation",
+          "supports": "89 suspected leaks, at least 6.5 crore candidates, 48 retests; 41 of 68 state cases in NDA-ruled states; Congress 11; state tallies.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "The great Indian examination heist",
+          "outlet": "Business Today",
+          "date": "2026-08-05",
+          "url": "https://www.businesstoday.in/opinion/columns/story/the-great-indian-examination-heist-547391-2026-08-05",
+          "type": "news",
+          "supports": "Opinion column citing the Indian Express 41-leak finding and a 2026 Indian Express review of 45 major cases with two convictions.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Not just 2026 NEET: over 90 exam leaks, irregularities reported in two decades",
+          "outlet": "The Tribune",
+          "date": "2026",
+          "url": "https://www.tribuneindia.com/news/india/not-just-2026-neet-over-90-exam-leaks-irregularities-reported-in-two-decades/",
+          "type": "news",
+          "supports": "Timeline of leaks since 2003 including state exams and an alleged NEET-UG 2026 leak with re-test.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "The Public Examinations (Prevention of Unfair Means) Act, 2024 (Act No. 1 of 2024), gazette text",
+          "outlet": "Government of India (gazette copy via LawRbit)",
+          "date": "2024-02-12",
+          "url": "https://www.lawrbit.com/wp-content/uploads/2024/02/public-examinations-prevention-of-unfair-means-act-2024-act-document.pdf",
+          "type": "govt",
+          "supports": "Assent 12 Feb 2024; Schedule covers UPSC, SSC, railway boards, IBPS, NTA, central ministries; state recruitment exams not listed.",
+          "checked": true
+        },
+        {
+          "id": "s21",
+          "title": "Uttar Pradesh passes ordinance to curb paper leaks and unfair means in exams",
+          "outlet": "Scroll",
+          "date": "2024-06-26",
+          "url": "https://scroll.in/latest/1069808/scroll_in",
+          "type": "news",
+          "supports": "UP government passed an anti-unfair-means ordinance on Tuesday, 25 June 2024.",
+          "checked": true
+        },
+        {
+          "id": "s22",
+          "title": "65 paper leak instances since 2019 across states; UP highest, report says",
+          "outlet": "NewsBytes Hindi",
+          "date": "2024-06-26",
+          "url": "https://hindi.newsbytesapp.com/news/india/atleast-65-instances-of-paper-leak-occured-since-2019/story",
+          "type": "news",
+          "supports": "Hindi report: 65 exams with paper leaks since 2019 across 19 states, UP highest; a different counting method.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.lawrbit.com/wp-content/uploads/2024/02/public-examinations-prevention-of-unfair-means-act-2024-act-document.pdf",
+          "caption": "Centre's Public Examinations Act 2024: the Schedule lists central exam bodies, not state recruitment boards.",
+          "credit": "Government of India (gazette copy via LawRbit)"
+        }
+      ],
+      "links": [
+        {
+          "to": "neet-ug-2024-leak-pradhan-denial",
+          "why": "Largest single leak, 23 lakh candidates"
+        },
+        {
+          "to": "up-police-constable-exam-2024-cancelled-48-lakh",
+          "why": "UP leads state tallies"
+        },
+        {
+          "to": "gujarat-recruitment-paper-leaks-since-2014",
+          "why": "Repeat leaks in one state"
+        },
+        {
+          "to": "uttarakhand-uksssc-leaks-2021-2025",
+          "why": "Repeat leaks despite tough law"
+        }
+      ],
+      "tags": [
+        "paper leak",
+        "pattern",
+        "Indian Express",
+        "Newslaundry",
+        "recruitment",
+        "anti-leak law"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "p-dharmendra-pradhan",
+      "name": "Dharmendra Pradhan",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Union Education Minister during the NEET-UG 2024 leak; denied a leak on 13 June 2024."
+    },
+    {
+      "id": "p-subodh-kumar-singh",
+      "name": "Subodh Kumar Singh",
+      "type": "person",
+      "role": "National Testing Agency director general in 2024, removed after the UGC-NET cancellation and NEET row."
+    },
+    {
+      "id": "p-sanjeev-mukhiya",
+      "name": "Sanjeev Mukhiya",
+      "type": "person",
+      "role": "Named by Bihar Police as an alleged NEET 2024 leak mastermind; CBI later found no evidence of his role."
+    },
+    {
+      "id": "p-yogi-adityanath",
+      "name": "Yogi Adityanath",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP Chief Minister of Uttar Pradesh; cancelled the 2024 police constable exam."
+    },
+    {
+      "id": "p-renuka-mishra",
+      "name": "Renuka Mishra",
+      "type": "person",
+      "role": "Chair of UP Police Recruitment and Promotion Board, removed 5 March 2024."
+    },
+    {
+      "id": "p-pushkar-singh-dhami",
+      "name": "Pushkar Singh Dhami",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP Chief Minister of Uttarakhand during the 2021-22 and 2025 UKSSSC leaks."
+    },
+    {
+      "id": "p-hakam-singh-rawat",
+      "name": "Hakam Singh Rawat",
+      "type": "person",
+      "role": "Uttarkashi zila panchayat member, reported as a local BJP leader; arrested in 2022 and again in 2025 over UKSSSC leaks."
+    },
+    {
+      "id": "p-harsh-sanghavi",
+      "name": "Harsh Sanghavi",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Gujarat Minister of State for Home who tabled the 2023 anti-leak Bill."
+    },
+    {
+      "id": "p-amrit-paul",
+      "name": "Amrit Paul",
+      "type": "person",
+      "role": "IPS officer, ADGP (Recruitment) in Karnataka; arrested 4 July 2022 in the PSI scam, out on bail since 2023."
+    },
+    {
+      "id": "p-divya-hagaragi",
+      "name": "Divya Hagaragi",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP leader from Kalaburagi arrested in April 2022 as the main accused in the PSI recruitment scam."
+    },
+    {
+      "id": "p-araga-jnanendra",
+      "name": "Araga Jnanendra",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Karnataka Home Minister in the BJP government when the PSI scam broke."
+    },
+    {
+      "id": "p-basavaraj-bommai",
+      "name": "Basavaraj Bommai",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP Chief Minister of Karnataka, 2021 to 2023."
+    },
+    {
+      "id": "p-shivraj-singh-chouhan",
+      "name": "Shivraj Singh Chouhan",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP Chief Minister of Madhya Pradesh during Vyapam and the 2023 patwari exam controversy."
+    },
+    {
+      "id": "p-sanjeev-kushwaha",
+      "name": "Sanjeev Kushwaha",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "BJP MLA from Bhind; Newslaundry reported he owns NRI College in Gwalior."
+    },
+    {
+      "id": "p-rajendra-kumar-verma",
+      "name": "Rajendra Kumar Verma",
+      "type": "person",
+      "role": "Retired High Court judge who headed the one-man inquiry into the 2023 MP patwari exam."
+    },
+    {
+      "id": "i-nta",
+      "name": "National Testing Agency",
+      "type": "agency",
+      "role": "Central government agency that runs NEET-UG, JEE Main and UGC-NET."
+    },
+    {
+      "id": "i-cbi",
+      "name": "Central Bureau of Investigation",
+      "type": "agency",
+      "role": "Central investigation agency under the Union government."
+    },
+    {
+      "id": "i-supreme-court",
+      "name": "Supreme Court of India",
+      "type": "institution",
+      "role": "Country's top court."
+    },
+    {
+      "id": "i-ed",
+      "name": "Enforcement Directorate",
+      "type": "agency",
+      "role": "Central agency that investigates money laundering."
+    },
+    {
+      "id": "i-up-police-recruitment-board",
+      "name": "UP Police Recruitment and Promotion Board",
+      "type": "institution",
+      "role": "Uttar Pradesh body that ran the 2024 constable exam."
+    },
+    {
+      "id": "i-uksssc",
+      "name": "Uttarakhand Subordinate Service Selection Commission",
+      "type": "institution",
+      "role": "Uttarakhand body that runs state recruitment exams."
+    },
+    {
+      "id": "i-gpssb",
+      "name": "Gujarat Panchayat Service Selection Board",
+      "type": "institution",
+      "role": "Gujarat body that ran the January 2023 junior clerk exam."
+    },
+    {
+      "id": "i-gujarat-ats",
+      "name": "Gujarat Anti-Terrorism Squad",
+      "type": "agency",
+      "role": "Gujarat police unit that investigated the 2023 junior clerk leak."
+    },
+    {
+      "id": "i-mp-high-court",
+      "name": "Madhya Pradesh High Court",
+      "type": "institution",
+      "role": "Court that ordered CBI probes of nursing colleges."
+    },
+    {
+      "id": "i-mp-nursing-registration-council",
+      "name": "Madhya Pradesh Nursing Registration Council",
+      "type": "institution",
+      "role": "State body that recognises nursing colleges."
+    },
+    {
+      "id": "i-vyapam-mppeb",
+      "name": "Vyapam (MP Professional Examination Board)",
+      "type": "institution",
+      "role": "Madhya Pradesh exam board at the centre of the Vyapam scam."
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "Dharmendra Pradhan resigned as Education Minister in July 2026 over a NEET row.",
+      "whatWasFound": "Only a Wikipedia page citing an NDTV link; NDTV could not be fetched. Not used.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Public_Examinations_(Prevention_of_Unfair_Means)_Act,_2024"
+      ]
+    },
+    {
+      "claim": "NEET-UG 2026 was cancelled after a Rajasthan leak, and the 2024 anti-leak Act was amended in July 2026.",
+      "whatWasFound": "Wikipedia pages describe it with India Today and Hindu links I could not open. The Tribune says an alleged NEET-UG 2026 leak led to a re-test. Dates and amendment details not confirmed; only the Tribune line is used.",
+      "sources": [
+        "https://www.tribuneindia.com/news/india/not-just-2026-neet-over-90-exam-leaks-irregularities-reported-in-two-decades/"
+      ]
+    },
+    {
+      "claim": "The Indian Express investigation of 41 leaks in 15 states, with the original article and its date.",
+      "whatWasFound": "Figures (41 leaks, 15 states, five years, 1.4 crore applicants, 1.04 lakh posts) are confirmed only as relayed by The Quint on 6 February 2024. The Indian Express site could not be fetched, so the publication date and method are unconfirmed.",
+      "sources": [
+        "https://www.thequint.com/news/education/lok-sabha-passes-bill-unfair-means-public-exams-paper-leaks-govt-jobs-news"
+      ]
+    },
+    {
+      "claim": "The Wire: Gujarat 11 papers leaked, 201 accused, no action taken.",
+      "whatWasFound": "Page returned only the headline. The 201 figure is not used.",
+      "sources": [
+        "https://thewire.in/government/gujarats-recruitment-scam-model-11-papers-leaked-201-accused-but-no-action-taken"
+      ]
+    },
+    {
+      "claim": "Gujarat leak count: 11, 13 or 14.",
+      "whatWasFound": "ThePrint says 11 in 11 years, OneIndia 13 since 2014, Tribune 14 since 2015. Not reconcilable; all three are cited with attribution."
+    },
+    {
+      "claim": "The Wire/Parivartan dataset: 148 post-2015 cases and one conviction.",
+      "whatWasFound": "Compiled by an activist group whose founder is listed as an AAP spokesperson, using AI tools on media reports. Not used as a fact source.",
+      "sources": [
+        "https://m.thewire.in/article/education/indias-exam-fraud-bubble-148-cases-one-conviction-in-11-years"
+      ]
+    },
+    {
+      "claim": "Vyapam death count.",
+      "whatWasFound": "Ranges from 23 (STF filing) through about 26 (Tribune), 31 (government per DNA), 36 (petition) and 44 (Deccan Chronicle, of accused) to 45 to 48 (Congress). No settled figure; CBI findings on individual deaths not found."
+    },
+    {
+      "claim": "CBI secured 94 convictions in four years in Vyapam cases (The Hindu, January 2020).",
+      "whatWasFound": "The Hindu could not be opened. Convictions through 2025 confirmed only by headlines of other outlets. 94 is not used."
+    },
+    {
+      "claim": "Patwari exam: Justice Verma commission report findings and whether it was made public.",
+      "whatWasFound": "Reports only say the committee gave a clean chit. No report text found. An MP High Court decision dismissing a PIL on the exam appears in a headline (Telangana Today) that could not be opened.",
+      "sources": [
+        "https://telanganatoday.com/mp-hc-dismisses-pil-on-patwari-exam-scam-imposes-fine-on-petitioner"
+      ]
+    },
+    {
+      "claim": "UP constable exam: number of arrests, STF findings and whether the August 2024 re-exam went ahead cleanly.",
+      "whatWasFound": "Only two arrests confirmed on 24 February 2024. A search summary mentioned over 300 arrests but without a source I could open. Re-exam dates confirmed as announced, not as held."
+    },
+    {
+      "claim": "Public Examinations Act commencement on 21 June 2024.",
+      "whatWasFound": "Only on Wikipedia. If correct, the law was not yet in force when NEET-UG was held on 5 May 2024; confirm against the gazette."
+    },
+    {
+      "claim": "MP nursing scam: BJP ministers or state officials took money, and the CBI chargesheet outcome.",
+      "whatWasFound": "No source found tying state ministers. Later CBI chargesheet status not found. A 2025 departmental chargesheet on about 70 doctors and nurses appears in search results with unclear dates."
+    },
+    {
+      "claim": "Hakam Singh Rawat as a BJP leader.",
+      "whatWasFound": "Based on a Hindustan Times headline and a search summary describing him as a local BJP leader; page not opened."
+    },
+    {
+      "claim": "NEET-UG 2024: Supreme Court order of 23 July 2024 and 2 Aug 2024 reasons",
+      "whatWasFound": "Confirmed by news reports (Scroll, ThePrint, Careers360). The sci.gov.in order not found by search. Badge downgraded."
+    },
+    {
+      "claim": "MP Vyapam: CBI clean chit to CM Chouhan (2017)",
+      "whatWasFound": "Confirmed by Rediff report of the CBI chargesheet; chargesheet not opened. Badge downgraded."
+    },
+    {
+      "claim": "Vyapam deaths count (23 to 48 depending on count)",
+      "whatWasFound": "Counts vary across press reports; no official count found."
+    },
+    {
+      "claim": "UKSSSC December 2021 exam: 854 posts, held 4-5 Dec 2021; STF trace to the secretariat; 15th accused; Rs 15 lakh per candidate; 100 arrests",
+      "whatWasFound": "Only in Hindustan Times search summaries and ThePrint, which could not be opened (blocked/429). Removed from the page.",
+      "sources": [
+        "https://theprint.in/india/task-force-arrests-secretariat-official-in-connection-with-uttarakhand-sssc-exam-rigging/1078170"
+      ]
+    },
+    {
+      "claim": "Dhami: \"nakal jihad\" remark, over 25,000 jobs on merit in four years, and the 2023 law is among the strictest",
+      "whatWasFound": "Attributed to ThePrint, which could not be opened. Not on the page; the government line is kept to the commission and police statements.",
+      "sources": [
+        "https://theprint.in/india/another-exam-another-leak-uttarakhand-cant-plug-gaps-despite-anti-cheating-law-uksssc-stir-spills-over/2750820"
+      ]
+    },
+    {
+      "claim": "No conviction under the 2023 Uttarakhand law",
+      "whatWasFound": "Rests on ThePrint, which could not be opened. Page says only that no conviction was found in sources checked.",
+      "sources": []
+    },
+    {
+      "claim": "One-member commission found no irregularities in the patwari exam",
+      "whatWasFound": "Reported only by unnamed sources (FPJ, 1 Feb 2024). Commission report not published or found on the open web. Page says so.",
+      "sources": [
+        "https://www.freepressjournal.in/amp/bhopal/bhopal-one-member-commission-submits-report-on-irregularities-in-patwari-exam"
+      ]
+    },
+    {
+      "claim": "CBI cleared the 169 colleges before the re-investigation",
+      "whatWasFound": "Not in fetched text; Bar & Bench calls them suspected or alleged. Page now says suspected.",
+      "sources": [
+        "https://www.barandbench.com/news/nursing-college-scam-supreme-court-upholds-mp-high-court-order-cbi-reinvestigation-169-colleges"
+      ]
+    },
+    {
+      "claim": "CBI said it verified information and watched its own officers and agents",
+      "whatWasFound": "Not in any fetched source. Dropped from the page.",
+      "sources": []
+    },
+    {
+      "claim": "Rs 2 to 10 lakh bribes were paid by colleges; students paid fees for courses that may not be valid",
+      "whatWasFound": "Bribe range is sourced to CBI arrests and PTI. The students-fees inference has no source and was dropped.",
+      "sources": []
+    },
+    {
+      "claim": "Bommai said the case would be thoroughly investigated; Home Minister Araga Jnanendra rejected Congress claims of shielding the accused",
+      "whatWasFound": "Attributed to ThePrint, which could not be opened. Dropped from the page.",
+      "sources": [
+        "https://theprint.in/politics/karnataka-police-recruitment-scam-bjp-leader-divya-hagaragi-4-others-arrested/935875/"
+      ]
+    },
+    {
+      "claim": "Hagaragi arrested in Pune, \"of Kalaburagi\"; Congress alleged Home Minister was shielding her",
+      "whatWasFound": "Not in fetched TNM text; ThePrint blocked. Removed from the page.",
+      "sources": []
+    },
+    {
+      "claim": "CID chargesheet dated 29 September 2022",
+      "whatWasFound": "Chargesheet filed in 2022 confirmed; the exact date was not in fetched text. Page says 2022 and July 2026 only.",
+      "sources": [
+        "https://business-standard.com/amp/article/current-affairs/karnataka-psi-scam-cid-submits-1-406-page-chargesheet-against-adgp-paul-122092900256_1.html"
+      ]
+    },
+    {
+      "claim": "Panchayat junior clerk exam had 1,181 posts",
+      "whatWasFound": "Only in a Gujarati summary; not in a fetched English text. Removed from the page.",
+      "sources": [
+        "https://www.deshgujarat.com/2023/04/07/gujarat-ats-arrests-30-in-junior-clerk-paper-leak-case"
+      ]
+    },
+    {
+      "claim": "Two men arrested by the CBI in 2019 (Ketan Barot, Bhaskar Chaudhary) over the BITS Pilani online exam; paper traced to a Hyderabad press",
+      "whatWasFound": "No source found for a 2019 CBI arrest or a BITS Pilani link. Removed. Hyderabad press appears only in search summaries.",
+      "sources": []
+    },
+    {
+      "claim": "ThePrint (March 2023): 11 leaks in 11 years, no convictions reported",
+      "whatWasFound": "ThePrint could not be opened (blocked). Not on the page.",
+      "sources": [
+        "https://theprint.in/feature/in-gujarat-paper-leaks-an-organised-crime-new-law-has-to-crack-inter-state-criminal-nexus/1443079"
+      ]
+    },
+    {
+      "claim": "Lok Rakshak Dal exam leak, December 2018",
+      "whatWasFound": "In The Wire list, but the fetched part did not show it. Removed from timeline.",
+      "sources": [
+        "https://m.thewire.in/article/government/gujarat-police-finally-orders-probe-after-ninth-exam-paper-leak-in-seven-years"
+      ]
+    },
+    {
+      "claim": "Newslaundry: Gujarat 5 state cases",
+      "whatWasFound": "Not in fetched Newslaundry text. Removed from the page.",
+      "sources": [
+        "https://www.newslaundry.com/amp/story/2024/07/31/10-years-89-paper-leak-cases-48-retests-from-centre-to-states-few-plugs-for-a-leaky-record"
+      ]
+    },
+    {
+      "claim": "CSR Journal Hindi: 152 paper leaks in 12 years affecting 7.5 crore youths",
+      "whatWasFound": "Found in search; the method is not stated and the count conflicts with the other counts. Not used on the page.",
+      "sources": [
+        "https://thecsrjournal.in/national-exam-system-under-siege-152-paper-leaks-12-years-hindi/"
+      ]
+    },
+    {
+      "claim": "Vyapam racket dates to 2007",
+      "whatWasFound": "Attributed to a Tribune support field not seen in fetched text. Removed from the page.",
+      "sources": [
+        "https://www.tribuneindia.com/news/archive/nation/death-of-a-dean-stuns-delhi-mp-govt-in-dock-102916"
+      ]
+    },
+    {
+      "claim": "Death range 23 to 48",
+      "whatWasFound": "Not in any fetched source. Replaced with the Tribune (about 26), Congress (45) and Deccan Chronicle (44) counts.",
+      "sources": []
+    },
+    {
+      "claim": "Bhopal court (May 2024) convicted for impersonation and candidates; offences of the Bhopal convicts",
+      "whatWasFound": "Offences not in fetched text. Page states only the sentence.",
+      "sources": [
+        "https://www.indiatvnews.com/madhya-pradesh/vyapam-case-special-cbi-court-sentences-11-to-7-years-mpesb-case-madhya-pradesh-police-constable-recruitment-examination-mpre-act-2024-05-27-933724"
+      ]
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "mp-nursing-college-scam-cbi-officers-bribed",
+      "lead": "CBI inspectors taking bribes to clear colleges overlaps the agency-raj chapter on CBI integrity."
+    },
+    {
+      "from": "neet-ug-2024-leak-pradhan-denial",
+      "lead": "NEET 2024 and NTA fits a cover-up/denial chapter; Pradhan's denial vs Bihar Police report."
+    },
+    {
+      "from": "paper-leaks-41-in-15-states-pattern",
+      "lead": "R16 state-scams (Karnataka 40 percent commission) shares Bommai government with the PSI scam."
+    },
+    {
+      "from": "mp-vyapam-deaths-cbi-chargesheet-clean-chit",
+      "lead": "Check R22/R23 for any overlap on unexplained deaths of witnesses and the CBI handling."
+    }
+  ]
+}

@@ -1,0 +1,2286 @@
+{
+  "agent": "r09-adani-world",
+  "generatedAt": "2026-12-07",
+  "cases": [
+    {
+      "id": "adani-us-indictment-solar-bribes-rs-2029-crore",
+      "chapter": "cronies",
+      "headline": "US charged Adani over Rs 2,029 crore in alleged state bribes",
+      "dek": "In November 2024 US prosecutors unsealed an indictment alleging that Gautam Adani, Sagar Adani and others offered or promised about Rs 2,029 crore ($265 million) to Indian officials so states would buy solar power from SECI, a central government company. It says Rs 1,750 crore, about $228 million, was offered to one Andhra Pradesh official, who is not named in the indictment. The Adani Group called the charges baseless.",
+      "dateStart": "2019-12",
+      "dateEnd": "2024-11",
+      "where": "National; Andhra Pradesh, Odisha, Tamil Nadu, Chhattisgarh, Jammu and Kashmir",
+      "money": {
+        "crore": 2029,
+        "label": "Rs 2,029 crore (about $265 million) in bribes allegedly offered to officials, per the US indictment"
+      },
+      "evidence": "investigation",
+      "outcome": "buried",
+      "outcomeText": "Fraud counts dismissed Aug 2026 for three; FCPA charge vs five undecided. SEC settled, $18m.",
+      "whatHappened": [
+        {
+          "text": "Between December 2019 and July 2020, SECI, a company of the central Ministry of New and Renewable Energy, awarded Adani Green and Azure Power letters of award to supply 12 gigawatts of solar power at fixed rates.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The indictment says high prices meant states would not buy, so SECI could not sign matching purchase agreements. It says the Manufacturing Linked Project as a whole would generate more than $2 billion in profits after tax over 20 years.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Prosecutors say Gautam Adani, Sagar Adani and others then offered or promised about Rs 2,029 crore to officials. Sagar Adani allegedly logged each offer on his phone in 'Bribe Notes': state, amount, megawatts.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Gautam Adani met 'Foreign Official #1', a senior Andhra Pradesh official in office May 2019 to June 2024, on 7 August, 12 September and 20 November 2021. Rs 1,750 crore was allegedly offered for 7 gigawatts.",
+          "sources": [
+            "s1",
+            "s29"
+          ]
+        },
+        {
+          "text": "The SEC says Adani met the Andhra Pradesh Chief Minister in August 2021 about 'incentives', and the state bribe was about $200 million. Neither document names him. Newslaundry reported the complaint points to then chief minister YS Jagan Mohan Reddy.",
+          "sources": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "text": "Between July 2021 and February 2022 power companies of Odisha, Jammu and Kashmir, Tamil Nadu, Chhattisgarh and Andhra Pradesh signed agreements with SECI. Adani Green announced 'the world's largest' purchase agreement on 14 December 2021.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 20 November 2024 prosecutors unsealed the indictment and the SEC filed its civil complaint. The SEC says Adani Green raised $750 million in bonds in September 2021, over $175 million from US investors, while falsely touting its anti-bribery rules.",
+          "sources": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "In August 2026 a judge dismissed the securities and wire fraud counts against three defendants, with prejudice. The FCPA charge against five others was not decided.",
+          "sources": [
+            "s30"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Adani Group called the charges baseless and said it would seek all possible legal recourse. Neither the indictment nor the SEC complaint says a central government minister or the Prime Minister took a bribe, and neither mentions Modi. They allege offers to state-level officials. Andhra Pradesh's former chief minister's office first said he was not named in the indictment. Jagan Mohan Reddy denied the bribery claims, calling them baseless hearsay.",
+        "sources": [
+          "s1",
+          "s2",
+          "s4",
+          "s5",
+          "s29"
+        ]
+      },
+      "verdict": "A US grand jury alleged that Adani's team kept a phone ledger of bribe offers to get state governments to buy power from a central government company. No court in India or the US has tested the charges on the merits. In August 2026 a US judge dismissed the fraud counts against three defendants, while the FCPA charge against five others is undecided. Adani denies them.",
+      "timeline": [
+        {
+          "date": "2019-12",
+          "kind": "contract",
+          "text": "SECI begins awarding 12 GW manufacturing-linked solar tender to Adani and Azure.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-08-07",
+          "kind": "event",
+          "text": "Adani meets 'Foreign Official #1' in Andhra Pradesh, per indictment.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-09",
+          "kind": "event",
+          "text": "Adani Green sells $750 million bonds, over $175 million to US investors.",
+          "source": "s3"
+        },
+        {
+          "date": "2021-12-01",
+          "kind": "contract",
+          "text": "Andhra Pradesh power companies sign for about 7 GW with SECI.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-11-20",
+          "kind": "chargesheet",
+          "text": "DOJ indictment unsealed and SEC civil complaint filed.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-11-21",
+          "kind": "denial",
+          "text": "Adani Group calls the charges baseless.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-gautam-adani",
+        "p-sagar-adani",
+        "c-adani-group",
+        "c-adani-green-energy",
+        "c-azure-power",
+        "c-seci",
+        "p-ys-jagan-mohan-reddy",
+        "party-ysrcp",
+        "i-us-doj",
+        "i-us-sec"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "United States v. Gautam S. Adani et al., Indictment, 24-CR-433 (E.D.N.Y.)",
+          "outlet": "US Department of Justice",
+          "date": "2024-11-20",
+          "url": "https://www.justice.gov/media/1377741/dl",
+          "type": "govt",
+          "supports": "The indictment: Rs 2,029 crore promised, Rs 1,750 crore for Andhra Pradesh, meetings with Foreign Official #1, Bribe Notes, 12 GW SECI awards.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "SEC v. Gautam Adani and Sagar Adani, Complaint, 1:24-cv-08080 (E.D.N.Y.)",
+          "outlet": "US Securities and Exchange Commission",
+          "date": "2024-11-20",
+          "url": "https://www.sec.gov/files/litigation/complaints/2024/comp-pr2024-181.pdf",
+          "type": "govt",
+          "supports": "SEC says Adani met Andhra Pradesh's Chief Minister in August 2021, the state bribe was about $200 million, and bribes worked in several states.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "SEC Charges Gautam Adani and Sagar Adani (Press Release 2024-181)",
+          "outlet": "US Securities and Exchange Commission",
+          "date": "2024-11-20",
+          "url": "https://www.sec.gov/newsroom/press-releases/2024-181",
+          "type": "govt",
+          "supports": "SEC press release: $750 million bond offering in September 2021, over $175 million sold to US investors, defendants and relief sought.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Adani met YS Jagan in 2021, promised bribe of $200 million, says SEC",
+          "outlet": "Newslaundry",
+          "date": "2024-11-22",
+          "url": "https://www.newslaundry.com/2024/11/22/2024/11/21/adani-met-ys-jagan-in-2021-promised-bribe-of-200-million-says-sec",
+          "type": "news",
+          "supports": "Indictment leaves Foreign Official #1 unnamed; SEC complaint refers to the Chief Minister; Jagan's office first said he was not named.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s5",
+          "title": "Kenya cancels more than $2.5bn in deals with Adani after US indictment",
+          "outlet": "Al Jazeera",
+          "date": "2024-11-21",
+          "url": "https://www.aljazeera.com/economy/2024/11/21/kenya-cancels-more-than-2-5bn-in-deals-with-adani-after-us-indictment",
+          "type": "international",
+          "supports": "Adani Group denied the allegations and said it would seek all possible legal recourse (reported in Al Jazeera's Kenya story of 21 November 2024).",
+          "checked": true
+        },
+        {
+          "id": "s29",
+          "title": "'No one can offer me incentives': Former Andhra CM Jagan denies involvement in Adani bribe allegations",
+          "outlet": "Business Today",
+          "date": "2024-11-28",
+          "url": "https://www.businesstoday.in/india/story/no-one-can-offer-me-incentives-former-andhra-cm-jagan-denies-involvement-in-adani-bribe-allegations-455535-2024-11-28",
+          "type": "news",
+          "supports": "Jagan Mohan Reddy denied the bribery claims, calling them baseless hearsay, and said his name was not in the indictment. Search summary, page not opened.",
+          "checked": false
+        },
+        {
+          "id": "s30",
+          "title": "US Judge Dismisses Adani Fraud Charges But Rejects DOJ Claim That India Investigated Bribery",
+          "outlet": "The Wire",
+          "date": "2026-08-11",
+          "url": "https://www.thewire.in/article/law/us-judge-dismisses-adani-fraud-charges-but-rejects-doj-claim-that-india-investigated-bribery",
+          "type": "news",
+          "supports": "Judge dismissed securities and wire fraud counts against three defendants with prejudice; FCPA charge against five others not decided.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.justice.gov/media/1377741/dl",
+          "caption": "The full indictment against Gautam Adani and others, with the Bribe Notes and the Andhra Pradesh paragraphs.",
+          "credit": "US Department of Justice"
+        },
+        {
+          "type": "document",
+          "url": "https://www.sec.gov/files/litigation/complaints/2024/comp-pr2024-181.pdf",
+          "caption": "The SEC civil complaint against Gautam and Sagar Adani, including the August 2021 Chief Minister meeting.",
+          "credit": "US Securities and Exchange Commission"
+        }
+      ],
+      "links": [
+        {
+          "to": "adani-us-case-dropped-doj-sec-2026",
+          "why": "How the US case ended"
+        },
+        {
+          "to": "india-law-ministry-sec-summons-adani",
+          "why": "India's handling of the SEC summons"
+        },
+        {
+          "to": "p-gautam-adani",
+          "why": "Lead defendant"
+        }
+      ],
+      "tags": [
+        "adani",
+        "fcpa",
+        "seci",
+        "solar",
+        "andhra-pradesh",
+        "us-doj",
+        "sec"
+      ]
+    },
+    {
+      "id": "adani-us-case-dropped-doj-sec-2026",
+      "chapter": "cronies",
+      "headline": "Judge dismissed Adani fraud counts; FCPA charge against five others undecided",
+      "dek": "In May 2026 the US Justice Department asked to drop the criminal case against Gautam Adani. On 10 August 2026 Judge Garaufis dismissed the securities and wire fraud counts against three defendants, with prejudice. He reserved judgment on the Foreign Corrupt Practices Act charge against five other defendants. The SEC settled for $6 million from Gautam and $12 million from Sagar Adani, with no admission of wrongdoing. Neither side's allegations were tested at trial.",
+      "dateStart": "2025-02",
+      "dateEnd": "2026-08",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "buried",
+      "outcomeText": "Fraud counts dismissed for three in Aug 2026; FCPA charge against five undecided.",
+      "whatHappened": [
+        {
+          "text": "On 10 February 2025 President Donald Trump ordered a 180-day pause on new Foreign Corrupt Practices Act cases, saying the law had been stretched beyond proper bounds. The Adani case was already filed.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 14 May 2026 the SEC filed proposed settlements: a $6 million penalty for Gautam Adani and $12 million for Sagar Adani, neither admitting nor denying. Court approval was still needed.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 18 May 2026 the Justice Department told Judge Nicholas Garaufis it would 'not devote further resources' to the criminal charges. The New York Times reported Adani's lawyers, led by Trump's lawyer Robert Giuffra, offered a $10 billion US investment.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "The same day the US Treasury announced Adani Enterprises would pay $275 million over Iranian-origin LPG purchases, which it called egregious and not voluntarily disclosed. This was a separate sanctions matter.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Court papers reported in July 2026 list the DOJ's reasons: jurisdiction problems, no investor losses, earlier Indian investigations and weak trial prospects. They say the DOJ rejected the $10 billion offer as a condition.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "On 10 August 2026 Judge Garaufis dismissed the securities and wire fraud counts against three defendants, with prejudice. He reserved judgment on the FCPA charge against five others. He said McCotter 'eschewed the professional opinions of innumerable officials'.",
+          "sources": [
+            "s6",
+            "s20",
+            "s21"
+          ]
+        },
+        {
+          "text": "Outlook India reported the dismissal was with prejudice, so those counts cannot be reopened, and that the court finalised the $18 million SEC settlement. The reports carry no response from the Indian government or the BJP.",
+          "sources": [
+            "s7"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The DOJ's Trent McCotter said the department chose not to spend more resources on charges against individuals. Reports say the judge was satisfied the $10 billion pledge played no role. Other reports say the DOJ rejected the pledge as a condition of resolving the case. Adani denied the allegations, welcomed the ruling 'with humility and deep respect for the judicial process', and said his faith in the rule of law was unwavering. Reports say the SEC settlement was reached without admitting or denying the allegations.",
+        "sources": [
+          "s3",
+          "s5",
+          "s6"
+        ]
+      },
+      "verdict": "The criminal charges were dismissed in part, with prejudice, at the Justice Department's request. Adani and his nephew agreed to pay the SEC $18 million without admitting anything, and the bribery allegations were never tested at trial. The judge criticised how the department reached its decision and said none of the documents it cited appeared to result from an investigation by India or anyone else. The FCPA charge against five other defendants is undecided. The sources report no response from the Indian government.",
+      "timeline": [
+        {
+          "date": "2025-02-10",
+          "kind": "law",
+          "text": "Trump orders 180-day pause on new FCPA enforcement.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-05-14",
+          "kind": "relief",
+          "text": "SEC files $6 million and $12 million proposed settlements.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-05-15",
+          "kind": "statement",
+          "text": "Rahul Gandhi says PM struck 'a bargain for Adani's release'.",
+          "source": "s8"
+        },
+        {
+          "date": "2026-05-18",
+          "kind": "relief",
+          "text": "DOJ tells court it will drop criminal charges.",
+          "source": "s3"
+        },
+        {
+          "date": "2026-05-18",
+          "kind": "event",
+          "text": "Treasury announces $275 million Adani Enterprises Iran sanctions settlement.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-07-20",
+          "kind": "report",
+          "text": "Court papers reported as showing DOJ reasons for dropping the case.",
+          "source": "s5"
+        },
+        {
+          "date": "2026-08-10",
+          "kind": "verdict",
+          "text": "Judge dismisses fraud counts for three; FCPA charge against five undecided.",
+          "source": "s20"
+        }
+      ],
+      "people": [
+        "p-gautam-adani",
+        "p-sagar-adani",
+        "c-adani-group",
+        "i-us-doj",
+        "i-us-sec",
+        "p-nicholas-garaufis",
+        "p-trent-mccotter",
+        "p-robert-giuffra",
+        "p-rahul-gandhi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Pausing Foreign Corrupt Practices Act Enforcement to Further American Economic and National Security",
+          "outlet": "The White House",
+          "date": "2025-02-10",
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/02/pausing-foreign-corrupt-practices-act-enforcement-to-further-american-economic-and-national-security/",
+          "type": "govt",
+          "supports": "Executive order pausing new FCPA investigations and enforcement actions for 180 days, extendable, and ordering a review of existing cases.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "SEC Litigation Release No. 26554: Gautam Adani and Sagar Adani",
+          "outlet": "US Securities and Exchange Commission",
+          "date": "2026-05-14",
+          "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26554",
+          "type": "govt",
+          "supports": "Proposed final judgments: $6 million penalty for Gautam Adani, $12 million for Sagar Adani, no admission, subject to court approval.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "US drops fraud charges after billionaire Adani pledges $10bn investment",
+          "outlet": "Al Jazeera",
+          "date": "2026-05-18",
+          "url": "https://www.aljazeera.com/economy/2026/5/18/us-drops-fraud-charges-after-billionaire-adani-pledges-10bn-investment",
+          "type": "international",
+          "supports": "DOJ letter to Judge Garaufis dropping criminal charges; $10 billion pledge reported; SEC settlement; Treasury $275 million settlement; Giuffra is Trump's lawyer.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "After SEC, Treasury and Justice Department offer billionaire Gautam Adani legal relief",
+          "outlet": "CNBC",
+          "date": "2026-05-19",
+          "url": "https://www.cnbc.com/2026/05/19/adani-treasury-justice-department-sec-settlement.html",
+          "type": "news",
+          "supports": "OFAC $275 million Iran-sanctions settlement; DOJ will drop charges; NYT-reported $10 billion proposal; group earlier called charges baseless.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "US Justice Department drops Adani bribery case after intensive legal push",
+          "outlet": "Business Today",
+          "date": "2026-07-20",
+          "url": "https://www.businesstoday.in/amp/latest/corporate/story/us-justice-department-drops-adani-bribery-case-after-intensive-legal-push-543856-2026-07-20",
+          "type": "news",
+          "supports": "Unsealed filings: DOJ reasons were jurisdiction, no investor losses, earlier Indian probes, weak trial prospects; DOJ rejected $10 billion as a condition.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "U.S. judge ends graft case against Indian billionaire Gautam Adani",
+          "outlet": "CNBC",
+          "date": "2026-08-11",
+          "url": "https://www.cnbc.com/2026/08/11/us-judge-ends-graft-case-against-indian-billionaire-gautam-adani.html",
+          "type": "news",
+          "supports": "Judge Garaufis dismissed the indictment on 10 August 2026 in 47 pages and criticised the DOJ process; Adani welcomed the decision.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Rahul Gandhi says 'India is paying a huge price' after US court dismisses Adani charges",
+          "outlet": "Outlook India",
+          "date": "2026-08-12",
+          "url": "https://www.outlookindia.com/national/rahul-gandhi-says-india-is-paying-a-huge-price-after-us-court-dismisses-adani-charges",
+          "type": "news",
+          "supports": "Reports dismissal with prejudice and a finalised $18 million SEC settlement; Gandhi's reaction; no government or BJP response reported.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "'Compromised PM struck Adani release bargain': Opposition on report about US dropping fraud charges",
+          "outlet": "Scroll",
+          "date": "2026-05-15",
+          "url": "https://scroll.in/latest/1092884/scroll_in",
+          "type": "news",
+          "supports": "Rahul Gandhi, Manoj Jha and Kejriwal alleged a trade-deal bargain; NYT reported the Giuffra offer; no government response reported.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "US Judge Dismisses Adani Fraud Charges But Rejects DOJ Claim That India Investigated Bribery",
+          "outlet": "The Wire",
+          "date": "2026-08-11",
+          "url": "https://www.thewire.in/article/law/us-judge-dismisses-adani-fraud-charges-but-rejects-doj-claim-that-india-investigated-bribery",
+          "type": "news",
+          "supports": "Judge dismissed securities and wire fraud counts against three defendants with prejudice; reserved judgment on the FCPA charge against five others.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s21",
+          "title": "United States v. Gautam S. Adani et al., Indictment, 24-CR-433 (E.D.N.Y.)",
+          "outlet": "US Department of Justice",
+          "date": "2024-11-20",
+          "url": "https://www.justice.gov/media/1377741/dl",
+          "type": "court",
+          "supports": "The indictment whose fraud counts were dismissed in 2026 and whose FCPA charges remain. Downloaded copy.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26554",
+          "caption": "SEC release on the proposed $6 million and $12 million settlements with Gautam and Sagar Adani.",
+          "credit": "US Securities and Exchange Commission"
+        },
+        {
+          "type": "document",
+          "url": "https://www.justice.gov/media/1377741/dl",
+          "caption": "The indictment that the court partly dismissed in 2026, with the Bribe Notes.",
+          "credit": "US Department of Justice"
+        }
+      ],
+      "links": [
+        {
+          "to": "adani-us-indictment-solar-bribes-rs-2029-crore",
+          "why": "The original charges"
+        },
+        {
+          "to": "india-law-ministry-sec-summons-adani",
+          "why": "India never served the summons"
+        },
+        {
+          "to": "p-gautam-adani",
+          "why": "Accused"
+        }
+      ],
+      "tags": [
+        "adani",
+        "doj",
+        "sec",
+        "dismissal",
+        "fcpa",
+        "trump",
+        "us-india"
+      ]
+    },
+    {
+      "id": "india-law-ministry-sec-summons-adani",
+      "chapter": "cronies",
+      "headline": "India returned the US summons for Adani twice in 14 months",
+      "dek": "After the US charges, the Modi government called the case a private matter. When the SEC asked India to hand Gautam Adani his summons, the Law Ministry first denied it had the request, then sent it to an Ahmedabad court, then sent it back.",
+      "dateStart": "2024-11",
+      "dateEnd": "2026-02",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Refused service twice in writing. Adanis agreed Feb 2026 to accept notice, pending approval.",
+      "whatHappened": [
+        {
+          "text": "On 29 November 2024 External Affairs spokesperson Randhir Jaiswal called the indictment a legal matter involving private firms and the US Justice Department. He said India was not told in advance and was 'not part of it legally'.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 17 February 2025 the SEC sent India's Law Ministry formal Hague Convention requests to serve the Adanis. An RTI reply to The Hindu said that, as of 21 February, the Department of Legal Affairs had received no such request.",
+          "sources": [
+            "s2",
+            "s3",
+            "s23"
+          ]
+        },
+        {
+          "text": "The ministry admitted forwarding the papers to the Ahmedabad sessions court on 25 February 2025. It returned them unexecuted, citing a missing seal and signature. Dates differ: 16 April 2025 (The Wire) and 1 May 2025 (SEC memorandum).",
+          "sources": [
+            "s2",
+            "s3",
+            "s22"
+          ]
+        },
+        {
+          "text": "The SEC resubmitted on 27 May 2025, arguing the Convention needs neither. In August 2025 it told the court that 'those authorities have not yet effected service'. Its 3 April 2025 follow-up got no reply.",
+          "sources": [
+            "s2",
+            "s4"
+          ]
+        },
+        {
+          "text": "On 12 September 2025 the SEC made a further inquiry. According to the SEC memorandum, the ministry again declined to effect service.",
+          "sources": [
+            "s22"
+          ]
+        },
+        {
+          "text": "On 4 November 2025 the ministry sent new letters, received on 14 December, saying the summons did not fall in the categories covered under SEC Rule 5(b). The SEC said that rule has no bearing on service.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 21 January 2026 the SEC asked Judge Garaufis to allow service by email and through US lawyers, saying it did not expect Hague service. By 1 February 2026 the Adanis had agreed to accept notice.",
+          "sources": [
+            "s2",
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The MEA said India had received no US request to serve summons or arrest warrants and that requests from foreign governments are handled as mutual legal assistance on their merits. It said 'established procedures and legal avenues' would be followed. The ministry's stated reasons for returning the SEC papers were a missing seal and signature, and the SEC Rule 5(b) objection.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "Delhi called the case a private matter and then did not deliver the papers. The Law Ministry said it had no request, was later shown to have sent one to Ahmedabad, and returned it on a missing seal. The SEC had to go around India.",
+      "timeline": [
+        {
+          "date": "2024-11-29",
+          "kind": "statement",
+          "text": "MEA calls Adani indictment a legal matter involving private firms.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-02-17",
+          "kind": "event",
+          "text": "SEC sends Hague Convention service requests to India's Law Ministry.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-02-25",
+          "kind": "event",
+          "text": "Ministry forwards the requests to Ahmedabad court.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-04-16",
+          "kind": "denial",
+          "text": "Ministry returns requests unexecuted (16 April per The Wire; 1 May per SEC memo).",
+          "source": "s2"
+        },
+        {
+          "date": "2025-08-11",
+          "kind": "report",
+          "text": "SEC tells court India has not yet effected service.",
+          "source": "s4"
+        },
+        {
+          "date": "2025-12-14",
+          "kind": "denial",
+          "text": "SEC receives ministry's second refusal, citing SEC Rule 5(b).",
+          "source": "s2"
+        },
+        {
+          "date": "2026-01-21",
+          "kind": "event",
+          "text": "SEC asks court to allow service by email and US lawyers.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-02-01",
+          "kind": "event",
+          "text": "Adanis agree to accept SEC notice, subject to court approval.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-gautam-adani",
+        "p-sagar-adani",
+        "i-law-ministry",
+        "i-mea",
+        "i-us-sec",
+        "p-nicholas-garaufis"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "MEA says Adani indictment is 'legal matter involving private firms, individuals and US authorities'",
+          "outlet": "Scroll",
+          "date": "2024-11-29",
+          "url": "https://scroll.in/latest/1076237/scroll_in",
+          "type": "news",
+          "supports": "MEA spokesperson's 29 November 2024 statement: private matter, not informed in advance, no request to serve summons received, government not part of it.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "After Indian resistance, SEC asks federal court to unlock service on Adanis",
+          "outlet": "The Wire",
+          "date": "2026-01",
+          "url": "https://m.thewire.in/article/diplomacy/after-indian-resistance-sec-asks-federal-court-unlock-service-adanis",
+          "type": "news",
+          "supports": "Dated chronology of SEC requests, Law Ministry forwarding, April 2025 return, November 2025 objection, and the 21 January 2026 motion.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "India's Law ministry admits asking Ahmedabad court to serve Adani in US SEC suit after earlier denial",
+          "outlet": "Gujarat Samachar",
+          "date": "2025-03",
+          "url": "https://english.gujaratsamachar.com/news/national/indias-law-ministry-admits-asking-gujarat-court-to-serve-adani-in-us-sec-suit-after-earlier-denial",
+          "type": "news",
+          "supports": "RTI reply of 3 March said no request received as of 21 February; ministry later admitted sending it to Ahmedabad court, per The Hindu.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "US SEC says Modi govt has not delivered bribery case summons to Adani Group",
+          "outlet": "Newslaundry",
+          "date": "2025-08-12",
+          "url": "https://www.newslaundry.com/2025/08/12/us-sec-says-modi-govt-has-not-delivered-bribery-case-summons-to-adani-group",
+          "type": "news",
+          "supports": "SEC's August 2025 status report to the court said Indian authorities had not yet served the summons, six months after the request.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Gautam Adani agrees to receive legal notice from US market regulator in fraud case",
+          "outlet": "Scroll",
+          "date": "2026-02-01",
+          "url": "https://scroll.in/latest/1090420/gautam-adani-agrees-to-receive-legal-notice-from-us-market-regulator-in-fraud-case",
+          "type": "news",
+          "supports": "Adanis agreed to accept SEC notice directly, with 90 days to respond; SEC said it could not serve them through India.",
+          "checked": true
+        },
+        {
+          "id": "s22",
+          "title": "SEC v. Adani memorandum supporting alternative service methods (filed 21 Jan 2026, EDNY)",
+          "outlet": "SEC filing (hosted by Miller Chevalier)",
+          "date": "2026-01-21",
+          "url": "https://www.millerchevalier.com/sites/default/files/resources/General_Alerts/2026-01-21_SEC-v-Adani_Memo-Supporting-Alternative-Service-Methods.pdf",
+          "type": "court",
+          "supports": "SEC's chronology of the Hague requests, forwarding letters, the 1 May 2025 refusal, the 12 Sept 2025 inquiry and the later Rule 5(b) letters.",
+          "checked": true
+        },
+        {
+          "id": "s23",
+          "title": "Law ministry SEC summons assistance not received report",
+          "outlet": "The Wire",
+          "date": "2025-03",
+          "url": "https://m.thewire.in/article/diplomacy/law-ministry-sec-summons-assistance-not-received-report",
+          "type": "news",
+          "supports": "Quotes the RTI reply, citing The Hindu, that no SEC request had been received as of 21 February 2025.",
+          "checked": false,
+          "spotlight": true,
+          "spotlightKind": "rti"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.millerchevalier.com/sites/default/files/resources/General_Alerts/2026-01-21_SEC-v-Adani_Memo-Supporting-Alternative-Service-Methods.pdf",
+          "caption": "SEC memorandum on alternative service, with the Law Ministry chronology.",
+          "credit": "Miller Chevalier (hosting the SEC filing)"
+        }
+      ],
+      "links": [
+        {
+          "to": "adani-us-indictment-solar-bribes-rs-2029-crore",
+          "why": "The charges India would not serve"
+        },
+        {
+          "to": "adani-us-case-dropped-doj-sec-2026",
+          "why": "How the case ended"
+        },
+        {
+          "to": "i-law-ministry",
+          "why": "Ministry that held the SEC papers"
+        }
+      ],
+      "tags": [
+        "adani",
+        "summons",
+        "hague-convention",
+        "law-ministry",
+        "mea",
+        "rti"
+      ]
+    },
+    {
+      "id": "adani-godda-bangladesh-power-deal-terms",
+      "chapter": "cronies",
+      "headline": "Bangladesh panel: Adani's Godda power 39.7% dearer than nearest private rival",
+      "dek": "Adani's Godda plant in Jharkhand sells all its power to Bangladesh under a 25-year deal, with an MoU signed in August 2015, two months after Modi's Dhaka visit. A Bangladeshi government review in January 2026 reported a 39.7% price premium and 'serious anomalies' in the award. It offered options to renegotiate the coal price or cancel, and left the final decision to the next elected government. Adani Power says the committee never consulted it.",
+      "dateStart": "2015-06",
+      "dateEnd": "2026-01",
+      "where": "Jharkhand; Bangladesh",
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "Review left the decision to next government; TBS reports a High Court arbitration bar.",
+      "whatHappened": [
+        {
+          "text": "Modi visited Dhaka in June 2015. Adani signed an electricity export MoU in August 2015. Al Jazeera says the deal was inked two years later, and that groundwork began during the 2015 visit.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The 25-year deal came under a Bangladeshi special law allowing unsolicited power deals. Al Jazeera found Godda had no cap on coal prices, unlike two other plants, and a rule that Dhaka pay for at least 34% of output.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Coal comes from Adani's Australian mine via an Adani port. Critic Tuhin, quoted by Al Jazeera, puts capacity charges at over $450 million a year. Adani owes no damages if it cannot supply, but Dhaka still owes the charges.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Al Jazeera reported Adani did not pass on its Special Economic Zone tax exemption. The Institute for Energy Economics and Financial Analysis estimated passing it on would cut capacity charges 12 to 15%, at least $1 billion over 25 years.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 20 January 2026 a Bangladeshi review committee reported a 39.7% premium over the nearest private competitor and said the price was roughly 50% too high. Per Reuters, it found 'serious anomalies' in how the contract was awarded.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "At a 25 January press conference the committee said transactions involving seven or eight people were referred to the Anti-Corruption Commission. It recommended options including Singapore arbitration, and put Dhaka's payments at about $1 billion a year.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Reuters reported the committee found the plant used excessively priced coal and billed Indian corporate taxes to Bangladesh.",
+          "sources": [
+            "s20"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Adani Power said it could not comment on the review, because the committee neither consulted it, and that it keeps supplying despite large unpaid dues. It asked Dhaka to pay promptly. Al Jazeera reports the Godda tariff as $0.1363 per kWh, a figure Adani gives.",
+        "sources": [
+          "s1",
+          "s3",
+          "s4"
+        ]
+      },
+      "verdict": "A deal agreed after a Modi visit has Bangladesh paying about $1 billion a year for coal power on terms its own committee called anomalous. Adani says it is owed money. No court has ruled on the merits, but TBS reports a High Court bar on Adani's arbitration until an irregularity probe ends.",
+      "timeline": [
+        {
+          "date": "2015-06",
+          "kind": "event",
+          "text": "Modi makes first Dhaka visit as Prime Minister.",
+          "source": "s2"
+        },
+        {
+          "date": "2015-08",
+          "kind": "contract",
+          "text": "Adani signs electricity export MoU with Bangladesh.",
+          "source": "s2"
+        },
+        {
+          "date": "2017",
+          "kind": "contract",
+          "text": "Deal inked about two years after 2015, per Al Jazeera; month unconfirmed.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-03",
+          "kind": "report",
+          "text": "Al Jazeera details take-or-pay, uncapped coal and capacity charge terms.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-09",
+          "kind": "probe",
+          "text": "Reports say Dhaka interim government is reviewing the Adani power deal.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-01-20",
+          "kind": "report",
+          "text": "Bangladesh review committee report finds 39.7% premium and procedural flaws.",
+          "source": "s3"
+        },
+        {
+          "date": "2026-01-25",
+          "kind": "report",
+          "text": "Committee recommended Singapore arbitration to annul the deal; decision left to next government.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-gautam-adani",
+        "c-adani-group",
+        "c-adani-power",
+        "p-narendra-modi",
+        "p-sheikh-hasina"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Bangladesh in hot seat over Adani's power deal",
+          "outlet": "Al Jazeera",
+          "date": "2023-03-30",
+          "url": "https://www.aljazeera.com/economy/2023/3/30/bangladesh-in-a-hot-seat-over-adanis-power-deal",
+          "type": "international",
+          "supports": "Godda PPA terms: special-act unsolicited deal, no coal price cap, 34% take-or-pay, $450 million capacity charges, tax benefit not passed on, groundwork in 2015.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Modi leads, Adani follows: is India's diplomacy in lockstep with a private firm's global expansion?",
+          "outlet": "Scroll",
+          "date": "2024-09-19",
+          "url": "https://scroll.in/article/1073452/modi-leads-adani-follows-is-indias-diplomacy-in-lockstep-with-a-private-firms-global-expansion",
+          "type": "investigation",
+          "supports": "Modi Dhaka visit June 2015, export MoU August 2015, implementation agreement April 2017; Bangladesh opposition said the deal was signed under pressure.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Bangladesh panel says Adani power deal overpriced, flags procedural flaws",
+          "outlet": "Reuters (via Yahoo Finance)",
+          "date": "2026-01-26",
+          "url": "https://finance.yahoo.com/news/bangladesh-panel-says-adani-power-073426348.html",
+          "type": "international",
+          "supports": "Committee report dated 20 January 2026: 39.7% premium, steepest escalation, serious procedural anomalies, coal and tax passthrough; Adani's response.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Bangladesh panel finds 'egregious anomalies' in power supply agreement with Adani Group",
+          "outlet": "Scroll",
+          "date": "2026-01-26",
+          "url": "https://scroll.in/latest/1090272/scroll_in",
+          "type": "news",
+          "supports": "Committee press conference on 25 January 2026: roughly 50% overpricing, referral to Anti-Corruption Commission, $1 billion a year, Singapore arbitration advice.",
+          "checked": true
+        },
+        {
+          "id": "s31",
+          "title": "Either renegotiate coal price or cancel Adani deal: Review panel",
+          "outlet": "The Business Standard (Bangladesh)",
+          "date": "2026-01-25",
+          "url": "https://www.tbsnews.net/bangladesh/energy/either-renegotiate-coal-price-or-cancel-adani-deal-review-panel-1342861",
+          "type": "news",
+          "supports": "Review committee offered renegotiate-or-cancel options and left the final decision to the next elected government. Sidebar headline reports a High Court bar on Adani arbitration until a probe ends.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s20",
+          "title": "Bangladesh panel says Adani power deal overpriced, flags procedural flaws",
+          "outlet": "Reuters via Profit by Pakistan Today",
+          "date": "2026-01-27",
+          "url": "https://profit.pakistantoday.com.pk/2026/01/27/bangladesh-panel-says-adani-power-deal-overpriced-flags-procedural-flaws",
+          "type": "news",
+          "supports": "\"used \"excessively priced\" coal and billed Indian corporate taxes to Bangladesh\"",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "adani-godda-india-changed-power-export-rules",
+          "why": "India rewrote export rules for this plant"
+        },
+        {
+          "to": "adani-deals-follow-modi-visits-pattern",
+          "why": "Same pattern in other countries"
+        },
+        {
+          "to": "p-gautam-adani",
+          "why": "Plant owner"
+        }
+      ],
+      "tags": [
+        "adani",
+        "godda",
+        "bangladesh",
+        "power-purchase-agreement",
+        "jharkhand",
+        "modi-visit"
+      ]
+    },
+    {
+      "id": "adani-godda-india-changed-power-export-rules",
+      "chapter": "cronies",
+      "headline": "India amended export rules; only Adani's Godda plant then qualified",
+      "dek": "On 12 August 2024 the Union Power Ministry amended its export guidelines. Export-only plants could then seek Indian grid sales after sustained non-scheduling or delayed payments, and Adani's Godda plant was the only one in that position.",
+      "dateStart": "2024-08",
+      "dateEnd": "2025-10",
+      "where": "National; Jharkhand",
+      "evidence": "investigation",
+      "outcome": "rewarded",
+      "outcomeText": "Grid connection approved 2024; line-in-line-out order Sep 2025. Adani halved Bangladesh supply Oct 2024.",
+      "whatHappened": [
+        {
+          "text": "Adani's 1,600 MW Godda plant was contracted to export 100% of its power to Bangladesh, the only Indian plant with such a contract. Sheikh Hasina fled Bangladesh in early August 2024.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 10 August 2024 the Power Ministry recommended Indian grid connectivity for Godda, citing geopolitical tensions in Bangladesh and unpaid dues, according to The Business Standard of Bangladesh. A ministry memo of 12 August formally amended the 2018 guidelines.",
+          "sources": [
+            "s3",
+            "s1"
+          ]
+        },
+        {
+          "text": "A 2019 ministry addendum had already changed the 2018 export guidelines for generating companies, allowing exports to neighbouring-country entities.",
+          "sources": [
+            "s25"
+          ]
+        },
+        {
+          "text": "The change lets an export-only plant connect to the Indian grid and sell domestically after sustained non-scheduling or a payment default. The rule is general and could help future plants.",
+          "sources": [
+            "s1",
+            "s3",
+            "s24"
+          ]
+        },
+        {
+          "text": "On 21 August the central transmission utility approved a connection to the Lakhisarai substation in Bihar.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Congress's Jairam Ramesh alleged the move favoured Adani. Adani Power's spokesperson said it was an 'industry enabling universal provision' that does not affect the Bangladesh agreement and brings no gain to the company.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Adani halved supply to Bangladesh on 31 October 2024 over late payments and shut one unit next day. On 29 September 2025 the Centre ordered a link letting Godda sell to Indian distributors, over land in 56 villages.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Adani Power said the amendment increases overall power availability in India and helps meet rising demand, and is a universal provision. The Business Standard of Bangladesh reported, citing minutes of the 21 August meeting, that the Centre's reasons were geopolitical tensions in Bangladesh and unpaid dues.",
+        "sources": [
+          "s1",
+          "s3",
+          "s4"
+        ]
+      },
+      "verdict": "The government changed a national export rule one week after Bangladesh's government fell. Only Adani's Godda plant fit it as of August 2024, but the rule is general and could apply to any future export-only plant. Adani Power calls it a universal provision that does not affect the Bangladesh agreement.",
+      "timeline": [
+        {
+          "date": "2024-08-10",
+          "kind": "contract",
+          "text": "Power Ministry recommends grid connectivity for Godda.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-08-12",
+          "kind": "law",
+          "text": "Power Ministry memo amends 2018 cross-border export guidelines.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-08-21",
+          "kind": "contract",
+          "text": "Central transmission utility approves connection at Lakhisarai.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-10-31",
+          "kind": "event",
+          "text": "Adani Power halves supply to Bangladesh over unpaid dues.",
+          "source": "s5"
+        },
+        {
+          "date": "2025-09-29",
+          "kind": "contract",
+          "text": "Centre orders line-in-line-out link for Godda to Indian grid.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-gautam-adani",
+        "c-adani-power",
+        "p-sheikh-hasina",
+        "p-jairam-ramesh"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Adani now allowed to sell Bangladesh-bound power in India",
+          "outlet": "Prothom Alo (Reuters)",
+          "date": "2024-08-14",
+          "url": "https://en.prothomalo.com/business/global/lawf7asguk",
+          "type": "international",
+          "supports": "12 August 2024 memo, Godda only 100% export plant, sales in India on non-scheduling or delayed payment, came a week after Hasina fled, Adani response.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Advantage Adani or pressure on Bangladesh? India's new power export rules could achieve both",
+          "outlet": "ThePrint",
+          "date": "2024-08-14",
+          "url": "https://theprint.in/india/advantage-adani-or-pressure-on-bangladesh-indias-new-power-export-rules-could-achieve-both/2224615",
+          "type": "news",
+          "supports": "Godda is the only plant with 100% export contract; 2017 PPA 1,496 MW over 25 years; Ramesh alleged favour; Adani called it universal provision.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Adani eyes Indian power grid to link Godda plant",
+          "outlet": "The Business Standard (Bangladesh)",
+          "date": "2024-09-24",
+          "url": "https://www.tbsnews.net/node/948921",
+          "type": "news",
+          "supports": "Ministry recommended connectivity on 10 August, grid authority approved Lakhisarai link on 21 August, reasons cited, $500 million dues warning.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Modi government amends rules to allow Adani to sell Bangladesh-bound power within India",
+          "outlet": "Scroll",
+          "date": "2024-08-14",
+          "url": "https://scroll.in/latest/1072033/scroll_in",
+          "type": "news",
+          "supports": "Ministry memo of 12 August; sale in India on sustained non-scheduling or delayed payment; Adani said it increases availability in India.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Centre allows Adani Power to link Godda plant with Indian grid, reports The Indian Express",
+          "outlet": "Scroll",
+          "date": "2025-10-17",
+          "url": "https://scroll.in/latest/1087780/centre-allows-adani-power-to-link-godda-plant-with-indian-grid-reports-the-indian-express",
+          "type": "news",
+          "supports": "Order dated 29 September 2025 allowing line-in-line-out connection through 56 villages; October 2024 supply cut and unit closure.",
+          "checked": true
+        },
+        {
+          "id": "s24",
+          "title": "Govt allows Adani plant to sell Bangladesh-bound power in India",
+          "outlet": "The Federal",
+          "date": "2024-08-13",
+          "url": "https://thefederal.com/category/business/power-ministry-memo-allows-adani-plant-to-sell-bangladesh-bound-power-in-india-138890",
+          "type": "news",
+          "supports": "Power ministry memo dated 12 August amends the 2018 guidelines for plants exclusively supplying a neighbour, per Reuters.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s25",
+          "title": "Ministry of Power addendum to Guidelines for Import/Export (Cross Border) of Electricity 2018, with the 2018 guidelines",
+          "outlet": "Ministry of Power, Government of India",
+          "date": "2019-07-03",
+          "url": "https://www.powermin.gov.in/static/uploads/2025/07/ab54f53319d2e453073d446ea2873d69.pdf",
+          "type": "govt",
+          "supports": "Ministry of Power text: 2019 addendum modifies para 5.2(a) to let generating companies export to neighbouring-country entities. The 12 Aug 2024 memo is not in this PDF.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.powermin.gov.in/static/uploads/2025/07/ab54f53319d2e453073d446ea2873d69.pdf",
+          "caption": "Ministry of Power addendum (2019) to the 2018 cross-border electricity export guidelines.",
+          "credit": "Ministry of Power, Government of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "adani-godda-bangladesh-power-deal-terms",
+          "why": "The Bangladesh deal this rule change protects"
+        },
+        {
+          "to": "p-gautam-adani",
+          "why": "Beneficiary"
+        }
+      ],
+      "tags": [
+        "adani",
+        "godda",
+        "power-ministry",
+        "bangladesh",
+        "export-rules",
+        "jharkhand"
+      ]
+    },
+    {
+      "id": "sri-lanka-ceb-chief-modi-pressure-adani-wind",
+      "chapter": "cronies",
+      "headline": "Power chief said president told him Modi pushed Adani deal, then retracted",
+      "dek": "In June 2022 the head of Sri Lanka's electricity board told a parliamentary panel that President Gotabaya Rajapaksa said Modi wanted the Mannar wind project given to Adani. He withdrew the claim on 11 or 12 June and resigned. Adani pulled out in February 2025.",
+      "dateStart": "2021-11",
+      "dateEnd": "2025-02",
+      "where": "Sri Lanka",
+      "evidence": "allegation",
+      "outcome": "buried",
+      "outcomeText": "Claim retracted, official resigned; Adani withdrew from both projects in February 2025.",
+      "whatHappened": [
+        {
+          "text": "On 10 June 2022 Ceylon Electricity Board chairman M.M.C. Ferdinando told Sri Lanka's public enterprises committee that President Gotabaya Rajapaksa had told him Modi was pressing for the Adani Group to get the Mannar wind project.",
+          "sources": [
+            "s1",
+            "s28"
+          ]
+        },
+        {
+          "text": "On 11 June Rajapaksa tweeted that he 'categorically' denied authorising the project for any specific person or entity. Ferdinando withdrew his statement on 11 or 12 June, apologised unconditionally and said he had spoken under emotional pressure.",
+          "sources": [
+            "s1",
+            "s2",
+            "s28"
+          ]
+        },
+        {
+          "text": "A few days later Ferdinando resigned, ThePrint reported. Adani said it was 'clearly disappointed by the detraction'.",
+          "sources": [
+            "s3",
+            "s4"
+          ]
+        },
+        {
+          "text": "Scroll recorded Rajapaksa meeting Modi in Glasgow in November 2021. Media reports named Adani a favourite for the Colombo East Container Terminal, until Sri Lanka reneged after union and clergy protests. No document shows what was said in the meeting.",
+          "sources": [
+            "s5"
+          ]
+        },
+        {
+          "text": "In January 2025 Sri Lanka's Cabinet moved to re-evaluate the May 2024 tariff. On 12 February 2025 Adani Green withdrew from the 484 MW Mannar and Pooneryn projects. Its letter cited 14 rounds of talks and a tariff approval.",
+          "sources": [
+            "s6",
+            "s7"
+          ]
+        },
+        {
+          "text": "Adani said it respects Sri Lanka's sovereign rights, had spent about $5 million on predevelopment and was missing the Mannar environmental approval, tied to a Supreme Court case.",
+          "sources": [
+            "s6",
+            "s7",
+            "s8"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Rajapaksa denied authorising the award to anyone. Ferdinando called his own statement totally incorrect. Adani said its intent was to address the needs of a valued neighbour and that the issue had been addressed within the Sri Lankan government.",
+        "sources": [
+          "s1",
+          "s2",
+          "s4"
+        ]
+      },
+      "verdict": "A Sri Lankan official told a parliamentary committee that the president had said Modi pushed for Adani. That account was second-hand, and the official withdrew it on 11 or 12 June and left his job. No document confirms or disproves what was said. Adani has since left the project.",
+      "timeline": [
+        {
+          "date": "2022-06-10",
+          "kind": "statement",
+          "text": "Ferdinando tells parliamentary committee Modi pressed for Adani.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-06-11",
+          "kind": "denial",
+          "text": "Rajapaksa denies authorising award; Ferdinando retracts and apologises, 11 or 12 June.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-06-13",
+          "kind": "event",
+          "text": "Energy minister Kanchana Wijesekera says Ferdinando's resignation is accepted.",
+          "source": "s21"
+        },
+        {
+          "date": "2022-06-14",
+          "kind": "statement",
+          "text": "Adani says it is disappointed by the detraction.",
+          "source": "s4"
+        },
+        {
+          "date": "2025-01-02",
+          "kind": "probe",
+          "text": "Sri Lankan Cabinet decides to re-evaluate the wind tariff.",
+          "source": "s6"
+        },
+        {
+          "date": "2025-02-12",
+          "kind": "event",
+          "text": "Adani Green writes to withdraw from Mannar and Pooneryn wind projects.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "p-gotabaya-rajapaksa",
+        "p-mmc-ferdinando",
+        "p-narendra-modi",
+        "p-gautam-adani",
+        "c-adani-group",
+        "c-adani-green-energy"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Modi blamed for pushing Adani project in Sri Lanka. Gotabaya denies, statement withdrawn",
+          "outlet": "ThePrint",
+          "date": "2022-06-12",
+          "url": "https://theprint.in/diplomacy/modi-blamed-for-pushing-adani-project-in-sri-lanka-gotabaya-denies-statement-withdrawn/993507",
+          "type": "news",
+          "supports": "Ferdinando's 10 June 2022 testimony, Rajapaksa's denial, the retraction, an unnamed Indian official's 'baseless' comment.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "CEB chairman issues apology, withdraws controversial statement at COPE",
+          "outlet": "Ada Derana",
+          "date": "2022-06-11",
+          "url": "https://www.adaderana.lk/news/83002/ceb-chairman-issues-apology-withdraws-controversial-statement-at-cope",
+          "type": "news",
+          "supports": "Ferdinando's written unconditional apology to the committee chair, calling the remark totally incorrect and saying he spoke emotionally.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Sri Lanka electricity board head quits, apologises after alleging Indian pressure over wind power project",
+          "outlet": "ThePrint",
+          "date": "2022-06-14",
+          "url": "https://theprint.in/world/sri-lanka-ceylon-electricity-board-head-quits-apologizes-after-alleging-indian-pressure-over-wind-power-project/995950",
+          "type": "news",
+          "supports": "Ferdinando resigned days after testimony; Minister Kanchana Wijesekera announced the resignation was accepted.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Adani Sri Lanka row: disappointed by the detraction, says the company",
+          "outlet": "Business Today",
+          "date": "2022-06-14",
+          "url": "https://www.businesstoday.in/latest/corporate/story/adani-sri-lanka-row-disappointed-by-the-detraction-says-the-company-337510-2022-06-14",
+          "type": "news",
+          "supports": "Adani's statement: investing to address a neighbour's needs, disappointed by the detraction, issue addressed within the Sri Lankan government.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Modi leads, Adani follows: is India's diplomacy in lockstep with a private firm's global expansion?",
+          "outlet": "Scroll",
+          "date": "2024-09-19",
+          "url": "https://scroll.in/article/1073452/modi-leads-adani-follows-is-indias-diplomacy-in-lockstep-with-a-private-firms-global-expansion",
+          "type": "investigation",
+          "supports": "Rajapaksa met Modi in Glasgow in November 2021; Adani favoured for Colombo terminals; the retracted Ferdinando claim.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Adani pulls out of Sri Lanka wind power projects following Colombo's review of power purchase agreements",
+          "outlet": "ThePrint",
+          "date": "2025-02-13",
+          "url": "https://theprint.in/diplomacy/adani-pulls-out-of-sri-lanka-wind-power-projects-following-colombos-review-of-power-purchase-agreements/2492612",
+          "type": "news",
+          "supports": "Cabinet decision of 2 January 2025 to re-evaluate the May 2024 tariff; Adani told the Board of Investment it was withdrawing; 484 MW.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Adani withdraws from proposed wind power projects in Mannar and Pooneryn",
+          "outlet": "The Sunday Times (Sri Lanka)",
+          "date": "2025-02-13",
+          "url": "https://www.sundaytimes.lk/online/news/Adani-withdraws-from-proposed-wind-power-projects-in-Mannar-and-Pooneryn/2-1148195",
+          "type": "news",
+          "supports": "Letter of 12 February 2025 withdrawing from 484 MW projects, about $1 billion, $5 million predevelopment, Mannar environmental approval pending.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Adani withdraws from controversial wind power project",
+          "outlet": "Mongabay India",
+          "date": "2025-02",
+          "url": "https://india.mongabay.com/2025/02/adani-withdraws-from-controversial-wind-power-project/",
+          "type": "news",
+          "supports": "Five lawsuits by local groups, bird migration concerns, uncompetitive award questioned, government sought lower tariff before withdrawal.",
+          "checked": true,
+          "archiveUrl": "http://web.archive.org/web/20260519160118/https://india.mongabay.com/2025/02/adani-withdraws-from-controversial-wind-power-project/"
+        },
+        {
+          "id": "s28",
+          "title": "Modi blamed for pushing Adani project in Sri Lanka; Gotabaya denies statement",
+          "outlet": "Scroll",
+          "date": "2022-06-12",
+          "url": "https://scroll.in/latest/1026026/scroll_in",
+          "type": "news",
+          "supports": "COPE testimony on Friday; Rajapaksa's tweet denying authorisation; Ferdinando's withdrawal on Sunday, two days after the hearing.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Govt. to review Adani Mannar wind power project: AG tells SC",
+          "outlet": "Daily Mirror",
+          "date": "2024-11-14",
+          "url": "https://www.dailymirror.lk/breaking-news/Govt-to-review-Adani-Mannar-wind-power-project-AG-tells-SC/108-293750",
+          "type": "news",
+          "supports": "\"Five Fundamental Rights applications had been filed seeking an order preventing\"",
+          "checked": true
+        },
+        {
+          "id": "s21",
+          "title": "Lanka electricity chief quits after withdrawing remark on Adani Group deal",
+          "outlet": "Business Standard",
+          "date": "2022-06-13",
+          "url": "https://bsppd.business-standard.com/amp/article/international/lanka-electricity-chief-quits-after-withdrawing-remark-on-adani-group-deal-122061300973_1.html",
+          "type": "news",
+          "supports": "\"The resignation of MMC Ferdinando, the chairman of state-owned power entity Ceylon Electricity Board (CEB), has been accepted\"",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "adani-deals-follow-modi-visits-pattern",
+          "why": "Part of a wider pattern abroad"
+        },
+        {
+          "to": "p-narendra-modi",
+          "why": "Named in the retracted claim"
+        }
+      ],
+      "tags": [
+        "adani",
+        "sri-lanka",
+        "wind-power",
+        "mannar",
+        "modi",
+        "retraction"
+      ]
+    },
+    {
+      "id": "kenya-ruto-cancels-adani-jkia-ketraco-deals",
+      "chapter": "cronies",
+      "headline": "Kenya scrapped Adani's airport and power deals a day after US charges",
+      "dek": "On 21 November 2024 President William Ruto cancelled a proposed airport deal worth nearly $2 billion and a signed $736 million power-line contract, both with the Adani Group. The airport proposal had skipped competitive bidding.",
+      "dateStart": "2023-12",
+      "dateEnd": "2024-11",
+      "where": "Kenya",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Cancelled 21 Nov 2024; Kenya Airports Authority confirmed it to High Court, Feb 2026.",
+      "whatHappened": [
+        {
+          "text": "Kenya's president visited Delhi in December 2023. Adani proposed upgrading Jomo Kenyatta International Airport in March 2024, by a route that bypassed competitive bidding. A social media leak made it public in July.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "In June 2024 Kenya changed its aviation policy and approved the investment plan, per Scroll. The deal was a 30-year lease worth nearly $2 billion, with a second runway and a terminal upgrade.",
+          "sources": [
+            "s2",
+            "s1",
+            "s26"
+          ]
+        },
+        {
+          "text": "In September 2024 a Kenyan court temporarily blocked the airport deal after a lawsuit said it offered taxpayers poor value. The Energy Ministry then signed a $736 million, 30-year transmission deal with Adani Energy Solutions in October.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On the morning of 21 November 2024 Energy Minister Opiyo Wandayi told senators the transmission contract involved no bribery. That day Ruto told Parliament he was cancelling both deals on 'new information provided by investigative agencies and partner nations'.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The announcement came a day after the US indictment of Gautam Adani. Ruto had defended the deals despite the 2023 Hindenburg allegations. A lawyer told Al Jazeera Adani might seek arbitration but a state cancellation on integrity grounds favours Kenya.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "In February 2026 the Kenya Airports Authority confirmed the cancellation to the High Court, according to a Standard report.",
+          "sources": [
+            "s27"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Adani Group denied the US allegations and said it would seek all possible legal recourse. Ruto had defended the deals, and a government advisor said no airport contract had been awarded to Adani. Kenya's stated reason for cancelling was information from investigative agencies and partner nations.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "Kenya cancelled both deals within a day of the US charges. The airport proposal had already skipped competitive bidding. Scroll reports that Congress alleged the Kenya expansion reflected Modi-era diplomacy. That allegation is unproven, and no source shows a role for the Indian government in the Kenya deals.",
+      "timeline": [
+        {
+          "date": "2023-12",
+          "kind": "event",
+          "text": "Kenya's president visits Delhi.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-03",
+          "kind": "contract",
+          "text": "Adani proposes JKIA upgrade outside competitive bidding.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-07",
+          "kind": "report",
+          "text": "JKIA proposal becomes public after social media leak.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-09",
+          "kind": "verdict",
+          "text": "Kenyan court temporarily blocks airport deal.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-10",
+          "kind": "contract",
+          "text": "Kenya signs $736 million transmission deal with Adani Energy Solutions.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-11-21",
+          "kind": "relief",
+          "text": "Ruto cancels both Adani deals in his state of the nation address.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-02",
+          "kind": "report",
+          "text": "Kenya Airports Authority confirms cancellation to the High Court.",
+          "source": "s27"
+        }
+      ],
+      "people": [
+        "p-william-ruto",
+        "p-gautam-adani",
+        "c-adani-group"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Kenya cancels more than $2.5bn in deals with Adani after US indictment",
+          "outlet": "Al Jazeera",
+          "date": "2024-11-21",
+          "url": "https://www.aljazeera.com/economy/2024/11/21/kenya-cancels-more-than-2-5bn-in-deals-with-adani-after-us-indictment",
+          "type": "international",
+          "supports": "Ruto cancelled the JKIA lease (nearly $2 billion) and a $736 million transmission deal; reasons, court block, bypassed bidding, Adani denial.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Modi leads, Adani follows: is India's diplomacy in lockstep with a private firm's global expansion?",
+          "outlet": "Scroll",
+          "date": "2024-09-19",
+          "url": "https://scroll.in/article/1073452/modi-leads-adani-follows-is-indias-diplomacy-in-lockstep-with-a-private-firms-global-expansion",
+          "type": "investigation",
+          "supports": "Kenya timeline: president's Delhi visit December 2023, airport proposal March 2024, aviation policy change June 2024, court halt 9 September 2024.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Kenya axes airport expansion, power transmission deals with Indian firm",
+          "outlet": "Xinhua (via The Star Malaysia)",
+          "date": "2024-11-22",
+          "url": "https://thestar.com.my/news/world/2024/11/22/kenya-axes-airport-expansion-power-transmission-deals-with-indian-firm",
+          "type": "international",
+          "supports": "Ruto told parliament cancellations rested on credible information from investigative agencies and partner nations; deal structure.",
+          "checked": true
+        },
+        {
+          "id": "s26",
+          "title": "State of the nation: Ruto orders cancellation of JKIA, Ketraco Adani deals",
+          "outlet": "Nation Media Group (Kenya)",
+          "date": "2024-11-21",
+          "url": "https://nation.africa/kenya/news/state-of-the-nation-ruto-cancels-adani-deals--8802532",
+          "type": "news",
+          "supports": "Describes the JKIA deal as a Sh230bn proposal in the works, and the KETRACO transmission deal as already inked.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s27",
+          "title": "KAA confirms cancellation of Sh230bn JKIA Adani deal",
+          "outlet": "The Standard (Kenya)",
+          "date": "2026-02",
+          "url": "https://www.standardmedia.co.ke/business/national/article/2001541640/kaa-confirms-cancellation-of-sh230bn-jkia-adani-deal",
+          "type": "news",
+          "supports": "Search summary only (page not opened): Kenya Airports Authority confirmed the cancellation to the High Court in February 2026.",
+          "checked": false
+        },
+        {
+          "id": "s20",
+          "title": "Kenya: Govt Officially Terminates Sh238bn Adani-JKIA Airport Renovation Deal",
+          "outlet": "Capital FM via allAfrica",
+          "date": "2026-02-24",
+          "url": "https://allafrica.com/stories/202602240593.html",
+          "type": "news",
+          "supports": "\"The Kenya Airports Authority (KAA) has confirmed that the Kenya government has officially terminated the Sh238 billion airport renovation agreement with Adani Group.\"",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "adani-us-indictment-solar-bribes-rs-2029-crore",
+          "why": "The US charges that triggered the cancellation"
+        },
+        {
+          "to": "adani-deals-follow-modi-visits-pattern",
+          "why": "Same pattern of deals after leader visits"
+        }
+      ],
+      "tags": [
+        "adani",
+        "kenya",
+        "jkia",
+        "ketraco",
+        "ruto",
+        "airport",
+        "transmission"
+      ]
+    },
+    {
+      "id": "sbi-adani-carmichael-1-billion-mou-modi-g20-visit",
+      "chapter": "cronies",
+      "headline": "SBI MoU to lend Adani up to $1bn during Modi's visit",
+      "dek": "On 17 November 2014, while Modi was in Brisbane for the G20 summit, State Bank of India signed an MoU to lend up to $1 billion for the Carmichael mine in Queensland. Reuters reported that Adani was in Brisbane with a business delegation for the summit.",
+      "dateStart": "2014-11",
+      "dateEnd": "2015-03",
+      "where": "National; Australia",
+      "evidence": "investigation",
+      "outcome": "buried",
+      "outcomeText": "Reuters reported SBI would refuse in March 2015; 2020 revival, 2021 stall; no disbursal.",
+      "whatHappened": [
+        {
+          "text": "On 17 November 2014 Adani announced an MoU with SBI for up to $1 billion for the Carmichael coal mine, rail and port project in Queensland. Adani was in Brisbane with a business delegation for the G20.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Modi attended the G20 summit that weekend. Queensland committed to take short-term minority stakes in the rail and port infrastructure, Reuters reported. Reuters said Adani was in Brisbane with a business delegation.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Corpwatch wrote that the loan announcement was timed to coincide with the Indian prime minister's visit. Reuters called the SBI loan one of the largest an Indian bank had given for a foreign project.",
+          "sources": [
+            "s3",
+            "s1"
+          ]
+        },
+        {
+          "text": "Opposition politician Derek O'Brien called the loan 'crony capitalism', CorpWatch reported. Reuters noted Adani's close ties to Prime Minister Narendra Modi. SBI said money would be released only after due diligence.",
+          "sources": [
+            "s3",
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "text": "In March 2015 Reuters, citing sources with direct knowledge, reported SBI was preparing to turn down the $1 billion request and scrap the agreement.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "A December 2020 Caravan report said the loan was being revived. Business Standard reported on 9 April 2021 that SBI was dragging its feet.",
+          "sources": [
+            "s33",
+            "s34"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "SBI said the loan would go through proper due diligence on credit and viability. Adani called the MoU a significant milestone for the Carmichael mine. The sources do not report any statement from Modi or the Prime Minister's Office on the timing.",
+        "sources": [
+          "s4",
+          "s1"
+        ]
+      },
+      "verdict": "A public sector bank signed an MoU for up to a billion dollars for Adani while the Prime Minister was in the same Australian city. Reuters later reported SBI was preparing to turn it down. The timing is documented. No source shows anyone ordered the loan.",
+      "timeline": [
+        {
+          "date": "2014-11",
+          "kind": "event",
+          "text": "Modi attends G20 summit in Brisbane; Adani is in the business delegation.",
+          "source": "s2"
+        },
+        {
+          "date": "2014-11-17",
+          "kind": "contract",
+          "text": "Adani announces MoU for up to $1 billion SBI loan.",
+          "source": "s1"
+        },
+        {
+          "date": "2014-11-20",
+          "kind": "statement",
+          "text": "SBI says money will flow only after due diligence.",
+          "source": "s4"
+        },
+        {
+          "date": "2015-03-13",
+          "kind": "report",
+          "text": "Reuters reports SBI preparing to turn down the loan request.",
+          "source": "s6"
+        }
+      ],
+      "people": [
+        "p-gautam-adani",
+        "p-narendra-modi",
+        "p-tony-abbott",
+        "i-sbi",
+        "c-adani-group"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Adani lines up $1 billion SBI loan for Australian coal venture",
+          "outlet": "Reuters (via Yahoo)",
+          "date": "2014-11-17",
+          "url": "https://www.yahoo.com/news/india-may-1-billion-loan-025233850.html",
+          "type": "international",
+          "supports": "17 November 2014 announcement of MoU for up to $1 billion, Adani in Brisbane for the G20 with a business delegation; Carmichael project details.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Adani ties up $1-bn SBI loan for Oz coal venture",
+          "outlet": "Hindustan Times (via PressReader)",
+          "date": "2014-11-18",
+          "url": "https://pressreader.com/india/hindustan-times-lucknow/20141118/282432757454498",
+          "type": "news",
+          "supports": "Adani was in the business delegation accompanying Modi to the G20 in Brisbane; Rs 6,000 crore loan; Queensland commitment on rail and port stakes.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Adani Gets Billion Dollar Loan for Australian Mega Coal Project",
+          "outlet": "CorpWatch",
+          "date": "2014-11-26",
+          "url": "https://www.corpwatch.org/article/adani-gets-billion-dollar-loan-australian-mega-coal-project",
+          "type": "news",
+          "supports": "Says the $1 billion SBI loan announcement was timed to coincide with the Indian prime minister's visit to Australia.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "SBI defends loan to Adani, says money disbursal after scrutiny",
+          "outlet": "Business Standard (PTI)",
+          "date": "2014-11-20",
+          "url": "https://www.business-standard.com/article/pti-stories/sbi-defends-loan-to-adani-says-money-disbursal-after-scrutiny-114112000857_1.html",
+          "type": "news",
+          "supports": "SBI's defence: preliminary MoU, disbursal only after scrutiny. Seen in headline and search summary; page not opened.",
+          "checked": false
+        },
+        {
+          "id": "s5",
+          "title": "Congress questions SBI loan to Adani",
+          "outlet": "Business Standard (IANS)",
+          "date": "2014-11-20",
+          "url": "https://www.business-standard.com/article/news-ians/congress-questions-sbi-loan-to-adani-114112001210_1.html",
+          "type": "news",
+          "supports": "Congress questioned the SBI loan to Adani. Seen in headline and search summary; page not opened.",
+          "checked": false
+        },
+        {
+          "id": "s6",
+          "title": "SBI to turn down Adani's $1 billion Australian loan request: sources",
+          "outlet": "Reuters (via Business Standard)",
+          "date": "2015-03-13",
+          "url": "https://www.business-standard.com/article/reuters/sbi-to-turn-down-adani-s-1-billion-australian-loan-request-sources-115031300923_1.html",
+          "type": "international",
+          "supports": "Reuters reported SBI preparing to turn down the request and scrap the 2014 agreement. Seen in search summary; page returned an access error.",
+          "checked": false
+        },
+        {
+          "id": "s33",
+          "title": "Why SBI is under the spotlight to reject a billion-dollar loan to Adani's Australia mine",
+          "outlet": "Caravan Magazine",
+          "date": "2020-12-31",
+          "url": "https://caravanmagazine.in/environment/why-sbi-is-under-spotlight-to-reject-billion-dollar-loan-adani-australia-mine",
+          "type": "news",
+          "supports": "Reports the 2020 revival of the A$1 billion loan and investor pressure on SBI to reject it.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        },
+        {
+          "id": "s34",
+          "title": "SBI drags feet on loan to Adani firm for controversial Australian coal mine",
+          "outlet": "Business Standard",
+          "date": "2021-04-09",
+          "url": "https://business-standard.com/article/companies/sbi-drags-feet-on-loan-to-adani-firm-for-controversial-australian-coal-mine-121040900149_1.html",
+          "type": "news",
+          "supports": "Shows the loan was still undecided in April 2021. Headline and date checked; body not read.",
+          "checked": false,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "adani-deals-follow-modi-visits-pattern",
+          "why": "Deal timed to a Modi trip"
+        },
+        {
+          "to": "i-sbi",
+          "why": "State-owned lender"
+        }
+      ],
+      "tags": [
+        "adani",
+        "sbi",
+        "carmichael",
+        "australia",
+        "g20",
+        "modi-visit",
+        "coal"
+      ]
+    },
+    {
+      "id": "adani-deals-follow-modi-visits-pattern",
+      "chapter": "cronies",
+      "headline": "Most Adani overseas deals followed Modi's meetings with leaders, Scroll found",
+      "dek": "A September 2024 Scroll analysis found that most Adani projects abroad were announced within months of Modi visiting or meeting that country's leader. It shows the timing. It does not prove Modi asked for the deals.",
+      "dateStart": "2015-06",
+      "dateEnd": "2024-08",
+      "where": "National; Bangladesh, Israel, Malaysia, Singapore, Sri Lanka, Tanzania, Kenya, Nepal, Vietnam",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Two deals fell apart; Bangladesh deal under review, with a High Court arbitration bar.",
+      "whatHappened": [
+        {
+          "text": "Scroll reported that until 2014 Adani's overseas operations were limited to coal in Indonesia and Australia. Its analysis found most of the projects announced since came within months of Modi visiting or meeting a foreign head of state.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Bangladesh: Modi visited Dhaka in June 2015 and Adani signed an export MoU in August 2015. The implementation agreement followed about two years later, month unconfirmed.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Israel: Modi visited in July 2017 and Netanyahu came to Delhi in January 2018. Adani and Elbit inaugurated a drone venture in December 2018. In July 2022 Adani Ports and Gadot won Haifa Port for NIS 4.1 billion.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "Tanzania's president visited Delhi in October 2023 and Adani got a 30-year Dar es Salaam container terminal concession in May 2024.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Scroll also lists Sri Lanka (terminal and wind project), Kenya (airport proposal after December 2023 Delhi visit), Nepal and Vietnam. The Bangladesh, Sri Lanka and Kenya deals have since been reviewed, withdrawn or cancelled.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "A 2026 Calcalist report says Haifa port remains Adani-owned and discusses closure risk from Hezbollah missile threats.",
+          "sources": [
+            "s32"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Scroll says Adani's spokesperson did not comment on the Kenya deal or the opposition's allegations about diplomacy. Scroll quotes unnamed observers seeing the expansion as fitting India's strategy to counter China's Belt and Road.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "The dates line up in country after country. That is a pattern of timing, and the sources do not show who asked for what. Two of the deals have since fallen apart.",
+      "timeline": [
+        {
+          "date": "2015-06",
+          "kind": "event",
+          "text": "Modi's first Dhaka visit; Adani export MoU follows in August.",
+          "source": "s1"
+        },
+        {
+          "date": "2017",
+          "kind": "contract",
+          "text": "Bangladesh implementation agreement signed about two years after 2015 (month unconfirmed).",
+          "source": "s1"
+        },
+        {
+          "date": "2017-07",
+          "kind": "event",
+          "text": "Modi visits Israel, first Indian prime minister to do so.",
+          "source": "s1"
+        },
+        {
+          "date": "2018-04",
+          "kind": "contract",
+          "text": "Adani-Elbit drone venture announced for Telangana (inaugurated December 2018).",
+          "source": "s1"
+        },
+        {
+          "date": "2022-07",
+          "kind": "contract",
+          "text": "Adani Ports and Gadot win Haifa Port with a NIS 4.1 billion bid.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-05",
+          "kind": "contract",
+          "text": "Adani gets 30-year Dar es Salaam container terminal concession.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "p-gautam-adani",
+        "p-narendra-modi",
+        "c-adani-group",
+        "p-sheikh-hasina",
+        "p-william-ruto"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Modi leads, Adani follows: is India's diplomacy in lockstep with a private firm's global expansion?",
+          "outlet": "Scroll",
+          "date": "2024-09-19",
+          "url": "https://scroll.in/article/1073452/modi-leads-adani-follows-is-indias-diplomacy-in-lockstep-with-a-private-firms-global-expansion",
+          "type": "investigation",
+          "supports": "Country-by-country table of Modi visits or meetings and Adani deals that followed; Scroll says it shows timing, not proof of causation.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "The Richest Man in Asia Just Bought Israel's Haifa Port",
+          "outlet": "Haaretz",
+          "date": "2022-07-17",
+          "url": "https://www.haaretz.com/israel-news/2022-07-17/ty-article/.premium/the-richest-man-in-asia-just-bought-israels-haifa-port/00000182-0b87-d628-ad8b-4bc746b30000",
+          "type": "international",
+          "supports": "Adani bought a controlling stake in Haifa Port for over 4 billion shekels and is described as a close friend of Modi.",
+          "checked": true
+        },
+        {
+          "id": "s32",
+          "title": "Hezbollah missiles threaten Adani's Haifa Port: What happens if Israel's key trade hub shuts down?",
+          "outlet": "Calcalist (Israel)",
+          "date": "2026-03-01",
+          "url": "https://www.calcalistech.com/ctechnews/article/yr1c0aoad",
+          "type": "international",
+          "supports": "Confirms Haifa port is Adani-owned and discusses 2026 closure risk from Hezbollah missile threats.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "foreign-filing"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "adani-godda-bangladesh-power-deal-terms",
+          "why": "Bangladesh leg of the pattern"
+        },
+        {
+          "to": "sri-lanka-ceb-chief-modi-pressure-adani-wind",
+          "why": "Sri Lanka leg of the pattern"
+        },
+        {
+          "to": "kenya-ruto-cancels-adani-jkia-ketraco-deals",
+          "why": "Kenya leg of the pattern"
+        },
+        {
+          "to": "sbi-adani-carmichael-1-billion-mou-modi-g20-visit",
+          "why": "Australia leg of the pattern"
+        }
+      ],
+      "tags": [
+        "adani",
+        "foreign-policy",
+        "modi-visits",
+        "haifa",
+        "israel",
+        "tanzania",
+        "pattern"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "p-gautam-adani",
+      "name": "Gautam Adani",
+      "type": "person",
+      "role": "Founder and chairman of the Adani Group, indicted in the US in November 2024.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Gautam_Adani_01.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / U.S. Embassy New Delhi / Public domain"
+    },
+    {
+      "id": "p-sagar-adani",
+      "name": "Sagar Adani",
+      "type": "person",
+      "role": "Gautam Adani's nephew and executive director of Adani Green Energy, co-defendant in the US case."
+    },
+    {
+      "id": "p-narendra-modi",
+      "name": "Narendra Modi",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Prime Minister of India since May 2014.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/The_official_portrait_of_Shri_Narendra_Modi,_the_Prime_Minister_of_the_Republic_of_India.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Prime Minister's Office / GODL-India"
+    },
+    {
+      "id": "p-rahul-gandhi",
+      "name": "Rahul Gandhi",
+      "type": "person",
+      "party": "party-inc",
+      "role": "Leader of the Opposition in the Lok Sabha, Congress leader."
+    },
+    {
+      "id": "p-jairam-ramesh",
+      "name": "Jairam Ramesh",
+      "type": "person",
+      "party": "party-inc",
+      "role": "Congress general secretary (communications) and Rajya Sabha MP."
+    },
+    {
+      "id": "p-ys-jagan-mohan-reddy",
+      "name": "YS Jagan Mohan Reddy",
+      "type": "person",
+      "party": "party-ysrcp",
+      "role": "Andhra Pradesh chief minister from May 2019 to June 2024; the SEC complaint refers to the Chief Minister without naming him."
+    },
+    {
+      "id": "p-nicholas-garaufis",
+      "name": "Nicholas Garaufis",
+      "type": "person",
+      "role": "US District Judge in Brooklyn who dismissed the Adani indictment in August 2026."
+    },
+    {
+      "id": "p-trent-mccotter",
+      "name": "Trent McCotter",
+      "type": "person",
+      "role": "Principal Associate Deputy Attorney General of the US who oversaw the decision to drop the Adani charges."
+    },
+    {
+      "id": "p-robert-giuffra",
+      "name": "Robert Giuffra Jr",
+      "type": "person",
+      "role": "Lawyer for Gautam Adani; also one of Donald Trump's personal lawyers."
+    },
+    {
+      "id": "p-sheikh-hasina",
+      "name": "Sheikh Hasina",
+      "type": "person",
+      "role": "Bangladesh prime minister until she fled in August 2024; her government signed the Adani power deal."
+    },
+    {
+      "id": "p-gotabaya-rajapaksa",
+      "name": "Gotabaya Rajapaksa",
+      "type": "person",
+      "role": "President of Sri Lanka from 2019 to 2022."
+    },
+    {
+      "id": "p-mmc-ferdinando",
+      "name": "M.M.C. Ferdinando",
+      "type": "person",
+      "role": "Chairman of Sri Lanka's Ceylon Electricity Board in June 2022; said Modi pushed Adani, then retracted."
+    },
+    {
+      "id": "p-william-ruto",
+      "name": "William Ruto",
+      "type": "person",
+      "role": "President of Kenya, who cancelled Adani's airport and power deals in November 2024."
+    },
+    {
+      "id": "p-tony-abbott",
+      "name": "Tony Abbott",
+      "type": "person",
+      "role": "Australian Prime Minister in 2014, supportive of Adani's Carmichael coal project."
+    },
+    {
+      "id": "c-adani-group",
+      "name": "Adani Group",
+      "type": "company",
+      "role": "Indian conglomerate led by Gautam Adani: ports, power, coal, airports."
+    },
+    {
+      "id": "c-adani-green-energy",
+      "name": "Adani Green Energy",
+      "type": "company",
+      "role": "Adani Group's renewable power company; SECI contract holder and issuer of the 2021 bonds."
+    },
+    {
+      "id": "c-adani-power",
+      "name": "Adani Power",
+      "type": "company",
+      "role": "Adani Group power company; owns the Godda plant in Jharkhand that sells to Bangladesh."
+    },
+    {
+      "id": "c-azure-power",
+      "name": "Azure Power",
+      "type": "company",
+      "role": "Solar company, NYSE-listed at the time, co-awardee of the SECI tender; its executives were co-defendants."
+    },
+    {
+      "id": "c-seci",
+      "name": "Solar Energy Corporation of India (SECI)",
+      "type": "company",
+      "role": "Central government company under the Ministry of New and Renewable Energy that awarded the 12 GW tender."
+    },
+    {
+      "id": "i-us-doj",
+      "name": "US Department of Justice",
+      "type": "institution",
+      "role": "US prosecutors in Brooklyn who indicted Adani and later dropped the case."
+    },
+    {
+      "id": "i-us-sec",
+      "name": "US Securities and Exchange Commission",
+      "type": "agency",
+      "role": "US markets regulator that sued Gautam and Sagar Adani and settled in May 2026."
+    },
+    {
+      "id": "i-law-ministry",
+      "name": "Ministry of Law and Justice",
+      "type": "institution",
+      "role": "Indian ministry whose Department of Legal Affairs handles foreign requests to serve court papers."
+    },
+    {
+      "id": "i-mea",
+      "name": "Ministry of External Affairs",
+      "type": "institution",
+      "role": "Indian foreign ministry; its spokesperson called the Adani indictment a private matter."
+    },
+    {
+      "id": "i-sbi",
+      "name": "State Bank of India",
+      "type": "institution",
+      "role": "India's largest public sector bank; signed a $1 billion MoU with Adani in 2014."
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "The Washington Post reported in December 2023 that the Godda power deal gave Adani favourable terms and that Jharkhand bent its energy policy for the plant.",
+      "whatWasFound": "The Washington Post published its Godda power plant investigation on 9 December 2022, not in December 2023.",
+      "sources": [
+        "https://www.sej.org/headlines/political-will-favors-indian-coal-billionaire-and-his-dirty-fossil-fuel"
+      ],
+      "status": "false"
+    },
+    {
+      "claim": "Modi traded the India-US trade deal for the dropping of the Adani case (Rahul Gandhi, May 2026).",
+      "whatWasFound": "Only an opposition allegation is found, with no documents and no government response; the DOJ filings do not link the Indian trade deal to the dismissal.",
+      "sources": [
+        "https://scroll.in/latest/1092884/scroll_in",
+        "https://www.outlookindia.com/national/rahul-gandhi-links-modi-us-trade-deal-to-adani-lawsuit-settlement-reports"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "The 2025 Trump pause on FCPA enforcement caused the Adani case to be dropped.",
+      "whatWasFound": "The February 2025 executive order exists, but the sources found give other DOJ reasons and none links the pause to this dismissal.",
+      "sources": [
+        "https://www.whitehouse.gov/presidential-actions/2025/02/pausing-foreign-corrupt-practices-act-enforcement-to-further-american-economic-and-national-security/",
+        "https://www.businesstoday.in/amp/latest/corporate/story/us-justice-department-drops-adani-bribery-case-after-intensive-legal-push-543856-2026-07-20"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "The Andhra Pradesh official in the indictment (Foreign Official #1) was YS Jagan Mohan Reddy.",
+      "whatWasFound": "The indictment does not name the official; the identification rests on press reading of the SEC complaint, and no confirmed statement from Jagan or his party was found.",
+      "sources": [
+        "https://www.newslaundry.com/2024/11/22/2024/11/21/adani-met-ys-jagan-in-2021-promised-bribe-of-200-million-says-sec"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Bribes were paid to officials in the central government or at SECI.",
+      "whatWasFound": "The indictment alleges bribe offers to officials of Indian states, including Andhra Pradesh, so that the states would sign power deals with SECI, not payments to central government officials or SECI itself.",
+      "sources": [
+        "https://www.justice.gov/media/1377741/dl"
+      ],
+      "status": "false"
+    },
+    {
+      "claim": "The DOJ press release for the indictment (justice.gov, EDNY).",
+      "whatWasFound": "No SEC release numbered 2024-181 was found, and the cited justice.gov press release returned no content; the indictment itself was read instead.",
+      "sources": [
+        "https://www.sec.gov/newsroom/press-releases/2024-181"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "India's refusal of the SEC summons was deliberate obstruction.",
+      "whatWasFound": "The return dates and stated reasons are documented, but no source gives the ministry's motive, so 'deliberate obstruction' is not established.",
+      "sources": [
+        "https://m.thewire.in/article/diplomacy/after-indian-resistance-sec-asks-federal-court-unlock-service-adanis"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "India's April 2024 UN abstention on an Israel arms embargo was linked to Adani drone exports to Israel.",
+      "whatWasFound": "The opened Wire page yields only its headline and 'may be linked'; no government statement or source establishes a causal link.",
+      "sources": [
+        "https://thewire.in/government/indias-refusal-to-back-un-arms-embargo-on-israel-may-be-linked-to-adani-drone-exports"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Modi or the Indian government secured the Haifa Port purchase for Adani.",
+      "whatWasFound": "The Globes report confirms the July 2022 tender win by Adani Ports and Gadot, but no source shows any Indian government role in the sale.",
+      "sources": [
+        "https://www.haaretz.com/israel-news/2022-07-17/ty-article/.premium/the-richest-man-in-asia-just-bought-israels-haifa-port/00000182-0b87-d628-ad8b-4bc746b30000"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Modi pressured Gotabaya Rajapaksa to give Adani the Mannar wind project.",
+      "whatWasFound": "Opened Scroll: the claim was Ferdinando's testimony, withdrawn two days later, and Rajapaksa denied it; no document supports the pressure.",
+      "sources": [
+        "https://theprint.in/diplomacy/modi-blamed-for-pushing-adani-project-in-sri-lanka-gotabaya-denies-statement-withdrawn/993507"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "The Indian government played a role in Kenya's Adani deals, and the status of Adani's separate $1.3 billion Africa50 transmission concession after November 2024.",
+      "whatWasFound": "Opened Al Jazeera: Kenya cited investigative agencies and partner nations; no Indian government role and no Africa50 status after November 2024 found.",
+      "sources": [
+        "https://scroll.in/article/1073452/modi-leads-adani-follows-is-indias-diplomacy-in-lockstep-with-a-private-firms-global-expansion"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "The US judge dismissed the Adani indictment with prejudice and the court approved the 18 million dollar SEC settlement.",
+      "whatWasFound": "CNBC confirms the 10 August dismissal, and The Wire is silent on prejudice and SEC approval; the with-prejudice and approval wording rests on one outlet.",
+      "sources": [
+        "https://www.outlookindia.com/national/rahul-gandhi-says-india-is-paying-a-huge-price-after-us-court-dismisses-adani-charges",
+        "https://www.cnbc.com/2026/08/11/us-judge-ends-graft-case-against-indian-billionaire-gautam-adani.html"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Sri Lanka: Rajapaksa told Ferdinando of Modi's pressure on 24 November 2021.",
+      "whatWasFound": "Opened Business Standard: the meeting was 'in November last year', with no day given; the 24 November date is not confirmed.",
+      "sources": [
+        "https://scroll.in/latest/1026026/scroll_in"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Rupee conversions for money tags: Sri Lanka Rs 8,700 crore, Kenya Rs 21,000 crore, Bangladesh Rs 9,000 crore, SBI Rs 6,000 crore.",
+      "whatWasFound": "No source gives these rupee totals; the only opened conversion is $900 million, about Rs 7,500 crore, which does not match the Rs 9,000 crore tag.",
+      "sources": [
+        "https://www.sundaytimes.lk/online/news/Adani-withdraws-from-proposed-wind-power-projects-in-Mannar-and-Pooneryn/2-1148195",
+        "https://www.businesstoday.in/latest/corporate/story/adani-sri-lanka-row-disappointed-by-the-detraction-says-the-company-337510-2022-06-14",
+        "https://scroll.in/latest/1090272/scroll_in",
+        "https://pressreader.com/india/hindustan-times-lucknow/20141118/282432757454498"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Scroll counted nine countries where an Adani project followed a Modi visit or meeting.",
+      "whatWasFound": "The opened Scroll article describes a pattern of Adani projects following Modi's visits but gives no count of nine countries.",
+      "sources": [
+        "https://scroll.in/article/1073452/modi-leads-adani-follows-is-indias-diplomacy-in-lockstep-with-a-private-firms-global-expansion"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "SBI: Indictment filed in Brooklyn federal court under seal on 24 October 2024.",
+      "whatWasFound": "The indictment text and the search results give the 20 November 2024 unsealing but no sealing date of 24 October 2024.",
+      "sources": [
+        "https://www.justice.gov/media/1377741/dl"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Adani Group's 21 November 2024 'baseless' statement, restated by The Wire (Jan 2026).",
+      "whatWasFound": "The Wire page returned only the headline, and no exact sentence restating the 21 November 2024 'baseless' statement could be quoted from it.",
+      "sources": [
+        "https://www.thewire.in/article/diplomacy/after-indian-resistance-sec-asks-federal-court-unlock-service-adanis"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "SBI loan: Hindustan Times reported Adani was part of the business delegation accompanying Modi.",
+      "whatWasFound": "No Hindustan Times article was found; the opened Reuters report confirms Adani was in Brisbane with a business delegation for the G20, but not the HT attribution.",
+      "sources": [
+        "https://pressreader.com/india/hindustan-times-lucknow/20141118/282432757454498"
+      ],
+      "status": "dropped"
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "adani-us-indictment-solar-bribes-rs-2029-crore",
+      "lead": "Adani Group India-side probes (SEBI, Hindenburg, OCCRP offshore funds, coal over-invoicing, airports) are covered in r08-adani-india."
+    },
+    {
+      "from": "adani-us-case-dropped-doj-sec-2026",
+      "lead": "The US Treasury $275 million Iran sanctions settlement for Adani Enterprises and the India-US trade deal link alleged by Rahul Gandhi may fit policy or top-two chapters."
+    },
+    {
+      "from": "adani-godda-bangladesh-power-deal-terms",
+      "lead": "Coal for Godda comes from Adani's Carmichael mine and ports; compare coal over-invoicing in r08-adani-india. Jharkhand BJP govt's 2015 energy policy exception for Godda (Washington Post, 9 Dec 2022) belongs with state cases."
+    },
+    {
+      "from": "adani-godda-india-changed-power-export-rules",
+      "lead": "Power Ministry rule changes for a single company may belong with policy-econ (r24) as electricity policy favouring cronies."
+    }
+  ]
+}

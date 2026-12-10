@@ -1,0 +1,3089 @@
+{
+  "agent": "r07-bonds-design",
+  "generatedAt": "2026-12-07",
+  "cases": [
+    {
+      "id": "rbi-warned-electoral-bonds-finance-ministry-overruled-2017",
+      "chapter": "bonds-money",
+      "headline": "RBI warned bonds invite money laundering. Finance Ministry brushed it off.",
+      "dek": "In January 2017 the Reserve Bank objected in writing to bearer electoral bonds. The Finance Ministry replied that the RBI had not understood the scheme, Arun Jaitley announced the bonds in the Budget, and the final scheme kept some RBI safeguards while changing the issuing bank and sale windows.",
+      "dateStart": "2017-01",
+      "dateEnd": "2018-01",
+      "where": "National",
+      "evidence": "court",
+      "outcome": "struck-down",
+      "outcomeText": "Supreme Court struck the scheme down on 15 February 2024, after six years of sales.",
+      "whatHappened": [
+        {
+          "text": "In January 2017 the RBI wrote to the Finance Ministry that bearer bonds issued by several banks could erode faith in banknotes and weaken money-laundering checks. It said cheques, drafts and electronic payments already did the job.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 30 January 2017 the ministry replied that the RBI had not understood the core purpose, which was to keep the donor secret. HuffPost India reported that Hasmukh Adhia wrote the rebuttal in one paragraph and Jaitley signed off.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "A senior tax official's 28 January 2017 note had warned the finance ministry, per Newslaundry Hindi's RTI reporting.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Jaitley announced electoral bonds in the 1 February 2017 Budget speech. The changes became law through the Finance Bill in March 2017.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "In August 2017 the RBI proposed six safeguards, including 15-day validity and KYC-checked buyers. The final scheme kept 15-day validity, KYC checks and redemption only into a party account.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 14 September 2017 the RBI objected again to letting commercial banks issue the bonds. On 27 September its board committee told the Finance Minister that bearer scrips risked money laundering, forgery and \"aggregators\".",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The ministry notified the Electoral Bond Scheme on 2 January 2018, with SBI as the only issuing and encashing bank.",
+          "sources": [
+            "s2"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Finance Ministry told HuffPost India that all decisions were taken \"in good faith\". In its January 2017 reply it said the fear of bonds working as currency was unfounded, because they had a time limit for redemption.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "The central bank warned in writing and the ministry dismissed it within days. The scheme ran for six years before the Supreme Court struck it down.",
+      "timeline": [
+        {
+          "date": "2017-01-02",
+          "kind": "report",
+          "text": "RBI writes to Finance Ministry objecting to bearer electoral bonds.",
+          "source": "s2"
+        },
+        {
+          "date": "2017-01-30",
+          "kind": "denial",
+          "text": "Ministry replies RBI \"has not understood\" the scheme; Jaitley approves.",
+          "source": "s1"
+        },
+        {
+          "date": "2017-02-01",
+          "kind": "statement",
+          "text": "Jaitley announces electoral bonds in the Union Budget.",
+          "source": "s1"
+        },
+        {
+          "date": "2017-08-04",
+          "kind": "report",
+          "text": "RBI proposes six safeguards, including 15-day validity and KYC checks.",
+          "source": "s2"
+        },
+        {
+          "date": "2017-09-14",
+          "kind": "report",
+          "text": "RBI objects to commercial banks issuing the bonds.",
+          "source": "s2"
+        },
+        {
+          "date": "2017-09-27",
+          "kind": "report",
+          "text": "RBI board committee flags laundering and forgery risks to Finance Minister.",
+          "source": "s2"
+        },
+        {
+          "date": "2018-01-02",
+          "kind": "law",
+          "text": "Electoral Bond Scheme 2018 notified; SBI is sole issuing bank.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-02-15",
+          "kind": "verdict",
+          "text": "Supreme Court strikes the scheme down unanimously.",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "p-arun-jaitley",
+        "p-hasmukh-adhia",
+        "p-lokesh-batra",
+        "i-rbi",
+        "i-finance-ministry",
+        "i-sbi",
+        "s-electoral-bonds",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Electoral Bonds: Seeking Secretive Funds, Modi Govt Overruled RBI (HuffPost India, Nitin Sethi)",
+          "outlet": "The Reporters' Collective (HuffPost India republication)",
+          "date": "2019-11-18",
+          "url": "https://www.reporters-collective.in/stories/electoral-bonds-seeking-secretive-funds-modi-govt-overruled-rbi",
+          "type": "investigation",
+          "supports": "RTI documents from Cmde Lokesh Batra show RBI objections of 2017, the same-day dismissal by Adhia and Jaitley, and the later rejected safeguards.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Association for Democratic Reforms v. Union of India, judgment of 15 February 2024 (2024 INSC 113)",
+          "outlet": "Supreme Court of India",
+          "date": "2024-02-15",
+          "url": "https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf",
+          "type": "court",
+          "supports": "Constitution Bench judgment: records RBI and ECI objections, strikes down the scheme and amendments, gives disclosure directions, leaves Money Bill and FCRA questions open.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Credibility, transparency: why RBI, Election Commission had opposed electoral bonds scheme in 2017",
+          "outlet": "ThePrint",
+          "date": "2024-02-16",
+          "url": "https://theprint.in/politics/credibility-transparency-why-rbi-election-commission-had-opposed-electoral-bonds-scheme-in-2017/1968459",
+          "type": "news",
+          "supports": "Summarises RBI objections (bearer instruments, no special need) and the ministry reply that RBI had \"failed to understand\" the scheme.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "अरुण जेटली के बजट भाषण से दो दिन पहले ही आरबीआई ने इलेक्टोरल बॉन्ड का विरोध किया था",
+          "outlet": "Newslaundry Hindi",
+          "date": "2019-11-18",
+          "url": "https://www.newslaundry.com/2019/11/18/electoral-bond-election-rbi-money-laundering-arun-jaitley-budget-modi",
+          "type": "news",
+          "supports": "RTI-based Hindi reporting: a senior tax official note of 28 January 2017 warned the finance ministry.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "regional-language"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf",
+          "caption": "Full text of the 15 February 2024 Constitution Bench judgment striking down the Electoral Bond Scheme.",
+          "credit": "Supreme Court of India"
+        },
+        {
+          "type": "image",
+          "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arun_Jaitley_2017.jpg?width=640",
+          "caption": "Arun Jaitley, Finance Minister who announced electoral bonds in the February 2017 Budget.",
+          "credit": "Wikimedia Commons / Ministry of Finance of India / GODL-India",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Arun_Jaitley_2017.jpg"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-arun-jaitley",
+          "why": "Finance Minister who approved dismissal of RBI concerns"
+        },
+        {
+          "to": "election-commission-objection-finance-act-2017-money-bill",
+          "why": "Same year: EC raised its own objections"
+        },
+        {
+          "to": "special-bond-windows-ordered-before-state-polls",
+          "why": "Rules bent again once the scheme ran"
+        }
+      ],
+      "tags": [
+        "electoral bonds",
+        "RBI",
+        "Finance Ministry",
+        "2017",
+        "RTI"
+      ]
+    },
+    {
+      "id": "election-commission-objection-finance-act-2017-money-bill",
+      "chapter": "bonds-money",
+      "headline": "EC objected in writing. Lok Sabha voted down Rajya Sabha's fixes.",
+      "dek": "The Finance Act 2017 rewrote five laws to hide bond donors and lift the 7.5% cap on corporate donations. The Election Commission called it retrograde, the Rajya Sabha passed fixes, and the Lok Sabha threw them out on 30 March 2017.",
+      "dateStart": "2017-03",
+      "dateEnd": "2024-02",
+      "where": "National",
+      "evidence": "court",
+      "outcome": "struck-down",
+      "outcomeText": "Supreme Court struck down the changes in 2024; the Money Bill question was left open.",
+      "whatHappened": [
+        {
+          "text": "The Finance Act 2017 amended five Acts: the RBI Act, Income Tax Act, Representation of the People Act, Companies Act and Foreign Contribution Regulation Act, 2010.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Bond donations went unreported to the ECI, companies stopped naming parties, and the 7.5% profit cap on corporate donations was removed.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 26 May 2017 the Election Commission told the Law Ministry the changes would hurt transparency. It called the reporting exemption \"a retrograde step\" and asked for the cap to be reintroduced, citing black money via shell companies.",
+          "sources": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "text": "The Law Ministry told the Finance Ministry the EC's concern \"appears genuine\" and proposed a fix. ThePrint reported in June 2018, from an RTI reply to Lokesh Batra, that three Law Ministry letters drew no reported response.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 29 March 2017 the Rajya Sabha adopted five opposition amendments to the Finance Bill, including a 7.5% donation cap and naming of recipient parties. On 30 March the Lok Sabha rejected all five by voice vote.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Jaitley told the House a cap would limit the number of donors and said party funding mostly ran on undeclared money. The Supreme Court later recorded that the Finance Act 2017 was passed as a Money Bill.",
+          "sources": [
+            "s3",
+            "s1"
+          ]
+        },
+        {
+          "text": "On 15 February 2024 the Supreme Court held the reporting exemption, the end of party-name disclosure and the income tax change violated Article 19(1)(a). It called the cap's deletion arbitrary under Article 14.",
+          "sources": [
+            "s1"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Jaitley told Parliament that accepting the cap would shrink the donor pool, that cheque, online, cash under Rs 2,000 and bond routes existed, and that he welcomed suggestions from parties for cleaner funding.",
+        "sources": [
+          "s3"
+        ]
+      },
+      "verdict": "The poll body warned in writing. The upper house voted to fix the law and the Lok Sabha overrode it in a day. The court later agreed with the objections.",
+      "timeline": [
+        {
+          "date": "2017-03-29",
+          "kind": "law",
+          "text": "Rajya Sabha adopts five opposition amendments to the Finance Bill.",
+          "source": "s3"
+        },
+        {
+          "date": "2017-03-30",
+          "kind": "law",
+          "text": "Lok Sabha rejects all five by voice vote; Finance Bill passes.",
+          "source": "s3"
+        },
+        {
+          "date": "2017-05-26",
+          "kind": "report",
+          "text": "EC writes to Law Ministry calling the changes retrograde.",
+          "source": "s1"
+        },
+        {
+          "date": "2018-06-16",
+          "kind": "report",
+          "text": "ThePrint reports Law Ministry found EC concerns \"genuine\" via RTI.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-02-15",
+          "kind": "verdict",
+          "text": "Supreme Court strikes down the amendments; Money Bill issue left open.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "p-arun-jaitley",
+        "i-eci",
+        "i-parliament",
+        "i-finance-ministry",
+        "i-supreme-court",
+        "p-lokesh-batra",
+        "s-electoral-bonds"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Association for Democratic Reforms v. Union of India, judgment of 15 February 2024 (2024 INSC 113)",
+          "outlet": "Supreme Court of India",
+          "date": "2024-02-15",
+          "url": "https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf",
+          "type": "court",
+          "supports": "Constitution Bench judgment: records RBI and ECI objections, strikes down the scheme and amendments, gives disclosure directions, leaves Money Bill and FCRA questions open.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Law Ministry upholds EC concerns on electoral bonds, says they appear genuine",
+          "outlet": "ThePrint",
+          "date": "2018-06-16",
+          "url": "https://theprint.in/governance/law-ministry-upholds-ec-concerns-on-electoral-bonds-says-they-appear-genuine/71249",
+          "type": "news",
+          "supports": "Law Ministry told Finance Ministry the EC concern on the 29C proviso appears genuine; source was an RTI reply obtained by Lokesh Batra.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Parliament approves Finance Bill 2017 in its original form; Lok Sabha rejects amendments by Rajya Sabha",
+          "outlet": "Business Today",
+          "date": "2017-03-30",
+          "url": "https://www.businesstoday.in/amp/latest/economy-politics/story/parliament-finance-bill-2017-rajya-sabha-amendments-lok-sabha-69385-2017-03-30",
+          "type": "news",
+          "supports": "Lok Sabha rejected all five Rajya Sabha amendments, including the donation cap and party-name disclosure; Jaitley said accepting the cap would limit donors.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Election Commission Warned Modi Government: Electoral Bond Will Lead to More Black Money",
+          "outlet": "The Quint",
+          "date": "2018-04-27",
+          "url": "https://www.thequint.com/news/india/modi-government-election-commission-electoral-bonds-political-funding",
+          "type": "news",
+          "supports": "Extracts of the EC three-page letter to the Law Ministry, obtained through RTI: \"retrograde step\", demand to withdraw the proviso, shell-company concern.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf",
+          "caption": "Full text of the 15 February 2024 Constitution Bench judgment striking down the Electoral Bond Scheme.",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "rbi-warned-electoral-bonds-finance-ministry-overruled-2017",
+          "why": "RBI also objected the same year"
+        },
+        {
+          "to": "sc-strikes-down-electoral-bonds-unanimously",
+          "why": "The court case that ended the scheme"
+        },
+        {
+          "to": "fcra-retrospective-amendments-vedanta-donations",
+          "why": "Same pattern: funding law changed via Finance Bill"
+        }
+      ],
+      "tags": [
+        "Finance Act 2017",
+        "Money Bill",
+        "Election Commission",
+        "7.5% cap",
+        "Rajya Sabha"
+      ]
+    },
+    {
+      "id": "fcra-retrospective-amendments-vedanta-donations",
+      "chapter": "bonds-money",
+      "headline": "Court said prima facie BJP, Congress took foreign money. Parliament rewrote law.",
+      "dek": "In March 2014 the Delhi High Court held that donations to both parties from Vedanta's Indian arms were prima facie from a foreign source under the foreign funding law. Parliament then rewrote the definition twice: in 2016 from 2010, and in 2018 back to 1976. The Supreme Court challenge was still pending in its February 2024 judgment.",
+      "dateStart": "2013",
+      "dateEnd": "2024-02",
+      "where": "National",
+      "evidence": "court",
+      "outcome": "pending",
+      "outcomeText": "Challenge to the 2016 and 2018 amendments still undecided; Supreme Court said so in 2024.",
+      "whatHappened": [
+        {
+          "text": "On 28 March 2014 the Delhi High Court held, prima facie, that donations the BJP and Congress took from Sterlite and Sesa Goa were from a foreign source barred by FCRA. It ordered action within six months.",
+          "sources": [
+            "s6",
+            "s2"
+          ]
+        },
+        {
+          "text": "Sterlite and Sesa Goa are Indian firms held over 50% by UK-based Vedanta.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "Both parties appealed to the Supreme Court in June and August 2014. The six months passed with no action. On 29 November 2016 both withdrew their appeals.",
+          "sources": [
+            "s2",
+            "s3",
+            "s7"
+          ]
+        },
+        {
+          "text": "The Finance Act 2016, passed as a Money Bill and assented on 14 May 2016, changed the definition of \"foreign source\" from 26 September 2010. A company within foreign-investment limits would no longer count.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The Finance Bill 2018, passed by the Lok Sabha on 14 March 2018, moved that date back to 5 August 1976. It was notified on 30 March 2018. ADR and E.A.S. Sarma challenged both changes.",
+          "sources": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "On 2 July 2018 the Supreme Court issued notice to the Centre on that challenge. In February 2024 the Constitution Bench noted that the petitions against the 2016 and 2018 amendments were pending and did not decide them.",
+          "sources": [
+            "s4",
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The 2016 proviso says a company is not a \"foreign source\" if its foreign shareholding is within limits set under the Foreign Exchange Management Act. We found no Centre affidavit explaining the 2018 date change in the sources we opened.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "A court held, prima facie, that both big parties took foreign-source money. Parliament then passed Finance Acts that rewrote the rule, and the Supreme Court had not decided their validity as of its February 2024 judgment.",
+      "timeline": [
+        {
+          "date": "2014-03-28",
+          "kind": "verdict",
+          "text": "Delhi High Court: BJP and Congress donations from Vedanta arms prima facie violate FCRA.",
+          "source": "s6"
+        },
+        {
+          "date": "2016-05-14",
+          "kind": "law",
+          "text": "Finance Act 2016 redefines \"foreign source\" from 26 September 2010.",
+          "source": "s1"
+        },
+        {
+          "date": "2016-11-29",
+          "kind": "event",
+          "text": "Both parties withdraw their Supreme Court appeals.",
+          "source": "s3"
+        },
+        {
+          "date": "2018-03-14",
+          "kind": "law",
+          "text": "Lok Sabha passes Finance Bill 2018 moving the date to 1976.",
+          "source": "s1"
+        },
+        {
+          "date": "2018-03-30",
+          "kind": "law",
+          "text": "Finance Act 2018 notified.",
+          "source": "s1"
+        },
+        {
+          "date": "2018-07-02",
+          "kind": "probe",
+          "text": "Supreme Court issues notice on ADR and Sarma challenge.",
+          "source": "s4"
+        },
+        {
+          "date": "2024-02-15",
+          "kind": "verdict",
+          "text": "Constitution Bench notes FCRA challenge pending, does not decide it.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "party-bjp",
+        "party-inc",
+        "c-vedanta",
+        "i-parliament",
+        "i-supreme-court",
+        "i-eci"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Petition against FCRA amendments (WP, April 2018), with annexed Finance Act text and timeline",
+          "outlet": "Association for Democratic Reforms",
+          "date": "2018-04-01",
+          "url": "https://www.adrindia.org/sites/default/files/PIL_against_amendment_to_FCRA_1976_and_2010_April2018.pdf",
+          "type": "investigation",
+          "supports": "Petition quotes the Delhi HC direction, the 2016 proviso, and section 217 of the Finance Act 2018. Petitioners' account; statutory text is quoted.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Hum Saath Saath Hain: Congress, BJP and Vedanta's Sterlite",
+          "outlet": "The Quint",
+          "date": "2018-05-23",
+          "url": "https://www.thequint.com/news/india/sterlite-congress-bjp-fcra-violation-finance-bill-amendments",
+          "type": "news",
+          "supports": "Delhi HC found both parties guilty, six-month lapse in 2014, appeals withdrawn on 29 November 2016, 2018 amendment moved date to 1976.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Retrospective amendment to FCRA challenged in Supreme Court",
+          "outlet": "Bar & Bench",
+          "date": "2018-07-02",
+          "url": "https://www.barandbench.com/news/retrospective-amendment-fcra-sc",
+          "type": "news",
+          "supports": "Reports the 2018 retrospective FCRA amendment is under challenge in the Supreme Court.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "In a win for activists, SC issues notice to Centre on plea challenging foreign political funding",
+          "outlet": "ADR",
+          "date": "2018-07-02",
+          "url": "https://www.adrindia.org/content/win-activists-sc-issues-notice-centre-plea-challenging-foreign-political-funding",
+          "type": "investigation",
+          "supports": "Notice issued 2 July 2018 by CJI Misra, Khanwilkar and Chandrachud on Chhokar and Sarma petition against Finance Act 2016 s.236 and 2018 amendment.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Association for Democratic Reforms v. Union of India, judgment of 15 February 2024 (2024 INSC 113)",
+          "outlet": "Supreme Court of India",
+          "date": "2024-02-15",
+          "url": "https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf",
+          "type": "court",
+          "supports": "Constitution Bench judgment: records RBI and ECI objections, strikes down the scheme and amendments, gives disclosure directions, leaves Money Bill and FCRA questions open.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Association for Democratic Reforms v Union of India, W.P.(C) 131/2013, Delhi High Court judgment of 28 March 2014",
+          "outlet": "Delhi High Court (Indian Kanoon)",
+          "date": "2014-03-28",
+          "url": "https://indiankanoon.org/doc/190292989/",
+          "type": "court",
+          "supports": "Justices Nandrajog and Nath held donations from Sterlite and Sesa prima facie came from a foreign source barred by FCRA; Centre and ECI to act within six months.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Sterlite Protests: Hum Saath Saath Hain, Congress, BJP and Vedanta's Sterlite",
+          "outlet": "The Quint",
+          "date": "2018-05-23",
+          "url": "https://www.thequint.com/news/india/sterlite-congress-bjp-fcra-violation-finance-bill-amendments",
+          "type": "news",
+          "supports": "Timeline of the Supreme Court petitions (June and August 2014), the six-month lapse and the 29 November 2016 withdrawal.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://indiankanoon.org/doc/190292989/",
+          "caption": "Delhi High Court judgment of 28 March 2014 on Vedanta donations to the BJP and Congress under FCRA.",
+          "credit": "Delhi High Court via Indian Kanoon",
+          "sourcePage": "https://indiankanoon.org/doc/190292989/"
+        },
+        {
+          "type": "document",
+          "url": "https://www.adrindia.org/sites/default/files/PIL_against_amendment_to_FCRA_1976_and_2010_April2018.pdf",
+          "caption": "ADR and E.A.S. Sarma petition with the Delhi High Court direction and the 2016 and 2018 amendment text.",
+          "credit": "Association for Democratic Reforms"
+        },
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf",
+          "caption": "Full text of the 15 February 2024 Constitution Bench judgment striking down the Electoral Bond Scheme.",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "c-vedanta",
+          "why": "Donor firm at the centre of the 2014 ruling"
+        },
+        {
+          "to": "election-commission-objection-finance-act-2017-money-bill",
+          "why": "Finance Bill route used again in 2017"
+        }
+      ],
+      "tags": [
+        "FCRA",
+        "Vedanta",
+        "retrospective amendment",
+        "Finance Act 2016",
+        "Finance Act 2018"
+      ]
+    },
+    {
+      "id": "special-bond-windows-ordered-before-state-polls",
+      "chapter": "bonds-money",
+      "headline": "PMO had extra bond sales opened before state polls, outside the rules.",
+      "dek": "RTI files show the PMO asked for an extra sale window before the May 2018 Karnataka election, and officials copied it for five states in November 2018. The scheme allowed extra days only in Lok Sabha election years. In 2022 the rule was amended before Himachal voted.",
+      "dateStart": "2018-03",
+      "dateEnd": "2022-11",
+      "where": "National",
+      "money": {
+        "crore": 184,
+        "label": "About Rs 184 crore of bonds bought in the November 2018 special window"
+      },
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "The Supreme Court struck down the scheme in February 2024, including the 2022 amendment.",
+      "whatHappened": [
+        {
+          "text": "The 2018 scheme allowed four 10-day windows a year, plus 30 extra days only in Lok Sabha election years. In April 2018 a deputy director noted assembly-poll windows \"may not be in consonance\" with the notification.",
+          "sources": [
+            "s1",
+            "s21"
+          ]
+        },
+        {
+          "text": "The PMO then asked for an extra window. Secretary S.C. Garg reversed his earlier objection and Jaitley approved a 1 to 10 May 2018 \"exception\", days before Karnataka voted.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 22 October 2018 officials proposed another special window, citing the May precedent. It ran in November 2018, before polls in Chhattisgarh, Madhya Pradesh, Mizoram, Rajasthan and Telangana, and about Rs 184 crore of bonds were bought.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Rs 20 crore of bonds reached SBI Delhi on 23 May 2018, past their 15-day life. The ministry let SBI honour them. BJP filings show it got Rs 10 crore of that; the rest went to the PM relief fund.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "On 7 November 2022, five days before Himachal Pradesh voted, the government amended the scheme to add 15 extra sale days in years of state assembly elections. The Supreme Court struck the scheme down in February 2024.",
+          "sources": [
+            "s4",
+            "s22"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Finance Ministry told HuffPost India its decisions were taken \"in good faith\" and declined detailed answers. The PMO did not respond to questions. Ministry notes called the May 2018 window an \"exception\".",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "An official note said the window \"may not be in consonance\" with the notification. The window was opened anyway on the PMO's request, then repeated. The 2022 amendment that followed fell with the scheme in 2024.",
+      "timeline": [
+        {
+          "date": "2018-04-11",
+          "kind": "report",
+          "text": "Official notes assembly-poll window \"may not be in consonance\" with rules.",
+          "source": "s1"
+        },
+        {
+          "date": "2018-05-01",
+          "kind": "law",
+          "text": "Special 10-day sale window opens before Karnataka election.",
+          "source": "s1"
+        },
+        {
+          "date": "2018-05-23",
+          "kind": "contract",
+          "text": "Expired bonds worth Rs 20 crore presented at SBI Delhi.",
+          "source": "s2"
+        },
+        {
+          "date": "2018-10-22",
+          "kind": "report",
+          "text": "Officials propose second special window, citing May precedent.",
+          "source": "s1"
+        },
+        {
+          "date": "2018-11",
+          "kind": "law",
+          "text": "November window opens before five state elections.",
+          "source": "s1"
+        },
+        {
+          "date": "2019-11-20",
+          "kind": "report",
+          "text": "HuffPost India publishes RTI-based report on the PMO request.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-11-07",
+          "kind": "law",
+          "text": "Scheme amended: 15 extra sale days in state election years.",
+          "source": "s4"
+        },
+        {
+          "date": "2025-03-05",
+          "kind": "report",
+          "text": "Reporters' Collective links Rs 10 crore of expired bonds to BJP.",
+          "source": "s20"
+        }
+      ],
+      "people": [
+        "i-pmo",
+        "i-finance-ministry",
+        "p-arun-jaitley",
+        "p-sc-garg",
+        "p-lokesh-batra",
+        "party-bjp",
+        "i-sbi",
+        "s-electoral-bonds"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Modi PMO Ordered Illegal Bond Sale Before Vital State Polls (HuffPost India, Nitin Sethi)",
+          "outlet": "The Reporters' Collective (HuffPost India republication)",
+          "date": "2019-11-20",
+          "url": "https://www.reporters-collective.in/stories/modi-pmo-ordered-illegal-bond-sale-before-vital-state-polls",
+          "type": "investigation",
+          "supports": "RTI files show PMO request, officials' April 2018 doubts, the May exception, the November 2018 window and Rs 184 crore sold.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Govt Made SBI Accept Expired Electoral Bonds Sold In Illegal Window (HuffPost India)",
+          "outlet": "The Reporters' Collective (HuffPost India republication)",
+          "date": "2019-11-22",
+          "url": "https://reporters-collective.in/stories/govt-made-sbi-accept-expired-electoral-bonds-sold-in-illegal-window",
+          "type": "investigation",
+          "supports": "Ministry let SBI redeem Rs 20 crore of lapsed bonds from the May 2018 window; recipient party was not named in 2019.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Modi govt allowed BJP to illegally encash expired bonds",
+          "outlet": "The Reporters' Collective",
+          "date": "2024-03-18",
+          "url": "https://www.reporters-collective.in/trc/modi-govt-allowed-bjp-to-illegally-encash-expired-bonds",
+          "type": "investigation",
+          "supports": "Matches the Rs 10 crore redeemed in May 2018 to BJP's own disclosures published by the ECI.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Modi government violated rules to allow sale of electoral bonds, RTI reply shows",
+          "outlet": "Newslaundry",
+          "date": "2022-11-30",
+          "url": "https://www.newslaundry.com/2022/11/30/modi-government-violated-rules-to-allow-sale-of-electoral-bonds-rti-reply-shows",
+          "type": "news",
+          "supports": "Finance Ministry document shows extra windows in March, May, November 2018; 7 November 2022 amendment added 15 days for state election years.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Association for Democratic Reforms v. Union of India, judgment of 15 February 2024 (2024 INSC 113)",
+          "outlet": "Supreme Court of India",
+          "date": "2024-02-15",
+          "url": "https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf",
+          "type": "court",
+          "supports": "Constitution Bench judgment: records RBI and ECI objections, strikes down the scheme and amendments, gives disclosure directions, leaves Money Bill and FCRA questions open.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Modi Gov't Allowed BJP to Illegally Encash Expired Electoral Bonds",
+          "outlet": "The Reporters' Collective",
+          "date": "2025-03-05",
+          "url": "https://www.reporters-collective.in/trc/modi-govt-allowed-bjp-to-illegally-encash-expired-bonds",
+          "type": "news",
+          "supports": "Rs 10 crore of expired bonds redeemed to BJP, matching its ECI disclosures; publish date 5 March 2025.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        },
+        {
+          "id": "s21",
+          "title": "Modi government violated rules to allow sale of electoral bonds, RTI reply shows",
+          "outlet": "Newslaundry",
+          "date": "2022-11-30",
+          "url": "https://www.newslaundry.com/2022/11/30/modi-government-violated-rules-to-allow-sale-of-electoral-bonds-rti-reply-shows",
+          "type": "news",
+          "supports": "Ministry RTI document on the March, May and November 2018 windows and the 7 November 2022 amendment.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s22",
+          "title": "Association for Democratic Reforms v. Union of India, judgment of 15 February 2024",
+          "outlet": "Supreme Court of India",
+          "date": "2024-02-15",
+          "url": "https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf",
+          "type": "court",
+          "supports": "Scheme and its amendments struck down as unconstitutional.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.reporters-collective.in/stories/modi-pmo-ordered-illegal-bond-sale-before-vital-state-polls",
+          "caption": "HuffPost India report on the PMO-ordered special sale windows, with the RTI file notes.",
+          "credit": "The Reporters' Collective / HuffPost India"
+        },
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf",
+          "caption": "Full text of the 15 February 2024 Supreme Court judgment that struck down the 2018 scheme and its amendments.",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "rbi-warned-electoral-bonds-finance-ministry-overruled-2017",
+          "why": "Earlier rule-bending on the same scheme"
+        },
+        {
+          "to": "p-arun-jaitley",
+          "why": "Approved both special windows"
+        },
+        {
+          "to": "i-pmo",
+          "why": "Requested the May 2018 window"
+        }
+      ],
+      "tags": [
+        "electoral bonds",
+        "PMO",
+        "special window",
+        "Karnataka 2018",
+        "RTI"
+      ]
+    },
+    {
+      "id": "bonds-secrecy-claim-no-donor-asked",
+      "chapter": "bonds-money",
+      "headline": "Govt said donors wanted secrecy. Its RTI reply says no donor asked.",
+      "dek": "Ministers defended anonymous bonds by saying donors feared retribution and wanted secrecy. On 4 November 2019 the Finance Ministry's RTI reply said it had received no communication from any donor. The Reporters' Collective reads RTI documents as showing SBI kept a code that tied each bond to buyer and party.",
+      "dateStart": "2017",
+      "dateEnd": "2024-03",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "struck-down",
+      "outcomeText": "Supreme Court struck the secrecy provisions down in February 2024; SBI released the bond numbers.",
+      "whatHappened": [
+        {
+          "text": "In 2017 Arun Jaitley said donors had expressed reluctance to give by cheque or other transparent means. BJP leaders kept repeating that donors feared retribution. Piyush Goyal said so again in November 2019.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "An RTI application of July 2017 asked for any donor request for secrecy. After a Central Information Commission appeal, the ministry replied on 4 November 2019: \"No representation or petition or communication has been received from the donors.\"",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Files from Lokesh Batra's RTI, reported by HuffPost India, show SBI told the ministry on 16 January 2018 that bonds \"will necessarily need a serial number\".",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The reporters read the file as showing SBI used the code to track who bought how many bonds, and for which party.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The ministry said in April 2018 that the number \"is not being used nor can be used to track the donation or the buyer.\"",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The scheme itself said buyer details could be disclosed to a court or after a law enforcement agency registered a criminal case. SBI kept purchase records and redemption slips in separate sealed silos.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 21 March 2024 SBI chairman Dinesh Kumar Khara told the Supreme Court the bank had given the ECI everything it held, including bond numbers. It withheld only full party account numbers and KYC details.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Moneylife reported Batra's file notings showing \"several requests were made to keep names of donors a secret\". The Central Information Commission later ordered disclosure of donors who sought anonymity.",
+          "sources": [
+            "s21"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Jaitley and BJP leaders argued that anonymity protected donors from political retribution. Piyush Goyal repeated the retribution argument in November 2019.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "The government says its secrecy reason had no donor request behind it, per its RTI reply. File notings reported by Moneylife say requests were made. The reporters say SBI kept a code linking buyer to party, and the government disputes that.",
+      "timeline": [
+        {
+          "date": "2017",
+          "kind": "statement",
+          "text": "Jaitley says donors are reluctant to give by cheque.",
+          "source": "s1"
+        },
+        {
+          "date": "2018-01-16",
+          "kind": "report",
+          "text": "SBI tells ministry bonds will need a serial number.",
+          "source": "s2"
+        },
+        {
+          "date": "2019-11-04",
+          "kind": "denial",
+          "text": "Ministry admits in RTI reply that no donor asked for secrecy.",
+          "source": "s1"
+        },
+        {
+          "date": "2019-11-21",
+          "kind": "report",
+          "text": "HuffPost India reports SBI tracked bond numbers to parties.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-03-11",
+          "kind": "verdict",
+          "text": "Supreme Court notes SBI holds donor and redemption details in silos.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-03-21",
+          "kind": "statement",
+          "text": "SBI chairman affidavit: bond numbers handed to ECI.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-arun-jaitley",
+        "p-lokesh-batra",
+        "p-dinesh-khara",
+        "i-sbi",
+        "i-finance-ministry",
+        "s-electoral-bonds",
+        "i-supreme-court"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Electoral Bonds: Govt Admits It Lied That Donors Asked For Secrecy (HuffPost India)",
+          "outlet": "The Reporters' Collective (HuffPost India republication)",
+          "date": "2019-11-23",
+          "url": "https://www.reporters-collective.in/stories/electoral-bonds-govt-admits-it-lied-that-donors-asked-for-secrecy",
+          "type": "investigation",
+          "supports": "RTI reply of 4 November 2019: no donor communication received. Jaitley and Goyal had cited donor reluctance. \"Lied\" is the outlet's framing.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Electoral Bonds Are Traceable: Documents Nail Govt Lies On Anonymity (HuffPost India)",
+          "outlet": "The Reporters' Collective (HuffPost India republication)",
+          "date": "2019-11-21",
+          "url": "https://www.reporters-collective.in/stories/electoral-bonds-are-traceable-documents-nail-govt-lies-on-anonymity",
+          "type": "investigation",
+          "supports": "RTI notes show SBI said bonds need serial numbers and used the code to track buyers and recipient parties, with ministry approval.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "State Bank of India v. Association for Democratic Reforms, order of 11 March 2024 (2024 INSC 195)",
+          "outlet": "Supreme Court of India",
+          "date": "2024-03-11",
+          "url": "https://api.sci.gov.in/supremecourt/2024/11178/11178_2024_1_305_51365_Judgement_11-Mar-2024.pdf",
+          "type": "court",
+          "supports": "Records clause 7(4) disclosure to courts and law enforcement, SBI SOP, sealed-cover silos, and the unique number printed on each bond.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "All electoral bond details, including bond numbers, disclosed to ECI: SBI chairman files compliance affidavit",
+          "outlet": "LiveLaw",
+          "date": "2024-03-21",
+          "url": "https://www.livelaw.in/top-stories/all-electoral-bond-details-including-bond-numbers-disclosed-to-eci-sbi-chairman-files-compliance-affidavit-in-supreme-court-253033",
+          "type": "news",
+          "supports": "Khara affidavit: all details including bond numbers given to ECI; only full account numbers and KYC withheld.",
+          "checked": true
+        },
+        {
+          "id": "s21",
+          "title": "Electoral Bonds: File Notings Reveal Requests to Keep Donor Names Secret",
+          "outlet": "Moneylife",
+          "date": "2020-01",
+          "url": "https://www.moneylife.in/article/electoral-bonds-file-notings-reveal-requests-to-keep-donor-names-secret/59121.html",
+          "type": "news",
+          "supports": "File notings showing requests to keep donor names secret (read via Wayback).",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2024/11178/11178_2024_1_305_51365_Judgement_11-Mar-2024.pdf",
+          "caption": "Supreme Court order of 11 March 2024 recording how SBI held donor and redemption data in separate sealed silos.",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "sbi-asked-till-june-30-court-gave-one-day",
+          "why": "The fight to get the bond numbers released"
+        },
+        {
+          "to": "sc-strikes-down-electoral-bonds-unanimously",
+          "why": "The ruling on secrecy"
+        }
+      ],
+      "tags": [
+        "electoral bonds",
+        "anonymity",
+        "SBI",
+        "RTI",
+        "alphanumeric number"
+      ]
+    },
+    {
+      "id": "sc-strikes-down-electoral-bonds-unanimously",
+      "chapter": "bonds-money",
+      "headline": "Supreme Court strikes bonds down 5-0: voters have a right to know.",
+      "dek": "On 15 February 2024 a five-judge Constitution Bench held the Electoral Bond Scheme and the 2017 law changes unconstitutional. It ordered SBI to stop issuing bonds and disclose who bought them and which party cashed them.",
+      "dateStart": "2017-10",
+      "dateEnd": "2024-02-15",
+      "where": "National",
+      "money": {
+        "crore": 12769.09,
+        "label": "Rs 12,769.09 crore of bonds cashed by parties, 12 April 2019 to 24 January 2024 (ECI list)"
+      },
+      "evidence": "court",
+      "outcome": "struck-down",
+      "outcomeText": "Scheme and amendments struck down unanimously on 15 February 2024.",
+      "whatHappened": [
+        {
+          "text": "ADR filed the lead petition in 2017. On 12 April 2019 the Court asked parties to give the ECI sealed-cover details of donors and bonds. The case reached a five-judge Constitution Bench in October 2023.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 15 February 2024 the bench led by CJI D.Y. Chandrachud, with Justices Gavai, Pardiwala and Misra, struck the scheme down. Justice Sanjiv Khanna wrote a separate concurring opinion. It was unanimous.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The Court held the scheme, the proviso to section 29C of the RP Act, section 182(3) of the Companies Act and section 13A(b) of the Income Tax Act violated Article 19(1)(a), voters' right to information.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "It held that deleting the cap on corporate donations was arbitrary under Article 14. Unlimited corporate giving let loss-making companies contribute as freely as profitable ones. It said quid pro quo arrangements are possible.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "It ordered SBI to stop issuing bonds and give the ECI purchase and encashment details from 12 April 2019 by 6 March. The ECI was to publish them by 13 March. Valid unencashed bonds were to be refunded.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The Court did not decide whether passing the Finance Act 2017 as a Money Bill was valid, which sits with a seven-judge bench, or the pending challenge to the FCRA amendments.",
+          "sources": [
+            "s1"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Amit Shah said bonds were not black money because each contribution appears in the donor company's balance sheet. Narendra Modi told ANI in April 2024 that \"everyone will regret\" scrapping the scheme, which he said left a money trail.",
+        "sources": [
+          "s3",
+          "s4"
+        ]
+      },
+      "verdict": "Five judges agreed that secret party funding denies voters information they need. The scheme ran for six years first.",
+      "timeline": [
+        {
+          "date": "2018-01-02",
+          "kind": "law",
+          "text": "Electoral Bond Scheme 2018 notified.",
+          "source": "s1"
+        },
+        {
+          "date": "2019-04-12",
+          "kind": "verdict",
+          "text": "Interim order: parties to give ECI sealed-cover bond details.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-10-31",
+          "kind": "event",
+          "text": "Petitions referred to a five-judge Constitution Bench.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-02-15",
+          "kind": "verdict",
+          "text": "Constitution Bench strikes down scheme and amendments unanimously.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-03-14",
+          "kind": "report",
+          "text": "ECI publishes SBI bond data: Rs 12,769 crore cashed since April 2019.",
+          "source": "s6"
+        },
+        {
+          "date": "2024-03-15",
+          "kind": "statement",
+          "text": "Shah says bonds were not black money.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-04",
+          "kind": "statement",
+          "text": "Modi tells ANI everyone will regret scrapping bonds.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-dy-chandrachud",
+        "i-supreme-court",
+        "i-sbi",
+        "i-eci",
+        "p-amit-shah",
+        "p-narendra-modi",
+        "i-adr",
+        "s-electoral-bonds"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Association for Democratic Reforms v. Union of India, judgment of 15 February 2024 (2024 INSC 113)",
+          "outlet": "Supreme Court of India",
+          "date": "2024-02-15",
+          "url": "https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf",
+          "type": "court",
+          "supports": "Constitution Bench judgment: records RBI and ECI objections, strikes down the scheme and amendments, gives disclosure directions, leaves Money Bill and FCRA questions open.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Electoral Bonds Constitution Bench: Judgement Summary",
+          "outlet": "Supreme Court Observer",
+          "date": "2024-02-15",
+          "url": "https://www.scobserver.in/reports/electoral-bonds-constitution-bench-judgement-summary/",
+          "type": "news",
+          "supports": "Bench composition, holdings on right to information, quid pro quo, and the directions to SBI and ECI.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Electoral bonds not black money, what is the ruckus about: Amit Shah",
+          "outlet": "The Tribune",
+          "date": "2024-03-15",
+          "url": "https://www.tribuneindia.com/news/india/electoral-bonds-not-black-money-whats-the-ruckus-about-asks-amit-shah-600883",
+          "type": "news",
+          "supports": "Shah defended bonds as ending black money and cited party totals on 15 March 2024.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "\"Everyone will regret it,\" says PM Narendra Modi on scrapping of electoral bonds scheme",
+          "outlet": "Scroll",
+          "date": "2024-04-16",
+          "url": "https://scroll.in/latest/1066682/scroll_in",
+          "type": "news",
+          "supports": "Modi told ANI in April 2024 that scrapping bonds would be regretted and that bonds created a money trail.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Electoral bonds data: Future Gaming tops donor list, BJP tops donee",
+          "outlet": "BOOM",
+          "date": "2024-03-15",
+          "url": "https://www.boomlive.in/boom-reports/electoral-bonds-data-future-gaming-tops-donor-list-bjp-tops-donee-24621",
+          "type": "factcheck",
+          "supports": "SBI data: Rs 12,155 crore of bonds bought and Rs 12,769 crore cashed between April 2019 and early 2024.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Disclosure of Electoral Bonds: SBI purchase and redemption lists (submitted 21 March 2024)",
+          "outlet": "Election Commission of India",
+          "date": "2024-03-21",
+          "url": "https://www.eci.gov.in/disclosure-of-electoral-bonds",
+          "type": "govt",
+          "supports": "Redemption list: Rs 12,769.09 crore cashed by parties from 12 April 2019 to 24 January 2024; purchase list: Rs 12,155.51 crore bought, 12 April 2019 to 11 January 2024, in 18,871 bonds.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf",
+          "caption": "Full text of the 15 February 2024 Constitution Bench judgment striking down the Electoral Bond Scheme.",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "rbi-warned-electoral-bonds-finance-ministry-overruled-2017",
+          "why": "The RBI had warned seven years earlier"
+        },
+        {
+          "to": "sbi-asked-till-june-30-court-gave-one-day",
+          "why": "What happened when SBI had to disclose"
+        },
+        {
+          "to": "bjp-half-of-bond-money-pre-2019-buyers-unnamed",
+          "why": "What the disclosed data showed"
+        }
+      ],
+      "tags": [
+        "Supreme Court",
+        "electoral bonds",
+        "Article 19(1)(a)",
+        "Constitution Bench",
+        "2024"
+      ]
+    },
+    {
+      "id": "sbi-asked-till-june-30-court-gave-one-day",
+      "chapter": "bonds-money",
+      "headline": "SBI sought till 30 June. The court gave it a day.",
+      "dek": "The Supreme Court gave SBI until 6 March 2024 to hand over bond data. On 4 March the bank asked for time until 30 June. The Court refused on 11 March, then had to order the bond numbers separately.",
+      "dateStart": "2024-03-04",
+      "dateEnd": "2024-03-21",
+      "where": "National",
+      "evidence": "court",
+      "outcome": "partial-action",
+      "outcomeText": "Disclosure forced in March 2024; buyers of pre-April 2019 bonds still unnamed.",
+      "whatHappened": [
+        {
+          "text": "The 15 February judgment gave SBI until 6 March 2024 to give the ECI purchase and encashment details from 12 April 2019. SBI filed its application on 4 March, two days before the deadline, seeking time until 30 June.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "SBI said decoding was complex: two silos, no digital buyer records, 22,217 bonds. ADR and CPI(M) filed contempt petitions. Opposition parties and activists noted the data would stay hidden until the election ended.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On 11 March the Court dismissed the plea. It said SBI's own filing showed the information was readily available, ordered disclosure by close of business 12 March, and warned that it would proceed for contempt if SBI failed.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "SBI gave the data on 12 March and the ECI published it. The files lacked each bond's unique alphanumeric number, so donors could not be matched to parties. On 15 March the Court asked why.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 18 March the Court told SBI not to be selective and ordered all details, including bond numbers, by 21 March. SBI's chairman filed an affidavit on 21 March saying everything held, including the numbers, had gone to the ECI.",
+          "sources": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "text": "Newslaundry counted 9,159 bonds worth Rs 4,002 crore that were missing from the buyer list, while ECI uploaded party data on 17 March. Buyer names for those early bonds stayed unpublished.",
+          "sources": [
+            "s21",
+            "s20"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "SBI argued through Harish Salve that it had construed the order as requiring it to match donors to recipients, a time-consuming exercise across two silos. It said disclosure of each silo alone could be done in three weeks.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "The bank asked for time until 30 June. The Court refused and set one day. Opposition parties and activists said the delay would keep the data hidden until the election. A second order then required the bond numbers that link donors to parties.",
+      "timeline": [
+        {
+          "date": "2024-03-04",
+          "kind": "statement",
+          "text": "SBI asks Supreme Court for time until 30 June.",
+          "source": "s2"
+        },
+        {
+          "date": "2024-03-06",
+          "kind": "event",
+          "text": "Court-set deadline for SBI to give data to ECI passes.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-03-11",
+          "kind": "verdict",
+          "text": "Court dismisses SBI plea; disclosure ordered by 12 March.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-03-12",
+          "kind": "event",
+          "text": "SBI hands data to the ECI.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-03-15",
+          "kind": "probe",
+          "text": "Court notices missing bond numbers, issues notice to SBI.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-03-18",
+          "kind": "verdict",
+          "text": "Court orders SBI to disclose all details including bond numbers.",
+          "source": "s5"
+        },
+        {
+          "date": "2024-03-21",
+          "kind": "statement",
+          "text": "SBI chairman files compliance affidavit; ECI gets bond numbers.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "i-sbi",
+        "p-dinesh-khara",
+        "i-supreme-court",
+        "i-eci",
+        "p-dy-chandrachud",
+        "i-adr"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "State Bank of India v. Association for Democratic Reforms, order of 11 March 2024 (2024 INSC 195)",
+          "outlet": "Supreme Court of India",
+          "date": "2024-03-11",
+          "url": "https://api.sci.gov.in/supremecourt/2024/11178/11178_2024_1_305_51365_Judgement_11-Mar-2024.pdf",
+          "type": "court",
+          "supports": "Records SBI's 30 June request, its silo and 22,217-bond arguments, the dismissal, the 12 and 15 March deadlines and contempt warning.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Electoral bonds: SBI seeks more time, what happens next",
+          "outlet": "The Quint",
+          "date": "2024-03-11",
+          "url": "https://www.thequint.com/explainers/electoral-bonds-sbi-more-time-to-reveal-data-supreme-court-verdict-bjp-narendra-modi-government",
+          "type": "news",
+          "supports": "SBI filed on 4 March seeking till 30 June; opposition and activists said the data would stay hidden until the election ended.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Electoral Bonds: Supreme Court takes note of missing information in data submitted by SBI",
+          "outlet": "Supreme Court Observer",
+          "date": "2024-03-15",
+          "url": "https://www.scobserver.in/reports/electoral-bonds-supreme-court-takes-note-of-missing-information-in-data-submitted-by-state-bank-of-india/",
+          "type": "news",
+          "supports": "15 March hearing: bond numbers missing from SBI data; notice to SBI; SBI submitted on 12 March.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "All electoral bond details, including bond numbers, disclosed to ECI: SBI chairman files compliance affidavit",
+          "outlet": "LiveLaw",
+          "date": "2024-03-21",
+          "url": "https://www.livelaw.in/top-stories/all-electoral-bond-details-including-bond-numbers-disclosed-to-eci-sbi-chairman-files-compliance-affidavit-in-supreme-court-253033",
+          "type": "news",
+          "supports": "Affidavit of Dinesh Kumar Khara, 21 March 2024: all details including bond numbers given to ECI.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "SC orders SBI to disclose unique codes, all other electoral bond details by March 21",
+          "outlet": "Scroll",
+          "date": "2024-03-18",
+          "url": "https://scroll.in/latest/1065349/supreme-court-orders-sbi-to-disclose-all-electoral-bond-details-by-march-21",
+          "type": "news",
+          "supports": "Headline reports the 18 March order requiring unique codes and all other details by 21 March.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Election Commission uploads electoral bonds data received from political parties",
+          "outlet": "Scroll (PTI)",
+          "date": "2024-03-17",
+          "url": "https://scroll.in/latest/1065309/scroll_in",
+          "type": "news",
+          "supports": "ECI uploaded sealed-cover party data on Sunday 17 March 2024; these are party-side records, not buyer names.",
+          "checked": true
+        },
+        {
+          "id": "s21",
+          "title": "Where is the data for electoral bonds worth over Rs 4,002 crore?",
+          "outlet": "Newslaundry",
+          "date": "2024-03-15",
+          "url": "https://www.newslaundry.com/2024/03/15/where-is-the-data-for-electoral-bonds-worth-over-rs-4002-crore",
+          "type": "news",
+          "supports": "Buyer list left out 9,159 bonds worth Rs 4,002 crore, linked to SBI calculations.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2024/11178/11178_2024_1_305_51365_Judgement_11-Mar-2024.pdf",
+          "caption": "The 11 March 2024 order rejecting SBI's request for time until 30 June.",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "bonds-secrecy-claim-no-donor-asked",
+          "why": "Why the numbers mattered"
+        },
+        {
+          "to": "sc-strikes-down-electoral-bonds-unanimously",
+          "why": "The judgment SBI was ordered to comply with"
+        }
+      ],
+      "tags": [
+        "SBI",
+        "contempt",
+        "Supreme Court",
+        "30 June",
+        "bond numbers"
+      ]
+    },
+    {
+      "id": "bjp-half-of-bond-money-pre-2019-buyers-unnamed",
+      "chapter": "bonds-money",
+      "headline": "BJP got nearly half the bonds. Rs 4,002 crore of buyers unnamed.",
+      "dek": "SBI and ECI data released in March 2024 show the BJP cashed Rs 6,060.51 crore of bonds from April 2019, 47.5% of the total. The Lok Sabha was told Rs 16,518 crore of bonds were sold in all. The Court ordered disclosure only from 12 April 2019, so buyers of about Rs 4,002 crore of earlier bonds stay unnamed, by Newslaundry's count.",
+      "dateStart": "2018-03",
+      "dateEnd": "2024-03",
+      "where": "National",
+      "money": {
+        "crore": 6060.51,
+        "label": "Rs 6,060.51 crore of bonds cashed by BJP, April 2019 to January 2024"
+      },
+      "evidence": "official-data",
+      "outcome": "partial-action",
+      "outcomeText": "Post-April 2019 buyer data is public; buyers of about Rs 4,002 crore are not.",
+      "whatHappened": [
+        {
+          "text": "The first sale in March 2018 saw about Rs 222 crore of bonds bought. HuffPost India reported, citing ADR, that the BJP received 95% of that first tranche.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "From 12 April 2019 to January 2024, Rs 12,155.51 crore of bonds were bought and Rs 12,769.09 crore cashed. The BJP cashed Rs 6,060.51 crore (47.5%), TMC Rs 1,609.53 crore, Congress Rs 1,421.87 crore, BRS Rs 1,214.71 crore.",
+          "sources": [
+            "s9",
+            "s2"
+          ]
+        },
+        {
+          "text": "Next came BJD Rs 775.50 crore, DMK Rs 645 crore, YSRCP Rs 337 crore, TDP Rs 218.88 crore and Shiv Sena Rs 159.38 crore, per the ECI redemption list.",
+          "sources": [
+            "s9"
+          ]
+        },
+        {
+          "text": "The biggest buyers by name were Future Gaming (Rs 1,368 crore), Megha Engineering (Rs 966 crore), Qwik Supply Chain (Rs 410 crore), Vedanta (about Rs 400 crore) and Haldia Energy (Rs 377 crore).",
+          "sources": [
+            "s9",
+            "s2"
+          ]
+        },
+        {
+          "text": "By purchase month, the BJP topped 13 of 22 sale windows, regional parties eight and Congress one (October 2023), Across all phases from March 2018, Newslaundry's SBI-based count shows the BJP cashing Rs 8,252 crore of Rs 16,492 crore.",
+          "sources": [
+            "s9",
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "text": "On 15 March 2024 Amit Shah said the BJP got about Rs 6,000 crore of Rs 20,000 crore in bonds, against 242 opposition MPs to the BJP's 303. Newslaundry found both totals did not match SBI data.",
+          "sources": [
+            "s5",
+            "s6"
+          ]
+        },
+        {
+          "text": "Factly's fact-check of Shah's figures found the BJP received little more than half of Rs 16,492 crore.",
+          "sources": [
+            "s21"
+          ]
+        },
+        {
+          "text": "The Lok Sabha was told on 5 February 2024 that bonds worth about Rs 16,518 crore were sold. ECI's buyer list covers Rs 12,155.51 crore, leaving about Rs 4,362 crore. Newslaundry's gap: Rs 4,002 crore, on a different basis.",
+          "sources": [
+            "s10",
+            "s9",
+            "s5",
+            "s8"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Shah said the BJP got Rs 6,000 crore with 303 MPs while other parties together got about Rs 14,000 crore with 242 MPs.",
+        "sources": [
+          "s6"
+        ]
+      },
+      "mediaSpin": {
+        "who": "Amit Shah, India Today Conclave, 15 March 2024",
+        "claim": "Out of Rs 20,000 crore in bonds the BJP got about Rs 6,000 crore and opposition parties the remaining Rs 14,000 crore.",
+        "reality": "SBI data show about Rs 16,492 crore cashed between March 2018 and January 2024, with the BJP at about Rs 8,252 crore, roughly half. The Lok Sabha was told on 5 February 2024 that Rs 16,518 crore were sold in all.",
+        "sources": [
+          "s5",
+          "s10"
+        ]
+      },
+      "verdict": "The BJP cashed nearly half of the redeemed bonds. Amit Shah's Rs 20,000 crore total was far above the Rs 16,518 crore the government told the Lok Sabha.",
+      "timeline": [
+        {
+          "date": "2018-03",
+          "kind": "donation",
+          "text": "First sale: about Rs 222 crore bought, 95% to BJP.",
+          "source": "s1"
+        },
+        {
+          "date": "2019-04-12",
+          "kind": "verdict",
+          "text": "Court interim order sets the date from which SBI must later disclose.",
+          "source": "s7"
+        },
+        {
+          "date": "2024-02-05",
+          "kind": "report",
+          "text": "Lok Sabha told bonds worth about Rs 16,518 crore were sold in 30 phases.",
+          "source": "s10"
+        },
+        {
+          "date": "2024-03-12",
+          "kind": "report",
+          "text": "SBI hands bond data to the ECI.",
+          "source": "s8"
+        },
+        {
+          "date": "2024-03-14",
+          "kind": "report",
+          "text": "ECI publishes SBI lists; BJP cashed Rs 6,060.51 crore of Rs 12,769 crore.",
+          "source": "s9"
+        },
+        {
+          "date": "2024-03-15",
+          "kind": "statement",
+          "text": "Shah says BJP got Rs 6,000 crore of Rs 20,000 crore.",
+          "source": "s6"
+        },
+        {
+          "date": "2024-03-17",
+          "kind": "report",
+          "text": "ECI uploads party sealed-cover data received from parties.",
+          "source": "s20"
+        }
+      ],
+      "people": [
+        "party-bjp",
+        "party-tmc",
+        "party-inc",
+        "party-brs",
+        "party-bjd",
+        "party-dmk",
+        "p-amit-shah",
+        "i-sbi",
+        "i-eci",
+        "c-megha-engineering",
+        "s-electoral-bonds"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Electoral Bonds: Seeking Secretive Funds, Modi Govt Overruled RBI (HuffPost India)",
+          "outlet": "The Reporters' Collective (HuffPost India republication)",
+          "date": "2019-11-18",
+          "url": "https://www.reporters-collective.in/stories/electoral-bonds-seeking-secretive-funds-modi-govt-overruled-rbi",
+          "type": "investigation",
+          "supports": "Reports about Rs 222 crore bought in the first sale, 95% to BJP per ADR.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Electoral bonds data: Future Gaming tops donor list, BJP tops donee",
+          "outlet": "BOOM",
+          "date": "2024-03-15",
+          "url": "https://www.boomlive.in/boom-reports/electoral-bonds-data-future-gaming-tops-donor-list-bjp-tops-donee-24621",
+          "type": "factcheck",
+          "supports": "Totals bought and cashed, BJP over Rs 6,060 crore and 47%, top donor amounts, and the missing unique numbers.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Party time: of 22 phases of electoral bonds, regional parties top in 8, Congress only in 1",
+          "outlet": "Newslaundry",
+          "date": "2024-03-16",
+          "url": "https://www.newslaundry.com/2024/03/16/party-time-of-22-phases-of-electoral-bonds-regional-parties-top-in-8-cong-only-in-1",
+          "type": "news",
+          "supports": "BJP topped 13 of 22 phases, regional parties eight, Congress one (October 2023).",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Home Minister Amit Shah cited wrong data to underplay BJP's share of electoral bonds",
+          "outlet": "Newslaundry",
+          "date": "2024-03-16",
+          "url": "https://www.newslaundry.com/2024/03/16/2024/03/16/home-minister-amit-shah-cited-wrong-data-to-underplay-bjps-share-of-electoral-bonds",
+          "type": "factcheck",
+          "supports": "SBI-based totals: Rs 16,492 crore redeemed, BJP Rs 8,252 crore; Shah's figures; Rs 4,002 crore of buyers undisclosed.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Electoral bonds not black money, what is the ruckus about: Amit Shah",
+          "outlet": "The Tribune",
+          "date": "2024-03-15",
+          "url": "https://www.tribuneindia.com/news/india/electoral-bonds-not-black-money-whats-the-ruckus-about-asks-amit-shah-600883",
+          "type": "news",
+          "supports": "Shah's party figures, the 303 versus 242 MPs argument, and his defence of bonds.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Association for Democratic Reforms v. Union of India, judgment of 15 February 2024 (2024 INSC 113)",
+          "outlet": "Supreme Court of India",
+          "date": "2024-02-15",
+          "url": "https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf",
+          "type": "court",
+          "supports": "Constitution Bench judgment: records RBI and ECI objections, strikes down the scheme and amendments, gives disclosure directions, leaves Money Bill and FCRA questions open.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Electoral Bonds: Supreme Court takes note of missing information in data submitted by SBI",
+          "outlet": "Supreme Court Observer",
+          "date": "2024-03-15",
+          "url": "https://www.scobserver.in/reports/electoral-bonds-supreme-court-takes-note-of-missing-information-in-data-submitted-by-state-bank-of-india/",
+          "type": "news",
+          "supports": "Sealed-cover data covers 2 January 2018 to 11 April 2019; SBI data covers 12 April 2019 onward; ECI to publish sealed-cover data by 17 March.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Disclosure of Electoral Bonds: SBI purchase and redemption lists (submitted 21 March 2024)",
+          "outlet": "Election Commission of India",
+          "date": "2024-03-21",
+          "url": "https://www.eci.gov.in/disclosure-of-electoral-bonds",
+          "type": "govt",
+          "supports": "SBI redemption list: BJP Rs 6,060.51 crore of Rs 12,769.09 crore (47.5 percent), TMC 1,609.53, Congress 1,421.87, BRS 1,214.71, BJD 775.50, DMK 639, YSRCP 337, TDP 218.88, Shiv Sena 159.38. Purchase list: Rs 12,155.51 crore, 18,871 bonds, 12 April 2019 to 11 January 2024.",
+          "checked": true
+        },
+        {
+          "id": "s10",
+          "title": "Lok Sabha Unstarred Question 319: Electoral Bond Scheme (answered 5 February 2024)",
+          "outlet": "Lok Sabha",
+          "date": "2024-02-05",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/1715/AU319.pdf?source=pqals",
+          "type": "parliament",
+          "supports": "Finance MoS Pankaj Chaudhary: bonds purchased from SBI, Phase I to XXX, total about Rs 16,518 crore; no GST charged; SBI commission Rs 8.57 crore (Phases I to XXV).",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Election Commission uploads electoral bonds data received from political parties",
+          "outlet": "Scroll (PTI)",
+          "date": "2024-03-17",
+          "url": "https://scroll.in/latest/1065309/scroll_in",
+          "type": "news",
+          "supports": "ECI uploaded sealed-cover party data on Sunday 17 March 2024.",
+          "checked": true
+        },
+        {
+          "id": "s21",
+          "title": "The BJP received little more than half of the total donations of Rs. 16,492 crore received via electoral bonds",
+          "outlet": "Factly",
+          "date": "2024-03-20",
+          "url": "https://factly.in/the-bjp-accumulated-half-of-the-total-donations-of-rs-16488-2-crore-received-via-electoral-bonds",
+          "type": "news",
+          "supports": "Fact-check of Shah's figures: BJP \"little more than half\" of Rs 16,492 crore.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "independent-journalist"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://www.eci.gov.in/disclosure-of-electoral-bonds",
+          "caption": "Election Commission page for the SBI bond data released in March 2024.",
+          "credit": "Election Commission of India"
+        },
+        {
+          "type": "document",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/1715/AU319.pdf?source=pqals",
+          "caption": "Lok Sabha reply of 5 February 2024: bonds worth about Rs 16,518 crore purchased from SBI, Phase I to XXX.",
+          "credit": "Lok Sabha / Ministry of Finance",
+          "sourcePage": "https://sansad.in/getFile/loksabhaquestions/annex/1715/AU319.pdf?source=pqals"
+        }
+      ],
+      "links": [
+        {
+          "to": "sc-strikes-down-electoral-bonds-unanimously",
+          "why": "The judgment that forced the data out"
+        },
+        {
+          "to": "sbi-asked-till-june-30-court-gave-one-day",
+          "why": "How the data was extracted from SBI"
+        },
+        {
+          "to": "p-amit-shah",
+          "why": "Quoted wrong totals on TV"
+        }
+      ],
+      "tags": [
+        "electoral bonds",
+        "BJP",
+        "donor concentration",
+        "ECI data",
+        "Amit Shah"
+      ]
+    },
+    {
+      "id": "trusts-replace-bonds-bjp-rs-3157-crore-2024-25",
+      "chapter": "bonds-money",
+      "headline": "Bonds struck down. Trusts gave BJP Rs 3,157 crore in 2024-25.",
+      "dek": "After the Supreme Court ended bonds, corporate money moved to electoral trusts. ADR's analysis of ECI filings shows trusts paid parties Rs 3,826 crore in 2024-25, and 82.5% of it went to the BJP. Prudent Electoral Trust alone gave the BJP Rs 2,180.71 crore.",
+      "dateStart": "2024-02",
+      "dateEnd": "2026-11",
+      "where": "National",
+      "money": {
+        "crore": 3157.65,
+        "label": "Rs 3,157.65 crore from electoral trusts to BJP in 2024-25"
+      },
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "Trusts are legal; BJP's 2025-26 trust report was unpublished as of 8 November 2026.",
+      "whatHappened": [
+        {
+          "text": "ADR counted 20 registered trusts, 15 filing reports and 10 that received donations in 2024-25. They received Rs 3,826.34 crore and disbursed Rs 3,826.35 crore. ThePrint puts 2023-24 trust payouts at Rs 1,218 crore.",
+          "sources": [
+            "s1",
+            "s4"
+          ]
+        },
+        {
+          "text": "The BJP received Rs 3,157.65 crore, 82.52%. Scroll's reading of the same report gives Congress Rs 298.7 crore (7.8%), TMC Rs 102 crore (2.6%) and 19 other parties Rs 267.9 crore together.",
+          "sources": [
+            "s1",
+            "s2",
+            "s22"
+          ]
+        },
+        {
+          "text": "Prudent Electoral Trust took in Rs 2,668.49 crore and gave the BJP Rs 2,180.71 crore and Congress Rs 216.34 crore. Progressive Electoral Trust gave the BJP Rs 757.62 crore.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The Wire reports BJP got Rs 959 crore from trusts in 2024-25, with Rs 757 crore from Progressive Electoral Trust. ADR's Rs 3,157.65 crore uses a different base, and the Wire does not explain its figure.",
+          "sources": [
+            "s21"
+          ]
+        },
+        {
+          "text": "The largest corporate donors to trusts were Elevated Avenue Realty LLP (Rs 500 crore), Tata Sons (Rs 308.13 crore), Tata Consultancy Services (Rs 217.62 crore) and Megha Engineering (Rs 175 crore).",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "ThePrint notes trust filings name donors to each trust but do not show how much of each donor's money went to which party. Critics call the system \"anonymity-lite\".",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "For 2025-26, Congress's report shows Rs 130.69 crore in donations above Rs 20,000. Prudent's payout to Congress fell from Rs 216.34 crore to Rs 25 crore. The ECI had not yet published the BJP's 2025-26 report by 8 November 2026.",
+          "sources": [
+            "s5"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Electoral trusts are a legal channel. Each files a contribution report with the ECI naming its donors and the parties it paid. We found no BJP statement on its share of trust money in the sources opened.",
+        "sources": [
+          "s1",
+          "s4"
+        ]
+      },
+      "verdict": "The bond route closed and the same kind of corporate money flowed through trusts. The BJP took more than eight of every ten rupees.",
+      "timeline": [
+        {
+          "date": "2024-02-15",
+          "kind": "verdict",
+          "text": "Supreme Court strikes down electoral bonds.",
+          "source": "s20"
+        },
+        {
+          "date": "2025-12-22",
+          "kind": "report",
+          "text": "Scroll: BJP got 85% of donations above Rs 20,000 in 2024-25.",
+          "source": "s3"
+        },
+        {
+          "date": "2025-12-25",
+          "kind": "report",
+          "text": "ThePrint: trusts paid Rs 3,811 crore in 2024-25, up from Rs 1,218 crore.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-02-13",
+          "kind": "report",
+          "text": "ADR publishes analysis of trust reports for 2024-25.",
+          "source": "s1"
+        },
+        {
+          "date": "2026-11-08",
+          "kind": "report",
+          "text": "Congress 2025-26 report shows Rs 130.69 crore; BJP report not yet public.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "party-bjp",
+        "party-inc",
+        "party-tmc",
+        "c-prudent-electoral-trust",
+        "c-progressive-electoral-trust",
+        "c-megha-engineering",
+        "i-eci",
+        "i-adr"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Analysis of Contribution Reports of Electoral Trusts, FY 2024-25",
+          "outlet": "Association for Democratic Reforms",
+          "date": "2026-02-13",
+          "url": "https://adrindia.org/content/Analysis_of_Contribution_reports_of_Electoral_trusts_FY_2024-25",
+          "type": "investigation",
+          "supports": "Trust totals, BJP Rs 3,157.65 crore (82.52%), Prudent and Progressive payouts, top corporate donors to trusts.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "BJP received more than 82% of funds disbursed by electoral trusts in 2024-25",
+          "outlet": "Scroll",
+          "date": "2026-02-14",
+          "url": "https://scroll.in/latest/1090736/scroll_in",
+          "type": "news",
+          "supports": "Gives Congress Rs 298.7 crore, TMC Rs 102 crore, other parties Rs 267.9 crore, and trust-wise totals.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "BJP cornered 85% of political donations last year, up from 56%",
+          "outlet": "Scroll",
+          "date": "2025-12-22",
+          "url": "https://scroll.in/article/1089471/bjp-cornered-85-of-political-donations-last-year-up-from-56",
+          "type": "news",
+          "supports": "Donations above Rs 20,000 reported to ECI: BJP over Rs 6,000 crore in 2024-25; trusts the largest channel after bonds ended.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Rs 3,811 cr in FY25, electoral bonds out: how trusts became default route again for political funding",
+          "outlet": "ThePrint",
+          "date": "2025-12-25",
+          "url": "https://theprint.in/india/₹3811-cr-in-fy25-electoral-bonds-out-how-trusts-became-default-route-again-for-political-funding/2812249",
+          "type": "news",
+          "supports": "Trust payouts tripled from Rs 1,218 crore in FY24; BJP about 82%; donor names visible but donor-to-party split is not.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Congress donations above Rs 20,000 plunge 75 pc, BJP gets 12 times more",
+          "outlet": "National Herald",
+          "date": "2026-11-08",
+          "url": "https://www.nationalheraldindia.com/national/congress-donations-fall-75-percent-2025-26",
+          "type": "news",
+          "supports": "Congress 2025-26 donations Rs 130.69 crore; Prudent to Congress Rs 25 crore; BJP 2025-26 report not yet public.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "From Tata and MEIL to Vedanta, corporates dominate BJP's Rs 6,000 crore donations",
+          "outlet": "The News Minute",
+          "date": "2025-12-23",
+          "url": "https://www.thenewsminute.com/news/from-tata-and-meil-to-vedanta-corporates-dominate-bjps-rs-6000-crore-donations",
+          "type": "news",
+          "supports": "Names corporate donors to BJP in 2024-25 including Tata Sons Rs 757 crore via Progressive and MEIL Rs 320 crore via Prudent.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "Supreme Court judgment, Association for Democratic Reforms v. Union of India, 15 Feb 2024 (2024 INSC 113)",
+          "outlet": "Supreme Court of India",
+          "date": "2024-02-15",
+          "url": "https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf",
+          "type": "court",
+          "supports": "Scheme struck down on 15 February 2024.",
+          "checked": true
+        },
+        {
+          "id": "s21",
+          "title": "In 2024-25, BJP Got Rs 959 Crore From Electoral Trusts, Tata Group Alone Contributed Rs 757 Crore",
+          "outlet": "The Wire",
+          "date": "2025-12-03",
+          "url": "https://m.thewire.in/article/politics/in-2024-25-bjp-got-rs-959-crore-from-electoral-trusts-tata-group-alone-contributed-rs-757-crore",
+          "type": "news",
+          "supports": "Reports BJP got Rs 959 crore from trusts in 2024-25, with Rs 757 crore from Progressive Electoral Trust. Base not explained.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s22",
+          "title": "BJP got Rs 3,157 crore of Rs 3,826 crore routed through electoral trusts in 2024-25",
+          "outlet": "The South First",
+          "date": "2026-02-23",
+          "url": "https://thesouthfirst.com/topright/donebjp-got-₹3157-crore-of-₹3826-crore-routed-through-electoral-trusts-in-2024-25",
+          "type": "news",
+          "supports": "Repeats ADR figures: Rs 3,826.35 crore disbursed, BJP Rs 3,157.65 crore (82.52%).",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://adrindia.org/content/Analysis_of_Contribution_reports_of_Electoral_trusts_FY_2024-25",
+          "caption": "ADR analysis of electoral trust contribution reports for FY 2024-25.",
+          "credit": "Association for Democratic Reforms"
+        },
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf",
+          "caption": "Full text of the 15 February 2024 Supreme Court judgment that struck down the electoral bond scheme.",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "bjp-half-of-bond-money-pre-2019-buyers-unnamed",
+          "why": "Same donors, bond route before the ruling"
+        },
+        {
+          "to": "bjp-income-rs-6769-crore-2024-25-adr",
+          "why": "How trust money feeds BJP income"
+        },
+        {
+          "to": "c-prudent-electoral-trust",
+          "why": "Largest trust; Rs 2,180.71 crore to BJP"
+        }
+      ],
+      "tags": [
+        "electoral trusts",
+        "Prudent",
+        "ADR",
+        "BJP",
+        "2024-25"
+      ]
+    },
+    {
+      "id": "bjp-income-rs-6769-crore-2024-25-adr",
+      "chapter": "bonds-money",
+      "headline": "BJP declared Rs 6,769 crore in 2024-25, 85% of national parties' income.",
+      "dek": "BJP's declared income rose from Rs 2,361 crore in 2022-23 to Rs 4,340 crore in 2023-24 and Rs 6,769 crore in 2024-25, ADR's reading of its filings shows. For the 2024 Lok Sabha polls it told the ECI it spent Rs 1,737.68 crore, nearly three times Congress.",
+      "dateStart": "2022-04",
+      "dateEnd": "2026-03",
+      "where": "National",
+      "money": {
+        "crore": 6769,
+        "label": "Rs 6,769.14 crore BJP declared income, FY 2024-25"
+      },
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "Figures stand as declared; BJP's 2024-25 income report was filed 56 days late.",
+      "whatHappened": [
+        {
+          "text": "In 2022-23 the BJP declared Rs 2,361 crore, 76.73% of six national parties' income. Bonds gave it Rs 1,294.14 crore. Congress declared Rs 452.37 crore.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "In 2023-24 the BJP declared Rs 4,340.47 crore. It spent Rs 2,211.69 crore, leaving about Rs 2,128.78 crore unspent by ADR's calculation. Congress declared Rs 1,225.12 crore.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "In 2024-25, with bonds gone, the BJP declared Rs 6,769.14 crore, up 55.95%. The six national parties declared Rs 7,960 crore, so the BJP was 85%. Congress fell to Rs 918.29 crore. BJP spent Rs 3,335.37 crore.",
+          "sources": [
+            "s3",
+            "s21"
+          ]
+        },
+        {
+          "text": "ADR's Hindi report says BJP filed its 2024-25 income report 56 days late.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "For the 2024 Lok Sabha elections the BJP told the ECI it spent Rs 1,737.68 crore, up from Rs 1,264.33 crore in 2019. Congress reported Rs 584.65 crore. The BJP filed on 22 January 2025, past the 90-day deadline.",
+          "sources": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "text": "ADR's 32-party analysis gave the BJP Rs 1,493.91 crore, 44.56% of party election spending, against Congress Rs 620.14 crore. ADR counted the Lok Sabha and four assembly polls. Scroll reports the BJP's Lok Sabha filing was 139 days late.",
+          "sources": [
+            "s6"
+          ]
+        },
+        {
+          "text": "Donations above Rs 20,000 reported to the ECI: BJP Rs 6,074.02 crore in 2024-25, nearly 12 times Congress. Scroll reports the BJP's share of such donations rose from 56% to 85%.",
+          "sources": [
+            "s7",
+            "s8"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The BJP's filing to the ECI said: \"We regret the delay in the submission of the information.\" The BJP has not been shown to have filed false figures; the numbers here are its own declarations, read by ADR and the press.",
+        "sources": [
+          "s5"
+        ]
+      },
+      "verdict": "The party in power declared about seven times Congress's income in 2024-25. Its 2024 Lok Sabha spending report was 139 days late, and its 2024-25 income report 56 days late.",
+      "timeline": [
+        {
+          "date": "2024-02-28",
+          "kind": "report",
+          "text": "ADR: BJP income Rs 2,361 crore in 2022-23, Rs 1,294 crore from bonds.",
+          "source": "s1"
+        },
+        {
+          "date": "2025-01-22",
+          "kind": "report",
+          "text": "BJP files Lok Sabha 2024 spending report with ECI.",
+          "source": "s4"
+        },
+        {
+          "date": "2025-02-17",
+          "kind": "report",
+          "text": "ADR: BJP income Rs 4,340.47 crore in 2023-24.",
+          "source": "s2"
+        },
+        {
+          "date": "2025-06-20",
+          "kind": "report",
+          "text": "ADR: BJP spent Rs 1,493.91 crore, 44.56% of party election spending.",
+          "source": "s6"
+        },
+        {
+          "date": "2026-03-05",
+          "kind": "report",
+          "text": "Deccan Herald and ADR: BJP declared Rs 6,769.14 crore in 2024-25.",
+          "source": "s20"
+        }
+      ],
+      "people": [
+        "party-bjp",
+        "party-inc",
+        "i-eci",
+        "i-adr"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "BJP received 76% of the total income of all national parties in 2022-23: Report",
+          "outlet": "Scroll",
+          "date": "2024-02-29",
+          "url": "https://scroll.in/latest/1064471/scroll_in",
+          "type": "news",
+          "supports": "ADR figures for 2022-23: BJP Rs 2,361 crore, bonds Rs 1,294.14 crore, Congress Rs 452.37 crore.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "BJP tops income list of national parties for FY 2023-24 with Rs 4,340.47 cr",
+          "outlet": "Association for Democratic Reforms",
+          "date": "2025-02-17",
+          "url": "https://adrindia.org/content/bjp-tops-income-list-of-national-parties-for-fy-2023-24-with-rs-4340-47-cr-adr",
+          "type": "investigation",
+          "supports": "BJP income Rs 4,340.47 crore, bonds Rs 1,685.63 crore, expenditure Rs 2,211.69 crore; Congress Rs 1,225.12 crore.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Analysis of income and expenditure of national parties, FY 2024-25",
+          "outlet": "Association for Democratic Reforms",
+          "date": "2026-03-08",
+          "url": "https://adrindia.org/content/national-parties-income-bjp-congress-adr-report",
+          "type": "investigation",
+          "supports": "BJP Rs 6,769.14 crore (85% of Rs 7,960 crore), up 55.95%; Congress Rs 918.29 crore; BJP spending Rs 3,335.37 crore; filing delays.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "BJP says it spent Rs 1,737.68 crore on 2024 Lok Sabha elections",
+          "outlet": "Scroll",
+          "date": "2025-01-31",
+          "url": "https://scroll.in/latest/1078621/rs-1737-68-crore-spent-on-2024-lok-sabha-elections-bjp-tells-ec",
+          "type": "news",
+          "supports": "BJP's expenditure report to ECI: Rs 1,737.68 crore, filed 22 January after the 90-day deadline; Congress Rs 584.65 crore.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "BJP spent Rs 1,737 crore on 2024 Lok Sabha polls, Rs 680 crore more than 7 opposition parties combined",
+          "outlet": "ThePrint",
+          "date": "2025-01-31",
+          "url": "https://theprint.in/politics/bjp-spent-rs-1737-crore-on-2024-lok-sabha-polls-rs-680-crore-more-than-7-oppn-parties-combined/2472446",
+          "type": "news",
+          "supports": "Up 37% from Rs 1,264.33 crore in 2019; star-campaigner travel Rs 168.92 crore; BJP statement regretting the delay.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "BJP accounted for nearly 45% of election spending during 2024 Lok Sabha polls: Report",
+          "outlet": "Scroll",
+          "date": "2025-06-20",
+          "url": "https://scroll.in/latest/1083708/scroll_in",
+          "type": "news",
+          "supports": "ADR analysis of 32 parties: BJP Rs 1,493.91 crore, Congress Rs 620.14 crore, BJP filing delays of 139 to 154 days.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Congress donations above Rs 20,000 plunge 75 pc, BJP gets 12 times more",
+          "outlet": "National Herald",
+          "date": "2026-11-08",
+          "url": "https://www.nationalheraldindia.com/national/congress-donations-fall-75-percent-2025-26",
+          "type": "news",
+          "supports": "BJP received Rs 6,074.02 crore in donations above Rs 20,000 in 2024-25, nearly 12 times Congress.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "BJP cornered 85% of political donations last year, up from 56%",
+          "outlet": "Scroll",
+          "date": "2025-12-22",
+          "url": "https://scroll.in/article/1089471/bjp-cornered-85-of-political-donations-last-year-up-from-56",
+          "type": "news",
+          "supports": "BJP share of donations above Rs 20,000 was 85% in 2024-25 against 56% in 2023-24.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "BJP's income rose to Rs 6,769 cr in 2024-25, Congress party sees decline of Rs 306 cr: ADR data",
+          "outlet": "Deccan Herald",
+          "date": "2026-03-05",
+          "url": "https://www.deccanherald.com/india/bjps-income-rose-to-rs-6769-cr-in-2024-25-congress-party-sees-decline-of-rs-306-cr-adr-data-3921140",
+          "type": "news",
+          "supports": "Earliest press report found of the ADR 2024-25 figures, dated 5 March 2026.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s21",
+          "title": "BJP earned ₹6,769 crore in FY25, 7 times of what Congress earned",
+          "outlet": "Inshorts",
+          "date": "2026-03-06",
+          "url": "https://inshorts.com/en/amp_news/bjp-earned--6-769-crore-in-fy25--7-times-of-what-congress-earned-1772785428503",
+          "type": "news",
+          "supports": "Reports BJP at Rs 6,769 crore and \"7 times\" Congress.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://adrindia.org/content/national-parties-income-bjp-congress-adr-report",
+          "caption": "ADR analysis of national party income and expenditure for FY 2024-25.",
+          "credit": "Association for Democratic Reforms"
+        }
+      ],
+      "links": [
+        {
+          "to": "trusts-replace-bonds-bjp-rs-3157-crore-2024-25",
+          "why": "Where much of the 2024-25 money came from"
+        },
+        {
+          "to": "bjp-half-of-bond-money-pre-2019-buyers-unnamed",
+          "why": "The bond years behind the earlier income"
+        }
+      ],
+      "tags": [
+        "BJP income",
+        "ADR",
+        "election spending",
+        "ECI filings",
+        "2024-25"
+      ]
+    },
+    {
+      "id": "pm-cares-rs-8452-crore-not-public-authority",
+      "chapter": "bonds-money",
+      "headline": "PM CARES holds Rs 8,452 crore. Govt calls it no public authority.",
+      "dek": "The Prime Minister chairs PM CARES, set up on 27 March 2020. The PMO tells courts it is a private charitable trust, not a public authority, so RTI does not apply and the CAG does not audit it. It ended 2024-25 with Rs 8,452.07 crore.",
+      "dateStart": "2020-03-27",
+      "dateEnd": "2026-08",
+      "where": "National",
+      "money": {
+        "crore": 8452,
+        "label": "Rs 8,452 crore closing balance, 31 March 2025"
+      },
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "RTI appeal listed for 10 February 2026; no later order found.",
+      "whatHappened": [
+        {
+          "text": "PM CARES was registered on 27 March 2020. The Prime Minister is chairman and the Defence, Home and Finance ministers are ex-officio trustees. The trust says it takes only voluntary contributions and no budgetary support.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The Indian Express reported in August 2020 that 38 PSUs gave Rs 2,105 crore of CSR money. The Hindu reported Rs 10,990 crore collected from its March 2020 start to March 2021.",
+          "sources": [
+            "s6",
+            "s7",
+            "s21"
+          ]
+        },
+        {
+          "text": "On 18 August 2020 the Supreme Court held PM CARES is a public charitable trust, not a government fund, refused to move its money to the NDRF, and said there was no occasion for a CAG audit.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The PMO told the Delhi High Court on 31 January 2023 that the trust is not a \"public authority\" or \"State\", is not owned, controlled or substantially financed by government, and is audited by a CA from a CAG-prepared panel.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "In January 2024 a single judge set aside a CIC direction on income-tax papers. The appeal was listed for 10 February 2026.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "On 13 January 2026 a division bench remarked orally that PM CARES keeps a privacy right over third-party personal information under RTI Section 8(1)(j).",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "The audited statement for 2024-25 shows Rs 88 lakh spent, mainly on the children scheme. Newslaundry reports about 93% of the balance sits in fixed deposits.",
+          "sources": [
+            "s8",
+            "s5"
+          ]
+        },
+        {
+          "text": "The Wire's headline says the 2024-25 balance was disclosed after a two-year delay.",
+          "sources": [
+            "s20"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The PMO says PM CARES is an independent public charitable trust funded by voluntary donations, with no government funds, not controlled by government, audited by a chartered accountant from a CAG-prepared panel, with audited statements posted online.",
+        "sources": [
+          "s3",
+          "s1"
+        ]
+      },
+      "verdict": "A trust chaired by the Prime Minister, with three ministers as trustees and PSU money inside it, says it is not a public authority under RTI. That point is in litigation. The Supreme Court called it a public charitable trust, not a government fund. Its balance grows while little is spent.",
+      "timeline": [
+        {
+          "date": "2020-03-27",
+          "kind": "event",
+          "text": "PM CARES registered; Prime Minister is chairman.",
+          "source": "s1"
+        },
+        {
+          "date": "2020-08-18",
+          "kind": "verdict",
+          "text": "Supreme Court: not a government fund, no occasion for CAG audit.",
+          "source": "s2"
+        },
+        {
+          "date": "2020-08-19",
+          "kind": "donation",
+          "text": "Indian Express: 38 PSUs gave Rs 2,105 crore from CSR money.",
+          "source": "s6"
+        },
+        {
+          "date": "2023-01-31",
+          "kind": "denial",
+          "text": "PMO affidavit: not a public authority or State.",
+          "source": "s3"
+        },
+        {
+          "date": "2024-01",
+          "kind": "verdict",
+          "text": "Delhi High Court judge sets aside CIC direction on tax papers.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-01-13",
+          "kind": "event",
+          "text": "Division bench hears appeal; next hearing 10 February.",
+          "source": "s4"
+        },
+        {
+          "date": "2026-08-18",
+          "kind": "report",
+          "text": "Press reports publish the 2024-25 audited statement.",
+          "source": "s8"
+        },
+        {
+          "date": "2026-08-18",
+          "kind": "report",
+          "text": "Accounts show Rs 88 lakh spent in 2024-25; balance Rs 8,452 crore.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-narendra-modi",
+        "p-nirmala-sitharaman",
+        "p-amit-shah",
+        "i-pmo",
+        "i-supreme-court",
+        "s-pm-cares"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "About PM CARES Fund",
+          "outlet": "PM CARES Fund",
+          "date": "2026-12-07",
+          "url": "https://pmcares.gov.in/en/web/page/about_us",
+          "type": "govt",
+          "supports": "Trust registered 27 March 2020; Prime Minister chairman; Defence, Home, Finance ministers ex-officio trustees; no budgetary support; CSR and 80G eligible.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "No occasion for CAG audit of PM CARES Fund: Supreme Court",
+          "outlet": "LiveLaw",
+          "date": "2020-08-18",
+          "url": "https://www.livelaw.in/top-stories/no-occasion-for-cag-audit-of-pm-cares-fund-161616",
+          "type": "news",
+          "supports": "CPIL v. Union of India: public charitable trust, not government fund; no NDRF transfer; no CAG audit occasion.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "PM CARES Fund a charitable trust, not public authority under RTI: PMO informs Delhi HC",
+          "outlet": "ThePrint",
+          "date": "2023-01-31",
+          "url": "https://theprint.in/judiciary/pm-cares-fund-a-charitable-trust-not-public-authority-under-rti-pmo-informs-delhi-hc/1345175",
+          "type": "news",
+          "supports": "PMO affidavit by an under secretary: not public authority or State, not government controlled or financed, audited by CA from CAG panel.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "PM Cares Fund has right to privacy under RTI Act even if it is government entity: Delhi HC",
+          "outlet": "Scroll",
+          "date": "2026-01-14",
+          "url": "https://scroll.in/latest/1089977/scroll_in",
+          "type": "news",
+          "supports": "13 January 2026 division bench hearing on appeal against a January 2024 single-judge ruling; next hearing 10 February.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "PM CARES spent just Rs 88 lakh of its Rs 8,452 crore in 2024-25, put 93% in FD",
+          "outlet": "Newslaundry (The News Minute)",
+          "date": "2026-08-18",
+          "url": "https://www.newslaundry.com/2026/08/19/2026/08/18/pm-cares-spent-just-rs-88-lakh-of-its-rs-8452-crore-in-2024-25-put-93-in-fd",
+          "type": "news",
+          "supports": "2024-25 closing balance, Rs 88 lakh spent, receipts, fixed deposits, refunds, audit reports never public.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "From Maharatnas to Navratnas, 38 PSUs give Rs 2,105 crore from CSR to PM CARES",
+          "outlet": "The Indian Express",
+          "date": "2020-08-19",
+          "url": "https://indianexpress.com/article/india/maharatnas-to-navratnas-38-psus-give-rs-2105-crore-from-csr-to-pm-cares-6560452/",
+          "type": "investigation",
+          "supports": "38 PSUs gave about Rs 2,105 crore of CSR money; a December 2020 follow-up put 101 PSUs at about Rs 2,400 crore. Not opened.",
+          "checked": false
+        },
+        {
+          "id": "s7",
+          "title": "PM CARES collects Rs 10,990 crore, only spends 36%",
+          "outlet": "The Hindu",
+          "date": "",
+          "url": "https://www.thehindu.com/news/national/pm-cares-collects-10990-crore-only-spends-36/article38394144.ece",
+          "type": "news",
+          "supports": "Headline reports Rs 10,990 crore received in 2020-21 with 36% spent. Not opened; date unknown.",
+          "checked": false
+        },
+        {
+          "id": "s8",
+          "title": "PM CARES Fund: Receipts and Payments Account for the year ended 31 March 2025 (audited statement)",
+          "outlet": "PM CARES Fund",
+          "date": "2026-08-07",
+          "url": "https://pmcares.gov.in/assets/pdf/Audited_Statement_2024_25.pdf",
+          "type": "govt",
+          "supports": "Closing balance Rs 8,452.07 crore (fixed deposits Rs 7,846.65 crore); PM CARES for Children payments Rs 87.85 lakh; receipts include Rs 479.05 crore donations, Rs 324.66 crore refunds. Signed 6 and 7 August 2026.",
+          "checked": true
+        },
+        {
+          "id": "s20",
+          "title": "After a Delay of Two Years, PM CARES Discloses it Had Rs 8,452 Crore by March 31, 2025",
+          "outlet": "The Wire",
+          "date": "2026-08-18",
+          "url": "https://thewire.in/government/after-a-delay-of-two-years-pm-cares-discloses-it-had-rs-8452-crore-by-march-31-2025",
+          "type": "news",
+          "supports": "Headline: disclosure came after a two-year delay; balance Rs 8,452 crore by 31 March 2025.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s21",
+          "title": "Centre for Public Interest Litigation v. Union of India, Supreme Court order of 18 August 2020",
+          "outlet": "Indian Kanoon",
+          "date": "2020-08-18",
+          "url": "https://indiankanoon.org/doc/143344903/",
+          "type": "court",
+          "supports": "Trust is not a government fund; no occasion for CAG audit.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://pmcares.gov.in/en/web/page/about_us",
+          "caption": "PM CARES own page: trust deed registered 27 March 2020, Prime Minister as chairman.",
+          "credit": "PM CARES Fund"
+        },
+        {
+          "type": "document",
+          "url": "https://pmcares.gov.in/assets/pdf/Audited_Statement_2024_25.pdf",
+          "caption": "PM CARES audited receipts and payments account for 2024-25: closing balance Rs 8,452.07 crore.",
+          "credit": "PM CARES Fund",
+          "sourcePage": "https://pmcares.gov.in/en/web/page/about_us"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-narendra-modi",
+          "why": "Chairman of the trust"
+        },
+        {
+          "to": "s-pm-cares",
+          "why": "The fund itself"
+        }
+      ],
+      "tags": [
+        "PM CARES",
+        "RTI",
+        "CAG",
+        "PSU CSR",
+        "Delhi High Court"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "p-arun-jaitley",
+      "name": "Arun Jaitley",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Finance Minister 2014 to 2019; announced electoral bonds in the 2017 Budget and defended them in Parliament.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Arun_Jaitley_2017.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Ministry of Finance of India / GODL-India"
+    },
+    {
+      "id": "p-narendra-modi",
+      "name": "Narendra Modi",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Prime Minister since May 2014; head of the PMO and chairman of PM CARES.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Official_Photograph_of_Prime_Minister_Narendra_Modi_Portrait.png?width=640",
+      "photoCredit": "Wikimedia Commons / Prime Minister's Office / GODL-India"
+    },
+    {
+      "id": "p-nirmala-sitharaman",
+      "name": "Nirmala Sitharaman",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Union Finance Minister since 2019; ex-officio PM CARES trustee.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Nirmala_Sitharaman_(cropped).jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Shyam1574 / CC BY-SA 3.0"
+    },
+    {
+      "id": "p-amit-shah",
+      "name": "Amit Shah",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Union Home Minister; defended electoral bonds and quoted bond totals on TV in March 2024."
+    },
+    {
+      "id": "p-dy-chandrachud",
+      "name": "D.Y. Chandrachud",
+      "type": "person",
+      "role": "Chief Justice of India 2022 to 2024; wrote the majority opinion striking down electoral bonds.",
+      "photo": "https://commons.wikimedia.org/wiki/Special:FilePath/Justice_D.Y._Chandrachud.jpg?width=640",
+      "photoCredit": "Wikimedia Commons / Supreme Court of India / GODL-India"
+    },
+    {
+      "id": "p-hasmukh-adhia",
+      "name": "Hasmukh Adhia",
+      "type": "person",
+      "role": "Revenue Secretary in 2017; HuffPost India reported he dismissed the RBI objections in one paragraph."
+    },
+    {
+      "id": "p-sc-garg",
+      "name": "S.C. Garg",
+      "type": "person",
+      "role": "Economic Affairs Secretary in 2017-18; approved the special bond windows after the PMO request."
+    },
+    {
+      "id": "p-lokesh-batra",
+      "name": "Lokesh Batra",
+      "type": "person",
+      "role": "Retired Commodore and transparency activist whose RTI filings produced the files on how the bonds were designed."
+    },
+    {
+      "id": "p-dinesh-khara",
+      "name": "Dinesh Kumar Khara",
+      "type": "person",
+      "role": "SBI Chairman in 2024; filed the compliance affidavit on bond numbers on 21 March 2024."
+    },
+    {
+      "id": "party-bjp",
+      "name": "Bharatiya Janata Party",
+      "type": "party",
+      "role": "Ruling party at the Centre since 2014; the largest recipient of electoral bonds, trust money and party donations."
+    },
+    {
+      "id": "party-inc",
+      "name": "Indian National Congress",
+      "type": "party",
+      "role": "Main opposition party; second or third largest bond recipient."
+    },
+    {
+      "id": "party-tmc",
+      "name": "All India Trinamool Congress",
+      "type": "party",
+      "role": "Second largest recipient of bonds cashed since April 2019."
+    },
+    {
+      "id": "party-brs",
+      "name": "Bharat Rashtra Samithi",
+      "type": "party",
+      "role": "Telangana party; fourth largest recipient of bonds cashed since April 2019."
+    },
+    {
+      "id": "party-bjd",
+      "name": "Biju Janata Dal",
+      "type": "party",
+      "role": "Odisha party; fifth largest recipient of bonds cashed since April 2019."
+    },
+    {
+      "id": "party-dmk",
+      "name": "Dravida Munnetra Kazhagam",
+      "type": "party",
+      "role": "Tamil Nadu party; sixth largest recipient of bonds cashed since April 2019."
+    },
+    {
+      "id": "c-vedanta",
+      "name": "Vedanta group",
+      "type": "company",
+      "role": "UK-listed parent of Sterlite and Sesa Goa, whose donations to BJP and Congress the Delhi High Court held foreign in 2014."
+    },
+    {
+      "id": "c-prudent-electoral-trust",
+      "name": "Prudent Electoral Trust",
+      "type": "company",
+      "role": "Largest electoral trust; gave BJP Rs 2,180.71 crore in 2024-25."
+    },
+    {
+      "id": "c-progressive-electoral-trust",
+      "name": "Progressive Electoral Trust",
+      "type": "company",
+      "role": "Electoral trust that gave BJP Rs 757.62 crore in 2024-25; Tata group is its main funder."
+    },
+    {
+      "id": "c-megha-engineering",
+      "name": "Megha Engineering and Infrastructure",
+      "type": "company",
+      "role": "Hyderabad infrastructure firm; second largest bond buyer and a donor to Prudent in 2024-25."
+    },
+    {
+      "id": "i-rbi",
+      "name": "Reserve Bank of India",
+      "type": "institution",
+      "role": "Central bank; objected in writing to bearer electoral bonds in 2017."
+    },
+    {
+      "id": "i-eci",
+      "name": "Election Commission of India",
+      "type": "institution",
+      "role": "Poll body; objected to the Finance Act 2017 changes in May 2017 and published the SBI bond data in March 2024."
+    },
+    {
+      "id": "i-sbi",
+      "name": "State Bank of India",
+      "type": "institution",
+      "role": "Sole issuing and encashing bank for electoral bonds; sought time till 30 June 2024 to disclose data."
+    },
+    {
+      "id": "i-supreme-court",
+      "name": "Supreme Court of India",
+      "type": "institution",
+      "role": "Struck down the Electoral Bond Scheme on 15 February 2024."
+    },
+    {
+      "id": "i-pmo",
+      "name": "Prime Minister's Office",
+      "type": "institution",
+      "role": "Requested the special bond sale window in 2018; PM CARES is run from the PMO."
+    },
+    {
+      "id": "i-finance-ministry",
+      "name": "Ministry of Finance",
+      "type": "institution",
+      "role": "Designed the scheme and overruled the RBI; approved special windows."
+    },
+    {
+      "id": "i-parliament",
+      "name": "Parliament of India",
+      "type": "institution",
+      "role": "Passed the Finance Acts of 2016, 2017 and 2018 that rewrote political funding law."
+    },
+    {
+      "id": "i-adr",
+      "name": "Association for Democratic Reforms",
+      "type": "institution",
+      "role": "Election-watch NGO; petitioner in the bonds case and publisher of party income and trust analyses."
+    },
+    {
+      "id": "s-electoral-bonds",
+      "name": "Electoral Bond Scheme 2018",
+      "type": "scheme",
+      "role": "Anonymous bearer bonds sold by SBI from March 2018 to January 2024; struck down in February 2024."
+    },
+    {
+      "id": "s-pm-cares",
+      "name": "PM CARES Fund",
+      "type": "scheme",
+      "role": "Trust created on 27 March 2020 with the Prime Minister as chairman; government says it is not a public authority under RTI."
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "RBI's first written objection to the bonds was dated 2 January 2017 and its rebuttal by the Finance Ministry came on 30 January 2017.",
+      "whatWasFound": "The opened ADR page places the ministry email on 28 January and the RBI reply on 30 January, and gives no 2 January objection date.",
+      "sources": [
+        "https://www.reporters-collective.in/stories/electoral-bonds-seeking-secretive-funds-modi-govt-overruled-rbi",
+        "https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Finance Act 2018 section number for the retrospective FCRA change: the existing draft says \"Section 220\".",
+      "whatWasFound": "The opened ADR petition quotes section 217 under a heading for the Finance Act 2016, so it does not settle the section number of the 2018 Act.",
+      "sources": [
+        "https://www.adrindia.org/sites/default/files/PIL_against_amendment_to_FCRA_1976_and_2010_April2018.pdf"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "BJP's 2024 Lok Sabha spending: Rs 1,737.68 crore (BJP's ECI filing) versus Rs 1,493.91 crore (ADR).",
+      "whatWasFound": "The BJP figure of Rs 1,737.68 crore is confirmed, but the ADR figure of Rs 1,493.91 crore does not appear on the ADR page opened, so the comparison cannot be verified.",
+      "sources": [
+        "https://scroll.in/latest/1078621/rs-1737-68-crore-spent-on-2024-lok-sabha-elections-bjp-tells-ec",
+        "https://theprint.in/politics/bjp-spent-rs-1737-crore-on-2024-lok-sabha-polls-rs-680-crore-more-than-7-oppn-parties-combined/2472446"
+      ],
+      "status": "dropped"
+    },
+    {
+      "claim": "Videos for the case pages.",
+      "whatWasFound": "This is an editorial task, not a checkable fact. No YouTube video ID was confirmed for the case pages.",
+      "sources": [],
+      "status": "dropped"
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "sc-strikes-down-electoral-bonds-unanimously",
+      "lead": "Supreme Court refused a court-monitored SIT on bond quid pro quo on 2 August 2024; r06 has this as sc-refuses-bond-quid-pro-quo-sit-and-aftermath. Karnataka FIR against Nirmala Sitharaman and Nalin Kumar Kateel (stayed 30 September 2024) also belongs there."
+    },
+    {
+      "from": "election-commission-objection-finance-act-2017-money-bill",
+      "lead": "Finance Act 2017 and Finance Acts 2016 and 2018 were passed as Money Bills; the Supreme Court left the Money Bill question to a seven-judge bench (Rojer Mathew). Relevant to r18 power-grab (money-bill route)."
+    },
+    {
+      "from": "election-commission-objection-finance-act-2017-money-bill",
+      "lead": "The EC objected in 2017 but did not follow up (Batra, ThePrint 2018) and attended the July 2017 ministry meeting; compare its later conduct. Relevant to r17 elections (EC independence)."
+    },
+    {
+      "from": "trusts-replace-bonds-bjp-rs-3157-crore-2024-25",
+      "lead": "Megha Engineering (Rs 175 crore plus MD Rs 145 crore to Prudent in 2024-25) and Jindal, Aurobindo, Torrent, DLF donations to Prudent connect to r06 donor-and-raid pairs."
+    },
+    {
+      "from": "bjp-half-of-bond-money-pre-2019-buyers-unnamed",
+      "lead": "Qwik Supply Chain reconciled: ECI lists show Rs 410 crore bought, BJP Rs 375 crore, Shiv Sena Rs 25 crore, NCP Rs 10 crore (r06 is right; Rs 385 crore was wrong)."
+    },
+    {
+      "from": "pm-cares-rs-8452-crore-not-public-authority",
+      "lead": "PM CARES ventilator quality problems are r21's. Also FCRA exemption for foreign donations (The Hindu, unopened)."
+    },
+    {
+      "from": "special-bond-windows-ordered-before-state-polls",
+      "lead": "Rs 10 crore of expired bonds cashed by BJP in May 2018 after the Karnataka poll; donor still unknown unless matched through bond numbers (Reporters' Collective, March 2024)."
+    },
+    {
+      "from": "bonds-secrecy-claim-no-donor-asked",
+      "lead": "The Quint reported in April 2018 on the UV-light alphanumeric code on bonds (not opened here); relevant to r21 hidden-data."
+    }
+  ],
+  "chartData": {
+    "note": "Exact figures for charts. Each series names its source and whether the page was opened. Rs crore.",
+    "bondsCashedByPartyApr2019toJan2024": {
+      "source": "Business Standard / The Hindu table as compiled on Wikipedia; BJP and total cross-checked in BOOM (opened)",
+      "period": "12 April 2019 to January 2024",
+      "totalCashedCrore": 12769,
+      "totalBoughtCrore": 12155,
+      "parties": [
+        {
+          "party": "BJP",
+          "crore": 6060.51
+        },
+        {
+          "party": "TMC",
+          "crore": 1609.53
+        },
+        {
+          "party": "INC",
+          "crore": 1421.86
+        },
+        {
+          "party": "BRS",
+          "crore": 1214.7
+        },
+        {
+          "party": "BJD",
+          "crore": 775.5
+        },
+        {
+          "party": "DMK",
+          "crore": 639
+        },
+        {
+          "party": "YSRCP",
+          "crore": 337
+        },
+        {
+          "party": "TDP",
+          "crore": 218.88
+        },
+        {
+          "party": "Shiv Sena",
+          "crore": 159.38
+        },
+        {
+          "party": "RJD",
+          "crore": 73.5
+        },
+        {
+          "party": "AAP",
+          "crore": 65.45
+        },
+        {
+          "party": "JD(S)",
+          "crore": 43.4
+        },
+        {
+          "party": "SKM",
+          "crore": 36.5
+        },
+        {
+          "party": "NCP",
+          "crore": 31
+        },
+        {
+          "party": "Jana Sena",
+          "crore": 21
+        },
+        {
+          "party": "SP",
+          "crore": 14.05
+        },
+        {
+          "party": "JD(U)",
+          "crore": 14
+        },
+        {
+          "party": "JMM",
+          "crore": 13.5
+        },
+        {
+          "party": "SAD",
+          "crore": 7.2
+        },
+        {
+          "party": "AIADMK",
+          "crore": 6.05
+        }
+      ]
+    },
+    "bondsRedeemedByPartyMar2018toJan2024": {
+      "source": "Newslaundry using SBI data (opened)",
+      "url": "https://www.newslaundry.com/2024/03/16/2024/03/16/home-minister-amit-shah-cited-wrong-data-to-underplay-bjps-share-of-electoral-bonds",
+      "totalRedeemedCrore": 16492,
+      "parties": [
+        {
+          "party": "BJP",
+          "crore": 8252
+        },
+        {
+          "party": "INC",
+          "crore": 1952
+        },
+        {
+          "party": "TMC",
+          "crore": 1705
+        },
+        {
+          "party": "BRS",
+          "crore": 1408
+        },
+        {
+          "party": "BJD",
+          "crore": 1020
+        },
+        {
+          "party": "DMK",
+          "crore": 677
+        }
+      ]
+    },
+    "bjpBondIncomeByFinancialYear": {
+      "source": "ADR via Scroll (FY22-23, opened) and ADR (FY23-24, opened); BJP's own filings",
+      "series": [
+        {
+          "fy": "2022-23",
+          "crore": 1294.14
+        },
+        {
+          "fy": "2023-24",
+          "crore": 1685.63
+        }
+      ]
+    },
+    "bjpDeclaredIncomeAndExpenditure": {
+      "source": "ADR: Scroll 29 Feb 2024 (FY22-23), ADR 17 Feb 2025 (FY23-24), ADR 2026 (FY24-25), all opened",
+      "series": [
+        {
+          "fy": "2022-23",
+          "incomeCrore": 2361,
+          "expenditureCrore": 1283.57,
+          "note": "expenditure = Rs 1,092.15 crore election and propaganda plus Rs 191.42 crore administrative"
+        },
+        {
+          "fy": "2023-24",
+          "incomeCrore": 4340.47,
+          "expenditureCrore": 2211.69
+        },
+        {
+          "fy": "2024-25",
+          "incomeCrore": 6769.14,
+          "expenditureCrore": 3335.37
+        }
+      ]
+    },
+    "congressDeclaredIncome": {
+      "source": "same ADR reports",
+      "series": [
+        {
+          "fy": "2022-23",
+          "crore": 452.37
+        },
+        {
+          "fy": "2023-24",
+          "crore": 1225.12,
+          "note": "ADR FY25 report revises to 1,230.73"
+        },
+        {
+          "fy": "2024-25",
+          "crore": 918.29
+        }
+      ]
+    },
+    "sixNationalPartiesIncome": {
+      "source": "ADR 2026",
+      "series": [
+        {
+          "fy": "2024-25",
+          "crore": 7960.09,
+          "bjpSharePct": 85.03
+        }
+      ]
+    },
+    "electoralTrustsToPartiesFY2024_25": {
+      "source": "ADR analysis of ECI contribution reports (opened), Scroll 14 Feb 2026 (opened)",
+      "totalDisbursedCrore": 3826.35,
+      "parties": [
+        {
+          "party": "BJP",
+          "crore": 3157.65,
+          "sharePct": 82.52
+        },
+        {
+          "party": "INC",
+          "crore": 298.7,
+          "sharePct": 7.8
+        },
+        {
+          "party": "TMC",
+          "crore": 102,
+          "sharePct": 2.6
+        },
+        {
+          "party": "19 other parties",
+          "crore": 267.9
+        }
+      ],
+      "byTrust": [
+        {
+          "trust": "Prudent",
+          "disbursedCrore": 2668.5,
+          "toBJPCrore": 2180.71,
+          "toINCCrore": 216.34
+        },
+        {
+          "trust": "Progressive",
+          "disbursedCrore": 914.9,
+          "toBJPCrore": 757.62,
+          "toINCCrore": 77.3
+        },
+        {
+          "trust": "AB General",
+          "toBJPCrore": 606,
+          "toINCCrore": 15,
+          "note": "Scroll 22 Dec 2025"
+        },
+        {
+          "trust": "New Democratic",
+          "totalCrore": 160,
+          "toBJPCrore": 150,
+          "note": "Scroll 22 Dec 2025"
+        }
+      ]
+    },
+    "electoralTrustsOtherYears": {
+      "source": "ThePrint 25 Dec 2025, ADR, National Herald",
+      "series": [
+        {
+          "fy": "2023-24",
+          "allTrustsToPartiesCrore": 1218,
+          "prudentToBJPCrore": 723.785
+        },
+        {
+          "fy": "2025-26",
+          "inc_total_donations_over_20k_crore": 130.69,
+          "prudentToINCCrore": 25,
+          "bjp": "not yet published by ECI as of 8 Nov 2026"
+        }
+      ]
+    },
+    "donationsOver20kReportedToECI": {
+      "source": "Scroll 22 Dec 2025, National Herald 8 Nov 2026",
+      "series": [
+        {
+          "fy": "2023-24",
+          "bjpCrore": "nearly 4000",
+          "bjpSharePct": 56,
+          "incCrore": 1130
+        },
+        {
+          "fy": "2024-25",
+          "bjpCrore": 6074.02,
+          "bjpSharePct": 85,
+          "incCrore": 522
+        }
+      ]
+    },
+    "lokSabha2024ElectionSpending": {
+      "source": "BJP and Congress filings to ECI (Scroll, ThePrint, opened); ADR analysis (Scroll, opened)",
+      "series": [
+        {
+          "party": "BJP",
+          "ownFilingToECICrore": 1737.68,
+          "adrCrore": 1493.91,
+          "year2019FilingCrore": 1264.33
+        },
+        {
+          "party": "INC",
+          "ownFilingToECICrore": 584.65,
+          "adrCrore": 620.14
+        }
+      ]
+    },
+    "pmCaresBalances": {
+      "source": "Newslaundry 18 Aug 2026 (opened); The Hindu (not opened)",
+      "series": [
+        {
+          "fy": "2020-21",
+          "receiptsCrore": 10990.17,
+          "note": "The Hindu, unopened"
+        },
+        {
+          "fy": "2023-24",
+          "closingBalanceCrore": 7173.03,
+          "note": "from search summary"
+        },
+        {
+          "fy": "2024-25",
+          "closingBalanceCrore": 8452.07,
+          "spentCrore": 0.88,
+          "receiptsCrore": 1279.91,
+          "fixedDepositsCrore": 7847,
+          "domesticDonationsCrore": 479,
+          "interestCrore": 469,
+          "refundsCrore": 325
+        }
+      ]
+    }
+  }
+}

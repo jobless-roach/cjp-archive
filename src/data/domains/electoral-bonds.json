@@ -1,0 +1,1551 @@
+{
+  "domain": "electoral-bonds",
+  "domainLabel": "Electoral Bonds & Campaign Finance",
+  "description": "Primary judicial rulings, SBI-ECI statutory disclosures, legislative amendments, and investigative analyses covering India's Electoral Bonds Scheme (2018–2024), corporate-agency timeline overlaps, FCRA foreign-funding retroactivity, and official government and party rebuttals.",
+  "lastUpdated": "2026-12-07",
+  "cases": [
+    {
+      "id": "sc-strikes-down-electoral-bonds",
+      "domain": "electoral-bonds",
+      "title": "Supreme Court Strikes Down Electoral Bonds Scheme & Mandates SBI–ECI Disclosure",
+      "subtitle": "Constitution Bench verdict in Association for Democratic Reforms v. Union of India (WP(C) No. 880 of 2017) and compulsory release of alphanumeric bond serial numbers",
+      "period": "2017–2024",
+      "locationOrScope": "National (Supreme Court of India, State Bank of India, Election Commission of India)",
+      "legalStatus": "SC Ruling Issued",
+      "amountDisputedOrInvolved": "₹16,518.11 Cr total Electoral Bonds issued across 30 tranches (Mar 2018–Jan 2024; SBI/Lok Sabha reply); ₹12,155 Cr purchases and ₹12,769 Cr encashments published in matched Apr 2019–Jan 2024 ECI dataset",
+      "summary": "Notified on January 2, 2018 via Gazette Notification S.O. 29(E) following amendments enacted through the Finance Act, 2017, the Electoral Bonds Scheme enabled anonymous corporate and individual donations to political parties through State Bank of India (SBI) bearer instruments. On February 15, 2024, a unanimous five-judge Constitution Bench of the Supreme Court struck down the scheme and allied statutory exemptions as unconstitutional, holding that anonymous political funding infringes voters' right to information under Article 19(1)(a). Subsequent orders on March 11 and March 18, 2024 rejected SBI's extension request and compelled disclosure of unique alphanumeric serial codes matching donors to recipient parties on the Election Commission of India (ECI) portal.",
+      "primaryFindings": [
+        "On February 15, 2024, a five-judge Constitution Bench led by CJI D.Y. Chandrachud (2024 INSC 113 / (2024) 5 SCC 1) unanimously struck down the Electoral Bonds Scheme 2018 and corresponding amendments to the Income Tax Act (Section 13A), Representation of the People Act (Section 29C), and Companies Act (Section 182).",
+        "The Court held that political funding opacity violated Article 19(1)(a) by depriving citizens of information essential to evaluate potential policy quid pro quo, and ruled that the absolute donor-privacy rationale failed proportionality because non-anonymous banking channels already existed.",
+        "On March 11, 2024, the Supreme Court dismissed SBI's application seeking until June 30, 2024 to match donor and encashment silos, ordering submission by March 12 and ECI publication by March 15 (published March 14, 2024).",
+        "After initial March 14 datasets lacked unique bond identifiers, the Court directed SBI on March 18, 2024 to furnish all alphanumeric serial codes by March 21, 2024; ECI uploaded the complete matched files on March 21, 2024 (PIB Release ID 2015989)."
+      ],
+      "officialResponseAndDefense": "The Union Government and BJP leadership consistently defended Electoral Bonds as an institutional reform replacing unaccounted cash ('black money') with KYC-verified banking channels ('white money'). In April 2019, then-Finance Minister Arun Jaitley argued that forced public disclosure would push donors back to cash conduits. On March 11 and in April 2024 interviews, Prime Minister Narendra Modi stated that 'everyone will regret' scrapping the scheme because it created an auditable banking trail for political finance, while defending anonymity as a safeguard against political victimization of donors by rival state or central governments.",
+      "whyUnderReportedOrObscured": "For six years (2018–2024), donor identities were legally shielded from the public and the ECI under Section 29C(1) exemptions and SBI confidentiality clauses, even while SBI retained audit-trail KYC records and unique hidden alphanumeric codes that could only be read under UV light or internal bank ledgers—creating an informational asymmetry between the ruling executive and voters.",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "Electoral Bonds eliminated opaque cash donations by requiring KYC-compliant bank transfers and protected legitimate business donors from political vendettas.",
+        "mainstreamOutletsOrStatements": "Union Ministers Arun Jaitley (2019), Amit Shah (2018), MoS Finance Pankaj Chaudhary (Lok Sabha reply, Feb 2024), and PM Narendra Modi (April 2024 ANI/broadcast interviews).",
+        "primaryRecordOrIndependentFinding": "A unanimous 5-judge Supreme Court Constitution Bench ruled the scheme violated Article 19(1)(a) and noted that donor anonymity selectively concealed corporate influence from voters while leaving audit metadata accessible inside a state-owned bank.",
+        "independentSourceIds": [
+          "src-sc-judgment-pdf",
+          "src-scobserver-feb24",
+          "src-scobserver-mar24",
+          "src-eci-portal"
+        ],
+        "officialSourceIds": [
+          "src-pib-mar21",
+          "src-jaitley-ie",
+          "src-modi-yt"
+        ],
+        "framingGapSummary": "Official defenses framed the scheme strictly as a choice between banking-channel bonds and unregulated cash, whereas the Supreme Court noted transparent non-anonymous banking mechanisms (such as electoral trusts and traceable bank transfers) already existed without sacrificing voter rights."
+      },
+      "timeline": [
+        {
+          "date": "2017-03-31",
+          "title": "Finance Act, 2017 receives Presidential Assent",
+          "description": "Enacted amendments to the RBI Act, Income Tax Act, Representation of the People Act, and Companies Act Section 182 to enable Electoral Bonds.",
+          "sourceId": "src-hindu-explainer"
+        },
+        {
+          "date": "2018-01-02",
+          "title": "Electoral Bond Scheme 2018 notified",
+          "description": "Ministry of Finance notified Gazette S.O. 29(E) establishing bearer bonds in denominations up to ₹1 crore sold exclusively through designated SBI branches.",
+          "sourceId": "src-scheme-pdf"
+        },
+        {
+          "date": "2024-02-15",
+          "title": "Supreme Court strikes down Electoral Bonds Scheme",
+          "description": "Five-judge Constitution Bench unanimously invalidates the scheme as unconstitutional under Articles 19(1)(a) and 14, ordering SBI to halt sales and submit records to ECI.",
+          "sourceId": "src-sc-judgment-pdf"
+        },
+        {
+          "date": "2024-03-11",
+          "title": "SC rejects SBI extension plea",
+          "description": "Constitution Bench dismisses SBI's request for time until June 30, 2024 and directs immediate disclosure of purchaser and redemption records.",
+          "sourceId": "src-scobserver-mar24"
+        },
+        {
+          "date": "2024-03-18",
+          "title": "SC mandates disclosure of alphanumeric serial numbers",
+          "description": "Court directs SBI Chairman to submit complete transaction records including unique bond serial codes by March 21, 2024.",
+          "sourceId": "src-scobserver-mar24"
+        },
+        {
+          "date": "2024-03-21",
+          "title": "ECI publishes matched SBI bond records",
+          "description": "ECI uploads complete donor-to-party matched datasets supplied by SBI on its public portal in compliance with SC orders (PIB PRID 2015989).",
+          "sourceId": "src-pib-mar21"
+        }
+      ],
+      "entityIds": [
+        "supreme-court-india",
+        "sbi",
+        "eci",
+        "ministry-of-finance",
+        "adr",
+        "common-cause",
+        "bjp",
+        "inc",
+        "dy-chandrachud",
+        "sanjiv-khanna",
+        "narendra-modi",
+        "arun-jaitley",
+        "pankaj-chaudhary",
+        "electoral-bonds-scheme"
+      ],
+      "sources": [
+        {
+          "id": "src-sc-judgment-pdf",
+          "title": "Supreme Court Judgment in Association for Democratic Reforms v. Union of India (WP(C) No. 880 of 2017)",
+          "publisher": "Supreme Court of India (archived via The Hindu)",
+          "date": "2024-02-15",
+          "type": "court_order",
+          "url": "https://www.thehindu.com/news/national/67849714-Electoral-Bond-Judgment-1.pdf",
+          "excerpt": "Unanimous Constitution Bench judgment (2024 INSC 113) declaring the Electoral Bond Scheme 2018 unconstitutional under Article 19(1)(a) and directing SBI disclosure."
+        },
+        {
+          "id": "src-scobserver-feb24",
+          "title": "Electoral Bonds Constitution Bench | Judgement Summary",
+          "publisher": "Supreme Court Observer",
+          "date": "2024-02-15",
+          "type": "court_order",
+          "url": "https://www.scobserver.in/reports/electoral-bonds-constitution-bench-judgement-summary/",
+          "excerpt": "Detailed summary of CJI Chandrachud's majority opinion and Justice Sanjiv Khanna's concurring judgment in WP(C) 880/2017."
+        },
+        {
+          "id": "src-scobserver-mar24",
+          "title": "Electoral Bonds | Supreme Court Orders complete disclosure of transaction details from SBI",
+          "publisher": "Supreme Court Observer",
+          "date": "2024-03-18",
+          "type": "court_order",
+          "url": "https://www.scobserver.in/reports/sbi-electoral-bonds-supreme-court-orders-complete-disclosure-of-transaction-details-from-state-bank-of-india/",
+          "excerpt": "Order directing SBI to furnish every detail including unique alphanumeric numbers of all Electoral Bonds purchased and encashed."
+        },
+        {
+          "id": "src-eci-portal",
+          "title": "Disclosure of Electoral Bonds — Official ECI Repository",
+          "publisher": "Election Commission of India",
+          "date": "2024-03-21",
+          "type": "statutory_filing",
+          "url": "https://www.eci.gov.in/disclosure-of-electoral-bonds",
+          "excerpt": "Official public portal hosting Part I purchaser disclosures, Part II party redemption lists, and digitized SC Registry sealed-cover records."
+        },
+        {
+          "id": "src-pib-mar21",
+          "title": "Public disclosure by ECI of the data relating to electoral bonds as supplied by SBI",
+          "publisher": "Press Information Bureau (Election Commission of India)",
+          "date": "2024-03-21",
+          "type": "statutory_filing",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2015989&reg=48&lang=2",
+          "excerpt": "PIB release confirming ECI uploaded SBI electoral bonds data on 'as is where is basis' pursuant to SC orders dated Feb 15, Mar 11, and Mar 18, 2024."
+        },
+        {
+          "id": "src-scheme-pdf",
+          "title": "Electoral Bond Scheme, 2018 — Gazette Notification S.O. 29(E)",
+          "publisher": "Ministry of Finance (via Supreme Court Observer)",
+          "date": "2018-01-02",
+          "type": "statutory_filing",
+          "url": "https://www.scobserver.in/wp-content/uploads/2021/10/Electoral-Bonds-Scheme-2018.pdf",
+          "excerpt": "Gazette notification establishing bearer Electoral Bonds issued by SBI and confidentiality protections for buyers."
+        },
+        {
+          "id": "src-hindu-explainer",
+          "title": "The legality of the electoral bonds scheme | Explained",
+          "publisher": "The Hindu",
+          "date": "2023-10-30",
+          "type": "investigative_report",
+          "url": "https://www.thehindu.com/news/national/the-legality-of-the-electoral-bonds-scheme-explained/article67461007.ece",
+          "excerpt": "Background analysis of the Finance Act 2017 statutory changes to RBI Act, Companies Act, Income Tax Act, and RPA."
+        },
+        {
+          "id": "src-jaitley-ie",
+          "title": "Arun Jaitley: Electoral bonds a step ahead from earlier measures, debate 'ill informed'",
+          "publisher": "The Indian Express",
+          "date": "2019-04-05",
+          "type": "official_rebuttal",
+          "url": "https://indianexpress.com/article/business/arun-jaitley-electoral-bonds-a-step-ahead-from-earlier-measures-debate-ill-informed-5659542/",
+          "excerpt": "Finance Minister Arun Jaitley argued electoral bonds shifted political funding from unaccounted cash to clean banking channels."
+        },
+        {
+          "id": "src-modi-yt",
+          "title": "PM Modi On Why Everyone Will Regret Rollback Of Electoral Bonds Scheme",
+          "publisher": "India Today (Broadcast Interview)",
+          "date": "2024-04-15",
+          "type": "official_rebuttal",
+          "url": "https://www.youtube.com/watch?v=6aqrRe0c6MQ",
+          "excerpt": "PM Modi defended electoral bonds as providing a traceable banking trail for donations and argued its rollback risked a return to black money."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-eb-sc-wing",
+          "kind": "image",
+          "title": "Central Wing of the Supreme Court of India, New Delhi",
+          "caption": "Central Wing of the Supreme Court of India housing the Chief Justice's courtroom, where the five-judge Constitution Bench struck down the Electoral Bonds Scheme on February 15, 2024.",
+          "url": "/media/bonds/supreme-court-central-wing.jpg",
+          "sourceName": "Wikimedia Commons",
+          "date": "2019-12-11",
+          "licenseOrAttribution": "Photo by Subhashish Panigrahi, CC BY-SA 4.0, via Wikimedia Commons"
+        },
+        {
+          "id": "med-eb-eci-nirvachan",
+          "kind": "image",
+          "title": "Election Commission of India Headquarters (Nirvachan Sadan)",
+          "caption": "Display and media briefing room at Nirvachan Sadan, Election Commission of India, New Delhi — the statutory body mandated to publish SBI's electoral bond datasets in March 2024.",
+          "url": "/media/bonds/eci-nirvachan-sadan.jpg",
+          "sourceName": "Wikimedia Commons / PIB",
+          "date": "2009-05-16",
+          "licenseOrAttribution": "Election Commission of India via Press Information Bureau, Government Open Data License – India (GODL-India)"
+        },
+        {
+          "id": "med-eb-judgment-doc",
+          "kind": "document",
+          "title": "Constitution Bench Judgment PDF (WP(C) No. 880 of 2017)",
+          "caption": "Full 232-page judgment delivered on February 15, 2024 in Association for Democratic Reforms v. Union of India (2024 INSC 113).",
+          "url": "https://www.thehindu.com/news/national/67849714-Electoral-Bond-Judgment-1.pdf",
+          "sourceName": "Supreme Court of India / The Hindu Archive",
+          "date": "2024-02-15",
+          "licenseOrAttribution": "Public Judicial Record of the Supreme Court of India"
+        },
+        {
+          "id": "med-eb-ie-video",
+          "kind": "video",
+          "title": "What Is Electoral Bonds Scheme, And What Does The Court Have To Decide?",
+          "caption": "Video explainer by The Indian Express outlining the constitutional issues in WP(C) 880 of 2017 before CJI D.Y. Chandrachud's bench.",
+          "url": "https://www.youtube.com/watch?v=4aU_FAsYlqo",
+          "thumbnailUrl": "https://i.ytimg.com/vi/4aU_FAsYlqo/hqdefault.jpg",
+          "sourceName": "The Indian Express (YouTube)",
+          "date": "2023-11-01",
+          "licenseOrAttribution": "The Indian Express Official YouTube Channel"
+        },
+        {
+          "id": "med-eb-modi-video",
+          "kind": "video",
+          "title": "PM Modi On Why Everyone Will Regret Rollback Of Electoral Bonds Scheme",
+          "caption": "Official defense by Prime Minister Narendra Modi in April 2024 arguing Electoral Bonds created a traceable trail for political funding.",
+          "url": "https://www.youtube.com/watch?v=6aqrRe0c6MQ",
+          "thumbnailUrl": "https://i.ytimg.com/vi/6aqrRe0c6MQ/hqdefault.jpg",
+          "sourceName": "India Today (YouTube)",
+          "date": "2024-04-15",
+          "licenseOrAttribution": "India Today Official YouTube Broadcast"
+        }
+      ],
+      "tags": [
+        "supreme-court",
+        "article-19-1-a",
+        "sbi-disclosure",
+        "eci-data",
+        "alphanumeric-codes",
+        "constitutional-bench"
+      ]
+    },
+    {
+      "id": "top-donors-ed-it-raids-timeline",
+      "domain": "electoral-bonds",
+      "title": "Top Bond Purchasers & Central Agency Investigation / Contract Timelines",
+      "subtitle": "SBI–ECI transaction dates cross-referenced with ED/I-T/CBI enforcement actions and infrastructure tenders for Future Gaming, MEIL, Vedanta & Haldia Energy",
+      "period": "2019–2024",
+      "locationOrScope": "Multi-State (Tamil Nadu, Telangana, Maharashtra, Odisha, West Bengal)",
+      "legalStatus": "Court Dismissed / Clean Chit",
+      "amountDisputedOrInvolved": "Future Gaming ₹1,368 Cr; MEIL ₹966 Cr (+₹220 Cr Western UP Power Transmission); Vedanta ₹400.65 Cr; Haldia Energy ₹377 Cr (ECI/SBI data, Apr 2019–Jan 2024)",
+      "summary": "Following the March 2024 release of alphanumeric SBI data, cross-referencing by The Indian Express, Scroll.in, and The Wire documented that three of the top five electoral bond purchasers—Future Gaming & Hotel Services, Megha Engineering & Infrastructures Ltd (MEIL), and Vedanta—as well as Haldia Energy purchased substantial tranches while under active Enforcement Directorate (ED), Income Tax (I-T), or CBI scrutiny, or immediately prior to major state/central contracts. On August 2, 2024, however, the Supreme Court dismissed petitions seeking a court-monitored Special Investigation Team (SIT) probe into alleged quid pro quo, holding that temporal proximity alone amounted to 'sheer assumptions' without invoking ordinary criminal remedies.",
+      "primaryFindings": [
+        "Future Gaming & Hotel Services (led by Santiago Martin) was the single largest bond purchaser at ₹1,368 Cr (redeemed across TMC ₹542 Cr, DMK ₹503 Cr, YSRCP ₹154 Cr, BJP ₹100 Cr, INC ₹50 Cr, SKM ₹11 Cr, SDF ₹5 Cr); on April 7, 2022, it purchased ₹100 Cr in bonds five days after the ED provisionally attached ₹409.92 Cr of its assets on April 2, 2022.",
+        "Megha Engineering & Infrastructures Ltd (MEIL) ranked second overall at ₹966 Cr (plus ₹220 Cr via subsidiary Western UP Power Transmission; ~₹584–586 Cr to BJP, ₹195 Cr to BRS, ₹85 Cr to DMK, ₹37 Cr to YSRCP, ₹25 Cr to TDP, ₹17–18 Cr to INC). MEIL underwent an October 2019 I-T inspection and later bought ₹140 Cr in bonds on April 11, 2023—one month before securing the ₹14,400 Cr MMRDA Thane-Borivali twin tunnel contract.",
+        "Vedanta Ltd purchased ₹400.65 Cr in bonds (~₹230.15 Cr to BJP, ₹125 Cr to INC, ₹40 Cr to BJD), initiating purchases on April 16, 2019 (₹39.65 Cr) around environmental clearance approvals for its Rajasthan oil and gas expansion.",
+        "Haldia Energy Ltd (RP-Sanjiv Goenka Group) purchased ₹377 Cr in bonds (₹281 Cr to TMC, ₹81 Cr to BJP, ₹15 Cr to INC), after being named in a 2020 CBI FIR concerning Mahanadi Coalfields Ltd; The Indian Express reported two-thirds of 26 scrutinized firms bought bonds after agency actions."
+      ],
+      "officialResponseAndDefense": "MEIL publicly characterized the October 2019 Income Tax visit to its Hyderabad headquarters as a routine inspection rather than a punitive raid, and Vedanta stated its political donations were disclosed in statutory annual reports and exchange filings as permitted by Parliament's 2017–2018 framework. BJP spokespersons pointed out that Future Gaming and Haldia Energy directed the overwhelming majority of their bonds to opposition-ruled state parties (TMC, DMK, YSRCP), arguing this contradicted claims of central extortion. On August 2, 2024, a three-judge Supreme Court bench dismissed Article 32 pleas for an SIT probe as premature, ruling that timing correlations alone cannot trigger a roving judicial inquiry.",
+      "whyUnderReportedOrObscured": "Because SBI initially resisted disclosing alphanumeric serial codes and pre-2019 bonds remained outside the primary dataset, linking individual corporate donors to exact party redemptions and specific ED/I-T enforcement or tender dates required manual cross-referencing across thousands of pages of PDF tables and court/MCA records.",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "Corporate bond purchases reflected lawful political participation across multiple national and regional ruling parties, and temporal coincidence with routine tax inspections or public tenders does not establish corruption.",
+        "mainstreamOutletsOrStatements": "August 2, 2024 Supreme Court order dismissing SIT pleas; MEIL statement on 2019 IT inspection; BJP rebuttal noting TMC/DMK/BRS received major shares from top donors.",
+        "primaryRecordOrIndependentFinding": "Date-matched SBI–ECI ledgers and agency press notes document major bond tranches occurring days or weeks after ED attachments, I-T searches, CBI FIRs, or ahead of multi-thousand-crore public infrastructure awards.",
+        "independentSourceIds": [
+          "src-ie-top5-raids",
+          "src-ie-meil-thane",
+          "src-ie-26-firms",
+          "src-wire-vedanta",
+          "src-ie-10-firms"
+        ],
+        "officialSourceIds": [
+          "src-hindu-sit-dismiss",
+          "src-livelaw-sit",
+          "src-hindu-meil-it"
+        ],
+        "framingGapSummary": "Investigative outlets highlighted statistically striking post-raid purchase timing as red flags requiring probe, whereas the Supreme Court and official responses drew a strict evidentiary line between journalistic correlation and actionable criminal proof."
+      },
+      "timeline": [
+        {
+          "date": "2019-04-16",
+          "title": "Vedanta begins Electoral Bond purchases",
+          "description": "Vedanta purchases an initial ₹39.65 Cr tranche (eventually totaling ₹400.65 Cr across BJP, INC, and BJD) alongside Rajasthan oil/gas regulatory clearances.",
+          "sourceId": "src-wire-vedanta"
+        },
+        {
+          "date": "2019-10-11",
+          "title": "Income Tax officials inspect MEIL headquarters",
+          "description": "I-T Department conducts financial inspections at MEIL's Hyderabad head office, which MEIL terms a routine verification.",
+          "sourceId": "src-hindu-meil-it"
+        },
+        {
+          "date": "2022-04-02",
+          "title": "ED attaches ₹409.92 Cr assets of Future Gaming",
+          "description": "Enforcement Directorate issues provisional PMLA attachment against Santiago Martin's Future Gaming; five days later (April 7, 2022) Future Gaming buys ₹100 Cr in bonds.",
+          "sourceId": "src-ie-top5-raids"
+        },
+        {
+          "date": "2023-04-11",
+          "title": "MEIL buys ₹140 Cr bonds prior to MMRDA tender",
+          "description": "MEIL purchases ₹140 Cr in electoral bonds one month before winning the ₹14,400 Cr MMRDA Thane-Borivali twin tunnel contract in May 2023.",
+          "sourceId": "src-ie-meil-thane"
+        },
+        {
+          "date": "2024-03-25",
+          "title": "Media data match maps 26 probed firms to bond buys",
+          "description": "The Indian Express publishes multi-company audit matching ED, CBI, and I-T actions against corporate bond purchase dates including Haldia Energy and Vedanta.",
+          "sourceId": "src-ie-26-firms"
+        },
+        {
+          "date": "2024-08-02",
+          "title": "Supreme Court dismisses SIT probe petitions",
+          "description": "Three-judge bench led by CJI D.Y. Chandrachud dismisses Common Cause/CPIL pleas for a court-monitored SIT probe into alleged bond quid pro quo as 'sheer assumptions'.",
+          "sourceId": "src-hindu-sit-dismiss"
+        }
+      ],
+      "entityIds": [
+        "future-gaming",
+        "santiago-martin",
+        "meil",
+        "vedanta",
+        "haldia-energy",
+        "enforcement-directorate",
+        "income-tax-dept",
+        "cbi",
+        "bjp",
+        "aitc-tmc",
+        "dmk",
+        "brs",
+        "inc",
+        "ysrcp",
+        "bjd",
+        "common-cause",
+        "supreme-court-india",
+        "indian-express",
+        "scroll-in",
+        "the-wire"
+      ],
+      "sources": [
+        {
+          "id": "src-ie-top5-raids",
+          "title": "3 of top 5 donors bought electoral bonds with ED and I-T knocking on their door",
+          "publisher": "The Indian Express",
+          "date": "2024-03-15",
+          "type": "investigative_report",
+          "url": "https://indianexpress.com/article/india/3-of-top-5-donors-bought-electoral-bonds-with-ed-and-i-t-knocking-on-their-door-9214783/",
+          "excerpt": "Analysis showing Future Gaming bought ₹100 Cr bonds on April 7, 2022, five days after ED's ₹409.92 Cr attachment on April 2, 2022."
+        },
+        {
+          "id": "src-scroll-frontpages",
+          "title": "'Lottery king', 'top donors': What front pages said about electoral bonds data released by EC",
+          "publisher": "Scroll.in",
+          "date": "2024-03-15",
+          "type": "investigative_report",
+          "url": "https://scroll.in/latest/1065225/lottery-king-top-donors-what-front-pages-said-about-electoral-bonds-data-released-by-ec",
+          "excerpt": "Synthesis of top corporate donors Future Gaming (₹1,368 Cr), MEIL (₹966 Cr), and Qwik Supply Chain (₹410 Cr) from ECI data."
+        },
+        {
+          "id": "src-ie-meil-thane",
+          "title": "Megha Engg bought electoral bonds worth Rs 140 crore month before getting Maharashtra project",
+          "publisher": "The Indian Express",
+          "date": "2024-03-15",
+          "type": "investigative_report",
+          "url": "https://indianexpress.com/article/india/megha-engg-bought-electoral-bonds-worth-rs-140-crore-month-before-getting-maharashtra-project-9214896/",
+          "excerpt": "SBI records show MEIL purchased ₹140 Cr bonds on April 11, 2023 shortly before being awarded MMRDA's ₹14,400 Cr twin tunnel project."
+        },
+        {
+          "id": "src-ie-meil-psu",
+          "title": "Donor No.2 Megha bought electoral bonds even as it got key Govt, PSU contracts",
+          "publisher": "The Indian Express",
+          "date": "2024-03-31",
+          "type": "investigative_report",
+          "url": "https://indianexpress.com/article/business/donor-no-2-megha-bought-poll-bonds-even-as-it-got-key-govt-psu-contracts-9242529/",
+          "excerpt": "Documents MEIL's ₹966 Cr bond purchases alongside major infrastructure projects including Zojila tunnel and Kaleshwaram works."
+        },
+        {
+          "id": "src-ie-26-firms",
+          "title": "Of 26 companies which faced agencies' heat, two-thirds bought electoral bonds after a knock on door",
+          "publisher": "The Indian Express",
+          "date": "2024-03-25",
+          "type": "investigative_report",
+          "url": "https://indianexpress.com/article/india/of-26-companies-which-faced-agencies-heat-two-thirds-bought-electoral-bonds-after-a-knock-on-door-9232255/",
+          "excerpt": "Data investigation tracking 26 probed corporate entities across ED, CBI, and I-T enforcement timelines and subsequent bond purchases."
+        },
+        {
+          "id": "src-ie-10-firms",
+          "title": "10 more firms bought poll bonds in probe shadow of ED, CBI & I-T",
+          "publisher": "The Indian Express",
+          "date": "2024-03-16",
+          "type": "investigative_report",
+          "url": "https://indianexpress.com/elections/10-more-firms-bought-poll-bonds-in-probe-shadow-of-ed-cbi-i-t-9216944/",
+          "excerpt": "Documents Haldia Energy's ₹377 Cr bond purchases and its 2020 CBI FIR linked to Mahanadi Coalfields Ltd."
+        },
+        {
+          "id": "src-wire-vedanta",
+          "title": "Mining Giant Vedanta Bought Electoral Bonds Worth Rs 400.65 Crore",
+          "publisher": "The Wire",
+          "date": "2024-03-15",
+          "type": "investigative_report",
+          "url": "https://m.thewire.in/article/politics/mining-giant-vedanta-bought-electoral-bonds-worth-rs-400-65-crore",
+          "excerpt": "Tracks Vedanta's ₹400.65 Cr bond tranches starting April 16, 2019 alongside MoEFCC Rajasthan oil-and-gas expansion clearances."
+        },
+        {
+          "id": "src-hindu-meil-it",
+          "title": "IT officials 'inspect' MEIL head office",
+          "publisher": "The Hindu",
+          "date": "2019-10-11",
+          "type": "official_rebuttal",
+          "url": "https://www.thehindu.com/news/cities/Hyderabad/it-officials-inspect-meil-head-office/article29660193.ece",
+          "excerpt": "Contemporaneous report recording MEIL's official statement clarifying that Income Tax officials conducted a routine inspection rather than a raid."
+        },
+        {
+          "id": "src-hindu-sit-dismiss",
+          "title": "SIT probe into electoral bonds: Supreme Court says 'quid pro quo' through electoral bonds are now just 'assumptions'",
+          "publisher": "The Hindu",
+          "date": "2024-08-02",
+          "type": "court_order",
+          "url": "https://www.thehindu.com/news/national/sit-probe-into-electoral-bonds-supreme-court-says-it-would-be-premature-inappropriate-to-intervene-at-this-stage-under-article-32/article68476839.ece",
+          "excerpt": "SC Bench led by CJI D.Y. Chandrachud declines Article 32 SIT inquiry into alleged quid pro quo, directing petitioners to ordinary legal remedies."
+        },
+        {
+          "id": "src-livelaw-sit",
+          "title": "Supreme Court Dismisses Pleas for SIT Investigation into Electoral Bonds 'Quid Pro Quo'",
+          "publisher": "LiveLaw",
+          "date": "2024-08-02",
+          "type": "court_order",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-dismisses-pleas-for-sit-investigation-into-electoral-bonds-quid-pro-quo-says-ordinary-remedies-not-invoked-265451",
+          "excerpt": "Bench holds that ordering a roving court-monitored probe based solely on purchase-date proximity would be premature and inappropriate."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-donors-sbi-hq",
+          "kind": "image",
+          "title": "State Bank of India Corporate Centre, Mumbai",
+          "caption": "Corporate Centre of the State Bank of India in Mumbai — the sole authorized issuing and redeeming bank for all ₹16,518.11 crore of Electoral Bonds.",
+          "url": "/media/bonds/sbi-corporate-centre-mumbai.jpg",
+          "sourceName": "Wikimedia Commons",
+          "date": "2019-12-29",
+          "licenseOrAttribution": "Photo by Ganesh Dhamodkar, CC BY-SA 4.0, via Wikimedia Commons"
+        },
+        {
+          "id": "med-donors-eci-portal",
+          "kind": "document",
+          "title": "ECI Disclosure of Electoral Bonds Repository",
+          "caption": "Official Election Commission of India repository hosting SBI's bond purchaser and political party encashment filings.",
+          "url": "https://www.eci.gov.in/disclosure-of-electoral-bonds",
+          "sourceName": "Election Commission of India",
+          "date": "2024-03-21",
+          "licenseOrAttribution": "Official Statutory Public Disclosure (ECI / SBI)"
+        },
+        {
+          "id": "med-donors-wire-video",
+          "kind": "video",
+          "title": "The Wire Wrap Episode 5: Electoral Bonds, Election Commission, CAA",
+          "caption": "Video report examining SBI's disclosure of top corporate electoral bond buyers and political party redemptions.",
+          "url": "https://www.youtube.com/watch?v=3nwDRPXfVbg",
+          "thumbnailUrl": "https://i.ytimg.com/vi/3nwDRPXfVbg/hqdefault.jpg",
+          "sourceName": "The Wire (YouTube)",
+          "date": "2024-03-16",
+          "licenseOrAttribution": "The Wire Official YouTube Channel"
+        }
+      ],
+      "tags": [
+        "future-gaming",
+        "meil",
+        "vedanta",
+        "haldia-energy",
+        "ed-raids",
+        "sit-dismissed",
+        "quid-pro-quo-debate"
+      ]
+    },
+    {
+      "id": "pharma-infra-bonds-regulatory-windows",
+      "domain": "electoral-bonds",
+      "title": "Pharmaceutical & Infrastructure Firms Buying Bonds Around Arrests, Raids & Tender Windows",
+      "subtitle": "Documented bond trails for Aurobindo Pharma, Hetero Group, Torrent Group, Dr. Reddy's, Natco Pharma & Navayuga Engineering",
+      "period": "2018–2024",
+      "locationOrScope": "Telangana, Andhra Pradesh, Gujarat, Delhi, Uttarakhand",
+      "legalStatus": "Under Investigation / Pending",
+      "amountDisputedOrInvolved": "₹900+ Cr by ~30 pharma & healthcare firms (Dr. Reddy's ₹80 Cr, Natco ₹69.25 Cr, Hetero ₹60 Cr, Aurobindo ₹52 Cr); Torrent Group ₹184 Cr; Navayuga Engineering ₹55 Cr",
+      "summary": "Data analyses of the March 2024 SBI–ECI records by The Indian Express, Scroll.in, Newslaundry, and The News Minute identified concentrated sectoral bond purchases by pharmaceutical and infrastructure firms facing active regulatory, tax, or criminal proceedings or competing for public-sector tenders. Notable timelines included Aurobindo Pharma buying ₹5 Cr in bonds five days after its director's arrest in the Delhi Excise Policy case, Hetero Pharma purchasing ₹60 Cr after October 2021 I-T raids, and Navayuga Engineering buying ₹30 Cr six months after October 2018 I-T searches—while Torrent Group directed ₹137 Cr of its ₹184 Cr bond pool to the BJP ahead of major Gujarat power contracts.",
+      "primaryFindings": [
+        "Around 30 pharmaceutical and healthcare companies collectively purchased over ₹900 Cr in electoral bonds, led by Dr. Reddy's Laboratories (~₹80 Cr), Torrent Pharmaceuticals (~₹77.5 Cr standalone within Torrent Group's ₹184 Cr total), Natco Pharma (₹69.25 Cr), Hetero Group (₹60 Cr), and Aurobindo Pharma (₹52 Cr).",
+        "Aurobindo Pharma director P. Sarath Chandra Reddy was arrested by the ED on November 10, 2022 in the Delhi Excise Policy case; on November 15, 2022, Aurobindo Pharma bought ₹5 Cr in bonds encashed by the BJP on November 21, 2022, followed by additional ₹30 Cr purchases after Reddy received bail (May 2023) and turned approver (June 2023).",
+        "Hetero Pharma Group bought zero bonds before October 6–9, 2021 Income Tax raids (in which authorities reported ₹550 Cr unaccounted income and ₹142 Cr cash), then purchased ₹60 Cr between April 2022 and October 2023 (₹50 Cr encashed by BRS, ₹10 Cr by BJP).",
+        "Navayuga Engineering Co. Ltd (contractor for the Uttarakhand Silkyara-Barkot tunnel and major national infrastructure works) was raided by the I-T Department on October 26, 2018; six months later in April 2019 it bought ₹30 Cr in bonds, reaching ₹55 Cr by October 2022—100% redeemed by the BJP.",
+        "Gujarat-based Torrent Group (Torrent Power and Torrent Pharmaceuticals) bought ₹184 Cr in bonds (₹137 Cr redeemed by BJP), later signing ₹47,350 Cr investment MoUs with Gujarat (January 2024) and receiving an NTPC Vidyut Vyapar Nigam power supply contract (March 2024)."
+      ],
+      "officialResponseAndDefense": "Legal and investigative officials cited in press briefings around the Delhi Excise Policy prosecution rejected linking corporate bond transactions to court-approved bail or P. Sarath Chandra Reddy's approver testimony, noting his bail and pardon were granted by competent courts on legal merits. Navayuga Engineering and several pharma firms did not issue public statements answering media queries on bond timing. Government and party defenders emphasized that pharma and energy companies donated across multiple parties (BRS, INC, TDP, YSRCP, AAP, and BJP) and that MoUs or NTPC tenders followed standard state investment summits and competitive bidding, a distinction reinforced when the Supreme Court declined an SIT probe in August 2024.",
+      "whyUnderReportedOrObscured": "Because pharma and infra firms frequently split purchases across multiple subsidiaries (such as Hetero Drugs, Hetero Labs, Hetero Biopharma, and Torrent Power/Pharma) and donated under anonymized bearer codes until March 21, 2024, sectoral concentration in Hyderabad and Ahmedabad only became visible once journalists aggregated subsidiary-level CIN/ROC records.",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "Pharmaceutical and infrastructure enterprises legally supported multiple ruling and opposition parties across states; court-monitored bail/approver proceedings and competitive power or highway tenders operate independently of political donations.",
+        "mainstreamOutletsOrStatements": "Delhi Rouse Avenue Court orders in the Delhi Excise Policy case; Supreme Court Aug 2, 2024 dismissal of roving quid pro quo probes; official assertions of transparent tender processes.",
+        "primaryRecordOrIndependentFinding": "Matched SBI bond serial numbers establish exact post-arrest and post-raid purchase windows for Aurobindo (5 days post-arrest), Hetero (6 months post-I-T raid), and Navayuga (6 months post-I-T raid).",
+        "independentSourceIds": [
+          "src-ie-aurobindo",
+          "src-ie-pharma900",
+          "src-nl-torrent",
+          "src-scroll-navayuga",
+          "src-tnm-navayuga"
+        ],
+        "officialSourceIds": [
+          "src-hindu-sit-dismiss",
+          "src-livelaw-sit"
+        ],
+        "framingGapSummary": "While official narratives emphasize the absence of proven judicial illegality and cross-party donations, independent datasets show sharp step-changes from zero historical bond purchases to multi-crore tranches immediately after central agency arrests or raids."
+      },
+      "timeline": [
+        {
+          "date": "2018-10-26",
+          "title": "Income Tax raids on Navayuga Engineering",
+          "description": "I-T Department conducts searches at Navayuga Engineering offices in Hyderabad and Visakhapatnam; six months later (April 2019) Navayuga buys ₹30 Cr in bonds.",
+          "sourceId": "src-scroll-navayuga"
+        },
+        {
+          "date": "2021-10-06",
+          "title": "I-T searches on Hetero Pharma Group",
+          "description": "Income Tax raids across Hetero Pharma premises report ₹550 Cr unaccounted income and ₹142 Cr cash; group begins buying ₹60 Cr in bonds from April 2022.",
+          "sourceId": "src-ie-26-firms-pharma"
+        },
+        {
+          "date": "2022-11-10",
+          "title": "ED arrests Aurobindo Pharma director P. Sarath Chandra Reddy",
+          "description": "ED arrests Reddy in the Delhi Excise Policy PMLA investigation; five days later (Nov 15, 2022) Aurobindo buys ₹5 Cr in electoral bonds.",
+          "sourceId": "src-ie-aurobindo"
+        },
+        {
+          "date": "2022-11-21",
+          "title": "BJP encashes ₹5 Cr Aurobindo Pharma bonds",
+          "description": "SBI alphanumeric records confirm BJP redeemed the ₹5 Cr bonds bought immediately after Reddy's arrest; ₹30 Cr more followed after he turned approver in 2023.",
+          "sourceId": "src-ie-aurobindo"
+        },
+        {
+          "date": "2024-03-15",
+          "title": "₹900+ Cr pharma donor cluster documented",
+          "description": "The Indian Express maps ~30 pharma/healthcare firms contributing ₹900+ Cr via bonds, including Dr. Reddy's, Torrent, Natco, Hetero, and Aurobindo.",
+          "sourceId": "src-ie-pharma900"
+        },
+        {
+          "date": "2024-03-22",
+          "title": "Torrent Group ₹184 Cr bond distribution published",
+          "description": "Newslaundry details Torrent Power and Torrent Pharma's ₹184 Cr bond purchases (₹137 Cr to BJP) alongside January 2024 Gujarat MoUs and NTPC supply contracts.",
+          "sourceId": "src-nl-torrent"
+        }
+      ],
+      "entityIds": [
+        "aurobindo-pharma",
+        "sarath-chandra-reddy",
+        "hetero-group",
+        "torrent-group",
+        "dr-reddys",
+        "natco-pharma",
+        "navayuga-engineering",
+        "enforcement-directorate",
+        "income-tax-dept",
+        "bjp",
+        "brs",
+        "inc",
+        "tdp",
+        "ysrcp",
+        "indian-express",
+        "scroll-in",
+        "newslaundry"
+      ],
+      "sources": [
+        {
+          "id": "src-ie-aurobindo",
+          "title": "Days after Aurobindo Pharma director's arrest, BJP encashed Rs 5-crore bonds bought by firm",
+          "publisher": "The Indian Express",
+          "date": "2024-03-22",
+          "type": "investigative_report",
+          "url": "https://indianexpress.com/article/india/days-after-aurobindo-pharma-directors-arrest-bjp-encashed-5-crore-bonds-bought-by-firm-9227644/",
+          "excerpt": "Alphanumeric bond matching showing Nov 15, 2022 purchase (5 days after Nov 10 ED arrest) and Nov 21, 2022 BJP encashment, plus ₹30 Cr post-approver tranches."
+        },
+        {
+          "id": "src-ie-pharma900",
+          "title": "30 pharma and healthcare firms together bought electoral bonds worth over Rs 900 crore",
+          "publisher": "The Indian Express",
+          "date": "2024-03-15",
+          "type": "investigative_report",
+          "url": "https://indianexpress.com/article/india/30-pharma-and-healthcare-firms-together-bought-electoral-bonds-worth-over-rs-900-crore-9214871/",
+          "excerpt": "Sectoral breakdown highlighting Dr. Reddy's (₹80 Cr), Torrent Pharma, Natco Pharma (₹69.25 Cr), Hetero, and Aurobindo among ~30 pharma buyers."
+        },
+        {
+          "id": "src-ie-26-firms-pharma",
+          "title": "Of 26 companies which faced agencies' heat, two-thirds bought electoral bonds after a knock on door",
+          "publisher": "The Indian Express",
+          "date": "2024-03-25",
+          "type": "investigative_report",
+          "url": "https://indianexpress.com/article/india/of-26-companies-which-faced-agencies-heat-two-thirds-bought-electoral-bonds-after-a-knock-on-door-9232255/",
+          "excerpt": "Documents Hetero Pharma Group's ₹60 Cr bond purchases (₹50 Cr BRS, ₹10 Cr BJP) following October 2021 I-T raids."
+        },
+        {
+          "id": "src-nl-torrent",
+          "title": "Torrent Group buys Rs 184 crore electoral bonds, lion's share of Rs 137 crore goes to BJP",
+          "publisher": "Newslaundry",
+          "date": "2024-03-22",
+          "type": "investigative_report",
+          "url": "https://www.newslaundry.com/2024/03/22/torrent-group-buys-rs-184-crore-electoral-bonds-lions-share-of-rs-137-crore-goes-to-bjp",
+          "excerpt": "Tracks ₹184 Cr Torrent Group bond purchases across Torrent Power and Torrent Pharma alongside Gujarat MoUs and NTPC contract dates."
+        },
+        {
+          "id": "src-scroll-navayuga",
+          "title": "Electoral bonds: Telangana-Andhra firm bought bonds worth Rs 55 crore six months after IT raids",
+          "publisher": "Scroll.in",
+          "date": "2024-03-15",
+          "type": "investigative_report",
+          "url": "https://scroll.in/article/1065221/telangana-andhra-firm-bought-bonds-worth-rs-55-crore-six-months-after-tax-raids",
+          "excerpt": "Navayuga Engineering bought ₹30 Cr in April 2019 and ₹25 Cr later—totaling ₹55 Cr—starting six months after Oct 2018 I-T searches."
+        },
+        {
+          "id": "src-tnm-navayuga",
+          "title": "Telangana-Andhra firm bought bonds worth Rs 55 crore six months after IT raids",
+          "publisher": "The News Minute",
+          "date": "2024-03-15",
+          "type": "investigative_report",
+          "url": "https://www.thenewsminute.com/news/telangana-andhra-firm-bought-bonds-worth-rs-55-crore-six-months-after-it-raids",
+          "excerpt": "Notes Navayuga Engineering did not respond to media queries regarding its ₹55 Cr bond purchases after I-T and RoC inspections."
+        },
+        {
+          "id": "src-ht-navayuga",
+          "title": "Firm building Silkyara tunnel donated ₹55 crore in electoral bonds to BJP",
+          "publisher": "Hindustan Times",
+          "date": "2024-03-22",
+          "type": "investigative_report",
+          "url": "https://www.hindustantimes.com/india-news/firm-building-uttarakhands-silkyara-tunnel-donated-rs-55-crore-electoral-bonds-to-bjp-101711123617725.html",
+          "excerpt": "Confirms all ₹55 Cr of Navayuga Engineering's electoral bonds were redeemed exclusively by the BJP."
+        },
+        {
+          "id": "src-wire-navayuga",
+          "title": "Navayuga Engineering, Responsible for Building the Collapsed Silkyara Tunnel, Bought Rs 55 Cr of Bonds",
+          "publisher": "The Wire",
+          "date": "2024-03-15",
+          "type": "investigative_report",
+          "url": "https://m.thewire.in/article/business/navayuga-engineering-responsible-for-building-the-collapsed-silkyara-tunnel-bought-rs-55-cr-of-bonds",
+          "excerpt": "Links ECI bond records for Navayuga Engineering with major national tunneling and irrigation contracts."
+        },
+        {
+          "id": "src-hindu-sit-dismiss",
+          "title": "SIT probe into electoral bonds: Supreme Court says 'quid pro quo' through electoral bonds are now just 'assumptions'",
+          "publisher": "The Hindu",
+          "date": "2024-08-02",
+          "type": "court_order",
+          "url": "https://www.thehindu.com/news/national/sit-probe-into-electoral-bonds-supreme-court-says-it-would-be-premature-inappropriate-to-intervene-at-this-stage-under-article-32/article68476839.ece",
+          "excerpt": "Supreme Court rules that proximity between bond purchases, contracts, or agency cases cannot trigger an Article 32 SIT probe without ordinary criminal proceedings."
+        },
+        {
+          "id": "src-livelaw-sit",
+          "title": "Supreme Court Dismisses Pleas for SIT Investigation into Electoral Bonds 'Quid Pro Quo'",
+          "publisher": "LiveLaw",
+          "date": "2024-08-02",
+          "type": "court_order",
+          "url": "https://www.livelaw.in/top-stories/supreme-court-dismisses-pleas-for-sit-investigation-into-electoral-bonds-quid-pro-quo-says-ordinary-remedies-not-invoked-265451",
+          "excerpt": "Records judicial dismissal of SIT petitions seeking blanket investigation into donor-agency and tender correlations."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-pharma-sc-bldg",
+          "kind": "image",
+          "title": "Supreme Court of India Complex, New Delhi",
+          "caption": "Exterior facade of the Supreme Court of India, which dismissed Article 32 SIT petitions in August 2024 after compelling full SBI-ECI bond disclosures in March 2024.",
+          "url": "/media/bonds/supreme-court-building.jpg",
+          "sourceName": "Wikimedia Commons",
+          "date": "2017-07-07",
+          "licenseOrAttribution": "Photo by Pinakpani, CC BY-SA 4.0, via Wikimedia Commons"
+        },
+        {
+          "id": "med-pharma-ie-video",
+          "kind": "video",
+          "title": "Electoral Bond Case: Supreme Court Questions Electoral Bond Scheme Secrecy",
+          "caption": "Video report by The Indian Express analyzing judicial scrutiny of anonymous corporate funding and potential quid pro quo.",
+          "url": "https://www.youtube.com/watch?v=rQhQx11Kntg",
+          "thumbnailUrl": "https://i.ytimg.com/vi/rQhQx11Kntg/hqdefault.jpg",
+          "sourceName": "The Indian Express (YouTube)",
+          "date": "2023-11-02",
+          "licenseOrAttribution": "The Indian Express Official YouTube Channel"
+        }
+      ],
+      "tags": [
+        "pharmaceuticals",
+        "aurobindo-pharma",
+        "hetero",
+        "torrent-group",
+        "navayuga-engineering",
+        "ed-arrest",
+        "it-raids"
+      ]
+    },
+    {
+      "id": "fcra-retrospective-amendments-corporate-cap",
+      "domain": "electoral-bonds",
+      "title": "FCRA Retrospective Amendments (2016/2018) & Removal of 7.5% Corporate Profit Cap",
+      "subtitle": "Finance Act Money Bill provisions shielding pre-2010 foreign-source donations and deleting Section 182 Companies Act ceilings",
+      "period": "2014–2025",
+      "locationOrScope": "Parliament of India, Delhi High Court & Supreme Court of India",
+      "legalStatus": "SC Ruling Issued",
+      "amountDisputedOrInvolved": "Deletion of 7.5% net-profit corporate cap struck down (Feb 15, 2024); pre-2010 Vedanta subsidiary donations to BJP & INC immunized back to Aug 5, 1976 via Finance Acts 2016 & 2018",
+      "summary": "Beyond bearer bonds themselves, the political finance architecture rested on three Finance Act Money Bill amendments passed between 2016 and 2018. After the Delhi High Court held on March 28, 2014 that both the BJP and Congress violated the Foreign Contribution (Regulation) Act (FCRA) by accepting funds from UK-based Vedanta subsidiaries Sterlite and Sesa Goa, Parliament passed retrospective FCRA amendments in the Finance Acts of 2016 and 2018 dating back to August 5, 1976. Meanwhile, the Finance Act, 2017 deleted the 7.5% corporate profit cap and recipient-disclosure clause in Section 182 of the Companies Act, 2013—changes the Supreme Court struck down as manifestly arbitrary in February 2024 while leaving the separate FCRA challenge pending.",
+      "primaryFindings": [
+        "On March 28, 2014, a Division Bench of the Delhi High Court in ADR & E.A.S. Sarma v. Union of India held that donations accepted by both the BJP and INC from Vedanta's Indian subsidiaries (Sterlite Industries and Sesa Goa) violated the FCRA because parent company Vedanta Resources was UK-incorporated.",
+        "Section 236 of the Finance Act, 2016 (assented May 14, 2016) retrospectively amended Section 2(1)(j)(vi) of FCRA, 2010 effective September 26, 2010 so Indian subsidiaries within FEMA foreign-investment caps were no longer deemed 'foreign sources'.",
+        "Because pre-2010 Vedanta donations remained exposed to contempt proceedings, Section 220 of the Finance Act, 2018 (assented March 29, 2018) amended the 2016 proviso to operate retrospectively from August 5, 1976, extinguishing past FCRA liability for both major parties.",
+        "Section 154 of the Finance Act, 2017 removed the Section 182(1) ceiling limiting corporate political donations to 7.5% of three-year average net profits and removed the Section 182(3) mandate to name recipient parties in company P&L accounts.",
+        "On February 15, 2024, the Supreme Court struck down the Section 182 amendments as manifestly arbitrary under Article 14, restoring the 7.5% profit cap and disclosure rule, while explicitly segregating the petitions challenging the 2016/2018 FCRA Money Bill amendments as still pending adjudication."
+      ],
+      "officialResponseAndDefense": "In an official Ministry of Home Affairs press clarification dated March 7, 2018 (PIB PRID 1522983), the Government stated that Section 29B of the RPA and the FCRA still bar political parties from foreign contributions, and explained that the Finance Act 2016/2018 amendments merely aligned FCRA definitions with FEMA sectoral limits so ordinary Indian-registered companies with permissible foreign institutional shareholders were not penalized as foreign sources. Regarding Section 182 of the Companies Act, government defenders argued the 7.5% cap had incentivized shell entities and off-book cash donations, whereas removing it encouraged legitimate corporate balance-sheet giving.",
+      "whyUnderReportedOrObscured": "All three statutory transformations—FCRA retroactivity (2016 and 2018) and the Section 182 Companies Act overhaul (2017)—were enacted inside omnibus Finance Bills certified as Money Bills, bypassing Rajya Sabha amendment scrutiny and avoiding standalone electoral-reform parliamentary debates.",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "The FCRA clarification harmonized corporate definitions with FEMA foreign-investment norms, while lifting the 7.5% Companies Act cap discouraged shell intermediaries and off-book cash.",
+        "mainstreamOutletsOrStatements": "Ministry of Home Affairs PIB Press Release (March 7, 2018); Union Budget 2017–18 legislative memoranda.",
+        "primaryRecordOrIndependentFinding": "Statutory texts and Delhi HC records show the 2016 and 2018 retrospective provisos immunized BJP and INC from an adverse High Court FCRA judgment back to 1976, while the Supreme Court held unlimited corporate funding under amended Section 182 violated Article 14.",
+        "independentSourceIds": [
+          "src-adr-delhihc",
+          "src-wire-fcra2018",
+          "src-adr-fcra-notice",
+          "src-sc-judgment-cap",
+          "src-adr-182"
+        ],
+        "officialSourceIds": [
+          "src-pib-fcra2018",
+          "src-finact-2016-pdf"
+        ],
+        "framingGapSummary": "Government briefings presented the FCRA change as technical alignment with FEMA rules and omitted the immediate legal effect of neutralizing the 2014 Delhi High Court contempt exposure for both BJP and Congress."
+      },
+      "timeline": [
+        {
+          "date": "2014-03-28",
+          "title": "Delhi HC rules BJP & INC violated FCRA via Vedanta donations",
+          "description": "Division Bench holds Sterlite and Sesa Goa constituted 'foreign sources' under FCRA 1976 and directs Centre/ECI action within six months.",
+          "sourceId": "src-adr-delhihc"
+        },
+        {
+          "date": "2016-05-14",
+          "title": "Finance Act, 2016 amends FCRA back to 2010",
+          "description": "Section 236 modifies 'foreign source' definition retrospectively from September 26, 2010 via Money Bill.",
+          "sourceId": "src-finact-2016-pdf"
+        },
+        {
+          "date": "2017-03-31",
+          "title": "Finance Act, 2017 removes 7.5% corporate donation cap",
+          "description": "Amends Section 182 of Companies Act, 2013 to permit unlimited corporate political contributions and remove recipient party disclosure.",
+          "sourceId": "src-adr-182"
+        },
+        {
+          "date": "2018-03-07",
+          "title": "MHA defends 2018 retrospective FCRA clause",
+          "description": "Ministry of Home Affairs issues PIB release explaining Clause 217 (Section 220) extending FCRA amendment back to August 5, 1976.",
+          "sourceId": "src-pib-fcra2018"
+        },
+        {
+          "date": "2018-03-29",
+          "title": "Finance Act, 2018 receives Presidential Assent",
+          "description": "Enacts Section 220, retroactively condoning pre-2010 corporate foreign-subsidiary donations back to 1976.",
+          "sourceId": "src-wire-fcra2018"
+        },
+        {
+          "date": "2024-02-15",
+          "title": "SC restores 7.5% cap; segregates FCRA challenge",
+          "description": "Supreme Court strikes down deletion of Section 182's 7.5% profit cap under Article 14 while noting the 2016/2018 FCRA Money Bill petitions remain pending separately.",
+          "sourceId": "src-sc-judgment-cap"
+        }
+      ],
+      "entityIds": [
+        "parliament-of-india",
+        "ministry-of-finance",
+        "ministry-of-home-affairs",
+        "delhi-high-court",
+        "supreme-court-india",
+        "vedanta",
+        "bjp",
+        "inc",
+        "adr",
+        "the-wire"
+      ],
+      "sources": [
+        {
+          "id": "src-adr-delhihc",
+          "title": "Vedanta Donation to Congress, BJP Violated FCRA: Delhi HC",
+          "publisher": "Association for Democratic Reforms (Media Archive)",
+          "date": "2014-03-28",
+          "type": "court_order",
+          "url": "http://adrindia.org/media/adr-in-news/vedanta-donation-congress-bjp-violated-fcra-delhi-hc",
+          "excerpt": "Summary of the March 28, 2014 Delhi High Court judgment holding BJP and INC guilty of violating FCRA by accepting donations from Vedanta subsidiaries."
+        },
+        {
+          "id": "src-finact-2016-pdf",
+          "title": "The Finance Act, 2016 (Official Gazette Text)",
+          "publisher": "Government of India (via Supreme Court Observer)",
+          "date": "2016-05-14",
+          "type": "statutory_filing",
+          "url": "https://www.scobserver.in/wp-content/uploads/2021/10/fin-act2016.pdf",
+          "excerpt": "Statutory text including Section 236 retrospectively amending the definition of 'foreign source' under FCRA, 2010."
+        },
+        {
+          "id": "src-pib-fcra2018",
+          "title": "Ministry of Home Affairs Clarification: Amendment in FCRA (Finance Bill 2018)",
+          "publisher": "Press Information Bureau (Ministry of Home Affairs)",
+          "date": "2018-03-07",
+          "type": "official_rebuttal",
+          "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1522983&reg=48&lang=2",
+          "excerpt": "Official MHA statement explaining Clause 217 of Finance Bill 2018 amending Section 236 of Finance Act 2016 regarding FEMA-compliant shareholding thresholds."
+        },
+        {
+          "id": "src-wire-fcra2018",
+          "title": "Finance Bill Amends FCRA Again to Condone Illegal Donations to BJP, Congress from Foreign Companies",
+          "publisher": "The Wire",
+          "date": "2018-02-01",
+          "type": "investigative_report",
+          "url": "https://thewire.in/politics/finance-bill-seeks-amend-fcra-condone-illegal-donations-bjp-congress-received-foreign-companies",
+          "excerpt": "Analyzes how Section 220 pushed the FCRA amendment back to August 5, 1976 to shield pre-2010 donations from High Court contempt action."
+        },
+        {
+          "id": "src-adr-fcra-notice",
+          "title": "In a Win for Activists, SC Issues Notice to Centre on Plea Challenging Foreign Political Funding",
+          "publisher": "Association for Democratic Reforms",
+          "date": "2018-08-10",
+          "type": "court_order",
+          "url": "http://adrindia.org/content/win-activists-sc-issues-notice-centre-plea-challenging-foreign-political-funding",
+          "excerpt": "Documents Supreme Court notice on ADR's challenge to retrospective 2016 and 2018 FCRA Money Bill amendments."
+        },
+        {
+          "id": "src-sc-judgment-cap",
+          "title": "Supreme Court Judgment in ADR v. Union of India (Section 182 Cap & FCRA Segregation)",
+          "publisher": "Supreme Court of India (archived via The Hindu)",
+          "date": "2024-02-15",
+          "type": "court_order",
+          "url": "https://www.thehindu.com/news/national/67849714-Electoral-Bond-Judgment-1.pdf",
+          "excerpt": "Constitution Bench judgment (2024 INSC 113) striking down unlimited corporate funding under Section 182 as manifestly arbitrary under Article 14 while noting separate FCRA Money Bill petitions remained segregated."
+        },
+        {
+          "id": "src-adr-182",
+          "title": "Electoral Bonds Case: How going back is the way forward",
+          "publisher": "Association for Democratic Reforms",
+          "date": "2024-02-20",
+          "type": "investigative_report",
+          "url": "https://www.adrindia.org/content/electoral-bonds-case-how-going-back-way-forward",
+          "excerpt": "Analysis of restored 7.5% corporate profit cap and mandatory party-wise P&L disclosure under Section 182 of the Companies Act, 2013."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-fcra-sansad",
+          "kind": "image",
+          "title": "Old Sansad Bhavan (Parliament of India), New Delhi",
+          "caption": "Historic Parliament House in New Delhi where the Finance Acts of 2016, 2017, and 2018 enacted the FCRA retroactivity and Section 182 amendments as Money Bills.",
+          "url": "/media/bonds/sansad-bhavan-delhi.jpg",
+          "sourceName": "Wikimedia Commons",
+          "date": "2014-09-05",
+          "licenseOrAttribution": "Photo by Nikhilb239, CC BY-SA 4.0, via Wikimedia Commons"
+        },
+        {
+          "id": "med-fcra-new-parliament",
+          "kind": "image",
+          "title": "New Parliament Building (Sansad Bhavan), New Delhi",
+          "caption": "New Parliament complex in New Delhi where Lok Sabha disclosures on cumulative ₹16,518 crore bond sales were tabled in February 2024.",
+          "url": "/media/bonds/new-parliament-delhi.jpg",
+          "sourceName": "Wikimedia Commons / PIB",
+          "date": "2023-05-27",
+          "licenseOrAttribution": "Ministry of Parliamentary Affairs via PIB, Government Open Data License – India (GODL-India)"
+        },
+        {
+          "id": "med-fcra-finact2016",
+          "kind": "document",
+          "title": "Finance Act, 2016 (Official Text PDF)",
+          "caption": "Official Gazette text containing Section 236's retrospective amendment to FCRA, 2010.",
+          "url": "https://www.scobserver.in/wp-content/uploads/2021/10/fin-act2016.pdf",
+          "sourceName": "Government of India / Supreme Court Observer",
+          "date": "2016-05-14",
+          "licenseOrAttribution": "Official Statutory Publication of the Government of India"
+        }
+      ],
+      "tags": [
+        "fcra",
+        "finance-act-2016",
+        "finance-act-2018",
+        "section-182",
+        "money-bill",
+        "profit-cap",
+        "delhi-high-court"
+      ]
+    },
+    {
+      "id": "party-wise-redemptions-donor-concentration",
+      "domain": "electoral-bonds",
+      "title": "Party-Wise Bond Concentration, Unmatched Pre-2019 Tranches & Low-Profit Donors",
+      "subtitle": "Complete ECI/SBI party share breakdown, ₹4,002 Cr pre-April 2019 disclosure gap, Qwik Supply Chain (₹410 Cr) & 33 loss-making corporate buyers",
+      "period": "2018–2024",
+      "locationOrScope": "National (All Recognized Political Parties & Corporate Registrars)",
+      "legalStatus": "Parliamentary / RTI Disclosure",
+      "amountDisputedOrInvolved": "BJP ₹6,060.51 Cr (~47.5%), TMC ₹1,609.53 Cr, INC ₹1,421.86 Cr, BRS ₹1,214.70 Cr, BJD ₹775.50 Cr, DMK ₹639 Cr (out of ₹12,769 Cr matched redemptions; ₹4,002 Cr pre-Apr 2019 unattributed)",
+      "summary": "Parliamentary replies by MoS Finance Pankaj Chaudhary in February 2024 confirmed ₹16,518 crore in Electoral Bonds were sold across 30 tranches between March 2018 and January 2024. While the SBI–ECI March 2024 matched release covered ₹12,155 crore in purchases and ₹12,769 crore in encashments from April 12, 2019 onward, roughly ₹4,002 crore (9,159 bonds sold before April 12, 2019) fell outside the primary matched dump. Meanwhile, corporate-filing cross-checks by The Hindu, The Reporters' Collective, and The Indian Express documented 33 loss-making firms donating ₹582 crore and Qwik Supply Chain Pvt Ltd donating ₹410 crore against modest FY22 profits of ₹21.72 crore.",
+      "primaryFindings": [
+        "According to ECI/SBI April 2019–January 2024 matched redemptions compiled by ADR, the BJP redeemed ₹6,060.51 Cr (~47.5%), followed by AITC/TMC (₹1,609.53 Cr), INC (₹1,421.86 Cr), BRS (₹1,214.70 Cr), BJD (₹775.50 Cr), DMK (₹639.00 Cr), YSRCP (₹337 Cr), TDP (₹218.8 Cr), and Shiv Sena (₹158.4 Cr).",
+        "Over ₹4,002 Cr worth of bonds (9,159 bonds sold between March 2018 and April 11, 2019 ahead of the 2019 general election) fell outside the April 12, 2019 cutoff in SBI's Supreme Court disclosure—the period covered only by partial sealed-cover filings.",
+        "ADR analysis confirmed over 90% of total ₹16,518 Cr bonds issued carried the highest ₹1 Cr denomination, underscoring corporate rather than small-donor dominance.",
+        "Matching ECI records against corporate balance sheets, The Hindu and The Reporters' Collective reported that 33 loss-making companies donated ₹582 Cr in Electoral Bonds, with 75% redeemed by the BJP.",
+        "Third-largest overall buyer Qwik Supply Chain Pvt Ltd (registered at Navi Mumbai's Dhirubhai Ambani Knowledge City with shared directors linked to Reliance Group entities) bought ₹410 Cr (₹385 Cr to BJP, ₹25 Cr to Shiv Sena), spending ₹360 Cr in FY2021–22 despite posting a net profit of ₹21.72 Cr."
+      ],
+      "officialResponseAndDefense": "In March 2024, Union Home Minister Amit Shah defended the party-wise totals at a public conclave by noting that the BJP received roughly ₹6,000 Cr while opposition parties combined received the balance, arguing that on a per-MP basis (with BJP holding over 300 Lok Sabha seats versus ~242 opposition MPs) opposition parties raised proportionately more. Fact-checkers (The Quint) noted that total scheme sales across 2018–2024 were ₹16,518 Cr rather than ₹20,000 Cr and that BJP's cumulative total including 2018–19 exceeded ₹8,250 Cr, though BJP maintained that multi-party utilization proved broad systemic adoption. Regarding Qwik Supply Chain, Reliance stated Qwik was not a Reliance subsidiary; corporate donors relied on the then-valid Finance Act 2017 deletion of the 7.5% profit cap.",
+      "whyUnderReportedOrObscured": "Because the Supreme Court's 2019 interim order required sealed-cover filings only for bonds encashed up to that date and the February 2024 directive specified April 12, 2019 as the cutoff date, over ₹4,002 crore of pre-2019 election-cycle bond sales remained disconnected from buyer identities; similarly, loss-making and low-profit donors only surfaced when journalists linked ROC financial filings to ECI tables.",
+      "mediaFraming": {
+        "mainstreamOrOfficialNarrative": "All major national and state ruling parties—including BJP, TMC, Congress, BRS, BJD, and DMK—received electoral bonds, and BJP's receipts were proportionate to its larger parliamentary representation.",
+        "mainstreamOutletsOrStatements": "Home Minister Amit Shah's March 2024 India Today Conclave remarks; BJP spokespersons highlighting regional party encashments; Reliance clarification on Qwik Supply Chain.",
+        "primaryRecordOrIndependentFinding": "SBI/ECI records, Lok Sabha replies (₹16,518 Cr), and ROC financial filings establish that BJP received ~47.5% of matched redemptions, ₹4,002 Cr of pre-April 2019 sales lacked matched buyer records, and loss-making/low-profit entities donated hundreds of crores after the 7.5% cap was removed.",
+        "independentSourceIds": [
+          "src-adr-party-pdf",
+          "src-adr-16518",
+          "src-tnm-4002",
+          "src-hindu-33-loss",
+          "src-rc-qwik",
+          "src-quint-shah-fc"
+        ],
+        "officialSourceIds": [
+          "src-et-shah-2018",
+          "src-pib-mar21-party"
+        ],
+        "framingGapSummary": "Per-MP national averages advanced by BJP leadership obscured state-level ruling concentration, pre-2019 unattributed inflows, and the corporate profit-to-donation anomalies enabled by removing Section 182's 7.5% cap."
+      },
+      "timeline": [
+        {
+          "date": "2018-01-03",
+          "title": "Amit Shah defends Electoral Bonds as reform",
+          "description": "BJP President Amit Shah states Electoral Bonds reflect the government's resolve to eliminate cash black money and reform election funding.",
+          "sourceId": "src-et-shah-2018"
+        },
+        {
+          "date": "2024-02-15",
+          "title": "Lok Sabha & ADR record ₹16,518 Cr cumulative sales",
+          "description": "Parliamentary disclosures and ADR analyses confirm ₹16,518 Cr sold across 30 tranches since March 2018, with over 90% in ₹1 Cr bonds.",
+          "sourceId": "src-adr-16518"
+        },
+        {
+          "date": "2024-03-15",
+          "title": "₹4,002 Cr pre-April 2019 data gap identified",
+          "description": "The News Minute highlights that 9,159 bonds worth over ₹4,002 Cr sold between March 2018 and April 11, 2019 were outside SBI's matched disclosure window.",
+          "sourceId": "src-tnm-4002"
+        },
+        {
+          "date": "2024-03-16",
+          "title": "Qwik Supply Chain ₹410 Cr vs ₹21.72 Cr profit flagged",
+          "description": "The Reporters' Collective and The Indian Express report third-largest buyer Qwik Supply Chain spent ₹360 Cr in FY22 against ₹21.72 Cr profit and shared Reliance-linked executives.",
+          "sourceId": "src-rc-qwik"
+        },
+        {
+          "date": "2024-03-21",
+          "title": "Fact-check on per-MP opposition comparison",
+          "description": "The Quint reviews Home Minister Amit Shah's ₹6,000 Cr vs ₹14,000 Cr opposition comparison against the ₹16,518 Cr official SBI sale total.",
+          "sourceId": "src-quint-shah-fc"
+        },
+        {
+          "date": "2024-04-03",
+          "title": "33 loss-making firms linked to ₹582 Cr in bonds",
+          "description": "The Hindu and The Reporters' Collective publish data showing 33 loss-making companies bought ₹582 Cr in bonds, 75% redeemed by the BJP.",
+          "sourceId": "src-hindu-33-loss"
+        }
+      ],
+      "entityIds": [
+        "bjp",
+        "aitc-tmc",
+        "inc",
+        "brs",
+        "bjd",
+        "dmk",
+        "ysrcp",
+        "tdp",
+        "shiv-sena",
+        "qwik-supply-chain",
+        "reliance-group",
+        "bharti-airtel",
+        "sbi",
+        "eci",
+        "amit-shah",
+        "pankaj-chaudhary",
+        "adr",
+        "reporters-collective",
+        "the-hindu",
+        "the-quint",
+        "indian-express"
+      ],
+      "sources": [
+        {
+          "id": "src-adr-party-pdf",
+          "title": "Party-wise Electoral Bonds Encashed (Part I Compilation)",
+          "publisher": "Association for Democratic Reforms",
+          "date": "2024-03-22",
+          "type": "primary_audit",
+          "url": "https://adrindia.org/sites/default/files/Part_1_Party-wise_EBs_Encashed.pdf",
+          "excerpt": "Structured compilation of ECI/SBI Part-II disclosures documenting BJP (₹6,060.51 Cr), TMC (₹1,609.53 Cr), INC (₹1,421.86 Cr), BRS (₹1,214.70 Cr), BJD (₹775.50 Cr), and DMK (₹639 Cr)."
+        },
+        {
+          "id": "src-adr-16518",
+          "title": "Bonds worth Rs 16,518 cr encashed, over 90% had Rs 1 cr face value",
+          "publisher": "Association for Democratic Reforms",
+          "date": "2024-02-16",
+          "type": "primary_audit",
+          "url": "https://www.adrindia.org/content/bonds-worth-rs-16518-cr-encashed-over-90-had-rs-1-cr-face-value",
+          "excerpt": "Tracks cumulative 30-tranche sales of ₹16,518.11 Cr and dominance of ₹1 Cr denomination bonds."
+        },
+        {
+          "id": "src-tnm-4002",
+          "title": "Electoral bond data worth over Rs 4,002 crore has not been disclosed, but why?",
+          "publisher": "The News Minute",
+          "date": "2024-03-15",
+          "type": "investigative_report",
+          "url": "https://www.thenewsminute.com/news/electoral-bond-data-worth-over-rs-4002-crore-has-not-been-disclosed-but-why",
+          "excerpt": "Explains why 9,159 electoral bonds worth over ₹4,002 Cr sold before April 12, 2019 were excluded from SBI's primary matched disclosure."
+        },
+        {
+          "id": "src-rc-qwik",
+          "title": "Confirmed: A Reliance Group company donated Rs 410 crores through electoral bonds",
+          "publisher": "The Reporters' Collective",
+          "date": "2024-03-16",
+          "type": "investigative_report",
+          "url": "https://www.reporters-collective.in/trc/company-with-reliance-links-third-largest-donor",
+          "excerpt": "Documents Qwik Supply Chain Pvt Ltd purchasing ₹410 Cr in bonds (₹360 Cr in FY22 vs ₹21.72 Cr net profit) and shared Reliance-group links."
+        },
+        {
+          "id": "src-ie-qwik",
+          "title": "Directors of owner firms of Donor No. 3 Qwik Supply are Reliance executives",
+          "publisher": "The Indian Express",
+          "date": "2024-03-16",
+          "type": "investigative_report",
+          "url": "https://indianexpress.com/article/india/directors-of-owner-firms-of-donor-no-3-qwik-supply-are-reliance-executives-9217046/",
+          "excerpt": "ROC filing analysis showing Qwik Supply Chain's ₹385 Cr to BJP and ₹25 Cr to Shiv Sena, plus Reliance statement denying subsidiary status."
+        },
+        {
+          "id": "src-rc-loss",
+          "title": "Electoral bonds: The art of extracting wealth from loss-making firms",
+          "publisher": "The Reporters' Collective",
+          "date": "2024-04-03",
+          "type": "investigative_report",
+          "url": "https://www.reporters-collective.in/trc/electoral-bonds-the-art-of-extracting-wealth-from-loss-making-firms",
+          "excerpt": "Analysis of corporate filings showing firms with negative or negligible net profit donating tens of crores in bonds after cap removal."
+        },
+        {
+          "id": "src-hindu-33-loss",
+          "title": "Electoral Bonds: 33 loss-making firms donated electoral bonds worth ₹582 crore, 75% went to BJP",
+          "publisher": "The Hindu",
+          "date": "2024-04-03",
+          "type": "investigative_report",
+          "url": "https://www.thehindu.com/data/thirty-three-loss-making-firms-donated-electoral-bonds-worth-582-crore-75-went-to-bjp-data/article68025625.ece",
+          "excerpt": "CMIE Prowess IQ and ECI cross-match identifying 33 loss-making corporate donors accounting for ₹582 Cr in bond purchases."
+        },
+        {
+          "id": "src-quint-shah-fc",
+          "title": "Fact-Check | Home Minister Amit Shah's Remarks on Electoral Bonds Contradicts Public Data",
+          "publisher": "The Quint (WebQoof)",
+          "date": "2024-03-18",
+          "type": "fact_check",
+          "url": "https://www.thequint.com/news/webqoof/home-minister-amit-shah-remark-opposition-received-14-thousand-crore-electoral-bonds-fact-check",
+          "excerpt": "Evaluates Amit Shah's ₹6,000 Cr vs ₹14,000 Cr per-MP comparison against the ₹16,518 Cr total bond sales and audit-reported cumulative totals."
+        },
+        {
+          "id": "src-et-shah-2018",
+          "title": "Bonds underline govt's resolve for electoral reforms: Amit Shah",
+          "publisher": "The Economic Times",
+          "date": "2018-01-03",
+          "type": "official_rebuttal",
+          "url": "https://economictimes.indiatimes.com/news/politics-and-nation/bonds-underline-govts-resolve-for-electoral-reforms-amit-shah/articleshow/62341893.cms?from=mdr",
+          "excerpt": "BJP President Amit Shah's official statement presenting Electoral Bonds alongside the ₹2,000 cash cap as anti-corruption reforms."
+        },
+        {
+          "id": "src-pib-mar21-party",
+          "title": "Public disclosure by ECI of the data relating to electoral bonds as supplied by SBI",
+          "publisher": "Press Information Bureau",
+          "date": "2024-03-21",
+          "type": "statutory_filing",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2015989&reg=48&lang=2",
+          "excerpt": "Official release recording ECI's publication of SBI's complete party-wise redemption and donor tables."
+        }
+      ],
+      "media": [
+        {
+          "id": "med-party-adr-pdf",
+          "kind": "document",
+          "title": "ADR Party-Wise Electoral Bonds Encashed Compilation (PDF)",
+          "caption": "Tabulated party-wise summary of ECI/SBI Part-II Electoral Bond encashments from April 12, 2019 to January 24, 2024.",
+          "url": "https://adrindia.org/sites/default/files/Part_1_Party-wise_EBs_Encashed.pdf",
+          "sourceName": "Association for Democratic Reforms (ADR)",
+          "date": "2024-03-22",
+          "licenseOrAttribution": "Association for Democratic Reforms Public Research Report"
+        },
+        {
+          "id": "med-party-scheme-pdf",
+          "kind": "document",
+          "title": "Electoral Bond Scheme 2018 Gazette Notification (S.O. 29(E))",
+          "caption": "Original statutory notification detailing bond denominations (₹1,000 to ₹1 Crore) and eligibility criteria.",
+          "url": "https://www.scobserver.in/wp-content/uploads/2021/10/Electoral-Bonds-Scheme-2018.pdf",
+          "sourceName": "Ministry of Finance / Supreme Court Observer",
+          "date": "2018-01-02",
+          "licenseOrAttribution": "Official Gazette Notification of India"
+        },
+        {
+          "id": "med-party-deshbhakt-video",
+          "kind": "video",
+          "title": "How BIG is the Electoral Bond Scam? | Prashant Bhushan Interview",
+          "caption": "Video interview with petitioner-advocate Prashant Bhushan reviewing SBI disclosures, party shares, and post-judgment legal steps.",
+          "url": "https://www.youtube.com/watch?v=ZWM-Lb3T-t0",
+          "thumbnailUrl": "https://i.ytimg.com/vi/ZWM-Lb3T-t0/hqdefault.jpg",
+          "sourceName": "The Deshbhakt (YouTube)",
+          "date": "2024-03-20",
+          "licenseOrAttribution": "The Deshbhakt Official YouTube Channel"
+        }
+      ],
+      "tags": [
+        "party-totals",
+        "bjp",
+        "tmc",
+        "congress",
+        "brs",
+        "qwik-supply-chain",
+        "loss-making-firms",
+        "pre-2019-gap"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "supreme-court-india",
+      "name": "Supreme Court of India",
+      "type": "court_or_audit",
+      "roleSummary": "Apex constitutional court; struck down Electoral Bonds & Section 182 cap deletion on Feb 15, 2024 and dismissed SIT probe pleas on Aug 2, 2024."
+    },
+    {
+      "id": "delhi-high-court",
+      "name": "Delhi High Court",
+      "type": "court_or_audit",
+      "roleSummary": "Ruled on Mar 28, 2014 in ADR v. Union of India that BJP and INC violated FCRA 1976 via Vedanta subsidiary donations."
+    },
+    {
+      "id": "sbi",
+      "name": "State Bank of India (SBI)",
+      "type": "agency",
+      "roleSummary": "Sole authorized public-sector bank issuing and redeeming ₹16,518.11 Cr in Electoral Bonds; compelled by SC to furnish alphanumeric matched records in March 2024."
+    },
+    {
+      "id": "eci",
+      "name": "Election Commission of India (ECI)",
+      "type": "agency",
+      "roleSummary": "Constitutional election regulator mandated by the Supreme Court to publish SBI donor, redemption, and sealed-cover datasets in March 2024."
+    },
+    {
+      "id": "ministry-of-finance",
+      "name": "Ministry of Finance",
+      "type": "ministry",
+      "roleSummary": "Notified the Electoral Bond Scheme 2018 (S.O. 29(E)) and steered Finance Acts 2016, 2017, and 2018."
+    },
+    {
+      "id": "ministry-of-home-affairs",
+      "name": "Ministry of Home Affairs (MHA)",
+      "type": "ministry",
+      "roleSummary": "Administers FCRA; issued March 7, 2018 clarification defending retrospective FCRA amendments as aligned with FEMA limits."
+    },
+    {
+      "id": "parliament-of-india",
+      "name": "Parliament of India",
+      "type": "court_or_audit",
+      "roleSummary": "Enacted Finance Acts 2016, 2017, and 2018 as Money Bills; venue for 2024 MoS Finance replies confirming ₹16,518 Cr cumulative bond sales."
+    },
+    {
+      "id": "enforcement-directorate",
+      "name": "Enforcement Directorate (ED)",
+      "type": "agency",
+      "roleSummary": "Central PMLA enforcement agency whose attachments/arrests involving Future Gaming and Aurobindo's P. Sarath Chandra Reddy preceded major bond purchases."
+    },
+    {
+      "id": "income-tax-dept",
+      "name": "Income Tax Department",
+      "type": "agency",
+      "roleSummary": "Central direct-tax agency whose searches/inspections at Navayuga, Hetero, and MEIL preceded or coincided with multi-crore bond purchases."
+    },
+    {
+      "id": "cbi",
+      "name": "Central Bureau of Investigation (CBI)",
+      "type": "agency",
+      "roleSummary": "Central investigating agency; registered a 2020 coal-block FIR naming Haldia Energy prior to its larger bond purchases."
+    },
+    {
+      "id": "electoral-bonds-scheme",
+      "name": "Electoral Bond Scheme, 2018",
+      "type": "scheme_or_project",
+      "roleSummary": "Interest-free bearer political-funding instrument operated from March 2018 until invalidation by the Supreme Court in February 2024."
+    },
+    {
+      "id": "bjp",
+      "name": "Bharatiya Janata Party (BJP)",
+      "type": "party",
+      "roleSummary": "Ruling national party and largest Electoral Bond recipient (₹6,060.51 Cr in Apr 2019–Jan 2024 ECI dataset; defended bonds as white-money banking reform)."
+    },
+    {
+      "id": "aitc-tmc",
+      "name": "All India Trinamool Congress (TMC)",
+      "type": "party",
+      "roleSummary": "Second-largest Electoral Bond recipient at ₹1,609.53 Cr (Apr 2019–Jan 2024), backed heavily by Future Gaming (₹542 Cr) and Haldia Energy (₹281 Cr)."
+    },
+    {
+      "id": "inc",
+      "name": "Indian National Congress (INC)",
+      "type": "party",
+      "roleSummary": "Third-largest Electoral Bond recipient at ₹1,421.86 Cr (Apr 2019–Jan 2024); also co-covered by 2014 Delhi HC FCRA verdict and 2016/2018 amendments."
+    },
+    {
+      "id": "brs",
+      "name": "Bharat Rashtra Samithi (BRS)",
+      "type": "party",
+      "roleSummary": "Fourth-largest Electoral Bond recipient at ₹1,214.70 Cr, receiving ₹195 Cr from MEIL and ₹50 Cr from Hetero Group."
+    },
+    {
+      "id": "bjd",
+      "name": "Biju Janata Dal (BJD)",
+      "type": "party",
+      "roleSummary": "Fifth-largest Electoral Bond recipient at ₹775.50 Cr, including ₹40 Cr from Vedanta Ltd."
+    },
+    {
+      "id": "dmk",
+      "name": "Dravida Munnetra Kazhagam (DMK)",
+      "type": "party",
+      "roleSummary": "Sixth-largest Electoral Bond recipient at ₹639.00 Cr, including ₹503 Cr from Future Gaming and ₹85 Cr from MEIL."
+    },
+    {
+      "id": "ysrcp",
+      "name": "YSR Congress Party (YSRCP)",
+      "type": "party",
+      "roleSummary": "Encashed ₹337 Cr in Electoral Bonds (Apr 2019–Jan 2024), including ₹154 Cr from Future Gaming and ₹37 Cr from MEIL."
+    },
+    {
+      "id": "tdp",
+      "name": "Telugu Desam Party (TDP)",
+      "type": "party",
+      "roleSummary": "Encashed ₹218.8 Cr in Electoral Bonds (Apr 2019–Jan 2024), including ₹25 Cr from MEIL and pharma donors."
+    },
+    {
+      "id": "shiv-sena",
+      "name": "Shiv Sena",
+      "type": "party",
+      "roleSummary": "Encashed ₹158.4 Cr in Electoral Bonds (Apr 2019–Jan 2024), including ₹25 Cr from Qwik Supply Chain."
+    },
+    {
+      "id": "future-gaming",
+      "name": "Future Gaming & Hotel Services Pvt Ltd",
+      "type": "company",
+      "roleSummary": "Single largest Electoral Bond buyer (₹1,368 Cr); purchased ₹100 Cr five days after an April 2, 2022 ED asset attachment of ₹409.92 Cr."
+    },
+    {
+      "id": "meil",
+      "name": "Megha Engineering & Infrastructures Ltd (MEIL)",
+      "type": "company",
+      "roleSummary": "Second-largest bond buyer (₹966 Cr standalone; ₹1,186+ Cr with Western UP Power Transmission); underwent Oct 2019 I-T inspection and won MMRDA twin-tunnel and Zojila contracts."
+    },
+    {
+      "id": "qwik-supply-chain",
+      "name": "Qwik Supply Chain Pvt Ltd",
+      "type": "company",
+      "roleSummary": "Third-largest bond buyer (₹410 Cr: ₹385 Cr BJP, ₹25 Cr Shiv Sena); shared Navi Mumbai DAKC address/executives linked to Reliance entities and spent ₹360 Cr in FY22 vs ₹21.72 Cr profit."
+    },
+    {
+      "id": "reliance-group",
+      "name": "Reliance Group",
+      "type": "company",
+      "roleSummary": "Linked via shared executives and DAKC registered address to third-largest bond donor Qwik Supply Chain; stated Qwik is not a subsidiary."
+    },
+    {
+      "id": "vedanta",
+      "name": "Vedanta Limited",
+      "type": "company",
+      "roleSummary": "Purchased ₹400.65 Cr in bonds (₹230.15 Cr BJP, ₹125 Cr INC, ₹40 Cr BJD); earlier Sterlite/Sesa Goa donations triggered the 2014 Delhi HC FCRA ruling."
+    },
+    {
+      "id": "haldia-energy",
+      "name": "Haldia Energy Limited (RPSG Group)",
+      "type": "company",
+      "roleSummary": "RP-Sanjiv Goenka Group power company buying ₹377 Cr in bonds (₹281 Cr TMC, ₹81 Cr BJP, ₹15 Cr INC) after a 2020 CBI Mahanadi Coalfields FIR."
+    },
+    {
+      "id": "bharti-airtel",
+      "name": "Bharti Airtel Group",
+      "type": "company",
+      "roleSummary": "Standalone purchases of ₹198 Cr (₹197.4 Cr to BJP) and ~₹234–247 Cr across group entities including Bharti Telemedia."
+    },
+    {
+      "id": "aurobindo-pharma",
+      "name": "Aurobindo Pharma Limited",
+      "type": "company",
+      "roleSummary": "Bought ₹52 Cr in bonds overall, including ₹5 Cr bought five days after director P. Sarath Chandra Reddy's Nov 2022 ED arrest and ₹30 Cr after he turned approver."
+    },
+    {
+      "id": "hetero-group",
+      "name": "Hetero Pharma Group",
+      "type": "company",
+      "roleSummary": "Purchased ₹60 Cr in bonds (₹50 Cr BRS, ₹10 Cr BJP) starting April 2022 after October 2021 Income Tax raids reported ₹550 Cr unaccounted income."
+    },
+    {
+      "id": "torrent-group",
+      "name": "Torrent Group (Torrent Power & Pharma)",
+      "type": "company",
+      "roleSummary": "Bought ₹184 Cr in bonds (₹137 Cr redeemed by BJP) alongside Gujarat investment MoUs and NTPC power supply contracts."
+    },
+    {
+      "id": "dr-reddys",
+      "name": "Dr. Reddy's Laboratories",
+      "type": "company",
+      "roleSummary": "Among leading pharmaceutical bond buyers at ~₹80 Cr distributed across national and regional parties."
+    },
+    {
+      "id": "natco-pharma",
+      "name": "Natco Pharma Limited",
+      "type": "company",
+      "roleSummary": "Purchased ~₹69.25 Cr in Electoral Bonds distributed across BRS, BJP, INC, YSRCP, and TDP."
+    },
+    {
+      "id": "navayuga-engineering",
+      "name": "Navayuga Engineering Company Ltd",
+      "type": "company",
+      "roleSummary": "Infrastructure builder (Silkyara-Barkot tunnel) raided by I-T in Oct 2018; bought ₹55 Cr in bonds starting April 2019, 100% redeemed by BJP."
+    },
+    {
+      "id": "narendra-modi",
+      "name": "Narendra Modi",
+      "type": "person",
+      "roleSummary": "Prime Minister of India; defended Electoral Bonds in April 2024 interviews as establishing a banking-channel audit trail against black money."
+    },
+    {
+      "id": "amit-shah",
+      "name": "Amit Shah",
+      "type": "person",
+      "roleSummary": "Union Home Minister & former BJP President; defended bonds as anti-corruption reform and argued opposition received more per MP in March 2024."
+    },
+    {
+      "id": "arun-jaitley",
+      "name": "Arun Jaitley",
+      "type": "person",
+      "roleSummary": "Late Union Finance Minister who introduced Electoral Bonds in Budget 2017–18 and argued donor anonymity prevented reversion to cash."
+    },
+    {
+      "id": "pankaj-chaudhary",
+      "name": "Pankaj Chaudhary",
+      "type": "person",
+      "roleSummary": "Union Minister of State for Finance; informed Lok Sabha in February 2024 that ₹16,518 Cr in Electoral Bonds were sold across 30 tranches."
+    },
+    {
+      "id": "dy-chandrachud",
+      "name": "Chief Justice D.Y. Chandrachud",
+      "type": "person",
+      "roleSummary": "Chief Justice of India; authored the Feb 15, 2024 Constitution Bench ruling striking down bonds and Aug 2, 2024 order dismissing SIT petitions."
+    },
+    {
+      "id": "sanjiv-khanna",
+      "name": "Justice Sanjiv Khanna",
+      "type": "person",
+      "roleSummary": "Supreme Court judge on the 5-judge Constitution Bench; authored a concurring opinion in ADR v. Union of India emphasizing voter transparency."
+    },
+    {
+      "id": "santiago-martin",
+      "name": "Santiago Martin",
+      "type": "person",
+      "roleSummary": "Promoter of Future Gaming & Hotel Services, India's largest Electoral Bond purchaser (₹1,368 Cr), subject to ongoing PMLA proceedings."
+    },
+    {
+      "id": "sarath-chandra-reddy",
+      "name": "P. Sarath Chandra Reddy",
+      "type": "person",
+      "roleSummary": "Aurobindo Pharma director arrested by ED on Nov 10, 2022 in the Delhi Excise Policy case; granted bail (May 2023) and turned approver (June 2023)."
+    },
+    {
+      "id": "adr",
+      "name": "Association for Democratic Reforms (ADR)",
+      "type": "agency",
+      "roleSummary": "Lead petitioner in WP(C) 880/2017 and the 2014 Delhi HC FCRA case; published detailed audits of ECI party-wise bond disclosures."
+    },
+    {
+      "id": "common-cause",
+      "name": "Common Cause & CPIL",
+      "type": "agency",
+      "roleSummary": "Co-petitioners in the Electoral Bonds challenge and the 2024 Article 32 petition seeking a court-monitored SIT probe into bond timing."
+    },
+    {
+      "id": "indian-express",
+      "name": "The Indian Express",
+      "type": "media_outlet",
+      "roleSummary": "Published data investigations mapping 26 probed corporate buyers, MEIL contracts, pharma bonds, and Aurobindo's post-arrest purchases."
+    },
+    {
+      "id": "scroll-in",
+      "name": "Scroll.in",
+      "type": "media_outlet",
+      "roleSummary": "Co-investigated SBI–ECI disclosures including Navayuga Engineering's post-raid bonds and top donor trends."
+    },
+    {
+      "id": "reporters-collective",
+      "name": "The Reporters' Collective",
+      "type": "media_outlet",
+      "roleSummary": "Investigated Qwik Supply Chain's ₹410 Cr donations, loss-making corporate bond buyers, and corporate ownership networks."
+    },
+    {
+      "id": "the-hindu",
+      "name": "The Hindu",
+      "type": "media_outlet",
+      "roleSummary": "Reported the 33 loss-making corporate bond buyers (₹582 Cr), MEIL's 2019 I-T inspection, and SC coverage of the 2024 judgments."
+    },
+    {
+      "id": "the-wire",
+      "name": "The Wire",
+      "type": "media_outlet",
+      "roleSummary": "Published analyses on Vedanta's ₹400.65 Cr bonds, Navayuga Engineering, and the 2016/2018 FCRA Finance Act amendments."
+    },
+    {
+      "id": "newslaundry",
+      "name": "Newslaundry",
+      "type": "media_outlet",
+      "roleSummary": "Documented Torrent Group's ₹184 Cr bond distribution and Gujarat/NTPC infrastructure linkages."
+    },
+    {
+      "id": "the-quint",
+      "name": "The Quint (WebQoof)",
+      "type": "media_outlet",
+      "roleSummary": "Published fact-check evaluating political claims on per-MP Electoral Bond shares against ECI/SBI totals."
+    }
+  ],
+  "links": [
+    {
+      "id": "eb-link-1",
+      "source": "supreme-court-india",
+      "target": "sc-strikes-down-electoral-bonds",
+      "relationship": "STRUCK_DOWN_SCHEME",
+      "description": "Unanimous 5-judge Constitution Bench declared the Electoral Bond Scheme 2018 unconstitutional on Feb 15, 2024.",
+      "sourceUrl": "https://www.thehindu.com/news/national/67849714-Electoral-Bond-Judgment-1.pdf"
+    },
+    {
+      "id": "eb-link-2",
+      "source": "sbi",
+      "target": "eci",
+      "relationship": "DISCLOSED_DATA_TO",
+      "description": "Under March 11 & 18, 2024 SC orders, SBI handed over all purchase, redemption, and alphanumeric bond data to ECI on March 21, 2024.",
+      "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2015989&reg=48&lang=2"
+    },
+    {
+      "id": "eb-link-3",
+      "source": "future-gaming",
+      "target": "aitc-tmc",
+      "relationship": "DONATED_VIA_BONDS",
+      "description": "Future Gaming directed ₹542 Cr (its largest share) to Trinamool Congress per ECI/SBI alphanumeric records.",
+      "sourceUrl": "https://indianexpress.com/article/india/3-of-top-5-donors-bought-electoral-bonds-with-ed-and-i-t-knocking-on-their-door-9214783/"
+    },
+    {
+      "id": "eb-link-4",
+      "source": "future-gaming",
+      "target": "dmk",
+      "relationship": "DONATED_VIA_BONDS",
+      "description": "Future Gaming contributed ₹503 Cr to DMK via Electoral Bonds per ECI records.",
+      "sourceUrl": "https://indianexpress.com/article/india/3-of-top-5-donors-bought-electoral-bonds-with-ed-and-i-t-knocking-on-their-door-9214783/"
+    },
+    {
+      "id": "eb-link-5",
+      "source": "enforcement-directorate",
+      "target": "future-gaming",
+      "relationship": "PROBED_PRIOR_TO_BONDS",
+      "description": "ED attached ₹409.92 Cr of Future Gaming assets on April 2, 2022; the firm bought ₹100 Cr in bonds on April 7, 2022.",
+      "sourceUrl": "https://indianexpress.com/article/india/3-of-top-5-donors-bought-electoral-bonds-with-ed-and-i-t-knocking-on-their-door-9214783/"
+    },
+    {
+      "id": "eb-link-6",
+      "source": "meil",
+      "target": "bjp",
+      "relationship": "DONATED_VIA_BONDS",
+      "description": "MEIL donated ~₹584–586 Cr to BJP (out of ₹966 Cr standalone purchases), including ₹140 Cr bought in April 2023 before winning an MMRDA twin-tunnel contract.",
+      "sourceUrl": "https://indianexpress.com/article/india/megha-engg-bought-electoral-bonds-worth-rs-140-crore-month-before-getting-maharashtra-project-9214896/"
+    },
+    {
+      "id": "eb-link-7",
+      "source": "meil",
+      "target": "brs",
+      "relationship": "DONATED_VIA_BONDS",
+      "description": "MEIL donated ₹195 Cr to Telangana's ruling BRS via Electoral Bonds.",
+      "sourceUrl": "https://indianexpress.com/article/business/donor-no-2-megha-bought-poll-bonds-even-as-it-got-key-govt-psu-contracts-9242529/"
+    },
+    {
+      "id": "eb-link-8",
+      "source": "vedanta",
+      "target": "bjp",
+      "relationship": "DONATED_VIA_BONDS",
+      "description": "Vedanta purchased ₹400.65 Cr in bonds (~₹230.15 Cr to BJP, ₹125 Cr to INC, ₹40 Cr to BJD); pre-2010 subsidiary donations also triggered the 2014 FCRA judgment.",
+      "sourceUrl": "https://m.thewire.in/article/politics/mining-giant-vedanta-bought-electoral-bonds-worth-rs-400-65-crore"
+    },
+    {
+      "id": "eb-link-9",
+      "source": "haldia-energy",
+      "target": "aitc-tmc",
+      "relationship": "DONATED_VIA_BONDS",
+      "description": "Haldia Energy directed ₹281 Cr of its ₹377 Cr bond purchases to TMC (and ₹81 Cr to BJP) following a 2020 CBI Mahanadi Coalfields FIR.",
+      "sourceUrl": "https://indianexpress.com/elections/10-more-firms-bought-poll-bonds-in-probe-shadow-of-ed-cbi-i-t-9216944/"
+    },
+    {
+      "id": "eb-link-10",
+      "source": "enforcement-directorate",
+      "target": "aurobindo-pharma",
+      "relationship": "PROBED_PRIOR_TO_BONDS",
+      "description": "Five days after ED arrested director P. Sarath Chandra Reddy (Nov 10, 2022), Aurobindo Pharma bought ₹5 Cr in bonds encashed by BJP on Nov 21, 2022.",
+      "sourceUrl": "https://indianexpress.com/article/india/days-after-aurobindo-pharma-directors-arrest-bjp-encashed-5-crore-bonds-bought-by-firm-9227644/"
+    },
+    {
+      "id": "eb-link-11",
+      "source": "income-tax-dept",
+      "target": "hetero-group",
+      "relationship": "PROBED_PRIOR_TO_BONDS",
+      "description": "Following Oct 2021 I-T raids, Hetero Group began purchasing ₹60 Cr in bonds (₹50 Cr BRS, ₹10 Cr BJP).",
+      "sourceUrl": "https://indianexpress.com/article/india/of-26-companies-which-faced-agencies-heat-two-thirds-bought-electoral-bonds-after-a-knock-on-door-9232255/"
+    },
+    {
+      "id": "eb-link-12",
+      "source": "income-tax-dept",
+      "target": "navayuga-engineering",
+      "relationship": "PROBED_PRIOR_TO_BONDS",
+      "description": "Six months after Oct 26, 2018 I-T raids, Navayuga Engineering bought ₹30 Cr (total ₹55 Cr) in bonds entirely redeemed by BJP.",
+      "sourceUrl": "https://scroll.in/article/1065221/telangana-andhra-firm-bought-bonds-worth-rs-55-crore-six-months-after-tax-raids"
+    },
+    {
+      "id": "eb-link-13",
+      "source": "torrent-group",
+      "target": "bjp",
+      "relationship": "DONATED_VIA_BONDS",
+      "description": "Torrent Power and Torrent Pharma donated ₹137 Cr of their ₹184 Cr bond pool to BJP.",
+      "sourceUrl": "https://www.newslaundry.com/2024/03/22/torrent-group-buys-rs-184-crore-electoral-bonds-lions-share-of-rs-137-crore-goes-to-bjp"
+    },
+    {
+      "id": "eb-link-14",
+      "source": "qwik-supply-chain",
+      "target": "bjp",
+      "relationship": "DONATED_VIA_BONDS",
+      "description": "Qwik Supply Chain donated ₹385 Cr to BJP and ₹25 Cr to Shiv Sena (₹410 Cr total), far exceeding FY22 net profits of ₹21.72 Cr.",
+      "sourceUrl": "https://www.reporters-collective.in/trc/company-with-reliance-links-third-largest-donor"
+    },
+    {
+      "id": "eb-link-15",
+      "source": "delhi-high-court",
+      "target": "fcra-retrospective-amendments-corporate-cap",
+      "relationship": "RULED_FCRA_VIOLATION",
+      "description": "Delhi HC March 2014 ruling finding BJP and INC guilty of FCRA breaches via Vedanta subsidiaries preceded 2016/2018 retrospective Finance Act amendments.",
+      "sourceUrl": "http://adrindia.org/media/adr-in-news/vedanta-donation-congress-bjp-violated-fcra-delhi-hc"
+    },
+    {
+      "id": "eb-link-16",
+      "source": "supreme-court-india",
+      "target": "top-donors-ed-it-raids-timeline",
+      "relationship": "DISMISSED_SIT_PLEA",
+      "description": "Supreme Court dismissed Article 32 petitions for a court-monitored SIT probe into alleged bond quid pro quo on Aug 2, 2024.",
+      "sourceUrl": "https://www.thehindu.com/news/national/sit-probe-into-electoral-bonds-supreme-court-says-it-would-be-premature-inappropriate-to-intervene-at-this-stage-under-article-32/article68476839.ece"
+    }
+  ]
+}

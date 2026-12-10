@@ -1,0 +1,2274 @@
+{
+  "agent": "r24-policy-econ",
+  "generatedAt": "2026-12-07",
+  "cases": [
+    {
+      "id": "demonetisation-99-percent-notes-returned",
+      "chapter": "policy-harm",
+      "headline": "Modi promised to fight black money. 99.3% of banned notes came back.",
+      "dek": "On 8 November 2016 Modi banned Rs 500 and Rs 1,000 notes to fight corruption, black money and terrorism. The RBI later reported that Rs 15.31 lakh crore of the Rs 15.42 lakh crore came back to banks.",
+      "dateStart": "2016-11-08",
+      "dateEnd": "2026-11",
+      "where": "National",
+      "money": {
+        "crore": 1531000,
+        "label": "Rs 15.31 lakh crore of banned notes returned to banks (99.3%)"
+      },
+      "evidence": "official-data",
+      "outcome": "ignored",
+      "outcomeText": "Court upheld it. Cash in circulation was about double the 2016 level by FY2025.",
+      "whatHappened": [
+        {
+          "text": "On 8 November 2016 Modi announced that Rs 500 and Rs 1,000 notes would stop being legal tender. The government's own title for the address named corruption, black money and terrorism as the targets.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 13 November 2016 Modi asked for 50 days, until 30 December. He said people would face some inconvenience \"to punish the cheaters\".",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The RBI annual report released on 29 August 2018 said Rs 15.31 lakh crore of the Rs 15.42 lakh crore banned notes in circulation came back, which is 99.3%. About Rs 10,720 crore did not return.",
+          "sources": [
+            "s8",
+            "s3"
+          ]
+        },
+        {
+          "text": "The government told Parliament in December 2018 that printing new notes cost Rs 7,965 crore in 2016-17 and Rs 4,912 crore in 2017-18.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Press reports of the RBI annual report put currency in circulation at Rs 17.97 lakh crore when the ban came. Business Today reported Rs 37.2 lakh crore at the end of FY2024-25.",
+          "sources": [
+            "s6",
+            "s13"
+          ]
+        },
+        {
+          "text": "On 2 January 2023 the Supreme Court upheld the ban 4 to 1. The majority found a reasonable link to its goals and said the measure could not be struck down on proportionality or process.",
+          "sources": [
+            "s9",
+            "s7"
+          ]
+        },
+        {
+          "text": "Ten years on, Onmanorama reported in November 2026 that the government has no definitive answer on how far the ban met its goals.",
+          "sources": [
+            "s14"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The government's address title named corruption, black money and terrorism as the targets. The Supreme Court majority found a reasonable link between the measure and those aims, and held the 52-day exchange window reasonable.",
+        "sources": [
+          "s1",
+          "s9"
+        ]
+      },
+      "verdict": "Modi asked for 50 days to punish cheaters. The RBI's count shows 99.3% of banned notes came back, while cash in circulation rose from Rs 17.97 lakh crore to Rs 37.2 lakh crore.",
+      "timeline": [
+        {
+          "date": "2016-11-08",
+          "kind": "statement",
+          "text": "Modi announces ban on Rs 500 and Rs 1,000 notes.",
+          "source": "s1"
+        },
+        {
+          "date": "2016-11-13",
+          "kind": "statement",
+          "text": "Modi asks for 50 days, until 30 December.",
+          "source": "s2"
+        },
+        {
+          "date": "2016-12-30",
+          "kind": "event",
+          "text": "Modi's 50-day deadline ends.",
+          "source": "s2"
+        },
+        {
+          "date": "2018-08-29",
+          "kind": "report",
+          "text": "RBI reports 99.3% of banned notes returned.",
+          "source": "s3"
+        },
+        {
+          "date": "2018-12-18",
+          "kind": "report",
+          "text": "Government tells Parliament note printing cost Rs 7,965 crore.",
+          "source": "s4"
+        },
+        {
+          "date": "2023-01-02",
+          "kind": "verdict",
+          "text": "Supreme Court upholds the ban by 4 to 1.",
+          "source": "s7"
+        }
+      ],
+      "people": [
+        "p-narendra-modi",
+        "p-arun-jaitley",
+        "i-rbi",
+        "i-supreme-court",
+        "i-finance-ministry"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "India takes historic step to fight Corruption, Black Money & Terrorism (text of PM's address to the nation)",
+          "outlet": "narendramodi.in (PMO text)",
+          "date": "2016-11-08",
+          "url": "https://www.narendramodi.in/text-of-prime-minister-s-address-to-the-nation",
+          "type": "govt",
+          "supports": "Official text of the 8 November 2016 address; its title names corruption, black money and terrorism as the targets.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Give Me Time Until 30 Dec, Will Not Trouble the Honest, Says Modi",
+          "outlet": "The Quint",
+          "date": "2016-11-13",
+          "url": "https://www.thequint.com/news/india/narendra-modi-goa-pune-visit-infrastructure-project-brics-mopa-tuem",
+          "type": "news",
+          "supports": "Modi on 13 November 2016 asked for 50 days until 30 December and said people must bear some inconvenience to punish cheaters.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "99.3% of demonetised currency returns to RBI: central bank report",
+          "outlet": "The Quint",
+          "date": "2018-08-29",
+          "url": "https://www.thequint.com/news/india/demonetisation-money-returns-rbi-report",
+          "type": "news",
+          "supports": "Press report of the RBI 2017-18 annual report: Rs 15.41 lakh crore in circulation, Rs 15.31 lakh crore returned, Rs 10,720 crore not returned.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "After two years of denial, govt admits death due to demonetisation",
+          "outlet": "OneIndia",
+          "date": "2018-12-19",
+          "url": "https://www.oneindia.com/india/after-two-years-of-denial-govt-admits-death-due-to-demonetisation-2824960.html",
+          "type": "news",
+          "supports": "Government reply to Parliament, reported by OneIndia on 19 Dec 2018: printing cost Rs 7,965 crore in 2016-17 and Rs 4,912 crore in 2017-18.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "RBI annual report 2016-17: demonetisation, currency in circulation at announcement Rs 17.97 lakh crore",
+          "outlet": "The Quint",
+          "date": "2017-08-30",
+          "url": "https://www.thequint.com/news/india/rbi-annual-report-after-demonetisation",
+          "type": "news",
+          "supports": "Reports the RBI annual report 2016-17 figures, including currency in circulation of Rs 17.97 lakh crore at the time of the announcement.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Supreme Court upholds demonetisation by 4:1 majority",
+          "outlet": "Scroll.in",
+          "date": "2023-01-02",
+          "url": "https://scroll.in/latest/1040990/scroll_in",
+          "type": "news",
+          "supports": "Majority found a reasonable link to the goals and held the measure cannot be struck down on proportionality or process. Nagarathna dissented.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Annual Report 2017-18 (publication page, released 29 August 2018)",
+          "outlet": "Reserve Bank of India",
+          "date": "2018-08-29",
+          "url": "https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1239",
+          "type": "govt",
+          "supports": "RBI annual report for 2017-18. Per search results of RBI report text: Rs 15,310.73 billion of banned notes returned against Rs 15,417.93 billion in circulation on 8 Nov 2016.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Vivek Narayan Sharma v. Union of India, W.P.(C) 906 of 2016 (Constitution Bench judgment, 2 January 2023)",
+          "outlet": "Supreme Court of India",
+          "date": "2023-01-02",
+          "url": "https://api.sci.gov.in/supremecourt/2016/37662/37662_2016_3_1501_40708_Judgement_02-Jan-2023.pdf",
+          "type": "court",
+          "checked": true,
+          "supports": "Majority upheld the ban; Justice Nagarathna dissented (para 19.5). Majority found a reasonable nexus with the aims of the measure."
+        },
+        {
+          "id": "s10",
+          "title": "Annual Report 2023-24, Chapter VIII: Currency Management",
+          "outlet": "Reserve Bank of India",
+          "date": "2024-05-30",
+          "url": "https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1408",
+          "type": "govt",
+          "supports": "Banknotes and coins in circulation at end-March 2022 to 2024.",
+          "checked": true
+        },
+        {
+          "id": "s11",
+          "title": "Handbook of Statistics on Indian Economy, Select Monetary Ratios",
+          "outlet": "Reserve Bank of India",
+          "date": "2026-07-31",
+          "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=24059",
+          "type": "govt",
+          "supports": "GDP to currency-with-the-public ratio for 2020-21 to 2025-26, from which cash as a share of GDP follows.",
+          "checked": true
+        },
+        {
+          "id": "s12",
+          "title": "Handbook of Statistics on Indian Economy, Select Monetary Ratios",
+          "outlet": "Reserve Bank of India",
+          "date": "2021-09-15",
+          "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=20631",
+          "type": "govt",
+          "supports": "GDP to currency-with-the-public ratio for 2010-11 to 2019-20.",
+          "checked": true
+        },
+        {
+          "id": "s13",
+          "title": "Cash in Vogue: Currency-in-circulation hits Rs 37.2 lakh crore in FY25",
+          "outlet": "Business Today",
+          "date": "2025-05-19",
+          "url": "https://www.businesstoday.in/amp/magazine/deep-dive/story/cash-in-vogue-currency-in-circulation-hits-rs-372-lakh-crore-in-fy25-vs-rs-145-lakh-crore-in-fy15-476790-2025-05-19",
+          "type": "news",
+          "supports": "Currency in circulation of Rs 37.2 lakh crore at the end of FY2024-25.",
+          "checked": true
+        },
+        {
+          "id": "s14",
+          "title": "10 years of NaMo's DeMo: UPI soars, currency surges, questions remain",
+          "outlet": "Onmanorama",
+          "date": "2026-11-07",
+          "url": "https://www.onmanorama.com/news/business/2026/11/07/10-years-of-namo-demonetisation-upi-soars-currency-surges-questions-remain.amp.html",
+          "type": "news",
+          "supports": "Ten-year review: the government has no definitive answer on how far demonetisation met its objectives. Cash in circulation grew alongside UPI.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://www.youtube.com/watch?v=bche2Qpbhyc",
+          "thumb": "https://i.ytimg.com/vi/bche2Qpbhyc/hqdefault.jpg",
+          "caption": "Modi in his own voice asking for 50 days after the ban, in an emotional speech in Goa.",
+          "credit": "The Quint",
+          "sourcePage": "https://www.youtube.com/watch?v=bche2Qpbhyc"
+        },
+        {
+          "type": "document",
+          "url": "https://www.rbi.org.in/Scripts/AnnualReportPublications.aspx?Id=1239",
+          "caption": "RBI annual report 2017-18 publication page, the report that put returned banned notes at Rs 15.31 lakh crore.",
+          "credit": "Reserve Bank of India"
+        },
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2016/37662/37662_2016_3_1501_40708_Judgement_02-Jan-2023.pdf",
+          "caption": "Supreme Court judgment of 2 January 2023 on the 2016 note ban: majority upheld it 4 to 1.",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "rbi-board-minutes-demonetisation-black-money",
+          "why": "RBI board doubted the black money case that day"
+        },
+        {
+          "to": "supreme-court-dissent-demonetisation-unlawful",
+          "why": "One judge held the ban unlawful"
+        },
+        {
+          "to": "ahmedabad-cooperative-bank-amit-shah-demonetisation-notes",
+          "why": "Bank with Shah on its board took most notes"
+        },
+        {
+          "to": "demonetisation-deaths-official-count-four",
+          "why": "Queue deaths and the official count"
+        }
+      ],
+      "tags": [
+        "demonetisation",
+        "RBI",
+        "black money",
+        "note ban",
+        "Modi promise"
+      ]
+    },
+    {
+      "id": "rbi-board-minutes-demonetisation-black-money",
+      "chapter": "policy-harm",
+      "headline": "RBI board doubted black money gain, then approved the ban anyway",
+      "dek": "Minutes released under RTI in March 2019 show the RBI Central Board met at 5 pm on 8 November 2016, before Modi's 8 pm announcement. It said most black money sits in gold and property, then approved the move.",
+      "dateStart": "2016-11-08",
+      "dateEnd": "2019-03",
+      "where": "National",
+      "evidence": "official-data",
+      "outcome": "ignored",
+      "outcomeText": "Minutes public since March 2019. The Supreme Court still upheld the ban in 2023.",
+      "whatHappened": [
+        {
+          "text": "The RBI Central Board held its 561st meeting in Delhi on 8 November 2016 at 5 pm, three hours before the 8 pm announcement, and approved the government's request for demonetisation.",
+          "sources": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "text": "The minutes called the move \"commendable\" but said it would have a short-term negative effect on GDP in the current year.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "The board said most black money is held as gold or real estate rather than cash, so the ban would have no material impact on those assets.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "On fake notes, the minutes said Rs 400 crore was not very significant compared with the total currency in circulation. The board also questioned the growth-versus-currency argument it was given.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The RBI released the minutes in an RTI reply in March 2019. Activist Venkatesh Nayak posted them on the Commonwealth Human Rights Initiative website.",
+          "sources": [
+            "s1",
+            "s3"
+          ]
+        },
+        {
+          "text": "In January 2023 Justice Nagarathna noted the government's letter of 7 November, the board meeting on 8 November and the same-day notification. She found the RBI had not independently considered the matter.",
+          "sources": [
+            "s4",
+            "s6"
+          ]
+        },
+        {
+          "text": "Her reading of the RBI records was that the proposal originated with the Union government, and the RBI only gave the opinion the Union sought.",
+          "sources": [
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The Supreme Court majority treated the board's role as consultative and noted that the matter was under consideration for about six months between the RBI and the Central Government. The board approved the government's request on 8 November 2016.",
+        "sources": [
+          "s7",
+          "s1"
+        ]
+      },
+      "verdict": "The RBI's own board told the government the ban would not touch most black money, and approved it the day after the government's letter. The majority found about six months of Union-RBI consultation, while Justice Nagarathna found the RBI had not applied its mind.",
+      "timeline": [
+        {
+          "date": "2016-11-07",
+          "kind": "event",
+          "text": "Government writes to RBI proposing demonetisation.",
+          "source": "s4"
+        },
+        {
+          "date": "2016-11-08",
+          "kind": "event",
+          "text": "RBI board meets and approves the ban.",
+          "source": "s1"
+        },
+        {
+          "date": "2016-11-08",
+          "kind": "statement",
+          "text": "Modi announces the ban at 8 pm.",
+          "source": "s1"
+        },
+        {
+          "date": "2019-03-11",
+          "kind": "report",
+          "text": "Minutes released via RTI and reported.",
+          "source": "s1"
+        },
+        {
+          "date": "2023-01-02",
+          "kind": "verdict",
+          "text": "Nagarathna finds RBI did not independently apply its mind.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "i-rbi",
+        "p-narendra-modi",
+        "p-bv-nagarathna"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Minutes prior to demonetisation: RBI had warned PM Modi of no material impact on black money",
+          "outlet": "ThePrint",
+          "date": "2019-03-11",
+          "url": "https://theprint.in/economy/minutes-prior-to-demonetisation-rbi-had-warned-pm-modi-of-no-material-impact-on-black-money/204261",
+          "type": "news",
+          "supports": "Details of the 561st RBI board meeting minutes: black money in gold and property, Rs 400 crore fake notes, short-term GDP hit, RTI release.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Note ban would not have material impact, RBI had warned govt",
+          "outlet": "The Quint",
+          "date": "2019-03-11",
+          "url": "https://www.thequint.com/news/india/rbi-warned-govt-note-ban-said-move-would-not-have-material-impact",
+          "type": "news",
+          "supports": "Second report on the same RBI board minutes released under RTI.",
+          "checked": false
+        },
+        {
+          "id": "s3",
+          "title": "Minutes of the 561st meeting of the RBI Central Board of Directors (RTI release)",
+          "outlet": "Commonwealth Human Rights Initiative",
+          "date": "2019-03-11",
+          "url": "http://www.humanrightsinitiative.org/download/DeMon%201stattachment.pdf",
+          "type": "govt",
+          "supports": "RBI board minutes of 8 November 2016 as scanned PDF posted by the RTI activist. The file opens but is an image scan; text could not be machine-read, so wording is taken from ThePrint.",
+          "checked": false
+        },
+        {
+          "id": "s4",
+          "title": "Justice Nagarathna's dissent in demonetisation case: well-intentioned but unlawful",
+          "outlet": "ThePrint",
+          "date": "2023-01-02",
+          "url": "https://theprint.in/judiciary/justice-nagarathnas-dissent-in-demonetisation-case-well-intentioned-but-unlawful/1294347/",
+          "type": "news",
+          "supports": "Nagarathna cited the 7 November letter, 8 November board meeting and same-day notification as showing no independent RBI consideration.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Challenge to Union's 2016 Demonetisation Scheme: Judgement Summary",
+          "outlet": "Supreme Court Observer",
+          "date": "2023-01-02",
+          "url": "https://www.scobserver.in/reports/challenge-to-unions-2016-demonetisation-scheme-judgement-summary/",
+          "type": "news",
+          "supports": "Majority held RBI recommendation was a consultative process and noted about six months of Union-RBI deliberation.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Demonetisation Judgment: Dissenting Opinion by Justice B.V. Nagarathna",
+          "outlet": "Supreme Court Observer",
+          "date": "2023-01-02",
+          "url": "https://www.scobserver.in/reports/demonetisation-judgment-dissenting-opinion-by-justice-b-v-nagarathna/",
+          "type": "news",
+          "supports": "Dissent reads RBI records saying \"as desired by the Central government\" as showing the proposal came from the Union, not the RBI.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s7",
+          "title": "Vivek Narayan Sharma v. Union of India, W.P.(C) 906 of 2016 (Constitution Bench judgment, 2 January 2023)",
+          "outlet": "Supreme Court of India",
+          "date": "2023-01-02",
+          "url": "https://api.sci.gov.in/supremecourt/2016/37662/37662_2016_3_1501_40708_Judgement_02-Jan-2023.pdf",
+          "type": "court",
+          "supports": "Majority: Central Board met at 5 pm on 8 Nov 2016 after the 7 Nov letter; matter under consideration for six months between RBI and Centre (para 240).",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "http://www.humanrightsinitiative.org/download/DeMon%201stattachment.pdf",
+          "caption": "Scanned minutes of the RBI board meeting held on 8 November 2016, obtained under RTI.",
+          "credit": "RBI via Commonwealth Human Rights Initiative"
+        },
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2016/37662/37662_2016_3_1501_40708_Judgement_02-Jan-2023.pdf",
+          "caption": "Supreme Court judgment of 2 January 2023: majority and dissent on the RBI board role in the 2016 note ban.",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "demonetisation-99-percent-notes-returned",
+          "why": "What the ban delivered against Modi's promises"
+        },
+        {
+          "to": "supreme-court-dissent-demonetisation-unlawful",
+          "why": "Dissent said RBI did not apply its mind"
+        }
+      ],
+      "tags": [
+        "demonetisation",
+        "RBI",
+        "RTI",
+        "board minutes"
+      ]
+    },
+    {
+      "id": "supreme-court-dissent-demonetisation-unlawful",
+      "chapter": "policy-harm",
+      "headline": "One Supreme Court judge called demonetisation unlawful. Four others upheld it.",
+      "dek": "On 2 January 2023 a five-judge bench upheld the 2016 note ban by 4 to 1. Justice B.V. Nagarathna held that it needed a law passed by Parliament and that the RBI had not applied its own mind.",
+      "dateStart": "2016-11",
+      "dateEnd": "2023-01-02",
+      "where": "National",
+      "evidence": "court",
+      "outcome": "buried",
+      "outcomeText": "Upheld 4 to 1. The dissent found the ban unlawful but gave no relief.",
+      "whatHappened": [
+        {
+          "text": "The government demonetised all Rs 500 and Rs 1,000 notes by notification on 8 November 2016 under Section 26(2) of the RBI Act. Petitions challenged it in the Supreme Court.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 2 January 2023 the majority, in an opinion by Justice B.R. Gavai, held that the 52-day exchange window was reasonable and that the measure could not be struck down on proportionality or process.",
+          "sources": [
+            "s5",
+            "s1"
+          ]
+        },
+        {
+          "text": "Justice Nagarathna held that Section 26(2) allows demonetising only a particular series of a denomination, not every note. Demonetising all notes needed an Act of Parliament, or an ordinance if secrecy was essential.",
+          "sources": [
+            "s5",
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "She found the proposal came from the Union and the RBI gave an opinion at its request. The process, she said, was completed within 24 hours.",
+          "sources": [
+            "s2",
+            "s3"
+          ]
+        },
+        {
+          "text": "She recorded the petitioners' figure that about 86 per cent of currency was hit. She said Parliament cannot be left aloof from such decisions. She held the status quo ante could not be restored, so no relief followed.",
+          "sources": [
+            "s5",
+            "s6",
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The majority held there was a reasonable link between the ban and its goals, that courts must defer to legislative judgment on economic policy, and that the measure could not be struck down on proportionality or process.",
+        "sources": [
+          "s5",
+          "s1"
+        ]
+      },
+      "verdict": "A Supreme Court judge read the statute and found the government had gone around Parliament and given the RBI a day to sign off. The majority said the court should not second-guess economic policy.",
+      "timeline": [
+        {
+          "date": "2016-11-08",
+          "kind": "law",
+          "text": "Notification demonetises all Rs 500 and Rs 1,000 notes.",
+          "source": "s2"
+        },
+        {
+          "date": "2023-01-02",
+          "kind": "verdict",
+          "text": "Constitution bench upholds ban 4 to 1.",
+          "source": "s5"
+        },
+        {
+          "date": "2023-01-02",
+          "kind": "verdict",
+          "text": "Nagarathna dissents: notification unlawful, Parliament needed.",
+          "source": "s5"
+        }
+      ],
+      "people": [
+        "p-bv-nagarathna",
+        "i-supreme-court",
+        "i-rbi",
+        "p-narendra-modi"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Supreme Court upholds demonetisation by 4:1 majority",
+          "outlet": "Scroll.in",
+          "date": "2023-01-02",
+          "url": "https://scroll.in/latest/1040990/scroll_in",
+          "type": "news",
+          "supports": "Date, 4:1 result, majority reasoning on reasonable nexus and judicial restraint, and Nagarathna's dissent.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Challenge to Union's 2016 Demonetisation Scheme: Judgement Summary",
+          "outlet": "Supreme Court Observer",
+          "date": "2023-01-02",
+          "url": "https://www.scobserver.in/reports/challenge-to-unions-2016-demonetisation-scheme-judgement-summary/",
+          "type": "news",
+          "supports": "Summary of the majority holdings and Nagarathna's dissent on Section 26(2), need for legislation, and the RBI's role.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Justice Nagarathna's dissent in demonetisation case: well-intentioned but unlawful",
+          "outlet": "ThePrint",
+          "date": "2023-01-02",
+          "url": "https://theprint.in/judiciary/justice-nagarathnas-dissent-in-demonetisation-case-well-intentioned-but-unlawful/1294347/",
+          "type": "news",
+          "supports": "Reasons for the dissent: government-initiated proposal, no independent RBI view, 86% of currency hit, prospective effect only.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Discussion in Parliament would have given demonetisation legitimacy: Justice BV Nagarathna",
+          "outlet": "LiveLaw",
+          "date": "2023-01-02",
+          "url": "https://www.livelaw.in/amp/top-stories/discussion-in-parliament-on-demonetisation-would-have-given-it-legitimacy-justice-bv-nagarathna-217893",
+          "type": "news",
+          "supports": "LiveLaw report on the dissent's point about parliamentary debate.",
+          "checked": false
+        },
+        {
+          "id": "s5",
+          "title": "Vivek Narayan Sharma v. Union of India, W.P.(C) 906 of 2016 (Constitution Bench judgment, 2 January 2023)",
+          "outlet": "Supreme Court of India",
+          "date": "2023-01-02",
+          "url": "https://api.sci.gov.in/supremecourt/2016/37662/37662_2016_3_1501_40708_Judgement_02-Jan-2023.pdf",
+          "type": "court",
+          "checked": true,
+          "supports": "Judgment itself. Para 19.5: Nagarathna J held the notification an exercise of power contrary to law and unlawful, but status quo ante could not be restored. Majority opinion by Gavai J."
+        },
+        {
+          "id": "s6",
+          "title": "Demonetisation unlawful; RBI did not apply mind, consider hardships to people: Justice BV Nagarathna dissents",
+          "outlet": "Bar & Bench",
+          "date": "2023-01-02",
+          "url": "https://www.barandbench.com/news/litigation/demonetisation-unlawful-rbi-did-not-apply-mind-consider-hardships-justice-bv-nagarathna-dissents",
+          "type": "news",
+          "supports": "Dissent: RBI did not independently apply its mind, and Parliament cannot be left aloof on such important decisions.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://api.sci.gov.in/supremecourt/2016/37662/37662_2016_3_1501_40708_Judgement_02-Jan-2023.pdf",
+          "caption": "Supreme Court judgment of 2 January 2023. Majority upheld the ban; Justice Nagarathna dissented.",
+          "credit": "Supreme Court of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "rbi-board-minutes-demonetisation-black-money",
+          "why": "Minutes show the RBI board's doubts and haste"
+        },
+        {
+          "to": "demonetisation-99-percent-notes-returned",
+          "why": "Outcome of the ban in RBI numbers"
+        }
+      ],
+      "tags": [
+        "demonetisation",
+        "Supreme Court",
+        "Nagarathna",
+        "dissent",
+        "Parliament"
+      ]
+    },
+    {
+      "id": "ahmedabad-cooperative-bank-amit-shah-demonetisation-notes",
+      "chapter": "policy-harm",
+      "headline": "District bank with Amit Shah on board took most banned notes",
+      "dek": "RTI replies to a Mumbai activist, reported in June 2018, showed the Ahmedabad District Cooperative Bank took Rs 745.59 crore in banned notes in five days, the most of any district cooperative bank. Amit Shah was a director and had been chairman in 2000.",
+      "dateStart": "2016-11",
+      "dateEnd": "2018-06",
+      "where": "Gujarat",
+      "money": {
+        "crore": 745.59,
+        "label": "Rs 745.59 crore of banned notes in five days at one district bank"
+      },
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "NABARD said 15% of deposits. ED searched the bank in Dec 2016; no outcome found.",
+      "whatHappened": [
+        {
+          "text": "On 19 December 2016 the Enforcement Directorate searched the bank's head office on Ashram Road and collected some documents, an ED official said.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Congress later said the Ahmedabad bank took Rs 745.58 crore in banned notes between 10 and 14 November 2016, citing an RTI reply dated 7 May 2018.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "RTI activist Manoranjan S Roy received replies showing the bank took Rs 745.59 crore, the highest among district cooperative banks. Rajkot's district bank was second at Rs 693.19 crore.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Amit Shah, then BJP president, was a director of ADCB according to the bank's website, and had been its chairman in 2000.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 22 June 2018 Congress, through Randeep Surjewala, demanded a probe into the bank's deposits.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "NABARD said about 1.60 lakh customers deposited or exchanged about Rs 746 crore, only 15 per cent of the bank's total deposits. The average was Rs 46,795 per account holder, lower than the average at 18 Gujarat district banks.",
+          "sources": [
+            "s2"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "NABARD said the amount was 15 per cent of the bank's deposits and the average per depositor was below that of 18 other Gujarat district banks. The BJP cited NABARD to say ADCB is one of the biggest district banks in the country and the amount was not out of the ordinary.",
+        "sources": [
+          "s2"
+        ]
+      },
+      "verdict": "The RTI numbers are public, and NABARD says the bank is simply big. The ED searched the bank in December 2016, but no outcome was found, and whether any of the Rs 745 crore was improper is still untested.",
+      "timeline": [
+        {
+          "date": "2016-11-08",
+          "kind": "law",
+          "text": "Rs 500 and Rs 1,000 notes banned.",
+          "source": "s1"
+        },
+        {
+          "date": "2016-11-14",
+          "kind": "event",
+          "text": "Five-day window in which ADCB took the notes ends.",
+          "source": "s2"
+        },
+        {
+          "date": "2016-12-19",
+          "kind": "raid",
+          "text": "ED searches ADC Bank head office and collects documents.",
+          "source": "s4"
+        },
+        {
+          "date": "2018-05-07",
+          "kind": "report",
+          "text": "Date of the RTI reply Congress cited.",
+          "source": "s2"
+        },
+        {
+          "date": "2018-06-22",
+          "kind": "report",
+          "text": "RTI figures reported; Congress demands probe.",
+          "source": "s1"
+        },
+        {
+          "date": "2018-06-22",
+          "kind": "statement",
+          "text": "NABARD says amount was 15% of bank deposits.",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "p-amit-shah",
+        "party-bjp",
+        "party-inc",
+        "c-ahmedabad-dccb",
+        "i-nabard"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Bank with Amit Shah as director collected most banned notes, RTI",
+          "outlet": "The Quint (IANS)",
+          "date": "2018-06-22",
+          "url": "https://www.thequint.com/news/india/bank-with-amit-shah-as-director-got-highest-number-of-demonetised-notes",
+          "type": "news",
+          "supports": "ADCB took Rs 745.59 crore in five days, highest among district cooperative banks; Rajkot Rs 693.19 crore; Shah director and chairman in 2000.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Amit Shah: NABARD clarifies after Congress alleges Rs 745.58 crore deposited in Ahmedabad bank post note ban",
+          "outlet": "Business Today",
+          "date": "2018-06-22",
+          "url": "https://www.businesstoday.in/amp/industry/banks/story/amit-shah-nabard-clarifies-its-stand-after-congress-alleges-rs-745-crore-deposited-in-ahmedabad-bank-demonetisation-148472-2018-06-22",
+          "type": "news",
+          "supports": "Congress allegation and RTI date, NABARD's clarification of 15% of deposits and Rs 46,795 average, BJP's response.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "RTI: Bank with Amit Shah as director collected highest amount of banned notes among co-op banks",
+          "outlet": "The Wire",
+          "date": "2018-06-22",
+          "url": "https://thewire.in/banking/bank-with-amit-shah-as-a-director-collected-highest-amount-of-banned-notes-among-dccbs-rti-reply",
+          "type": "news",
+          "supports": "The Wire's report of the same RTI reply (headline confirmed; body not read).",
+          "checked": false
+        },
+        {
+          "id": "s4",
+          "title": "ED conducts searches at ADC bank head office",
+          "outlet": "Press Trust of India (Business Standard)",
+          "date": "2016-12-19",
+          "url": "https://www.business-standard.com/article/pti-stories/ed-conducts-searches-at-adc-bank-head-office-116121901218_1.html",
+          "type": "news",
+          "supports": "ED searched the Ahmedabad District Co-operative Bank head office on 19 Dec 2016 and collected documents. No outcome reported.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "p-amit-shah",
+          "why": "Director of the bank"
+        },
+        {
+          "to": "demonetisation-99-percent-notes-returned",
+          "why": "The note ban in which these deposits were made"
+        }
+      ],
+      "tags": [
+        "demonetisation",
+        "cooperative bank",
+        "NABARD",
+        "RTI",
+        "Gujarat",
+        "Amit Shah"
+      ]
+    },
+    {
+      "id": "demonetisation-deaths-official-count-four",
+      "chapter": "policy-harm",
+      "headline": "The Wire's tally: 82 deaths. Jaitley told Parliament four SBI deaths.",
+      "dek": "Within weeks of the note ban, newspapers reported deaths linked to queues and cash shortages, and one media tally reached 82. In December 2018 the Finance Minister told the Rajya Sabha that SBI had reported four deaths: three staff and one customer.",
+      "dateStart": "2016-11",
+      "dateEnd": "2018-12-19",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "Government acknowledged four deaths in 2018, all reported by SBI.",
+      "whatHappened": [
+        {
+          "text": "Within days of 8 November 2016, India Today reported deaths in Kerala and Maharashtra. In Thalassery, Kerala, a 48-year-old man died after falling from a building while depositing over Rs 5 lakh in scrapped notes.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "The Wire's headline on 2 December 2016 said its tally of ban-linked deaths had reached 82. The method was not checked.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "In March 2017 Minister of State Arjun Ram Meghwal told the Lok Sabha: \"No such official report has been received.\"",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "On 19 December 2018 Jaitley answered CPI(M) MP Elamaram Kareem in a written Rajya Sabha reply. He said SBI had reported that three staff members and one customer died during demonetisation.",
+          "sources": [
+            "s4"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Jaitley told the Rajya Sabha that the State Bank of India reported three staff members and one customer deaths during the demonetisation period, and the reply said families were paid compensation.",
+        "sources": [
+          "s4"
+        ]
+      },
+      "verdict": "The press kept a count, and in March 2017 the government said it had received no official report on deaths. Two years later it counted four deaths that SBI reported, not every death linked to the ban.",
+      "timeline": [
+        {
+          "date": "2016-11-11",
+          "kind": "report",
+          "text": "India Today reports queue deaths in Kerala and Maharashtra.",
+          "source": "s2"
+        },
+        {
+          "date": "2016-12-02",
+          "kind": "report",
+          "text": "The Wire's headline puts its tally at 82 deaths.",
+          "source": "s1"
+        },
+        {
+          "date": "2017-03-17",
+          "kind": "denial",
+          "text": "Government says no official report on deaths.",
+          "source": "s3"
+        },
+        {
+          "date": "2018-12-19",
+          "kind": "statement",
+          "text": "Jaitley names four SBI-reported deaths in Rajya Sabha.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-arun-jaitley",
+        "i-sbi",
+        "i-parliament",
+        "i-finance-ministry"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "The costs of demonetisation: death toll rises to 82, eight million workers remain unpaid",
+          "outlet": "The Wire",
+          "date": "2016-12",
+          "url": "https://thewire.in/uncategorised/the-costs-of-demonetisation-death-toll-rises-to-82-eight-million-bidi-workers-remain-unpaid",
+          "type": "news",
+          "supports": "Headline (2 Dec 2016): the death toll rose to 82. The article body was not readable, so the method and the counted deaths are unverified.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Rush for cash kills 2 in Kerala, 1 in Maharashtra; Congress blames Modi government",
+          "outlet": "India Today",
+          "date": "2016-11-11",
+          "url": "https://www.indiatoday.in/india/story/demonetosation-deaths-congress-modi-government-351593-2016-11-11",
+          "type": "news",
+          "supports": "Early report of deaths linked to cash queues in Kerala and Maharashtra (headline only).",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "No official report on deaths due to demonetisation: Government",
+          "outlet": "The New Indian Express",
+          "date": "2017-03-17",
+          "url": "https://www.newindianexpress.com/nation/2017/mar/17/no-official-report-on-deaths-due-to-demonetisation-government-1582474.html",
+          "type": "news",
+          "supports": "Headline: government said it had no official report on deaths due to demonetisation (page could not be opened).",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "After two years of denial, govt admits death due to demonetisation",
+          "outlet": "OneIndia",
+          "date": "2018-12-19",
+          "url": "https://www.oneindia.com/india/after-two-years-of-denial-govt-admits-death-due-to-demonetisation-2824960.html",
+          "type": "news",
+          "supports": "Jaitley's 19 December 2018 written reply: SBI reported three staff and one customer died; compensation paid.",
+          "checked": true
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "demonetisation-99-percent-notes-returned",
+          "why": "The note ban these deaths followed"
+        }
+      ],
+      "tags": [
+        "demonetisation",
+        "deaths",
+        "queues",
+        "Parliament reply"
+      ]
+    },
+    {
+      "id": "farm-laws-rajya-sabha-voice-vote-hidden-panel-report",
+      "chapter": "policy-harm",
+      "headline": "Farm laws passed by voice vote. The court panel's report stayed secret.",
+      "dek": "On 20 September 2020 the Rajya Sabha passed the farm bills by voice vote, and opposition MPs said their demand for a division was refused. The Supreme Court's expert panel report, filed in March 2021, was made public only in March 2022, by one of its own members.",
+      "dateStart": "2020-09-20",
+      "dateEnd": "2022-03-21",
+      "where": "National",
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Laws repealed 29 November 2021. Panel report released only in March 2022.",
+      "whatHappened": [
+        {
+          "text": "On Sunday 20 September 2020 the Rajya Sabha passed the farm bills by voice vote. TMC's Derek O'Brien said several MPs sought a division, which Deputy Chairman Harivansh Narayan Singh denied. Down To Earth reported no physical voting was allowed.",
+          "sources": [
+            "s1",
+            "s10"
+          ]
+        },
+        {
+          "text": "The Deputy Chairman said MPs were not seated when they asked. Indian Express reviewed Rajya Sabha TV footage, reported 27 September 2020, showing two opposition MPs seated when demanding a division.",
+          "sources": [
+            "s7"
+          ]
+        },
+        {
+          "text": "On 21 September Chairman Venkaiah Naidu suspended eight opposition MPs for the rest of the monsoon session. He rejected a no-confidence notice against Harivansh given by 46 members (one ANI post said the suspension was for one week).",
+          "sources": [
+            "s1",
+            "s8",
+            "s9"
+          ]
+        },
+        {
+          "text": "The Supreme Court appointed a four-member committee in January 2021. It submitted its report on 19 March 2021. The details were not made public.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Modi announced repeal on 19 November 2021. On 29 November the Lok Sabha passed the repeal bill between 12:09 pm and 12:13 pm, without discussion. The Rajya Sabha followed after a brief discussion.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "On 21 March 2022 panel member Anil Ghanwat released the report himself. The Samyukta Kisan Morcha called it \"fake, plain bogus and trashy\" and said it had boycotted the committee.",
+          "sources": [
+            "s3",
+            "s5"
+          ]
+        },
+        {
+          "text": "The report said 85.7 per cent of farmer organisations supported the laws, the Tribune reported. Scroll reported the count as 61 of 73 organisations it spoke to.",
+          "sources": [
+            "s5",
+            "s3"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Union minister Pralhad Joshi said there was enough discussion when the bills were passed. The government argued the laws would help farmers sell produce freely and raise production.",
+        "sources": [
+          "s2",
+          "s6"
+        ]
+      },
+      "verdict": "The government pushed the bills through on a voice vote, and footage reviewed by Indian Express contests the Deputy Chairman's reason for refusing a division. The one court-ordered report on farmers' views sat unpublished until after the government gave up the laws.",
+      "timeline": [
+        {
+          "date": "2020-09-20",
+          "kind": "law",
+          "text": "Rajya Sabha passes farm bills by voice vote.",
+          "source": "s1"
+        },
+        {
+          "date": "2020-09-21",
+          "kind": "event",
+          "text": "Eight opposition MPs suspended for the session.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-03-19",
+          "kind": "report",
+          "text": "Supreme Court panel submits its report.",
+          "source": "s3"
+        },
+        {
+          "date": "2021-11-19",
+          "kind": "statement",
+          "text": "Modi announces repeal of the three laws.",
+          "source": "s2"
+        },
+        {
+          "date": "2021-11-29",
+          "kind": "law",
+          "text": "Parliament passes repeal bill; Lok Sabha takes four minutes.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-03-21",
+          "kind": "report",
+          "text": "Ghanwat releases the panel report himself.",
+          "source": "s3"
+        }
+      ],
+      "people": [
+        "p-narendra-modi",
+        "p-venkaiah-naidu",
+        "p-harivansh-narayan-singh",
+        "p-anil-ghanwat",
+        "i-supreme-court",
+        "i-parliament",
+        "i-skm"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Farmers' bills chaos: Rajya Sabha suspends 8 opposition MPs",
+          "outlet": "LiveLaw",
+          "date": "2020-09-21",
+          "url": "https://livelaw.in/top-stories/farmers-bills-chaos-rajya-sabha-suspends-8-opposition-mps-163240",
+          "type": "news",
+          "supports": "Voice vote on 20 September 2020, O'Brien's claim that a division was denied, the eight suspensions and the rejected no-confidence motion.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "Farm laws repealed in Parliament without discussion",
+          "outlet": "Down To Earth",
+          "date": "2021-11-29",
+          "url": "https://www.downtoearth.org.in/amp/story/agriculture/farm-laws-repealed-in-parliament-without-discussion-80423",
+          "type": "news",
+          "supports": "Repeal bill passed in Lok Sabha 12:09 to 12:13 pm on 29 November 2021; Joshi said there was enough discussion earlier.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Farm laws: Supreme Court panel member releases report",
+          "outlet": "Scroll.in",
+          "date": "2022-03-22",
+          "url": "https://scroll.in/latest/1020089/scroll_in",
+          "type": "news",
+          "supports": "Ghanwat released the report; 61 of 73 organisations backed the laws; report submitted 19 March 2021; panel appointed January 2021.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "86 farmer groups supported 3 repealed laws, SC-appointed panel found",
+          "outlet": "Business Standard",
+          "date": "2022-03-21",
+          "url": "https://business-standard.com/article/current-affairs/86-farmer-groups-supported-3-repealed-laws-sc-appointed-panel-found-122032100152_1.html",
+          "type": "news",
+          "supports": "Report of the panel findings; search result also reported 266 organisations were invited and 73 interacted.",
+          "checked": false
+        },
+        {
+          "id": "s5",
+          "title": "Farmers' bodies dismiss as fake, plain bogus and trashy report on farm laws by SC-appointed panel",
+          "outlet": "The Tribune",
+          "date": "2022-03-22",
+          "url": "https://www.tribuneindia.com/news/nation/farmers-bodies-dismiss-as-fake-plain-bogus-and-trashy-report-on-farm-laws-by-sc-appointed-panel-379810",
+          "type": "news",
+          "supports": "Farmer unions rejected the panel report (headline).",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s6",
+          "title": "The human cost of India's yearlong farmers' protest",
+          "outlet": "Al Jazeera",
+          "date": "2021-11-30",
+          "url": "https://www.aljazeera.com/news/2021/11/30/human-cost-india-farmer-protest-agriculture",
+          "type": "international",
+          "supports": "Government argued the laws would help farmers sell produce and boost production; farmers feared a corporate takeover.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Rajya Sabha: Video shows Opposition in seats when demanding division of votes, contrary to claims",
+          "outlet": "Scroll.in (reporting The Indian Express)",
+          "date": "2020-09-27",
+          "url": "https://scroll.in/latest/974216/scroll_in",
+          "type": "news",
+          "supports": "Indian Express review of RS TV footage: two opposition MPs (Tiruchi Siva, KK Ragesh) were seated when demanding a division. Deputy Chairman had said MPs were not seated.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Ruckus as eight MPs suspended",
+          "outlet": "The Tribune",
+          "date": "2020-09-22",
+          "url": "https://www.tribuneindia.com/news/nation/ruckus-as-eight-mps-suspended-144790",
+          "type": "news",
+          "supports": "Eight opposition MPs suspended for the remainder of the monsoon session. Chairman rejected no-confidence notices from 46 members against the Deputy Chairman.",
+          "checked": true
+        },
+        {
+          "id": "s9",
+          "title": "Farm Reform Bills Rock Parliament, 8 MPs Suspended",
+          "outlet": "BOOM",
+          "date": "2020-09-21",
+          "url": "https://www.boomlive.in/fact-file/farm-reform-bills-rock-parliament-8-mps-suspended-9845",
+          "type": "news",
+          "supports": "Names the eight suspended MPs. Quotes an ANI post saying they were suspended for one week, which conflicts with the session-long suspension in other reports.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s10",
+          "title": "Treasury Benches brazen it out; voice vote in Rajya Sabha seals farmers' fate",
+          "outlet": "Down To Earth",
+          "date": "2020-09-19",
+          "url": "https://www.downtoearth.org.in/amp/story/agriculture/treasury-benches-brazen-it-out-voice-vote-in-rajya-sabha-seals-farmers-fate-73459",
+          "type": "news",
+          "supports": "Reports no physical voting was allowed, the Lok Sabha had already passed the bills, and RS TV muted much of the commotion.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "farm-protest-deaths-no-record",
+          "why": "The protest that followed the laws"
+        },
+        {
+          "to": "msp-committee-four-years-no-report",
+          "why": "Promised MSP panel after repeal"
+        },
+        {
+          "to": "p-narendra-modi",
+          "why": "Announced repeal 19 November 2021"
+        }
+      ],
+      "tags": [
+        "farm laws",
+        "Rajya Sabha",
+        "voice vote",
+        "Supreme Court panel",
+        "Ghanwat"
+      ]
+    },
+    {
+      "id": "farm-protest-deaths-no-record",
+      "chapter": "policy-harm",
+      "headline": "Farmers' union counted nearly 700 deaths. Centre said it had no record.",
+      "dek": "Farmers camped at Delhi's borders for a year against the farm laws. The Samyukta Kisan Morcha says nearly 700 died. On 30 November 2021 Agriculture Minister Narendra Singh Tomar told the Lok Sabha his ministry had no record, so compensation did not arise.",
+      "dateStart": "2020-11",
+      "dateEnd": "2021-11-30",
+      "where": "Delhi, Punjab, Haryana",
+      "evidence": "investigation",
+      "outcome": "ignored",
+      "outcomeText": "No central count or compensation. The laws were repealed on 29 November 2021.",
+      "whatHappened": [
+        {
+          "text": "Farmers protested the three farm laws for about a year, mostly at Delhi's borders. The Punjab government's data, reported by The Indian Express, showed 220 farmers and farm labourers dead by 20 July 2021.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "By late November 2021 the Samyukta Kisan Morcha (SKM) said nearly 700 had died. It blamed cold, rain, smog and heat, and counted at least nine suicides.",
+          "sources": [
+            "s2"
+          ]
+        },
+        {
+          "text": "Al Jazeera said a Punjabi University study found almost all the dead were landless or owned under 3 acres. The Tribune reported a Talwandi Sabo campus study finding a majority with small landholdings of 2.59 acres.",
+          "sources": [
+            "s2",
+            "s5"
+          ]
+        },
+        {
+          "text": "On 30 November 2021, a day after the repeal bill passed, Tomar told the Lok Sabha the ministry had no record of the deaths, so compensation \"does not arise\". It also had no data on cases against farmers.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "On 4 December 2021 the Samyukta Kisan Morcha sent the government a list of 702 farmers said to have died.",
+          "sources": [
+            "s4"
+          ]
+        },
+        {
+          "text": "Rahul Gandhi demanded compensation for the dead. He said Congress could provide a list of farmers who died.",
+          "sources": [
+            "s3"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "Tomar told the Lok Sabha that the agriculture ministry has no record of farmers who died in the protest, so the question of compensation does not arise.",
+        "sources": [
+          "s1"
+        ]
+      },
+      "verdict": "The Centre told Parliament it had no record of farmers who died. The farmers' union then sent a list of 702 names. Punjab kept its own numbers. The ministry in charge did not.",
+      "timeline": [
+        {
+          "date": "2021-07-20",
+          "kind": "report",
+          "text": "Punjab data shows 220 farmers and labourers dead.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-11-19",
+          "kind": "statement",
+          "text": "Modi announces repeal of the farm laws.",
+          "source": "s2"
+        },
+        {
+          "date": "2021-11-29",
+          "kind": "law",
+          "text": "Repeal bill passes in Parliament.",
+          "source": "s2"
+        },
+        {
+          "date": "2021-11-30",
+          "kind": "denial",
+          "text": "Tomar tells Lok Sabha ministry has no record of deaths.",
+          "source": "s1"
+        },
+        {
+          "date": "2021-12-04",
+          "kind": "event",
+          "text": "Samyukta Kisan Morcha sends government list of 702 names.",
+          "source": "s4"
+        }
+      ],
+      "people": [
+        "p-narendra-singh-tomar",
+        "i-skm",
+        "p-rahul-gandhi",
+        "i-parliament"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "No data on farmer deaths during protests, so no question of compensation, says Centre",
+          "outlet": "Scroll.in",
+          "date": "2021-12-01",
+          "url": "https://scroll.in/latest/1011846/scroll_in",
+          "type": "news",
+          "supports": "Tomar's 30 November 2021 Lok Sabha reply: no record, no compensation; Punjab's 220 deaths by 20 July; SKM's nearly 700.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "The human cost of India's yearlong farmers' protest",
+          "outlet": "Al Jazeera",
+          "date": "2021-11-30",
+          "url": "https://www.aljazeera.com/news/2021/11/30/human-cost-india-farmer-protest-agriculture",
+          "type": "international",
+          "supports": "SKM's count of nearly 700 deaths, causes, at least nine suicides, Punjabi University study, and government saying it has no record.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "Farm law stir: Rahul Gandhi demands compensation for those who died, says Congress will provide list",
+          "outlet": "Scroll.in",
+          "date": "2021-12-01",
+          "url": "https://scroll.in/latest/1012041/farm-law-stir-rahul-gandhi-demands-compensation-for-those-who-died-says-congress-will-provide-list",
+          "type": "news",
+          "supports": "Rahul Gandhi's demand for compensation and offer of a Congress list (headline).",
+          "checked": false
+        },
+        {
+          "id": "s4",
+          "title": "SKM sends list of 702 farmers who died during protest",
+          "outlet": "Deccan Herald",
+          "date": "2021-12-01",
+          "url": "https://www.deccanherald.com/india/skm-sends-list-of-702-farmers-who-died-during-protest-1057558.html",
+          "type": "news",
+          "supports": "SKM sent the government a list of 702 farmers it says died (headline).",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "670 lives lost in year-long struggle at Delhi borders",
+          "outlet": "The Tribune",
+          "date": "2021-11-20",
+          "url": "https://www.tribuneindia.com/news/nation/670-lives-lost-in-year-long-struggle-at-delhi-borders-340548/amp",
+          "type": "news",
+          "supports": "SKM count of 670 farmers or labourers dead, 24 Nov 2020 to 19 Nov 2021. Shergill study of Punjab University campus: majority had 2.59 acres.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "farm-laws-rajya-sabha-voice-vote-hidden-panel-report",
+          "why": "How the laws were passed and repealed"
+        },
+        {
+          "to": "msp-committee-four-years-no-report",
+          "why": "The follow-up promise on MSP"
+        }
+      ],
+      "tags": [
+        "farm laws",
+        "farmers' protest",
+        "deaths",
+        "no data",
+        "Lok Sabha reply",
+        "Tomar"
+      ]
+    },
+    {
+      "id": "msp-committee-four-years-no-report",
+      "chapter": "policy-harm",
+      "headline": "MSP committee: four years, Rs 54 lakh spent, no report",
+      "dek": "After repealing the farm laws in 2021, the Centre promised a committee on minimum support prices (MSP), the government's assured crop prices. It was formed in July 2022. An RTI reply in May 2026 showed Rs 53.97 lakh spent and no report filed.",
+      "dateStart": "2021-11",
+      "dateEnd": "2026-07",
+      "where": "National",
+      "money": {
+        "crore": 0.54,
+        "label": "Rs 53.97 lakh spent by the MSP committee by 17 May 2026"
+      },
+      "evidence": "investigation",
+      "outcome": "pending",
+      "outcomeText": "No report after four years. Ministry refuses to share minutes.",
+      "whatHappened": [
+        {
+          "text": "Modi announced the farm law repeal on 19 November 2021. The Centre formed the MSP committee about eight months later, in July 2022.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Sanjay Agarwal, who was agriculture secretary when the farm laws were introduced, chairs it. The Samyukta Kisan Morcha (SKM) declined to send any of the three members it was offered seats for.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "By February 2024 it had 29 members: 18 tied to government agencies or colleges, 11 non-official. It met 35 times in 18 months, the government told Parliament. Minutes were \"unavailable\" under RTI. No interim report existed.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "Newslaundry reported on 8 July 2026, from an RTI reply, that the panel had filed no report. It spent Rs 53,97,280 up to 17 May and held 6 committee and 42 sub-committee meetings. The ministry called proceedings confidential.",
+          "sources": [
+            "s2"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The committee's mandate, as Down To Earth and Newslaundry describe it, covers making MSP more effective and transparent, zero-budget natural farming and changing cropping patterns. The ministry's RTI reply called the proceedings confidential.",
+        "sources": [
+          "s1",
+          "s2"
+        ]
+      },
+      "verdict": "The Centre promised a panel on farmers' prices to end the farm protest. Four years on it has met dozens of times, spent Rs 54 lakh and produced nothing that farmers or the public can read.",
+      "timeline": [
+        {
+          "date": "2021-11-19",
+          "kind": "statement",
+          "text": "Modi announces repeal of farm laws.",
+          "source": "s1"
+        },
+        {
+          "date": "2022-07",
+          "kind": "event",
+          "text": "MSP committee formed under Sanjay Agarwal.",
+          "source": "s1"
+        },
+        {
+          "date": "2024-02-07",
+          "kind": "report",
+          "text": "Down To Earth: no interim report; minutes request answered \"unavailable\".",
+          "source": "s1"
+        },
+        {
+          "date": "2026-05-17",
+          "kind": "report",
+          "text": "RTI cut-off date for Rs 53.97 lakh spend.",
+          "source": "s2"
+        },
+        {
+          "date": "2026-07-08",
+          "kind": "report",
+          "text": "Newslaundry reports no report after four years.",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "p-sanjay-agarwal",
+        "p-narendra-modi",
+        "i-skm"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Two years on, what has been the progress on Committee on MSP?",
+          "outlet": "Down To Earth",
+          "date": "2024-02-07",
+          "url": "https://www.downtoearth.org.in/blog/agriculture/two-years-on-what-has-been-the-progress-on-committee-on-msp-i-follow-up-94323",
+          "type": "news",
+          "supports": "Committee formed July 2022, chair, 29 members, SKM absence, 35 meetings in 18 months, RTI 'not available', no interim report.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        },
+        {
+          "id": "s2",
+          "title": "4 years on, MSP committee has no report to show but Rs 53 lakh spent",
+          "outlet": "Newslaundry",
+          "date": "2026-07-08",
+          "url": "https://www.newslaundry.com/2026/07/08/4-years-on-msp-committee-has-no-report-to-show-but-rs-53-lakh-spent",
+          "type": "investigation",
+          "supports": "RTI reply: Rs 53,97,280 spent to 17 May 2026, 6 committee and 42 sub-committee meetings, no report, minutes refused as confidential.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "SKM not to nominate members for government committee unless MSP is mandated and terms of reference known",
+          "outlet": "The Tribune",
+          "date": "2022-07-12",
+          "url": "https://www.tribuneindia.com/news/nation/skm-not-to-nominate-members-for-government-committee-unless-msp-is-mandated-and-terms-of-reference-known-382721/amp",
+          "type": "news",
+          "supports": "SKM's stated reason for not nominating members (headline and search snippet).",
+          "checked": false
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "farm-laws-rajya-sabha-voice-vote-hidden-panel-report",
+          "why": "The repeal that produced this promise"
+        },
+        {
+          "to": "farm-protest-deaths-no-record",
+          "why": "Deaths during the protest, no central count"
+        }
+      ],
+      "tags": [
+        "MSP",
+        "farmers",
+        "RTI",
+        "committee",
+        "Newslaundry"
+      ]
+    },
+    {
+      "id": "power-ministry-forced-coal-import-order-2022",
+      "chapter": "policy-harm",
+      "headline": "Centre forced coal imports in 2022. Adani was lowest bidder; tender cancelled.",
+      "dek": "In May 2022 the power ministry ordered power plants to import coal for blending and threatened a cut in domestic coal for those that did not. Imported coal cost about five times domestic coal. The order was withdrawn in August 2022.",
+      "dateStart": "2022-05",
+      "dateEnd": "2022-08",
+      "where": "National",
+      "money": {
+        "crore": 4033,
+        "label": "Rs 4,033 crore: Adani Enterprises' lowest bid in Coal India's first import tender, later cancelled"
+      },
+      "evidence": "investigation",
+      "outcome": "partial-action",
+      "outcomeText": "Withdrawn Aug 2022. Govt cited adequate plant stocks. Cost pass-through allowed.",
+      "whatHappened": [
+        {
+          "text": "In May 2022 the power ministry invoked Section 11 of the Electricity Act to make generators import coal for blending. Directions of 19 May cut domestic coal allocation by 5% if blending had not started by 15 June.",
+          "sources": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "text": "In July 2022 the ministry allowed the extra cost of imported coal to be passed through to tariffs under Section 63. NTPC expected final tariffs to rise 50 to 70 paise a unit.",
+          "sources": [
+            "s3"
+          ]
+        },
+        {
+          "text": "Imported coal cost about Rs 10,000 a tonne, five times domestic coal. State gencos imported about 600,000 tonnes. State and private gencos together were estimated to need 38 to 40 million tonnes at a 10% blend.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "In June 2022 Coal India issued tenders for 6 million tonnes of imports and held a pre-bidding meeting with around 11 agencies.",
+          "sources": [
+            "s8"
+          ]
+        },
+        {
+          "text": "Adani Enterprises was lowest bidder in Coal India's first import tender: Rs 4,033 crore, over Rs 900 crore above estimate. Coal India cancelled it on 8 July. Trade press said the bid was high; no official reason was given.",
+          "sources": [
+            "s4",
+            "s5"
+          ]
+        },
+        {
+          "text": "Adani Enterprises already supplied NTPC: it won an NTPC import tender reported in January 2022, before the order. A report on the rollback puts its NTPC import tenders at 6.25 million tonnes, about Rs 8,300 crore, without award dates.",
+          "sources": [
+            "s1",
+            "s7"
+          ]
+        },
+        {
+          "text": "In early August 2022 the ministry revoked the mandatory target. Power Line reported the reason as adequate stocks at plants. Hellenic Shipping News tied it to states refusing higher tariffs, UP and Maharashtra leading.",
+          "sources": [
+            "s1",
+            "s6"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The ministry used emergency powers to make plants rebuild coal stocks after shortages and outages in late 2021. Its stated reason for withdrawing the mandate was adequate stocks at power plants.",
+        "sources": [
+          "s1",
+          "s6"
+        ]
+      },
+      "verdict": "The Centre made power plants import coal costing five times the domestic price and let the cost pass to consumers. Adani Enterprises, already an NTPC import supplier, was the lowest bidder in Coal India's first import tender, which was cancelled. No document found here shows the order was written for any one firm.",
+      "timeline": [
+        {
+          "date": "2022-05-19",
+          "kind": "law",
+          "text": "Power ministry directions: import blending, 5% domestic coal cut for defaulters.",
+          "source": "s2"
+        },
+        {
+          "date": "2022-07-04",
+          "kind": "contract",
+          "text": "Adani Enterprises named lowest bidder in Coal India tender.",
+          "source": "s5"
+        },
+        {
+          "date": "2022-07-08",
+          "kind": "relief",
+          "text": "Coal India board cancels that tender.",
+          "source": "s4"
+        },
+        {
+          "date": "2022-07-10",
+          "kind": "law",
+          "text": "Ministry allows pass-through of imported coal cost.",
+          "source": "s3"
+        },
+        {
+          "date": "2022-08-02",
+          "kind": "law",
+          "text": "Mandatory import target revoked.",
+          "source": "s1"
+        }
+      ],
+      "people": [
+        "c-adani-group",
+        "i-ntpc",
+        "i-coal-india",
+        "i-power-ministry"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Centre revokes mandatory coal import target after many flip-flops",
+          "outlet": "Hellenic Shipping News",
+          "date": "2022-08-04",
+          "url": "https://www.hellenicshippingnews.com/centre-revokes-mandatory-coal-import-target-after-many-flip-flops/",
+          "type": "news",
+          "supports": "Timeline of the 2022 coal import order, rollback, state objections, Rs 10,000 per tonne cost, Adani NTPC and Coal India tenders.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "MoP issues directions to all gencos including IPPs for timely import of coal for blending purposes",
+          "outlet": "Power Line",
+          "date": "2022-05-19",
+          "url": "https://powerline.net.in/2022/05/19/mop-issues-directions-to-all-gencos-including-ipps-for-timely-import-of-coal-for-blending-purposes/",
+          "type": "news",
+          "supports": "19 May 2022 directions under Section 11: deadlines, 15% blend for defaulters, 5% cut in domestic coal allocation.",
+          "checked": true
+        },
+        {
+          "id": "s3",
+          "title": "MoP allows pass-through of imported coal costs",
+          "outlet": "Power Line",
+          "date": "2022-07-10",
+          "url": "https://powerline.net.in/2022/07/10/mop-allows-pass-through-of-imported-coal-costs/",
+          "type": "news",
+          "supports": "Pass-through of imported coal cost allowed under Section 63; NTPC expected 50 to 70 paise a unit tariff rise.",
+          "checked": true
+        },
+        {
+          "id": "s4",
+          "title": "Coal India cancels its maiden tender for short-term import of coal, here's why",
+          "outlet": "Swarajya",
+          "date": "2022-07-09",
+          "url": "https://swarajyamag.com/business/coal-india-cancels-its-maiden-tender-for-short-term-import-of-coal-heres-why",
+          "type": "news",
+          "supports": "Coal India board cancelled the tender on 8 July 2022; Adani Enterprises had bid Rs 4,033 crore; no letter of award was issued.",
+          "checked": true
+        },
+        {
+          "id": "s5",
+          "title": "Adani Enterprises lowest bidder in Coal India's maiden coal import tender",
+          "outlet": "Outlook Business",
+          "date": "2022-07-05",
+          "url": "https://www.outlookbusiness.com/news/adani-enterprises-lowest-bidder-in-coal-india-s-maiden-coal-import-tender-news-206794",
+          "type": "news",
+          "supports": "Adani Enterprises lowest bidder for 2.416 million tonnes at over Rs 4,000 crore, about Rs 900 crore above Coal India's estimate.",
+          "checked": true
+        },
+        {
+          "id": "s6",
+          "title": "Government rolls back mandatory coal import order for power plants",
+          "outlet": "Power Line",
+          "date": "2022-08-15",
+          "url": "https://powerline.net.in/2022/08/15/government-rolls-back-mandatory-coal-import-order-for-power-plants/",
+          "type": "news",
+          "supports": "The 26 May 2022 mandatory order and the 13 July order cutting supply to non-complying gencos were withdrawn.",
+          "checked": true
+        },
+        {
+          "id": "s7",
+          "title": "Adani wins NTPC's coal supply tender as govt acts to avoid energy crisis",
+          "outlet": "Hellenic Shipping News (Business Standard report)",
+          "date": "2022-01-06",
+          "url": "https://www.hellenicshippingnews.com/?p=904538",
+          "type": "news",
+          "supports": "Background: India faced coal shortages and outages in late 2021; NTPC's first import tender in over two years; Adani supplying NTPC.",
+          "checked": true
+        },
+        {
+          "id": "s8",
+          "title": "Adani in race to bag coal imports tender",
+          "outlet": "Telangana Today",
+          "date": "2022-06-22",
+          "url": "https://telanganatoday.com/adani-in-race-to-bag-coal-imports-tender",
+          "type": "news",
+          "supports": "Coal India issued tenders for 6 million tonnes of imports and held a pre-bidding meeting with around 11 agencies, including Adani Enterprises.",
+          "checked": true,
+          "spotlight": true,
+          "spotlightKind": "small-outlet"
+        }
+      ],
+      "media": [],
+      "links": [
+        {
+          "to": "c-adani-group",
+          "why": "Won NTPC import tender during the order"
+        }
+      ],
+      "tags": [
+        "coal",
+        "imported coal",
+        "Section 11",
+        "NTPC",
+        "Adani",
+        "electricity tariff"
+      ]
+    },
+    {
+      "id": "cag-gst-compensation-cess-retained-47272-crore",
+      "chapter": "policy-harm",
+      "headline": "CAG: Centre kept Rs 47,272 crore of states' GST compensation cess",
+      "dek": "The auditor found the Centre short-credited Rs 47,272 crore of GST compensation cess to the fund meant for states in 2017-18 and 2018-19, in breach of the cess law. It said the money stayed in the Consolidated Fund and could be used for other purposes.",
+      "dateStart": "2017-07",
+      "dateEnd": "2020-09-26",
+      "where": "National",
+      "money": {
+        "crore": 47272,
+        "label": "Rs 47,272 crore of GST compensation cess retained by the Centre, 2017-19"
+      },
+      "evidence": "audit",
+      "outcome": "partial-action",
+      "outcomeText": "Ministry accepted the finding and said it would transfer the money later.",
+      "whatHappened": [
+        {
+          "text": "The GST Compensation Cess Act, 2017 created a cess to compensate states for revenue lost when GST replaced their taxes. The money was to go into a dedicated fund.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "In 2018-19 the Centre collected Rs 95,081 crore of the cess but transferred only Rs 54,275 crore to the fund, against a budgeted Rs 90,000 crore.",
+          "sources": [
+            "s1"
+          ]
+        },
+        {
+          "text": "The CAG report tabled on 23 September 2020 said Rs 47,272 crore was retained across 2017-18 and 2018-19. The auditor said this broke the cess law, was used for other purposes, overstated revenue receipts and understated the fiscal deficit.",
+          "sources": [
+            "s4",
+            "s1"
+          ]
+        },
+        {
+          "text": "The CAG also found the Finance Ministry used the wrong accounting head. It said the cess is the states' right, not a grant, and urged corrective action.",
+          "sources": [
+            "s4",
+            "s1"
+          ]
+        }
+      ],
+      "officialLine": {
+        "text": "The CAG report records that the Finance Ministry accepted the observation and said the cess would be transferred in a later year. Finance ministry sources rejected the word diversion as temporary retention, and said the cess later helped pay 2019-20 compensation.",
+        "sources": [
+          "s4",
+          "s2"
+        ]
+      },
+      "verdict": "The auditor said the Centre held back money the law reserved for states, and that doing so made the deficit look smaller. The ministry said it would transfer the money later.",
+      "timeline": [
+        {
+          "date": "2017",
+          "kind": "law",
+          "text": "GST Compensation Cess Act, 2017 enacted.",
+          "source": "s1"
+        },
+        {
+          "date": "2020-09-23",
+          "kind": "report",
+          "text": "CAG report tabled: Rs 47,272 crore retained.",
+          "source": "s4"
+        },
+        {
+          "date": "2020-09-26",
+          "kind": "denial",
+          "text": "Finance ministry sources reject the word diversion.",
+          "source": "s2"
+        }
+      ],
+      "people": [
+        "i-cag",
+        "i-finance-ministry",
+        "p-nirmala-sitharaman"
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "Centre violated GST Compensation Cess Act, used funds allocated for states elsewhere: CAG report",
+          "outlet": "Scroll.in",
+          "date": "2020-09-25",
+          "url": "https://scroll.in/latest/974042/scroll_in",
+          "type": "news",
+          "supports": "CAG: Rs 47,272 crore retained in 2017-19, wrong accounting head, Rs 95,081 crore collected vs Rs 54,275 crore transferred; ministry accepted.",
+          "checked": true
+        },
+        {
+          "id": "s2",
+          "title": "No diversion of GST compensation, says Centre after auditor's report",
+          "outlet": "OneIndia",
+          "date": "2020-09-26",
+          "url": "https://www.oneindia.com/india/no-diversion-of-gst-compensation-says-centre-after-auditors-report-3155017.html",
+          "type": "news",
+          "supports": "Finance Ministry's response that retention was temporary and not diversion (headline and search snippet).",
+          "checked": false
+        },
+        {
+          "id": "s3",
+          "title": "Govt violated GST compensation cess Act, used funds elsewhere: CAG",
+          "outlet": "The Quint",
+          "date": "2020-09-25",
+          "url": "https://www.thequint.com/news/india/gst-cess-compensation-cag-nirmala-sitharaman",
+          "type": "news",
+          "supports": "Second report on the CAG finding and the ministry's reply.",
+          "checked": false
+        },
+        {
+          "id": "s4",
+          "title": "Report No. 4 of 2020: Accounts of the Union Government (Union Government Finance Accounts)",
+          "outlet": "Comptroller and Auditor General of India",
+          "date": "2020-09-24",
+          "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2020/Report%20No.%204%20of%202020_Eng-05f808ecd3a8165.55898472.pdf",
+          "type": "cag",
+          "supports": "Short crediting of Rs 47,272 crore of GST compensation cess in 2017-18 and 2018-19, a violation of the Act; retained in the Consolidated Fund; ministry accepted the observation.",
+          "checked": true
+        }
+      ],
+      "media": [
+        {
+          "type": "document",
+          "url": "https://cag.gov.in/webroot/uploads/download_audit_report/2020/Report%20No.%204%20of%202020_Eng-05f808ecd3a8165.55898472.pdf",
+          "caption": "CAG Report No. 4 of 2020, the audit of the Union Government accounts that records the Rs 47,272 crore short credit.",
+          "credit": "Comptroller and Auditor General of India"
+        }
+      ],
+      "links": [
+        {
+          "to": "p-nirmala-sitharaman",
+          "why": "Finance Minister when report was tabled"
+        }
+      ],
+      "tags": [
+        "GST",
+        "CAG",
+        "compensation cess",
+        "states",
+        "fiscal deficit"
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "p-narendra-modi",
+      "name": "Narendra Modi",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Prime Minister of India since May 2014."
+    },
+    {
+      "id": "p-amit-shah",
+      "name": "Amit Shah",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Union Home Minister; BJP president in 2018; director of Ahmedabad District Cooperative Bank."
+    },
+    {
+      "id": "p-arun-jaitley",
+      "name": "Arun Jaitley",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Union Finance Minister 2014 to 2019; died August 2019."
+    },
+    {
+      "id": "p-nirmala-sitharaman",
+      "name": "Nirmala Sitharaman",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Union Finance Minister since 2019."
+    },
+    {
+      "id": "p-rahul-gandhi",
+      "name": "Rahul Gandhi",
+      "type": "person",
+      "party": "party-inc",
+      "role": "Congress leader and Leader of Opposition in the Lok Sabha."
+    },
+    {
+      "id": "p-bv-nagarathna",
+      "name": "B.V. Nagarathna",
+      "type": "person",
+      "role": "Supreme Court judge who dissented in the 2023 demonetisation verdict."
+    },
+    {
+      "id": "p-narendra-singh-tomar",
+      "name": "Narendra Singh Tomar",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Union Agriculture Minister 2019 to 2024, minister during the farm laws."
+    },
+    {
+      "id": "p-venkaiah-naidu",
+      "name": "M. Venkaiah Naidu",
+      "type": "person",
+      "party": "party-bjp",
+      "role": "Vice President and Rajya Sabha Chairman 2017 to 2022."
+    },
+    {
+      "id": "p-harivansh-narayan-singh",
+      "name": "Harivansh Narayan Singh",
+      "type": "person",
+      "party": "party-jdu",
+      "role": "Rajya Sabha Deputy Chairman who presided when the farm bills passed by voice vote."
+    },
+    {
+      "id": "p-anil-ghanwat",
+      "name": "Anil Ghanwat",
+      "type": "person",
+      "role": "Farmer leader and member of the Supreme Court panel on farm laws; released its report in March 2022."
+    },
+    {
+      "id": "p-sanjay-agarwal",
+      "name": "Sanjay Agarwal",
+      "type": "person",
+      "role": "Former agriculture secretary; chairs the MSP committee formed in July 2022."
+    },
+    {
+      "id": "party-bjp",
+      "name": "Bharatiya Janata Party",
+      "type": "party",
+      "role": "Ruling party at the Centre since May 2014."
+    },
+    {
+      "id": "party-inc",
+      "name": "Indian National Congress",
+      "type": "party",
+      "role": "Main opposition party."
+    },
+    {
+      "id": "party-jdu",
+      "name": "Janata Dal (United)",
+      "type": "party",
+      "role": "Bihar party allied with the BJP at the Centre."
+    },
+    {
+      "id": "c-adani-group",
+      "name": "Adani Group",
+      "type": "company",
+      "role": "Industrial conglomerate led by Gautam Adani; Adani Enterprises is its flagship."
+    },
+    {
+      "id": "c-ahmedabad-dccb",
+      "name": "Ahmedabad District Cooperative Bank",
+      "type": "company",
+      "role": "Gujarat's largest district cooperative bank; Amit Shah is a director."
+    },
+    {
+      "id": "i-rbi",
+      "name": "Reserve Bank of India",
+      "type": "institution",
+      "role": "India's central bank."
+    },
+    {
+      "id": "i-supreme-court",
+      "name": "Supreme Court of India",
+      "type": "institution",
+      "role": "India's top court."
+    },
+    {
+      "id": "i-cag",
+      "name": "Comptroller and Auditor General",
+      "type": "institution",
+      "role": "India's statutory auditor of government accounts."
+    },
+    {
+      "id": "i-parliament",
+      "name": "Parliament of India",
+      "type": "institution",
+      "role": "Lok Sabha and Rajya Sabha."
+    },
+    {
+      "id": "i-finance-ministry",
+      "name": "Union Finance Ministry",
+      "type": "institution",
+      "role": "Runs the Centre's budget, taxes and bank policy."
+    },
+    {
+      "id": "i-sbi",
+      "name": "State Bank of India",
+      "type": "institution",
+      "role": "India's largest public sector bank."
+    },
+    {
+      "id": "i-nabard",
+      "name": "NABARD",
+      "type": "institution",
+      "role": "National Bank for Agriculture and Rural Development; regulates cooperative banks."
+    },
+    {
+      "id": "i-ntpc",
+      "name": "NTPC",
+      "type": "institution",
+      "role": "State-owned power generator and India's largest coal-fired power producer."
+    },
+    {
+      "id": "i-coal-india",
+      "name": "Coal India Limited",
+      "type": "institution",
+      "role": "State-owned coal miner that ran the 2022 import tender for power plants."
+    },
+    {
+      "id": "i-power-ministry",
+      "name": "Union Ministry of Power",
+      "type": "institution",
+      "role": "Issued the 2022 coal import blending directions."
+    },
+    {
+      "id": "i-skm",
+      "name": "Samyukta Kisan Morcha",
+      "type": "institution",
+      "role": "Umbrella body of farmer unions that led the 2020 to 2021 protest."
+    }
+  ],
+  "unverified": [
+    {
+      "claim": "Demonetisation was a vehicle for terror funding control: Modi's 8 November 2016 claim.",
+      "whatWasFound": "The speech and SC majority name terror financing as a goal. I found no official count in the sources opened showing a measurable fall in terror funding, so I made no claim either way."
+    },
+    {
+      "claim": "Total currency in circulation of Rs 17.97 lakh crore on 4 November 2016 (used as baseline for the 'more than double' comparison).",
+      "whatWasFound": "The figure appears in press coverage of the RBI annual report 2016-17 (The Quint). I could not open the RBI table itself. Also, the 2025 figure is banknotes only, while 2016 is total currency, so the comparison is approximate (coins are about Rs 40,000 crore).",
+      "sources": [
+        "https://www.thequint.com/news/india/rbi-annual-report-after-demonetisation",
+        "https://website.rbi.org.in/gu/web/rbi/-/currency-in-circulation-december-19-2025"
+      ]
+    },
+    {
+      "claim": "Official video of Modi's '50 days' speech from PMO, BJP or Modi's own channel.",
+      "whatWasFound": "Only news-channel uploads turned up. I used The Quint's upload. I did not find a PMO or BJP upload and did not settle the exact venue (reports differ between Goa and Belgaum on 13 November 2016)."
+    },
+    {
+      "claim": "Ahmedabad District Cooperative Bank's own response to the RTI figures.",
+      "whatWasFound": "No statement from the bank appeared in the articles opened. Only NABARD's and the BJP's explanation were found. No inquiry into the deposits was found; wrongdoing is not established."
+    },
+    {
+      "claim": "Number of demonetisation-linked deaths (media counts of 82 and more).",
+      "whatWasFound": "The Wire headline gives 82, but I could not read the article, its method or its date. Only the government's figure of four (Rajya Sabha, 19 December 2018) was read, via a OneIndia report; I did not open the Rajya Sabha answer itself.",
+      "sources": [
+        "https://thewire.in/uncategorised/the-costs-of-demonetisation-death-toll-rises-to-82-eight-million-bidi-workers-remain-unpaid"
+      ]
+    },
+    {
+      "claim": "Demonetisation job losses in the informal sector (CMIE and other estimates).",
+      "whatWasFound": "Not checked in this pass. Left out of the cases rather than cite an estimate I did not open."
+    },
+    {
+      "claim": "Farm laws were written to help Adani and Ambani (grain silos, retail).",
+      "whatWasFound": "Not checked. Farmers' unions alleged it; I opened nothing documenting a link between the laws and the two groups, so it is not in any case. Needs a fact-check source (Alt News, BOOM) before use."
+    },
+    {
+      "claim": "Rajya Sabha rules were broken on 20 September 2020 (division demand, House sitting past time).",
+      "whatWasFound": "LiveLaw confirms the voice vote and O'Brien's claim that a division was denied. The Wire's rule-violation article could not be opened, so the specific rules are unconfirmed. The R18 power-grab file covers this."
+    },
+    {
+      "claim": "Farm deaths total 700 or more.",
+      "whatWasFound": "The SKM figure of nearly 700 (and its 702-name list) is the farmers' union count. Punjab's government count was 220 as of 20 July 2021. No official central or Punjab final count was found, so the case reports the SKM figure as SKM's."
+    },
+    {
+      "claim": "Power ministry coal-import order was designed to benefit Adani.",
+      "whatWasFound": "No document or reporting opened shows that. Adani Enterprises won NTPC's import tenders (about Rs 8,300 crore per one report) and was lowest bidder in Coal India's tender, which Coal India cancelled. The beneficiary sentence is limited to those facts. Section 11 compensation to Adani Power's Mundra plant could not be tied to the 2022 order in the results seen."
+    },
+    {
+      "claim": "Electoral timing of GST rate cuts (for example the 178-item cut before the Gujarat 2017 vote, or the 2025 GST reset before Bihar polls).",
+      "whatWasFound": "Not researched in this pass because the search allowance ran out. Dates alone would not prove motive, so nothing is included."
+    },
+    {
+      "claim": "Dates of the MSP committee's formation.",
+      "whatWasFound": "Sources differ: 12 July 2022 (Down To Earth, citing government) and 18 July 2022 (Newslaundry). The case says July 2022."
+    },
+    {
+      "claim": "Jaitley's Rajya Sabha reply of 19 December 2018 (four SBI-reported deaths).",
+      "whatWasFound": "Seen only through a OneIndia report (opened). The Rajya Sabha answer itself was not found on sansad.in, so the badge was downgraded from \"official-data\" to \"investigation\"."
+    },
+    {
+      "claim": "Tomar's Lok Sabha reply of 30 November 2021 that the ministry had no record of protest deaths.",
+      "whatWasFound": "Reported by Scroll (opened) and others. The search of sansad.in and PIB did not surface that reply. A later Lok Sabha reply (Unstarred Question 3159, 8 August 2023) also says the ministry has no record, with compensation a matter for state governments; its full text was not read. Badge downgraded to \"investigation\"."
+    },
+    {
+      "claim": "Original RTI reply behind the MSP committee Rs 53.97 lakh figure.",
+      "whatWasFound": "Only Newslaundry's report of the reply (opened). The reply itself was not seen. Badge downgraded from \"official-data\" to \"investigation\"."
+    },
+    {
+      "claim": "Adani Enterprises won NTPC's import tenders because of the May 2022 order.",
+      "whatWasFound": "The January 2022 report (Hellenic Shipping News, from Business Standard) shows Adani won an NTPC import tender before the order. The Rs 8,300 crore, 6.25 million tonne figure comes from an August 2022 report with no award dates. The original headline and money label implied a link, so they were changed to the Coal India tender."
+    },
+    {
+      "claim": "Cash held by the public as a share of GDP: 10.7% (2015-16), 9.0% (2016-17), 10.6% (2019-20), 9.8% (2025-26)",
+      "whatWasFound": "RBI Handbook pages opened had no ratio table. A search summary gave a different series (12.1%, 8.7%, 10.7%, 11.2%). Removed from the case until checked against the Handbook.",
+      "sources": [
+        "s11",
+        "s12"
+      ]
+    },
+    {
+      "claim": "RBI banknotes in circulation of Rs 38.76 lakh crore for the week ended 19 Dec 2025",
+      "whatWasFound": "The RBI release page redirected to the home page and no archive was found. A search snippet gave Rs 38,75,884 crore. Removed from the case.",
+      "sources": [
+        "s5"
+      ]
+    },
+    {
+      "claim": "Modi pledged to accept any punishment if his intentions were found wrong; \"the India you dreamt of\"",
+      "whatWasFound": "Neither phrase appears in the Quint text read. Removed. The 13 Nov 2016 quote \"to punish the cheaters\" is used instead.",
+      "sources": [
+        "s2"
+      ]
+    },
+    {
+      "claim": "Surjewala: BJP-ruled states got Rs 14,293.71 crore of Rs 22,270.80 crore in district bank deposits (64.18%)",
+      "whatWasFound": "Not in the Business Today or Quint reports fetched. Removed; the Surjewala probe demand is kept.",
+      "sources": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "claim": "Indian Express \"unreturned amount\" counterpoint: RBI did not explain what the Rs 10,720 crore not returned meant",
+      "whatWasFound": "Reported by Gulf News/AFP (2018) in a search summary only; not read. Not added to the page.",
+      "sources": []
+    },
+    {
+      "claim": "Farm laws panel invited 266 farmer organisations",
+      "whatWasFound": "Not in any fetched source. Removed.",
+      "sources": [
+        "s3",
+        "s4",
+        "s5"
+      ]
+    },
+    {
+      "claim": "Tribune: 19,027 online responses (5,451 farmers, 12,496 non-farmers)",
+      "whatWasFound": "Not found in the Tribune text read (22 Mar 2022). Not added.",
+      "sources": [
+        "s5"
+      ]
+    },
+    {
+      "claim": "Farm laws: Supreme Court order of January 2021 and the panel report PDF",
+      "whatWasFound": "Only a summary of the order was found; no readable PDF. Panel content is taken from press reports.",
+      "sources": []
+    },
+    {
+      "claim": "Opposition walked out after the 30 Nov 2021 Lok Sabha reply (farm deaths)",
+      "whatWasFound": "Not in the Scroll text fetched. Removed. A search summary mentioned a Congress and DMK walkout; the article was not fetched.",
+      "sources": [
+        "s3"
+      ]
+    },
+    {
+      "claim": "Punjabi University study of farm deaths (landless or under 3 acres)",
+      "whatWasFound": "Al Jazeera attributes the finding to a Punjabi University, Patiala study. The Tribune describes a Talwandi Sabo campus study. The site names both as reported.",
+      "sources": [
+        "s2",
+        "s5"
+      ]
+    },
+    {
+      "claim": "Naidu rejected the no-confidence motion because the 14-day notice was not served",
+      "whatWasFound": "LiveLaw reportedly says so, but the readable text did not include it. Removed.",
+      "sources": [
+        "s1"
+      ]
+    },
+    {
+      "claim": "CAG GST cess: Rs 47,271 crore figure (Quint, OneIndia)",
+      "whatWasFound": "The CAG text gives Rs 47,272 crore (6,466 + 40,806). The press variant is not used. The Quint rebuttal (25 Sep 2020) was not opened.",
+      "sources": [
+        "s4",
+        "s3"
+      ]
+    },
+    {
+      "claim": "RBI board minutes: board approved \"after being assured the government would take steps to contain cash use\"",
+      "whatWasFound": "Not in any fetched source. Removed.",
+      "sources": [
+        "s1",
+        "s5"
+      ]
+    },
+    {
+      "claim": "Justice Nagarathna: \"Union did not exceed its powers\"; goals achieved \"irrelevant\" to legality",
+      "whatWasFound": "Neither phrase is in the judgment text read. Replaced with the holdings the majority text and Scroll report support.",
+      "sources": [
+        "s5",
+        "s1"
+      ]
+    },
+    {
+      "claim": "The Wire death tally of 82: method and list of counted deaths",
+      "whatWasFound": "Only the headline (2 Dec 2016) could be read. The body would not load. The site labels 82 a headline tally.",
+      "sources": [
+        "s1"
+      ]
+    },
+    {
+      "claim": "Ahmedabad bank: defamation complaints against Rahul Gandhi and Surjewala; status 2019-2025",
+      "whatWasFound": "Only a search summary, not fetched. Not on the page. No probe outcome, charge or ruling was found.",
+      "sources": []
+    }
+  ],
+  "crossLeads": [
+    {
+      "from": "farm-laws-rajya-sabha-voice-vote-hidden-panel-report",
+      "lead": "Eight opposition MPs suspended 21 September 2020 and the voice vote belong in the R18 power-grab file on Parliament."
+    },
+    {
+      "from": "ahmedabad-cooperative-bank-amit-shah-demonetisation-notes",
+      "lead": "Amit Shah's directorship of ADCB links to R26 top-two file on Shah."
+    },
+    {
+      "from": "power-ministry-forced-coal-import-order-2022",
+      "lead": "Adani Enterprises' coal import contracts connect to R08 adani-india (coal over-invoicing, Section 11 claims)."
+    },
+    {
+      "from": "farm-protest-deaths-no-record",
+      "lead": "Government 'no data' answers on deaths fit the R21 hidden-data file alongside COVID and oxygen deaths."
+    },
+    {
+      "from": "demonetisation-99-percent-notes-returned",
+      "lead": "Rs 2,000 note 'GPS chip' claims by TV channels in November 2016 belong in R19 godi-lies."
+    },
+    {
+      "from": "farm-protest-deaths-no-record",
+      "lead": "Lakhimpur Kheri killings of farmers in October 2021 belong in R23 protected."
+    }
+  ]
+}
