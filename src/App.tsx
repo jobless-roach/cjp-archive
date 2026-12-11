@@ -1,19 +1,21 @@
 import { lazy, Suspense, useEffect, type ReactElement } from 'react';
-import { useRoute } from './lib/router';
+import { queryParam, useRoute } from './lib/router';
 import { Footer, Masthead } from './components/Chrome';
 import { Home } from './components/Home';
 import { CasePage } from './components/CasePage';
-import { AllCases, ChapterPage, MethodPage, MoneyPage, TimelinePage, TvPage, WashPage } from './components/Pages';
+import { AllCases, ChapterPage, DataPage, MethodPage, MoneyPage, TimelinePage, TvPage, WashPage } from './components/Pages';
+import { metaFor } from './lib/pages';
+import { SITE_URL } from './lib/site';
 import { ConnectionsPage, PersonPage } from './components/People';
 import { NumbersPage } from './components/Numbers';
 import { WorsePage } from './components/Fair';
 import { OverpaidPage } from './components/Overpaid';
 import { NextStop, PageRail } from './components/Navigator';
 
-/** Deep links like #/numbers?at=cag scroll to that element once the page has rendered. */
+/** Deep links like /numbers/?at=cag scroll to that element once the page has rendered. */
 function useAnchor(route: ReturnType<typeof useRoute>) {
   useEffect(() => {
-    const at = new URLSearchParams(window.location.hash.split('?')[1] || '').get('at');
+    const at = queryParam('at');
     if (!at) return;
     let tries = 0;
     const t = window.setInterval(() => {
@@ -33,12 +35,23 @@ function useAnchor(route: ReturnType<typeof useRoute>) {
 }
 
 
+/** Keep the tab title, description and canonical address in step with the page (the static HTML starts them right). */
+function useMeta(route: ReturnType<typeof useRoute>) {
+  useEffect(() => {
+    const m = metaFor(route);
+    document.title = m.title;
+    document.querySelector('meta[name="description"]')?.setAttribute('content', m.description);
+    document.querySelector('link[rel="canonical"]')?.setAttribute('href', SITE_URL + m.path);
+  }, [route]);
+}
+
 // The story carries three.js; load it only when someone opens it.
 const Story = lazy(() => import('./story/Story'));
 
 export default function App() {
   const route = useRoute();
   useAnchor(route);
+  useMeta(route);
   if (route.name === 'story') {
     return (
       <Suspense
@@ -90,6 +103,9 @@ export default function App() {
       break;
     case 'all':
       page = <AllCases />;
+      break;
+    case 'data':
+      page = <DataPage />;
       break;
     case 'worse':
       page = <WorsePage key={route.focus || 'all'} focus={route.focus} />;

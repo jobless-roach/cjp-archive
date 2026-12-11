@@ -15,6 +15,7 @@ import { ChapterEndingMini } from './Overview';
 import { EndingKey } from './Web';
 import { Circus } from './Circus';
 import { CIRCUS } from '../data/circus';
+import { DATA_FILES } from '../data/dataFiles';
 import { fmtCrore, gapLabel } from '../lib/format';
 
 type Sort = 'newest' | 'oldest' | 'strongest' | 'money';
@@ -532,6 +533,9 @@ export function MethodPage() {
             <a href={REPO_URL} target="_blank" rel="noopener noreferrer">github.com/jobless-roach/cjp-archive</a>; anyone can check the numbers or host a copy.
           </p>
 
+          <h2 className="h2" style={{ marginTop: 48 }}>Your privacy</h2>
+          <p style={{ fontSize: 18 }}>This site sets no cookies and runs no ads. We count visits with Cloudflare Web Analytics, which records the page, the country and the kind of browser, not who you are, and does not follow you to other sites. Pages and fonts load from this domain. Some photos come from Wikimedia Commons and video thumbnails from YouTube; a clip loads from YouTube’s privacy-enhanced player only when you press play.</p>
+
           <h2 className="h2" style={{ marginTop: 48 }}>What the {s.sources} sources are</h2>
           <table className="method-table" style={{ marginTop: 16 }}>
             <tbody>
@@ -608,5 +612,82 @@ function CheckedClaims() {
         </details>
       )}
     </>
+  );
+}
+
+export function DataPage() {
+  const s = atlas.stats;
+  return (
+    <main>
+      <PageHead
+        kicker="Open data"
+        title="Download the data"
+        line={`All ${s.cases} cases and ${s.sources.toLocaleString('en-IN')} sources in files any spreadsheet or script can read. Check our work, build on it, or host a copy.`}
+      />
+      <section className="section" data-rail="Files">
+        <h2 className="sr">Files</h2>
+        <div className="read">
+          <table className="method-table">
+            <tbody>
+              {DATA_FILES.map((f) => (
+                <tr key={f.file}>
+                  <td style={{ width: 170 }}>
+                    <a className="mono" href={`/data/${f.file}`} download>
+                      {f.file}
+                    </a>
+                  </td>
+                  <td>
+                    <strong>{f.what}.</strong> {f.detail}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <p className="muted" style={{ marginTop: 16 }}>
+            The raw case files, one JSON file per research batch, are in the <a href={`${REPO_URL}/tree/main/research/cases`} target="_blank" rel="noopener noreferrer">GitHub repository</a>, with the full history of every correction.
+          </p>
+        </div>
+      </section>
+      <section className="section tint" data-rail="What the labels mean">
+        <div className="read">
+          <h2 className="h2">What the labels mean</h2>
+          <table className="method-table" style={{ marginTop: 16 }}>
+            <tbody>
+              {(Object.keys(EVIDENCE_META) as Evidence[]).map((ev) => (
+                <tr key={ev}>
+                  <td className="mono" style={{ width: 170 }}>{ev}</td>
+                  <td>
+                    <strong>{EVIDENCE_META[ev].label}.</strong> {EVIDENCE_META[ev].explain}
+                  </td>
+                  <td className="mono">{s.byEvidence[ev] || 0}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <table className="method-table" style={{ marginTop: 24 }}>
+            <tbody>
+              {(Object.keys(OUTCOME_META) as Outcome[]).map((o) => (
+                <tr key={o}>
+                  <td className="mono" style={{ width: 170 }}>{o}</td>
+                  <td>{OUTCOME_META[o].stamp}</td>
+                  <td className="mono">{s.byOutcome[o] || 0}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section className="section" data-rail="Using it">
+        <div className="read">
+          <h2 className="h2">Using it</h2>
+          <p style={{ fontSize: 18 }}>
+            Cite it as <em>CJP Archive, cjparchive.site</em>, with the date you downloaded it. The data changes when we correct something, and the commit history on GitHub shows each change. If you find an error, <a href={ISSUES_URL} target="_blank" rel="noopener noreferrer">open an issue</a> with the source that shows it.
+          </p>
+          <p style={{ fontSize: 18 }}>
+            A raid followed by a donation is two dated facts, not proof of a bribe. Keep the evidence label and the official response next to any claim you reuse, as the site does. <a href={href.method()}>How we check</a>.
+          </p>
+        </div>
+      </section>
+    </main>
   );
 }

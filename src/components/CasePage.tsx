@@ -113,12 +113,6 @@ export function CasePage({ id, claim }: { id: string; claim?: string }) {
   useEffect(() => {
     if (claim) window.setTimeout(() => document.getElementById(`claim-${claim}`)?.scrollIntoView({ behavior: 'smooth', block: 'center' }), 150);
   }, [claim, id]);
-  useEffect(() => {
-    if (c) document.title = `${c.headline} | CJP Archive`;
-    return () => {
-      document.title = 'CJP Archive: the record, 2014–2026';
-    };
-  }, [c]);
 
   if (!c) {
     return (

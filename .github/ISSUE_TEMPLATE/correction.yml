@@ -1,0 +1,34 @@
+name: Report an error
+description: A claim on the site is wrong, out of date, or its source does not say what we say it does.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. The record decides, so please point to the source that shows the error. Corrections are made in public and the commit history shows what changed.
+  - type: input
+    id: page
+    attributes:
+      label: Page or case
+      description: Paste the link, for example https://cjparchive.site/case/...
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong?
+      description: Quote the sentence or number, and say what it should be.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source that shows it
+      description: A court order, audit, Parliament answer, official record or named news report.
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else

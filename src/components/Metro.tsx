@@ -123,7 +123,7 @@ export function ThreadPicker({ initial }: { initial?: string }) {
   const cur = threads.find((t) => t.id === open);
   const openRef = useRef<HTMLDivElement>(null);
   const userPicked = useRef(false);
-  // Follow ?thread= links when the hash changes without a remount.
+  // Follow ?thread= links when the address changes without a remount.
   useEffect(() => {
     if (initial && threads.some((t) => t.id === initial)) {
       userPicked.current = true;

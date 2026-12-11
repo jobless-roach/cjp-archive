@@ -1,0 +1,27 @@
+name: Suggest a case
+description: Something the record shows that the archive does not have yet.
+title: "New case: "
+labels: ["new case"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cases need documents. Court orders, CAG audits, answers in Parliament and official data come first; news reports must come from named outlets with documents or on-record sources. Allegations are fine if they are labelled as allegations and the person making them is named.
+  - type: input
+    id: title
+    attributes:
+      label: In one line, what happened?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: One link per line, with the date and what each one shows.
+    validations:
+      required: true
+  - type: textarea
+    id: other-side
+    attributes:
+      label: The other side
+      description: What the government or the accused said in response, if anything, with a link.

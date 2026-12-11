@@ -1,48 +1,609 @@
-// After `vite build`: writes dist/case/<id>/index.html for every case, each with its own
-// <title>, description and Open Graph tags, so links shared on WhatsApp / X preview the case.
-// The page boots the same app; the router reads /case/<id>/ from the path.
+// After `vite build`: writes a static HTML page for every address on the site (front page, sections,
+// chapters, cases, people, years), each with its own title, description, canonical link, Open Graph tags,
+// JSON-LD and the page's text as real HTML. Search engines, AI answer engines and link previews read
+// that HTML; readers see it at once while the app loads, then the app takes over (src/main.tsx).
+// Also writes sitemap.xml (with real lastmod dates), robots.txt, llms.txt and the open data files in /data/.
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { createServer } from 'vite';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
-const atlas = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'data', 'atlas.json'), 'utf8'));
+const LASTMOD_FILE = path.join(ROOT, 'scripts', 'lastmod.json');
+/** The day the site went live; pages that existed then keep it as their publish date. */
+const LAUNCH = '2026-12-10';
+const TODAY = new Date().toISOString().slice(0, 10);
+
+// Load the app's own data modules (TypeScript) through Vite, so titles, paths and numbers match the app exactly.
+const vite = await createServer({ root: ROOT, logLevel: 'error', appType: 'custom', server: { middlewareMode: true, hmr: false }, optimizeDeps: { noDiscovery: true, include: [] } });
+const load = (p) => vite.ssrLoadModule(p);
+const A = await load('/src/data/atlas.ts');
+const M = await load('/src/data/meta.ts');
+const P = await load('/src/lib/pages.ts');
+const R = await load('/src/lib/router.ts');
+const C = await load('/src/data/circus.ts');
+const F = await load('/src/data/fair.ts');
+const S = await load('/src/lib/site.ts');
+const PARTS = (await load('/src/story/parts.ts')).PARTS;
+const FMT = await load('/src/lib/format.ts');
+const { DATA_FILES } = await load('/src/data/dataFiles.ts');
+await vite.close();
+
+const OVERPAID = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'data', 'overpaid.json'), 'utf8'));
+const { atlas, CASES, CASE_BY_ID, ENTITY_BY_ID, CHARTS } = A;
+const { CHAPTER_BY_ID, EVIDENCE_META, OUTCOME_META, KIND_META, SOURCE_TYPE_LABEL, HOW_IT_WORKS, partyLabel } = M;
+const { href, pathOf } = R;
+const SITE = S.SITE_URL;
+const REPO = S.REPO_URL;
+const stats = atlas.stats;
+
 const shell = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
+const lastmod = fs.existsSync(LASTMOD_FILE) ? JSON.parse(fs.readFileSync(LASTMOD_FILE, 'utf8')) : {};
 
-const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-const EV = { court: 'Court record', audit: 'Govt audit', 'official-data': "Govt's own data", investigation: 'Investigation', allegation: 'Allegation' };
+/* ---------- small helpers ---------- */
+const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const nf = (n) => Number(n || 0).toLocaleString('en-IN');
+const abs = (p) => SITE + p;
+const link = (to, text, cls = '') => `<a href="${esc(to)}"${cls ? ` class="${cls}"` : ''}>${esc(text)}</a>`;
+const ext = (url, text) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>`;
+const date = (d) => (d ? FMT.fmtDate(d) : '');
+const time = (d) => (d ? `<time datetime="${esc(d)}">${esc(date(d))}</time>` : '');
+const bySort = (a, b) => b.sortKey.localeCompare(a.sortKey);
+const brandless = (t) => t.replace(/ \| CJP Archive$/, '');
+const evLabel = (c) => EVIDENCE_META[c.evidence]?.label || c.evidence;
+const stamp = (c) => OUTCOME_META[c.outcome]?.stamp || c.outcome;
 
-const SITE = 'https://cjparchive.site';
-let n = 0;
-for (const c of atlas.cases) {
-  const title = `${c.headline} | CJP Archive`;
-  const desc = `${EV[c.evidence] || ''}. ${c.dek}`.slice(0, 280);
+const LOGO = '<svg class="logo-svg" width="34" height="34" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="6" fill="#d7261e"/><path d="M8 5h16v20l-2 2-2-2-2 2-2-2-2 2-2-2-2 2-2-2z" fill="#f3eee3"/><rect x="10.5" y="8.5" width="11" height="2.2" rx=".6" fill="#14110f"/><rect x="10.5" y="12.6" width="8" height="1.6" rx=".6" fill="#14110f" opacity=".75"/><rect x="10.5" y="15.8" width="9.5" height="1.6" rx=".6" fill="#14110f" opacity=".75"/><circle cx="19.6" cy="21" r="2.6" fill="none" stroke="#d7261e" stroke-width="1.5"/></svg>';
+
+const NAV = [
+  [href.story(), 'Story'],
+  [href.wash(), 'Washing machine'],
+  [href.money(), 'Money heist'],
+  [href.overpaid(), 'Mehenga Mart'],
+  [href.numbers(), 'Modi-fied'],
+  [href.tv(), 'GODI media'],
+  [href.all(), 'All cases'],
+];
+
+const header = `<header class="mast"><div class="wrap mast-in"><a class="logo" href="/" aria-label="CJP Archive, front page"><span class="brand">${LOGO}<span class="brand-word"><b>CJP</b> Archive</span></span></a><nav class="ssr-nav" aria-label="Main">${NAV.map(([to, t]) => link(to, t)).join('')}</nav></div></header>`;
+
+const chaptersWithCases = M.CHAPTERS.filter((ch) => A.casesInChapter(ch.id).length > 0);
+const footer = `<footer class="foot"><div class="wrap foot-in"><div class="foot-about"><span class="brand">${LOGO}<span class="brand-word"><b>CJP</b> Archive</span></span><p>${nf(stats.cases)} cases. ${nf(stats.sources)} sources, ${nf(stats.primarySources)} of them court orders, audits, Parliament answers or official data. Every claim links to the record it comes from. Where something is only an allegation, the label says so.</p><p><strong>${esc(S.TAGLINE)}</strong> The code and data are public: ${ext(REPO, 'github.com/jobless-roach/cjp-archive')}. Found an error? ${ext(S.ISSUES_URL, 'Report it')}.</p></div><nav class="foot-links ssr-foot" aria-label="More"><span class="foot-k">Sections</span>${[
+  [href.story(), 'Watch the story'],
+  [href.worse(), 'What got worse'],
+  [href.wash(), 'Washing machine'],
+  [href.money(), 'Money heist: electoral bonds'],
+  [href.overpaid(), 'Mehenga Mart'],
+  [href.tv(), 'GODI media'],
+  [href.numbers(), 'Modi-fied: the numbers'],
+  [href.timeline(), 'Year by year'],
+  [href.connections(), 'Connections'],
+  [href.all(), 'All cases'],
+  [href.method(), 'How we check'],
+  [href.data(), 'Download the data'],
+]
+  .map(([to, t]) => link(to, t))
+  .join('')}<span class="foot-k">Chapters</span>${chaptersWithCases.map((ch) => link(href.chapter(ch.id), ch.title)).join('')}</nav></div></footer>`;
+
+function crumbs(items) {
+  return `<nav class="ssr-crumbs" aria-label="Breadcrumb">${items.map(([to, t], i) => (i < items.length - 1 ? link(to, t) : `<span aria-current="page">${esc(t)}</span>`)).join(' <span aria-hidden="true">/</span> ')}</nav>`;
+}
+
+function headBlock({ trail, kicker, title, dek, extra = '' }) {
+  return `<header class="chap-head"><div class="wrap">${trail ? crumbs(trail) : ''}${kicker ? `<span class="kicker">${esc(kicker)}</span>` : ''}<h1 class="ssr-h1">${esc(title)}</h1>${dek ? `<p class="dek ssr-dek">${esc(dek)}</p>` : ''}${extra}</div></header>`;
+}
+
+const section = (inner, tint = false) => `<section class="section${tint ? ' tint' : ''}"><div class="read">${inner}</div></section>`;
+
+function caseItem(c, note = '') {
+  return `<li><a href="${href.case(c.id)}"><b>${esc(c.headline)}</b></a><p>${esc(c.dek)}</p><span class="ssr-tagline mono">${esc(evLabel(c))} · ${esc(c.year || '')} · ${esc(stamp(c))}${note ? ` · ${esc(note)}` : ''}</span></li>`;
+}
+const caseList = (list, note) => `<ul class="ssr-cases">${list.map((c) => caseItem(c, note?.(c))).join('')}</ul>`;
+
+/* ---------- JSON-LD ---------- */
+const ORG_ID = `${SITE}/#org`;
+const SITE_ID = `${SITE}/#website`;
+const ORG = {
+  '@type': 'Organization',
+  '@id': ORG_ID,
+  name: 'CJP Archive',
+  url: `${SITE}/`,
+  logo: { '@type': 'ImageObject', url: `${SITE}/icon-512.png`, width: 512, height: 512 },
+  sameAs: [REPO],
+};
+const WEBSITE = {
+  '@type': 'WebSite',
+  '@id': SITE_ID,
+  name: 'CJP Archive',
+  alternateName: S.TAGLINE.replace(/\.$/, ''),
+  url: `${SITE}/`,
+  description: P.metaFor({ name: 'home' }).description,
+  inLanguage: 'en-IN',
+  publisher: { '@id': ORG_ID },
+};
+const breadcrumbLd = (url, items) => ({
+  '@type': 'BreadcrumbList',
+  '@id': `${url}#breadcrumb`,
+  itemListElement: items.map(([to, name], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(to) })),
+});
+const itemListLd = (cases) => ({
+  '@type': 'ItemList',
+  numberOfItems: cases.length,
+  itemListElement: cases.map((c, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(href.case(c.id)), name: c.headline })),
+});
+
+/* ---------- page writer ---------- */
+const pages = [];
+
+/**
+ * @param {object} p
+ * @param {import('../src/lib/router').Route} p.route
+ */
+function addPage({ route, body, trail, ld = [], type = 'WebPage', index = true, ogType = 'website', main }) {
+  const meta = P.metaFor(route);
+  const url = abs(meta.path);
+  const h = crypto.createHash('sha1').update(body).digest('hex').slice(0, 12);
+  const prev = lastmod[meta.path];
+  const published = prev?.published || (route.name === 'case' || route.name === 'home' ? LAUNCH : TODAY);
+  const modified = prev && prev.h === h ? prev.modified : TODAY;
+  lastmod[meta.path] = { h, published, modified };
+
+  const pageLd = {
+    '@type': type,
+    '@id': `${url}#page`,
+    url,
+    name: brandless(meta.title),
+    description: meta.description,
+    inLanguage: 'en-IN',
+    isPartOf: { '@id': SITE_ID },
+    datePublished: published,
+    dateModified: modified,
+    ...(trail ? { breadcrumb: { '@id': `${url}#breadcrumb` } } : {}),
+    ...(main ? { mainEntity: main } : {}),
+  };
+  const graph = [pageLd, ...(trail ? [breadcrumbLd(url, trail)] : []), ...ld.map((x) => (typeof x === 'function' ? x({ published, modified, url }) : x)), WEBSITE, ORG];
+  const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
+
+  const ogTitle = route.name === 'home' ? meta.title : brandless(meta.title);
   let html = shell
-    .replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(title)}</title>`)
-    .replace(/<meta name="description"[^>]*>/, `<meta name="description" content="${esc(desc)}" />`)
-    .replace(/<meta property="og:title"[^>]*>/, `<meta property="og:title" content="${esc(c.headline)}" />`)
-    .replace(/<meta property="og:description"[^>]*>/, `<meta property="og:description" content="${esc(desc)}" />`)
-    .replace(/<meta property="og:type"[^>]*>/, `<meta property="og:type" content="article" />`)
-    .replace(/<meta name="twitter:title"[^>]*>/, `<meta name="twitter:title" content="${esc(c.headline)}" />`)
-    .replace(/<meta name="twitter:description"[^>]*>/, `<meta name="twitter:description" content="${esc(desc)}" />`)
-    .replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${SITE}/case/${c.id}/" />`)
-    .replace(/<meta property="og:url"[^>]*>/, `<meta property="og:url" content="${SITE}/case/${c.id}/" />`);
-  // Asset paths in the shell are absolute (/assets/...), which works when the site is served from the domain root.
-  const dir = path.join(DIST, 'case', c.id);
-  fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, 'index.html'), html);
-  n++;
-}
-console.log(`prerendered ${n} case pages`);
+    .replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(meta.title)}</title>`)
+    .replace(/<meta name="description"[^>]*>/, `<meta name="description" content="${esc(meta.description)}" />`)
+    .replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${url}" />`)
+    .replace(/<meta name="robots"[^>]*>/, `<meta name="robots" content="${index ? 'index, follow, max-image-preview:large, max-snippet:-1' : 'noindex, follow'}" />`)
+    .replace(/<meta property="og:title"[^>]*>/, `<meta property="og:title" content="${esc(ogTitle)}" />`)
+    .replace(/<meta property="og:description"[^>]*>/, `<meta property="og:description" content="${esc(meta.description)}" />`)
+    .replace(/<meta property="og:url"[^>]*>/, `<meta property="og:url" content="${url}" />`)
+    .replace(/<meta property="og:type"[^>]*>/, `<meta property="og:type" content="${ogType}" />`)
+    .replace(/<meta name="twitter:title"[^>]*>/, `<meta name="twitter:title" content="${esc(ogTitle)}" />`)
+    .replace(/<meta name="twitter:description"[^>]*>/, `<meta name="twitter:description" content="${esc(meta.description)}" />`)
+    .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">${jsonld}</script>`)
+    .replace('<div id="root"></div>', `<div id="root"><div class="ssr" data-static="${esc(meta.path)}">${header}${body}${footer}</div></div>`);
+  if (ogType === 'article') {
+    html = html.replace('</head>', `    <meta property="article:published_time" content="${published}" />\n    <meta property="article:modified_time" content="${modified}" />\n  </head>`);
+  }
+  if (!html.includes(`data-static="${esc(meta.path)}"`)) throw new Error(`prerender: shell has no empty #root for ${meta.path}`);
 
-// sitemap.xml + robots.txt so search engines find every case page.
-const today = new Date().toISOString().slice(0, 10);
-const urls = [`  <url><loc>${SITE}/</loc><lastmod>${today}</lastmod><priority>1.0</priority></url>`];
-for (const c of atlas.cases) {
-  const lm = today;
-  urls.push(`  <url><loc>${SITE}/case/${c.id}/</loc><lastmod>${lm}</lastmod></url>`);
+  const file = meta.path === '/' ? path.join(DIST, 'index.html') : path.join(DIST, ...meta.path.split('/').filter(Boolean), 'index.html');
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, html);
+  pages.push({ path: meta.path, index, modified, title: brandless(meta.title), description: meta.description, kind: route.name });
 }
-fs.writeFileSync(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`);
-fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
-console.log(`sitemap: ${urls.length} urls`);
+
+/* ---------- case pages ---------- */
+const relatedFor = (c) => {
+  const seen = new Set([c.id]);
+  const out = [];
+  for (const { other } of A.linksFor(c.id)) if (!seen.has(other.id)) seen.add(other.id), out.push(other);
+  for (const o of A.casesInChapter(c.chapter).sort(bySort)) if (out.length < 8 && !seen.has(o.id)) seen.add(o.id), out.push(o);
+  return out.slice(0, 8);
+};
+
+for (const c of CASES) {
+  const ch = CHAPTER_BY_ID[c.chapter];
+  const num = Object.fromEntries(c.sources.map((s, i) => [s.id, i + 1]));
+  const refs = (ids = []) => ids.filter((id) => num[id]).map((id) => `<sup><a href="#src-${esc(id)}">${num[id]}</a></sup>`).join('');
+  const people = c.people.map((id) => ENTITY_BY_ID[id]).filter(Boolean);
+  const when = [date(c.dateStart), c.dateEnd && c.dateEnd !== c.dateStart ? date(c.dateEnd) : ''].filter(Boolean).join(' to ');
+  const metaLine = [c.where, when, c.money?.label].filter(Boolean).map(esc).join(' · ');
+  const trail = [['/', 'CJP Archive'], [href.chapter(c.chapter), ch?.title || c.chapter], [href.case(c.id), c.headline]];
+  const related = relatedFor(c);
+  let body = headBlock({ trail, kicker: `${ch?.title || ''} · ${evLabel(c)}`, title: c.headline, dek: c.dek, extra: `<p class="ssr-meta mono">${metaLine}</p><p class="ssr-meta mono">Where it stands: ${esc(stamp(c))}</p>` });
+  let inner = `<h2 class="h2">What happened</h2><ol class="ssr-claims">${c.whatHappened.map((w) => `<li>${esc(w.text)}${refs(w.sources)}</li>`).join('')}</ol>`;
+  if (c.officialLine) inner += `<h2 class="h2">Their side</h2><p>${esc(c.officialLine.text)}${refs(c.officialLine.sources)}</p>`;
+  if (c.mediaSpin) inner += `<h2 class="h2">What TV said</h2><p><b>${esc(c.mediaSpin.who)}:</b> ${esc(c.mediaSpin.claim)}</p><p><b>The record:</b> ${esc(c.mediaSpin.reality)}${refs(c.mediaSpin.sources)}</p>`;
+  inner += `<h2 class="h2">Where it stands</h2><p><b>${esc(stamp(c))}.</b> ${esc(c.outcomeText)}</p><p>${esc(c.verdict)}</p>`;
+  if (c.timeline.length) inner += `<h2 class="h2">Timeline</h2><ol class="ssr-timeline">${c.timeline.map((t) => `<li>${time(t.date)} <b>${esc(KIND_META[t.kind]?.label || t.kind)}.</b> ${esc(t.text)}${t.source ? refs([t.source]) : ''}</li>`).join('')}</ol>`;
+  if (people.length) inner += `<h2 class="h2">People and organisations</h2><ul class="ssr-chips">${people.map((e) => `<li>${link(href.person(e.id), e.name)}</li>`).join('')}</ul>`;
+  inner += `<h2 class="h2">Sources</h2><ol class="ssr-sources">${c.sources
+    .map((s) => `<li id="src-${esc(s.id)}">${ext(s.url, s.title || s.outlet)} <span class="mono">${esc([s.outlet, date(s.date), SOURCE_TYPE_LABEL[s.type]].filter(Boolean).join(', '))}</span>${s.archiveUrl ? ` ${ext(s.archiveUrl, 'archived copy')}` : ''}</li>`)
+    .join('')}</ol>`;
+  if (related.length) inner += `<h2 class="h2">Related cases</h2>${caseList(related)}`;
+  body += section(inner);
+
+  const article = ({ published, modified, url }) => ({
+    '@type': 'Article',
+    '@id': `${url}#article`,
+    headline: c.headline.length > 110 ? `${c.headline.slice(0, 107)}...` : c.headline,
+    description: c.dek,
+    image: [`${SITE}/og-card.png`],
+    datePublished: published,
+    dateModified: modified,
+    author: { '@id': ORG_ID },
+    publisher: { '@id': ORG_ID },
+    mainEntityOfPage: { '@id': `${url}#page` },
+    articleSection: ch?.title,
+    inLanguage: 'en-IN',
+    keywords: (c.tags || []).join(', '),
+    about: people.slice(0, 12).map((e) => ({ '@type': e.type === 'person' ? 'Person' : 'Organization', name: e.name, url: abs(href.person(e.id)) })),
+    contentLocation: c.where ? { '@type': 'Place', name: c.where } : undefined,
+    citation: c.sources.slice(0, 40).map((s) => ({ '@type': 'CreativeWork', name: s.title || s.outlet, url: s.url, ...(s.outlet ? { publisher: { '@type': 'Organization', name: s.outlet } } : {}), ...(s.date ? { datePublished: s.date } : {}) })),
+  });
+  addPage({ route: { name: 'case', id: c.id }, body, trail, ld: [article], ogType: 'article' });
+}
+
+/* ---------- chapter pages ---------- */
+for (const ch of chaptersWithCases) {
+  const list = A.casesInChapter(ch.id).sort(bySort);
+  const trail = [['/', 'CJP Archive'], [href.chapter(ch.id), ch.title]];
+  const how = HOW_IT_WORKS[ch.id];
+  let inner = '';
+  if (how) inner += `<h2 class="h2">How it works</h2><ol class="ssr-steps">${how.steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>${how.note ? `<p class="muted">${esc(how.note)}</p>` : ''}`;
+  const charts = A.chartsForChapter(ch.id);
+  if (charts.length) inner += `<h2 class="h2">In numbers</h2><ul class="ssr-plain">${charts.map((x) => `<li><b>${esc(x.title)}</b> ${esc(x.explain)}</li>`).join('')}</ul><p>${link(href.numbers(), 'All the charts')}</p>`;
+  inner += `<h2 class="h2">The ${list.length} case files</h2>${caseList(list)}`;
+  const body = headBlock({ trail, kicker: `${ch.kicker}: ${list.length} cases`, title: ch.title, dek: ch.line }) + section(inner);
+  addPage({ route: { name: 'chapter', id: ch.id }, body, trail, type: 'CollectionPage', main: itemListLd(list) });
+}
+
+/* ---------- people and organisations ---------- */
+for (const e of atlas.entities) {
+  const list = e.caseIds.map((id) => CASE_BY_ID[id]).filter(Boolean).sort(bySort);
+  if (!list.length) continue;
+  const trail = [['/', 'CJP Archive'], [href.connections(), 'Connections'], [href.person(e.id), e.name]];
+  let extra = '';
+  if (e.partyHistory?.length) extra = `<p class="ssr-meta mono">${e.partyHistory.map((p) => `${esc(partyLabel(p.party))} ${esc(String(p.from || '').slice(0, 4))}${p.to ? `–${esc(String(p.to).slice(0, 4))}` : ' onwards'}`).join(' · ')}</p>`;
+  else if (e.party) extra = `<p class="ssr-meta mono">${esc(partyLabel(e.party))}</p>`;
+  const body = headBlock({ trail, kicker: e.type === 'person' ? 'Person' : e.type[0].toUpperCase() + e.type.slice(1), title: e.name, dek: e.role, extra }) + section(`<h2 class="h2">In ${list.length} ${list.length === 1 ? 'case' : 'cases'}</h2>${caseList(list)}`);
+  const about = { '@type': e.type === 'person' ? 'Person' : 'Organization', name: e.name, description: e.role };
+  addPage({ route: { name: 'person', id: e.id }, body, trail, main: about, index: list.length >= 2 });
+}
+
+/* ---------- sections ---------- */
+const sectionTrail = (route) => [['/', 'CJP Archive'], [pathOf(route), P.metaFor(route).name]];
+function addSection(route, { kicker, title, dek, inner, list, extraLd = [] }) {
+  const trail = sectionTrail(route);
+  const body = headBlock({ trail, kicker, title, dek }) + inner;
+  addPage({ route, body, trail, type: list ? 'CollectionPage' : 'WebPage', main: list ? itemListLd(list) : undefined, ld: extraLd });
+}
+
+// Washing machine
+{
+  const rows = A.washRows();
+  const list = A.casesInChapter('washing-machine').sort(bySort);
+  const step = (t) => (t ? `${time(t.date)} ${esc(t.text)}` : '<span class="muted">No record yet</span>');
+  const table = `<div class="ssr-table-wrap"><table class="ssr-table"><thead><tr><th>Leader</th><th>Accused</th><th>Joined</th><th>Relief</th></tr></thead><tbody>${rows
+    .map((r) => `<tr><td>${link(href.person(r.person.id), r.person.name)}<br><a class="muted" href="${href.case(r.caseFile.id)}">The case file</a></td><td>${step(r.heat)}</td><td>${step(r.switched)}</td><td>${step(r.relief)}</td></tr>`)
+    .join('')}</tbody></table></div>`;
+  addSection({ name: 'washing-machine' }, {
+    kicker: 'Leaders who switched sides',
+    title: 'The washing machine',
+    dek: 'Accused of corruption, often by the BJP itself. Then they joined the BJP or an ally, and the case went quiet. Each row is one leader, with the dates.',
+    inner: section(`<h2 class="h2">${rows.length} leaders, three dates each</h2><p>The accusation, the day they joined, and the relief that followed. A switch followed by relief is a sequence of dates. It does not prove a deal. Where a court gave reasons, the case page shows them.</p>${table}`) + section(`<h2 class="h2">The ${list.length} case files</h2>${caseList(list)}`, true),
+    list,
+  });
+}
+
+// Money heist
+{
+  const paired = A.moneyCases().sort(bySort);
+  const list = A.casesInChapter('bonds-money').sort(bySort);
+  const bonds = CHARTS.filter((x) => x.chapter === 'bonds-money');
+  addSection({ name: 'money' }, {
+    kicker: 'Electoral bonds, raids and donations',
+    title: 'The money heist',
+    dek: "Where the secret bond money went, and the companies that paid soon after an agency came knocking. Bond data is from SBI's 2024 disclosure, ordered by the Supreme Court.",
+    inner:
+      (bonds.length ? section(`<h2 class="h2">The numbers</h2><ul class="ssr-plain">${bonds.map((x) => `<li><b>${esc(x.title)}</b> ${esc(x.explain)}</li>`).join('')}</ul>`) : '') +
+      section(`<h2 class="h2">Raided, then donated: ${paired.length} cases</h2><p>Each is two dated facts: an agency action or a contract, and money to the party. The site does not claim a bribe unless a court or agency has said so.</p>${caseList(paired)}`, true) +
+      section(`<h2 class="h2">All ${list.length} electoral bond case files</h2>${caseList(list)}`),
+    list: [...new Map([...paired, ...list].map((c) => [c.id, c])).values()],
+  });
+}
+
+// Mehenga Mart
+{
+  const rows = [...OVERPAID].sort((a, b) => (b.paid / (b.benchmark || b.paid) || 0) - (a.paid / (a.benchmark || a.paid) || 0));
+  addSection({ name: 'overpaid' }, {
+    kicker: 'Paid too much',
+    title: 'Mehenga Mart',
+    dek: `Mehenga is Hindi for expensive. ${OVERPAID.length} receipts where public money bought something far above a fair price. Each names what was paid, a fair price, and where both numbers come from.`,
+    inner: section(
+      `<h2 class="h2">The receipts</h2><p>Benchmarks are market prices, medians or what another buyer paid. We do not adjust for bulk buying, which should make the public price lower, not higher. Disputed figures are labelled.</p><ul class="ssr-cases">${rows
+        .map(
+          (r) =>
+            `<li><b>${esc(r.headline)}</b><p><b>Paid:</b> ${esc(r.paidText)}. <b>Fair price:</b> ${esc(r.benchmarkText)}.</p><p>${esc(r.summary)}</p>${r.theirSide ? `<p><b>Their side:</b> ${esc(r.theirSide)}</p>` : ''}<span class="ssr-tagline mono">${esc(r.item)} · ${esc(r.where)} · ${esc(EVIDENCE_META[r.evidence]?.label || r.evidence)}${r.disputed ? ' · disputed' : ''}</span>${r.caseId && CASE_BY_ID[r.caseId] ? `<p>${link(href.case(r.caseId), 'The case file')}</p>` : ''}${(r.sources || []).length ? `<p class="mono ssr-src-line">${r.sources.slice(0, 4).map((s) => ext(s.url, s.outlet || FMT.hostOf(s.url))).join(' · ')}</p>` : ''}</li>`,
+        )
+        .join('')}</ul>`,
+    ),
+  });
+}
+
+// Modi-fied: the numbers
+{
+  const table = (x) => {
+    if (x.rows?.length) {
+      const pair = x.rows.some((r) => r.before != null || r.after != null);
+      return `<div class="ssr-table-wrap"><table class="ssr-table"><thead><tr><th></th>${pair ? `<th>${esc(x.beforeLabel || 'Before')}</th><th>${esc(x.afterLabel || 'After')}</th>` : `<th>${esc(x.unit || 'Value')}</th>`}</tr></thead><tbody>${x.rows
+        .map((r) => `<tr><td>${esc(r.label)}</td>${pair ? `<td>${esc(nf(r.before))}</td><td>${esc(nf(r.after))}</td>` : `<td>${esc(nf(r.value))}</td>`}</tr>`)
+        .join('')}</tbody></table></div>`;
+    }
+    if (x.points?.length) return `<div class="ssr-table-wrap"><table class="ssr-table"><thead><tr><th>${esc(x.type === 'line' ? 'Year' : '')}</th><th>${esc(x.yLabel || x.unit || 'Value')}</th></tr></thead><tbody>${x.points.map((p) => `<tr><td>${esc(p.x)}</td><td>${esc(nf(p.y))}</td></tr>`).join('')}</tbody></table></div>`;
+    if (x.parts?.length) return `<ul class="ssr-plain">${x.parts.map((r) => `<li>${esc(r.label)}: ${esc(nf(r.value))}${x.unit ? ` ${esc(x.unit)}` : ''}</li>`).join('')}</ul>`;
+    if (x.total && x.part) return `<p class="mono">${esc(x.part.label)}: ${esc(nf(x.part.value))} of ${esc(x.total.label)}: ${esc(nf(x.total.value))}</p>`;
+    return '';
+  };
+  const all = [...CHARTS, ...A.derivedCharts()];
+  addSection({ name: 'numbers' }, {
+    kicker: 'India in numbers',
+    title: 'Modi-fied',
+    dek: `What twelve years did to the numbers, in ${all.length} charts. Each names the record its numbers come from: answers given in Parliament, audit reports, court filings and election data.`,
+    inner: section(
+      all
+        .map(
+          (x) =>
+            `<article class="ssr-chart" id="${esc(x.id)}">${x.kicker ? `<span class="kicker">${esc(x.kicker)}</span>` : ''}<h2 class="h3">${esc(x.title)}</h2><p>${esc(x.explain)}</p>${table(x)}<p class="mono ssr-src-line">Source: ${(x.sources || []).map((s) => ext(s.url, [s.outlet, s.title].filter(Boolean).join(', '))).join(' · ')}${x.caseId && CASE_BY_ID[x.caseId] ? ` · ${link(href.case(x.caseId), 'case file')}` : ''}</p></article>`,
+        )
+        .join(''),
+    ),
+  });
+}
+
+// GODI media
+{
+  const spins = A.spinCases().sort(bySort);
+  const circus = C.CIRCUS;
+  addSection({ name: 'tv' }, {
+    kicker: 'What TV said, and what the record shows',
+    title: 'GODI media',
+    dek: 'Each claim that went on air, set against the court order, fact-check or official record that contradicts it. Then the circus: what prime time aired when nobody checked.',
+    inner:
+      section(`<h2 class="h2">${spins.length} claims against the record</h2><ul class="ssr-cases">${spins
+        .map((c) => `<li><a href="${href.case(c.id)}"><b>${esc(c.headline)}</b></a><p><b>${esc(c.mediaSpin.who)} said:</b> ${esc(c.mediaSpin.claim)}</p><p><b>The record:</b> ${esc(c.mediaSpin.reality)}</p><span class="ssr-tagline mono">${esc(evLabel(c))} · ${esc(c.year || '')}</span></li>`)
+        .join('')}</ul>`) +
+      section(`<h2 class="h2" id="circus">The circus: ${circus.length} moments</h2><ul class="ssr-cases">${circus
+        .map((x) => `<li><b>${esc(x.title)}</b><p>${esc(x.said)}</p>${x.truth ? `<p><b>What was true:</b> ${esc(x.truth)}</p>` : ''}<span class="ssr-tagline mono">${esc([x.channel, date(x.date), C.CIRCUS_CATS[x.category]?.label].filter(Boolean).join(' · '))}</span>${(x.sources || []).length ? `<p class="mono ssr-src-line">${x.sources.slice(0, 3).map((s) => ext(s.url, s.outlet || FMT.hostOf(s.url))).join(' · ')}</p>` : ''}</li>`)
+        .join('')}</ul>`, true) +
+      section(`<h2 class="h2">The case files</h2>${caseList(A.casesInChapter('godi-media').sort(bySort))}`),
+    list: spins,
+  });
+}
+
+// How we check
+{
+  const s = stats;
+  const isFalse = atlas.unverified.filter((u) => u.status === 'false');
+  const dropped = atlas.unverified.filter((u) => u.status === 'dropped');
+  addSection({ name: 'method' }, {
+    kicker: 'Method',
+    title: 'How we check',
+    dek: 'The record decides. Every case cites the documents it rests on, and its label shows the strongest kind of evidence behind its core claim.',
+    inner: section(
+      `<h2 class="h2">Evidence labels</h2><table class="ssr-table"><tbody>${Object.entries(EVIDENCE_META)
+        .map(([k, v]) => `<tr><td><b>${esc(v.label)}</b></td><td>${esc(v.explain)}</td><td class="mono">${nf(s.byEvidence[k])}</td></tr>`)
+        .join('')}</tbody></table><h2 class="h2">How cases ended</h2><table class="ssr-table"><tbody>${Object.entries(OUTCOME_META)
+        .map(([k, v]) => `<tr><td>${esc(v.stamp)}</td><td class="mono">${nf(s.byOutcome[k])} cases</td></tr>`)
+        .join('')}</tbody></table><h2 class="h2">Rules we follow</h2><ol class="ssr-steps"><li>Every numbered point on a case page links to at least one source. Court orders, CAG audits, answers in Parliament and official data come first.</li><li>News reports come from named outlets with documents or on-record sources. Retracted stories are never used.</li><li>An allegation is labelled as one, and the person or party making it is named.</li><li>Every case carries the government's or the accused's own defence, in their words where possible.</li><li>Sequences are shown as sequences. A raid followed by a donation is a pair of dated facts; we do not claim a bribe unless a court or agency has said so.</li></ol><h2 class="h2">Claims we checked and did not publish</h2><p>${nf(isFalse.length)} claims turned out to be false and ${nf(dropped.length)} could not be confirmed from a source we could open. None of them appears on this site as fact.</p><h2 class="h2">Found a mistake?</h2><p>${ext(S.ISSUES_URL, 'Open an issue on GitHub')} with the case and the source that shows we got it wrong. Corrections are made in public.</p><h2 class="h2">Your privacy</h2><p>This site sets no cookies and runs no ads. We count visits with Cloudflare Web Analytics, which records the page, the country and the kind of browser, not who you are, and does not follow you to other sites. Pages and fonts load from this domain. Some photos come from Wikimedia Commons and video thumbnails from YouTube; a clip loads from YouTube's privacy-enhanced player only when you press play.</p>`,
+    ),
+  });
+}
+
+// All cases, by chapter
+{
+  const list = [...CASES].sort(bySort);
+  addSection({ name: 'all' }, {
+    kicker: `${nf(stats.cases)} cases, ${nf(stats.sources)} sources`,
+    title: 'Every case',
+    dek: 'Every case file in the archive, chapter by chapter. Each one lists its sources, the official response and how it ended.',
+    inner: chaptersWithCases.map((ch, i) => section(`<h2 class="h2">${link(href.chapter(ch.id), ch.title)}</h2><p class="muted">${esc(ch.line)}</p>${caseList(A.casesInChapter(ch.id).sort(bySort))}`, i % 2 === 1)).join(''),
+    list,
+  });
+}
+
+// Year by year
+const YEARS = Object.keys(stats.byYear).filter((y) => stats.byYear[y] > 0).sort();
+{
+  addSection({ name: 'timeline' }, {
+    kicker: '2014 to 2026',
+    title: 'Year by year',
+    dek: 'Cases by the year they started. Many run for years after.',
+    inner: section(`<ul class="ssr-years">${YEARS.map((y) => `<li>${link(href.timeline(y), y)} <span class="mono">${nf(stats.byYear[y])} cases</span></li>`).join('')}</ul>`) + YEARS.filter((y) => y >= '2014').reverse().map((y, i) => section(`<h2 class="h2">${link(href.timeline(y), y)}</h2>${caseList(CASES.filter((c) => String(c.year) === y).sort(bySort))}`, i % 2 === 0)).join(''),
+  });
+  for (const y of YEARS) {
+    const list = CASES.filter((c) => String(c.year) === y).sort(bySort);
+    const route = { name: 'timeline', year: y };
+    const trail = [['/', 'CJP Archive'], [href.timeline(), 'Year by year'], [href.timeline(y), y]];
+    const i = YEARS.indexOf(y);
+    const nav = `<p class="ssr-meta mono">${i > 0 ? link(href.timeline(YEARS[i - 1]), `← ${YEARS[i - 1]}`) : ''} ${i < YEARS.length - 1 ? link(href.timeline(YEARS[i + 1]), `${YEARS[i + 1]} →`) : ''}</p>`;
+    const body = headBlock({ trail, kicker: 'Year by year', title: `${y}: ${list.length} ${list.length === 1 ? 'case' : 'cases'}`, dek: `Cases in the archive that started in ${y}. Many ran for years after.`, extra: nav }) + section(caseList(list));
+    addPage({ route, body, trail, type: 'CollectionPage', main: itemListLd(list), index: list.length >= 3 });
+  }
+}
+
+// Connections
+{
+  const hubs = atlas.entities.filter((e) => e.caseIds.length >= 3).sort((a, b) => b.caseIds.length - a.caseIds.length);
+  addSection({ name: 'connections' }, {
+    kicker: 'Connections',
+    title: 'Who links to whom',
+    dek: `All ${nf(stats.cases)} cases on one map, with the people, firms, agencies and channels that turn up in more than one. Plus ${atlas.threads.length} chains of events, step by step.`,
+    inner:
+      section(`<h2 class="h2">${atlas.threads.length} chains of events</h2><ul class="ssr-cases">${atlas.threads
+        .map((t) => `<li><b>${esc(t.title)}</b><p>${esc(t.summary)}</p><ol class="ssr-timeline">${t.steps.map((s) => `<li>${s.date ? time(s.date) : ''} ${esc(s.text)}${s.caseId && CASE_BY_ID[s.caseId] ? ` ${link(href.case(s.caseId), 'case')}` : ''}</li>`).join('')}</ol></li>`)
+        .join('')}</ul>`) +
+      section(`<h2 class="h2">Names that keep turning up</h2><ul class="ssr-chips">${hubs.map((e) => `<li>${link(href.person(e.id), e.name)} <span class="mono">${e.caseIds.length}</span></li>`).join('')}</ul>`, true),
+  });
+}
+
+// What got worse
+{
+  addSection({ name: 'worse' }, {
+    kicker: 'The fair test',
+    title: 'What got worse',
+    dek: 'Raw numbers can mislead. So for each thing that got worse, we take the best innocent explanation and test it with a fairer measure.',
+    inner: section(
+      `<ul class="ssr-cases">${F.FAIR_TESTS.map(
+        (t) =>
+          `<li><span class="kicker">${esc(t.area)}</span><h2 class="h3">${esc(t.question)}</h2><p><b>Then:</b> ${esc(t.then.value)} ${esc(t.then.label)}. <b>Now:</b> ${esc(t.now.value)} ${esc(t.now.label)}.</p><p><b>The best defence:</b> ${esc(t.defence)}</p><p><b>The fair test:</b> ${esc(t.test)}</p><p><b>${esc(F.VERDICT_LABEL[t.verdict])}.</b> ${esc(t.verdictText)}</p>${t.credit ? `<p><b>What improved:</b> ${esc(t.credit)}</p>` : ''}<p class="mono ssr-src-line">${(t.sources || []).slice(0, 4).map((s) => ext(s.url, [s.outlet, s.title].filter(Boolean).join(', '))).join(' · ')}</p></li>`,
+      ).join('')}</ul>`,
+    ),
+  });
+}
+
+// The story
+addSection({ name: 'story' }, {
+  kicker: 'Eight short parts',
+  title: 'The story',
+  dek: 'Twelve years of the record in about six minutes. Every number on screen links to its source.',
+  inner: section(`<ol class="ssr-steps">${PARTS.map((p) => `<li><b>${esc(p.title)}.</b> ${esc(p.q)}</li>`).join('')}</ol><p>${link(href.story(1), 'Start the story')}</p>`),
+});
+
+/* ---------- open data files ---------- */
+const DATA_DIR = path.join(DIST, 'data');
+fs.mkdirSync(DATA_DIR, { recursive: true });
+const csvCell = (v) => {
+  const s = v == null ? '' : String(v);
+  return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+};
+const csv = (head, rows) => '﻿' + [head, ...rows].map((r) => r.map(csvCell).join(',')).join('\r\n') + '\r\n';
+const PRIMARY = new Set(M.PRIMARY_SOURCE_TYPES);
+fs.writeFileSync(
+  path.join(DATA_DIR, 'cases.csv'),
+  csv(
+    ['id', 'url', 'headline', 'chapter', 'chapter_title', 'evidence', 'evidence_label', 'outcome', 'outcome_label', 'date_start', 'date_end', 'year', 'where', 'money_crore', 'money_label', 'sources', 'primary_sources', 'people', 'dek', 'outcome_text'],
+    CASES.map((c) => [c.id, abs(href.case(c.id)), c.headline, c.chapter, CHAPTER_BY_ID[c.chapter]?.title, c.evidence, evLabel(c), c.outcome, stamp(c), c.dateStart, c.dateEnd, c.year, c.where, c.money?.crore, c.money?.label, c.sources.length, c.sources.filter((s) => PRIMARY.has(s.type)).length, c.people.map((id) => ENTITY_BY_ID[id]?.name || id).join('; '), c.dek, c.outcomeText]),
+  ),
+);
+fs.writeFileSync(
+  path.join(DATA_DIR, 'sources.csv'),
+  csv(['case_id', 'case_url', 'source_id', 'title', 'outlet', 'date', 'type', 'type_label', 'url', 'archive_url', 'opened_by_us'], CASES.flatMap((c) => c.sources.map((s) => [c.id, abs(href.case(c.id)), s.id, s.title, s.outlet, s.date, s.type, SOURCE_TYPE_LABEL[s.type], s.url, s.archiveUrl, s.checked ? 'yes' : 'no']))),
+);
+fs.writeFileSync(
+  path.join(DATA_DIR, 'people.csv'),
+  csv(['id', 'name', 'type', 'party', 'role', 'cases', 'url'], atlas.entities.filter((e) => e.caseIds.length).map((e) => [e.id, e.name, e.type, partyLabel(e.party), e.role, e.caseIds.length, abs(href.person(e.id))])),
+);
+const strip = ({ origId, agent, ...rest }) => rest;
+fs.writeFileSync(
+  path.join(DATA_DIR, 'cases.json'),
+  JSON.stringify({ name: 'CJP Archive', url: `${SITE}/`, source: REPO, generatedAt: atlas.generatedAt, stats, chapters: M.CHAPTERS, cases: CASES.map(strip), entities: atlas.entities.filter((e) => e.caseIds.length), links: atlas.links, threads: atlas.threads }),
+);
+const sizeOf = (f) => {
+  const b = fs.statSync(path.join(DATA_DIR, f)).size;
+  return b > 1e6 ? `${(b / 1e6).toFixed(1)} MB` : `${Math.max(1, Math.round(b / 1e3))} KB`;
+};
+
+// Data page (static copy of DataPage in src/components/Pages.tsx) + Dataset markup for Google Dataset Search
+{
+  const dataset = ({ modified }) => ({
+    '@type': 'Dataset',
+    '@id': `${SITE}/data/#dataset`,
+    name: `CJP Archive: ${nf(stats.cases)} sourced cases on corruption, agency misuse and accountability in India, 2014 to 2026`,
+    description: `${nf(stats.cases)} case files on corruption, misuse of the ED and CBI, electoral bonds, CAG audit findings, collapses, press freedom, election bodies and TV propaganda in India under BJP governments, 2014 to 2026. Each case has numbered claims, each claim cites its sources (${nf(stats.sources)} in all, ${nf(stats.primarySources)} of them court orders, CAG audits, Parliament answers or official data), an evidence label from court record down to allegation, the official response, a dated timeline, the people and organisations involved, and how the case ended.`,
+    url: `${SITE}/data/`,
+    sameAs: REPO,
+    keywords: ['India', 'corruption', 'electoral bonds', 'Enforcement Directorate', 'CBI', 'CAG audit', 'press freedom', 'accountability', 'BJP', 'Godi media', 'government transparency', 'open data'],
+    creator: { '@id': ORG_ID },
+    publisher: { '@id': ORG_ID },
+    isAccessibleForFree: true,
+    inLanguage: 'en',
+    temporalCoverage: '2014-01-01/2026-12-31',
+    spatialCoverage: { '@type': 'Place', name: 'India' },
+    dateModified: modified,
+    variableMeasured: ['evidence label', 'outcome', 'date started', 'date ended', 'money involved (crore rupees)', 'source type'],
+    distribution: [
+      { '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: `${SITE}/data/cases.csv`, name: 'cases.csv' },
+      { '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: `${SITE}/data/sources.csv`, name: 'sources.csv' },
+      { '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: `${SITE}/data/people.csv`, name: 'people.csv' },
+      { '@type': 'DataDownload', encodingFormat: 'application/json', contentUrl: `${SITE}/data/cases.json`, name: 'cases.json' },
+    ],
+  });
+  addSection({ name: 'data' }, {
+    kicker: 'Open data',
+    title: 'Download the data',
+    dek: `All ${nf(stats.cases)} cases and ${nf(stats.sources)} sources in files any spreadsheet or script can read. Check our work, build on it, or host a copy.`,
+    inner:
+      section(`<table class="ssr-table"><tbody>${DATA_FILES.map((f) => `<tr><td><a class="mono" href="/data/${f.file}" download>${esc(f.file)}</a><br><span class="mono muted">${sizeOf(f.file)}</span></td><td><b>${esc(f.what)}.</b> ${esc(f.detail)}</td></tr>`).join('')}</tbody></table><p class="muted">The raw case files are in the ${ext(`${REPO}/tree/main/research/cases`, 'GitHub repository')}, with the full history of every correction.</p>`) +
+      section(`<h2 class="h2">Using it</h2><p>Cite it as <em>CJP Archive, cjparchive.site</em>, with the date you downloaded it. The data changes when we correct something, and the commit history on GitHub shows each change. A raid followed by a donation is two dated facts, not proof of a bribe: keep the evidence label and the official response next to any claim you reuse.</p>`, true),
+    extraLd: [dataset],
+  });
+}
+
+// Front page (written last: it is the shell every other page was built from)
+{
+  const latest = [...CASES].sort(bySort).slice(0, 12);
+  const sections = [
+    ['washing-machine', href.wash()],
+    ['money', href.money()],
+    ['overpaid', href.overpaid()],
+    ['tv', href.tv()],
+    ['numbers', href.numbers()],
+    ['worse', href.worse()],
+    ['story', href.story()],
+    ['connections', href.connections()],
+    ['timeline', href.timeline()],
+    ['data', href.data()],
+  ].map(([name, to]) => [P.metaFor({ name }), to]);
+  const body =
+    `<header class="chap-head"><div class="wrap"><span class="kicker">Narendra Modi, 2014</span><h1 class="ssr-h1">“Na khaunga, na khane dunga.”</h1><p class="dek ssr-dek">He promised to end corruption. This site checks that promise against court orders, audits and the government's own data: ${nf(stats.cases)} cases and ${nf(stats.sources)} sources, every claim linked to its record.</p><p class="ssr-meta mono">${link(href.worse(), 'See what got worse')} · ${link(href.all(), `Browse all ${nf(stats.cases)} cases`)} · ${link(href.story(), 'Watch the story')}</p></div></header>` +
+    section(`<h2 class="h2">Start here</h2><ul class="ssr-cases">${sections.map(([m, to]) => `<li><a href="${to}"><b>${esc(m.name)}</b></a><p>${esc(m.description)}</p></li>`).join('')}</ul>`) +
+    section(`<h2 class="h2">The chapters</h2><ul class="ssr-cases">${chaptersWithCases.map((ch) => `<li><a href="${href.chapter(ch.id)}"><b>${esc(ch.title)}</b></a> <span class="mono">${A.casesInChapter(ch.id).length} cases</span><p>${esc(ch.line)}</p></li>`).join('')}</ul>`, true) +
+    section(`<h2 class="h2">Latest case files</h2>${caseList(latest)}<p>${link(href.all(), `All ${nf(stats.cases)} cases`)}</p>`);
+  addPage({ route: { name: 'home' }, body, main: itemListLd(latest) });
+}
+
+console.log(`prerendered ${pages.length} pages (${pages.filter((p) => p.index).length} indexable)`);
+
+/* ---------- sitemap, robots, llms.txt ---------- */
+const indexable = pages.filter((p) => p.index).sort((a, b) => (a.path === '/' ? -1 : b.path === '/' ? 1 : a.path.localeCompare(b.path)));
+fs.writeFileSync(
+  path.join(DIST, 'sitemap.xml'),
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${indexable.map((p) => `  <url><loc>${esc(abs(p.path))}</loc><lastmod>${p.modified}</lastmod></url>`).join('\n')}\n</urlset>\n`,
+);
+fs.writeFileSync(
+  path.join(DIST, 'robots.txt'),
+  `# CJP Archive: the record, open to everyone.\n# Search engines and AI answer engines are welcome to read, index and cite these pages.\nUser-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`,
+);
+const line = (p) => `- [${p.title}](${abs(p.path)}): ${p.description}`;
+const byKind = (k) => indexable.filter((p) => p.kind === k);
+fs.writeFileSync(
+  path.join(DIST, 'llms.txt'),
+  [
+    '# CJP Archive',
+    '',
+    `> ${S.TAGLINE} An archive of ${nf(stats.cases)} cases on corruption, misuse of the ED and CBI, electoral bonds, CAG audit findings, collapses, press freedom, election bodies and TV propaganda in India under BJP governments, 2014 to 2026. ${nf(stats.sources)} sources; every claim links to the court order, CAG audit, Parliament answer, official data or named news report it rests on.`,
+    '',
+    'How to read it: each case carries an evidence label (court record, government audit, government data, investigation, allegation), the official response or the accused person\'s defence, and how the case ended (for example buried, pending, convicted, cleared). Allegations are labelled as allegations. A raid followed by a donation is presented as two dated facts, not as proof of a bribe. When citing a case, keep its evidence label.',
+    '',
+    '## Sections',
+    ...[...byKind('home'), ...indexable.filter((p) => !['home', 'case', 'chapter', 'person', 'timeline'].includes(p.kind)), ...byKind('timeline').filter((p) => p.path === href.timeline())].map(line),
+    '',
+    '## Chapters',
+    ...byKind('chapter').map(line),
+    '',
+    '## Data',
+    `- [cases.csv](${SITE}/data/cases.csv): one row per case`,
+    `- [sources.csv](${SITE}/data/sources.csv): one row per source, with links`,
+    `- [people.csv](${SITE}/data/people.csv): people and organisations`,
+    `- [cases.json](${SITE}/data/cases.json): every case in full`,
+    `- [Source code and raw case files](${REPO})`,
+    '',
+    '## Cases',
+    ...byKind('case').map(line),
+    '',
+  ].join('\n'),
+);
+
+// Keep lastmod.json in a stable order so its diff shows only real changes.
+fs.writeFileSync(LASTMOD_FILE, JSON.stringify(Object.fromEntries(Object.keys(lastmod).sort().map((k) => [k, lastmod[k]])), null, 0).replace(/},"/g, '},\n"') + '\n');
+console.log(`sitemap: ${indexable.length} urls · data: ${DATA_FILES.map((f) => `${f.file} ${sizeOf(f.file)}`).join(', ')}`);

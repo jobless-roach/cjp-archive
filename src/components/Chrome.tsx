@@ -266,6 +266,7 @@ export function Footer() {
           <a href={href.connections()}>Connections</a>
           <a href={href.timeline()}>Year by year</a>
           <span className="foot-k">Open source</span>
+          <a href={href.data()}>Download the data</a>
           <a href={REPO_URL} target="_blank" rel="noopener noreferrer">Code and data on GitHub</a>
           <a href={ISSUES_URL} target="_blank" rel="noopener noreferrer">Report an error</a>
         </nav>

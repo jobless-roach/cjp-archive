@@ -14,46 +14,55 @@ export type Route =
   | { name: 'numbers' }
   | { name: 'overpaid'; focus?: string }
   | { name: 'all' }
+  | { name: 'data' }
   | { name: 'story'; slide?: number }
   | { name: 'worse'; focus?: string };
 
-/** Pretty share URLs (/case/<id>/) are served as static pages that boot this app; read them when there is no hash. */
-function pathRoute(): string {
-  const m = window.location.pathname.match(/\/case\/([^/]+)\/?$/);
-  return m ? `#/case/${m[1]}` : '';
-}
+/*
+ * Every page has a real path (/case/<id>/, /electoral-bonds/), so search engines can crawl and index it.
+ * scripts/prerender.mjs writes a static HTML file for each of these paths; the app takes over once it loads.
+ * Old links used the hash (#/money, #/case/<id>?claim=2). They still work: they are rewritten to the path on load.
+ */
 
-export function parseHash(hash: string): Route {
-  const h = (hash || pathRoute()).replace(/^#\/?/, '');
+/** Parse "/electoral-bonds/?at=x" or the legacy "#/money?at=x" into a route. */
+export function parsePath(input: string): Route {
+  const h = input.replace(/^#?\/?/, '');
   const [path, query = ''] = h.split('?');
-  const parts = path.split('/').filter(Boolean).map(decodeURIComponent);
+  const parts = path.split('/').filter(Boolean).map(safeDecode);
   const params = new URLSearchParams(query);
   switch (parts[0]) {
     case 'chapter':
       return parts[1] ? { name: 'chapter', id: parts[1] } : { name: 'home' };
     case 'case':
-      return parts[1] ? { name: 'case', id: parts[1], claim: params.get('claim') || undefined } : { name: 'home' };
+      return parts[1] ? { name: 'case', id: parts[1], claim: params.get('claim') || undefined } : { name: 'all' };
     case 'person':
-      return parts[1] ? { name: 'person', id: parts[1] } : { name: 'home' };
+      return parts[1] ? { name: 'person', id: parts[1] } : { name: 'connections' };
     case 'washing-machine':
       return { name: 'washing-machine' };
     case 'money':
+    case 'electoral-bonds':
       return { name: 'money' };
     case 'connections':
       return { name: 'connections', focus: parts[1] };
     case 'timeline':
       return { name: 'timeline', year: parts[1] };
     case 'tv':
+    case 'godi-media':
       return { name: 'tv' };
     case 'method':
       return { name: 'method' };
     case 'numbers':
       return { name: 'numbers' };
     case 'overpaid':
+    case 'mehenga-mart':
       return { name: 'overpaid', focus: parts[1] };
     case 'all':
+    case 'cases':
       return { name: 'all' };
+    case 'data':
+      return { name: 'data' };
     case 'worse':
+    case 'what-got-worse':
       return { name: 'worse', focus: params.get('t') || undefined };
     case 'story':
       return { name: 'story', slide: parts[1] ? Math.max(0, parseInt(parts[1], 10) - 1 || 0) : undefined };
@@ -62,40 +71,157 @@ export function parseHash(hash: string): Route {
   }
 }
 
+function safeDecode(s: string) {
+  try {
+    return decodeURIComponent(s);
+  } catch {
+    return s;
+  }
+}
+
+const seg = (s: string | number) => encodeURIComponent(String(s));
+
 export const href = {
-  home: () => '#/',
-  chapter: (id: string) => `#/chapter/${id}`,
-  case: (id: string, claim?: number) => `#/case/${id}${claim != null ? `?claim=${claim}` : ''}`,
-  person: (id: string) => `#/person/${id}`,
-  wash: () => '#/washing-machine',
-  money: () => '#/money',
-  connections: (focus?: string) => `#/connections${focus ? `/${focus}` : ''}`,
-  timeline: (year?: string | number) => `#/timeline${year ? `/${year}` : ''}`,
-  tv: () => '#/tv',
-  method: () => '#/method',
-  numbers: () => '#/numbers',
-  overpaid: (focus?: string) => `#/overpaid${focus ? `/${focus}` : ''}`,
-  all: () => '#/all',
-  worse: () => '#/worse',
-  story: (slide?: number) => `#/story${slide ? `/${slide}` : ''}`,
+  home: () => '/',
+  chapter: (id: string) => `/chapter/${seg(id)}/`,
+  case: (id: string, claim?: number) => `/case/${seg(id)}/${claim != null ? `?claim=${claim}` : ''}`,
+  person: (id: string) => `/person/${seg(id)}/`,
+  wash: () => '/washing-machine/',
+  money: () => '/electoral-bonds/',
+  connections: (focus?: string) => `/connections/${focus ? `${seg(focus)}/` : ''}`,
+  timeline: (year?: string | number) => `/timeline/${year ? `${seg(year)}/` : ''}`,
+  tv: () => '/godi-media/',
+  method: () => '/method/',
+  numbers: () => '/numbers/',
+  overpaid: (focus?: string) => `/mehenga-mart/${focus ? `${seg(focus)}/` : ''}`,
+  all: () => '/cases/',
+  data: () => '/data/',
+  worse: () => '/what-got-worse/',
+  story: (slide?: number) => `/story/${slide ? `${slide}/` : ''}`,
 };
 
+/** The canonical path of a route (without query). */
+export function pathOf(r: Route): string {
+  switch (r.name) {
+    case 'chapter':
+      return href.chapter(r.id);
+    case 'case':
+      return href.case(r.id);
+    case 'person':
+      return href.person(r.id);
+    case 'washing-machine':
+      return href.wash();
+    case 'money':
+      return href.money();
+    case 'connections':
+      return href.connections(r.focus);
+    case 'timeline':
+      return href.timeline(r.year);
+    case 'tv':
+      return href.tv();
+    case 'method':
+      return href.method();
+    case 'numbers':
+      return href.numbers();
+    case 'overpaid':
+      return href.overpaid(r.focus);
+    case 'all':
+      return href.all();
+    case 'data':
+      return href.data();
+    case 'worse':
+      return href.worse();
+    case 'story':
+      return href.story(r.slide != null ? r.slide + 1 : undefined);
+    default:
+      return href.home();
+  }
+}
+
+/** Turn a legacy "#/money?at=x" link into "/electoral-bonds/?at=x". Paths pass through unchanged. */
+export function toUrl(to: string): string {
+  if (!to.startsWith('#/')) return to;
+  const query = to.includes('?') ? to.slice(to.indexOf('?')) : '';
+  return pathOf(parsePath(to)) + query;
+}
+
+const NAV_EVENT = 'cjp:navigate';
+
+/** Go to a path inside the app without reloading the page. */
+export function navigate(to: string, opts: { replace?: boolean } = {}) {
+  const url = toUrl(to);
+  if (opts.replace) window.history.replaceState(null, '', url);
+  else window.history.pushState(null, '', url);
+  window.dispatchEvent(new Event(NAV_EVENT));
+}
+
+/** Path + query of the current page, the form links use. */
+export const currentUrl = () => window.location.pathname + window.location.search;
+
+/** Query parameter of the current page (?at=, ?thread=, ?claim=). */
+export const queryParam = (name: string) => new URLSearchParams(window.location.search).get(name);
+
+function currentRoute(): Route {
+  if (window.location.hash.startsWith('#/')) return parsePath(window.location.hash);
+  return parsePath(window.location.pathname + window.location.search);
+}
+
+/** Rewrite an old #/ address to its path so it can be bookmarked and shared as the real page. */
+function upgradeLegacyHash() {
+  if (!window.location.hash.startsWith('#/')) return false;
+  window.history.replaceState(null, '', toUrl(window.location.hash));
+  return true;
+}
+
+/** Same-origin links to app pages navigate in place; files (.csv, .json, .png) and new-tab clicks load normally. */
+function onLinkClick(e: MouseEvent) {
+  if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  const a = (e.target as Element | null)?.closest?.('a');
+  if (!a || (a.target && a.target !== '_self') || a.hasAttribute('download')) return;
+  const raw = a.getAttribute('href');
+  if (!raw) return;
+  if (raw.startsWith('#/')) {
+    e.preventDefault();
+    navigate(raw);
+    return;
+  }
+  if (raw.startsWith('#')) return;
+  const url = new URL(a.href, window.location.href);
+  if (url.origin !== window.location.origin) return;
+  if (/\.[a-z0-9]{2,5}$/i.test(url.pathname)) return;
+  if (url.pathname === window.location.pathname && url.search === window.location.search && url.hash) return;
+  e.preventDefault();
+  navigate(url.pathname + url.search + url.hash);
+}
+
 export function useRoute(): Route {
-  const [route, setRoute] = useState<Route>(() => parseHash(window.location.hash));
+  const [route, setRoute] = useState<Route>(currentRoute);
   useEffect(() => {
-    const onHash = () => {
-      const next = parseHash(window.location.hash);
+    if (upgradeLegacyHash()) setRoute(currentRoute());
+    const onNav = () => {
+      const next = currentRoute();
       setRoute(next);
       if (next.name === 'story') return;
-      if (!/claim=/.test(window.location.hash)) window.scrollTo({ top: 0 });
+      if (!queryParam('claim') && !window.location.hash) window.scrollTo({ top: 0 });
     };
+    const onPop = () => setRoute(currentRoute());
+    const onHash = () => {
+      if (upgradeLegacyHash()) onNav();
+    };
+    window.addEventListener(NAV_EVENT, onNav);
+    window.addEventListener('popstate', onPop);
     window.addEventListener('hashchange', onHash);
-    return () => window.removeEventListener('hashchange', onHash);
+    document.addEventListener('click', onLinkClick);
+    return () => {
+      window.removeEventListener(NAV_EVENT, onNav);
+      window.removeEventListener('popstate', onPop);
+      window.removeEventListener('hashchange', onHash);
+      document.removeEventListener('click', onLinkClick);
+    };
   }, []);
   return route;
 }
 
-const basePath = () => window.location.pathname.replace(/case\/[^/]+\/?$/, '');
-export const absoluteUrl = (hash: string) => `${window.location.origin}${basePath()}${hash}`;
+export const absoluteUrl = (path: string) => `${window.location.origin}${toUrl(path)}`;
 /** Link that previews the case on WhatsApp / X (static page per case, see scripts/prerender.mjs). */
-export const shareUrl = (caseId: string) => `${window.location.origin}${basePath()}case/${caseId}/`;
+export const shareUrl = (caseId: string) => `${window.location.origin}${href.case(caseId)}`;

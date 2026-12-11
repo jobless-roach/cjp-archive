@@ -7,7 +7,7 @@ import { CASE_BY_ID, ENTITY_BY_ID, linksFor } from '../data/atlas';
 import { CHAPTER_BY_ID, CHAPTERS } from '../data/meta';
 import { agencyShort, buildWeb, ENDING, ENDING_META, SIDE_META, sideOf, thumb, type CaseTie, type Ending, type GNode, type Side, type Web } from '../lib/graph';
 import { fmtCrore, fmtDate, hostOf, initials } from '../lib/format';
-import { href } from '../lib/router';
+import { href, navigate } from '../lib/router';
 import type { CaseFile, ChapterId, Entity, Link } from '../types/atlas';
 import { Avatar, EvidenceBadge, OutcomeStamp } from './ui';
 
@@ -625,7 +625,7 @@ function CasePanel({ c, web, onPick, onClose }: { c: CaseFile; web: Web; onPick:
           <span className="label">People in it</span>
           <div className="web-hubs">
             {people.slice(0, 10).map((e) => (
-              <button key={e.id} className="focus-btn" onClick={() => (web.byId.has(e.id) ? onPick(e.id) : (window.location.hash = href.person(e.id)))}>
+              <button key={e.id} className="focus-btn" onClick={() => (web.byId.has(e.id) ? onPick(e.id) : navigate(href.person(e.id)))}>
                 <Avatar entity={e} /> {shortName(e.name, 20)}
               </button>
             ))}

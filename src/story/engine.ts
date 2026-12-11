@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import { navigate } from '../lib/router';
 import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer.js';
 import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
@@ -176,7 +177,7 @@ export class UnitEngine {
   private onClick = () => {
     if (this.hoverId < 0 || !this.formation?.hover) return;
     const h = this.formation.hover(this.hoverId);
-    if (h?.href) window.location.hash = h.href.replace(/^#/, '');
+    if (h?.href) navigate(h.href);
   };
 
   setLabelElements(els: (HTMLElement | null)[]) {

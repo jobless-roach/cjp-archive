@@ -4,7 +4,7 @@ import { UnitEngine, type HoverEvent } from './engine';
 import type { Tag } from './formations';
 import { buildSlides, PARTS } from './slides';
 import { daysInPower, REDUCED } from './viz';
-import { href } from '../lib/router';
+import { href, navigate } from '../lib/router';
 import './story.css';
 
 const isWide = () => window.innerWidth >= 900 && window.innerWidth > window.innerHeight * 1.05;
@@ -86,7 +86,7 @@ export default function Story({ start = 0 }: { start?: number }) {
 
   /* ---------- url ---------- */
   useEffect(() => {
-    window.history.replaceState(null, '', `#/story/${i + 1}`);
+    window.history.replaceState(null, '', href.story(i + 1));
     setSrcOpen(false);
     setHover(null);
   }, [i]);
@@ -141,7 +141,7 @@ export default function Story({ start = 0 }: { start?: number }) {
         go(-1);
       } else if (e.key === 'Home') setI(0);
       else if (e.key === 'End') setI(slides.length - 1);
-      else if (e.key === 'Escape') window.location.hash = href.home();
+      else if (e.key === 'Escape') navigate(href.home());
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
@@ -323,7 +323,7 @@ export default function Story({ start = 0 }: { start?: number }) {
               <span className="st-src-list">
                 {slide.sources.map((s, k) =>
                   s.url ? (
-                    <a key={k} href={s.url} target={s.url.startsWith('#') ? undefined : '_blank'} rel="noreferrer">
+                    <a key={k} href={s.url} target={/^[#/]/.test(s.url) ? undefined : '_blank'} rel="noreferrer">
                       {s.text}
                     </a>
                   ) : (

@@ -4,7 +4,7 @@ import { atlas, CASE_BY_ID, CASES, CHARTS, ENTITY_BY_ID, searchCases, searchPeop
 import { CHAPTER_BY_ID } from '../data/meta';
 import { CIRCUS } from '../data/circus';
 import OVERPAID from '../data/overpaid.json';
-import { href, type Route } from '../lib/router';
+import { currentUrl, href, navigate, toUrl, type Route } from '../lib/router';
 import {
   interchanges,
   LINE_BY_ID,
@@ -39,7 +39,8 @@ const TRAIL_KEY = 'receipts-trail-v1';
 
 function readTrail(): Crumb[] {
   try {
-    return JSON.parse(localStorage.getItem(TRAIL_KEY) || '[]') as Crumb[];
+    // Older visits stored #/ links; read them as paths.
+    return (JSON.parse(localStorage.getItem(TRAIL_KEY) || '[]') as Crumb[]).map((c) => ({ ...c, to: toUrl(c.to) }));
   } catch {
     return [];
   }
@@ -90,7 +91,7 @@ export function useShortcuts(openIndex: () => void) {
         armed = 0;
         const k = e.key.toLowerCase();
         if (k === 'r') {
-          window.location.hash = randomCaseHref();
+          navigate(randomCaseHref());
           return;
         }
         if (k === 'i') {
@@ -98,7 +99,7 @@ export function useShortcuts(openIndex: () => void) {
           return;
         }
         const s = STATIONS.find((x) => x.key === k);
-        if (s) window.location.hash = s.to;
+        if (s) navigate(s.to);
         return;
       }
       if (e.key === 'g') armed = Date.now();
@@ -360,11 +361,11 @@ export function IndexOverlay({ route, onClose }: { route: Route; onClose: () => 
   const inputRef = useRef<HTMLInputElement>(null);
   const here = currentStation(route);
   const hits = useMemo(() => searchAll(q), [q]);
-  const trail = useMemo(() => readTrail().filter((c) => c.to !== window.location.hash), []);
+  const trail = useMemo(() => readTrail().filter((c) => c.to !== currentUrl()), []);
 
   const go = (to: string) => {
     onClose();
-    window.location.hash = to;
+    navigate(to);
   };
 
   useEffect(() => {

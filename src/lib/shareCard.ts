@@ -24,18 +24,21 @@ function wrap(ctx: CanvasRenderingContext2D, text: string, maxWidth: number): st
 
 function fitHeadline(ctx: CanvasRenderingContext2D, text: string, maxWidth: number, maxLines: number) {
   for (let size = 84; size >= 44; size -= 4) {
-    ctx.font = `700 ${size}px Newsreader, Georgia, serif`;
+    ctx.font = `700 ${size}px "Newsreader Variable", Newsreader, Georgia, serif`;
     const lines = wrap(ctx, text, maxWidth);
     if (lines.length <= maxLines) return { size, lines };
   }
-  ctx.font = `700 44px Newsreader, Georgia, serif`;
+  ctx.font = `700 44px "Newsreader Variable", Newsreader, Georgia, serif`;
   return { size: 44, lines: wrap(ctx, text, maxWidth).slice(0, maxLines) };
 }
 
 /** Draws a 1080x1350 share card (WhatsApp status / Instagram) and downloads it as PNG. */
 export async function downloadShareCard(c: CaseFile): Promise<void> {
   try {
-    await (document as Document & { fonts?: FontFaceSet }).fonts?.ready;
+    // Load the faces the card draws with, even if this page has not used them yet.
+    const fonts = (document as Document & { fonts?: FontFaceSet }).fonts;
+    await Promise.all(['700 44px "Newsreader Variable"', '400 34px "Source Serif 4 Variable"', '400 40px Anton', '600 24px "IBM Plex Mono"', '700 24px Archivo'].map((f) => fonts?.load(f)));
+    await fonts?.ready;
   } catch {
     /* ignore */
   }
@@ -80,7 +83,7 @@ export async function downloadShareCard(c: CaseFile): Promise<void> {
   // headline
   ctx.fillStyle = '#14110f';
   const { size, lines } = fitHeadline(ctx, c.headline, W - PAD * 2, 5);
-  ctx.font = `700 ${size}px Newsreader, Georgia, serif`;
+  ctx.font = `700 ${size}px "Newsreader Variable", Newsreader, Georgia, serif`;
   for (const l of lines) {
     y += size * 1.08;
     ctx.fillText(l, PAD, y);
@@ -99,7 +102,7 @@ export async function downloadShareCard(c: CaseFile): Promise<void> {
 
   // dek
   ctx.fillStyle = '#2b2621';
-  ctx.font = '400 34px "Source Serif 4", Georgia, serif';
+  ctx.font = '400 34px "Source Serif 4 Variable", "Source Serif 4", Georgia, serif';
   const dekLines = wrap(ctx, c.dek, W - PAD * 2).slice(0, Math.max(2, Math.floor((H - 330 - y) / 48)));
   for (const l of dekLines) {
     y += 48;

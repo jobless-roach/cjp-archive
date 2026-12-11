@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: How we check claims
+    url: https://cjparchive.site/method/
+    about: Evidence labels, how cases ended, and the rules every case follows.
+  - name: Download the data
+    url: https://cjparchive.site/data/
+    about: Every case and source as CSV and JSON.

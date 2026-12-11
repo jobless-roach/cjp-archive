@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this data, cite it as below, with the date you downloaded it."
+type: dataset
+title: "CJP Archive: India, Modi-fied. The record on BJP rule, 2014 to 2026"
+abstract: "An open dataset of sourced case files on corruption, misuse of the ED and CBI, electoral bonds, CAG audit findings, collapses, press freedom, election bodies and TV propaganda in India under BJP governments, 2014 to 2026. Each case has numbered claims linked to their sources (court orders, CAG audits, Parliament answers, official data and named news reports), an evidence label, the official response, a dated timeline and how the case ended."
+authors:
+  - name: "CJP Archive"
+    website: "https://cjparchive.site"
+url: "https://cjparchive.site/data/"
+repository-code: "https://github.com/jobless-roach/cjp-archive"
+keywords:
+  - India
+  - corruption
+  - accountability
+  - transparency
+  - electoral bonds
+  - Enforcement Directorate
+  - CBI
+  - CAG audit
+  - press freedom
+  - open data
+date-released: 2026-12-10

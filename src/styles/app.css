@@ -17,8 +17,8 @@
   --card-hover: #fffdf7;
 
   --f-display: 'Anton', 'Impact', sans-serif;
-  --f-head: 'Newsreader', Georgia, serif;
-  --f-body: 'Source Serif 4', Georgia, serif;
+  --f-head: 'Newsreader Variable', 'Newsreader', Georgia, serif;
+  --f-body: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, serif;
   --f-ui: 'Archivo', 'Arial Narrow', Arial, sans-serif;
   --f-mono: 'IBM Plex Mono', ui-monospace, Menlo, monospace;
 
@@ -858,3 +858,48 @@ input[type='checkbox'] { width: 18px; height: 18px; accent-color: var(--red); }
 .story-banner:hover .sb-parts { color: #e9e2d3; }
 .sb-in { padding: 14px 0; }
 @media (max-width: 1100px) { .sb-parts { display: none; } }
+
+/* ---------- static pages (scripts/prerender.mjs): what readers see while the app loads, and what crawlers read ---------- */
+.ssr .mast-in { gap: 22px; }
+.ssr-nav { display: flex; gap: 2px; min-width: 0; overflow-x: auto; scrollbar-width: none; white-space: nowrap; }
+.ssr-nav a { font-family: var(--f-ui); font-weight: 600; font-size: 14px; text-decoration: none; padding: 8px 10px; color: #e9e2d3; border-bottom: 2px solid transparent; }
+.ssr-nav a:hover { color: #fff; border-bottom-color: var(--hi); }
+.ssr-nav::-webkit-scrollbar { display: none; }
+.ssr-crumbs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; font-family: var(--f-ui); font-size: 14px; color: var(--muted); }
+.ssr-crumbs a { color: var(--muted); }
+.ssr-h1 { font-family: var(--f-head); font-weight: 700; font-size: clamp(32px, 5vw, 56px); line-height: 1.06; letter-spacing: -.01em; margin: 8px 0 14px; max-width: 26ch; overflow-wrap: break-word; }
+.ssr-dek { max-width: 62ch; }
+.ssr-meta { margin: 14px 0 0; color: var(--muted); }
+.ssr-meta a { color: var(--ink); margin-right: 10px; }
+.ssr .section { padding: 44px 0; }
+.ssr .read > .h2 { margin: 40px 0 14px; font-size: clamp(24px, 3vw, 32px); }
+.ssr .read > .h2:first-child { margin-top: 0; }
+.ssr-cases { list-style: none; padding: 0; margin: 0; }
+.ssr-cases > li { padding: 18px 0; border-top: 1px solid var(--line); }
+.ssr-cases > li > a { text-decoration: none; }
+.ssr-cases > li > a b, .ssr-cases > li > b { font-family: var(--f-head); font-size: 21px; line-height: 1.22; }
+.ssr-cases > li > a:hover b { text-decoration: underline; text-decoration-color: var(--red); }
+.ssr-cases p { margin: 6px 0 0; }
+.ssr-tagline { display: block; margin-top: 8px; color: var(--muted); }
+.ssr-claims li, .ssr-timeline li, .ssr-steps li, .ssr-plain li { margin-bottom: 10px; }
+.ssr-claims sup a, .ssr-timeline sup a { font-family: var(--f-mono); font-size: 12px; padding: 0 2px; }
+.ssr-sources { font-size: 16px; }
+.ssr-sources li { margin-bottom: 10px; overflow-wrap: anywhere; }
+.ssr-sources .mono { display: block; color: var(--muted); }
+.ssr-chips { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.ssr-chips a { display: inline-block; padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); font-family: var(--f-ui); font-size: 15px; text-decoration: none; }
+.ssr-table-wrap { overflow-x: auto; }
+.ssr-table-wrap .ssr-table { min-width: 560px; }
+.ssr-table { width: 100%; border-collapse: collapse; font-size: 16px; margin: 8px 0 16px; }
+.ssr-table th, .ssr-table td { text-align: left; vertical-align: top; padding: 9px 12px 9px 0; border-top: 1px solid var(--line); }
+.ssr-table th { font-family: var(--f-ui); font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.ssr-src-line { color: var(--muted); overflow-wrap: anywhere; }
+.ssr-chart { padding: 24px 0; border-top: 1px solid var(--line); }
+.ssr-chart:first-child { border-top: 0; padding-top: 0; }
+.ssr-years { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 10px 24px; font-family: var(--f-ui); font-size: 20px; }
+.ssr-years .mono { color: var(--muted); }
+.ssr-foot { display: block; columns: 2 190px; column-gap: 40px; }
+.ssr-foot a, .ssr-foot .foot-k { display: block; break-inside: avoid; }
+.ssr-foot .foot-k { margin-top: 12px; }
+.ssr-foot .foot-k:first-child { margin-top: 0; }
+.foot .brand { margin-bottom: 4px; }

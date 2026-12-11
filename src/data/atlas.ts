@@ -161,7 +161,7 @@ export function derivedCharts(): Chart[] {
       unit: 'days',
       rows: relief.map(({ r, d }) => ({ label: r.person.name, value: d!, highlight: d! <= 365, note: r.relief?.text })),
       sources: [],
-      derivedFrom: { text: `Dated entries in ${relief.length} washing-machine case files`, href: '#/washing-machine' },
+      derivedFrom: { text: `Dated entries in ${relief.length} washing-machine case files`, href: '/washing-machine/' },
     });
   }
   const fromParty = new Map<string, number>();
@@ -183,7 +183,7 @@ export function derivedCharts(): Chart[] {
       unit: 'leaders',
       rows,
       sources: [],
-      derivedFrom: { text: 'Party histories in the washing-machine case files', href: '#/washing-machine' },
+      derivedFrom: { text: 'Party histories in the washing-machine case files', href: '/washing-machine/' },
     });
   }
   const order: CaseFile['outcome'][] = ['buried', 'ignored', 'rewarded', 'punished-messenger', 'pending', 'partial-action', 'cleared', 'struck-down', 'convicted'];
@@ -197,7 +197,7 @@ export function derivedCharts(): Chart[] {
     type: 'bars',
     rows: counts,
     sources: [],
-    derivedFrom: { text: `All ${CASES.length} case files`, href: '#/all' },
+    derivedFrom: { text: `All ${CASES.length} case files`, href: '/cases/' },
   });
   return out;
 }

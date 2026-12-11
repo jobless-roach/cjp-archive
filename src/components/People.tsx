@@ -6,7 +6,7 @@ import { LifeOnRecord } from './PersonChart';
 import { CHAPTER_BY_ID, KIND_META, partyLabel } from '../data/meta';
 import type { Entity, Thread } from '../types/atlas';
 import { fmtDate, fmtShortDate, initials } from '../lib/format';
-import { href } from '../lib/router';
+import { href, queryParam } from '../lib/router';
 import { Avatar, CaseCard, KindIcon, kindGroup, SectionHead } from './ui';
 
 function coEntities(e: Entity, limit = 24) {
@@ -283,7 +283,7 @@ export function ChainView({ t, open }: { t: Thread; open?: boolean }) {
 }
 
 export function ConnectionsPage({ focusId }: { focusId?: string }) {
-  const threadParam = new URLSearchParams(window.location.hash.split('?')[1] || '').get('thread');
+  const threadParam = queryParam('thread');
   const hubs = useMemo(
     () => atlas.entities.filter((e) => ['person', 'company', 'media'].includes(e.type) && e.caseIds.length > 1).slice(0, 28),
     [],
