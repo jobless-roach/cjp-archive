@@ -596,6 +596,7 @@ fs.writeFileSync(
     `- [sources.csv](${SITE}/data/sources.csv): one row per source, with links`,
     `- [people.csv](${SITE}/data/people.csv): people and organisations`,
     `- [cases.json](${SITE}/data/cases.json): every case in full`,
+    `- [Atom feed of new and updated cases](${SITE}/feed.xml)`,
     `- [Source code and raw case files](${REPO})`,
     '',
     '## Cases',
@@ -603,6 +604,20 @@ fs.writeFileSync(
     '',
   ].join('\n'),
 );
+
+// Atom feed of the newest cases: feed readers, and bots that repost a feed to Telegram or Bluesky, read it.
+{
+  const recent = [...CASES].sort((a, b) => (lastmod[href.case(b.id)]?.modified || '').localeCompare(lastmod[href.case(a.id)]?.modified || '') || bySort(a, b)).slice(0, 60);
+  const entry = (c) => {
+    const lm = lastmod[href.case(c.id)] || { published: TODAY, modified: TODAY };
+    return `  <entry>\n    <title>${esc(c.headline)}</title>\n    <link href="${abs(href.case(c.id))}"/>\n    <id>${abs(href.case(c.id))}</id>\n    <published>${lm.published}T00:00:00Z</published>\n    <updated>${lm.modified}T00:00:00Z</updated>\n    <category term="${esc(CHAPTER_BY_ID[c.chapter]?.title || c.chapter)}"/>\n    <summary>${esc(`${evLabel(c)}. ${c.dek}`)}</summary>\n  </entry>`;
+  };
+  const updated = recent.map((c) => lastmod[href.case(c.id)]?.modified || TODAY).sort().pop() || TODAY;
+  fs.writeFileSync(
+    path.join(DIST, 'feed.xml'),
+    `<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n  <title>CJP Archive</title>\n  <subtitle>${esc(S.TAGLINE)} New and updated case files, each with its sources.</subtitle>\n  <link href="${SITE}/feed.xml" rel="self"/>\n  <link href="${SITE}/"/>\n  <id>${SITE}/</id>\n  <updated>${updated}T00:00:00Z</updated>\n  <author><name>CJP Archive</name></author>\n  <icon>${SITE}/favicon-32.png</icon>\n  <logo>${SITE}/icon-512.png</logo>\n${recent.map(entry).join('\n')}\n</feed>\n`,
+  );
+}
 
 // Keep lastmod.json in a stable order so its diff shows only real changes.
 fs.writeFileSync(LASTMOD_FILE, JSON.stringify(Object.fromEntries(Object.keys(lastmod).sort().map((k) => [k, lastmod[k]])), null, 0).replace(/},"/g, '},\n"') + '\n');
