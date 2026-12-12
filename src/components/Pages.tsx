@@ -5,7 +5,9 @@ import { CHAPTER_BY_ID, EVIDENCE_META, HOW_IT_WORKS, OUTCOME_META, SOURCE_TYPE_L
 import type { CaseFile, ChapterId, Evidence, Outcome, SourceType } from '../types/atlas';
 import { fmtDate, hostOf } from '../lib/format';
 import { href } from '../lib/router';
-import { ISSUES_URL, REPO_URL } from '../lib/site';
+import { ISSUES_URL, PRIVACY_NOTE, REPO_URL } from '../lib/site';
+import { questionsFor } from '../lib/questions';
+import { Questions } from './Questions';
 import { CaseCard, EvidenceBadge, OutcomeStamp, SectionHead } from './ui';
 import { TvCard, WashCard } from './Features';
 import { CaseTimeline, keyGap, datedEvents, TimelineKey } from './Timeline';
@@ -247,6 +249,7 @@ export function WashPage() {
           </div>
         </div>
       </section>
+      <Questions items={questionsFor('washing-machine')} />
     </main>
   );
 }
@@ -361,6 +364,7 @@ export function MoneyPage() {
           </div>
         </section>
       )}
+      <Questions items={questionsFor('money')} />
     </main>
   );
 }
@@ -422,6 +426,7 @@ export function TvPage() {
         </div>
       </section>
       <Circus />
+      <Questions items={questionsFor('tv')} />
     </main>
   );
 }
@@ -534,7 +539,7 @@ export function MethodPage() {
           </p>
 
           <h2 className="h2" style={{ marginTop: 48 }}>Your privacy</h2>
-          <p style={{ fontSize: 18 }}>This site sets no cookies and runs no ads. We count visits with Cloudflare Web Analytics, which records the page, the country and the kind of browser, not who you are, and does not follow you to other sites. Pages and fonts load from this domain. Some photos come from Wikimedia Commons and video thumbnails from YouTube; a clip loads from YouTube’s privacy-enhanced player only when you press play.</p>
+          <p style={{ fontSize: 18 }}>{PRIVACY_NOTE}</p>
 
           <h2 className="h2" style={{ marginTop: 48 }}>What the {s.sources} sources are</h2>
           <table className="method-table" style={{ marginTop: 16 }}>
@@ -681,7 +686,7 @@ export function DataPage() {
         <div className="read">
           <h2 className="h2">Using it</h2>
           <p style={{ fontSize: 18 }}>
-            Cite it as <em>CJP Archive, cjparchive.site</em>, with the date you downloaded it. The data changes when we correct something, and the commit history on GitHub shows each change. If you find an error, <a href={ISSUES_URL} target="_blank" rel="noopener noreferrer">open an issue</a> with the source that shows it.
+            The data and text are free to reuse under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>: credit CJP Archive and link to cjparchive.site. The code is MIT-licensed. Cite it as <em>CJP Archive, cjparchive.site</em>, with the date you downloaded it. The data changes when we correct something, and the commit history on GitHub shows each change. If you find an error, <a href={ISSUES_URL} target="_blank" rel="noopener noreferrer">open an issue</a> with the source that shows it.
           </p>
           <p style={{ fontSize: 18 }}>
             A raid followed by a donation is two dated facts, not proof of a bribe. Keep the evidence label and the official response next to any claim you reuse, as the site does. <a href={href.method()}>How we check</a>.

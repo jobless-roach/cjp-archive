@@ -26,6 +26,9 @@ const R = await load('/src/lib/router.ts');
 const C = await load('/src/data/circus.ts');
 const F = await load('/src/data/fair.ts');
 const S = await load('/src/lib/site.ts');
+const LOGO_MOD = await load('/src/components/Logo.tsx');
+const Q = await load('/src/lib/questions.ts');
+const SEO = await load('/src/lib/seo.ts');
 const PARTS = (await load('/src/story/parts.ts')).PARTS;
 const FMT = await load('/src/lib/format.ts');
 const { DATA_FILES } = await load('/src/data/dataFiles.ts');
@@ -40,6 +43,18 @@ const REPO = S.REPO_URL;
 const stats = atlas.stats;
 
 const shell = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
+
+// The CSP allows inline scripts only by hash. Hash each inline script in the built shell (the Google tag
+// snippet) and write the hashes into dist/_headers, so editing the snippet can never silently break it.
+{
+  const inline = [...shell.matchAll(/<script(?![^>]*\bsrc=)(?![^>]*application\/ld\+json)[^>]*>([\s\S]*?)<\/script>/g)].map((m) => m[1]).filter((s) => s.trim());
+  // Browsers turn CRLF into LF before hashing (HTML input preprocessing), so hash what the browser sees.
+  const hashes = inline.map((s) => `'sha256-${crypto.createHash('sha256').update(s.replace(/\r\n?/g, '\n')).digest('base64')}'`).join(' ');
+  const headersFile = path.join(DIST, '_headers');
+  const headers = fs.readFileSync(headersFile, 'utf8');
+  if (!headers.includes(' INLINE_SCRIPT_HASHES;')) throw new Error('prerender: dist/_headers has no INLINE_SCRIPT_HASHES placeholder in its CSP');
+  fs.writeFileSync(headersFile, headers.replace(' INLINE_SCRIPT_HASHES;', hashes ? ` ${hashes};` : ';'));
+}
 const lastmod = fs.existsSync(LASTMOD_FILE) ? JSON.parse(fs.readFileSync(LASTMOD_FILE, 'utf8')) : {};
 
 /* ---------- small helpers ---------- */
@@ -67,7 +82,9 @@ const NAV = [
   [href.all(), 'All cases'],
 ];
 
-const header = `<header class="mast"><div class="wrap mast-in"><a class="logo" href="/" aria-label="CJP Archive, front page"><span class="brand">${LOGO}<span class="brand-word"><b>CJP</b> Archive</span></span></a><nav class="ssr-nav" aria-label="Main">${NAV.map(([to, t]) => link(to, t)).join('')}</nav></div></header>`;
+const GH_PATH = LOGO_MOD.GITHUB_PATH;
+const GH_BTN = `<a class="gh-btn ssr-gh" href="${REPO}" target="_blank" rel="noopener" aria-label="Open source: the code and data on GitHub"><svg width="17" height="17" viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="currentColor"><path d="${GH_PATH}"/></svg><span class="gh-txt">GitHub</span></a>`;
+const header = `<header class="mast"><div class="wrap mast-in"><a class="logo" href="/" aria-label="CJP Archive, front page"><span class="brand">${LOGO}<span class="brand-word"><b>CJP</b> Archive</span></span></a><nav class="ssr-nav" aria-label="Main">${NAV.map(([to, t]) => link(to, t)).join('')}</nav>${GH_BTN}</div></header>`;
 
 const chaptersWithCases = M.CHAPTERS.filter((ch) => A.casesInChapter(ch.id).length > 0);
 const footer = `<footer class="foot"><div class="wrap foot-in"><div class="foot-about"><span class="brand">${LOGO}<span class="brand-word"><b>CJP</b> Archive</span></span><p>${nf(stats.cases)} cases. ${nf(stats.sources)} sources, ${nf(stats.primarySources)} of them court orders, audits, Parliament answers or official data. Every claim links to the record it comes from. Where something is only an allegation, the label says so.</p><p><strong>${esc(S.TAGLINE)}</strong> The code and data are public: ${ext(REPO, 'github.com/jobless-roach/cjp-archive')}. Found an error? ${ext(S.ISSUES_URL, 'Report it')}.</p></div><nav class="foot-links ssr-foot" aria-label="More"><span class="foot-k">Sections</span>${[
@@ -102,8 +119,43 @@ function caseItem(c, note = '') {
 }
 const caseList = (list, note) => `<ul class="ssr-cases">${list.map((c) => caseItem(c, note?.(c))).join('')}</ul>`;
 
+/** Quick answers block (same data as src/components/Questions.tsx). */
+function qaSection(items, tint = true) {
+  if (!items.length) return '';
+  return section(
+    `<span class="kicker">Quick answers</span><h2 class="h2">What people ask</h2><div class="qa-list">${items
+      .map(
+        (x) =>
+          `<div class="qa" id="q-${esc(x.id)}"><h3 class="h3">${esc(x.q)}</h3><p>${esc(x.a)}</p>${
+            x.links?.length || x.sources?.length ? `<p class="qa-more">${(x.links || []).map((l) => link(l.to, l.text)).join('')}${(x.sources || []).map((s) => ext(s.url, s.outlet).replace('<a ', '<a class="qa-src" ')).join('')}</p>` : ''
+          }</div>`,
+      )
+      .join('')}</div>`,
+    tint,
+  ).replace('<section class="section', '<section id="quick-answers" class="section qa-sec');
+}
+
+/** A chart's numbers as a plain table: what crawlers, screen readers and featured snippets read. */
+function chartTable(x) {
+  if (x.rows?.length) {
+    const pair = x.rows.some((r) => r.before != null || r.after != null);
+    return `<div class="ssr-table-wrap"><table class="ssr-table"><thead><tr><th></th>${pair ? `<th>${esc(x.beforeLabel || 'Before')}</th><th>${esc(x.afterLabel || 'After')}</th>` : `<th>${esc(x.unit || 'Value')}</th>`}</tr></thead><tbody>${x.rows
+      .map((r) => `<tr><td>${esc(r.label)}</td>${pair ? `<td>${esc(nf(r.before))}</td><td>${esc(nf(r.after))}</td>` : `<td>${esc(nf(r.value))}</td>`}</tr>`)
+      .join('')}</tbody></table></div>`;
+  }
+  if (x.points?.length) return `<div class="ssr-table-wrap"><table class="ssr-table"><thead><tr><th>${esc(x.type === 'line' ? 'Year' : '')}</th><th>${esc(x.yLabel || x.unit || 'Value')}</th></tr></thead><tbody>${x.points.map((p) => `<tr><td>${esc(p.x)}</td><td>${esc(nf(p.y))}</td></tr>`).join('')}</tbody></table></div>`;
+  if (x.parts?.length) return `<ul class="ssr-plain">${x.parts.map((r) => `<li>${esc(r.label)}: ${esc(nf(r.value))}${x.unit ? ` ${esc(x.unit)}` : ''}</li>`).join('')}</ul>`;
+  if (x.total && x.part) return `<p class="mono">${esc(x.part.label)}: ${esc(nf(x.part.value))} of ${esc(x.total.label)}: ${esc(nf(x.total.value))}</p>`;
+  return '';
+}
+const chartSources = (x) => (x.sources || []).map((s) => ext(s.url, [s.outlet, s.title].filter(Boolean).join(', '))).join(' · ');
+const ALL_CHARTS = [...CHARTS, ...A.derivedCharts()];
+const chartsForCase = (id) => ALL_CHARTS.filter((x) => x.caseId === id);
+
 /* ---------- JSON-LD ---------- */
 const ORG_ID = `${SITE}/#org`;
+/** Data and text: CC BY 4.0 (LICENSE-DATA). Code: MIT (LICENSE). */
+const DATA_LICENSE = 'https://creativecommons.org/licenses/by/4.0/';
 const SITE_ID = `${SITE}/#website`;
 const ORG = {
   '@type': 'Organization',
@@ -219,6 +271,8 @@ for (const c of CASES) {
   inner += `<h2 class="h2">Sources</h2><ol class="ssr-sources">${c.sources
     .map((s) => `<li id="src-${esc(s.id)}">${ext(s.url, s.title || s.outlet)} <span class="mono">${esc([s.outlet, date(s.date), SOURCE_TYPE_LABEL[s.type]].filter(Boolean).join(', '))}</span>${s.archiveUrl ? ` ${ext(s.archiveUrl, 'archived copy')}` : ''}</li>`)
     .join('')}</ol>`;
+  const caseCharts = chartsForCase(c.id);
+  if (caseCharts.length) inner += `<h2 class="h2">In numbers</h2><ul class="ssr-plain">${caseCharts.map((x) => `<li>${link(href.numbers(x.id), SEO.chartName(x))}: ${esc(x.title)}</li>`).join('')}</ul>`;
   if (related.length) inner += `<h2 class="h2">Related cases</h2>${caseList(related)}`;
   body += section(inner);
 
@@ -251,7 +305,7 @@ for (const ch of chaptersWithCases) {
   let inner = '';
   if (how) inner += `<h2 class="h2">How it works</h2><ol class="ssr-steps">${how.steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>${how.note ? `<p class="muted">${esc(how.note)}</p>` : ''}`;
   const charts = A.chartsForChapter(ch.id);
-  if (charts.length) inner += `<h2 class="h2">In numbers</h2><ul class="ssr-plain">${charts.map((x) => `<li><b>${esc(x.title)}</b> ${esc(x.explain)}</li>`).join('')}</ul><p>${link(href.numbers(), 'All the charts')}</p>`;
+  if (charts.length) inner += `<h2 class="h2">In numbers</h2><ul class="ssr-plain">${charts.map((x) => `<li><b>${link(href.numbers(x.id), x.title)}</b> ${esc(x.explain)}</li>`).join('')}</ul><p>${link(href.numbers(), 'All the charts')}</p>`;
   inner += `<h2 class="h2">The ${list.length} case files</h2>${caseList(list)}`;
   const body = headBlock({ trail, kicker: `${ch.kicker}: ${list.length} cases`, title: ch.title, dek: ch.line }) + section(inner);
   addPage({ route: { name: 'chapter', id: ch.id }, body, trail, type: 'CollectionPage', main: itemListLd(list) });
@@ -290,7 +344,7 @@ function addSection(route, { kicker, title, dek, inner, list, extraLd = [] }) {
     kicker: 'Leaders who switched sides',
     title: 'The washing machine',
     dek: 'Accused of corruption, often by the BJP itself. Then they joined the BJP or an ally, and the case went quiet. Each row is one leader, with the dates.',
-    inner: section(`<h2 class="h2">${rows.length} leaders, three dates each</h2><p>The accusation, the day they joined, and the relief that followed. A switch followed by relief is a sequence of dates. It does not prove a deal. Where a court gave reasons, the case page shows them.</p>${table}`) + section(`<h2 class="h2">The ${list.length} case files</h2>${caseList(list)}`, true),
+    inner: section(`<h2 class="h2">${rows.length} leaders, three dates each</h2><p>The accusation, the day they joined, and the relief that followed. A switch followed by relief is a sequence of dates. It does not prove a deal. Where a court gave reasons, the case page shows them.</p>${table}`) + section(`<h2 class="h2">The ${list.length} case files</h2>${caseList(list)}`, true) + qaSection(Q.questionsFor('washing-machine'), false),
     list,
   });
 }
@@ -307,7 +361,8 @@ function addSection(route, { kicker, title, dek, inner, list, extraLd = [] }) {
     inner:
       (bonds.length ? section(`<h2 class="h2">The numbers</h2><ul class="ssr-plain">${bonds.map((x) => `<li><b>${esc(x.title)}</b> ${esc(x.explain)}</li>`).join('')}</ul>`) : '') +
       section(`<h2 class="h2">Raided, then donated: ${paired.length} cases</h2><p>Each is two dated facts: an agency action or a contract, and money to the party. The site does not claim a bribe unless a court or agency has said so.</p>${caseList(paired)}`, true) +
-      section(`<h2 class="h2">All ${list.length} electoral bond case files</h2>${caseList(list)}`),
+      section(`<h2 class="h2">All ${list.length} electoral bond case files</h2>${caseList(list)}`) +
+      qaSection(Q.questionsFor('money')),
     list: [...new Map([...paired, ...list].map((c) => [c.id, c])).values()],
   });
 }
@@ -330,34 +385,49 @@ function addSection(route, { kicker, title, dek, inner, list, extraLd = [] }) {
   });
 }
 
-// Modi-fied: the numbers
+// Modi-fied: the numbers, and one page per chart
 {
-  const table = (x) => {
-    if (x.rows?.length) {
-      const pair = x.rows.some((r) => r.before != null || r.after != null);
-      return `<div class="ssr-table-wrap"><table class="ssr-table"><thead><tr><th></th>${pair ? `<th>${esc(x.beforeLabel || 'Before')}</th><th>${esc(x.afterLabel || 'After')}</th>` : `<th>${esc(x.unit || 'Value')}</th>`}</tr></thead><tbody>${x.rows
-        .map((r) => `<tr><td>${esc(r.label)}</td>${pair ? `<td>${esc(nf(r.before))}</td><td>${esc(nf(r.after))}</td>` : `<td>${esc(nf(r.value))}</td>`}</tr>`)
-        .join('')}</tbody></table></div>`;
-    }
-    if (x.points?.length) return `<div class="ssr-table-wrap"><table class="ssr-table"><thead><tr><th>${esc(x.type === 'line' ? 'Year' : '')}</th><th>${esc(x.yLabel || x.unit || 'Value')}</th></tr></thead><tbody>${x.points.map((p) => `<tr><td>${esc(p.x)}</td><td>${esc(nf(p.y))}</td></tr>`).join('')}</tbody></table></div>`;
-    if (x.parts?.length) return `<ul class="ssr-plain">${x.parts.map((r) => `<li>${esc(r.label)}: ${esc(nf(r.value))}${x.unit ? ` ${esc(x.unit)}` : ''}</li>`).join('')}</ul>`;
-    if (x.total && x.part) return `<p class="mono">${esc(x.part.label)}: ${esc(nf(x.part.value))} of ${esc(x.total.label)}: ${esc(nf(x.total.value))}</p>`;
-    return '';
-  };
-  const all = [...CHARTS, ...A.derivedCharts()];
   addSection({ name: 'numbers' }, {
     kicker: 'India in numbers',
     title: 'Modi-fied',
-    dek: `What twelve years did to the numbers, in ${all.length} charts. Each names the record its numbers come from: answers given in Parliament, audit reports, court filings and election data.`,
-    inner: section(
-      all
-        .map(
+    dek: `What twelve years did to the numbers, in ${ALL_CHARTS.length} charts. Each names the record its numbers come from: answers given in Parliament, audit reports, court filings and election data.`,
+    inner:
+      section(
+        ALL_CHARTS.map(
           (x) =>
-            `<article class="ssr-chart" id="${esc(x.id)}">${x.kicker ? `<span class="kicker">${esc(x.kicker)}</span>` : ''}<h2 class="h3">${esc(x.title)}</h2><p>${esc(x.explain)}</p>${table(x)}<p class="mono ssr-src-line">Source: ${(x.sources || []).map((s) => ext(s.url, [s.outlet, s.title].filter(Boolean).join(', '))).join(' · ')}${x.caseId && CASE_BY_ID[x.caseId] ? ` · ${link(href.case(x.caseId), 'case file')}` : ''}</p></article>`,
-        )
-        .join(''),
-    ),
+            `<article class="ssr-chart" id="${esc(x.id)}">${x.kicker ? `<span class="kicker">${esc(x.kicker)}</span>` : ''}<h2 class="h3">${link(href.numbers(x.id), x.title)}</h2><p>${esc(x.explain)}</p>${chartTable(x)}<p class="mono ssr-src-line">Source: ${chartSources(x)}${x.caseId && CASE_BY_ID[x.caseId] ? ` · ${link(href.case(x.caseId), 'case file')}` : ''}</p></article>`,
+        ).join(''),
+      ) + qaSection(Q.questionsFor('numbers')),
   });
+
+  for (const x of ALL_CHARTS) {
+    const route = { name: 'numbers', chart: x.id };
+    const name = SEO.chartName(x);
+    const ch = x.chapter ? CHAPTER_BY_ID[x.chapter] : undefined;
+    const trail = [['/', 'CJP Archive'], [href.numbers(), 'Modi-fied: the numbers'], [href.numbers(x.id), name]];
+    const cf = x.caseId ? CASE_BY_ID[x.caseId] : undefined;
+    const more = ALL_CHARTS.filter((o) => o.id !== x.id && o.chapter === x.chapter).slice(0, 6);
+    let inner = `<p class="dek">${esc(x.title)}</p><p>${esc(x.explain)}</p>${chartTable(x)}<p class="mono ssr-src-line">${x.derivedFrom ? `Computed from: ${link(x.derivedFrom.href, x.derivedFrom.text)} ` : ''}${x.sources?.length ? `Source: ${chartSources(x)}` : ''}</p>`;
+    if (cf) inner += `<h2 class="h2">The case file</h2>${caseList([cf])}`;
+    if (more.length) inner += `<h2 class="h2">More${ch ? ` on ${esc(ch.title)}` : ''}</h2><ul class="ssr-plain">${more.map((o) => `<li>${link(href.numbers(o.id), SEO.chartName(o))}: ${esc(o.title)}</li>`).join('')}</ul>`;
+    inner += `<p>${link(href.numbers(), `All ${ALL_CHARTS.length} charts`)}${ch ? ` · ${link(href.chapter(ch.id), ch.title)}` : ''}</p>`;
+    const body = headBlock({ trail, kicker: x.kicker && x.kicker !== name ? x.kicker : 'India in numbers', title: name }) + section(inner);
+    const dataset = ({ modified, url }) => ({
+      '@type': 'Dataset',
+      '@id': `${url}#data`,
+      name: name === x.title ? x.title : `${name}: ${x.title}`,
+      description: x.explain.length >= 50 ? x.explain : `${x.title} ${x.explain}`,
+      url,
+      creator: { '@id': ORG_ID },
+      isAccessibleForFree: true,
+      license: DATA_LICENSE,
+      dateModified: modified,
+      spatialCoverage: { '@type': 'Place', name: 'India' },
+      isBasedOn: (x.sources || []).map((s) => s.url),
+      includedInDataCatalog: { '@type': 'DataCatalog', name: 'CJP Archive', url: `${SITE}/data/` },
+    });
+    addPage({ route, body, trail, ld: [dataset] });
+  }
 }
 
 // GODI media
@@ -375,7 +445,8 @@ function addSection(route, { kicker, title, dek, inner, list, extraLd = [] }) {
       section(`<h2 class="h2" id="circus">The circus: ${circus.length} moments</h2><ul class="ssr-cases">${circus
         .map((x) => `<li><b>${esc(x.title)}</b><p>${esc(x.said)}</p>${x.truth ? `<p><b>What was true:</b> ${esc(x.truth)}</p>` : ''}<span class="ssr-tagline mono">${esc([x.channel, date(x.date), C.CIRCUS_CATS[x.category]?.label].filter(Boolean).join(' · '))}</span>${(x.sources || []).length ? `<p class="mono ssr-src-line">${x.sources.slice(0, 3).map((s) => ext(s.url, s.outlet || FMT.hostOf(s.url))).join(' · ')}</p>` : ''}</li>`)
         .join('')}</ul>`, true) +
-      section(`<h2 class="h2">The case files</h2>${caseList(A.casesInChapter('godi-media').sort(bySort))}`),
+      section(`<h2 class="h2">The case files</h2>${caseList(A.casesInChapter('godi-media').sort(bySort))}`) +
+      qaSection(Q.questionsFor('tv')),
     list: spins,
   });
 }
@@ -394,7 +465,7 @@ function addSection(route, { kicker, title, dek, inner, list, extraLd = [] }) {
         .map(([k, v]) => `<tr><td><b>${esc(v.label)}</b></td><td>${esc(v.explain)}</td><td class="mono">${nf(s.byEvidence[k])}</td></tr>`)
         .join('')}</tbody></table><h2 class="h2">How cases ended</h2><table class="ssr-table"><tbody>${Object.entries(OUTCOME_META)
         .map(([k, v]) => `<tr><td>${esc(v.stamp)}</td><td class="mono">${nf(s.byOutcome[k])} cases</td></tr>`)
-        .join('')}</tbody></table><h2 class="h2">Rules we follow</h2><ol class="ssr-steps"><li>Every numbered point on a case page links to at least one source. Court orders, CAG audits, answers in Parliament and official data come first.</li><li>News reports come from named outlets with documents or on-record sources. Retracted stories are never used.</li><li>An allegation is labelled as one, and the person or party making it is named.</li><li>Every case carries the government's or the accused's own defence, in their words where possible.</li><li>Sequences are shown as sequences. A raid followed by a donation is a pair of dated facts; we do not claim a bribe unless a court or agency has said so.</li></ol><h2 class="h2">Claims we checked and did not publish</h2><p>${nf(isFalse.length)} claims turned out to be false and ${nf(dropped.length)} could not be confirmed from a source we could open. None of them appears on this site as fact.</p><h2 class="h2">Found a mistake?</h2><p>${ext(S.ISSUES_URL, 'Open an issue on GitHub')} with the case and the source that shows we got it wrong. Corrections are made in public.</p><h2 class="h2">Your privacy</h2><p>This site sets no cookies and runs no ads. We count visits with Cloudflare Web Analytics, which records the page, the country and the kind of browser, not who you are, and does not follow you to other sites. Pages and fonts load from this domain. Some photos come from Wikimedia Commons and video thumbnails from YouTube; a clip loads from YouTube's privacy-enhanced player only when you press play.</p>`,
+        .join('')}</tbody></table><h2 class="h2">Rules we follow</h2><ol class="ssr-steps"><li>Every numbered point on a case page links to at least one source. Court orders, CAG audits, answers in Parliament and official data come first.</li><li>News reports come from named outlets with documents or on-record sources. Retracted stories are never used.</li><li>An allegation is labelled as one, and the person or party making it is named.</li><li>Every case carries the government's or the accused's own defence, in their words where possible.</li><li>Sequences are shown as sequences. A raid followed by a donation is a pair of dated facts; we do not claim a bribe unless a court or agency has said so.</li></ol><h2 class="h2">Claims we checked and did not publish</h2><p>${nf(isFalse.length)} claims turned out to be false and ${nf(dropped.length)} could not be confirmed from a source we could open. None of them appears on this site as fact.</p><h2 class="h2">Found a mistake?</h2><p>${ext(S.ISSUES_URL, 'Open an issue on GitHub')} with the case and the source that shows we got it wrong. Corrections are made in public.</p><h2 class="h2">Your privacy</h2><p>${esc(S.PRIVACY_NOTE)}</p>`,
     ),
   });
 }
@@ -496,8 +567,10 @@ fs.writeFileSync(
 const strip = ({ origId, agent, ...rest }) => rest;
 fs.writeFileSync(
   path.join(DATA_DIR, 'cases.json'),
-  JSON.stringify({ name: 'CJP Archive', url: `${SITE}/`, source: REPO, generatedAt: atlas.generatedAt, stats, chapters: M.CHAPTERS, cases: CASES.map(strip), entities: atlas.entities.filter((e) => e.caseIds.length), links: atlas.links, threads: atlas.threads }),
+  JSON.stringify({ name: 'CJP Archive', url: `${SITE}/`, source: REPO, license: 'CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Credit: CJP Archive, cjparchive.site', generatedAt: atlas.generatedAt, stats, chapters: M.CHAPTERS, cases: CASES.map(strip), entities: atlas.entities.filter((e) => e.caseIds.length), links: atlas.links, threads: atlas.threads }),
 );
+// Tiny summary for README badges (shields.io dynamic JSON) and anyone who wants the headline counts.
+fs.writeFileSync(path.join(DATA_DIR, 'stats.json'), JSON.stringify({ cases: stats.cases, sources: stats.sources, primarySources: stats.primarySources, charts: ALL_CHARTS.length, updated: atlas.generatedAt.slice(0, 10), license: 'CC BY 4.0', url: `${SITE}/data/` }) + '\n');
 const sizeOf = (f) => {
   const b = fs.statSync(path.join(DATA_DIR, f)).size;
   return b > 1e6 ? `${(b / 1e6).toFixed(1)} MB` : `${Math.max(1, Math.round(b / 1e3))} KB`;
@@ -516,6 +589,7 @@ const sizeOf = (f) => {
     creator: { '@id': ORG_ID },
     publisher: { '@id': ORG_ID },
     isAccessibleForFree: true,
+    license: DATA_LICENSE,
     inLanguage: 'en',
     temporalCoverage: '2014-01-01/2026-12-31',
     spatialCoverage: { '@type': 'Place', name: 'India' },
@@ -534,7 +608,7 @@ const sizeOf = (f) => {
     dek: `All ${nf(stats.cases)} cases and ${nf(stats.sources)} sources in files any spreadsheet or script can read. Check our work, build on it, or host a copy.`,
     inner:
       section(`<table class="ssr-table"><tbody>${DATA_FILES.map((f) => `<tr><td><a class="mono" href="/data/${f.file}" download>${esc(f.file)}</a><br><span class="mono muted">${sizeOf(f.file)}</span></td><td><b>${esc(f.what)}.</b> ${esc(f.detail)}</td></tr>`).join('')}</tbody></table><p class="muted">The raw case files are in the ${ext(`${REPO}/tree/main/research/cases`, 'GitHub repository')}, with the full history of every correction.</p>`) +
-      section(`<h2 class="h2">Using it</h2><p>Cite it as <em>CJP Archive, cjparchive.site</em>, with the date you downloaded it. The data changes when we correct something, and the commit history on GitHub shows each change. A raid followed by a donation is two dated facts, not proof of a bribe: keep the evidence label and the official response next to any claim you reuse.</p>`, true),
+      section(`<h2 class="h2">Using it</h2><p>The data and text are free to reuse under ${ext('https://creativecommons.org/licenses/by/4.0/', 'CC BY 4.0')}: credit CJP Archive and link to cjparchive.site. The code is MIT-licensed. Cite it as <em>CJP Archive, cjparchive.site</em>, with the date you downloaded it. The data changes when we correct something, and the commit history on GitHub shows each change. A raid followed by a donation is two dated facts, not proof of a bribe: keep the evidence label and the official response next to any claim you reuse.</p>`, true),
     extraLd: [dataset],
   });
 }

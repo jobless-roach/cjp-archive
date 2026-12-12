@@ -865,6 +865,7 @@ input[type='checkbox'] { width: 18px; height: 18px; accent-color: var(--red); }
 .ssr-nav a { font-family: var(--f-ui); font-weight: 600; font-size: 14px; text-decoration: none; padding: 8px 10px; color: #e9e2d3; border-bottom: 2px solid transparent; }
 .ssr-nav a:hover { color: #fff; border-bottom-color: var(--hi); }
 .ssr-nav::-webkit-scrollbar { display: none; }
+.ssr-gh { margin-left: auto; }
 .ssr-crumbs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; font-family: var(--f-ui); font-size: 14px; color: var(--muted); }
 .ssr-crumbs a { color: var(--muted); }
 .ssr-h1 { font-family: var(--f-head); font-weight: 700; font-size: clamp(32px, 5vw, 56px); line-height: 1.06; letter-spacing: -.01em; margin: 8px 0 14px; max-width: 26ch; overflow-wrap: break-word; }
@@ -903,3 +904,27 @@ input[type='checkbox'] { width: 18px; height: 18px; accent-color: var(--red); }
 .ssr-foot .foot-k { margin-top: 12px; }
 .ssr-foot .foot-k:first-child { margin-top: 0; }
 .foot .brand { margin-bottom: 4px; }
+
+/* ---------- quick answers (src/components/Questions.tsx, static copy in scripts/prerender.mjs) ---------- */
+.qa-sec .h2 { margin: 6px 0 8px; }
+.qa-list { display: grid; gap: 0; margin-top: 18px; }
+.qa { padding: 22px 0; border-top: 1px solid var(--rule); }
+.qa:last-child { border-bottom: 1px solid var(--rule); }
+.qa .h3 { margin: 0 0 8px; }
+.qa p { margin: 0; font-size: 18px; line-height: 1.55; }
+.qa .qa-more { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 10px; font-family: var(--f-ui); font-size: 14px; font-weight: 600; }
+.qa .qa-more a { color: var(--ink); }
+.qa .qa-src { color: var(--muted) !important; font-weight: 500; }
+
+/* ---------- one chart on its own page ---------- */
+.chart-head .crumbs { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 14px; color: var(--muted); }
+.chart-head .crumbs a { color: var(--muted); }
+.chart-head .h1 { margin-top: 6px; }
+.chart-solo > * { max-width: 860px; }
+.chart-case { display: grid; gap: 4px; margin: 28px 0 0; padding: 18px 20px; background: var(--card); border-left: 4px solid var(--red); }
+.chart-case a { font-family: var(--f-head); font-weight: 700; font-size: 20px; color: var(--ink); }
+.chart-more { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; }
+.chart-more a { display: grid; gap: 6px; height: 100%; padding: 16px 18px; background: var(--paper); border: 1px solid var(--rule); border-radius: 6px; text-decoration: none; color: var(--ink); }
+.chart-more a:hover { border-color: var(--ink); }
+.chart-more b { font-family: var(--f-head); font-size: 18px; line-height: 1.2; }
+.chart-more span { font-size: 15px; color: var(--ink-2); }

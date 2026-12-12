@@ -393,7 +393,7 @@ export function ChartBody({ chart }: { chart: Chart }) {
   }
 }
 
-export function ChartCard({ chart, extra }: { chart: Chart; extra?: ReactNode }) {
+export function ChartCard({ chart, extra, permalink = true }: { chart: Chart; extra?: ReactNode; permalink?: boolean }) {
   const [table, setTable] = useState(false);
   const [ref, seen] = useSeen<HTMLElement>();
   return (
@@ -421,6 +421,7 @@ export function ChartCard({ chart, extra }: { chart: Chart; extra?: ReactNode })
         <span className="ch-actions">
           <button className="chip" onClick={() => setTable((v) => !v)}>{table ? 'Show chart' : 'Show the numbers'}</button>
           {chart.caseId && <a className="chip" href={href.case(chart.caseId)}>Read the case</a>}
+          {permalink && <a className="chip" href={href.numbers(chart.id)} title="This chart on its own page, to link or share">Link to this chart</a>}
         </span>
       </figcaption>
     </figure>

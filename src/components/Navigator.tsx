@@ -326,7 +326,7 @@ function searchAll(q: string): Hit[] {
     out.push({ key: `c-${c.id}`, group: 'Case', title: c.headline, sub: CHAPTER_BY_ID[c.chapter]?.title, to: href.case(c.id) });
   }
   for (const ch of CHARTS.filter((c) => has(`${c.title} ${c.kicker || ''}`)).slice(0, 4)) {
-    out.push({ key: `ch-${ch.id}`, group: 'Chart', title: ch.title, sub: ch.kicker, to: ch.id === 'cag-reports-filed-per-year' ? `${href.numbers()}?at=cag` : `${href.numbers()}?at=chart-${ch.id}` });
+    out.push({ key: `ch-${ch.id}`, group: 'Chart', title: ch.title, sub: ch.kicker, to: href.numbers(ch.id) });
   }
   for (const x of (OVERPAID as { id: string; item: string; headline: string; where: string }[]).filter((o) => has(`${o.item} ${o.headline} ${o.where}`)).slice(0, 4)) {
     out.push({ key: `o-${x.id}`, group: 'Mehenga Mart', title: x.headline, sub: `${x.item} · ${x.where}`, to: `${href.overpaid()}?at=op-${x.id}`, color: LINE_BY_ID.money.color });

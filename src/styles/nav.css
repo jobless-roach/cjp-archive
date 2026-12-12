@@ -46,6 +46,23 @@
 .mega-chev { transition: transform .2s; opacity: .7; }
 .mega.open .mega-chev { transform: rotate(180deg); }
 
+/* GitHub: outlined so it reads as secondary to the Index button, but always on screen. */
+.gh-btn {
+  display: inline-flex; align-items: center; gap: 8px; height: 38px; padding: 0 12px; flex-shrink: 0;
+  font-family: var(--f-ui); font-weight: 700; font-size: 14px; line-height: 1; color: #f1ebdf; text-decoration: none;
+  border: 1.5px solid #5a5048; border-radius: 4px; transition: border-color .15s, background .15s, color .15s;
+}
+.gh-btn:hover { border-color: var(--hi); background: #26211d; color: #fff; }
+.gh-btn svg { flex-shrink: 0; }
+.gh-star {
+  display: inline-flex; align-items: center; gap: 4px; margin-left: 2px; padding-left: 9px; height: 20px;
+  border-left: 1px solid #5a5048; color: var(--hi); font-weight: 700;
+}
+.gh-btn:hover .gh-star { border-left-color: var(--hi); }
+@media (max-width: 1180px) { .gh-star { display: none; } }
+@media (max-width: 600px) { .gh-txt { display: none; } .gh-btn { padding: 0 10px; } }
+@media (max-width: 359px) { .gh-btn { display: none; } }
+
 .index-btn {
   margin-left: auto; display: inline-flex; align-items: center; gap: 10px; height: 38px; padding: 0 8px 0 12px;
   background: var(--paper); color: var(--ink); border: 0; border-radius: 4px; font-family: var(--f-ui); font-weight: 700; font-size: 14.5px; line-height: 1;

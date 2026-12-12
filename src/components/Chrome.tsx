@@ -1,12 +1,12 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { ChevronDown, Play, Search } from 'lucide-react';
+import { ChevronDown, Play, Search, Star } from 'lucide-react';
 import { atlas, CASES, casesInChapter } from '../data/atlas';
 import { CHAPTER_BY_ID } from '../data/meta';
 import type { ChapterId } from '../types/atlas';
 import { href, type Route } from '../lib/router';
 import { LINE_BY_ID, type LineId } from '../lib/sitemap';
 import { currentStation, IndexOverlay, ScrollProgress, useShortcuts, useTrail } from './Navigator';
-import { Logo } from './Logo';
+import { GitHubMark, Logo } from './Logo';
 import { ISSUES_URL, REPO_URL, TAGLINE } from '../lib/site';
 
 interface NavItem {
@@ -120,6 +120,19 @@ function Investigations({ route, folded }: { route: Route; folded: NavItem[] }) 
   );
 }
 
+/** Always-visible link to the code and data. Stars and forks are how the repo gets found on GitHub. */
+export function GitHubButton({ className = '' }: { className?: string }) {
+  return (
+    <a className={`gh-btn ${className}`} href={REPO_URL} target="_blank" rel="noopener" aria-label="Open source: the code and data on GitHub">
+      <GitHubMark size={17} />
+      <span className="gh-txt">GitHub</span>
+      <span className="gh-star">
+        <Star size={12} strokeWidth={2.5} /> Star
+      </span>
+    </a>
+  );
+}
+
 export function Masthead({ route }: { route: Route }) {
   const [indexOpen, setIndexOpen] = useState(false);
   const openIndex = useCallback(() => setIndexOpen(true), []);
@@ -188,6 +201,7 @@ export function Masthead({ route }: { route: Route }) {
             ))}
             <Investigations route={route} folded={folded} />
           </nav>
+          <GitHubButton />
           <button className="index-btn" onClick={openIndex} aria-label="Open the index: map of the site and search">
             <span className="index-ico" aria-hidden style={{ ['--lc' as string]: hereLine?.color || 'var(--red)' }}>
               <i />

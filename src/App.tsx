@@ -7,7 +7,7 @@ import { AllCases, ChapterPage, DataPage, MethodPage, MoneyPage, TimelinePage, T
 import { metaFor } from './lib/pages';
 import { SITE_URL } from './lib/site';
 import { ConnectionsPage, PersonPage } from './components/People';
-import { NumbersPage } from './components/Numbers';
+import { ChartPage, NumbersPage } from './components/Numbers';
 import { WorsePage } from './components/Fair';
 import { OverpaidPage } from './components/Overpaid';
 import { NextStop, PageRail } from './components/Navigator';
@@ -96,7 +96,7 @@ export default function App() {
       page = <MethodPage />;
       break;
     case 'numbers':
-      page = <NumbersPage />;
+      page = route.chart ? <ChartPage key={route.chart} id={route.chart} /> : <NumbersPage />;
       break;
     case 'overpaid':
       page = <OverpaidPage key={route.focus || 'all'} focus={route.focus} />;

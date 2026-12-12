@@ -1,5 +1,9 @@
 {
-  "name": "godi-investigative-atlas",
+  "name": "cjp-archive",
+  "description": "CJP Archive: an open, sourced archive of corruption, agency misuse, electoral bonds and press freedom in India, 2014-2026",
+  "license": "MIT",
+  "homepage": "https://cjparchive.site",
+  "repository": "github:jobless-roach/cjp-archive",
   "private": true,
   "version": "0.1.0",
   "type": "module",

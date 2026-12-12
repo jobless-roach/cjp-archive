@@ -11,7 +11,7 @@ export type Route =
   | { name: 'timeline'; year?: string }
   | { name: 'tv' }
   | { name: 'method' }
-  | { name: 'numbers' }
+  | { name: 'numbers'; chart?: string }
   | { name: 'overpaid'; focus?: string }
   | { name: 'all' }
   | { name: 'data' }
@@ -52,7 +52,7 @@ export function parsePath(input: string): Route {
     case 'method':
       return { name: 'method' };
     case 'numbers':
-      return { name: 'numbers' };
+      return parts[1] ? { name: 'numbers', chart: parts[1] } : { name: 'numbers' };
     case 'overpaid':
     case 'mehenga-mart':
       return { name: 'overpaid', focus: parts[1] };
@@ -92,7 +92,7 @@ export const href = {
   timeline: (year?: string | number) => `/timeline/${year ? `${seg(year)}/` : ''}`,
   tv: () => '/godi-media/',
   method: () => '/method/',
-  numbers: () => '/numbers/',
+  numbers: (chart?: string) => `/numbers/${chart ? `${seg(chart)}/` : ''}`,
   overpaid: (focus?: string) => `/mehenga-mart/${focus ? `${seg(focus)}/` : ''}`,
   all: () => '/cases/',
   data: () => '/data/',
@@ -122,7 +122,7 @@ export function pathOf(r: Route): string {
     case 'method':
       return href.method();
     case 'numbers':
-      return href.numbers();
+      return href.numbers(r.chart);
     case 'overpaid':
       return href.overpaid(r.focus);
     case 'all':

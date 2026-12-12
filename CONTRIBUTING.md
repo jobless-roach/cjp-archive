@@ -28,4 +28,8 @@ Open a pull request with the source for each change in its description.
 
 ## Conduct
 
-Argue with the evidence, not the person. No personal attacks, no private individuals' details, no doxxing. Posts that break this are removed.
+Argue with the evidence, not the person. No personal attacks, no private individuals' details, no doxxing. See [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+
+## License
+
+By contributing you agree that your data and text are published under [CC BY 4.0](LICENSE-DATA) and your code under the [MIT license](LICENSE).

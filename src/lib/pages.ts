@@ -1,9 +1,10 @@
-import { atlas, CASE_BY_ID, CASES, casesInChapter, CHARTS, ENTITY_BY_ID, washRows } from '../data/atlas';
+import { atlas, CASE_BY_ID, CASES, casesInChapter, CHARTS, derivedCharts, ENTITY_BY_ID, washRows } from '../data/atlas';
 import { CHAPTER_BY_ID, EVIDENCE_META } from '../data/meta';
 import { CIRCUS } from '../data/circus';
 import overpaid from '../data/overpaid.json';
 import { pathOf, type Route } from './router';
 import { TAGLINE } from './site';
+import { CHAPTER_SEO, chartName } from './seo';
 
 /**
  * Title and description of every page. The app sets them on navigation and
@@ -25,7 +26,7 @@ export interface PageMeta {
 const brand = (t: string) => `${t} | ${SITE_NAME}`;
 const clip = (t: string, n = 300) => (t.length <= n ? t : `${t.slice(0, n - 1).replace(/\s+\S*$/, '')}…`);
 
-export const HOME_TITLE = `${SITE_NAME}: ${TAGLINE} The record on BJP rule, 2014–2026`;
+export const HOME_TITLE = `${SITE_NAME}: ${TAGLINE} Corruption, agencies and cover-ups under BJP rule, 2014–2026`;
 
 type Fixed = Exclude<Route['name'], 'case' | 'chapter' | 'person'>;
 
@@ -37,28 +38,28 @@ const FIXED: Record<Fixed, () => { name: string; title: string; description: str
   }),
   'washing-machine': () => ({
     name: 'The washing machine',
-    title: brand(`The washing machine: ${washRows().length} leaders who joined the BJP, and their cases`),
-    description: 'Leaders accused of corruption, often by the BJP itself, who then joined the BJP or an ally. Each one on the same timeline: the accusation, the switch, the relief. Every date sourced.',
+    title: brand(`BJP washing machine: ${washRows().length} leaders who joined the BJP after corruption cases`),
+    description: `The BJP washing machine, leader by leader: ${washRows().length} politicians accused of corruption, often by the BJP itself, who then joined the BJP or an ally. When they were accused, when they switched, and what happened to the ED, CBI or court case next. Every date sourced.`,
   }),
   money: () => ({
     name: 'The money heist: electoral bonds',
-    title: brand('Electoral bonds: raided, then donated. The money heist, company by company'),
-    description: "Where the secret electoral bond money went, and the companies that paid soon after an ED, CBI or tax raid. Built on the bond data SBI published on the Supreme Court's orders in 2024.",
+    title: brand('Electoral bonds data: party-wise totals and the companies that paid after raids'),
+    description: "Electoral bonds, party-wise and company by company: how much the BJP and every other party cashed, the top buyers, and the firms that bought bonds while facing ED, CBI or tax action. Built on the bond data SBI published on the Supreme Court's orders in 2024.",
   }),
   overpaid: () => ({
     name: 'Mehenga Mart',
-    title: brand(`Mehenga Mart: ${overpaid.length} receipts where public money paid far above a fair price`),
+    title: brand(`Mehenga Mart: ${overpaid.length} overpriced government purchases, receipt by receipt`),
     description: `Mehenga Mart: ${overpaid.length} receipts where public money bought bins, lights, medicines, roads and jets far above a fair price. Each names what was paid, the benchmark, and where both numbers come from.`,
   }),
   numbers: () => ({
     name: 'Modi-fied: India in numbers',
-    title: brand(`Modi-fied: India in numbers, ${CHARTS.length} charts from the official record`),
+    title: brand(`India since 2014 in numbers: ED convictions, bank write-offs, press freedom and ${CHARTS.length - 3} more charts`),
     description: `Modi-fied: what twelve years did to the numbers, in ${CHARTS.length} charts. Bank write-offs, CAG reports per year, ED convictions, press freedom and more, each from Parliament answers, audits, court filings or official data.`,
   }),
   tv: () => ({
     name: 'GODI media',
-    title: brand('GODI media: what TV said, and what the record shows'),
-    description: `What prime-time TV said, set against the court order, fact-check or official record that contradicts it. Plus the circus: ${CIRCUS.length} moments Indian TV aired when nobody checked.`,
+    title: brand('GODI media: what it means, the channels, and what TV said against the record'),
+    description: `What godi media means, which channels turn up most in the record, and what prime-time TV said set against the court order, fact-check or official record that contradicts it. Plus the circus: ${CIRCUS.length} moments Indian TV aired when nobody checked.`,
   }),
   method: () => ({
     name: 'How we check',
@@ -67,17 +68,17 @@ const FIXED: Record<Fixed, () => { name: string; title: string; description: str
   }),
   all: () => ({
     name: 'All cases',
-    title: brand(`All ${nf(s.cases)} cases: corruption, agencies, electoral bonds and cover-ups, 2014–2026`),
+    title: brand(`All ${nf(s.cases)} cases: corruption, scams and cover-ups under BJP rule, 2014–2026`),
     description: `All ${nf(s.cases)} cases in the archive, from the washing machine and electoral bonds to CAG audits, collapses, press freedom and cover-ups. Sort by evidence strength, date or money involved.`,
   }),
   data: () => ({
     name: 'Download the data',
-    title: brand(`Download the data: ${nf(s.cases)} cases and ${nf(s.sources)} sources as JSON and CSV`),
+    title: brand(`India corruption dataset: ${nf(s.cases)} cases and ${nf(s.sources)} sources, free CSV and JSON download`),
     description: `The CJP Archive dataset: ${nf(s.cases)} cases and ${nf(s.sources)} sources as JSON and CSV, with evidence labels, outcomes, dates, people and a link to every source document. Free to check, copy and reuse.`,
   }),
   timeline: () => ({
     name: 'Year by year',
-    title: brand('Year by year: every case on the calendar, 2014–2026'),
+    title: brand('Modi government timeline, 2014–2026: every case year by year'),
     description: 'Every case in the archive on one calendar, 2014 to 2026: raids, party switches, donations, verdicts and cover-ups, year by year.',
   }),
   connections: () => ({
@@ -109,7 +110,8 @@ export function metaFor(route: Route): PageMeta {
       const ch = CHAPTER_BY_ID[route.id as keyof typeof CHAPTER_BY_ID];
       if (!ch) break;
       const n = casesInChapter(ch.id).length;
-      return { path, name: ch.title, title: brand(`${ch.title}: ${n} cases. ${ch.kicker}`), description: clip(`${ch.line} ${n} case files, each with its sources, the official response and how it ended.`) };
+      const lead = CHAPTER_SEO[ch.id] || `${ch.title}: ${ch.kicker}`;
+      return { path, name: ch.title, title: brand(`${lead} (${n} cases)`), description: clip(`${ch.title}. ${ch.line} ${n} case files, each with its sources, the official response and how it ended.`) };
     }
     case 'person': {
       const e = ENTITY_BY_ID[route.id];
@@ -123,6 +125,15 @@ export function metaFor(route: Route): PageMeta {
         description: clip(`${e.name}. ${e.role} ${first}`),
       };
     }
+    case 'numbers':
+      if (route.chart) {
+        const c = [...CHARTS, ...derivedCharts()].find((x) => x.id === route.chart);
+        if (!c) break;
+        const name = chartName(c);
+        const outlets = [...new Set(c.sources.map((x) => x.outlet).filter(Boolean))].slice(0, 3).join(', ');
+        return { path, name, title: brand(name === c.title ? c.title : `${name}: ${c.title}`), description: clip(`${c.title} ${c.explain}${outlets ? ` Source: ${outlets}.` : ''}`, 300) };
+      }
+      break;
     case 'timeline':
       if (route.year) {
         const n = CASES.filter((c) => String(c.year) === route.year).length;

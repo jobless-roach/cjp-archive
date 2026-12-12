@@ -1,7 +1,10 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { ExternalLink } from 'lucide-react';
-import { CHARTS, derivedCharts } from '../data/atlas';
-import { CHAPTERS } from '../data/meta';
+import { CASE_BY_ID, CHARTS, derivedCharts } from '../data/atlas';
+import { CHAPTER_BY_ID, CHAPTERS } from '../data/meta';
+import { chartName } from '../lib/seo';
+import { questionsFor } from '../lib/questions';
+import { Questions } from './Questions';
 import { href } from '../lib/router';
 import { ChartCard } from './Charts';
 import { SectionHead } from './ui';
@@ -264,6 +267,66 @@ export function NumbersPage() {
           </div>
         </div>
       </section>
+      <Questions items={questionsFor('numbers')} tint={false} />
+    </main>
+  );
+}
+
+/** One chart on its own page (/numbers/<id>/), so it can be found, linked and shared by itself. */
+export function ChartPage({ id }: { id: string }) {
+  const all = useMemo(() => [...CHARTS, ...derivedCharts()], []);
+  const chart = all.find((c) => c.id === id);
+  if (!chart) return <NumbersPage />;
+  const ch = chart.chapter ? CHAPTER_BY_ID[chart.chapter] : undefined;
+  const name = chartName(chart);
+  const cf = chart.caseId ? CASE_BY_ID[chart.caseId] : undefined;
+  const more = all.filter((c) => c.id !== chart.id && c.chapter === chart.chapter).slice(0, 6);
+  return (
+    <main>
+      <header className="chap-head chart-head">
+        <div className="wrap">
+          <nav className="crumbs mono" aria-label="Breadcrumb">
+            <a href={href.numbers()}>Modi-fied: all the numbers</a>
+            {ch && (
+              <>
+                {' / '}
+                <a href={href.chapter(ch.id)}>{ch.title}</a>
+              </>
+            )}
+          </nav>
+          <span className="kicker">{chart.kicker && chart.kicker !== name ? chart.kicker : 'India in numbers'}</span>
+          <h1 className="h1" style={{ maxWidth: '24ch' }}>{name}</h1>
+        </div>
+      </header>
+      <section className="section">
+        <div className="wrap chart-solo">
+          <ChartCard chart={{ ...chart, kicker: undefined }} permalink={false} />
+          {cf && (
+            <p className="chart-case">
+              <span className="kicker">The case file</span>
+              <a href={href.case(cf.id)}>{cf.headline}</a>
+              <span className="muted">{cf.dek}</span>
+            </p>
+          )}
+        </div>
+      </section>
+      {more.length > 0 && (
+        <section className="section tint">
+          <div className="wrap">
+            <SectionHead title={ch ? `More on ${ch.title.toLowerCase().startsWith('the ') ? ch.title.slice(4) : ch.title}` : 'More charts'} action={<a className="btn small ghost" href={href.numbers()}>All {all.length} charts</a>} />
+            <ul className="chart-more">
+              {more.map((c) => (
+                <li key={c.id}>
+                  <a href={href.numbers(c.id)}>
+                    <b>{chartName(c)}</b>
+                    <span>{c.title}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
     </main>
   );
 }
