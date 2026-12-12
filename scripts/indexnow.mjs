@@ -31,7 +31,8 @@ if (!keyRes?.ok || (await keyRes.text()).trim() !== KEY) {
 
 for (let i = 0; i < urls.length; i += 10000) {
   const urlList = urls.slice(i, i + 10000);
-  const res = await fetch('https://api.indexnow.org/indexnow', {
+  // Bing's endpoint: IndexNow engines share submissions with each other. (api.indexnow.org answered 403 on 2026-12-12 while Bing and Yandex accepted.)
+  const res = await fetch('https://www.bing.com/indexnow', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json; charset=utf-8' },
     body: JSON.stringify({ host: new URL(SITE).host, key: KEY, keyLocation: `${SITE}/${KEY}.txt`, urlList }),
