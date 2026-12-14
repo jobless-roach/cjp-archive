@@ -8,6 +8,34 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
   Cross-Origin-Opener-Policy: same-origin
 
+  Link: </llms.txt>; rel="describedby"; type="text/plain", </sitemap.xml>; rel="sitemap"; type="application/xml"
+
+# Every page has a Markdown copy at index.md (scripts/prerender.mjs). Agents that send Accept: text/markdown get it
+# on the page's own address through a Cloudflare URL Rewrite Rule, hence Vary: Accept.
+/
+  Link: </index.md>; rel="alternate"; type="text/markdown"
+  Vary: Accept
+/:a/
+  Link: </:a/index.md>; rel="alternate"; type="text/markdown"
+  Vary: Accept
+/:a/:b/
+  Link: </:a/:b/index.md>; rel="alternate"; type="text/markdown"
+  Vary: Accept
+
+# The Markdown copies point search engines at the web page as the one to index.
+/index.md
+  Link: <https://cjparchive.site/>; rel="canonical"
+  Content-Signal: search=yes, ai-input=yes, ai-train=yes
+  Vary: Accept
+/:a/index.md
+  Link: <https://cjparchive.site/:a/>; rel="canonical"
+  Content-Signal: search=yes, ai-input=yes, ai-train=yes
+  Vary: Accept
+/:a/:b/index.md
+  Link: <https://cjparchive.site/:a/:b/>; rel="canonical"
+  Content-Signal: search=yes, ai-input=yes, ai-train=yes
+  Vary: Accept
+
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
 

@@ -14,7 +14,8 @@
     "typecheck": "tsc --noEmit",
     "data": "node scripts/build-atlas.mjs",
     "deploy": "npm run build && npx wrangler deploy && node scripts/indexnow.mjs",
-    "ping": "node scripts/indexnow.mjs"
+    "ping": "node scripts/indexnow.mjs",
+    "check:bots": "node scripts/check-bots.mjs"
   },
   "dependencies": {
     "@fontsource-variable/newsreader": "^5.3.1",
@@ -41,6 +42,7 @@
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^4.3.4",
+    "node-html-markdown": "^2.0.0",
     "typescript": "^5.7.2",
     "vite": "^6.0.5"
   }

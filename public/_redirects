@@ -1,0 +1,18 @@
+# Cloudflare Workers static assets. Any address not listed here and not a file gets dist/404.html with a 404 status.
+
+# Old section names, from before the path URLs.
+/money/  /electoral-bonds/  301
+/tv/  /godi-media/  301
+/overpaid/  /mehenga-mart/  301
+/overpaid/:focus/  /mehenga-mart/:focus/  301
+/all/  /cases/  301
+/worse/  /what-got-worse/  301
+/case/  /cases/  301
+/person/  /connections/  301
+/chapter/  /  301
+
+# Addresses the app makes inside a section (a story slide, a highlighted name or receipt) have no static copy
+# of their own: serve the section page and let the app open the right spot. Their canonical is the section.
+/story/:slide/  /story/  200
+/connections/:focus/  /connections/  200
+/mehenga-mart/:focus/  /mehenga-mart/  200

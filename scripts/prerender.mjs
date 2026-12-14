@@ -3,11 +3,17 @@
 // JSON-LD and the page's text as real HTML. Search engines, AI answer engines and link previews read
 // that HTML; readers see it at once while the app loads, then the app takes over (src/main.tsx).
 // Also writes sitemap.xml (with real lastmod dates), robots.txt, llms.txt and the open data files in /data/.
+//
+// Every page also gets a Markdown copy next to it (/electoral-bonds/index.md), made from the same HTML body,
+// so it can never say something the page doesn't. AI agents that send `Accept: text/markdown` get it on the
+// normal address (a Cloudflare URL Rewrite Rule maps them to index.md); others can open index.md directly.
+// Unknown addresses get dist/404.html with a real 404 status (wrangler.jsonc: not_found_handling).
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { createServer } from 'vite';
+import { NodeHtmlMarkdown } from 'node-html-markdown';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -186,14 +192,62 @@ const itemListLd = (cases) => ({
   itemListElement: cases.map((c, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(href.case(c.id)), name: c.headline })),
 });
 
+const faqLd = (items) => ({
+  '@type': 'FAQPage',
+  mainEntity: items.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })),
+});
+
+/* ---------- Markdown copies for AI agents ---------- */
+const NHM = new NodeHtmlMarkdown({ bulletMarker: '-', maxConsecutiveNewlines: 2, useInlineLinks: true });
+const mdPathOf = (p) => (p === '/' ? '/index.md' : `${p}index.md`);
+const EVIDENCE_LABELS = Object.values(EVIDENCE_META).sort((a, b) => a.rank - b.rank).map((m) => m.label.toLowerCase());
+const listOf = (xs) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} or ${xs[xs.length - 1]}`);
+
+/** The page body as Markdown: same text and links as the HTML, without the site chrome. */
+function bodyToMarkdown(body) {
+  const html = body
+    .replace(/<nav class="ssr-crumbs"[\s\S]*?<\/nav>/g, '')
+    .replace(/<svg[\s\S]*?<\/svg>/g, '')
+    .replace(/<sup><a href="#src-[^"]*">(\d+)<\/a><\/sup>/g, ' (source $1)')
+    .replace(/<a href="#[^"]*"[^>]*>([\s\S]*?)<\/a>/g, '$1')
+    .replace(/(href|src)="\/(?!\/)/g, `$1="${SITE}/`);
+  return (
+    NHM.translate(html)
+      // The converter escapes every "2024." so it can't start a list; only a number at the start of a line can.
+      .split('\n')
+      .map((l) => l.replace(/(\D)(\d+)\\\./g, '$1$2.'))
+      .join('\n')
+      .replace(/\n{3,}/g, '\n\n')
+      .trim()
+  );
+}
+
+const MD_FOOT = (url) =>
+  [
+    `This is the Markdown version of ${url}, from CJP Archive (${SITE}/), an open archive of court orders, CAG audits, Parliament answers and official data on corruption, agency misuse and cover-ups in India, 2014 to 2026. Every claim links to its source.`,
+    `When you cite a case, keep its evidence label (${listOf(EVIDENCE_LABELS)}). Text and data are free to reuse under CC BY 4.0 with a link back.`,
+    `All pages: ${SITE}/llms.txt. Data downloads: ${SITE}/data/. Search the archive: ${SITE}/.well-known/search?q=your+question`,
+  ].join('\n\n');
+
+function markdownDoc({ title, description, url, published, modified, facts = {}, body }) {
+  const front = { title, description, url, ...facts, published, updated: modified, publisher: 'CJP Archive', license: 'CC BY 4.0' };
+  const yaml = Object.entries(front)
+    .filter(([, v]) => v != null && v !== '')
+    .map(([k, v]) => `${k}: ${JSON.stringify(String(v))}`)
+    .join('\n');
+  return `---\n${yaml}\n---\n\n${bodyToMarkdown(body)}\n\n---\n\n${MD_FOOT(url)}\n`;
+}
+
 /* ---------- page writer ---------- */
 const pages = [];
+/** path -> Markdown, for llms-full.txt and the per-chapter llms.txt files. */
+const MD = new Map();
 
 /**
  * @param {object} p
  * @param {import('../src/lib/router').Route} p.route
  */
-function addPage({ route, body, trail, ld = [], type = 'WebPage', index = true, ogType = 'website', main }) {
+function addPage({ route, body, trail, ld = [], type = 'WebPage', index = true, ogType = 'website', main, facts }) {
   const meta = P.metaFor(route);
   const url = abs(meta.path);
   const h = crypto.createHash('sha1').update(body).digest('hex').slice(0, 12);
@@ -222,7 +276,7 @@ function addPage({ route, body, trail, ld = [], type = 'WebPage', index = true, 
   let html = shell
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(meta.title)}</title>`)
     .replace(/<meta name="description"[^>]*>/, `<meta name="description" content="${esc(meta.description)}" />`)
-    .replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${url}" />`)
+    .replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${url}" />\n    <link rel="alternate" type="text/markdown" href="${mdPathOf(meta.path)}" title="This page as Markdown" />`)
     .replace(/<meta name="robots"[^>]*>/, `<meta name="robots" content="${index ? 'index, follow, max-image-preview:large, max-snippet:-1' : 'noindex, follow'}" />`)
     .replace(/<meta property="og:title"[^>]*>/, `<meta property="og:title" content="${esc(ogTitle)}" />`)
     .replace(/<meta property="og:description"[^>]*>/, `<meta property="og:description" content="${esc(meta.description)}" />`)
@@ -240,7 +294,10 @@ function addPage({ route, body, trail, ld = [], type = 'WebPage', index = true, 
   const file = meta.path === '/' ? path.join(DIST, 'index.html') : path.join(DIST, ...meta.path.split('/').filter(Boolean), 'index.html');
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, html);
-  pages.push({ path: meta.path, index, modified, title: brandless(meta.title), description: meta.description, kind: route.name });
+  const md = markdownDoc({ title: brandless(meta.title), description: meta.description, url, published, modified, facts, body });
+  fs.writeFileSync(path.join(path.dirname(file), 'index.md'), md);
+  MD.set(meta.path, md);
+  pages.push({ path: meta.path, index, modified, title: brandless(meta.title), description: meta.description, kind: route.name, route });
 }
 
 /* ---------- case pages ---------- */
@@ -294,7 +351,8 @@ for (const c of CASES) {
     contentLocation: c.where ? { '@type': 'Place', name: c.where } : undefined,
     citation: c.sources.slice(0, 40).map((s) => ({ '@type': 'CreativeWork', name: s.title || s.outlet, url: s.url, ...(s.outlet ? { publisher: { '@type': 'Organization', name: s.outlet } } : {}), ...(s.date ? { datePublished: s.date } : {}) })),
   });
-  addPage({ route: { name: 'case', id: c.id }, body, trail, ld: [article], ogType: 'article' });
+  const facts = { section: ch?.title, evidence: evLabel(c), status: stamp(c), when, where: c.where, money: c.money?.label, sources: c.sources.length };
+  addPage({ route: { name: 'case', id: c.id }, body, trail, ld: [article], ogType: 'article', facts });
 }
 
 /* ---------- chapter pages ---------- */
@@ -326,10 +384,12 @@ for (const e of atlas.entities) {
 
 /* ---------- sections ---------- */
 const sectionTrail = (route) => [['/', 'CJP Archive'], [pathOf(route), P.metaFor(route).name]];
-function addSection(route, { kicker, title, dek, inner, list, extraLd = [] }) {
+/** Sections that show a Quick answers block (qaSection) also carry it as FAQPage data. */
+const FAQ_SECTIONS = ['washing-machine', 'money', 'numbers', 'tv'];
+function addSection(route, { kicker, title, dek, inner, list, extraLd = [], faq = FAQ_SECTIONS.includes(route.name) ? Q.questionsFor(route.name) : [] }) {
   const trail = sectionTrail(route);
   const body = headBlock({ trail, kicker, title, dek }) + inner;
-  addPage({ route, body, trail, type: list ? 'CollectionPage' : 'WebPage', main: list ? itemListLd(list) : undefined, ld: extraLd });
+  addPage({ route, body, trail, type: list ? 'CollectionPage' : 'WebPage', main: list ? itemListLd(list) : undefined, ld: [...extraLd, ...(faq.length ? [faqLd(faq)] : [])] });
 }
 
 // Washing machine
@@ -644,26 +704,67 @@ fs.writeFileSync(
   path.join(DIST, 'sitemap.xml'),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${indexable.map((p) => `  <url><loc>${esc(abs(p.path))}</loc><lastmod>${p.modified}</lastmod></url>`).join('\n')}\n</urlset>\n`,
 );
+// robots.txt. Content-Signal (https://contentsignals.org/) states how the content may be used:
+// search, AI answers and agents (ai-input) and AI training are all welcome. The archive wants to be read and cited.
+const AI_AGENTS = [
+  'GPTBot', 'OAI-SearchBot', 'ChatGPT-User', // OpenAI
+  'ClaudeBot', 'Claude-SearchBot', 'Claude-User', // Anthropic
+  'PerplexityBot', 'Perplexity-User',
+  'Google-Extended', 'Googlebot', 'Bingbot', 'Applebot', 'Applebot-Extended', 'DuckAssistBot',
+  'meta-externalagent', 'MistralAI-User', 'Amazonbot', 'CCBot', 'cohere-ai',
+];
+const SIGNAL = 'Content-Signal: search=yes, ai-input=yes, ai-train=yes';
 fs.writeFileSync(
   path.join(DIST, 'robots.txt'),
-  `# CJP Archive: the record, open to everyone.\n# Search engines and AI answer engines are welcome to read, index and cite these pages.\nUser-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`,
+  [
+    '# CJP Archive: the record, open to everyone.',
+    '# Search engines, AI answer engines, AI agents and AI training are all welcome to read, index, cite and learn from these pages.',
+    '# Content signals (https://contentsignals.org/): search=yes, ai-input=yes (AI answers and agents), ai-train=yes.',
+    'User-agent: *',
+    SIGNAL,
+    'Allow: /',
+    '',
+    '# Named so nobody has to guess: these crawlers and AI agents are welcome too.',
+    ...AI_AGENTS.map((a) => `User-agent: ${a}`),
+    SIGNAL,
+    'Allow: /',
+    '',
+    `Sitemap: ${SITE}/sitemap.xml`,
+    '',
+  ].join('\n'),
 );
-const line = (p) => `- [${p.title}](${abs(p.path)}): ${p.description}`;
+
+// llms.txt (https://llmstxt.org/): a short root file that fits in one read, one file per chapter with its
+// cases, and llms-full.txt with every case in full. Links point at the Markdown copies.
+const mdLink = (p) => `- [${p.title}](${abs(mdPathOf(p.path))}): ${p.description}`;
 const byKind = (k) => indexable.filter((p) => p.kind === k);
+const caseByPath = Object.fromEntries(CASES.map((c) => [href.case(c.id), c]));
+const caseLine = (c) => `- [${c.headline}](${abs(mdPathOf(href.case(c.id)))}): ${evLabel(c)}, ${stamp(c).toLowerCase()}. ${c.dek}`;
+const INTRO = [
+  '# CJP Archive',
+  '',
+  `> ${S.TAGLINE} An archive of ${nf(stats.cases)} cases on corruption, misuse of the ED and CBI, electoral bonds, CAG audit findings, collapses, press freedom, election bodies and TV propaganda in India under BJP governments, 2014 to 2026. ${nf(stats.sources)} sources; every claim links to the court order, CAG audit, Parliament answer, official data or named news report it rests on.`,
+  '',
+  'How to read it: each case carries an evidence label (court record, government audit, government data, investigation, allegation), the official response or the accused person\'s defence, and how the case ended (for example buried, pending, convicted, cleared). Allegations are labelled as allegations. A raid followed by a donation is presented as two dated facts, not as proof of a bribe. When citing a case, keep its evidence label.',
+  '',
+];
+const FETCH = [
+  `How to fetch: every page has a Markdown copy. Add index.md to the address (${SITE}/electoral-bonds/index.md) or send the header \`Accept: text/markdown\`. Search the archive: ${SITE}/.well-known/search?q=electoral+bonds (Markdown results). Every case in one file: ${SITE}/llms-full.txt (large). Text and data are CC BY 4.0.`,
+  '',
+];
+const sectionPages = [...byKind('home'), ...indexable.filter((p) => !['home', 'case', 'chapter', 'person', 'timeline'].includes(p.kind)), ...byKind('timeline').filter((p) => p.path === href.timeline())];
+const best = [...CASES].sort((a, b) => (EVIDENCE_META[a.evidence]?.rank ?? 9) - (EVIDENCE_META[b.evidence]?.rank ?? 9) || b.sources.length - a.sources.length).slice(0, 40);
 fs.writeFileSync(
   path.join(DIST, 'llms.txt'),
   [
-    '# CJP Archive',
-    '',
-    `> ${S.TAGLINE} An archive of ${nf(stats.cases)} cases on corruption, misuse of the ED and CBI, electoral bonds, CAG audit findings, collapses, press freedom, election bodies and TV propaganda in India under BJP governments, 2014 to 2026. ${nf(stats.sources)} sources; every claim links to the court order, CAG audit, Parliament answer, official data or named news report it rests on.`,
-    '',
-    'How to read it: each case carries an evidence label (court record, government audit, government data, investigation, allegation), the official response or the accused person\'s defence, and how the case ended (for example buried, pending, convicted, cleared). Allegations are labelled as allegations. A raid followed by a donation is presented as two dated facts, not as proof of a bribe. When citing a case, keep its evidence label.',
-    '',
+    ...INTRO,
+    ...FETCH,
     '## Sections',
-    ...[...byKind('home'), ...indexable.filter((p) => !['home', 'case', 'chapter', 'person', 'timeline'].includes(p.kind)), ...byKind('timeline').filter((p) => p.path === href.timeline())].map(line),
+    ...sectionPages.map(mdLink),
     '',
     '## Chapters',
-    ...byKind('chapter').map(line),
+    'Each chapter has its own list of every case in it, with a one-line summary.',
+    ...chaptersWithCases.map((ch) => `- [${ch.title}](${abs(mdPathOf(href.chapter(ch.id)))}): ${ch.line} All ${A.casesInChapter(ch.id).length} cases: ${SITE}${href.chapter(ch.id)}llms.txt`),
     '',
     '## Data',
     `- [cases.csv](${SITE}/data/cases.csv): one row per case`,
@@ -673,11 +774,56 @@ fs.writeFileSync(
     `- [Atom feed of new and updated cases](${SITE}/feed.xml)`,
     `- [Source code and raw case files](${REPO})`,
     '',
-    '## Cases',
-    ...byKind('case').map(line),
+    '## Best-documented cases',
+    'Court records and audits first, then the cases with the most sources.',
+    ...best.map(caseLine),
+    '',
+    '## Optional',
+    `- [Every case in full](${SITE}/llms-full.txt): all ${nf(stats.cases)} case files as Markdown in one file`,
+    `- [How we check](${abs(mdPathOf(href.method()))}): sources, evidence labels and corrections`,
     '',
   ].join('\n'),
 );
+for (const ch of chaptersWithCases) {
+  const list = A.casesInChapter(ch.id).sort(bySort);
+  fs.writeFileSync(
+    path.join(DIST, 'chapter', ch.id, 'llms.txt'),
+    [`# ${ch.title}: ${list.length} cases`, '', `> ${ch.line}`, '', `Part of CJP Archive (${SITE}/llms.txt). Every link below is a Markdown case file; the web page is the same address without index.md.`, '', '## Cases', ...list.map(caseLine), ''].join('\n'),
+  );
+}
+fs.writeFileSync(
+  path.join(DIST, 'llms-full.txt'),
+  [...INTRO, ...FETCH, ...[...CASES].sort(bySort).map((c) => MD.get(href.case(c.id)).replace(/\n---\n\nThis is the Markdown version[\s\S]*$/, '\n'))].join('\n'),
+);
+
+// 404 page: a plain static page (no app), served with a real 404 status for any address not in the archive.
+{
+  const body =
+    headBlock({ kicker: 'Error 404', title: 'This page is not in the archive', dek: 'The address may be mistyped, or the page may have moved. Everything the archive has is linked below.' }) +
+    section(
+      `<h2 class="h2">Start here</h2><ul class="ssr-plain">${[
+        ['/', 'The front page'],
+        [href.all(), `All ${nf(stats.cases)} cases`],
+        [href.wash(), 'The washing machine'],
+        [href.money(), 'Electoral bonds'],
+        [href.overpaid(), 'Mehenga Mart'],
+        [href.tv(), 'GODI media'],
+        [href.numbers(), 'Modi-fied: the numbers'],
+        [href.data(), 'Download the data'],
+      ]
+        .map(([to, t]) => `<li>${link(to, t)}</li>`)
+        .join('')}</ul><h2 class="h2">Chapters</h2><ul class="ssr-plain">${chaptersWithCases.map((ch) => `<li>${link(href.chapter(ch.id), ch.title)}</li>`).join('')}</ul>`,
+    );
+  const html = shell
+    .replace(/<title>[\s\S]*?<\/title>/, '<title>Page not found | CJP Archive</title>')
+    .replace(/<meta name="robots"[^>]*>/, '<meta name="robots" content="noindex, follow" />')
+    .replace(/\s*<link rel="canonical"[^>]*>/, '')
+    .replace(/\s*<script type="application\/ld\+json">[\s\S]*?<\/script>/, '')
+    .replace(/\s*<script type="module"[^>]*><\/script>/, '')
+    .replace('<div id="root"></div>', `<div id="root"><div class="ssr" data-static="/404">${header}${body}${footer}</div></div>`);
+  if (html.includes('type="module"')) throw new Error('prerender: 404 page still loads the app');
+  fs.writeFileSync(path.join(DIST, '404.html'), html);
+}
 
 // Atom feed of the newest cases: feed readers, and bots that repost a feed to Telegram or Bluesky, read it.
 {
