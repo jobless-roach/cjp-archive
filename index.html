@@ -1,12 +1,24 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PTHXXTQ3"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+      // Headless scrapers render every page in a fresh 800x600 browser and showed up in GA4 as
+      // hundreds of one-page "users". Skip the tag for anything that looks automated.
+      (function () {
+        var n = navigator, s = screen;
+        var bot = n.webdriver ||
+          /headless|bot|crawl|spider|slurp|lighthouse|pagespeed|preview|phantom|puppeteer|playwright|selenium/i.test(n.userAgent) ||
+          (s.width === 800 && s.height === 600);
+        if (bot) return;
+        gtag('js', new Date());
+        dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+        var t = document.createElement('script');
+        t.async = true;
+        t.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-PTHXXTQ3';
+        document.head.appendChild(t);
+      })();
     </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
