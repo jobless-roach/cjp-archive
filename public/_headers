@@ -8,7 +8,11 @@
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
   Cross-Origin-Opener-Policy: same-origin
 
-  Link: </llms.txt>; rel="describedby"; type="text/plain", </sitemap.xml>; rel="sitemap"; type="application/xml"
+  Link: </llms.txt>; rel="describedby"; type="text/plain", </sitemap.xml>; rel="sitemap"; type="application/xml", </.well-known/api-catalog>; rel="api-catalog"
+
+/.well-known/api-catalog
+  Content-Type: application/linkset+json; profile="https://www.rfc-editor.org/info/rfc9727"
+  Access-Control-Allow-Origin: *
 
 # Every page has a Markdown copy at index.md (scripts/prerender.mjs). Agents that send Accept: text/markdown get it
 # on the page's own address through a Cloudflare URL Rewrite Rule, hence Vary: Accept.
@@ -24,17 +28,30 @@
 
 # The Markdown copies point search engines at the web page as the one to index.
 /index.md
+  Content-Type: text/markdown; charset=utf-8
   Link: <https://cjparchive.site/>; rel="canonical"
   Content-Signal: search=yes, ai-input=yes, ai-train=yes
   Vary: Accept
 /:a/index.md
+  Content-Type: text/markdown; charset=utf-8
   Link: <https://cjparchive.site/:a/>; rel="canonical"
   Content-Signal: search=yes, ai-input=yes, ai-train=yes
   Vary: Accept
 /:a/:b/index.md
+  Content-Type: text/markdown; charset=utf-8
   Link: <https://cjparchive.site/:a/:b/>; rel="canonical"
   Content-Signal: search=yes, ai-input=yes, ai-train=yes
   Vary: Accept
+
+# UTF-8 text: titles carry Hindi, the rupee sign and dashes.
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+/llms-full.txt
+  Content-Type: text/plain; charset=utf-8
+/chapter/:id/llms.txt
+  Content-Type: text/plain; charset=utf-8
+/robots.txt
+  Content-Type: text/plain; charset=utf-8
 
 /assets/*
   Cache-Control: public, max-age=31536000, immutable

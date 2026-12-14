@@ -796,6 +796,27 @@ fs.writeFileSync(
   [...INTRO, ...FETCH, ...[...CASES].sort(bySort).map((c) => MD.get(href.case(c.id)).replace(/\n---\n\nThis is the Markdown version[\s\S]*$/, '\n'))].join('\n'),
 );
 
+// API catalog (RFC 9727): one well-known file that lists what machines can fetch here. The data files,
+// the search endpoint Cloudflare runs for agents, the feed and llms.txt, each with where it is documented.
+{
+  const doc = [{ href: `${REPO}/blob/main/docs/DATA.md`, type: 'text/html', title: 'What the data files hold' }];
+  const lic = [{ href: DATA_LICENSE, title: 'CC BY 4.0' }];
+  const entries = [
+    ...DATA_FILES.map((f) => ({ href: `${SITE}/data/${f.file}`, type: f.file.endsWith('.json') ? 'application/json' : 'text/csv', title: `${f.what}: ${f.detail}`, doc })),
+    { href: `${SITE}/.well-known/search?q={query}`, type: 'text/markdown', title: 'Search the archive. Returns matching passages as Markdown.', doc: [{ href: 'https://developers.cloudflare.com/ai-search/how-to/search-for-agents/', type: 'text/html', title: 'How the search endpoint works' }] },
+    { href: `${SITE}/feed.xml`, type: 'application/atom+xml', title: 'New and updated cases (Atom feed)', doc },
+    { href: `${SITE}/llms.txt`, type: 'text/plain', title: 'Index of every page, with Markdown links, for AI agents', doc },
+  ];
+  const catalog = {
+    linkset: [
+      { anchor: `${SITE}/.well-known/api-catalog`, item: entries.map(({ href: h, type, title }) => ({ href: h, type, title })) },
+      ...entries.map(({ href: h, doc: d }) => ({ anchor: h, 'service-doc': d, license: lic })),
+    ],
+  };
+  fs.mkdirSync(path.join(DIST, '.well-known'), { recursive: true });
+  fs.writeFileSync(path.join(DIST, '.well-known', 'api-catalog'), JSON.stringify(catalog, null, 2) + '\n');
+}
+
 // 404 page: a plain static page (no app), served with a real 404 status for any address not in the archive.
 {
   const body =

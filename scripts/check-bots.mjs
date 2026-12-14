@@ -85,6 +85,8 @@ async function checkSite() {
     const r = await get(p);
     if (r.status !== 200 || !r.text.includes(`data-static="${want}"`)) fail(p, `got ${r.status}, want the ${want} page`);
   }
+  const cat = await get('/.well-known/api-catalog', { ua: UA.agent, accept: 'application/linkset+json' });
+  if (cat.status !== 200 || !cat.type.includes('linkset+json') || !cat.text.includes('"linkset"')) fail('/.well-known/api-catalog', `got ${cat.status} ${cat.type}`);
   const search = await get('/.well-known/search?q=electoral+bonds', { ua: UA.agent, accept: 'text/markdown' });
   if (search.status !== 200) warns.push(`/.well-known/search: ${search.status} (Cloudflare Search for Agents; only on the live site)`);
 }
