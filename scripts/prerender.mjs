@@ -14,6 +14,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { createServer } from 'vite';
 import { NodeHtmlMarkdown } from 'node-html-markdown';
+import { createRenderer, OG_W, OG_H } from './og.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -238,6 +239,32 @@ function markdownDoc({ title, description, url, published, modified, facts = {},
   return `---\n${yaml}\n---\n\n${bodyToMarkdown(body)}\n\n---\n\n${MD_FOOT(url)}\n`;
 }
 
+/* ---------- share cards (scripts/og.mjs) ---------- */
+const OG = createRenderer(ROOT);
+/** Cards to draw once every page is written: { spec, file }. */
+const ogJobs = [];
+const LABEL = { home: 'India, Modi-fied', all: 'All cases', data: 'Open data', method: 'How we check', connections: 'Connections', timeline: 'Year by year', story: 'The story', worse: 'The fair test', tv: 'GODI media', overpaid: 'Mehenga Mart', money: 'Electoral bonds', 'washing-machine': 'Washing machine', numbers: 'The numbers', chapter: 'Chapter', person: 'Person', case: 'Case file' };
+/** Plans the page's card and returns its address. The content hash in the name makes a changed card a new URL. */
+function planCard(pathname, spec) {
+  const key = OG.keyOf(spec).slice(0, 10);
+  const rel = pathname === '/' ? `og/home-${key}.png` : `og/${pathname.split('/').filter(Boolean).join('/')}-${key}.png`;
+  ogJobs.push({ spec, file: path.join(DIST, ...rel.split('/')) });
+  return `${SITE}/${rel}`;
+}
+/** Words for the card's image description (og:image:alt), from the card itself. */
+function cardAlt(spec) {
+  const bits = [spec.kicker || spec.chapter, spec.headline || spec.title, spec.stamp ? `Where it stands: ${spec.stamp}` : '', spec.evidence ? `Evidence: ${spec.evidence.label}` : '', ...(spec.stats || []).map((x) => `${x.value} ${x.label}`)];
+  return `CJP Archive card. ${bits.filter(Boolean).join('. ')}.`.replace(/\.\./g, '.');
+}
+
+/** Cases strongest first (court record, audit, official data...), then by number of sources: what a card lists. */
+const strongest = (list) => [...list].sort((a, b) => (EVIDENCE_META[b.evidence]?.rank || 0) - (EVIDENCE_META[a.evidence]?.rank || 0) || b.sources.length - a.sources.length);
+const outcomeLine = (list) => {
+  const n = {};
+  for (const c of list) n[stamp(c)] = (n[stamp(c)] || 0) + 1;
+  return Object.entries(n).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([k, v]) => `${v} ${k.toLowerCase()}`).join(' · ');
+};
+
 /* ---------- page writer ---------- */
 const pages = [];
 /** path -> Markdown, for llms-full.txt and the per-chapter llms.txt files. */
@@ -247,9 +274,12 @@ const MD = new Map();
  * @param {object} p
  * @param {import('../src/lib/router').Route} p.route
  */
-function addPage({ route, body, trail, ld = [], type = 'WebPage', index = true, ogType = 'website', main, facts }) {
+function addPage({ route, body, trail, ld = [], type = 'WebPage', index = true, ogType = 'website', main, facts, card }) {
   const meta = P.metaFor(route);
   const url = abs(meta.path);
+  const spec = card || { kind: 'page', label: LABEL[route.name] || 'CJP Archive', title: meta.name || brandless(meta.title), dek: meta.description };
+  const image = planCard(meta.path, spec);
+  const imageAlt = cardAlt(spec);
   const h = crypto.createHash('sha1').update(body).digest('hex').slice(0, 12);
   const prev = lastmod[meta.path];
   const published = prev?.published || (route.name === 'case' || route.name === 'home' ? LAUNCH : TODAY);
@@ -268,8 +298,9 @@ function addPage({ route, body, trail, ld = [], type = 'WebPage', index = true, 
     dateModified: modified,
     ...(trail ? { breadcrumb: { '@id': `${url}#breadcrumb` } } : {}),
     ...(main ? { mainEntity: main } : {}),
+    primaryImageOfPage: { '@type': 'ImageObject', url: image, width: OG_W, height: OG_H, caption: imageAlt },
   };
-  const graph = [pageLd, ...(trail ? [breadcrumbLd(url, trail)] : []), ...ld.map((x) => (typeof x === 'function' ? x({ published, modified, url }) : x)), WEBSITE, ORG];
+  const graph = [pageLd, ...(trail ? [breadcrumbLd(url, trail)] : []), ...ld.map((x) => (typeof x === 'function' ? x({ published, modified, url, image }) : x)), WEBSITE, ORG];
   const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
 
   const ogTitle = route.name === 'home' ? meta.title : brandless(meta.title);
@@ -284,6 +315,9 @@ function addPage({ route, body, trail, ld = [], type = 'WebPage', index = true, 
     .replace(/<meta property="og:type"[^>]*>/, `<meta property="og:type" content="${ogType}" />`)
     .replace(/<meta name="twitter:title"[^>]*>/, `<meta name="twitter:title" content="${esc(ogTitle)}" />`)
     .replace(/<meta name="twitter:description"[^>]*>/, `<meta name="twitter:description" content="${esc(meta.description)}" />`)
+    .replace(/<meta property="og:image" [^>]*>/, `<meta property="og:image" content="${image}" />\n    <meta property="og:image:type" content="image/png" />`)
+    .replace(/<meta property="og:image:alt"[^>]*>/, `<meta property="og:image:alt" content="${esc(imageAlt)}" />`)
+    .replace(/<meta name="twitter:image"[^>]*>/, `<meta name="twitter:image" content="${image}" />\n    <meta name="twitter:image:alt" content="${esc(imageAlt)}" />`)
     .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">${jsonld}</script>`)
     .replace('<div id="root"></div>', `<div id="root"><div class="ssr" data-static="${esc(meta.path)}">${header}${body}${footer}</div></div>`);
   if (ogType === 'article') {
@@ -294,10 +328,10 @@ function addPage({ route, body, trail, ld = [], type = 'WebPage', index = true, 
   const file = meta.path === '/' ? path.join(DIST, 'index.html') : path.join(DIST, ...meta.path.split('/').filter(Boolean), 'index.html');
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, html);
-  const md = markdownDoc({ title: brandless(meta.title), description: meta.description, url, published, modified, facts, body });
+  const md = markdownDoc({ title: brandless(meta.title), description: meta.description, url, published, modified, facts: { ...facts, image }, body });
   fs.writeFileSync(path.join(path.dirname(file), 'index.md'), md);
   MD.set(meta.path, md);
-  pages.push({ path: meta.path, index, modified, title: brandless(meta.title), description: meta.description, kind: route.name, route });
+  pages.push({ path: meta.path, index, modified, title: brandless(meta.title), description: meta.description, kind: route.name, route, image });
 }
 
 /* ---------- case pages ---------- */
@@ -333,12 +367,12 @@ for (const c of CASES) {
   if (related.length) inner += `<h2 class="h2">Related cases</h2>${caseList(related)}`;
   body += section(inner);
 
-  const article = ({ published, modified, url }) => ({
+  const article = ({ published, modified, url, image }) => ({
     '@type': 'Article',
     '@id': `${url}#article`,
     headline: c.headline.length > 110 ? `${c.headline.slice(0, 107)}...` : c.headline,
     description: c.dek,
-    image: [`${SITE}/og-card.png`],
+    image: [image],
     datePublished: published,
     dateModified: modified,
     author: { '@id': ORG_ID },
@@ -352,7 +386,8 @@ for (const c of CASES) {
     citation: c.sources.slice(0, 40).map((s) => ({ '@type': 'CreativeWork', name: s.title || s.outlet, url: s.url, ...(s.outlet ? { publisher: { '@type': 'Organization', name: s.outlet } } : {}), ...(s.date ? { datePublished: s.date } : {}) })),
   });
   const facts = { section: ch?.title, evidence: evLabel(c), status: stamp(c), when, where: c.where, money: c.money?.label, sources: c.sources.length };
-  addPage({ route: { name: 'case', id: c.id }, body, trail, ld: [article], ogType: 'article', facts });
+  const card = { kind: 'case', chapter: ch?.title || '', evidence: { label: evLabel(c), rank: EVIDENCE_META[c.evidence]?.rank || 0 }, stamp: stamp(c), tone: OUTCOME_META[c.outcome]?.tone || 'red', headline: c.headline, when, where: c.where || '', money: c.money?.label || '', sources: c.sources.length };
+  addPage({ route: { name: 'case', id: c.id }, body, trail, ld: [article], ogType: 'article', facts, card });
 }
 
 /* ---------- chapter pages ---------- */
@@ -366,7 +401,8 @@ for (const ch of chaptersWithCases) {
   if (charts.length) inner += `<h2 class="h2">In numbers</h2><ul class="ssr-plain">${charts.map((x) => `<li><b>${link(href.numbers(x.id), x.title)}</b> ${esc(x.explain)}</li>`).join('')}</ul><p>${link(href.numbers(), 'All the charts')}</p>`;
   inner += `<h2 class="h2">The ${list.length} case files</h2>${caseList(list)}`;
   const body = headBlock({ trail, kicker: `${ch.kicker}: ${list.length} cases`, title: ch.title, dek: ch.line }) + section(inner);
-  addPage({ route: { name: 'chapter', id: ch.id }, body, trail, type: 'CollectionPage', main: itemListLd(list) });
+  const card = { kind: 'page', label: 'Chapter', kicker: ch.kicker, title: ch.title, dek: ch.line, stats: [{ value: String(list.length), label: list.length === 1 ? 'case file' : 'case files', hot: true }], items: strongest(list).slice(0, 3).map((c) => c.headline), foot: outcomeLine(list) };
+  addPage({ route: { name: 'chapter', id: ch.id }, body, trail, type: 'CollectionPage', main: itemListLd(list), card });
 }
 
 /* ---------- people and organisations ---------- */
@@ -379,17 +415,41 @@ for (const e of atlas.entities) {
   else if (e.party) extra = `<p class="ssr-meta mono">${esc(partyLabel(e.party))}</p>`;
   const body = headBlock({ trail, kicker: e.type === 'person' ? 'Person' : e.type[0].toUpperCase() + e.type.slice(1), title: e.name, dek: e.role, extra }) + section(`<h2 class="h2">In ${list.length} ${list.length === 1 ? 'case' : 'cases'}</h2>${caseList(list)}`);
   const about = { '@type': e.type === 'person' ? 'Person' : 'Organization', name: e.name, description: e.role };
-  addPage({ route: { name: 'person', id: e.id }, body, trail, main: about, index: list.length >= 2 });
+  const partyLine = e.partyHistory?.length ? e.partyHistory.map((p) => `${partyLabel(p.party)} ${String(p.from || '').slice(0, 4)}${p.to ? `-${String(p.to).slice(0, 4)}` : ' onwards'}`).join(' · ') : e.party ? partyLabel(e.party) : '';
+  const card = { kind: 'page', label: e.type === 'person' ? 'Person' : e.type, title: e.name, dek: e.role || '', stats: [{ value: String(list.length), label: list.length === 1 ? 'case in the archive' : 'cases in the archive', hot: true }], items: strongest(list).slice(0, 3).map((c) => c.headline), foot: partyLine || 'Every case dated and sourced' };
+  addPage({ route: { name: 'person', id: e.id }, body, trail, main: about, index: list.length >= 2, card });
 }
 
 /* ---------- sections ---------- */
 const sectionTrail = (route) => [['/', 'CJP Archive'], [pathOf(route), P.metaFor(route).name]];
+/** The numbers on each section's card. Functions, so each runs only when its section is written. */
+const SECTION_STATS = {
+  'washing-machine': () => [{ value: String(A.washRows().length), label: 'leaders accused of corruption who then joined the BJP or an ally', hot: true }],
+  money: () => {
+    const rows = (CHARTS.find((x) => x.id === 'bonds-by-party-2018-2024')?.rows || []);
+    const bjp = rows.find((r) => r.label === 'BJP')?.value;
+    const all = rows.reduce((t, r) => t + (r.value || 0), 0);
+    return bjp ? [{ value: `Rs ${nf(bjp)} cr`, label: 'cashed by the BJP', hot: true }, { value: `Rs ${nf(all)} cr`, label: 'cashed by all parties' }] : [];
+  },
+  overpaid: () => [{ value: String(OVERPAID.length), label: 'receipts, each against a fair price', hot: true }],
+  tv: () => [{ value: String(C.CIRCUS.length), label: 'moments TV aired that nobody checked', hot: true }, { value: String(A.spinCases().length), label: 'TV claims set against the record' }],
+  numbers: () => [{ value: String(ALL_CHARTS.length), label: 'charts, each with its source', hot: true }],
+  all: () => [{ value: nf(stats.cases), label: 'cases' }, { value: nf(stats.byEvidence.court || 0), label: 'rest on a court record', hot: true }, { value: nf(stats.byEvidence.audit || 0), label: 'on a government audit' }, { value: nf(stats.byEvidence['official-data'] || 0), label: "on the government's own data" }],
+  data: () => [{ value: nf(stats.cases), label: 'cases' }, { value: nf(stats.sources), label: 'sources, each linked' }, { value: 'CSV + JSON', label: 'free to reuse, CC BY 4.0', hot: true }],
+  connections: () => [{ value: String(atlas.threads.length), label: 'chains of events, step by step', hot: true }, { value: String(atlas.entities.filter((e) => e.caseIds.length >= 3).length), label: 'names that turn up in 3 or more cases' }],
+  timeline: () => [{ value: String(Object.keys(stats.byYear).filter((y) => stats.byYear[y] > 0).length), label: 'years' }, { value: nf(stats.cases), label: 'cases, each dated', hot: true }],
+  worse: () => [{ value: String(F.FAIR_TESTS.length), label: 'things that got worse, each given a fair test', hot: true }],
+  story: () => [{ value: String(PARTS.length), label: 'short parts', hot: true }, { value: nf(stats.cases), label: 'cases behind it' }],
+  method: () => [{ value: '5', label: 'evidence labels, from court record to allegation', hot: true }, { value: nf(stats.sources), label: 'sources, each linked' }],
+};
+
 /** Sections that show a Quick answers block (qaSection) also carry it as FAQPage data. */
 const FAQ_SECTIONS = ['washing-machine', 'money', 'numbers', 'tv'];
 function addSection(route, { kicker, title, dek, inner, list, extraLd = [], faq = FAQ_SECTIONS.includes(route.name) ? Q.questionsFor(route.name) : [] }) {
   const trail = sectionTrail(route);
   const body = headBlock({ trail, kicker, title, dek }) + inner;
-  addPage({ route, body, trail, type: list ? 'CollectionPage' : 'WebPage', main: list ? itemListLd(list) : undefined, ld: [...extraLd, ...(faq.length ? [faqLd(faq)] : [])] });
+  const card = { kind: 'page', label: LABEL[route.name] || 'CJP Archive', kicker, title, dek, stats: SECTION_STATS[route.name]?.() || [], foot: `${nf(stats.cases)} cases · ${nf(stats.sources)} sources · every claim linked` };
+  addPage({ route, body, trail, type: list ? 'CollectionPage' : 'WebPage', main: list ? itemListLd(list) : undefined, ld: [...extraLd, ...(faq.length ? [faqLd(faq)] : [])], card });
 }
 
 // Washing machine
@@ -486,7 +546,9 @@ function addSection(route, { kicker, title, dek, inner, list, extraLd = [], faq 
       isBasedOn: (x.sources || []).map((s) => s.url),
       includedInDataCatalog: { '@type': 'DataCatalog', name: 'CJP Archive', url: `${SITE}/data/` },
     });
-    addPage({ route, body, trail, ld: [dataset] });
+    const { type: ctype, unit, rows, parts, points, total, part, beforeLabel, afterLabel } = x;
+    const card = { kind: 'chart', kicker: x.kicker && x.kicker !== name ? x.kicker : name, title: x.title, chart: { type: ctype, unit, rows, parts, points, total, part, beforeLabel, afterLabel }, source: x.derivedFrom ? `computed from ${x.derivedFrom.text}` : [x.sources?.[0]?.outlet, x.sources?.length > 1 ? `+${x.sources.length - 1} more` : ''].filter(Boolean).join(' ') };
+    addPage({ route, body, trail, ld: [dataset], card });
   }
 }
 
@@ -558,7 +620,8 @@ const YEARS = Object.keys(stats.byYear).filter((y) => stats.byYear[y] > 0).sort(
     const i = YEARS.indexOf(y);
     const nav = `<p class="ssr-meta mono">${i > 0 ? link(href.timeline(YEARS[i - 1]), `← ${YEARS[i - 1]}`) : ''} ${i < YEARS.length - 1 ? link(href.timeline(YEARS[i + 1]), `${YEARS[i + 1]} →`) : ''}</p>`;
     const body = headBlock({ trail, kicker: 'Year by year', title: `${y}: ${list.length} ${list.length === 1 ? 'case' : 'cases'}`, dek: `Cases in the archive that started in ${y}. Many ran for years after.`, extra: nav }) + section(caseList(list));
-    addPage({ route, body, trail, type: 'CollectionPage', main: itemListLd(list), index: list.length >= 3 });
+    const card = { kind: 'page', label: 'Year by year', titleStyle: 'display', title: y, dek: `Cases in the archive that started in ${y}. Many ran for years after.`, stats: [{ value: String(list.length), label: list.length === 1 ? 'case began this year' : 'cases began this year', hot: true }], items: strongest(list).slice(0, 3).map((c) => c.headline), foot: outcomeLine(list) };
+    addPage({ route, body, trail, type: 'CollectionPage', main: itemListLd(list), index: list.length >= 3, card });
   }
 }
 
@@ -693,16 +756,23 @@ const sizeOf = (f) => {
     section(`<h2 class="h2">Start here</h2><ul class="ssr-cases">${sections.map(([m, to]) => `<li><a href="${to}"><b>${esc(m.name)}</b></a><p>${esc(m.description)}</p></li>`).join('')}</ul>`) +
     section(`<h2 class="h2">The chapters</h2><ul class="ssr-cases">${chaptersWithCases.map((ch) => `<li><a href="${href.chapter(ch.id)}"><b>${esc(ch.title)}</b></a> <span class="mono">${A.casesInChapter(ch.id).length} cases</span><p>${esc(ch.line)}</p></li>`).join('')}</ul>`, true) +
     section(`<h2 class="h2">Latest case files</h2>${caseList(latest)}<p>${link(href.all(), `All ${nf(stats.cases)} cases`)}</p>`);
-  addPage({ route: { name: 'home' }, body, main: itemListLd(latest) });
+  const card = { kind: 'page', label: 'India, Modi-fied', kicker: 'Narendra Modi, 2014', title: '“Na khaunga, na khane dunga.”', dek: 'He promised to end corruption. This archive checks that promise against court orders, audits and the government’s own data.', stats: [{ value: nf(stats.cases), label: 'cases' }, { value: nf(stats.sources), label: 'sources, every one linked' }, { value: nf(stats.primarySources), label: 'court orders, audits, Parliament answers and official data', hot: true }], foot: 'Twelve years of the record, 2014 to 2026' };
+  addPage({ route: { name: 'home' }, body, main: itemListLd(latest), card });
 }
 
 console.log(`prerendered ${pages.length} pages (${pages.filter((p) => p.index).length} indexable)`);
+{
+  const t = Date.now();
+  let drawn = 0;
+  for (const j of ogJobs) drawn += (await OG.write(j.spec, j.file)) ? 1 : 0;
+  console.log(`share cards: ${ogJobs.length} (${drawn} drawn, ${ogJobs.length - drawn} from cache) in ${((Date.now() - t) / 1000).toFixed(1)}s`);
+}
 
 /* ---------- sitemap, robots, llms.txt ---------- */
 const indexable = pages.filter((p) => p.index).sort((a, b) => (a.path === '/' ? -1 : b.path === '/' ? 1 : a.path.localeCompare(b.path)));
 fs.writeFileSync(
   path.join(DIST, 'sitemap.xml'),
-  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${indexable.map((p) => `  <url><loc>${esc(abs(p.path))}</loc><lastmod>${p.modified}</lastmod></url>`).join('\n')}\n</urlset>\n`,
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${indexable.map((p) => `  <url><loc>${esc(abs(p.path))}</loc><lastmod>${p.modified}</lastmod>${p.image ? `<image:image><image:loc>${esc(p.image)}</image:loc></image:image>` : ''}</url>`).join('\n')}\n</urlset>\n`,
 );
 // robots.txt. Content-Signal (https://contentsignals.org/) states how the content may be used:
 // search, AI answers and agents (ai-input) and AI training are all welcome. The archive wants to be read and cited.

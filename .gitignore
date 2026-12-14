@@ -22,3 +22,5 @@ research/*
 !research/canonical-entities.json
 !research/charts*.json
 !research/connections*.json
+# Share card cache (scripts/og.mjs)
+.cache/

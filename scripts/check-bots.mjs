@@ -58,6 +58,12 @@ async function checkPage(p) {
   if (!copy.includes(`data-static="${p}"`)) fail(p, 'no static copy of this page in the HTML');
   if (!/<h1[\s>]/.test(copy)) fail(p, 'static copy has no <h1>');
   if (!human.text.includes('type="text/markdown"')) fail(p, 'no <link rel="alternate" type="text/markdown"> in <head>');
+  const og = human.text.match(/<meta property="og:image" content="([^"]+)"/)?.[1] || '';
+  if (!/\/og\/.+-[0-9a-f]{10}\.png$/.test(og)) fail(p, `og:image is not the page's own card: ${og}`);
+  else {
+    const card = await get(og.replace('https://cjparchive.site', ''), { accept: 'image/png,*/*' });
+    if (card.status !== 200 || !card.type.includes('image/png')) fail(p, `card ${og} got ${card.status} ${card.type}`);
+  }
   if (bot.status !== 200) fail(p, `GPTBot got ${bot.status}`);
   else if (staticCopy(bot.text) !== copy) fail(p, 'GPTBot got different page text than a browser');
   if (md.status !== 200 || !md.type.includes('markdown')) fail(`${p}index.md`, `got ${md.status} ${md.type}`);

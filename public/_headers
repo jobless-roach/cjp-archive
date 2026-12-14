@@ -53,6 +53,11 @@
 /robots.txt
   Content-Type: text/plain; charset=utf-8
 
+# Share cards: the file name carries a content hash, so a changed card is a new address.
+/og/*
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
 
