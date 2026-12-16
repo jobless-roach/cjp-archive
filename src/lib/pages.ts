@@ -117,12 +117,16 @@ export function metaFor(route: Route): PageMeta {
       const e = ENTITY_BY_ID[route.id];
       if (!e) break;
       const n = e.caseIds.length;
-      const first = e.caseIds.map((id) => CASE_BY_ID[id]?.headline).filter(Boolean).slice(0, 2).join(' ');
+      const cs = e.caseIds.map((id) => CASE_BY_ID[id]).filter(Boolean);
+      const first = cs.map((c) => c.headline).slice(0, 2).join(' ');
+      const years = cs.map((c) => c.year).filter(Boolean).sort();
+      const span = years.length > 1 && years[0] !== years[years.length - 1] ? `, ${years[0]}–${years[years.length - 1]}` : years.length ? `, ${years[0]}` : '';
+      const lead = `${e.name} is named in ${n} sourced case ${n === 1 ? 'file' : 'files'}${span}.`;
       return {
         path,
         name: e.name,
         title: brand(`${e.name}: ${n} ${n === 1 ? 'case' : 'cases'} in the record`),
-        description: clip(`${e.name}. ${e.role} ${first}`),
+        description: clip(`${lead} ${e.role} ${first}`),
       };
     }
     case 'numbers':

@@ -413,11 +413,12 @@ for (const e of atlas.entities) {
   let extra = '';
   if (e.partyHistory?.length) extra = `<p class="ssr-meta mono">${e.partyHistory.map((p) => `${esc(partyLabel(p.party))} ${esc(String(p.from || '').slice(0, 4))}${p.to ? `–${esc(String(p.to).slice(0, 4))}` : ' onwards'}`).join(' · ')}</p>`;
   else if (e.party) extra = `<p class="ssr-meta mono">${esc(partyLabel(e.party))}</p>`;
-  const body = headBlock({ trail, kicker: e.type === 'person' ? 'Person' : e.type[0].toUpperCase() + e.type.slice(1), title: e.name, dek: e.role, extra }) + section(`<h2 class="h2">In ${list.length} ${list.length === 1 ? 'case' : 'cases'}</h2>${caseList(list)}`);
+  const faq = Q.personQuestions(e);
+  const body = headBlock({ trail, kicker: e.type === 'person' ? 'Person' : e.type[0].toUpperCase() + e.type.slice(1), title: e.name, dek: e.role, extra }) + section(`<h2 class="h2">In ${list.length} ${list.length === 1 ? 'case' : 'cases'}</h2>${caseList(list)}`) + qaSection(faq);
   const about = { '@type': e.type === 'person' ? 'Person' : 'Organization', name: e.name, description: e.role };
   const partyLine = e.partyHistory?.length ? e.partyHistory.map((p) => `${partyLabel(p.party)} ${String(p.from || '').slice(0, 4)}${p.to ? `-${String(p.to).slice(0, 4)}` : ' onwards'}`).join(' · ') : e.party ? partyLabel(e.party) : '';
   const card = { kind: 'page', label: e.type === 'person' ? 'Person' : e.type, title: e.name, dek: e.role || '', stats: [{ value: String(list.length), label: list.length === 1 ? 'case in the archive' : 'cases in the archive', hot: true }], items: strongest(list).slice(0, 3).map((c) => c.headline), foot: partyLine || 'Every case dated and sourced' };
-  addPage({ route: { name: 'person', id: e.id }, body, trail, main: about, index: list.length >= 2, card });
+  addPage({ route: { name: 'person', id: e.id }, body, trail, main: about, index: list.length >= 2, card, ld: faq.length ? [faqLd(faq)] : [] });
 }
 
 /* ---------- sections ---------- */
@@ -911,7 +912,8 @@ fs.writeFileSync(
     .replace(/\s*<link rel="canonical"[^>]*>/, '')
     .replace(/\s*<script type="application\/ld\+json">[\s\S]*?<\/script>/, '')
     .replace(/\s*<script type="module"[^>]*><\/script>/, '')
-    .replace('<div id="root"></div>', `<div id="root"><div class="ssr" data-static="/404">${header}${body}${footer}</div></div>`);
+    .replace('<div id="root"></div>', `<div id="root"><div class="ssr" data-static="/404">${header}${body}${footer}</div></div>`)
+    .replace('</head>', '<script src="/fix-path.js"></script></head>');
   if (html.includes('type="module"')) throw new Error('prerender: 404 page still loads the app');
   fs.writeFileSync(path.join(DIST, '404.html'), html);
 }

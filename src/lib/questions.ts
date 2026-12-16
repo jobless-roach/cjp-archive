@@ -1,6 +1,7 @@
 import { CASE_BY_ID, CHARTS, derivedCharts, moneyCases, spinCases, washRows } from '../data/atlas';
 import { CIRCUS } from '../data/circus';
-import type { Chart } from '../types/atlas';
+import { EVIDENCE_META, partyLabel } from '../data/meta';
+import type { Chart, Entity, Evidence, Outcome } from '../types/atlas';
 import { href } from './router';
 
 /**
@@ -190,6 +191,81 @@ function ordinal(n: number) {
   const t = n % 100;
   if (t >= 11 && t <= 13) return 'th';
   return ['th', 'st', 'nd', 'rd'][n % 10] || 'th';
+}
+
+const EVIDENCE_PHRASE: Record<Evidence, string> = {
+  court: 'court records',
+  audit: 'government audits',
+  'official-data': "the government's own data",
+  investigation: 'investigative reporting',
+  allegation: 'allegations by a named person or party',
+};
+const OUTCOME_PHRASE: Record<Outcome, string> = {
+  pending: 'still pending',
+  buried: 'buried',
+  ignored: 'ignored',
+  rewarded: 'ended with the accused rewarded',
+  'punished-messenger': 'ended with the messenger punished',
+  'partial-action': 'saw partial action',
+  'struck-down': 'struck down by a court',
+  convicted: 'ended in a conviction',
+  cleared: 'ended with the accused cleared',
+};
+const tally = <K extends string>(keys: K[], order: K[]) => order.map((k) => [k, keys.filter((x) => x === k).length] as const).filter(([, n]) => n > 0);
+const SITE_MYNETA = 'https://www.myneta.info/';
+
+/**
+ * Quick answers for a person or organisation page, built from the cases that name them. They state
+ * plainly what the count is (case files in this archive) and what it is not (charges or FIRs).
+ */
+export function personQuestions(e: Entity): QA[] {
+  const cases = e.caseIds.map((id) => CASE_BY_ID[id]).filter(Boolean);
+  const n = cases.length;
+  if (!n) return [];
+  const years = cases.map((c) => c.year).filter(Boolean).sort();
+  const span = years.length ? (years[0] === years[years.length - 1] ? `in ${years[0]}` : `from ${years[0]} to ${years[years.length - 1]}`) : '';
+  const strongest = [...cases].sort((a, b) => (EVIDENCE_META[b.evidence]?.rank || 0) - (EVIDENCE_META[a.evidence]?.rank || 0) || String(b.sortKey).localeCompare(String(a.sortKey)));
+  // Headlines can be two sentences ("Court gave bail. CBI arrested him."); join them so a list of them still reads.
+  const named = (c: (typeof cases)[number]) => `${c.headline.replace(/\.\s*$/, '').replace(/\.\s+(?=[A-Z])/g, ', then ')} (${c.year})`;
+  const isPerson = e.type === 'person';
+  const out: QA[] = [];
+  out.push({
+    id: 'cases',
+    q: isPerson ? `What cases is ${e.name} named in?` : `What cases involve ${e.name}?`,
+    a: `${e.name} ${isPerson ? 'is named in' : 'turns up in'} ${n} case ${n === 1 ? 'file' : 'files'} in CJP Archive${span ? `, ${span}` : ''}. ${n === 1 ? 'It is' : n <= 3 ? 'They are' : 'The best-documented are'}: ${strongest.slice(0, 3).map(named).join('; ')}${n > 3 ? `; and ${n - 3} more listed on this page` : ''}.`,
+    links: strongest.slice(0, 3).map((c) => ({ to: href.case(c.id), text: c.headline })),
+  });
+  if (n >= 2) {
+    const ev = tally(cases.map((c) => c.evidence), ['court', 'audit', 'official-data', 'investigation', 'allegation']);
+    out.push({
+      id: 'evidence',
+      q: `How strong is the evidence in ${isPerson ? 'these' : 'its'} cases?`,
+      a: `Of the ${n}, ${list(ev.map(([k, m]) => `${m} ${m === 1 ? 'rests' : 'rest'} on ${EVIDENCE_PHRASE[k]}`))}. Each case file carries one evidence label for its central claim, lists every source, and gives the official response or the accused person's defence.`,
+    });
+    const oc = tally(cases.map((c) => c.outcome), ['pending', 'buried', 'ignored', 'rewarded', 'punished-messenger', 'partial-action', 'struck-down', 'convicted', 'cleared']);
+    out.push({
+      id: 'outcome',
+      q: `How did the cases end?`,
+      a: `As of the latest update: ${list(oc.map(([k, m]) => `${m} ${OUTCOME_PHRASE[k]}`))}. "Buried" means a probe closed or went quiet without a finding; "pending" means it is still before a court or agency.`,
+    });
+  }
+  const hist = e.partyHistory || [];
+  if (isPerson && hist.length >= 2) {
+    out.push({
+      id: 'party',
+      q: `Did ${e.name} change parties?`,
+      a: `Yes. ${hist.map((p) => `${partyLabel(p.party)} ${String(p.from || '').slice(0, 4)}${p.to ? ` to ${String(p.to).slice(0, 4)}` : ' onwards'}`).join('; ')}. The case files show what happened to any probe before and after the switch.`,
+    });
+  }
+  if (isPerson && (e.party || hist.length)) {
+    out.push({
+      id: 'not-charges',
+      q: `Is this the number of criminal cases against ${e.name}?`,
+      a: `No. The ${n} ${n === 1 ? 'case is' : 'cases are'} files in this archive that name ${e.name}, as an accused person, a minister or official in charge, a complainant or a beneficiary. ${n === 1 ? 'It is' : 'They are'} not a list of FIRs or charges. The criminal cases a candidate has to declare are in their election affidavit, which ADR publishes on MyNeta.`,
+      sources: [{ url: SITE_MYNETA, outlet: 'MyNeta (ADR): election affidavits' }],
+    });
+  }
+  return out;
 }
 
 export function questionsFor(page: 'washing-machine' | 'money' | 'tv' | 'numbers'): QA[] {
