@@ -3,6 +3,11 @@ export const SITE_URL = 'https://cjparchive.site';
 export const REPO_URL = 'https://github.com/jobless-roach/cjp-archive';
 export const ISSUES_URL = `${REPO_URL}/issues`;
 export const TAGLINE = 'India, Modi-fied.';
+/** The archive's own accounts (the anonymous project persona). Used in the footer and as the organisation's sameAs. */
+export const SOCIAL = [
+  { name: 'X', url: 'https://x.com/jobless_roach' },
+  { name: 'Instagram', url: 'https://www.instagram.com/jobless_roach/' },
+] as const;
 
 /** Shown on the method page (app and static copy). Keep it true to what index.html and public/_headers load. */
 export const PRIVACY_NOTE =

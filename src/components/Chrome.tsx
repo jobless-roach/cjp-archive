@@ -7,7 +7,7 @@ import { href, type Route } from '../lib/router';
 import { LINE_BY_ID, type LineId } from '../lib/sitemap';
 import { currentStation, IndexOverlay, ScrollProgress, useShortcuts, useTrail } from './Navigator';
 import { GitHubMark, Logo } from './Logo';
-import { ISSUES_URL, REPO_URL, TAGLINE } from '../lib/site';
+import { ISSUES_URL, REPO_URL, SOCIAL, TAGLINE } from '../lib/site';
 
 interface NavItem {
   to: string;
@@ -283,6 +283,12 @@ export function Footer() {
           <a href={href.data()}>Download the data</a>
           <a href={REPO_URL} target="_blank" rel="noopener noreferrer">Code and data on GitHub</a>
           <a href={ISSUES_URL} target="_blank" rel="noopener noreferrer">Report an error</a>
+          <span className="foot-k">Follow</span>
+          {SOCIAL.map((x) => (
+            <a key={x.name} href={x.url} target="_blank" rel="me noopener noreferrer">
+              {x.name}
+            </a>
+          ))}
         </nav>
       </div>
     </footer>

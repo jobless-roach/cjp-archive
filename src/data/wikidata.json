@@ -1,0 +1,1054 @@
+{
+ "c-abg-shipyard": {
+  "wikidata": "Q4650301",
+  "wikipedia": "https://en.wikipedia.org/wiki/ABG_Shipyard"
+ },
+ "c-adani-green-energy": {
+  "wikidata": "Q83473736",
+  "wikipedia": "https://en.wikipedia.org/wiki/Adani_Green_Energy"
+ },
+ "c-adani-group": {
+  "wikidata": "Q4680631",
+  "wikipedia": "https://en.wikipedia.org/wiki/Adani_Group"
+ },
+ "c-adani-power": {
+  "wikidata": "Q1852211",
+  "wikipedia": "https://en.wikipedia.org/wiki/Adani_Power"
+ },
+ "c-aditya-birla-group": {
+  "wikidata": "Q357600",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aditya_Birla_Group"
+ },
+ "c-aurobindo-pharma": {
+  "wikidata": "Q4822431",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aurobindo_Pharma"
+ },
+ "c-azure-power": {
+  "wikidata": "Q27704930",
+  "wikipedia": "https://en.wikipedia.org/wiki/Azure_Power"
+ },
+ "c-dassault": {
+  "wikidata": "Q460487",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dassault_Aviation"
+ },
+ "c-hal": {
+  "wikidata": "Q357095",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hindustan_Aeronautics_Limited"
+ },
+ "c-hindenburg-research": {
+  "wikidata": "Q105348488",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hindenburg_Research"
+ },
+ "c-idfc-first-bank": {
+  "wikidata": "Q22031467",
+  "wikipedia": "https://en.wikipedia.org/wiki/IDFC_First_Bank"
+ },
+ "c-kingfisher-airlines": {
+  "wikidata": "Q744935",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kingfisher_Airlines"
+ },
+ "c-ntpc": {
+  "wikidata": "Q1967805",
+  "wikipedia": "https://en.wikipedia.org/wiki/NTPC_Limited"
+ },
+ "c-patanjali-ayurved": {
+  "wikidata": "Q19856023",
+  "wikipedia": "https://en.wikipedia.org/wiki/Patanjali_Ayurved"
+ },
+ "c-punjab-national-bank": {
+  "wikidata": "Q2743499",
+  "wikipedia": "https://en.wikipedia.org/wiki/Punjab_National_Bank"
+ },
+ "c-reliance-adag": {
+  "wikidata": "Q935150",
+  "wikipedia": "https://en.wikipedia.org/wiki/Reliance_Group"
+ },
+ "c-reliance-industries": {
+  "wikidata": "Q908931",
+  "wikipedia": "https://en.wikipedia.org/wiki/Reliance_Industries"
+ },
+ "c-sahara-group": {
+  "wikidata": "Q1637622",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sahara_India_Pariwar"
+ },
+ "c-torrent-group": {
+  "wikidata": "Q2444610",
+  "wikipedia": "https://en.wikipedia.org/wiki/Torrent_Group"
+ },
+ "i-aai": {
+  "wikidata": "Q3630199",
+  "wikipedia": "https://en.wikipedia.org/wiki/Airports_Authority_of_India"
+ },
+ "i-adr": {
+  "wikidata": "Q4809438",
+  "wikipedia": "https://en.wikipedia.org/wiki/Association_for_Democratic_Reforms"
+ },
+ "i-bombay-high-court": {
+  "wikidata": "Q695852",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bombay_High_Court"
+ },
+ "i-cag": {
+  "wikidata": "Q3519973",
+  "wikipedia": "https://en.wikipedia.org/wiki/Comptroller_and_Auditor_General_of_India"
+ },
+ "i-cbi": {
+  "wikidata": "Q1053734",
+  "wikipedia": "https://en.wikipedia.org/wiki/Central_Bureau_of_Investigation"
+ },
+ "i-coal-india": {
+  "wikidata": "Q124976",
+  "wikipedia": "https://en.wikipedia.org/wiki/Coal_India"
+ },
+ "i-cpwd": {
+  "wikidata": "Q5061726",
+  "wikipedia": "https://en.wikipedia.org/wiki/Central_Public_Works_Department"
+ },
+ "i-crpf": {
+  "wikidata": "Q3348002",
+  "wikipedia": "https://en.wikipedia.org/wiki/Central_Reserve_Police_Force"
+ },
+ "i-cvc": {
+  "wikidata": "Q2512404",
+  "wikipedia": "https://en.wikipedia.org/wiki/Central_Vigilance_Commission"
+ },
+ "i-defence-ministry": {
+  "wikidata": "Q2641653",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ministry_of_Defence_(India)"
+ },
+ "i-delhi-high-court": {
+  "wikidata": "Q1184183",
+  "wikipedia": "https://en.wikipedia.org/wiki/Delhi_High_Court"
+ },
+ "i-delhi-police": {
+  "wikidata": "Q3764926",
+  "wikipedia": "https://en.wikipedia.org/wiki/Delhi_Police"
+ },
+ "i-dot": {
+  "wikidata": "Q5260503",
+  "wikipedia": "https://en.wikipedia.org/wiki/Department_of_Telecommunications"
+ },
+ "i-dri": {
+  "wikidata": "Q5280654",
+  "wikipedia": "https://en.wikipedia.org/wiki/Directorate_of_Revenue_Intelligence"
+ },
+ "i-eci": {
+  "wikidata": "Q2724317",
+  "wikipedia": "https://en.wikipedia.org/wiki/Election_Commission_of_India"
+ },
+ "i-ed": {
+  "wikidata": "Q5280618",
+  "wikipedia": "https://en.wikipedia.org/wiki/Enforcement_Directorate"
+ },
+ "i-education-ministry": {
+  "wikidata": "Q4294642",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ministry_of_Education_(India)"
+ },
+ "i-fci": {
+  "wikidata": "Q3530263",
+  "wikipedia": "https://en.wikipedia.org/wiki/Food_Corporation_of_India"
+ },
+ "i-finance-ministry": {
+  "wikidata": "Q2641068",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ministry_of_Finance_(India)"
+ },
+ "i-gujarat-government": {
+  "wikidata": "Q2732132",
+  "wikipedia": "https://en.wikipedia.org/wiki/Government_of_Gujarat"
+ },
+ "i-gujarat-high-court": {
+  "wikidata": "Q3532946",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gujarat_High_Court"
+ },
+ "i-health-ministry": {
+  "wikidata": "Q3525265",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ministry_of_Health_and_Family_Welfare"
+ },
+ "i-home-ministry": {
+  "wikidata": "Q2607861",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ministry_of_Home_Affairs_(India)"
+ },
+ "i-iips": {
+  "wikidata": "Q15118972",
+  "wikipedia": "https://en.wikipedia.org/wiki/International_Institute_for_Population_Sciences"
+ },
+ "i-ima": {
+  "wikidata": "Q6020933",
+  "wikipedia": "https://en.wikipedia.org/wiki/Indian_Medical_Association"
+ },
+ "i-income-tax": {
+  "wikidata": "Q17055919",
+  "wikipedia": "https://en.wikipedia.org/wiki/Income_Tax_Department"
+ },
+ "i-indian-air-force": {
+  "wikidata": "Q330658",
+  "wikipedia": "https://en.wikipedia.org/wiki/Indian_Air_Force"
+ },
+ "i-law-ministry": {
+  "wikidata": "Q7032562",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ministry_of_Law_and_Justice_(India)"
+ },
+ "i-lokpal": {
+  "wikidata": "Q3633758",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lokpal"
+ },
+ "i-mea": {
+  "wikidata": "Q3524953",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ministry_of_External_Affairs_(India)"
+ },
+ "i-meity": {
+  "wikidata": "Q16956017",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ministry_of_Electronics_and_Information_Technology"
+ },
+ "i-mmrda": {
+  "wikidata": "Q6935294",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mumbai_Metropolitan_Region_Development_Authority"
+ },
+ "i-moca": {
+  "wikidata": "Q15650503",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ministry_of_Civil_Aviation_(India)"
+ },
+ "i-moefcc": {
+  "wikidata": "Q2749442",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ministry_of_Environment,_Forest_and_Climate_Change"
+ },
+ "i-mospi": {
+  "wikidata": "Q4294710",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ministry_of_Statistics_and_Programme_Implementation"
+ },
+ "i-mp-high-court": {
+  "wikidata": "Q3532601",
+  "wikipedia": "https://en.wikipedia.org/wiki/Madhya_Pradesh_High_Court"
+ },
+ "i-mp-lokayukta": {
+  "wikidata": "Q108685398",
+  "wikipedia": "https://en.wikipedia.org/wiki/Madhya_Pradesh_Lokayukta"
+ },
+ "i-nfsu": {
+  "wikidata": "Q18130891",
+  "wikipedia": "https://en.wikipedia.org/wiki/National_Forensic_Sciences_University"
+ },
+ "i-ngt": {
+  "wikidata": "Q111949289",
+  "wikipedia": "https://en.wikipedia.org/wiki/National_Green_Tribunal"
+ },
+ "i-nia": {
+  "wikidata": "Q3529990",
+  "wikipedia": "https://en.wikipedia.org/wiki/National_Investigation_Agency"
+ },
+ "i-niti-aayog": {
+  "wikidata": "Q18704255",
+  "wikipedia": "https://en.wikipedia.org/wiki/NITI_Aayog"
+ },
+ "i-nsc": {
+  "wikidata": "Q6978686",
+  "wikipedia": "https://en.wikipedia.org/wiki/National_Statistical_Commission"
+ },
+ "i-nta": {
+  "wikidata": "Q12449990",
+  "wikipedia": "https://en.wikipedia.org/wiki/National_Testing_Agency"
+ },
+ "i-ntpc": {
+  "wikidata": "Q1967805",
+  "wikipedia": "https://en.wikipedia.org/wiki/NTPC_Limited"
+ },
+ "i-ongc": {
+  "wikidata": "Q1430541",
+  "wikipedia": "https://en.wikipedia.org/wiki/Oil_and_Natural_Gas_Corporation"
+ },
+ "i-parliament": {
+  "wikidata": "Q695252",
+  "wikipedia": "https://en.wikipedia.org/wiki/Parliament_of_India"
+ },
+ "i-pib": {
+  "wikidata": "Q7241619",
+  "wikipedia": "https://en.wikipedia.org/wiki/Press_Information_Bureau"
+ },
+ "i-pmo": {
+  "wikidata": "Q7243280",
+  "wikipedia": "https://en.wikipedia.org/wiki/Prime_Minister%27s_Office_(India)"
+ },
+ "i-rajkot-municipal-corporation": {
+  "wikidata": "Q7286279",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rajkot_Municipal_Corporation"
+ },
+ "i-rbi": {
+  "wikidata": "Q944085",
+  "wikipedia": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India"
+ },
+ "i-sbi": {
+  "wikidata": "Q1340361",
+  "wikipedia": "https://en.wikipedia.org/wiki/State_Bank_of_India"
+ },
+ "i-sebi": {
+  "wikidata": "Q2615692",
+  "wikipedia": "https://en.wikipedia.org/wiki/Securities_and_Exchange_Board_of_India"
+ },
+ "i-supreme-court": {
+  "wikidata": "Q213380",
+  "wikipedia": "https://en.wikipedia.org/wiki/Supreme_Court_of_India"
+ },
+ "i-tangedco": {
+  "wikidata": "Q17074901",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tamil_Nadu_Generation_and_Distribution_Corporation"
+ },
+ "i-up-police": {
+  "wikidata": "Q7903343",
+  "wikipedia": "https://en.wikipedia.org/wiki/Uttar_Pradesh_Police"
+ },
+ "i-vadodara-municipal-corporation": {
+  "wikidata": "Q7908340",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vadodara_Municipal_Corporation"
+ },
+ "m-aaj-tak": {
+  "wikidata": "Q3396358",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aaj_Tak"
+ },
+ "m-abp-news": {
+  "wikidata": "Q3630156",
+  "wikipedia": "https://en.wikipedia.org/wiki/ABP_News"
+ },
+ "m-ani": {
+  "wikidata": "Q2613165",
+  "wikipedia": "https://en.wikipedia.org/wiki/Asian_News_International"
+ },
+ "m-bharat-samachar": {
+  "wikidata": "Q21190410",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bharat_Samachar"
+ },
+ "m-bjp-it-cell": {
+  "wikidata": "Q114658515",
+  "wikipedia": "https://en.wikipedia.org/wiki/BJP_IT_Cell"
+ },
+ "m-cobrapost": {
+  "wikidata": "Q17050768",
+  "wikipedia": "https://en.wikipedia.org/wiki/Cobrapost"
+ },
+ "m-gujarat-samachar": {
+  "wikidata": "Q2129720",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gujarat_Samachar"
+ },
+ "m-india-today": {
+  "wikidata": "Q17069935",
+  "wikipedia": "https://en.wikipedia.org/wiki/Living_Media_India"
+ },
+ "m-india-tv": {
+  "wikidata": "Q6019415",
+  "wikipedia": "https://en.wikipedia.org/wiki/India_TV"
+ },
+ "m-ndtv": {
+  "wikidata": "Q2985356",
+  "wikipedia": "https://en.wikipedia.org/wiki/NDTV"
+ },
+ "m-newslaundry": {
+  "wikidata": "Q99844616",
+  "wikipedia": "https://en.wikipedia.org/wiki/Newslaundry"
+ },
+ "m-republic-tv": {
+  "wikidata": "Q28180276",
+  "wikipedia": "https://en.wikipedia.org/wiki/Republic_TV"
+ },
+ "m-sudarshan-news": {
+  "wikidata": "Q21503802",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sudarshan_News"
+ },
+ "m-the-caravan": {
+  "wikidata": "Q7721321",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Caravan"
+ },
+ "m-the-hindu": {
+  "wikidata": "Q926175",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Hindu"
+ },
+ "m-the-wire": {
+  "wikidata": "Q39070361",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Wire_(India)"
+ },
+ "m-times-group": {
+  "wikidata": "Q972645",
+  "wikipedia": "https://en.wikipedia.org/wiki/The_Times_Group"
+ },
+ "m-times-now": {
+  "wikidata": "Q7806547",
+  "wikipedia": "https://en.wikipedia.org/wiki/Times_Now"
+ },
+ "m-zee-news": {
+  "wikidata": "Q5287969",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zee_News"
+ },
+ "p-abhisar-sharma": {
+  "wikidata": "Q59781952",
+  "wikipedia": "https://en.wikipedia.org/wiki/Abhisar_Sharma"
+ },
+ "p-acharya-balkrishna": {
+  "wikidata": "Q18356322",
+  "wikipedia": "https://en.wikipedia.org/wiki/Balkrishna"
+ },
+ "p-adhir-ranjan-chowdhury": {
+  "wikidata": "Q4682540",
+  "wikipedia": "https://en.wikipedia.org/wiki/Adhir_Ranjan_Chowdhury"
+ },
+ "p-ajay-mishra-teni": {
+  "wikidata": "Q16902072",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ajay_Mishra_Teni"
+ },
+ "p-ajit-doval": {
+  "wikidata": "Q4699784",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ajit_Doval"
+ },
+ "p-ajit-pawar": {
+  "wikidata": "Q4699799",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ajit_Pawar"
+ },
+ "p-alok-verma": {
+  "wikidata": "Q23884049",
+  "wikipedia": "https://en.wikipedia.org/wiki/Alok_Verma"
+ },
+ "p-amit-shah": {
+  "wikidata": "Q4746875",
+  "wikipedia": "https://en.wikipedia.org/wiki/Amit_Shah"
+ },
+ "p-anil-ambani": {
+  "wikidata": "Q381748",
+  "wikipedia": "https://en.wikipedia.org/wiki/Anil_Ambani"
+ },
+ "p-anjali-bhardwaj": {
+  "wikidata": "Q27541553",
+  "wikipedia": "https://en.wikipedia.org/wiki/Anjali_Bhardwaj"
+ },
+ "p-anjana-om-kashyap": {
+  "wikidata": "Q21663083",
+  "wikipedia": "https://en.wikipedia.org/wiki/Anjana_Om_Kashyap"
+ },
+ "p-anurag-thakur": {
+  "wikidata": "Q4777895",
+  "wikipedia": "https://en.wikipedia.org/wiki/Anurag_Thakur"
+ },
+ "p-araga-jnanendra": {
+  "wikidata": "Q4783709",
+  "wikipedia": "https://en.wikipedia.org/wiki/Araga_Jnanendra"
+ },
+ "p-arnab-goswami": {
+  "wikidata": "Q4794405",
+  "wikipedia": "https://en.wikipedia.org/wiki/Arnab_Goswami"
+ },
+ "p-arun-jaitley": {
+  "wikidata": "Q3629480",
+  "wikipedia": "https://en.wikipedia.org/wiki/Arun_Jaitley"
+ },
+ "p-arvind-kejriwal": {
+  "wikidata": "Q59155",
+  "wikipedia": "https://en.wikipedia.org/wiki/Arvind_Kejriwal"
+ },
+ "p-arvind-subramanian": {
+  "wikidata": "Q4802507",
+  "wikipedia": "https://en.wikipedia.org/wiki/Arvind_Subramanian"
+ },
+ "p-ashok-chavan": {
+  "wikidata": "Q3345623",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ashok_Chavan"
+ },
+ "p-ashok-lavasa": {
+  "wikidata": "Q47476743",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ashok_Lavasa"
+ },
+ "p-ashwini-vaishnaw": {
+  "wikidata": "Q75184694",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ashwini_Vaishnaw"
+ },
+ "p-baba-ramdev": {
+  "wikidata": "Q286658",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ramdev"
+ },
+ "p-bajrang-punia": {
+  "wikidata": "Q15627855",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bajrang_Punia"
+ },
+ "p-banwarilal-purohit": {
+  "wikidata": "Q4857338",
+  "wikipedia": "https://en.wikipedia.org/wiki/Banwarilal_Purohit"
+ },
+ "p-basavaraj-bommai": {
+  "wikidata": "Q4866288",
+  "wikipedia": "https://en.wikipedia.org/wiki/Basavaraj_Bommai"
+ },
+ "p-bhagat-singh-koshyari": {
+  "wikidata": "Q4900607",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bhagat_Singh_Koshyari"
+ },
+ "p-bharati-pravin-pawar": {
+  "wikidata": "Q63998496",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bharati_Pawar"
+ },
+ "p-bhavana-gawali": {
+  "wikidata": "Q4901514",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bhavana_Gawali"
+ },
+ "p-bhupender-yadav": {
+  "wikidata": "Q16208337",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bhupender_Yadav"
+ },
+ "p-bhupendra-patel": {
+  "wikidata": "Q48732972",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bhupendrabhai_Patel"
+ },
+ "p-bhupesh-baghel": {
+  "wikidata": "Q4902181",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bhupesh_Baghel"
+ },
+ "p-br-patil": {
+  "wikidata": "Q24266599",
+  "wikipedia": "https://en.wikipedia.org/wiki/B._R._Patil"
+ },
+ "p-brij-bhushan-sharan-singh": {
+  "wikidata": "Q4967969",
+  "wikipedia": "https://en.wikipedia.org/wiki/Brij_Bhushan_Sharan_Singh"
+ },
+ "p-chander-prakash-ganga": {
+  "wikidata": "Q19660952",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chander_Prakash_(politician)"
+ },
+ "p-chandrababu-naidu": {
+  "wikidata": "Q3518013",
+  "wikipedia": "https://en.wikipedia.org/wiki/N._Chandrababu_Naidu"
+ },
+ "p-chhagan-bhujbal": {
+  "wikidata": "Q5094749",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chhagan_Bhujbal"
+ },
+ "p-cm-ramesh": {
+  "wikidata": "Q17042724",
+  "wikipedia": "https://en.wikipedia.org/wiki/C._M._Ramesh"
+ },
+ "p-devendra-fadnavis": {
+  "wikidata": "Q16728896",
+  "wikipedia": "https://en.wikipedia.org/wiki/Devendra_Fadnavis"
+ },
+ "p-digambar-kamat": {
+  "wikidata": "Q3530153",
+  "wikipedia": "https://en.wikipedia.org/wiki/Digambar_Kamat"
+ },
+ "p-droupadi-murmu": {
+  "wikidata": "Q19901232",
+  "wikipedia": "https://en.wikipedia.org/wiki/Droupadi_Murmu"
+ },
+ "p-dushyant-singh": {
+  "wikidata": "Q5316897",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dushyant_Singh"
+ },
+ "p-eknath-shinde": {
+  "wikidata": "Q18750400",
+  "wikipedia": "https://en.wikipedia.org/wiki/Eknath_Shinde"
+ },
+ "p-gajendra-singh-shekhawat": {
+  "wikidata": "Q16914124",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gajendra_Singh_Shekhawat"
+ },
+ "p-gali-janardhana-reddy": {
+  "wikidata": "Q5512286",
+  "wikipedia": "https://en.wikipedia.org/wiki/G._Janardhana_Reddy"
+ },
+ "p-gautam-adani": {
+  "wikidata": "Q5527865",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gautam_Adani"
+ },
+ "p-gyanesh-kumar": {
+  "wikidata": "Q124883782",
+  "wikipedia": "https://en.wikipedia.org/wiki/Gyanesh_Kumar"
+ },
+ "p-hardeep-puri": {
+  "wikidata": "Q5655835",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hardeep_Singh_Puri"
+ },
+ "p-harish-rawat": {
+  "wikidata": "Q5657914",
+  "wikipedia": "https://en.wikipedia.org/wiki/Harish_Rawat"
+ },
+ "p-harivansh": {
+  "wikidata": "Q21228917",
+  "wikipedia": "https://en.wikipedia.org/wiki/Harivansh_Narayan_Singh"
+ },
+ "p-harsh-sanghavi": {
+  "wikidata": "Q18392559",
+  "wikipedia": "https://en.wikipedia.org/wiki/Harsh_Sanghavi"
+ },
+ "p-hasan-mushrif": {
+  "wikidata": "Q22278146",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hasan_Mushrif"
+ },
+ "p-hasmukh-adhia": {
+  "wikidata": "Q18750263",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hasmukh_Adhia"
+ },
+ "p-heena-gavit": {
+  "wikidata": "Q16907470",
+  "wikipedia": "https://en.wikipedia.org/wiki/Heena_Gavit"
+ },
+ "p-hemant-soren": {
+  "wikidata": "Q13619621",
+  "wikipedia": "https://en.wikipedia.org/wiki/Hemant_Soren"
+ },
+ "p-himanta-biswa-sarma": {
+  "wikidata": "Q5765114",
+  "wikipedia": "https://en.wikipedia.org/wiki/Himanta_Biswa_Sarma"
+ },
+ "p-jagan-mohan-reddy": {
+  "wikidata": "Q3531971",
+  "wikipedia": "https://en.wikipedia.org/wiki/Y._S._Jagan_Mohan_Reddy"
+ },
+ "p-jairam-ramesh": {
+  "wikidata": "Q907912",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jairam_Ramesh"
+ },
+ "p-jay-shah": {
+  "wikidata": "Q85770988",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jay_Shah"
+ },
+ "p-jitu-patwari": {
+  "wikidata": "Q16214554",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jitu_Patwari"
+ },
+ "p-jp-nadda": {
+  "wikidata": "Q16193764",
+  "wikipedia": "https://en.wikipedia.org/wiki/J._P._Nadda"
+ },
+ "p-jyotiraditya-scindia": {
+  "wikidata": "Q16213761",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jyotiraditya_Scindia"
+ },
+ "p-kamal-nath": {
+  "wikidata": "Q1287413",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kamal_Nath"
+ },
+ "p-karan-bhushan-singh": {
+  "wikidata": "Q126364913",
+  "wikipedia": "https://en.wikipedia.org/wiki/Karan_Bhushan_Singh"
+ },
+ "p-karan-chanana": {
+  "wikidata": "Q30641996",
+  "wikipedia": "https://en.wikipedia.org/wiki/Karan_A._Chanana"
+ },
+ "p-karan-thapar": {
+  "wikidata": "Q3520964",
+  "wikipedia": "https://en.wikipedia.org/wiki/Karan_Thapar"
+ },
+ "p-kiren-rijiju": {
+  "wikidata": "Q6415053",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kiren_Rijiju"
+ },
+ "p-kirit-somaiya": {
+  "wikidata": "Q6415343",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kirit_Somaiya"
+ },
+ "p-kuldeep-singh-sengar": {
+  "wikidata": "Q31314065",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kuldeep_Singh_Sengar"
+ },
+ "p-kunal-kamra": {
+  "wikidata": "Q84592319",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kunal_Kamra"
+ },
+ "p-lalit-modi": {
+  "wikidata": "Q3241458",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lalit_Modi"
+ },
+ "p-lalu-prasad-yadav": {
+  "wikidata": "Q561812",
+  "wikipedia": "https://en.wikipedia.org/wiki/Lalu_Prasad_Yadav"
+ },
+ "p-madhabi-puri-buch": {
+  "wikidata": "Q111973164",
+  "wikipedia": "https://en.wikipedia.org/wiki/Madhabi_Puri_Buch"
+ },
+ "p-magunta-sreenivasulu-reddy": {
+  "wikidata": "Q6732540",
+  "wikipedia": "https://en.wikipedia.org/wiki/Magunta_Sreenivasulu_Reddy"
+ },
+ "p-mahua-moitra": {
+  "wikidata": "Q24572565",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mahua_Moitra"
+ },
+ "p-mallikarjun-kharge": {
+  "wikidata": "Q6744197",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mallikarjun_Kharge"
+ },
+ "p-manickam-tagore": {
+  "wikidata": "Q6749490",
+  "wikipedia": "https://en.wikipedia.org/wiki/Manickam_Tagore"
+ },
+ "p-manish-sisodia": {
+  "wikidata": "Q6749900",
+  "wikipedia": "https://en.wikipedia.org/wiki/Manish_Sisodia"
+ },
+ "p-manohar-parrikar": {
+  "wikidata": "Q1391309",
+  "wikipedia": "https://en.wikipedia.org/wiki/Manohar_Parrikar"
+ },
+ "p-manoj-sinha": {
+  "wikidata": "Q6751189",
+  "wikipedia": "https://en.wikipedia.org/wiki/Manoj_Sinha"
+ },
+ "p-mansukh-mandaviya": {
+  "wikidata": "Q21170728",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mansukh_Mandaviya"
+ },
+ "p-misa-bharti": {
+  "wikidata": "Q22572409",
+  "wikipedia": "https://en.wikipedia.org/wiki/Misha_Bharti"
+ },
+ "p-mj-akbar": {
+  "wikidata": "Q3595202",
+  "wikipedia": "https://en.wikipedia.org/wiki/M._J._Akbar"
+ },
+ "p-mohammed-zubair": {
+  "wikidata": "Q113117402",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mohammed_Zubair_(journalist)"
+ },
+ "p-mridula-sinha": {
+  "wikidata": "Q12447464",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mridula_Sinha"
+ },
+ "p-mukesh-ambani": {
+  "wikidata": "Q298547",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mukesh_Ambani"
+ },
+ "p-mukesh-dalal": {
+  "wikidata": "Q125595656",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mukesh_Dalal"
+ },
+ "p-mukul-roy": {
+  "wikidata": "Q3346285",
+  "wikipedia": "https://en.wikipedia.org/wiki/Mukul_Roy"
+ },
+ "p-n-biren-singh": {
+  "wikidata": "Q7049407",
+  "wikipedia": "https://en.wikipedia.org/wiki/N._Biren_Singh"
+ },
+ "p-nabam-tuki": {
+  "wikidata": "Q3595251",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nabam_Tuki"
+ },
+ "p-najma-heptulla": {
+  "wikidata": "Q1963905",
+  "wikipedia": "https://en.wikipedia.org/wiki/Najma_Heptulla"
+ },
+ "p-narayan-rane": {
+  "wikidata": "Q3631470",
+  "wikipedia": "https://en.wikipedia.org/wiki/Narayan_Rane"
+ },
+ "p-narendra-modi": {
+  "wikidata": "Q1058",
+  "wikipedia": "https://en.wikipedia.org/wiki/Narendra_Modi"
+ },
+ "p-narendra-singh-tomar": {
+  "wikidata": "Q6965799",
+  "wikipedia": "https://en.wikipedia.org/wiki/Narendra_Singh_Tomar"
+ },
+ "p-naveen-jindal": {
+  "wikidata": "Q7077154",
+  "wikipedia": "https://en.wikipedia.org/wiki/Naveen_Jindal"
+ },
+ "p-nirav-modi": {
+  "wikidata": "Q61468097",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nirav_Modi"
+ },
+ "p-nirmala-sitharaman": {
+  "wikidata": "Q7040049",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nirmala_Sitharaman"
+ },
+ "p-nitin-gadkari": {
+  "wikidata": "Q3504520",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nitin_Gadkari"
+ },
+ "p-nitish-kumar": {
+  "wikidata": "Q122304",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nitish_Kumar"
+ },
+ "p-nripendra-misra": {
+  "wikidata": "Q17067926",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nripendra_Misra"
+ },
+ "p-om-birla": {
+  "wikidata": "Q7089335",
+  "wikipedia": "https://en.wikipedia.org/wiki/Om_Birla"
+ },
+ "p-omar-abdullah": {
+  "wikidata": "Q2745305",
+  "wikipedia": "https://en.wikipedia.org/wiki/Omar_Abdullah"
+ },
+ "p-pankaj-chaudhary": {
+  "wikidata": "Q7131282",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pankaj_Chaudhary"
+ },
+ "p-praful-patel": {
+  "wikidata": "Q3595186",
+  "wikipedia": "https://en.wikipedia.org/wiki/Praful_Patel"
+ },
+ "p-prafulla-samal": {
+  "wikidata": "Q57981784",
+  "wikipedia": "https://en.wikipedia.org/wiki/Prafulla_Samal"
+ },
+ "p-prajwal-revanna": {
+  "wikidata": "Q63107416",
+  "wikipedia": "https://en.wikipedia.org/wiki/Prajwal_Revanna"
+ },
+ "p-prannoy-roy": {
+  "wikidata": "Q12067653",
+  "wikipedia": "https://en.wikipedia.org/wiki/Prannoy_Roy"
+ },
+ "p-prashant-bhushan": {
+  "wikidata": "Q3520886",
+  "wikipedia": "https://en.wikipedia.org/wiki/Prashant_Bhushan"
+ },
+ "p-pratap-sarnaik": {
+  "wikidata": "Q7238593",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pratap_Sarnaik"
+ },
+ "p-pushkar-singh-dhami": {
+  "wikidata": "Q28370220",
+  "wikipedia": "https://en.wikipedia.org/wiki/Pushkar_Singh_Dhami"
+ },
+ "p-rabri-devi": {
+  "wikidata": "Q3503625",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rabri_Devi"
+ },
+ "p-rajnath-singh": {
+  "wikidata": "Q3506475",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rajnath_Singh"
+ },
+ "p-rakesh-asthana": {
+  "wikidata": "Q42336739",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rakesh_Asthana"
+ },
+ "p-rana-kapoor": {
+  "wikidata": "Q7290636",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rana_Kapoor"
+ },
+ "p-ravish-kumar": {
+  "wikidata": "Q7296776",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ravish_Kumar"
+ },
+ "p-rhea-chakraborty": {
+  "wikidata": "Q7320290",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rhea_Chakraborty"
+ },
+ "p-rona-wilson": {
+  "wikidata": "Q56290866",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rona_Wilson"
+ },
+ "p-s-jaishankar": {
+  "wikidata": "Q16186720",
+  "wikipedia": "https://en.wikipedia.org/wiki/S._Jaishankar"
+ },
+ "p-saket-gokhale": {
+  "wikidata": "Q115857501",
+  "wikipedia": "https://en.wikipedia.org/wiki/Saket_Gokhale"
+ },
+ "p-samrat-choudhary": {
+  "wikidata": "Q65285292",
+  "wikipedia": "https://en.wikipedia.org/wiki/Samrat_Choudhary"
+ },
+ "p-santosh-gangwar": {
+  "wikidata": "Q7420653",
+  "wikipedia": "https://en.wikipedia.org/wiki/Santosh_Gangwar"
+ },
+ "p-satya-pal-malik": {
+  "wikidata": "Q7426876",
+  "wikipedia": "https://en.wikipedia.org/wiki/Satya_Pal_Malik"
+ },
+ "p-senthil-balaji": {
+  "wikidata": "Q7906247",
+  "wikipedia": "https://en.wikipedia.org/wiki/V._Senthil_Balaji"
+ },
+ "p-sharad-pawar": {
+  "wikidata": "Q982813",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sharad_Pawar"
+ },
+ "p-sheikh-hasina": {
+  "wikidata": "Q52183",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sheikh_Hasina"
+ },
+ "p-shivraj-singh-chouhan": {
+  "wikidata": "Q3180602",
+  "wikipedia": "https://en.wikipedia.org/wiki/Shivraj_Singh_Chouhan"
+ },
+ "p-siddharth-varadarajan": {
+  "wikidata": "Q7508125",
+  "wikipedia": "https://en.wikipedia.org/wiki/Siddharth_Varadarajan"
+ },
+ "p-sonia-gandhi": {
+  "wikidata": "Q163225",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sonia_Gandhi"
+ },
+ "p-sovan-chatterjee": {
+  "wikidata": "Q177188",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sovan_Chatterjee"
+ },
+ "p-stan-swamy": {
+  "wikidata": "Q100275270",
+  "wikipedia": "https://en.wikipedia.org/wiki/Stan_Swamy"
+ },
+ "p-subhash-guttedar": {
+  "wikidata": "Q92797359",
+  "wikipedia": "https://en.wikipedia.org/wiki/Subhash_Guttedar"
+ },
+ "p-sujana-chowdary": {
+  "wikidata": "Q8045766",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sujana_Chowdary"
+ },
+ "p-sunetra-pawar": {
+  "wikidata": "Q126924435",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sunetra_Pawar"
+ },
+ "p-surendra-gadling": {
+  "wikidata": "Q56292813",
+  "wikipedia": "https://en.wikipedia.org/wiki/Surendra_Gadling"
+ },
+ "p-suresh-chavhanke": {
+  "wikidata": "Q21170485",
+  "wikipedia": "https://en.wikipedia.org/wiki/Suresh_Chavhanke"
+ },
+ "p-sushant-singh-rajput": {
+  "wikidata": "Q10296530",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sushant_Singh_Rajput"
+ },
+ "p-sushma-swaraj": {
+  "wikidata": "Q1652493",
+  "wikipedia": "https://en.wikipedia.org/wiki/Sushma_Swaraj"
+ },
+ "p-suvendu-adhikari": {
+  "wikidata": "Q7650495",
+  "wikipedia": "https://en.wikipedia.org/wiki/Suvendu_Adhikari"
+ },
+ "p-swami-chinmayanand": {
+  "wikidata": "Q13122257",
+  "wikipedia": "https://en.wikipedia.org/wiki/Chinmayanand_(politician)"
+ },
+ "p-teesta-setalvad": {
+  "wikidata": "Q2312503",
+  "wikipedia": "https://en.wikipedia.org/wiki/Teesta_Setalvad"
+ },
+ "p-tejashwi-yadav": {
+  "wikidata": "Q14317045",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tejashwi_Yadav"
+ },
+ "p-tejasvi-surya": {
+  "wikidata": "Q63992659",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tejasvi_Surya"
+ },
+ "p-tg-venkatesh": {
+  "wikidata": "Q17069893",
+  "wikipedia": "https://en.wikipedia.org/wiki/T._G._Venkatesh"
+ },
+ "p-tushar-mehta": {
+  "wikidata": "Q60194476",
+  "wikipedia": "https://en.wikipedia.org/wiki/Tushar_Mehta"
+ },
+ "p-uddhav-thackeray": {
+  "wikidata": "Q3634346",
+  "wikipedia": "https://en.wikipedia.org/wiki/Uddhav_Thackeray"
+ },
+ "p-vasundhara-raje": {
+  "wikidata": "Q2997305",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vasundhara_Raje"
+ },
+ "p-venkaiah-naidu": {
+  "wikidata": "Q3764667",
+  "wikipedia": "https://en.wikipedia.org/wiki/Venkaiah_Naidu"
+ },
+ "p-vijay-mallya": {
+  "wikidata": "Q173118",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vijay_Mallya"
+ },
+ "p-vijay-rupani": {
+  "wikidata": "Q7929316",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vijay_Rupani"
+ },
+ "p-vikram-misri": {
+  "wikidata": "Q107483708",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vikram_Misri"
+ },
+ "p-vinesh-phogat": {
+  "wikidata": "Q17466644",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vinesh_Phogat"
+ },
+ "p-vinod-adani": {
+  "wikidata": "Q103991895",
+  "wikipedia": "https://en.wikipedia.org/wiki/Vinod_Adani"
+ },
+ "p-yamini-jadhav": {
+  "wikidata": "Q72301745",
+  "wikipedia": "https://en.wikipedia.org/wiki/Yamini_Jadhav"
+ },
+ "p-yashwant-jadhav": {
+  "wikidata": "Q29343562",
+  "wikipedia": "https://en.wikipedia.org/wiki/Yashwant_Jadhav"
+ },
+ "p-yogi-adityanath": {
+  "wikidata": "Q4683097",
+  "wikipedia": "https://en.wikipedia.org/wiki/Yogi_Adityanath"
+ },
+ "p-zakia-jafri": {
+  "wikidata": "Q132021189",
+  "wikipedia": "https://en.wikipedia.org/wiki/Zakia_Jafri"
+ },
+ "party-aap": {
+  "wikidata": "Q129844",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aam_Aadmi_Party"
+ },
+ "party-aiadmk": {
+  "wikidata": "Q651141",
+  "wikipedia": "https://en.wikipedia.org/wiki/All_India_Anna_Dravida_Munnetra_Kazhagam"
+ },
+ "party-bjd": {
+  "wikidata": "Q859993",
+  "wikipedia": "https://en.wikipedia.org/wiki/Biju_Janata_Dal"
+ },
+ "party-bjp": {
+  "wikidata": "Q10230",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bharatiya_Janata_Party"
+ },
+ "party-brs": {
+  "wikidata": "Q3518390",
+  "wikipedia": "https://en.wikipedia.org/wiki/Bharat_Rashtra_Samithi"
+ },
+ "party-dmk": {
+  "wikidata": "Q1255973",
+  "wikipedia": "https://en.wikipedia.org/wiki/Dravida_Munnetra_Kazhagam"
+ },
+ "party-inc": {
+  "wikidata": "Q10225",
+  "wikipedia": "https://en.wikipedia.org/wiki/Indian_National_Congress"
+ },
+ "party-jdu": {
+  "wikidata": "Q904827",
+  "wikipedia": "https://en.wikipedia.org/wiki/Janata_Dal_(United)"
+ },
+ "party-jmm": {
+  "wikidata": "Q3273397",
+  "wikipedia": "https://en.wikipedia.org/wiki/Jharkhand_Mukti_Morcha"
+ },
+ "party-ncp": {
+  "wikidata": "Q1561861",
+  "wikipedia": "https://en.wikipedia.org/wiki/Nationalist_Congress_Party"
+ },
+ "party-rjd": {
+  "wikidata": "Q3176919",
+  "wikipedia": "https://en.wikipedia.org/wiki/Rashtriya_Janata_Dal"
+ },
+ "party-shiv-sena": {
+  "wikidata": "Q59177",
+  "wikipedia": "https://en.wikipedia.org/wiki/Shiv_Sena"
+ },
+ "party-tdp": {
+  "wikidata": "Q2279320",
+  "wikipedia": "https://en.wikipedia.org/wiki/Telugu_Desam_Party"
+ },
+ "party-tmc": {
+  "wikidata": "Q912899",
+  "wikipedia": "https://en.wikipedia.org/wiki/Trinamool_Congress"
+ },
+ "party-ysrcp": {
+  "wikidata": "Q8046035",
+  "wikipedia": "https://en.wikipedia.org/wiki/YSR_Congress_Party"
+ }
+}

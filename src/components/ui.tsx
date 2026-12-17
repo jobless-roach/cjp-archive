@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import {
   Ban, Banknote, Check, Circle, Copy, Download, EyeOff, FileText, Gavel, Handshake, Lock, Mic, Newspaper,
   Repeat, Scale, Search, Share2, Siren, Eraser,
@@ -188,6 +188,41 @@ export function ShareBar({ c, notify }: { c: CaseFile; notify: (t: string) => vo
         <Share2 size={14} />
       </button>
     </div>
+  );
+}
+
+/** path -> [card address, alt text]; written by scripts/prerender.mjs. Fetched once, when a page first shows a card. */
+let cardsJson: Promise<Record<string, [string, string]>> | undefined;
+type CardMap = Record<string, [string, string]>;
+const loadCards = (): Promise<CardMap> =>
+  (cardsJson ||= fetch('/og-cards.json')
+    .then((r) => (r.ok ? (r.json() as Promise<CardMap>) : {}))
+    .catch((): CardMap => ({})));
+
+/**
+ * The page's share card (the same picture WhatsApp and X show), so readers can save or forward it, and image
+ * search finds it next to the words it illustrates. Renders nothing where the page has no card (local dev).
+ */
+export function ShareCardImage({ path, what = 'Share card for this page.' }: { path: string; what?: string }) {
+  const [card, setCard] = useState<[string, string] | undefined>();
+  useEffect(() => {
+    let live = true;
+    loadCards().then((m) => live && setCard(m[path]));
+    return () => {
+      live = false;
+    };
+  }, [path]);
+  if (!card) return null;
+  const [src, alt] = card;
+  return (
+    <figure className="share-card">
+      <a href={src} target="_blank" rel="noopener" title="Open the full-size card">
+        <img src={src} alt={alt} width={1200} height={630} loading="lazy" decoding="async" />
+      </a>
+      <figcaption className="mono">
+        {what} Free to reuse under CC BY 4.0 with a link back. <a href={src} download>Save image</a>
+      </figcaption>
+    </figure>
   );
 }
 

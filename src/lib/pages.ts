@@ -18,15 +18,34 @@ const s = atlas.stats;
 export interface PageMeta {
   path: string;
   title: string;
+  /** The <meta name="description">: at most DESC_MAX characters, so Google and Bing show it whole. */
   description: string;
+  /** The longer summary: link previews, JSON-LD, llms.txt and the Markdown copy. */
+  summary: string;
   /** Short name for breadcrumbs and link text. */
   name: string;
 }
 
-const brand = (t: string) => `${t} | ${SITE_NAME}`;
-const clip = (t: string, n = 300) => (t.length <= n ? t : `${t.slice(0, n - 1).replace(/\s+\S*$/, '')}…`);
+/** Bing flags titles over 70 characters; Google cuts them near 60. */
+const TITLE_MAX = 70;
+/** Bing flags descriptions over 160 characters; Google cuts them near 155. */
+export const DESC_MAX = 158;
 
-export const HOME_TITLE = `${SITE_NAME}: ${TAGLINE} Corruption, agencies and cover-ups under BJP rule, 2014–2026`;
+/** Adds the site name when it fits. Search engines show the site name on their own line anyway. */
+const brand = (t: string) => (t.length + SITE_NAME.length + 3 <= TITLE_MAX ? `${t} | ${SITE_NAME}` : t);
+const clip = (t: string, n = 300) => (t.length <= n ? t : `${t.slice(0, n - 1).replace(/\s+\S*$/, '')}…`);
+/** A description that fits DESC_MAX: whole sentences if they fill most of it, else cut at a word. */
+export function shortDesc(t: string, n = DESC_MAX): string {
+  if (t.length <= n) return t;
+  const head = t.slice(0, n + 1);
+  const end = Math.max(head.lastIndexOf('. '), head.lastIndexOf('? '), head.endsWith('.') ? head.length - 1 : -1);
+  if (end >= n * 0.6) return t.slice(0, end + 1);
+  return clip(t, n);
+}
+
+export const HOME_TITLE = `BJP corruption scandal list: scams in India since 2014 | ${SITE_NAME}`;
+/** What link previews (WhatsApp, X) show for the front page: the brand, not the search phrase. */
+export const HOME_SHARE_TITLE = `${SITE_NAME}: ${TAGLINE} The record, 2014–2026`;
 
 type Fixed = Exclude<Route['name'], 'case' | 'chapter' | 'person'>;
 
@@ -38,27 +57,27 @@ const FIXED: Record<Fixed, () => { name: string; title: string; description: str
   }),
   'washing-machine': () => ({
     name: 'The washing machine',
-    title: brand(`BJP washing machine: ${washRows().length} leaders who joined the BJP after corruption cases`),
+    title: brand(`BJP washing machine list: ${washRows().length} leaders who joined after corruption cases`),
     description: `The BJP washing machine, leader by leader: ${washRows().length} politicians accused of corruption, often by the BJP itself, who then joined the BJP or an ally. When they were accused, when they switched, and what happened to the ED, CBI or court case next. Every date sourced.`,
   }),
   money: () => ({
     name: 'The money heist: electoral bonds',
-    title: brand('Electoral bonds data: party-wise totals and the companies that paid after raids'),
+    title: brand('Electoral bonds list: party-wise totals, BJP share, top buyers'),
     description: "Electoral bonds, party-wise and company by company: how much the BJP and every other party cashed, the top buyers, and the firms that bought bonds while facing ED, CBI or tax action. Built on the bond data SBI published on the Supreme Court's orders in 2024.",
   }),
   overpaid: () => ({
     name: 'Mehenga Mart',
-    title: brand(`Mehenga Mart: ${overpaid.length} overpriced government purchases, receipt by receipt`),
+    title: brand(`Mehenga Mart: ${overpaid.length} overpriced government purchases`),
     description: `Mehenga Mart: ${overpaid.length} receipts where public money bought bins, lights, medicines, roads and jets far above a fair price. Each names what was paid, the benchmark, and where both numbers come from.`,
   }),
   numbers: () => ({
     name: 'Modi-fied: India in numbers',
-    title: brand(`India since 2014 in numbers: ED convictions, bank write-offs, press freedom and ${CHARTS.length - 3} more charts`),
+    title: brand(`India since 2014 in ${CHARTS.length} charts: ED, bank write-offs, press freedom`),
     description: `Modi-fied: what twelve years did to the numbers, in ${CHARTS.length} charts. Bank write-offs, CAG reports per year, ED convictions, press freedom and more, each from Parliament answers, audits, court filings or official data.`,
   }),
   tv: () => ({
     name: 'GODI media',
-    title: brand('GODI media: what it means, the channels, and what TV said against the record'),
+    title: brand('Godi media meaning, channels list and what TV said vs the record'),
     description: `What godi media means, which channels turn up most in the record, and what prime-time TV said set against the court order, fact-check or official record that contradicts it. Plus the circus: ${CIRCUS.length} moments Indian TV aired when nobody checked.`,
   }),
   method: () => ({
@@ -68,12 +87,12 @@ const FIXED: Record<Fixed, () => { name: string; title: string; description: str
   }),
   all: () => ({
     name: 'All cases',
-    title: brand(`All ${nf(s.cases)} cases: corruption, scams and cover-ups under BJP rule, 2014–2026`),
+    title: brand(`List of scams in India since 2014: all ${nf(s.cases)} sourced cases`),
     description: `All ${nf(s.cases)} cases in the archive, from the washing machine and electoral bonds to CAG audits, collapses, press freedom and cover-ups. Sort by evidence strength, date or money involved.`,
   }),
   data: () => ({
     name: 'Download the data',
-    title: brand(`India corruption dataset: ${nf(s.cases)} cases and ${nf(s.sources)} sources, free CSV and JSON download`),
+    title: brand(`India corruption dataset: ${nf(s.cases)} cases, free CSV and JSON`),
     description: `The CJP Archive dataset: ${nf(s.cases)} cases and ${nf(s.sources)} sources as JSON and CSV, with evidence labels, outcomes, dates, people and a link to every source document. Free to check, copy and reuse.`,
   }),
   timeline: () => ({
@@ -99,6 +118,11 @@ const FIXED: Record<Fixed, () => { name: string; title: string; description: str
 };
 
 export function metaFor(route: Route): PageMeta {
+  const m = rawMeta(route);
+  return { ...m, summary: m.description, description: shortDesc(m.description) };
+}
+
+function rawMeta(route: Route): Omit<PageMeta, 'summary'> {
   const path = pathOf(route);
   switch (route.name) {
     case 'case': {
@@ -111,7 +135,8 @@ export function metaFor(route: Route): PageMeta {
       if (!ch) break;
       const n = casesInChapter(ch.id).length;
       const lead = CHAPTER_SEO[ch.id] || `${ch.title}: ${ch.kicker}`;
-      return { path, name: ch.title, title: brand(`${lead} (${n} cases)`), description: clip(`${ch.title}. ${ch.line} ${n} case files, each with its sources, the official response and how it ended.`) };
+      const withCount = `${lead} (${n} cases)`;
+      return { path, name: ch.title, title: brand(withCount.length <= TITLE_MAX ? withCount : lead), description: clip(`${ch.title}. ${ch.line} ${n} case files, each with its sources, the official response and how it ended.`) };
     }
     case 'person': {
       const e = ENTITY_BY_ID[route.id];
@@ -135,7 +160,9 @@ export function metaFor(route: Route): PageMeta {
         if (!c) break;
         const name = chartName(c);
         const outlets = [...new Set(c.sources.map((x) => x.outlet).filter(Boolean))].slice(0, 3).join(', ');
-        return { path, name, title: brand(name === c.title ? c.title : `${name}: ${c.title}`), description: clip(`${c.title} ${c.explain}${outlets ? ` Source: ${outlets}.` : ''}`, 300) };
+        // The chart's plain name, plus its finding only when the two fit in a search result's title.
+        const full = name === c.title ? c.title : `${name}: ${c.title}`;
+        return { path, name, title: brand(full.length <= TITLE_MAX ? full : name), description: clip(`${c.title} ${c.explain}${outlets ? ` Source: ${outlets}.` : ''}`, 300) };
       }
       break;
     case 'timeline':
@@ -152,6 +179,6 @@ export function metaFor(route: Route): PageMeta {
     default:
       break;
   }
-  const fixed = (FIXED as Record<string, () => Omit<PageMeta, 'path'>>)[route.name] || FIXED.home;
+  const fixed = (FIXED as Record<string, () => Omit<PageMeta, 'path' | 'summary'>>)[route.name] || FIXED.home;
   return { path, ...fixed() };
 }

@@ -8,6 +8,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import zlib from 'node:zlib';
 import satori from 'satori';
 import { Resvg } from '@resvg/resvg-js';
 
@@ -329,6 +330,32 @@ function pageCard(s) {
   });
 }
 
+/* ---------- licence metadata ---------- */
+const xmlEsc = (t) => String(t ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+/**
+ * XMP with the IPTC fields Google Images reads for its "Licensable" badge (creator, credit line, copyright
+ * notice, web statement of rights, licensor URL), plus the card's title and description. The file keeps them
+ * wherever it is shared, so a reposted card still names its source.
+ */
+function xmpPacket({ title, alt, url, licenseUrl, licensePage, credit }) {
+  return `<?xpacket begin="\uFEFF" id="W5M0MpCehiHzreSzNTczkc9d"?>
+<x:xmpmeta xmlns:x="adobe:ns:meta/"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xmpRights="http://ns.adobe.com/xap/1.0/rights/" xmlns:photoshop="http://ns.adobe.com/photoshop/1.0/" xmlns:plus="http://ns.useplus.org/ldf/xmp/1.0/" xmlns:Iptc4xmpCore="http://iptc.org/std/Iptc4xmpCore/1.0/xmlns/" photoshop:Credit="${xmlEsc(credit)}" photoshop:Source="${xmlEsc(url)}" xmpRights:Marked="True" xmpRights:WebStatement="${xmlEsc(licenseUrl)}"><dc:creator><rdf:Seq><rdf:li>CJP Archive</rdf:li></rdf:Seq></dc:creator><dc:rights><rdf:Alt><rdf:li xml:lang="x-default">CJP Archive, CC BY 4.0. Free to reuse with a link to ${xmlEsc(url)}</rdf:li></rdf:Alt></dc:rights><dc:title><rdf:Alt><rdf:li xml:lang="x-default">${xmlEsc(title)}</rdf:li></rdf:Alt></dc:title><dc:description><rdf:Alt><rdf:li xml:lang="x-default">${xmlEsc(alt)}</rdf:li></rdf:Alt></dc:description><xmpRights:UsageTerms><rdf:Alt><rdf:li xml:lang="x-default">CC BY 4.0: credit CJP Archive and link to the page.</rdf:li></rdf:Alt></xmpRights:UsageTerms><plus:Licensor><rdf:Seq><rdf:li rdf:parseType="Resource"><plus:LicensorName>CJP Archive</plus:LicensorName><plus:LicensorURL>${xmlEsc(licensePage)}</plus:LicensorURL></rdf:li></rdf:Seq></plus:Licensor><Iptc4xmpCore:CreatorContactInfo rdf:parseType="Resource"><Iptc4xmpCore:CiUrlWork>${xmlEsc(licensePage.replace(/\/data\/.*$/, '/'))}</Iptc4xmpCore:CiUrlWork></Iptc4xmpCore:CreatorContactInfo></rdf:Description></rdf:RDF></x:xmpmeta>
+<?xpacket end="r"?>`;
+}
+/** The PNG with an iTXt XMP chunk right after IHDR, where readers look for it. */
+function withXmp(png, meta) {
+  if (!meta) return png;
+  const text = Buffer.from(xmpPacket(meta), 'utf8');
+  const data = Buffer.concat([Buffer.from('XML:com.adobe.xmp\0\0\0\0\0', 'latin1'), text]);
+  const type = Buffer.from('iTXt', 'latin1');
+  const len = Buffer.alloc(4);
+  len.writeUInt32BE(data.length);
+  const crc = Buffer.alloc(4);
+  crc.writeUInt32BE(zlib.crc32(Buffer.concat([type, data])) >>> 0);
+  const ihdrEnd = 8 + 4 + 4 + png.readUInt32BE(8) + 4;
+  return Buffer.concat([png.subarray(0, ihdrEnd), len, type, data, crc, png.subarray(ihdrEnd)]);
+}
+
 /* ---------- renderer ---------- */
 export function createRenderer(root) {
   const nm = (pkg, file) => fs.readFileSync(path.join(root, 'node_modules', pkg, 'files', file));
@@ -358,8 +385,11 @@ export function createRenderer(root) {
 
   return {
     keyOf,
-    /** Writes the card to `file`, drawing it only if the cache has no card for this content. Returns true if drawn. */
-    async write(spec, file) {
+    /**
+     * Writes the card to `file`, drawing it only if the cache has no card for this content. Returns true if drawn.
+     * `meta` ({ title, alt, url, licenseUrl, licensePage, credit }) goes into the file as XMP licence metadata.
+     */
+    async write(spec, file, meta) {
       const key = keyOf(spec);
       const cached = path.join(cacheDir, `${key}.png`);
       let drawn = false;
@@ -368,7 +398,7 @@ export function createRenderer(root) {
         drawn = true;
       }
       fs.mkdirSync(path.dirname(file), { recursive: true });
-      fs.copyFileSync(cached, file);
+      fs.writeFileSync(file, withXmp(fs.readFileSync(cached), meta));
       return drawn;
     },
   };

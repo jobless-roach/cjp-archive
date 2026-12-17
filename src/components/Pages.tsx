@@ -682,11 +682,11 @@ export function DataPage() {
           </table>
         </div>
       </section>
-      <section className="section" data-rail="Using it">
+      <section className="section" id="license" data-rail="Using it">
         <div className="read">
           <h2 className="h2">Using it</h2>
           <p style={{ fontSize: 18 }}>
-            The data and text are free to reuse under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>: credit CJP Archive and link to cjparchive.site. The code is MIT-licensed. Cite it as <em>CJP Archive, cjparchive.site</em>, with the date you downloaded it. The data changes when we correct something, and the commit history on GitHub shows each change. If you find an error, <a href={ISSUES_URL} target="_blank" rel="noopener noreferrer">open an issue</a> with the source that shows it.
+            The data, the text and every page's share card are free to reuse under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>: credit CJP Archive and link to cjparchive.site. The code is MIT-licensed. Cite it as <em>CJP Archive, cjparchive.site</em>, with the date you downloaded it. The data changes when we correct something, and the commit history on GitHub shows each change. If you find an error, <a href={ISSUES_URL} target="_blank" rel="noopener noreferrer">open an issue</a> with the source that shows it.
           </p>
           <p style={{ fontSize: 18 }}>
             A raid followed by a donation is two dated facts, not proof of a bribe. Keep the evidence label and the official response next to any claim you reuse, as the site does. <a href={href.method()}>How we check</a>.

@@ -16,13 +16,17 @@
 
 # Every page has a Markdown copy at index.md (scripts/prerender.mjs). Agents that send Accept: text/markdown get it
 # on the page's own address through a Cloudflare URL Rewrite Rule, hence Vary: Accept.
+# The pages themselves: say UTF-8 in the header too (Cloudflare adds tags above <meta charset> at the edge).
 /
+  Content-Type: text/html; charset=utf-8
   Link: </index.md>; rel="alternate"; type="text/markdown"
   Vary: Accept
 /:a/
+  Content-Type: text/html; charset=utf-8
   Link: </:a/index.md>; rel="alternate"; type="text/markdown"
   Vary: Accept
 /:a/:b/
+  Content-Type: text/html; charset=utf-8
   Link: </:a/:b/index.md>; rel="alternate"; type="text/markdown"
   Vary: Accept
 
@@ -52,6 +56,8 @@
   Content-Type: text/plain; charset=utf-8
 /robots.txt
   Content-Type: text/plain; charset=utf-8
+/og-cards.json
+  Content-Type: application/json; charset=utf-8
 
 # Share cards: the file name carries a content hash, so a changed card is a new address.
 /og/*

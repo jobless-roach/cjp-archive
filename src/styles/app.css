@@ -928,3 +928,11 @@ input[type='checkbox'] { width: 18px; height: 18px; accent-color: var(--red); }
 .chart-more a:hover { border-color: var(--ink); }
 .chart-more b { font-family: var(--f-head); font-size: 18px; line-height: 1.2; }
 .chart-more span { font-size: 15px; color: var(--ink-2); }
+
+/* ---------- share card shown on the page (case, chart and person pages; static copy and app) ---------- */
+.share-card, .ssr-card { margin: 16px 0 0; }
+.share-card img, .ssr-card img { display: block; width: 100%; max-width: 640px; height: auto; border: 1px solid var(--line); background: var(--card); }
+.share-card figcaption, .ssr-card figcaption { margin-top: 8px; font-size: 12.5px; color: var(--muted); }
+.share-card figcaption a, .ssr-card figcaption a { color: var(--ink); }
+.ssr-card { margin: 28px 0 8px; }
+.chart-solo .share-card { margin-top: 24px; }

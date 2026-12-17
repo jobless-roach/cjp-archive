@@ -9,7 +9,7 @@ import { fmtDate, fmtShortDate, initials } from '../lib/format';
 import { href, queryParam } from '../lib/router';
 import { personQuestions } from '../lib/questions';
 import { Questions } from './Questions';
-import { Avatar, CaseCard, KindIcon, kindGroup, SectionHead } from './ui';
+import { Avatar, CaseCard, KindIcon, kindGroup, SectionHead, ShareCardImage } from './ui';
 
 function coEntities(e: Entity, limit = 24) {
   const counts = new Map<string, number>();
@@ -121,6 +121,11 @@ export function PersonPage({ id }: { id: string }) {
             ))}
           </div>
         </section>
+        {cases.length >= 2 && (
+          <section className="section" style={{ paddingTop: 0 }}>
+            <ShareCardImage path={href.person(e.id)} />
+          </section>
+        )}
         <Questions items={personQuestions(e)} />
         {co.length > 0 && (
           <section className="section" style={{ paddingTop: 0 }}>

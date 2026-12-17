@@ -7,7 +7,7 @@ import { questionsFor } from '../lib/questions';
 import { Questions } from './Questions';
 import { href } from '../lib/router';
 import { ChartCard } from './Charts';
-import { SectionHead } from './ui';
+import { SectionHead, ShareCardImage } from './ui';
 import { CasesByYear, EndingsByChapter, EvidenceLadder, MostConnected, WhereCases } from './Overview';
 
 const CAG_ID = 'cag-reports-filed-per-year';
@@ -301,6 +301,7 @@ export function ChartPage({ id }: { id: string }) {
       <section className="section">
         <div className="wrap chart-solo">
           <ChartCard chart={{ ...chart, kicker: undefined }} permalink={false} />
+          <ShareCardImage path={href.numbers(chart.id)} what="This chart as a share card." />
           {cf && (
             <p className="chart-case">
               <span className="kicker">The case file</span>

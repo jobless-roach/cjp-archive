@@ -42,6 +42,13 @@ const { DATA_FILES } = await load('/src/data/dataFiles.ts');
 await vite.close();
 
 const OVERPAID = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'data', 'overpaid.json'), 'utf8'));
+// Wikidata and Wikipedia for people and bodies (scripts/wikidata.mjs): schema.org sameAs, so search and AI
+// engines tie each page to the right Amit Shah or Adani Group instead of guessing from the name.
+const WIKIDATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'data', 'wikidata.json'), 'utf8'));
+const sameAsOf = (id) => {
+  const w = WIKIDATA[id];
+  return w ? { sameAs: [w.wikipedia, `https://www.wikidata.org/wiki/${w.wikidata}`].filter(Boolean) } : {};
+};
 const { atlas, CASES, CASE_BY_ID, ENTITY_BY_ID, CHARTS } = A;
 const { CHAPTER_BY_ID, EVIDENCE_META, OUTCOME_META, KIND_META, SOURCE_TYPE_LABEL, HOW_IT_WORKS, partyLabel } = M;
 const { href, pathOf } = R;
@@ -109,7 +116,7 @@ const footer = `<footer class="foot"><div class="wrap foot-in"><div class="foot-
   [href.data(), 'Download the data'],
 ]
   .map(([to, t]) => link(to, t))
-  .join('')}<span class="foot-k">Chapters</span>${chaptersWithCases.map((ch) => link(href.chapter(ch.id), ch.title)).join('')}</nav></div></footer>`;
+  .join('')}<span class="foot-k">Follow</span>${S.SOCIAL.map((x) => `<a href="${esc(x.url)}" target="_blank" rel="me noopener">${esc(x.name)}</a>`).join('')}<span class="foot-k">Chapters</span>${chaptersWithCases.map((ch) => link(href.chapter(ch.id), ch.title)).join('')}</nav></div></footer>`;
 
 function crumbs(items) {
   return `<nav class="ssr-crumbs" aria-label="Breadcrumb">${items.map(([to, t], i) => (i < items.length - 1 ? link(to, t) : `<span aria-current="page">${esc(t)}</span>`)).join(' <span aria-hidden="true">/</span> ')}</nav>`;
@@ -165,20 +172,47 @@ const ORG_ID = `${SITE}/#org`;
 const DATA_LICENSE = 'https://creativecommons.org/licenses/by/4.0/';
 const SITE_ID = `${SITE}/#website`;
 const ORG = {
-  '@type': 'Organization',
+  '@type': 'NewsMediaOrganization',
   '@id': ORG_ID,
   name: 'CJP Archive',
+  alternateName: ['cjparchive.site', S.TAGLINE.replace(/\.$/, '')],
   url: `${SITE}/`,
   logo: { '@type': 'ImageObject', url: `${SITE}/icon-512.png`, width: 512, height: 512 },
-  sameAs: [REPO],
+  description: 'An open, sourced archive of corruption, agency misuse, electoral bonds, audits, press freedom and TV propaganda in India, 2014 to 2026. Every claim links to the court order, CAG audit, Parliament answer or official record it comes from.',
+  foundingDate: LAUNCH,
+  areaServed: { '@type': 'Country', name: 'India' },
+  knowsAbout: ['Corruption in India', 'Electoral bonds', 'Enforcement Directorate', 'Central Bureau of Investigation', 'Comptroller and Auditor General of India', 'Press freedom in India', 'Godi media'],
+  publishingPrinciples: `${SITE}/method/`,
+  verificationFactCheckingPolicy: `${SITE}/method/`,
+  correctionsPolicy: `${SITE}/method/`,
+  actionableFeedbackPolicy: S.ISSUES_URL,
+  sameAs: [REPO, ...S.SOCIAL.map((x) => x.url)],
 };
+/** Share cards are ours and CC BY 4.0, like the data: say so where Google Images reads it (the Licensable badge). */
+const LICENSE_PAGE = `${SITE}/data/#license`;
+const imageLd = (url, caption) => ({
+  '@type': 'ImageObject',
+  url,
+  contentUrl: url,
+  width: OG_W,
+  height: OG_H,
+  caption,
+  license: DATA_LICENSE,
+  acquireLicensePage: LICENSE_PAGE,
+  creditText: 'CJP Archive (cjparchive.site)',
+  creator: { '@type': 'Organization', name: 'CJP Archive', url: `${SITE}/` },
+  copyrightNotice: 'CJP Archive, CC BY 4.0',
+});
+/** The page's share card shown on the page, so image search can find it next to the words it illustrates. */
+const cardFigure = (image, alt, what) =>
+  `<figure class="ssr-card"><img src="${esc(image.replace(SITE, ''))}" alt="${esc(alt)}" width="${OG_W}" height="${OG_H}" loading="lazy" decoding="async"><figcaption class="mono">${esc(what)} Free to reuse under CC BY 4.0 with a link back. ${link(LICENSE_PAGE.replace(SITE, ''), 'Licence')}</figcaption></figure>`;
 const WEBSITE = {
   '@type': 'WebSite',
   '@id': SITE_ID,
   name: 'CJP Archive',
   alternateName: S.TAGLINE.replace(/\.$/, ''),
   url: `${SITE}/`,
-  description: P.metaFor({ name: 'home' }).description,
+  description: P.metaFor({ name: 'home' }).summary,
   inLanguage: 'en-IN',
   publisher: { '@id': ORG_ID },
 };
@@ -245,10 +279,10 @@ const OG = createRenderer(ROOT);
 const ogJobs = [];
 const LABEL = { home: 'India, Modi-fied', all: 'All cases', data: 'Open data', method: 'How we check', connections: 'Connections', timeline: 'Year by year', story: 'The story', worse: 'The fair test', tv: 'GODI media', overpaid: 'Mehenga Mart', money: 'Electoral bonds', 'washing-machine': 'Washing machine', numbers: 'The numbers', chapter: 'Chapter', person: 'Person', case: 'Case file' };
 /** Plans the page's card and returns its address. The content hash in the name makes a changed card a new URL. */
-function planCard(pathname, spec) {
+function planCard(pathname, spec, xmp) {
   const key = OG.keyOf(spec).slice(0, 10);
   const rel = pathname === '/' ? `og/home-${key}.png` : `og/${pathname.split('/').filter(Boolean).join('/')}-${key}.png`;
-  ogJobs.push({ spec, file: path.join(DIST, ...rel.split('/')) });
+  ogJobs.push({ spec, file: path.join(DIST, ...rel.split('/')), xmp });
   return `${SITE}/${rel}`;
 }
 /** Words for the card's image description (og:image:alt), from the card itself. */
@@ -266,6 +300,9 @@ const outcomeLine = (list) => {
 };
 
 /* ---------- page writer ---------- */
+/** Where a page's body wants its share card shown (replaced in addPage, which knows the card's address). */
+const CARD_SLOT = '<!--share-card-->';
+const CARD_WHAT = { case: 'Share card for this case.', numbers: 'This chart as a share card.', person: 'Share card for this page.', chapter: 'Share card for this chapter.' };
 const pages = [];
 /** path -> Markdown, for llms-full.txt and the per-chapter llms.txt files. */
 const MD = new Map();
@@ -277,9 +314,9 @@ const MD = new Map();
 function addPage({ route, body, trail, ld = [], type = 'WebPage', index = true, ogType = 'website', main, facts, card }) {
   const meta = P.metaFor(route);
   const url = abs(meta.path);
-  const spec = card || { kind: 'page', label: LABEL[route.name] || 'CJP Archive', title: meta.name || brandless(meta.title), dek: meta.description };
-  const image = planCard(meta.path, spec);
+  const spec = card || { kind: 'page', label: LABEL[route.name] || 'CJP Archive', title: meta.name || brandless(meta.title), dek: meta.summary };
   const imageAlt = cardAlt(spec);
+  const image = planCard(meta.path, spec, { title: brandless(meta.title), alt: imageAlt, url, licenseUrl: DATA_LICENSE, licensePage: LICENSE_PAGE, credit: 'CJP Archive (cjparchive.site)' });
   const h = crypto.createHash('sha1').update(body).digest('hex').slice(0, 12);
   const prev = lastmod[meta.path];
   const published = prev?.published || (route.name === 'case' || route.name === 'home' ? LAUNCH : TODAY);
@@ -291,35 +328,35 @@ function addPage({ route, body, trail, ld = [], type = 'WebPage', index = true, 
     '@id': `${url}#page`,
     url,
     name: brandless(meta.title),
-    description: meta.description,
+    description: meta.summary,
     inLanguage: 'en-IN',
     isPartOf: { '@id': SITE_ID },
     datePublished: published,
     dateModified: modified,
     ...(trail ? { breadcrumb: { '@id': `${url}#breadcrumb` } } : {}),
     ...(main ? { mainEntity: main } : {}),
-    primaryImageOfPage: { '@type': 'ImageObject', url: image, width: OG_W, height: OG_H, caption: imageAlt },
+    primaryImageOfPage: imageLd(image, imageAlt),
   };
   const graph = [pageLd, ...(trail ? [breadcrumbLd(url, trail)] : []), ...ld.map((x) => (typeof x === 'function' ? x({ published, modified, url, image }) : x)), WEBSITE, ORG];
   const jsonld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c');
 
-  const ogTitle = route.name === 'home' ? meta.title : brandless(meta.title);
+  const ogTitle = route.name === 'home' ? P.HOME_SHARE_TITLE : brandless(meta.title);
   let html = shell
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(meta.title)}</title>`)
     .replace(/<meta name="description"[^>]*>/, `<meta name="description" content="${esc(meta.description)}" />`)
     .replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${url}" />\n    <link rel="alternate" type="text/markdown" href="${mdPathOf(meta.path)}" title="This page as Markdown" />`)
     .replace(/<meta name="robots"[^>]*>/, `<meta name="robots" content="${index ? 'index, follow, max-image-preview:large, max-snippet:-1' : 'noindex, follow'}" />`)
     .replace(/<meta property="og:title"[^>]*>/, `<meta property="og:title" content="${esc(ogTitle)}" />`)
-    .replace(/<meta property="og:description"[^>]*>/, `<meta property="og:description" content="${esc(meta.description)}" />`)
+    .replace(/<meta property="og:description"[^>]*>/, `<meta property="og:description" content="${esc(meta.summary)}" />`)
     .replace(/<meta property="og:url"[^>]*>/, `<meta property="og:url" content="${url}" />`)
     .replace(/<meta property="og:type"[^>]*>/, `<meta property="og:type" content="${ogType}" />`)
     .replace(/<meta name="twitter:title"[^>]*>/, `<meta name="twitter:title" content="${esc(ogTitle)}" />`)
-    .replace(/<meta name="twitter:description"[^>]*>/, `<meta name="twitter:description" content="${esc(meta.description)}" />`)
+    .replace(/<meta name="twitter:description"[^>]*>/, `<meta name="twitter:description" content="${esc(meta.summary)}" />`)
     .replace(/<meta property="og:image" [^>]*>/, `<meta property="og:image" content="${image}" />\n    <meta property="og:image:type" content="image/png" />`)
     .replace(/<meta property="og:image:alt"[^>]*>/, `<meta property="og:image:alt" content="${esc(imageAlt)}" />`)
     .replace(/<meta name="twitter:image"[^>]*>/, `<meta name="twitter:image" content="${image}" />\n    <meta name="twitter:image:alt" content="${esc(imageAlt)}" />`)
     .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">${jsonld}</script>`)
-    .replace('<div id="root"></div>', `<div id="root"><div class="ssr" data-static="${esc(meta.path)}">${header}${body}${footer}</div></div>`);
+    .replace('<div id="root"></div>', `<div id="root"><div class="ssr" data-static="${esc(meta.path)}">${header}${body.replace(CARD_SLOT, () => cardFigure(image, imageAlt, CARD_WHAT[route.name] || 'Share card for this page.'))}${footer}</div></div>`);
   if (ogType === 'article') {
     html = html.replace('</head>', `    <meta property="article:published_time" content="${published}" />\n    <meta property="article:modified_time" content="${modified}" />\n  </head>`);
   }
@@ -328,10 +365,10 @@ function addPage({ route, body, trail, ld = [], type = 'WebPage', index = true, 
   const file = meta.path === '/' ? path.join(DIST, 'index.html') : path.join(DIST, ...meta.path.split('/').filter(Boolean), 'index.html');
   fs.mkdirSync(path.dirname(file), { recursive: true });
   fs.writeFileSync(file, html);
-  const md = markdownDoc({ title: brandless(meta.title), description: meta.description, url, published, modified, facts: { ...facts, image }, body });
+  const md = markdownDoc({ title: brandless(meta.title), description: meta.summary, url, published, modified, facts: { ...facts, image }, body: body.replace(CARD_SLOT, '') });
   fs.writeFileSync(path.join(path.dirname(file), 'index.md'), md);
   MD.set(meta.path, md);
-  pages.push({ path: meta.path, index, modified, title: brandless(meta.title), description: meta.description, kind: route.name, route, image });
+  pages.push({ path: meta.path, index, modified, title: brandless(meta.title), description: meta.summary, kind: route.name, route, image, imageAlt });
 }
 
 /* ---------- case pages ---------- */
@@ -364,6 +401,7 @@ for (const c of CASES) {
     .join('')}</ol>`;
   const caseCharts = chartsForCase(c.id);
   if (caseCharts.length) inner += `<h2 class="h2">In numbers</h2><ul class="ssr-plain">${caseCharts.map((x) => `<li>${link(href.numbers(x.id), SEO.chartName(x))}: ${esc(x.title)}</li>`).join('')}</ul>`;
+  inner += CARD_SLOT;
   if (related.length) inner += `<h2 class="h2">Related cases</h2>${caseList(related)}`;
   body += section(inner);
 
@@ -372,7 +410,7 @@ for (const c of CASES) {
     '@id': `${url}#article`,
     headline: c.headline.length > 110 ? `${c.headline.slice(0, 107)}...` : c.headline,
     description: c.dek,
-    image: [image],
+    image: [imageLd(image, `${c.headline} (CJP Archive share card)`)],
     datePublished: published,
     dateModified: modified,
     author: { '@id': ORG_ID },
@@ -381,13 +419,25 @@ for (const c of CASES) {
     articleSection: ch?.title,
     inLanguage: 'en-IN',
     keywords: (c.tags || []).join(', '),
-    about: people.slice(0, 12).map((e) => ({ '@type': e.type === 'person' ? 'Person' : 'Organization', name: e.name, url: abs(href.person(e.id)) })),
+    about: people.slice(0, 12).map((e) => ({ '@type': e.type === 'person' ? 'Person' : 'Organization', name: e.name, url: abs(href.person(e.id)), ...sameAsOf(e.id) })),
     contentLocation: c.where ? { '@type': 'Place', name: c.where } : undefined,
     citation: c.sources.slice(0, 40).map((s) => ({ '@type': 'CreativeWork', name: s.title || s.outlet, url: s.url, ...(s.outlet ? { publisher: { '@type': 'Organization', name: s.outlet } } : {}), ...(s.date ? { datePublished: s.date } : {}) })),
   });
   const facts = { section: ch?.title, evidence: evLabel(c), status: stamp(c), when, where: c.where, money: c.money?.label, sources: c.sources.length };
   const card = { kind: 'case', chapter: ch?.title || '', evidence: { label: evLabel(c), rank: EVIDENCE_META[c.evidence]?.rank || 0 }, stamp: stamp(c), tone: OUTCOME_META[c.outcome]?.tone || 'red', headline: c.headline, when, where: c.where || '', money: c.money?.label || '', sources: c.sources.length };
-  addPage({ route: { name: 'case', id: c.id }, body, trail, ld: [article], ogType: 'article', facts, card });
+  // A TV claim set against the record is a fact check: say so in ClaimReview, with the record's own words as the verdict.
+  const claimReview = ({ published, url }) => ({
+    '@type': 'ClaimReview',
+    '@id': `${url}#claim-review`,
+    url,
+    datePublished: published,
+    author: { '@id': ORG_ID },
+    claimReviewed: c.mediaSpin.claim,
+    // Who aired it is free text ("Aaj Tak, programme Black and White (anchor ...)"), so it goes in as words, not as typed authors.
+    itemReviewed: { '@type': 'Claim', name: c.mediaSpin.claim, description: `Aired or posted by ${c.mediaSpin.who}.` },
+    reviewRating: { '@type': 'Rating', alternateName: 'Contradicted by the record', ratingExplanation: c.mediaSpin.reality },
+  });
+  addPage({ route: { name: 'case', id: c.id }, body, trail, ld: c.mediaSpin ? [article, claimReview] : [article], ogType: 'article', facts, card });
 }
 
 /* ---------- chapter pages ---------- */
@@ -414,8 +464,8 @@ for (const e of atlas.entities) {
   if (e.partyHistory?.length) extra = `<p class="ssr-meta mono">${e.partyHistory.map((p) => `${esc(partyLabel(p.party))} ${esc(String(p.from || '').slice(0, 4))}${p.to ? `–${esc(String(p.to).slice(0, 4))}` : ' onwards'}`).join(' · ')}</p>`;
   else if (e.party) extra = `<p class="ssr-meta mono">${esc(partyLabel(e.party))}</p>`;
   const faq = Q.personQuestions(e);
-  const body = headBlock({ trail, kicker: e.type === 'person' ? 'Person' : e.type[0].toUpperCase() + e.type.slice(1), title: e.name, dek: e.role, extra }) + section(`<h2 class="h2">In ${list.length} ${list.length === 1 ? 'case' : 'cases'}</h2>${caseList(list)}`) + qaSection(faq);
-  const about = { '@type': e.type === 'person' ? 'Person' : 'Organization', name: e.name, description: e.role };
+  const body = headBlock({ trail, kicker: e.type === 'person' ? 'Person' : e.type[0].toUpperCase() + e.type.slice(1), title: e.name, dek: e.role, extra }) + section(`<h2 class="h2">In ${list.length} ${list.length === 1 ? 'case' : 'cases'}</h2>${caseList(list)}${CARD_SLOT}`) + qaSection(faq);
+  const about = { '@type': e.type === 'person' ? 'Person' : 'Organization', name: e.name, description: e.role, ...(e.photo ? { image: e.photo } : {}), ...sameAsOf(e.id) };
   const partyLine = e.partyHistory?.length ? e.partyHistory.map((p) => `${partyLabel(p.party)} ${String(p.from || '').slice(0, 4)}${p.to ? `-${String(p.to).slice(0, 4)}` : ' onwards'}`).join(' · ') : e.party ? partyLabel(e.party) : '';
   const card = { kind: 'page', label: e.type === 'person' ? 'Person' : e.type, title: e.name, dek: e.role || '', stats: [{ value: String(list.length), label: list.length === 1 ? 'case in the archive' : 'cases in the archive', hot: true }], items: strongest(list).slice(0, 3).map((c) => c.headline), foot: partyLine || 'Every case dated and sourced' };
   addPage({ route: { name: 'person', id: e.id }, body, trail, main: about, index: list.length >= 2, card, ld: faq.length ? [faqLd(faq)] : [] });
@@ -528,7 +578,7 @@ function addSection(route, { kicker, title, dek, inner, list, extraLd = [], faq 
     const trail = [['/', 'CJP Archive'], [href.numbers(), 'Modi-fied: the numbers'], [href.numbers(x.id), name]];
     const cf = x.caseId ? CASE_BY_ID[x.caseId] : undefined;
     const more = ALL_CHARTS.filter((o) => o.id !== x.id && o.chapter === x.chapter).slice(0, 6);
-    let inner = `<p class="dek">${esc(x.title)}</p><p>${esc(x.explain)}</p>${chartTable(x)}<p class="mono ssr-src-line">${x.derivedFrom ? `Computed from: ${link(x.derivedFrom.href, x.derivedFrom.text)} ` : ''}${x.sources?.length ? `Source: ${chartSources(x)}` : ''}</p>`;
+    let inner = `<p class="dek">${esc(x.title)}</p><p>${esc(x.explain)}</p>${chartTable(x)}<p class="mono ssr-src-line">${x.derivedFrom ? `Computed from: ${link(x.derivedFrom.href, x.derivedFrom.text)} ` : ''}${x.sources?.length ? `Source: ${chartSources(x)}` : ''}</p>${CARD_SLOT}`;
     if (cf) inner += `<h2 class="h2">The case file</h2>${caseList([cf])}`;
     if (more.length) inner += `<h2 class="h2">More${ch ? ` on ${esc(ch.title)}` : ''}</h2><ul class="ssr-plain">${more.map((o) => `<li>${link(href.numbers(o.id), SEO.chartName(o))}: ${esc(o.title)}</li>`).join('')}</ul>`;
     inner += `<p>${link(href.numbers(), `All ${ALL_CHARTS.length} charts`)}${ch ? ` · ${link(href.chapter(ch.id), ch.title)}` : ''}</p>`;
@@ -732,7 +782,7 @@ const sizeOf = (f) => {
     dek: `All ${nf(stats.cases)} cases and ${nf(stats.sources)} sources in files any spreadsheet or script can read. Check our work, build on it, or host a copy.`,
     inner:
       section(`<table class="ssr-table"><tbody>${DATA_FILES.map((f) => `<tr><td><a class="mono" href="/data/${f.file}" download>${esc(f.file)}</a><br><span class="mono muted">${sizeOf(f.file)}</span></td><td><b>${esc(f.what)}.</b> ${esc(f.detail)}</td></tr>`).join('')}</tbody></table><p class="muted">The raw case files are in the ${ext(`${REPO}/tree/main/research/cases`, 'GitHub repository')}, with the full history of every correction.</p>`) +
-      section(`<h2 class="h2">Using it</h2><p>The data and text are free to reuse under ${ext('https://creativecommons.org/licenses/by/4.0/', 'CC BY 4.0')}: credit CJP Archive and link to cjparchive.site. The code is MIT-licensed. Cite it as <em>CJP Archive, cjparchive.site</em>, with the date you downloaded it. The data changes when we correct something, and the commit history on GitHub shows each change. A raid followed by a donation is two dated facts, not proof of a bribe: keep the evidence label and the official response next to any claim you reuse.</p>`, true),
+      section(`<h2 class="h2" id="license">Using it</h2><p>The data, the text and every page's share card are free to reuse under ${ext('https://creativecommons.org/licenses/by/4.0/', 'CC BY 4.0')}: credit CJP Archive and link to cjparchive.site. The code is MIT-licensed. Cite it as <em>CJP Archive, cjparchive.site</em>, with the date you downloaded it. The data changes when we correct something, and the commit history on GitHub shows each change. A raid followed by a donation is two dated facts, not proof of a bribe: keep the evidence label and the official response next to any claim you reuse.</p>`, true),
     extraLd: [dataset],
   });
 }
@@ -754,7 +804,7 @@ const sizeOf = (f) => {
   ].map(([name, to]) => [P.metaFor({ name }), to]);
   const body =
     `<header class="chap-head"><div class="wrap"><span class="kicker">Narendra Modi, 2014</span><h1 class="ssr-h1">“Na khaunga, na khane dunga.”</h1><p class="dek ssr-dek">He promised to end corruption. This site checks that promise against court orders, audits and the government's own data: ${nf(stats.cases)} cases and ${nf(stats.sources)} sources, every claim linked to its record.</p><p class="ssr-meta mono">${link(href.worse(), 'See what got worse')} · ${link(href.all(), `Browse all ${nf(stats.cases)} cases`)} · ${link(href.story(), 'Watch the story')}</p></div></header>` +
-    section(`<h2 class="h2">Start here</h2><ul class="ssr-cases">${sections.map(([m, to]) => `<li><a href="${to}"><b>${esc(m.name)}</b></a><p>${esc(m.description)}</p></li>`).join('')}</ul>`) +
+    section(`<h2 class="h2">Start here</h2><ul class="ssr-cases">${sections.map(([m, to]) => `<li><a href="${to}"><b>${esc(m.name)}</b></a><p>${esc(m.summary)}</p></li>`).join('')}</ul>`) +
     section(`<h2 class="h2">The chapters</h2><ul class="ssr-cases">${chaptersWithCases.map((ch) => `<li><a href="${href.chapter(ch.id)}"><b>${esc(ch.title)}</b></a> <span class="mono">${A.casesInChapter(ch.id).length} cases</span><p>${esc(ch.line)}</p></li>`).join('')}</ul>`, true) +
     section(`<h2 class="h2">Latest case files</h2>${caseList(latest)}<p>${link(href.all(), `All ${nf(stats.cases)} cases`)}</p>`);
   const card = { kind: 'page', label: 'India, Modi-fied', kicker: 'Narendra Modi, 2014', title: '“Na khaunga, na khane dunga.”', dek: 'He promised to end corruption. This archive checks that promise against court orders, audits and the government’s own data.', stats: [{ value: nf(stats.cases), label: 'cases' }, { value: nf(stats.sources), label: 'sources, every one linked' }, { value: nf(stats.primarySources), label: 'court orders, audits, Parliament answers and official data', hot: true }], foot: 'Twelve years of the record, 2014 to 2026' };
@@ -765,16 +815,27 @@ console.log(`prerendered ${pages.length} pages (${pages.filter((p) => p.index).l
 {
   const t = Date.now();
   let drawn = 0;
-  for (const j of ogJobs) drawn += (await OG.write(j.spec, j.file)) ? 1 : 0;
+  for (const j of ogJobs) drawn += (await OG.write(j.spec, j.file, j.xmp)) ? 1 : 0;
   console.log(`share cards: ${ogJobs.length} (${drawn} drawn, ${ogJobs.length - drawn} from cache) in ${((Date.now() - t) / 1000).toFixed(1)}s`);
 }
+// The app shows each page's card on the page (ShareCardImage); it looks the address up here.
+fs.writeFileSync(path.join(DIST, 'og-cards.json'), JSON.stringify(Object.fromEntries(pages.map((p) => [p.path, [p.image.replace(SITE, ''), p.imageAlt]]))));
 
 /* ---------- sitemap, robots, llms.txt ---------- */
 const indexable = pages.filter((p) => p.index).sort((a, b) => (a.path === '/' ? -1 : b.path === '/' ? 1 : a.path.localeCompare(b.path)));
-fs.writeFileSync(
-  path.join(DIST, 'sitemap.xml'),
-  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${indexable.map((p) => `  <url><loc>${esc(abs(p.path))}</loc><lastmod>${p.modified}</lastmod>${p.image ? `<image:image><image:loc>${esc(p.image)}</image:loc></image:image>` : ''}</url>`).join('\n')}\n</urlset>\n`,
-);
+const urlset = (list) =>
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${list.map((p) => `  <url><loc>${esc(abs(p.path))}</loc><lastmod>${p.modified}</lastmod>${p.image ? `<image:image><image:loc>${esc(p.image)}</image:loc></image:image>` : ''}</url>`).join('\n')}\n</urlset>\n`;
+// sitemap.xml has every page (Search Console and Bing already read it). The per-section copies let
+// Search Console report indexing by section, so a lagging section shows up on its own.
+fs.writeFileSync(path.join(DIST, 'sitemap.xml'), urlset(indexable));
+const SITEMAP_PARTS = {
+  cases: (p) => p.kind === 'case',
+  people: (p) => p.kind === 'person',
+  charts: (p) => p.kind === 'numbers' && p.route.chart,
+  sections: (p) => !['case', 'person'].includes(p.kind) && !(p.kind === 'numbers' && p.route.chart),
+};
+fs.mkdirSync(path.join(DIST, 'sitemaps'), { recursive: true });
+for (const [name, test] of Object.entries(SITEMAP_PARTS)) fs.writeFileSync(path.join(DIST, 'sitemaps', `${name}.xml`), urlset(indexable.filter(test)));
 // robots.txt. Content-Signal (https://contentsignals.org/) states how the content may be used:
 // search, AI answers and agents (ai-input) and AI training are all welcome. The archive wants to be read and cited.
 const AI_AGENTS = [
@@ -801,6 +862,8 @@ fs.writeFileSync(
     'Allow: /',
     '',
     `Sitemap: ${SITE}/sitemap.xml`,
+    ...Object.keys(SITEMAP_PARTS).map((name) => `Sitemap: ${SITE}/sitemaps/${name}.xml`),
+    `Sitemap: ${SITE}/feed.xml`,
     '',
   ].join('\n'),
 );

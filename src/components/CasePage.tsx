@@ -8,7 +8,7 @@ import { CHAPTER_BY_ID, KIND_META, PRIMARY_SOURCE_TYPES, SOURCE_TYPE_LABEL, part
 import type { CaseFile, Media } from '../types/atlas';
 import { fmtCrore, fmtDate, hostOf } from '../lib/format';
 import { absoluteUrl, href } from '../lib/router';
-import { Avatar, copyText, EvidenceBadge, KindIcon, kindGroup, OutcomeStamp, ShareBar, Toast, useToast } from './ui';
+import { Avatar, copyText, EvidenceBadge, KindIcon, kindGroup, OutcomeStamp, ShareBar, ShareCardImage, Toast, useToast } from './ui';
 import { CaseWeb, TieEvidence } from './Web';
 
 const SPOT_LABEL: Record<string, string> = {
@@ -395,6 +395,7 @@ export function CasePage({ id, claim }: { id: string; claim?: string }) {
             <div className="side-box">
               <h2 className="block-title">Share the receipts</h2>
               <ShareBar c={c} notify={notify} />
+              <ShareCardImage path={href.case(c.id)} what="Share card for this case." />
             </div>
 
             {people.length > 0 && (
