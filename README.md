@@ -15,6 +15,7 @@
   <a href="https://cjparchive.site/method/"><img alt="Sources" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcjparchive.site%2Fdata%2Fstats.json&query=%24.sources&label=sources&color=14110f&style=flat-square"></a>
   <a href="https://cjparchive.site/data/"><img alt="Open data: CSV and JSON" src="https://img.shields.io/badge/open%20data-CSV%20%7C%20JSON-f2c230?style=flat-square"></a>
   <a href="LICENSE-DATA"><img alt="Data license: CC BY 4.0" src="https://img.shields.io/badge/data-CC%20BY%204.0-2a7f62?style=flat-square"></a>
+  <a href="https://doi.org/10.5281/zenodo.25566789"><img alt="DOI 10.5281/zenodo.25566789" src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25566789-14110f?style=flat-square"></a>
   <a href="LICENSE"><img alt="Code license: MIT" src="https://img.shields.io/badge/code-MIT-2a7f62?style=flat-square"></a>
   <a href="https://github.com/jobless-roach/cjp-archive/commits/main"><img alt="Last update" src="https://img.shields.io/github/last-commit/jobless-roach/cjp-archive?style=flat-square&label=updated"></a>
 </p>
@@ -109,9 +110,9 @@ Everything is free to download from **[cjparchive.site/data](https://cjparchive.
 | [`cases.json`](https://cjparchive.site/data/cases.json) | Every case in full: numbered claims with their sources, official response, verdict, timeline, people |
 | [`stats.json`](https://cjparchive.site/data/stats.json) | The headline counts and the date the data was built |
 
-The raw case files are in [`research/cases/`](research/cases). New and updated cases are also in an [Atom feed](https://cjparchive.site/feed.xml).
+The raw case files are in [`research/cases/`](research/cases). Dated copies are on [Zenodo](https://doi.org/10.5281/zenodo.25566789) and [Kaggle](https://www.kaggle.com/datasets/joblessroach/cjp-archive-india-corruption-case-files-2014-2026). New and updated cases are also in an [Atom feed](https://cjparchive.site/feed.xml).
 
-**Cite it** with the "Cite this repository" button (from [`CITATION.cff`](CITATION.cff)), or as *CJP Archive, cjparchive.site*, with the date you downloaded it.
+**Cite it** with the "Cite this repository" button (from [`CITATION.cff`](CITATION.cff)), or as *CJP Archive, cjparchive.site*, with the date you downloaded it. The dataset's DOI is [10.5281/zenodo.25566789](https://doi.org/10.5281/zenodo.25566789).
 
 ## Found an error?
 

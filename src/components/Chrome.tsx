@@ -265,31 +265,41 @@ export function Footer() {
           <p className="mono foot-built">Data built {new Date(atlas.generatedAt).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}</p>
         </div>
         <nav className="foot-links" aria-label="More">
-          <span className="foot-k">Start</span>
-          <a href={href.story()}>Watch the story</a>
-          <a href={href.worse()}>What got worse</a>
-          <a href={href.all()}>All cases</a>
-          <a href={href.method()}>How we check</a>
-          <a href={href.about()}>About this archive</a>
-          <span className="foot-k">Investigations</span>
-          <a href={href.wash()}>Washing machine</a>
-          <a href={href.money()}>Money heist</a>
-          <a href={href.overpaid()}>Mehenga Mart</a>
-          <a href={href.tv()}>GODI media</a>
-          <span className="foot-k">Explore</span>
-          <a href={href.numbers()}>Modi-fied: all the numbers</a>
-          <a href={href.connections()}>Connections</a>
-          <a href={href.timeline()}>Year by year</a>
-          <span className="foot-k">Open source</span>
-          <a href={href.data()}>Download the data</a>
-          <a href={REPO_URL} target="_blank" rel="noopener noreferrer">Code and data on GitHub</a>
-          <a href={ISSUES_URL} target="_blank" rel="noopener noreferrer">Report an error</a>
-          <span className="foot-k">Follow</span>
-          {SOCIAL.map((x) => (
-            <a key={x.name} href={x.url} target="_blank" rel="me noopener noreferrer">
-              {x.name}
-            </a>
-          ))}
+          <div className="foot-g">
+            <span className="foot-k">Start</span>
+            <a href={href.story()}>Watch the story</a>
+            <a href={href.worse()}>What got worse</a>
+            <a href={href.all()}>All cases</a>
+            <a href={href.method()}>How we check</a>
+            <a href={href.about()}>About this archive</a>
+          </div>
+          <div className="foot-g">
+            <span className="foot-k">Investigations</span>
+            <a href={href.wash()}>Washing machine</a>
+            <a href={href.money()}>Money heist</a>
+            <a href={href.overpaid()}>Mehenga Mart</a>
+            <a href={href.tv()}>GODI media</a>
+          </div>
+          <div className="foot-g">
+            <span className="foot-k">Explore</span>
+            <a href={href.numbers()}>Modi-fied: all the numbers</a>
+            <a href={href.connections()}>Connections</a>
+            <a href={href.timeline()}>Year by year</a>
+          </div>
+          <div className="foot-g">
+            <span className="foot-k">Open source</span>
+            <a href={href.data()}>Download the data</a>
+            <a href={REPO_URL} target="_blank" rel="noopener noreferrer">Code and data on GitHub</a>
+            <a href={ISSUES_URL} target="_blank" rel="noopener noreferrer">Report an error</a>
+          </div>
+          <div className="foot-g">
+            <span className="foot-k">Follow</span>
+            {SOCIAL.map((x) => (
+              <a key={x.name} href={x.url} target="_blank" rel="me noopener noreferrer">
+                {x.name}
+              </a>
+            ))}
+          </div>
         </nav>
       </div>
     </footer>

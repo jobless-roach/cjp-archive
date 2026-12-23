@@ -1,5 +1,5 @@
 import { atlas } from './atlas';
-import { ISSUES_URL, REPO_URL, SOCIAL } from '../lib/site';
+import { DATA_DOI, DATA_DOI_URL, ISSUES_URL, REPO_URL, SOCIAL } from '../lib/site';
 
 /** The About page. Links use the "[words](target)" form of src/lib/richtext.ts. */
 const nf = (n: number) => n.toLocaleString('en-IN');
@@ -44,6 +44,7 @@ export const ABOUT: { id: string; title: string; paras: string[] }[] = [
     title: 'Using and citing it',
     paras: [
       'The text, data and share cards are free to reuse under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with a link back. To cite a case, give its headline, "CJP Archive", the page address and the date you read it, and keep its evidence label.',
+      `To cite the whole dataset, use its DOI, [${DATA_DOI}](${DATA_DOI_URL}). Zenodo, the research archive run by CERN, keeps that copy.`,
       `The project also posts on ${SOCIAL.map((x) => `[${x.name}](${x.url})`).join(' and ')}.`,
     ],
   },

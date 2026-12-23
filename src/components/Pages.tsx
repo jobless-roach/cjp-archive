@@ -1,11 +1,11 @@
-import { useMemo, useState } from 'react';
+import { Fragment, useMemo, useState } from 'react';
 import { atlas, CASES, casesInChapter, chartsForChapter, ACTIVE_CHAPTERS, derivedCharts, moneyCases, spinCases, washRows } from '../data/atlas';
 import { ChartCard } from './Charts';
 import { CHAPTER_BY_ID, EVIDENCE_META, HOW_IT_WORKS, KIND_META, OUTCOME_META, SOURCE_TYPE_LABEL } from '../data/meta';
 import type { CaseFile, ChapterId, Evidence, Outcome, SourceType } from '../types/atlas';
 import { fmtDate, hostOf } from '../lib/format';
 import { href } from '../lib/router';
-import { ISSUES_URL, PRIVACY_NOTE, REPO_URL } from '../lib/site';
+import { DATA_COPIES, DATA_DOI, DATA_DOI_URL, ISSUES_URL, PRIVACY_NOTE, REPO_URL } from '../lib/site';
 import { questionsFor } from '../lib/questions';
 import { Questions } from './Questions';
 import { CaseCard, EvidenceBadge, OutcomeStamp, SectionHead } from './ui';
@@ -708,6 +708,16 @@ export function DataPage() {
           <p className="muted" style={{ marginTop: 16 }}>
             The raw case files, one JSON file per research batch, are in the <a href={`${REPO_URL}/tree/main/research/cases`} target="_blank" rel="noopener noreferrer">GitHub repository</a>, with the full history of every correction.
           </p>
+          <p className="muted">
+            Dated copies are also on{' '}
+            {DATA_COPIES.map((c, i) => (
+              <Fragment key={c.url}>
+                {i > 0 && (i === DATA_COPIES.length - 1 ? ' and ' : ', ')}
+                <a href={c.url} target="_blank" rel="noopener noreferrer">{c.name}</a>
+              </Fragment>
+            ))}
+            . The files on this page are always the newest.
+          </p>
         </div>
       </section>
       <section className="section tint" data-rail="What the labels mean">
@@ -743,7 +753,7 @@ export function DataPage() {
         <div className="read">
           <h2 className="h2">Using it</h2>
           <p style={{ fontSize: 18 }}>
-            The data, the text and every page's share card are free to reuse under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>: credit CJP Archive and link to cjparchive.site. The code is MIT-licensed. Cite it as <em>CJP Archive, cjparchive.site</em>, with the date you downloaded it. The data changes when we correct something, and the commit history on GitHub shows each change. If you find an error, <a href={ISSUES_URL} target="_blank" rel="noopener noreferrer">open an issue</a> with the source that shows it.
+            The data, the text and every page's share card are free to reuse under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>: credit CJP Archive and link to cjparchive.site. The code is MIT-licensed. Cite it as <em>CJP Archive, cjparchive.site</em>, with the date you downloaded it. In a paper or report you can cite the DOI: <a href={DATA_DOI_URL} target="_blank" rel="noopener noreferrer">{DATA_DOI}</a>. The data changes when we correct something, and the commit history on GitHub shows each change. If you find an error, <a href={ISSUES_URL} target="_blank" rel="noopener noreferrer">open an issue</a> with the source that shows it.
           </p>
           <p style={{ fontSize: 18 }}>
             A raid followed by a donation is two dated facts, not proof of a bribe. Keep the evidence label and the official response next to any claim you reuse, as the site does. <a href={href.method()}>How we check</a>.

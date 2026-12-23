@@ -795,7 +795,8 @@ const sizeOf = (f) => {
     name: `CJP Archive: ${nf(stats.cases)} sourced cases on corruption, agency misuse and accountability in India, 2014 to 2026`,
     description: `${nf(stats.cases)} case files on corruption, misuse of the ED and CBI, electoral bonds, CAG audit findings, collapses, press freedom, election bodies and TV propaganda in India under BJP governments, 2014 to 2026. Each case has numbered claims, each claim cites its sources (${nf(stats.sources)} in all, ${nf(stats.primarySources)} of them court orders, CAG audits, Parliament answers or official data), an evidence label from court record down to allegation, the official response, a dated timeline, the people and organisations involved, and how the case ended.`,
     url: `${SITE}/data/`,
-    sameAs: REPO,
+    identifier: S.DATA_DOI_URL,
+    sameAs: [REPO, ...S.DATA_COPIES.map((c) => c.url)],
     keywords: ['India', 'corruption', 'electoral bonds', 'Enforcement Directorate', 'CBI', 'CAG audit', 'press freedom', 'accountability', 'BJP', 'Godi media', 'government transparency', 'open data'],
     creator: { '@id': ORG_ID },
     publisher: { '@id': ORG_ID },
@@ -818,8 +819,8 @@ const sizeOf = (f) => {
     title: 'Download the data',
     dek: `All ${nf(stats.cases)} cases and ${nf(stats.sources)} sources in files any spreadsheet or script can read. Check our work, build on it, or host a copy.`,
     inner:
-      section(`<table class="ssr-table"><tbody>${DATA_FILES.map((f) => `<tr><td><a class="mono" href="/data/${f.file}" download>${esc(f.file)}</a><br><span class="mono muted">${sizeOf(f.file)}</span></td><td><b>${esc(f.what)}.</b> ${esc(f.detail)}</td></tr>`).join('')}</tbody></table><p class="muted">The raw case files are in the ${ext(`${REPO}/tree/main/research/cases`, 'GitHub repository')}, with the full history of every correction.</p>`) +
-      section(`<h2 class="h2" id="license">Using it</h2><p>The data, the text and every page's share card are free to reuse under ${ext('https://creativecommons.org/licenses/by/4.0/', 'CC BY 4.0')}: credit CJP Archive and link to cjparchive.site. The code is MIT-licensed. Cite it as <em>CJP Archive, cjparchive.site</em>, with the date you downloaded it. The data changes when we correct something, and the commit history on GitHub shows each change. A raid followed by a donation is two dated facts, not proof of a bribe: keep the evidence label and the official response next to any claim you reuse.</p>`, true),
+      section(`<table class="ssr-table"><tbody>${DATA_FILES.map((f) => `<tr><td><a class="mono" href="/data/${f.file}" download>${esc(f.file)}</a><br><span class="mono muted">${sizeOf(f.file)}</span></td><td><b>${esc(f.what)}.</b> ${esc(f.detail)}</td></tr>`).join('')}</tbody></table><p class="muted">The raw case files are in the ${ext(`${REPO}/tree/main/research/cases`, 'GitHub repository')}, with the full history of every correction.</p><p class="muted">Dated copies are also on ${S.DATA_COPIES.map((c, i, l) => `${i ? (i === l.length - 1 ? ' and ' : ', ') : ''}${ext(c.url, c.name)}`).join('')}. The files on this page are always the newest.</p>`) +
+      section(`<h2 class="h2" id="license">Using it</h2><p>The data, the text and every page's share card are free to reuse under ${ext('https://creativecommons.org/licenses/by/4.0/', 'CC BY 4.0')}: credit CJP Archive and link to cjparchive.site. The code is MIT-licensed. Cite it as <em>CJP Archive, cjparchive.site</em>, with the date you downloaded it. In a paper or report you can cite the DOI: ${ext(S.DATA_DOI_URL, S.DATA_DOI)}. The data changes when we correct something, and the commit history on GitHub shows each change. A raid followed by a donation is two dated facts, not proof of a bribe: keep the evidence label and the official response next to any claim you reuse.</p>`, true),
     extraLd: [dataset],
   });
 }
