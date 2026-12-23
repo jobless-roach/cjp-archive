@@ -110,7 +110,7 @@ Everything is free to download from **[cjparchive.site/data](https://cjparchive.
 | [`cases.json`](https://cjparchive.site/data/cases.json) | Every case in full: numbered claims with their sources, official response, verdict, timeline, people |
 | [`stats.json`](https://cjparchive.site/data/stats.json) | The headline counts and the date the data was built |
 
-The raw case files are in [`research/cases/`](research/cases). Dated copies are on [Zenodo](https://doi.org/10.5281/zenodo.25566789) and [Kaggle](https://www.kaggle.com/datasets/joblessroach/cjp-archive-india-corruption-case-files-2014-2026). New and updated cases are also in an [Atom feed](https://cjparchive.site/feed.xml).
+The raw case files are in [`research/cases/`](research/cases). Dated copies are on [Zenodo](https://doi.org/10.5281/zenodo.25566789), [Kaggle](https://www.kaggle.com/datasets/joblessroach/cjp-archive-india-corruption-case-files-2014-2026) and [Hugging Face](https://huggingface.co/datasets/jobless-roach/cjp-archive-india-corruption-cases). New and updated cases are also in an [Atom feed](https://cjparchive.site/feed.xml).
 
 **Cite it** with the "Cite this repository" button (from [`CITATION.cff`](CITATION.cff)), or as *CJP Archive, cjparchive.site*, with the date you downloaded it. The dataset's DOI is [10.5281/zenodo.25566789](https://doi.org/10.5281/zenodo.25566789).
 

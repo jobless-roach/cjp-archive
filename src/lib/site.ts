@@ -16,6 +16,7 @@ export const DATA_DOI_URL = `https://doi.org/${DATA_DOI}`;
 export const DATA_COPIES: { name: string; url: string }[] = [
   { name: 'Zenodo', url: DATA_DOI_URL },
   { name: 'Kaggle', url: 'https://www.kaggle.com/datasets/joblessroach/cjp-archive-india-corruption-case-files-2014-2026' },
+  { name: 'Hugging Face', url: 'https://huggingface.co/datasets/jobless-roach/cjp-archive-india-corruption-cases' },
 ];
 
 /** Shown on the method page (app and static copy). Keep it true to what index.html and public/_headers load. */
