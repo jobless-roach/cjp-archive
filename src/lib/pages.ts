@@ -2,7 +2,7 @@ import { atlas, CASE_BY_ID, CASES, casesInChapter, CHARTS, derivedCharts, ENTITY
 import { CHAPTER_BY_ID, EVIDENCE_META } from '../data/meta';
 import { CIRCUS } from '../data/circus';
 import overpaid from '../data/overpaid.json';
-import { pathOf, type Route } from './router';
+import { href, pathOf, type Route } from './router';
 import { TAGLINE } from './site';
 import { CHAPTER_SEO, chartName } from './seo';
 
@@ -41,6 +41,31 @@ export function shortDesc(t: string, n = DESC_MAX): string {
   const end = Math.max(head.lastIndexOf('. '), head.lastIndexOf('? '), head.endsWith('.') ? head.length - 1 : -1);
   if (end >= n * 0.6) return t.slice(0, end + 1);
   return clip(t, n);
+}
+
+/** Chapters that have a fuller page of their own. The chapter page names that page as its canonical address. */
+const CHAPTER_SECTION: Record<string, string> = {
+  'washing-machine': href.wash(),
+  'bonds-money': href.money(),
+  'godi-media': href.tv(),
+};
+/** The address search engines should index for a chapter: its section page if it has one. */
+export const chapterPath = (id: string) => CHAPTER_SECTION[id] || href.chapter(id);
+
+/** The one address a page should be indexed under. Views inside a page (a highlighted name, a slide) point at the page. */
+export function canonicalPath(route: Route): string {
+  switch (route.name) {
+    case 'chapter':
+      return chapterPath(route.id);
+    case 'connections':
+      return href.connections();
+    case 'overpaid':
+      return href.overpaid();
+    case 'story':
+      return href.story();
+    default:
+      return pathOf(route);
+  }
 }
 
 export const HOME_TITLE = `BJP corruption scandal list: scams in India since 2014 | ${SITE_NAME}`;
@@ -84,6 +109,11 @@ const FIXED: Record<Fixed, () => { name: string; title: string; description: str
     name: 'How we check',
     title: brand('How we check: evidence badges, sources and corrections'),
     description: 'How CJP Archive checks every claim: evidence badges from court record down to allegation, how cases ended, the rules we follow, the claims we checked and kept off the site, and how to report an error.',
+  }),
+  about: () => ({
+    name: 'About',
+    title: brand('About CJP Archive: who runs it, how it is funded, corrections'),
+    description: 'What CJP Archive is, why the people who run it stay anonymous, how a case gets in, how to report a mistake, and how to cite or reuse it.',
   }),
   all: () => ({
     name: 'All cases',
@@ -171,8 +201,8 @@ function rawMeta(route: Route): Omit<PageMeta, 'summary'> {
         return {
           path,
           name: route.year,
-          title: brand(`${route.year}: ${n} cases that started that year`),
-          description: `What happened in ${route.year}, from the record: ${n} cases that started that year, from raids and party switches to audits, verdicts and cover-ups. Every claim sourced.`,
+          title: brand(`India in ${route.year}: raids, arrests, verdicts and scams, month by month`),
+          description: `${route.year} month by month, from the record: raids, arrests, verdicts, party switches, donations and audits, plus the ${n} cases that started that year. Every claim sourced.`,
         };
       }
       break;

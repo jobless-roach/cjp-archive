@@ -8,6 +8,7 @@ import { CHAPTER_BY_ID, KIND_META, PRIMARY_SOURCE_TYPES, SOURCE_TYPE_LABEL, part
 import type { CaseFile, Media } from '../types/atlas';
 import { fmtCrore, fmtDate, hostOf } from '../lib/format';
 import { absoluteUrl, href } from '../lib/router';
+import { chapterPath } from '../lib/pages';
 import { Avatar, copyText, EvidenceBadge, KindIcon, kindGroup, OutcomeStamp, ShareBar, ShareCardImage, Toast, useToast } from './ui';
 import { CaseWeb, TieEvidence } from './Web';
 
@@ -146,7 +147,7 @@ export function CasePage({ id, claim }: { id: string; claim?: string }) {
     <main>
       <div className="wrap">
         <div className="crumbs">
-          <a href={href.home()}>Home</a> / <a href={href.chapter(c.chapter)}>{ch.title}</a>
+          <a href={href.home()}>Home</a> / <a href={chapterPath(c.chapter)}>{ch.title}</a>
         </div>
         <header className="case-head">
           <span className="kicker">

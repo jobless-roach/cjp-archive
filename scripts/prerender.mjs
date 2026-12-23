@@ -38,6 +38,10 @@ const Q = await load('/src/lib/questions.ts');
 const SEO = await load('/src/lib/seo.ts');
 const PARTS = (await load('/src/story/parts.ts')).PARTS;
 const FMT = await load('/src/lib/format.ts');
+const EV = await load('/src/lib/events.ts');
+const { segments } = await load('/src/lib/richtext.ts');
+const { OVERVIEWS } = await load('/src/data/overviews.ts');
+const { ABOUT } = await load('/src/data/about.ts');
 const { DATA_FILES } = await load('/src/data/dataFiles.ts');
 await vite.close();
 
@@ -113,6 +117,7 @@ const footer = `<footer class="foot"><div class="wrap foot-in"><div class="foot-
   [href.connections(), 'Connections'],
   [href.all(), 'All cases'],
   [href.method(), 'How we check'],
+  [href.about(), 'About this archive'],
   [href.data(), 'Download the data'],
 ]
   .map(([to, t]) => link(to, t))
@@ -122,11 +127,24 @@ function crumbs(items) {
   return `<nav class="ssr-crumbs" aria-label="Breadcrumb">${items.map(([to, t], i) => (i < items.length - 1 ? link(to, t) : `<span aria-current="page">${esc(t)}</span>`)).join(' <span aria-hidden="true">/</span> ')}</nav>`;
 }
 
-function headBlock({ trail, kicker, title, dek, extra = '' }) {
-  return `<header class="chap-head"><div class="wrap">${trail ? crumbs(trail) : ''}${kicker ? `<span class="kicker">${esc(kicker)}</span>` : ''}<h1 class="ssr-h1">${esc(title)}</h1>${dek ? `<p class="dek ssr-dek">${esc(dek)}</p>` : ''}${extra}</div></header>`;
+/** `named`: the title is our own name for the page ("The money heist"), so its plain-words line goes inside the <h1>. */
+function headBlock({ trail, kicker, title, dek, extra = '', named = false }) {
+  const k = kicker ? `<span class="kicker${named ? ' h1-k' : ''}">${esc(kicker)}</span>` : '';
+  return `<header class="chap-head"><div class="wrap">${trail ? crumbs(trail) : ''}${named ? '' : k}<h1 class="ssr-h1">${named ? `${k} ` : ''}${esc(title)}</h1>${dek ? `<p class="dek ssr-dek">${esc(dek)}</p>` : ''}${extra}</div></header>`;
 }
 
 const section = (inner, tint = false) => `<section class="section${tint ? ' tint' : ''}"><div class="read">${inner}</div></section>`;
+
+/** "[words](target)" copy (src/lib/richtext.ts) as HTML. */
+const rich = (t) => segments(t).map((x) => (x.href ? (x.external ? ext(x.href, x.text) : link(x.href, x.text)) : esc(x.text))).join('');
+/** The chapter in a few paragraphs (same as ChapterOverview in src/components/RichText.tsx). */
+function overviewSection(id, tint = false) {
+  const o = OVERVIEWS[id];
+  return section(`<span class="kicker">In short</span><h2 class="h2">${esc(o.q)}</h2><p class="overview-a">${rich(o.a)}</p>${o.paras.map((p) => `<p>${rich(p)}</p>`).join('')}<p class="mono muted">${esc(Q.chapterTally(id))}</p>`, tint).replace('<section class="section', '<section class="section overview');
+}
+/** Headline and labels only: for pages that list many cases, where repeating every summary would only copy the case pages. */
+const shortCaseList = (list) => `<ul class="ssr-cases">${list.map((c) => `<li><a href="${href.case(c.id)}"><b>${esc(c.headline)}</b></a><span class="ssr-tagline mono">${esc(evLabel(c))} · ${esc(date(c.dateStart) || c.year || '')} · ${esc(stamp(c))}</span></li>`).join('')}</ul>`;
+const eventItem = (t) => `<li>${time(t.date)} <b>${esc(KIND_META[t.kind]?.label || t.kind)}.</b> ${esc(t.text)} ${link(href.case(t.c.id), 'The case file', 'muted')}</li>`;
 
 function caseItem(c, note = '') {
   return `<li><a href="${href.case(c.id)}"><b>${esc(c.headline)}</b></a><p>${esc(c.dek)}</p><span class="ssr-tagline mono">${esc(evLabel(c))} · ${esc(c.year || '')} · ${esc(stamp(c))}${note ? ` · ${esc(note)}` : ''}</span></li>`;
@@ -186,6 +204,7 @@ const ORG = {
   verificationFactCheckingPolicy: `${SITE}/method/`,
   correctionsPolicy: `${SITE}/method/`,
   actionableFeedbackPolicy: S.ISSUES_URL,
+  ownershipFundingInfo: `${SITE}/about/#who`,
   sameAs: [REPO, ...S.SOCIAL.map((x) => x.url)],
 };
 /** Share cards are ours and CC BY 4.0, like the data: say so where Google Images reads it (the Licensable badge). */
@@ -277,7 +296,7 @@ function markdownDoc({ title, description, url, published, modified, facts = {},
 const OG = createRenderer(ROOT);
 /** Cards to draw once every page is written: { spec, file }. */
 const ogJobs = [];
-const LABEL = { home: 'India, Modi-fied', all: 'All cases', data: 'Open data', method: 'How we check', connections: 'Connections', timeline: 'Year by year', story: 'The story', worse: 'The fair test', tv: 'GODI media', overpaid: 'Mehenga Mart', money: 'Electoral bonds', 'washing-machine': 'Washing machine', numbers: 'The numbers', chapter: 'Chapter', person: 'Person', case: 'Case file' };
+const LABEL = { home: 'India, Modi-fied', all: 'All cases', data: 'Open data', method: 'How we check', about: 'About', connections: 'Connections', timeline: 'Year by year', story: 'The story', worse: 'The fair test', tv: 'GODI media', overpaid: 'Mehenga Mart', money: 'Electoral bonds', 'washing-machine': 'Washing machine', numbers: 'The numbers', chapter: 'Chapter', person: 'Person', case: 'Case file' };
 /** Plans the page's card and returns its address. The content hash in the name makes a changed card a new URL. */
 function planCard(pathname, spec, xmp) {
   const key = OG.keyOf(spec).slice(0, 10);
@@ -314,10 +333,13 @@ const MD = new Map();
 function addPage({ route, body, trail, ld = [], type = 'WebPage', index = true, ogType = 'website', main, facts, card }) {
   const meta = P.metaFor(route);
   const url = abs(meta.path);
+  // A chapter with a fuller section page names that page as the one to index, and stays out of the sitemap.
+  const canonical = abs(P.canonicalPath(route));
   const spec = card || { kind: 'page', label: LABEL[route.name] || 'CJP Archive', title: meta.name || brandless(meta.title), dek: meta.summary };
   const imageAlt = cardAlt(spec);
   const image = planCard(meta.path, spec, { title: brandless(meta.title), alt: imageAlt, url, licenseUrl: DATA_LICENSE, licensePage: LICENSE_PAGE, credit: 'CJP Archive (cjparchive.site)' });
-  const h = crypto.createHash('sha1').update(body).digest('hex').slice(0, 12);
+  // The breadcrumb is navigation, not content: a renamed section must not mark every case under it as updated.
+  const h = crypto.createHash('sha1').update(body.replace(/<nav class="ssr-crumbs"[\s\S]*?<\/nav>/, '')).digest('hex').slice(0, 12);
   const prev = lastmod[meta.path];
   const published = prev?.published || (route.name === 'case' || route.name === 'home' ? LAUNCH : TODAY);
   const modified = prev && prev.h === h ? prev.modified : TODAY;
@@ -344,11 +366,11 @@ function addPage({ route, body, trail, ld = [], type = 'WebPage', index = true, 
   let html = shell
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(meta.title)}</title>`)
     .replace(/<meta name="description"[^>]*>/, `<meta name="description" content="${esc(meta.description)}" />`)
-    .replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${url}" />\n    <link rel="alternate" type="text/markdown" href="${mdPathOf(meta.path)}" title="This page as Markdown" />`)
+    .replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${canonical}" />\n    <link rel="alternate" type="text/markdown" href="${mdPathOf(meta.path)}" title="This page as Markdown" />`)
     .replace(/<meta name="robots"[^>]*>/, `<meta name="robots" content="${index ? 'index, follow, max-image-preview:large, max-snippet:-1' : 'noindex, follow'}" />`)
     .replace(/<meta property="og:title"[^>]*>/, `<meta property="og:title" content="${esc(ogTitle)}" />`)
     .replace(/<meta property="og:description"[^>]*>/, `<meta property="og:description" content="${esc(meta.summary)}" />`)
-    .replace(/<meta property="og:url"[^>]*>/, `<meta property="og:url" content="${url}" />`)
+    .replace(/<meta property="og:url"[^>]*>/, `<meta property="og:url" content="${canonical}" />`)
     .replace(/<meta property="og:type"[^>]*>/, `<meta property="og:type" content="${ogType}" />`)
     .replace(/<meta name="twitter:title"[^>]*>/, `<meta name="twitter:title" content="${esc(ogTitle)}" />`)
     .replace(/<meta name="twitter:description"[^>]*>/, `<meta name="twitter:description" content="${esc(meta.summary)}" />`)
@@ -368,7 +390,7 @@ function addPage({ route, body, trail, ld = [], type = 'WebPage', index = true, 
   const md = markdownDoc({ title: brandless(meta.title), description: meta.summary, url, published, modified, facts: { ...facts, image }, body: body.replace(CARD_SLOT, '') });
   fs.writeFileSync(path.join(path.dirname(file), 'index.md'), md);
   MD.set(meta.path, md);
-  pages.push({ path: meta.path, index, modified, title: brandless(meta.title), description: meta.summary, kind: route.name, route, image, imageAlt });
+  pages.push({ path: meta.path, index: index && canonical === url, body, modified, title: brandless(meta.title), description: meta.summary, kind: route.name, route, image, imageAlt });
 }
 
 /* ---------- case pages ---------- */
@@ -387,7 +409,7 @@ for (const c of CASES) {
   const people = c.people.map((id) => ENTITY_BY_ID[id]).filter(Boolean);
   const when = [date(c.dateStart), c.dateEnd && c.dateEnd !== c.dateStart ? date(c.dateEnd) : ''].filter(Boolean).join(' to ');
   const metaLine = [c.where, when, c.money?.label].filter(Boolean).map(esc).join(' · ');
-  const trail = [['/', 'CJP Archive'], [href.chapter(c.chapter), ch?.title || c.chapter], [href.case(c.id), c.headline]];
+  const trail = [['/', 'CJP Archive'], [P.chapterPath(c.chapter), ch?.title || c.chapter], [href.case(c.id), c.headline]];
   const related = relatedFor(c);
   let body = headBlock({ trail, kicker: `${ch?.title || ''} · ${evLabel(c)}`, title: c.headline, dek: c.dek, extra: `<p class="ssr-meta mono">${metaLine}</p><p class="ssr-meta mono">Where it stands: ${esc(stamp(c))}</p>` });
   let inner = `<h2 class="h2">What happened</h2><ol class="ssr-claims">${c.whatHappened.map((w) => `<li>${esc(w.text)}${refs(w.sources)}</li>`).join('')}</ol>`;
@@ -450,7 +472,7 @@ for (const ch of chaptersWithCases) {
   const charts = A.chartsForChapter(ch.id);
   if (charts.length) inner += `<h2 class="h2">In numbers</h2><ul class="ssr-plain">${charts.map((x) => `<li><b>${link(href.numbers(x.id), x.title)}</b> ${esc(x.explain)}</li>`).join('')}</ul><p>${link(href.numbers(), 'All the charts')}</p>`;
   inner += `<h2 class="h2">The ${list.length} case files</h2>${caseList(list)}`;
-  const body = headBlock({ trail, kicker: `${ch.kicker}: ${list.length} cases`, title: ch.title, dek: ch.line }) + section(inner);
+  const body = headBlock({ trail, kicker: `${ch.kicker}: ${list.length} cases`, title: ch.title, dek: ch.line, named: true }) + overviewSection(ch.id) + section(inner, true);
   const card = { kind: 'page', label: 'Chapter', kicker: ch.kicker, title: ch.title, dek: ch.line, stats: [{ value: String(list.length), label: list.length === 1 ? 'case file' : 'case files', hot: true }], items: strongest(list).slice(0, 3).map((c) => c.headline), foot: outcomeLine(list) };
   addPage({ route: { name: 'chapter', id: ch.id }, body, trail, type: 'CollectionPage', main: itemListLd(list), card });
 }
@@ -464,11 +486,11 @@ for (const e of atlas.entities) {
   if (e.partyHistory?.length) extra = `<p class="ssr-meta mono">${e.partyHistory.map((p) => `${esc(partyLabel(p.party))} ${esc(String(p.from || '').slice(0, 4))}${p.to ? `–${esc(String(p.to).slice(0, 4))}` : ' onwards'}`).join(' · ')}</p>`;
   else if (e.party) extra = `<p class="ssr-meta mono">${esc(partyLabel(e.party))}</p>`;
   const faq = Q.personQuestions(e);
-  const body = headBlock({ trail, kicker: e.type === 'person' ? 'Person' : e.type[0].toUpperCase() + e.type.slice(1), title: e.name, dek: e.role, extra }) + section(`<h2 class="h2">In ${list.length} ${list.length === 1 ? 'case' : 'cases'}</h2>${caseList(list)}${CARD_SLOT}`) + qaSection(faq);
+  const body = headBlock({ trail, kicker: e.type === 'person' ? 'Person' : e.type[0].toUpperCase() + e.type.slice(1), title: e.name, dek: e.role, extra }) + section(`<h2 class="h2">In ${list.length} ${list.length === 1 ? 'case' : 'cases'}</h2>${caseList(list)}`) + section(`<h2 class="h2">The ledger</h2><p>Every dated event across ${list.length === 1 ? 'this case' : 'these cases'}, oldest first.</p><ul class="month-events">${EV.personEvents(e).map(eventItem).join('')}</ul>${CARD_SLOT}`, true) + qaSection(faq, false);
   const about = { '@type': e.type === 'person' ? 'Person' : 'Organization', name: e.name, description: e.role, ...(e.photo ? { image: e.photo } : {}), ...sameAsOf(e.id) };
   const partyLine = e.partyHistory?.length ? e.partyHistory.map((p) => `${partyLabel(p.party)} ${String(p.from || '').slice(0, 4)}${p.to ? `-${String(p.to).slice(0, 4)}` : ' onwards'}`).join(' · ') : e.party ? partyLabel(e.party) : '';
   const card = { kind: 'page', label: e.type === 'person' ? 'Person' : e.type, title: e.name, dek: e.role || '', stats: [{ value: String(list.length), label: list.length === 1 ? 'case in the archive' : 'cases in the archive', hot: true }], items: strongest(list).slice(0, 3).map((c) => c.headline), foot: partyLine || 'Every case dated and sourced' };
-  addPage({ route: { name: 'person', id: e.id }, body, trail, main: about, index: list.length >= 2, card, ld: faq.length ? [faqLd(faq)] : [] });
+  addPage({ route: { name: 'person', id: e.id }, body, trail, main: about, index: EV.worthIndexing(e), card, ld: faq.length ? [faqLd(faq)] : [] });
 }
 
 /* ---------- sections ---------- */
@@ -498,7 +520,7 @@ const SECTION_STATS = {
 const FAQ_SECTIONS = ['washing-machine', 'money', 'numbers', 'tv'];
 function addSection(route, { kicker, title, dek, inner, list, extraLd = [], faq = FAQ_SECTIONS.includes(route.name) ? Q.questionsFor(route.name) : [] }) {
   const trail = sectionTrail(route);
-  const body = headBlock({ trail, kicker, title, dek }) + inner;
+  const body = headBlock({ trail, kicker, title, dek, named: true }) + inner;
   const card = { kind: 'page', label: LABEL[route.name] || 'CJP Archive', kicker, title, dek, stats: SECTION_STATS[route.name]?.() || [], foot: `${nf(stats.cases)} cases · ${nf(stats.sources)} sources · every claim linked` };
   addPage({ route, body, trail, type: list ? 'CollectionPage' : 'WebPage', main: list ? itemListLd(list) : undefined, ld: [...extraLd, ...(faq.length ? [faqLd(faq)] : [])], card });
 }
@@ -512,10 +534,10 @@ function addSection(route, { kicker, title, dek, inner, list, extraLd = [], faq 
     .map((r) => `<tr><td>${link(href.person(r.person.id), r.person.name)}<br><a class="muted" href="${href.case(r.caseFile.id)}">The case file</a></td><td>${step(r.heat)}</td><td>${step(r.switched)}</td><td>${step(r.relief)}</td></tr>`)
     .join('')}</tbody></table></div>`;
   addSection({ name: 'washing-machine' }, {
-    kicker: 'Leaders who switched sides',
+    kicker: 'Leaders who joined the BJP after corruption cases',
     title: 'The washing machine',
     dek: 'Accused of corruption, often by the BJP itself. Then they joined the BJP or an ally, and the case went quiet. Each row is one leader, with the dates.',
-    inner: section(`<h2 class="h2">${rows.length} leaders, three dates each</h2><p>The accusation, the day they joined, and the relief that followed. A switch followed by relief is a sequence of dates. It does not prove a deal. Where a court gave reasons, the case page shows them.</p>${table}`) + section(`<h2 class="h2">The ${list.length} case files</h2>${caseList(list)}`, true) + qaSection(Q.questionsFor('washing-machine'), false),
+    inner: overviewSection('washing-machine') + section(`<h2 class="h2">${rows.length} leaders, three dates each</h2><p>The accusation, the day they joined, and the relief that followed. A switch followed by relief is a sequence of dates. It does not prove a deal. Where a court gave reasons, the case page shows them.</p>${table}`) + section(`<h2 class="h2">The ${list.length} case files</h2>${caseList(list)}`, true) + qaSection(Q.questionsFor('washing-machine'), false),
     list,
   });
 }
@@ -525,14 +547,16 @@ function addSection(route, { kicker, title, dek, inner, list, extraLd = [], faq 
   const paired = A.moneyCases().sort(bySort);
   const list = A.casesInChapter('bonds-money').sort(bySort);
   const bonds = CHARTS.filter((x) => x.chapter === 'bonds-money');
+  const rest = list.filter((c) => !paired.includes(c));
   addSection({ name: 'money' }, {
     kicker: 'Electoral bonds, raids and donations',
     title: 'The money heist',
     dek: "Where the secret bond money went, and the companies that paid soon after an agency came knocking. Bond data is from SBI's 2024 disclosure, ordered by the Supreme Court.",
     inner:
+      overviewSection('bonds-money') +
       (bonds.length ? section(`<h2 class="h2">The numbers</h2><ul class="ssr-plain">${bonds.map((x) => `<li><b>${esc(x.title)}</b> ${esc(x.explain)}</li>`).join('')}</ul>`) : '') +
       section(`<h2 class="h2">Raided, then donated: ${paired.length} cases</h2><p>Each is two dated facts: an agency action or a contract, and money to the party. The site does not claim a bribe unless a court or agency has said so.</p>${caseList(paired)}`, true) +
-      section(`<h2 class="h2">All ${list.length} electoral bond case files</h2>${caseList(list)}`) +
+      (rest.length ? section(`<h2 class="h2">How the money was hidden: ${rest.length} more case files</h2>${caseList(rest)}`) : '') +
       qaSection(Q.questionsFor('money')),
     list: [...new Map([...paired, ...list].map((c) => [c.id, c])).values()],
   });
@@ -559,7 +583,7 @@ function addSection(route, { kicker, title, dek, inner, list, extraLd = [], faq 
 // Modi-fied: the numbers, and one page per chart
 {
   addSection({ name: 'numbers' }, {
-    kicker: 'India in numbers',
+    kicker: 'India in numbers since 2014',
     title: 'Modi-fied',
     dek: `What twelve years did to the numbers, in ${ALL_CHARTS.length} charts. Each names the record its numbers come from: answers given in Parliament, audit reports, court filings and election data.`,
     inner:
@@ -612,6 +636,7 @@ function addSection(route, { kicker, title, dek, inner, list, extraLd = [], faq 
     title: 'GODI media',
     dek: 'Each claim that went on air, set against the court order, fact-check or official record that contradicts it. Then the circus: what prime time aired when nobody checked.',
     inner:
+      overviewSection('godi-media') +
       section(`<h2 class="h2">${spins.length} claims against the record</h2><ul class="ssr-cases">${spins
         .map((c) => `<li><a href="${href.case(c.id)}"><b>${esc(c.headline)}</b></a><p><b>${esc(c.mediaSpin.who)} said:</b> ${esc(c.mediaSpin.claim)}</p><p><b>The record:</b> ${esc(c.mediaSpin.reality)}</p><span class="ssr-tagline mono">${esc(evLabel(c))} · ${esc(c.year || '')}</span></li>`)
         .join('')}</ul>`) +
@@ -643,11 +668,19 @@ function addSection(route, { kicker, title, dek, inner, list, extraLd = [], faq 
   });
 }
 
+// About
+addSection({ name: 'about' }, {
+  kicker: 'About',
+  title: 'About this archive',
+  dek: "An anonymous project that checks one government's promise against the record, and shows its sources.",
+  inner: section(`<div class="about">${ABOUT.map((b) => `<div id="${b.id}"><h2 class="h2">${esc(b.title)}</h2>${b.paras.map((p) => `<p>${rich(p)}</p>`).join('')}</div>`).join('')}</div>`),
+});
+
 // All cases, by chapter
 {
   const list = [...CASES].sort(bySort);
   addSection({ name: 'all' }, {
-    kicker: `${nf(stats.cases)} cases, ${nf(stats.sources)} sources`,
+    kicker: `Scams and corruption cases in India since 2014: ${nf(stats.cases)} cases, ${nf(stats.sources)} sources`,
     title: 'Every case',
     dek: 'Every case file in the archive, chapter by chapter. Each one lists its sources, the official response and how it ended.',
     inner: chaptersWithCases.map((ch, i) => section(`<h2 class="h2">${link(href.chapter(ch.id), ch.title)}</h2><p class="muted">${esc(ch.line)}</p>${caseList(A.casesInChapter(ch.id).sort(bySort))}`, i % 2 === 1)).join(''),
@@ -662,7 +695,7 @@ const YEARS = Object.keys(stats.byYear).filter((y) => stats.byYear[y] > 0).sort(
     kicker: '2014 to 2026',
     title: 'Year by year',
     dek: 'Cases by the year they started. Many run for years after.',
-    inner: section(`<ul class="ssr-years">${YEARS.map((y) => `<li>${link(href.timeline(y), y)} <span class="mono">${nf(stats.byYear[y])} cases</span></li>`).join('')}</ul>`) + YEARS.filter((y) => y >= '2014').reverse().map((y, i) => section(`<h2 class="h2">${link(href.timeline(y), y)}</h2>${caseList(CASES.filter((c) => String(c.year) === y).sort(bySort))}`, i % 2 === 0)).join(''),
+    inner: section(`<ul class="ssr-years">${YEARS.map((y) => `<li>${link(href.timeline(y), y)} <span class="mono">${nf(stats.byYear[y])} cases</span></li>`).join('')}</ul>`) + YEARS.filter((y) => y >= '2014').reverse().map((y, i) => section(`<h2 class="h2">${link(href.timeline(y), y)}</h2>${shortCaseList(CASES.filter((c) => String(c.year) === y).sort(bySort))}`, i % 2 === 0)).join(''),
   });
   for (const y of YEARS) {
     const list = CASES.filter((c) => String(c.year) === y).sort(bySort);
@@ -670,9 +703,13 @@ const YEARS = Object.keys(stats.byYear).filter((y) => stats.byYear[y] > 0).sort(
     const trail = [['/', 'CJP Archive'], [href.timeline(), 'Year by year'], [href.timeline(y), y]];
     const i = YEARS.indexOf(y);
     const nav = `<p class="ssr-meta mono">${i > 0 ? link(href.timeline(YEARS[i - 1]), `← ${YEARS[i - 1]}`) : ''} ${i < YEARS.length - 1 ? link(href.timeline(YEARS[i + 1]), `${YEARS[i + 1]} →`) : ''}</p>`;
-    const body = headBlock({ trail, kicker: 'Year by year', title: `${y}: ${list.length} ${list.length === 1 ? 'case' : 'cases'}`, dek: `Cases in the archive that started in ${y}. Many ran for years after.`, extra: nav }) + section(caseList(list));
+    const months = EV.byMonth(EV.yearEvents(y));
+    const body =
+      headBlock({ trail, kicker: `What happened in India in ${y}, from the record`, title: y, dek: `The cases that started in ${y}, then every raid, arrest, verdict, switch and donation dated that year.`, extra: nav, named: true }) +
+      section(`<h2 class="h2">${list.length} ${list.length === 1 ? 'case' : 'cases'} that started in ${y}</h2>${shortCaseList(list)}`) +
+      (months.length ? section(`<h2 class="h2">${y}, month by month</h2>${months.map((m) => `<h3 class="h3 month-h">${m.month} ${y}</h3><ul class="month-events">${m.events.map(eventItem).join('')}</ul>`).join('')}`, true) : '');
     const card = { kind: 'page', label: 'Year by year', titleStyle: 'display', title: y, dek: `Cases in the archive that started in ${y}. Many ran for years after.`, stats: [{ value: String(list.length), label: list.length === 1 ? 'case began this year' : 'cases began this year', hot: true }], items: strongest(list).slice(0, 3).map((c) => c.headline), foot: outcomeLine(list) };
-    addPage({ route, body, trail, type: 'CollectionPage', main: itemListLd(list), index: list.length >= 3, card });
+    addPage({ route, body, trail, type: 'CollectionPage', main: itemListLd(list), index: y >= '2014' && list.length >= 3, card });
   }
 }
 
@@ -809,6 +846,16 @@ const sizeOf = (f) => {
     section(`<h2 class="h2">Latest case files</h2>${caseList(latest)}<p>${link(href.all(), `All ${nf(stats.cases)} cases`)}</p>`);
   const card = { kind: 'page', label: 'India, Modi-fied', kicker: 'Narendra Modi, 2014', title: '“Na khaunga, na khane dunga.”', dek: 'He promised to end corruption. This archive checks that promise against court orders, audits and the government’s own data.', stats: [{ value: nf(stats.cases), label: 'cases' }, { value: nf(stats.sources), label: 'sources, every one linked' }, { value: nf(stats.primarySources), label: 'court orders, audits, Parliament answers and official data', hot: true }], foot: 'Twelve years of the record, 2014 to 2026' };
   addPage({ route: { name: 'home' }, body, main: itemListLd(latest), card });
+}
+
+// Every link between pages must lead to a page that exists: a dead one wastes a reader's click and a crawler's visit.
+{
+  const known = new Set(pages.map((p) => p.path));
+  const dead = new Map();
+  for (const p of pages) {
+    for (const [, to] of `${p.body}${footer}${header}`.matchAll(/<a href="(\/[^"#?]*)/g)) if (!known.has(to) && !/^\/(data|og|assets)\/.+\.\w+$/.test(to) && !/^\/story\/\d+\/$/.test(to)) dead.set(to, p.path);
+  }
+  if (dead.size) throw new Error(`prerender: links to pages that do not exist: ${[...dead].map(([to, from]) => `${to} (on ${from})`).slice(0, 10).join(', ')}`);
 }
 
 console.log(`prerendered ${pages.length} pages (${pages.filter((p) => p.index).length} indexable)`);

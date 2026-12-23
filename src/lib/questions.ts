@@ -1,7 +1,7 @@
-import { CASE_BY_ID, CHARTS, derivedCharts, moneyCases, spinCases, washRows } from '../data/atlas';
+import { CASE_BY_ID, casesInChapter, CHARTS, derivedCharts, moneyCases, spinCases, washRows } from '../data/atlas';
 import { CIRCUS } from '../data/circus';
 import { EVIDENCE_META, partyLabel } from '../data/meta';
-import type { Chart, Entity, Evidence, Outcome } from '../types/atlas';
+import type { ChapterId, Chart, Entity, Evidence, Outcome } from '../types/atlas';
 import { href } from './router';
 
 /**
@@ -212,6 +212,15 @@ const OUTCOME_PHRASE: Record<Outcome, string> = {
   cleared: 'ended with the accused cleared',
 };
 const tally = <K extends string>(keys: K[], order: K[]) => order.map((k) => [k, keys.filter((x) => x === k).length] as const).filter(([, n]) => n > 0);
+const EVIDENCE_ORDER: Evidence[] = ['court', 'audit', 'official-data', 'investigation', 'allegation'];
+
+/** One line on a chapter's evidence, counted from its cases. */
+export function chapterTally(id: ChapterId): string {
+  const cases = casesInChapter(id);
+  const ev = tally(cases.map((c) => c.evidence), EVIDENCE_ORDER);
+  return `Of the ${cases.length} cases in this chapter, ${list(ev.map(([k, m]) => `${m} ${m === 1 ? 'rests' : 'rest'} on ${EVIDENCE_PHRASE[k]}`))}.`;
+}
+
 const SITE_MYNETA = 'https://www.myneta.info/';
 
 /**
@@ -236,7 +245,7 @@ export function personQuestions(e: Entity): QA[] {
     links: strongest.slice(0, 3).map((c) => ({ to: href.case(c.id), text: c.headline })),
   });
   if (n >= 2) {
-    const ev = tally(cases.map((c) => c.evidence), ['court', 'audit', 'official-data', 'investigation', 'allegation']);
+    const ev = tally(cases.map((c) => c.evidence), EVIDENCE_ORDER);
     out.push({
       id: 'evidence',
       q: `How strong is the evidence in ${isPerson ? 'these' : 'its'} cases?`,

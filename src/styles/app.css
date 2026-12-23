@@ -936,3 +936,19 @@ input[type='checkbox'] { width: 18px; height: 18px; accent-color: var(--red); }
 .share-card figcaption a, .ssr-card figcaption a { color: var(--ink); }
 .ssr-card { margin: 28px 0 8px; }
 .chart-solo .share-card { margin-top: 24px; }
+
+/* ---------- plain-words line inside a page's heading: same look as the kicker above it used to have ---------- */
+.h1-k { display: block; text-transform: none; line-height: 1.55; margin-bottom: 8px; }
+.chap-head h1.display:has(.h1-k) { margin-top: 0; }
+
+/* ---------- chapter overview, About, year pages ---------- */
+.overview .h2 { margin: 6px 0 14px; }
+.overview p, .about p { font-size: 18px; line-height: 1.6; margin: 0 0 16px; }
+.overview .overview-a { font-size: clamp(19px, 2vw, 21px); line-height: 1.5; color: var(--ink); }
+.overview p.mono { font-size: 13px; margin: 6px 0 0; }
+.overview a, .about a { text-decoration-color: var(--red); text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
+.about .h2 { margin: 40px 0 12px; }
+.about > div:first-child .h2 { margin-top: 0; }
+.month-h { margin: 30px 0 10px; }
+.month-events { list-style: none; margin: 0; padding: 0; }
+.month-events li { padding: 10px 0; border-top: 1px solid var(--line); font-size: 16.5px; line-height: 1.5; }

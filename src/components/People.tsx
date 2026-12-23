@@ -8,6 +8,7 @@ import type { Entity, Thread } from '../types/atlas';
 import { fmtDate, fmtShortDate, initials } from '../lib/format';
 import { href, queryParam } from '../lib/router';
 import { personQuestions } from '../lib/questions';
+import { personEvents } from '../lib/events';
 import { Questions } from './Questions';
 import { Avatar, CaseCard, KindIcon, kindGroup, SectionHead, ShareCardImage } from './ui';
 
@@ -29,16 +30,7 @@ export function PersonPage({ id }: { id: string }) {
   const e = ENTITY_BY_ID[id];
   if (!e) return <main className="wrap empty">Not in the file.</main>;
   const cases = e.caseIds.map((cid) => CASE_BY_ID[cid]).filter(Boolean);
-  const ledger = cases
-    .flatMap((c) => c.timeline.map((t) => ({ ...t, c })))
-    .sort((a, b) => a.date.localeCompare(b.date));
-  const seen = new Set<string>();
-  const dedup = ledger.filter((l) => {
-    const k = `${l.date}|${l.text.slice(0, 40)}`;
-    if (seen.has(k)) return false;
-    seen.add(k);
-    return true;
-  });
+  const dedup = personEvents(e);
   const co = coEntities(e, 12);
   return (
     <main>

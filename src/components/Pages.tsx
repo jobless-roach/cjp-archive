@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { atlas, CASES, casesInChapter, chartsForChapter, ACTIVE_CHAPTERS, derivedCharts, moneyCases, spinCases, washRows } from '../data/atlas';
 import { ChartCard } from './Charts';
-import { CHAPTER_BY_ID, EVIDENCE_META, HOW_IT_WORKS, OUTCOME_META, SOURCE_TYPE_LABEL } from '../data/meta';
+import { CHAPTER_BY_ID, EVIDENCE_META, HOW_IT_WORKS, KIND_META, OUTCOME_META, SOURCE_TYPE_LABEL } from '../data/meta';
 import type { CaseFile, ChapterId, Evidence, Outcome, SourceType } from '../types/atlas';
 import { fmtDate, hostOf } from '../lib/format';
 import { href } from '../lib/router';
@@ -17,6 +17,9 @@ import { ChapterEndingMini } from './Overview';
 import { EndingKey } from './Web';
 import { Circus } from './Circus';
 import { CIRCUS } from '../data/circus';
+import { ABOUT } from '../data/about';
+import { byMonth, yearEvents } from '../lib/events';
+import { ChapterOverview, RichText } from './RichText';
 import { DATA_FILES } from '../data/dataFiles';
 import { fmtCrore, gapLabel } from '../lib/format';
 
@@ -44,8 +47,9 @@ function PageHead({ kicker, title, line, children }: { kicker: string; title: st
   return (
     <header className="chap-head">
       <div className="wrap">
-        <span className="kicker">{kicker}</span>
-        <h1 className="display">{title}</h1>
+        <h1 className="display">
+          <span className="kicker h1-k">{kicker}</span> {title}
+        </h1>
         {line && (
           <p className="dek" style={{ maxWidth: '60ch' }}>
             {line}
@@ -103,6 +107,7 @@ export function ChapterPage({ id }: { id: string }) {
           ))}
         </div>
       </PageHead>
+      <ChapterOverview id={ch.id} />
       {charts.length > 0 && (
         <section className="section" data-rail="In numbers">
           <h2 className="sr">In numbers</h2>
@@ -169,7 +174,7 @@ export function AllCases() {
   );
   return (
     <main>
-      <PageHead kicker={`${atlas.stats.cases} cases, ${atlas.stats.sources} sources`} title="Every case" line="Filter by how strong the evidence is, or by how the case ended.">
+      <PageHead kicker={`Scams and corruption cases in India since 2014: ${atlas.stats.cases} cases, ${atlas.stats.sources.toLocaleString('en-IN')} sources`} title="Every case" line="Filter by how strong the evidence is, or by how the case ended.">
         <div className="chap-tabs" data-rail="Filter by evidence">
           <button className={`chip${ev === 'all' ? ' on' : ''}`} onClick={() => setEv('all')}>Any evidence</button>
           {(Object.keys(EVIDENCE_META) as Evidence[]).map((e) => (
@@ -209,7 +214,7 @@ export function WashPage() {
   return (
     <main>
       <PageHead
-        kicker="Leaders who switched sides"
+        kicker="Leaders who joined the BJP after corruption cases"
         title="The washing machine"
         line="Accused of corruption, often by the BJP itself. Then they joined the BJP or an ally, and the case went quiet. Each row below is one leader, on the same timeline."
       />
@@ -218,6 +223,7 @@ export function WashPage() {
           <WashFunnel stats={stats} />
         </div>
       </section>
+      <ChapterOverview id="washing-machine" />
       <section className="section tint">
         <div className="wrap">
           <SectionHead title="The spin cycle">
@@ -334,6 +340,7 @@ export function MoneyPage() {
           </div>
         </section>
       )}
+      <ChapterOverview id="bonds-money" />
       <section className="section tint">
         <div className="wrap">
           <HowItWorks id="bonds-money" />
@@ -395,6 +402,7 @@ export function TvPage() {
           </a>
         </div>
       </PageHead>
+      <ChapterOverview id="godi-media" />
       {offenders.length > 0 && (
         <section className="section tint">
           <div className="wrap">
@@ -438,7 +446,7 @@ export function TimelinePage({ year }: { year?: string }) {
   const shown = year ? [+year] : years;
   return (
     <main>
-      <PageHead kicker="2014 to 2026" title="Year by year" line="Cases by the year they started. Many run for years after.">
+      <PageHead kicker={year ? `What happened in India in ${year}, from the record` : '2014 to 2026'} title={year || 'Year by year'} line={year ? `The cases that started in ${year}, then every raid, arrest, verdict, switch and donation dated that year.` : 'Cases by the year they started. Many run for years after.'}>
         <div className="years" data-rail="Cases by year">
           {years.map((y) => (
             <a key={y} href={year === String(y) ? href.timeline() : href.timeline(y)} className={year === String(y) ? 'on' : ''}>
@@ -475,6 +483,55 @@ export function TimelinePage({ year }: { year?: string }) {
               </div>
             );
           })}
+        </div>
+      </section>
+      {year && <YearEvents year={year} />}
+    </main>
+  );
+}
+
+/** Dated events of one year from every case file, month by month. */
+function YearEvents({ year }: { year: string }) {
+  const months = useMemo(() => byMonth(yearEvents(year)), [year]);
+  if (!months.length) return null;
+  return (
+    <section className="section tint" data-rail="Month by month">
+      <div className="read">
+        <h2 className="h2">{year}, month by month</h2>
+        {months.map((m) => (
+          <div key={m.month}>
+            <h3 className="h3 month-h">{m.month} {year}</h3>
+            <ul className="month-events">
+              {m.events.map((t, i) => (
+                <li key={i}>
+                  <span className="mono muted">{fmtDate(t.date)}</span> <b>{KIND_META[t.kind].label}.</b> {t.text}{' '}
+                  <a href={href.case(t.c.id)} className="muted">The case file</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+export function AboutPage() {
+  return (
+    <main>
+      <PageHead kicker="About" title="About this archive" line="An anonymous project that checks one government's promise against the record, and shows its sources." />
+      <section className="section">
+        <div className="read about">
+          {ABOUT.map((b) => (
+            <div key={b.id} id={b.id}>
+              <h2 className="h2">{b.title}</h2>
+              {b.paras.map((p, i) => (
+                <p key={i}>
+                  <RichText text={p} />
+                </p>
+              ))}
+            </div>
+          ))}
         </div>
       </section>
     </main>

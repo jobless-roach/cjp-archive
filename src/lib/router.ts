@@ -11,6 +11,7 @@ export type Route =
   | { name: 'timeline'; year?: string }
   | { name: 'tv' }
   | { name: 'method' }
+  | { name: 'about' }
   | { name: 'numbers'; chart?: string }
   | { name: 'overpaid'; focus?: string }
   | { name: 'all' }
@@ -24,10 +25,14 @@ export type Route =
  * Old links used the hash (#/money, #/case/<id>?claim=2). They still work: they are rewritten to the path on load.
  */
 
+/** Ids of people and organisations: p-, c-, i-, m-, s- and party-. */
+const ENTITY_ID = /^(p|c|i|m|s|party)-[a-z0-9-]+$/;
+
 /** Parse "/electoral-bonds/?at=x" or the legacy "#/money?at=x" into a route. */
 export function parsePath(input: string): Route {
   const h = input.replace(/^#?\/?/, '');
-  const [path, query = ''] = h.split('?');
+  const [address, fragment = ''] = h.split('#');
+  const [path, query = ''] = address.split('?');
   const parts = path.split('/').filter(Boolean).map(safeDecode);
   const params = new URLSearchParams(query);
   switch (parts[0]) {
@@ -43,7 +48,8 @@ export function parsePath(input: string): Route {
     case 'electoral-bonds':
       return { name: 'money' };
     case 'connections':
-      return { name: 'connections', focus: parts[1] };
+      // The highlighted name is a fragment: one page, one address for search engines, however many names it can open on.
+      return { name: 'connections', focus: parts[1] || (ENTITY_ID.test(fragment) ? fragment : undefined) };
     case 'timeline':
       return { name: 'timeline', year: parts[1] };
     case 'tv':
@@ -51,6 +57,8 @@ export function parsePath(input: string): Route {
       return { name: 'tv' };
     case 'method':
       return { name: 'method' };
+    case 'about':
+      return { name: 'about' };
     case 'numbers':
       return parts[1] ? { name: 'numbers', chart: parts[1] } : { name: 'numbers' };
     case 'overpaid':
@@ -88,10 +96,11 @@ export const href = {
   person: (id: string) => `/person/${seg(id)}/`,
   wash: () => '/washing-machine/',
   money: () => '/electoral-bonds/',
-  connections: (focus?: string) => `/connections/${focus ? `${seg(focus)}/` : ''}`,
+  connections: (focus?: string) => `/connections/${focus ? `#${seg(focus)}` : ''}`,
   timeline: (year?: string | number) => `/timeline/${year ? `${seg(year)}/` : ''}`,
   tv: () => '/godi-media/',
   method: () => '/method/',
+  about: () => '/about/',
   numbers: (chart?: string) => `/numbers/${chart ? `${seg(chart)}/` : ''}`,
   overpaid: (focus?: string) => `/mehenga-mart/${focus ? `${seg(focus)}/` : ''}`,
   all: () => '/cases/',
@@ -121,6 +130,8 @@ export function pathOf(r: Route): string {
       return href.tv();
     case 'method':
       return href.method();
+    case 'about':
+      return href.about();
     case 'numbers':
       return href.numbers(r.chart);
     case 'overpaid':
@@ -163,7 +174,7 @@ export const queryParam = (name: string) => new URLSearchParams(window.location.
 
 function currentRoute(): Route {
   if (window.location.hash.startsWith('#/')) return parsePath(window.location.hash);
-  return parsePath(window.location.pathname + window.location.search);
+  return parsePath(window.location.pathname + window.location.search + window.location.hash);
 }
 
 /** Rewrite an old #/ address to its path so it can be bookmarked and shared as the real page. */
@@ -207,6 +218,7 @@ export function useRoute(): Route {
     const onPop = () => setRoute(currentRoute());
     const onHash = () => {
       if (upgradeLegacyHash()) onNav();
+      else if (window.location.pathname === href.connections()) setRoute(currentRoute());
     };
     window.addEventListener(NAV_EVENT, onNav);
     window.addEventListener('popstate', onPop);

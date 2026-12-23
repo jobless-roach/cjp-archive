@@ -14,5 +14,6 @@
 # Addresses the app makes inside a section (a story slide, a highlighted name or receipt) have no static copy
 # of their own: serve the section page and let the app open the right spot. Their canonical is the section.
 /story/:slide/  /story/  200
-/connections/:focus/  /connections/  200
+/connections/:focus/  /connections/#:focus  301
+/connections/:focus  /connections/#:focus  301
 /mehenga-mart/:focus/  /mehenga-mart/  200

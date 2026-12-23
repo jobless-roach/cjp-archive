@@ -270,6 +270,7 @@ export function Footer() {
           <a href={href.worse()}>What got worse</a>
           <a href={href.all()}>All cases</a>
           <a href={href.method()}>How we check</a>
+          <a href={href.about()}>About this archive</a>
           <span className="foot-k">Investigations</span>
           <a href={href.wash()}>Washing machine</a>
           <a href={href.money()}>Money heist</a>

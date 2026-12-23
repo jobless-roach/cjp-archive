@@ -173,6 +173,7 @@ export function stationFor(route: Route, chapterOfCase?: (id: string) => Chapter
     case 'all':
       return STATION_BY_ID.all;
     case 'method':
+    case 'about':
       return STATION_BY_ID.method;
     case 'chapter': {
       const id = route.id as ChapterId;

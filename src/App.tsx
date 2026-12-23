@@ -3,8 +3,8 @@ import { queryParam, useRoute } from './lib/router';
 import { Footer, Masthead } from './components/Chrome';
 import { Home } from './components/Home';
 import { CasePage } from './components/CasePage';
-import { AllCases, ChapterPage, DataPage, MethodPage, MoneyPage, TimelinePage, TvPage, WashPage } from './components/Pages';
-import { metaFor } from './lib/pages';
+import { AboutPage, AllCases, ChapterPage, DataPage, MethodPage, MoneyPage, TimelinePage, TvPage, WashPage } from './components/Pages';
+import { canonicalPath, metaFor } from './lib/pages';
 import { SITE_URL } from './lib/site';
 import { ConnectionsPage, PersonPage } from './components/People';
 import { ChartPage, NumbersPage } from './components/Numbers';
@@ -41,7 +41,7 @@ function useMeta(route: ReturnType<typeof useRoute>) {
     const m = metaFor(route);
     document.title = m.title;
     document.querySelector('meta[name="description"]')?.setAttribute('content', m.description);
-    document.querySelector('link[rel="canonical"]')?.setAttribute('href', SITE_URL + m.path);
+    document.querySelector('link[rel="canonical"]')?.setAttribute('href', SITE_URL + canonicalPath(route));
   }, [route]);
 }
 
@@ -94,6 +94,9 @@ export default function App() {
       break;
     case 'method':
       page = <MethodPage />;
+      break;
+    case 'about':
+      page = <AboutPage />;
       break;
     case 'numbers':
       page = route.chart ? <ChartPage key={route.chart} id={route.chart} /> : <NumbersPage />;
